@@ -1,0 +1,460 @@
+[
+  {
+    "id": "A",
+    "glyph": "A",
+    "name": "A",
+    "ipa": "/eɪ/",
+    "ancestor": "ʾālep（腓尼基字母）",
+    "ancestor_meaning": "牛头（一说即“牛”）",
+    "origin": "腓尼基字母 ʾālep 是字母表的第一个字母，其前身被解释为牛头的图符（ox head），最初记录的是喉塞音 [ʔ]。希腊人借用后不需要这个辅音，便改用它记录元音 /a/，并称其为 alpha。它经伊特鲁里亚字母传入拉丁，成为今天的 A。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓃾", "note": "牛头"},
+      {"stage": "腓尼基", "form": "𐤀", "note": "ʾālep"},
+      {"stage": "古希腊", "form": "Α", "note": "alpha，改记元音"},
+      {"stage": "伊特鲁里亚", "form": "𐌀", "note": "传入意大利"},
+      {"stage": "拉丁", "form": "A", "note": "沿用至今"}
+    ],
+    "phonetic": "名称读 /eɪ/；在单词中常表 /æ/、/eɪ/、/ɑː/ 等。",
+    "theme": "ox"
+  },
+  {
+    "id": "B",
+    "glyph": "B",
+    "name": "B",
+    "ipa": "/biː/",
+    "ancestor": "bēt（腓尼基字母）",
+    "ancestor_meaning": "房屋（house）",
+    "origin": "腓尼基字母 bēt 意为“房屋”，其字形是源自埃及象形文字中表示“房屋”的符号（pr）的改造。希腊人借作 beta，伊特鲁里亚人与罗马人沿用以记 /b/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓉐", "note": "房屋"},
+      {"stage": "腓尼基", "form": "𐤁", "note": "bēt"},
+      {"stage": "古希腊", "form": "Β", "note": "beta"},
+      {"stage": "伊特鲁里亚", "form": "𐌁", "note": ""},
+      {"stage": "拉丁", "form": "B", "note": ""}
+    ],
+    "phonetic": "名称读 /biː/；词中常表 /b/，有时不发音（如 comb）。",
+    "theme": "house"
+  },
+  {
+    "id": "C",
+    "glyph": "C",
+    "name": "C",
+    "ipa": "/siː/",
+    "ancestor": "gimel（腓尼基字母）",
+    "ancestor_meaning": "投石索；一说“骆驼”",
+    "origin": "C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也可能指“骆驼”，学界尚无定论。它经希腊 gamma、伊特鲁里亚字母传入拉丁。早期拉丁语用 C 同时记 /k/ 与 /g/，后来另造 G 分担 /g/，C 才专表 /k/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓌙", "note": "投石索"},
+      {"stage": "腓尼基", "form": "𐤂", "note": "gimel"},
+      {"stage": "古希腊", "form": "Γ", "note": "gamma"},
+      {"stage": "伊特鲁里亚", "form": "𐌂", "note": "兼记 k/g"},
+      {"stage": "拉丁", "form": "C", "note": "后专表 /k/"}
+    ],
+    "phonetic": "名称读 /siː/；在 a、o、u 前多表 /k/，在 e、i、y 前多表 /s/。",
+    "theme": "sling"
+  },
+  {
+    "id": "D",
+    "glyph": "D",
+    "name": "D",
+    "ipa": "/diː/",
+    "ancestor": "dālet（腓尼基字母）",
+    "ancestor_meaning": "门；一说“鱼”（存疑）",
+    "origin": "腓尼基字母 dālet 的字形可能来自“门”的符号，也可能来自“鱼”，学界未有定论。希腊字母 delta 经伊特鲁里亚传入拉丁，始终记录 /d/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓉿", "note": "门"},
+      {"stage": "腓尼基", "form": "𐤃", "note": "dālet"},
+      {"stage": "古希腊", "form": "Δ", "note": "delta"},
+      {"stage": "伊特鲁里亚", "form": "𐌃", "note": ""},
+      {"stage": "拉丁", "form": "D", "note": ""}
+    ],
+    "phonetic": "名称读 /diː/；词中表 /d/，-ed 后缀中可读 /d/、/t/、/ɪd/。",
+    "theme": "door"
+  },
+  {
+    "id": "E",
+    "glyph": "E",
+    "name": "E",
+    "ipa": "/iː/",
+    "ancestor": "hê（腓尼基字母）",
+    "ancestor_meaning": "可能为“欢呼的人”（hillul）",
+    "origin": "腓尼基字母 hê 可能源自表现“祈祷或呼喊的人”的图符（hillul，“欢呼”），原本记录 /h/。希腊人把它改记元音 /e/，称 epsilon；拉丁字母 E 与其几乎没有差别。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓀠", "note": "呼喊的人"},
+      {"stage": "腓尼基", "form": "𐤄", "note": "hê"},
+      {"stage": "古希腊", "form": "Ε", "note": "epsilon"},
+      {"stage": "伊特鲁里亚", "form": "𐌄", "note": ""},
+      {"stage": "拉丁", "form": "E", "note": ""}
+    ],
+    "phonetic": "名称读 /iː/；英语中出现频率最高的字母，音值繁多（/e/、/iː/、/ə/、静音等）。",
+    "theme": "jubilation"
+  },
+  {
+    "id": "F",
+    "glyph": "F",
+    "name": "F",
+    "ipa": "/ɛf/",
+    "ancestor": "waw（腓尼基字母）",
+    "ancestor_meaning": "钩子；一说“棍棒”",
+    "origin": "腓尼基字母 waw 可能描绘钩子或棍棒，记录 /w/。希腊借入后一分为二：元音 upsilon 与辅音 digamma。伊特鲁里亚人用它记 /w/，罗马人转用以记 /f/，遂成 F。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓏲", "note": "钩/权杖"},
+      {"stage": "腓尼基", "form": "𐤅", "note": "waw"},
+      {"stage": "古希腊", "form": "Ϝ", "note": "digamma"},
+      {"stage": "伊特鲁里亚", "form": "𐌅", "note": "记 /w/"},
+      {"stage": "拉丁", "form": "F", "note": "改记 /f/"}
+    ],
+    "phonetic": "名称读 /ɛf/；词中表 /f/，在 of 中读 /v/。",
+    "theme": "hook"
+  },
+  {
+    "id": "G",
+    "glyph": "G",
+    "name": "G",
+    "ipa": "/dʒiː/",
+    "ancestor": "C 的分化（源自 gimel/gamma）",
+    "ancestor_meaning": "投石索；一说“骆驼”",
+    "origin": "G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/；为区分二者，公元前3世纪前后从 C 分化出 G，并将它排在字母表第七位，取代原来 Z 的位置。",
+    "chain": [
+      {"stage": "腓尼基", "form": "𐤂", "note": "gimel"},
+      {"stage": "古希腊", "form": "Γ", "note": "gamma"},
+      {"stage": "早期拉丁", "form": "C", "note": "兼记 k/g"},
+      {"stage": "拉丁", "form": "G", "note": "加笔分化"}
+    ],
+    "phonetic": "名称读 /dʒiː/；词中可表 /g/（go）或 /dʒ/（gem）。",
+    "theme": "camel"
+  },
+  {
+    "id": "H",
+    "glyph": "H",
+    "name": "H",
+    "ipa": "/eɪtʃ/",
+    "ancestor": "ḥet（腓尼基字母）",
+    "ancestor_meaning": "篱笆；柱子",
+    "origin": "腓尼基字母 ḥet 可能源自“篱笆或柱子”的图符，记录咽音。希腊 eta 在早期仍记 /h/，伊特鲁里亚与拉丁沿用为 H。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓈈", "note": "篱笆"},
+      {"stage": "腓尼基", "form": "𐤇", "note": "ḥet"},
+      {"stage": "古希腊", "form": "Η", "note": "eta，早期表 /h/"},
+      {"stage": "伊特鲁里亚", "form": "𐌇", "note": ""},
+      {"stage": "拉丁", "form": "H", "note": ""}
+    ],
+    "phonetic": "名称读 /eɪtʃ/；词中表 /h/，在 hour、honest 等词中不发音。",
+    "theme": "fence"
+  },
+  {
+    "id": "I",
+    "glyph": "I",
+    "name": "I",
+    "ipa": "/aɪ/",
+    "ancestor": "yodh（腓尼基字母）",
+    "ancestor_meaning": "手臂；手",
+    "origin": "腓尼基字母 yodh 可能源自“手臂”的图符，被闪米特人改记 /j/。希腊人借作 iota 记 /i/，拉丁 I 兼记元音 /i/ 与辅音 /j/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓂝", "note": "手臂"},
+      {"stage": "腓尼基", "form": "𐤉", "note": "yodh"},
+      {"stage": "古希腊", "form": "Ι", "note": "iota"},
+      {"stage": "伊特鲁里亚", "form": "𐌉", "note": ""},
+      {"stage": "拉丁", "form": "I", "note": ""}
+    ],
+    "phonetic": "名称读 /aɪ/；词中可表 /ɪ/、/aɪ/、/iː/ 等。",
+    "theme": "arm"
+  },
+  {
+    "id": "J",
+    "glyph": "J",
+    "name": "J",
+    "ipa": "/dʒeɪ/",
+    "ancestor": "I 的书写变体",
+    "ancestor_meaning": "手臂（承 yodh）",
+    "origin": "J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长期不分。16世纪后，来自法语的 /dʒ/ 需要独立符号，J 才逐渐独立成字母，英语 J 的读音也随之与 /j/ 分道扬镳。",
+    "chain": [
+      {"stage": "腓尼基", "form": "𐤉", "note": "yodh"},
+      {"stage": "拉丁", "form": "I", "note": "兼记 i/j"},
+      {"stage": "中世纪书写", "form": "j", "note": "I 的长形变体"},
+      {"stage": "近代", "form": "J", "note": "独立字母"}
+    ],
+    "phonetic": "名称读 /dʒeɪ/；词中多表 /dʒ/，少数借词保留 /j/（hallelujah）。",
+    "theme": "swash"
+  },
+  {
+    "id": "K",
+    "glyph": "K",
+    "name": "K",
+    "ipa": "/keɪ/",
+    "ancestor": "kaph（腓尼基字母）",
+    "ancestor_meaning": "张开的手掌",
+    "origin": "腓尼基字母 kaph 意为“张开的手掌”，字形源自埃及表示“手”的符号。希腊人借作 kappa。拉丁语中 K 用得很少，多由 C 代替，但 K 一直保留在字母表中。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓂧", "note": "手"},
+      {"stage": "腓尼基", "form": "𐤊", "note": "kaph"},
+      {"stage": "古希腊", "form": "Κ", "note": "kappa"},
+      {"stage": "伊特鲁里亚", "form": "𐌊", "note": ""},
+      {"stage": "拉丁", "form": "K", "note": "使用稀少"}
+    ],
+    "phonetic": "名称读 /keɪ/；词中多表 /k/，kn- 组合中 k 不发音。",
+    "theme": "palm"
+  },
+  {
+    "id": "L",
+    "glyph": "L",
+    "name": "L",
+    "ipa": "/ɛl/",
+    "ancestor": "lamed（腓尼基字母）",
+    "ancestor_meaning": "赶牛刺棒；牧杖",
+    "origin": "腓尼基字母 lamed 可能描绘赶牛的刺棒或牧杖。希腊人借作 lambda，经伊特鲁里亚传入拉丁，成为 L。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓌅", "note": "刺棒"},
+      {"stage": "腓尼基", "form": "𐤋", "note": "lamed"},
+      {"stage": "古希腊", "form": "Λ", "note": "lambda"},
+      {"stage": "伊特鲁里亚", "form": "𐌋", "note": ""},
+      {"stage": "拉丁", "form": "L", "note": ""}
+    ],
+    "phonetic": "名称读 /ɛl/；词中表 /l/，在 walk、calm 等词中不发音。",
+    "theme": "goad"
+  },
+  {
+    "id": "M",
+    "glyph": "M",
+    "name": "M",
+    "ipa": "/ɛm/",
+    "ancestor": "mem（腓尼基字母）",
+    "ancestor_meaning": "水",
+    "origin": "腓尼基字母 mem 意为“水”，字形可追溯到埃及表示“水”的符号。闪米特语“水”以 m- 开头，故用它记 /m/；希腊 mu、拉丁 M 一脉相承。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓈖", "note": "水"},
+      {"stage": "腓尼基", "form": "𐤌", "note": "mem"},
+      {"stage": "古希腊", "form": "Μ", "note": "mu"},
+      {"stage": "伊特鲁里亚", "form": "𐌌", "note": ""},
+      {"stage": "拉丁", "form": "M", "note": ""}
+    ],
+    "phonetic": "名称读 /ɛm/；词中表 /m/，在 lamb、comb 词尾不发音。",
+    "theme": "water"
+  },
+  {
+    "id": "N",
+    "glyph": "N",
+    "name": "N",
+    "ipa": "/ɛn/",
+    "ancestor": "nun（腓尼基字母）",
+    "ancestor_meaning": "鱼；一说“蛇”（存疑）",
+    "origin": "腓尼基字母 nun 的字形来源有争议：一说源自“蛇”的图符（因闪米特语“蛇”以 n- 开头），此说现受质疑；另有“鱼”的解释。希腊 nu、拉丁 N 沿袭其形，记 /n/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓆓", "note": "蛇（存疑）"},
+      {"stage": "腓尼基", "form": "𐤍", "note": "nun"},
+      {"stage": "古希腊", "form": "Ν", "note": "nu"},
+      {"stage": "伊特鲁里亚", "form": "𐌍", "note": ""},
+      {"stage": "拉丁", "form": "N", "note": ""}
+    ],
+    "phonetic": "名称读 /ɛn/；词中表 /n/，在 column、autumn 词尾不发音。",
+    "theme": "fish"
+  },
+  {
+    "id": "O",
+    "glyph": "O",
+    "name": "O",
+    "ipa": "/oʊ/",
+    "ancestor": "ʿayin（腓尼基字母）",
+    "ancestor_meaning": "眼睛",
+    "origin": "腓尼基字母 ʿayin 意为“眼睛”，字形就是一只人眼，原本记录咽音。希腊人改记元音 /o/，称 omicron；拉丁字母 O 自腓尼基时代起形状几乎未变。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓁹", "note": "眼睛"},
+      {"stage": "腓尼基", "form": "𐤏", "note": "ʿayin"},
+      {"stage": "古希腊", "form": "Ο", "note": "omicron"},
+      {"stage": "伊特鲁里亚", "form": "𐌏", "note": ""},
+      {"stage": "拉丁", "form": "O", "note": ""}
+    ],
+    "phonetic": "名称读 /oʊ/；词中可表 /ɒ/、/oʊ/、/ʌ/、/ə/ 等。",
+    "theme": "eye"
+  },
+  {
+    "id": "P",
+    "glyph": "P",
+    "name": "P",
+    "ipa": "/piː/",
+    "ancestor": "pe（腓尼基字母）",
+    "ancestor_meaning": "嘴",
+    "origin": "腓尼基字母 pe 意为“嘴”，记录 /p/。希腊人借作 pi，伊特鲁里亚与拉丁沿用，音值始终是双唇塞音 /p/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓂋", "note": "嘴"},
+      {"stage": "腓尼基", "form": "𐤐", "note": "pe"},
+      {"stage": "古希腊", "form": "Π", "note": "pi"},
+      {"stage": "伊特鲁里亚", "form": "𐌐", "note": ""},
+      {"stage": "拉丁", "form": "P", "note": ""}
+    ],
+    "phonetic": "名称读 /piː/；词中表 /p/，在 psychology、pneumonia 词首不发音。",
+    "theme": "mouth"
+  },
+  {
+    "id": "Q",
+    "glyph": "Q",
+    "name": "Q",
+    "ipa": "/kjuː/",
+    "ancestor": "qoph（腓尼基字母）",
+    "ancestor_meaning": "针眼；绳结；一说“猴尾”",
+    "origin": "腓尼基字母 qoph 记录小舌音 /q/，字形可能与“针眼”“绳结”或“猴尾”有关。希腊 qoppa 后来被弃用，但拉丁保留了 Q，主要用于 qu- 组合表 /kw/。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓊃", "note": ""},
+      {"stage": "腓尼基", "form": "𐤒", "note": "qoph"},
+      {"stage": "古希腊", "form": "Ϙ", "note": "qoppa，后被弃"},
+      {"stage": "伊特鲁里亚", "form": "𐌒", "note": ""},
+      {"stage": "拉丁", "form": "Q", "note": "限于 qu-"}
+    ],
+    "phonetic": "名称读 /kjuː/；英语中几乎只出现在 qu- 中，读 /kw/。",
+    "theme": "needle"
+  },
+  {
+    "id": "R",
+    "glyph": "R",
+    "name": "R",
+    "ipa": "/ɑːr/",
+    "ancestor": "resh（腓尼基字母）",
+    "ancestor_meaning": "头",
+    "origin": "腓尼基字母 resh 意为“头”，闪米特语“头”以 r- 开头，故用它记 /r/。希腊 rho 经伊特鲁里亚传入拉丁，成为 R。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓁶", "note": "头"},
+      {"stage": "腓尼基", "form": "𐤓", "note": "resh"},
+      {"stage": "古希腊", "form": "Ρ", "note": "rho"},
+      {"stage": "伊特鲁里亚", "form": "𐌓", "note": ""},
+      {"stage": "拉丁", "form": "R", "note": ""}
+    ],
+    "phonetic": "名称读 /ɑːr/；词中表 /r/，英式发音中词尾 r 常不发音。",
+    "theme": "head"
+  },
+  {
+    "id": "S",
+    "glyph": "S",
+    "name": "S",
+    "ipa": "/ɛs/",
+    "ancestor": "šin（腓尼基字母）",
+    "ancestor_meaning": "牙齿",
+    "origin": "腓尼基字母 šin 意为“牙齿”，字形为齿形图符，记录 /ʃ/。希腊语没有 /ʃ/，sigma 遂改记 /s/，拉丁沿用为 S。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓌒", "note": "牙齿"},
+      {"stage": "腓尼基", "form": "𐤔", "note": "šin"},
+      {"stage": "古希腊", "form": "Σ", "note": "sigma"},
+      {"stage": "伊特鲁里亚", "form": "𐌔", "note": ""},
+      {"stage": "拉丁", "form": "S", "note": ""}
+    ],
+    "phonetic": "名称读 /ɛs/；词中可表 /s/、/z/、/ʃ/。",
+    "theme": "tooth"
+  },
+  {
+    "id": "T",
+    "glyph": "T",
+    "name": "T",
+    "ipa": "/tiː/",
+    "ancestor": "taw（腓尼基字母）",
+    "ancestor_meaning": "记号（taw）",
+    "origin": "腓尼基字母 taw 是西闪米特字母表的末位字母，字形与音值 /t/ 历经希腊 tau、伊特鲁里亚到拉丁几乎没有变化，是字母表中形态最稳定的成员之一。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓏴", "note": "记号"},
+      {"stage": "腓尼基", "form": "𐤕", "note": "taw，末位"},
+      {"stage": "古希腊", "form": "Τ", "note": "tau"},
+      {"stage": "伊特鲁里亚", "form": "𐌕", "note": ""},
+      {"stage": "拉丁", "form": "T", "note": ""}
+    ],
+    "phonetic": "名称读 /tiː/；词中表 /t/，美式发音中元音间常浊化为 /d/（water）。",
+    "theme": "mark"
+  },
+  {
+    "id": "U",
+    "glyph": "U",
+    "name": "U",
+    "ipa": "/juː/",
+    "ancestor": "waw → upsilon → 拉丁 V",
+    "ancestor_meaning": "钩子；棍棒",
+    "origin": "U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁字母最初不分 U/V，既记元音 /u/ 也记辅音 /w/；圆形的 u 写法后来专司元音，才成为独立的 U。",
+    "chain": [
+      {"stage": "腓尼基", "form": "𐤅", "note": "waw"},
+      {"stage": "古希腊", "form": "Υ", "note": "upsilon"},
+      {"stage": "拉丁", "form": "V", "note": "兼记 u/w"},
+      {"stage": "近代", "form": "U", "note": "圆形，表元音"}
+    ],
+    "phonetic": "名称读 /juː/；词中可表 /juː/、/ʊ/、/ʌ/、/ə/ 等。",
+    "theme": "vowel"
+  },
+  {
+    "id": "V",
+    "glyph": "V",
+    "name": "V",
+    "ipa": "/viː/",
+    "ancestor": "waw → upsilon → 拉丁 V",
+    "ancestor_meaning": "钩子；棍棒",
+    "origin": "V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用尖形的 v 表辅音、圆形的 u 表元音，两字母才分立；到近代，V 固定为唇齿音 /v/。",
+    "chain": [
+      {"stage": "腓尼基", "form": "𐤅", "note": "waw"},
+      {"stage": "古希腊", "form": "Υ", "note": "upsilon"},
+      {"stage": "拉丁", "form": "V", "note": "兼记 u/w"},
+      {"stage": "近代", "form": "V", "note": "尖形，表辅音"}
+    ],
+    "phonetic": "名称读 /viː/；词中表 /v/。",
+    "theme": "vowel"
+  },
+  {
+    "id": "W",
+    "glyph": "W",
+    "name": "W",
+    "ipa": "/ˈdʌbəljuː/",
+    "ancestor": "双 V（double-u）",
+    "ancestor_meaning": "两个 V 并写",
+    "origin": "W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上叠加一个 V，用来记录当时拉丁语已不再使用的 /w/ 音，故名 double-u。古典拉丁字母表里没有 W，/w/ 由 V 兼任。",
+    "chain": [
+      {"stage": "拉丁", "form": "V", "note": "兼记 /w/"},
+      {"stage": "7—8世纪", "form": "VV", "note": "日耳曼人叠写"},
+      {"stage": "中世纪", "form": "W", "note": "定型为独立字母"}
+    ],
+    "phonetic": "名称读 /ˈdʌbəljuː/；词中表 /w/，在 write、who 中不发音。",
+    "theme": "double"
+  },
+  {
+    "id": "X",
+    "glyph": "X",
+    "name": "X",
+    "ipa": "/ɛks/",
+    "ancestor": "希腊 chi（西方变体）",
+    "ancestor_meaning": "来源不明",
+    "origin": "X 经伊特鲁里亚字母传入拉丁，表 /ks/。它的形状可追溯到西方希腊字母的 chi，但 chi 本身来源不明——维基词典称其“凭空造出”（created ex nihilo）。",
+    "chain": [
+      {"stage": "古希腊", "form": "Χ", "note": "chi，西方变体表 /ks/"},
+      {"stage": "伊特鲁里亚", "form": "𐌗", "note": ""},
+      {"stage": "拉丁", "form": "X", "note": ""}
+    ],
+    "phonetic": "名称读 /ɛks/；词中表 /ks/（box）或 /z/（xylophone 词首）。",
+    "theme": "unknown"
+  },
+  {
+    "id": "Y",
+    "glyph": "Y",
+    "name": "Y",
+    "ipa": "/waɪ/",
+    "ancestor": "希腊 upsilon（二次借入）",
+    "ancestor_meaning": "钩子；棍棒（承 waw）",
+    "origin": "Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门用于拼写希腊借词中的 /y/ 音。为区别于已有的 V，新字形保留了“脚”，后世遂定型为 Y。",
+    "chain": [
+      {"stage": "腓尼基", "form": "𐤅", "note": "waw"},
+      {"stage": "古希腊", "form": "Υ", "note": "upsilon"},
+      {"stage": "拉丁", "form": "Y", "note": "二次借入，拼希腊词"}
+    ],
+    "phonetic": "名称读 /waɪ/；词中可表 /aɪ/、/ɪ/、/j/。",
+    "theme": "upsilon"
+  },
+  {
+    "id": "Z",
+    "glyph": "Z",
+    "name": "Z",
+    "ipa": "/ziː/",
+    "ancestor": "zayin（腓尼基字母）",
+    "ancestor_meaning": "武器；剑",
+    "origin": "腓尼基字母 zayin 意为“武器/剑”，记录 /z/。希腊 zeta 经伊特鲁里亚传入拉丁；Z 在拉丁字母表中一度被移除，后又为拼写希腊词而恢复，并被排到末位。",
+    "chain": [
+      {"stage": "埃及圣书体", "form": "𓏭", "note": "武器"},
+      {"stage": "腓尼基", "form": "𐤆", "note": "zayin"},
+      {"stage": "古希腊", "form": "Ζ", "note": "zeta"},
+      {"stage": "伊特鲁里亚", "form": "𐌆", "note": ""},
+      {"stage": "拉丁", "form": "Z", "note": "末位"}
+    ],
+    "phonetic": "名称英式读 /zɛd/、美式读 /ziː/；词中表 /z/。",
+    "theme": "weapon"
+  }
+]

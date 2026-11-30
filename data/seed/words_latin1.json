@@ -1,0 +1,674 @@
+[
+  {
+    "w": "transfer",
+    "pos": "v.",
+    "gloss": "转移；换乘",
+    "seg": "trans|fer",
+    "root": "fer"
+  },
+  {
+    "w": "refer",
+    "pos": "v.",
+    "gloss": "提及；参考",
+    "seg": "re|fer",
+    "root": "fer"
+  },
+  {
+    "w": "prefer",
+    "pos": "v.",
+    "gloss": "更喜欢；宁可",
+    "seg": "pre|fer",
+    "root": "fer"
+  },
+  {
+    "w": "confer",
+    "pos": "v.",
+    "gloss": "授予；商议",
+    "seg": "con|fer",
+    "root": "fer"
+  },
+  {
+    "w": "infer",
+    "pos": "v.",
+    "gloss": "推断；推论",
+    "seg": "in_loc:in|fer",
+    "root": "fer"
+  },
+  {
+    "w": "offer",
+    "pos": "v.",
+    "gloss": "提供；提议",
+    "seg": "of|fer",
+    "root": "fer"
+  },
+  {
+    "w": "suffer",
+    "pos": "v.",
+    "gloss": "遭受；忍受",
+    "seg": "suf|fer",
+    "root": "fer"
+  },
+  {
+    "w": "differ",
+    "pos": "v.",
+    "gloss": "不同；相异",
+    "seg": "dif|fer",
+    "root": "fer"
+  },
+  {
+    "w": "translate",
+    "pos": "v.",
+    "gloss": "翻译；转化",
+    "seg": "trans|lat|~e",
+    "root": "fer"
+  },
+  {
+    "w": "relate",
+    "pos": "v.",
+    "gloss": "使关联；讲述",
+    "seg": "re|lat|~e",
+    "root": "fer"
+  },
+  {
+    "w": "transport",
+    "pos": "v./n.",
+    "gloss": "运输；交通工具",
+    "seg": "trans|port",
+    "root": "port"
+  },
+  {
+    "w": "export",
+    "pos": "v.",
+    "gloss": "出口；输出",
+    "seg": "ex|port",
+    "root": "port"
+  },
+  {
+    "w": "import",
+    "pos": "v.",
+    "gloss": "进口；输入",
+    "seg": "in_loc:im|port",
+    "root": "port"
+  },
+  {
+    "w": "support",
+    "pos": "v.",
+    "gloss": "支持；支撑",
+    "seg": "sup|port",
+    "root": "port"
+  },
+  {
+    "w": "report",
+    "pos": "n./v.",
+    "gloss": "报告；报道",
+    "seg": "re|port",
+    "root": "port"
+  },
+  {
+    "w": "portable",
+    "pos": "adj.",
+    "gloss": "便携的",
+    "seg": "port|able",
+    "root": "port"
+  },
+  {
+    "w": "produce",
+    "pos": "v.",
+    "gloss": "生产；产生",
+    "seg": "pro|duc|~e",
+    "root": "duc"
+  },
+  {
+    "w": "reduce",
+    "pos": "v.",
+    "gloss": "减少；降低",
+    "seg": "re|duc|~e",
+    "root": "duc"
+  },
+  {
+    "w": "conduct",
+    "pos": "v.",
+    "gloss": "进行；指挥",
+    "seg": "con|duct",
+    "root": "duc"
+  },
+  {
+    "w": "educate",
+    "pos": "v.",
+    "gloss": "教育",
+    "seg": "e|duc|ate",
+    "root": "duc"
+  },
+  {
+    "w": "deduct",
+    "pos": "v.",
+    "gloss": "扣除；减去",
+    "seg": "de|duct",
+    "root": "duc"
+  },
+  {
+    "w": "induce",
+    "pos": "v.",
+    "gloss": "诱导；引起",
+    "seg": "in_loc:in|duc|~e",
+    "root": "duc"
+  },
+  {
+    "w": "predict",
+    "pos": "v.",
+    "gloss": "预测",
+    "seg": "pre|dict",
+    "root": "dic"
+  },
+  {
+    "w": "dictate",
+    "pos": "v.",
+    "gloss": "口述；命令",
+    "seg": "dict|ate",
+    "root": "dic"
+  },
+  {
+    "w": "indicate",
+    "pos": "v.",
+    "gloss": "指示；表明",
+    "seg": "in_loc:in|dic|ate",
+    "root": "dic"
+  },
+  {
+    "w": "dedicate",
+    "pos": "v.",
+    "gloss": "奉献；致力于",
+    "seg": "de|dic|ate",
+    "root": "dic"
+  },
+  {
+    "w": "addict",
+    "pos": "v./n.",
+    "gloss": "使上瘾；成瘾者",
+    "seg": "ad|dict",
+    "root": "dic"
+  },
+  {
+    "w": "describe",
+    "pos": "v.",
+    "gloss": "描述",
+    "seg": "de|scrib|~e",
+    "root": "scrib"
+  },
+  {
+    "w": "subscribe",
+    "pos": "v.",
+    "gloss": "订阅；认购",
+    "seg": "sub|scrib|~e",
+    "root": "scrib"
+  },
+  {
+    "w": "prescription",
+    "pos": "n.",
+    "gloss": "处方；规定",
+    "seg": "pre|script|ion",
+    "root": "scrib"
+  },
+  {
+    "w": "manuscript",
+    "pos": "n.",
+    "gloss": "手稿",
+    "seg": "manu|script",
+    "root": "scrib"
+  },
+  {
+    "w": "inscription",
+    "pos": "n.",
+    "gloss": "铭文；题写",
+    "seg": "in_loc:in|script|ion",
+    "root": "scrib"
+  },
+  {
+    "w": "inspect",
+    "pos": "v.",
+    "gloss": "检查；视察",
+    "seg": "in_loc:in|spect",
+    "root": "spect"
+  },
+  {
+    "w": "respect",
+    "pos": "v./n.",
+    "gloss": "尊重；方面",
+    "seg": "re|spect",
+    "root": "spect"
+  },
+  {
+    "w": "suspect",
+    "pos": "v.",
+    "gloss": "怀疑",
+    "seg": "su|spect",
+    "root": "spect"
+  },
+  {
+    "w": "aspect",
+    "pos": "n.",
+    "gloss": "方面；外观",
+    "seg": "a|spect",
+    "root": "spect"
+  },
+  {
+    "w": "perspective",
+    "pos": "n.",
+    "gloss": "视角；透视",
+    "seg": "per|spect|ive",
+    "root": "spect"
+  },
+  {
+    "w": "visible",
+    "pos": "adj.",
+    "gloss": "可见的",
+    "seg": "vis|ible",
+    "root": "vid"
+  },
+  {
+    "w": "vision",
+    "pos": "n.",
+    "gloss": "视觉；愿景",
+    "seg": "vis|ion",
+    "root": "vid"
+  },
+  {
+    "w": "provide",
+    "pos": "v.",
+    "gloss": "提供",
+    "seg": "pro|vid|~e",
+    "root": "vid"
+  },
+  {
+    "w": "evidence",
+    "pos": "n.",
+    "gloss": "证据",
+    "seg": "e|vid|~ence",
+    "root": "vid"
+  },
+  {
+    "w": "audio",
+    "pos": "n.",
+    "gloss": "音频；声音",
+    "seg": "aud|~io",
+    "root": "aud"
+  },
+  {
+    "w": "audience",
+    "pos": "n.",
+    "gloss": "观众；听众",
+    "seg": "aud|~ience",
+    "root": "aud"
+  },
+  {
+    "w": "audible",
+    "pos": "adj.",
+    "gloss": "听得见的",
+    "seg": "aud|ible",
+    "root": "aud"
+  },
+  {
+    "w": "audit",
+    "pos": "n./v.",
+    "gloss": "审计；旁听",
+    "seg": "aud|~it",
+    "root": "aud"
+  },
+  {
+    "w": "submit",
+    "pos": "v.",
+    "gloss": "提交；屈服",
+    "seg": "sub|mit",
+    "root": "mit"
+  },
+  {
+    "w": "transmit",
+    "pos": "v.",
+    "gloss": "传输；传播",
+    "seg": "trans|mit",
+    "root": "mit"
+  },
+  {
+    "w": "admit",
+    "pos": "v.",
+    "gloss": "承认；准许进入",
+    "seg": "ad|mit",
+    "root": "mit"
+  },
+  {
+    "w": "permit",
+    "pos": "v.",
+    "gloss": "允许；许可",
+    "seg": "per|mit",
+    "root": "mit"
+  },
+  {
+    "w": "mission",
+    "pos": "n.",
+    "gloss": "使命；任务",
+    "seg": "miss|ion",
+    "root": "mit"
+  },
+  {
+    "w": "emit",
+    "pos": "v.",
+    "gloss": "发出；发射",
+    "seg": "e|mit",
+    "root": "mit"
+  },
+  {
+    "w": "capture",
+    "pos": "v.",
+    "gloss": "俘获；捕捉",
+    "seg": "capt|ure",
+    "root": "cap"
+  },
+  {
+    "w": "accept",
+    "pos": "v.",
+    "gloss": "接受",
+    "seg": "ac|cept",
+    "root": "cap"
+  },
+  {
+    "w": "concept",
+    "pos": "n.",
+    "gloss": "概念",
+    "seg": "con|cept",
+    "root": "cap"
+  },
+  {
+    "w": "receive",
+    "pos": "v.",
+    "gloss": "收到；接收",
+    "seg": "re|ceiv|~e",
+    "root": "cap"
+  },
+  {
+    "w": "intercept",
+    "pos": "v.",
+    "gloss": "拦截；截获",
+    "seg": "inter|cept",
+    "root": "cap"
+  },
+  {
+    "w": "capable",
+    "pos": "adj.",
+    "gloss": "有能力的",
+    "seg": "cap|able",
+    "root": "cap"
+  },
+  {
+    "w": "contain",
+    "pos": "v.",
+    "gloss": "包含；容纳",
+    "seg": "con|tain",
+    "root": "ten"
+  },
+  {
+    "w": "retain",
+    "pos": "v.",
+    "gloss": "保留；保持",
+    "seg": "re|tain",
+    "root": "ten"
+  },
+  {
+    "w": "sustain",
+    "pos": "v.",
+    "gloss": "维持；支撑",
+    "seg": "sus|tain",
+    "root": "ten"
+  },
+  {
+    "w": "tenant",
+    "pos": "n.",
+    "gloss": "租户",
+    "seg": "ten|~ant",
+    "root": "ten"
+  },
+  {
+    "w": "tension",
+    "pos": "n.",
+    "gloss": "紧张；张力",
+    "seg": "tens|ion",
+    "root": "ten"
+  },
+  {
+    "w": "extend",
+    "pos": "v.",
+    "gloss": "延伸；扩展",
+    "seg": "ex|tend",
+    "root": "ten"
+  },
+  {
+    "w": "attract",
+    "pos": "v.",
+    "gloss": "吸引",
+    "seg": "at|tract",
+    "root": "tract"
+  },
+  {
+    "w": "extract",
+    "pos": "v.",
+    "gloss": "提取；摘录",
+    "seg": "ex|tract",
+    "root": "tract"
+  },
+  {
+    "w": "contract",
+    "pos": "n./v.",
+    "gloss": "合同；收缩",
+    "seg": "con|tract",
+    "root": "tract"
+  },
+  {
+    "w": "distract",
+    "pos": "v.",
+    "gloss": "使分心",
+    "seg": "dis|tract",
+    "root": "tract"
+  },
+  {
+    "w": "subtract",
+    "pos": "v.",
+    "gloss": "减去",
+    "seg": "sub|tract",
+    "root": "tract"
+  },
+  {
+    "w": "tractor",
+    "pos": "n.",
+    "gloss": "拖拉机",
+    "seg": "tract|~or",
+    "root": "tract"
+  },
+  {
+    "w": "reject",
+    "pos": "v.",
+    "gloss": "拒绝；驳回",
+    "seg": "re|ject",
+    "root": "ject"
+  },
+  {
+    "w": "inject",
+    "pos": "v.",
+    "gloss": "注射；注入",
+    "seg": "in_loc:in|ject",
+    "root": "ject"
+  },
+  {
+    "w": "project",
+    "pos": "n./v.",
+    "gloss": "项目；投射",
+    "seg": "pro|ject",
+    "root": "ject"
+  },
+  {
+    "w": "subject",
+    "pos": "n.",
+    "gloss": "主题；主语",
+    "seg": "sub|ject",
+    "root": "ject"
+  },
+  {
+    "w": "object",
+    "pos": "n./v.",
+    "gloss": "物体；反对",
+    "seg": "ob|ject",
+    "root": "ject"
+  },
+  {
+    "w": "eject",
+    "pos": "v.",
+    "gloss": "弹出；驱逐",
+    "seg": "e|ject",
+    "root": "ject"
+  },
+  {
+    "w": "convert",
+    "pos": "v.",
+    "gloss": "转换；改变信仰",
+    "seg": "con|vert",
+    "root": "vert"
+  },
+  {
+    "w": "reverse",
+    "pos": "v./adj.",
+    "gloss": "反转；相反的",
+    "seg": "re|vers|~e",
+    "root": "vert"
+  },
+  {
+    "w": "divert",
+    "pos": "v.",
+    "gloss": "转移；使转向",
+    "seg": "di|vert",
+    "root": "vert"
+  },
+  {
+    "w": "advertise",
+    "pos": "v.",
+    "gloss": "做广告",
+    "seg": "ad|vert|ise",
+    "root": "vert"
+  },
+  {
+    "w": "version",
+    "pos": "n.",
+    "gloss": "版本；说法",
+    "seg": "vers|ion",
+    "root": "vert"
+  },
+  {
+    "w": "construct",
+    "pos": "v.",
+    "gloss": "建造；构造",
+    "seg": "con|struct",
+    "root": "struct"
+  },
+  {
+    "w": "instruct",
+    "pos": "v.",
+    "gloss": "指导；指示",
+    "seg": "in_loc:in|struct",
+    "root": "struct"
+  },
+  {
+    "w": "structure",
+    "pos": "n.",
+    "gloss": "结构",
+    "seg": "struct|ure",
+    "root": "struct"
+  },
+  {
+    "w": "obstruct",
+    "pos": "v.",
+    "gloss": "阻碍",
+    "seg": "ob|struct",
+    "root": "struct"
+  },
+  {
+    "w": "destruct",
+    "pos": "v.",
+    "gloss": "破坏",
+    "seg": "de|struct",
+    "root": "struct"
+  },
+  {
+    "w": "inform",
+    "pos": "v.",
+    "gloss": "通知；告知",
+    "seg": "in_loc:in|form",
+    "root": "form"
+  },
+  {
+    "w": "reform",
+    "pos": "v./n.",
+    "gloss": "改革",
+    "seg": "re|form",
+    "root": "form"
+  },
+  {
+    "w": "transform",
+    "pos": "v.",
+    "gloss": "转变；改造",
+    "seg": "trans|form",
+    "root": "form"
+  },
+  {
+    "w": "formula",
+    "pos": "n.",
+    "gloss": "公式；配方",
+    "seg": "form|~ula",
+    "root": "form"
+  },
+  {
+    "w": "formal",
+    "pos": "adj.",
+    "gloss": "正式的",
+    "seg": "form|al",
+    "root": "form"
+  },
+  {
+    "w": "compose",
+    "pos": "v.",
+    "gloss": "组成；创作",
+    "seg": "com|pos|~e",
+    "root": "pos"
+  },
+  {
+    "w": "expose",
+    "pos": "v.",
+    "gloss": "暴露；揭露",
+    "seg": "ex|pos|~e",
+    "root": "pos"
+  },
+  {
+    "w": "impose",
+    "pos": "v.",
+    "gloss": "强加；征收",
+    "seg": "in_loc:im|pos|~e",
+    "root": "pos"
+  },
+  {
+    "w": "propose",
+    "pos": "v.",
+    "gloss": "提议；求婚",
+    "seg": "pro|pos|~e",
+    "root": "pos"
+  },
+  {
+    "w": "deposit",
+    "pos": "n./v.",
+    "gloss": "存款；放置",
+    "seg": "de|posit",
+    "root": "pos"
+  },
+  {
+    "w": "position",
+    "pos": "n.",
+    "gloss": "位置；立场",
+    "seg": "posit|ion",
+    "root": "pos"
+  }
+]

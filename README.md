@@ -1,0 +1,310 @@
+# 词源图谱 · Etymologion
+
+一个可交互的英语词源知识库：**从 26 个字母，到词根，再到单词**。
+每条词源都附有抓取留存的外文原文、来源站点与可核对链接；中文叙述只转述这些原文，不自行编造。
+
+- 规模：26 个字母 · 67 个词根 · 20 个前缀 · 16 个后缀 · 285 个单词 · 152 条原文依据
+- 数据：SQLite 数据库 + Markdown 文档（同一份数据的两套交付）
+- 前端：原生 HTML/CSS/JS，无构建步骤，桌面与手机自适应
+- 后端：FastAPI，前台只读、后台可写，前后端通过 JSON API 完全分离
+- 后台：`/admin/` 统一管理信息源、探源草稿、批量任务与操作日志
+- 扩展：`scripts/etymology_cli.py` + `etymology-research` Skill，可按标准查词源、批量扩充
+
+---
+
+## 一、启动
+
+```powershell
+# 在项目根目录
+python -m uvicorn backend.app:app --port 8000 --host 127.0.0.1
+```
+
+- 前台：<http://127.0.0.1:8000/>
+- 后台：<http://127.0.0.1:8000/admin/>
+- API 文档：<http://127.0.0.1:8000/api/docs>
+
+也可以运行 `run.ps1` 一键启动并打开浏览器。
+
+后台默认只监听 127.0.0.1，不强制登录。若需要额外保护，启动前设置令牌：
+
+```powershell
+$env:ADMIN_TOKEN = "your-token"
+```
+
+之后后台右上角「⚿」填入同一令牌，所有 `/api/admin/*` 请求会带 `X-Admin-Token`。
+
+---
+
+## 二、目录结构
+
+```
+englishWords/
+├─ backend/
+│  ├─ app.py              # 公开 API + 静态托管 + 探源入口
+│  ├─ admin_api.py        # 后台 API：信息源/条目/探源/任务/日志
+│  ├─ store.py            # DB 连接、来源链接与序列化工具
+│  └─ requirements.txt
+├─ frontend/
+│  ├─ index.html          # 前台
+│  ├─ admin/
+│  │  ├─ index.html       # 后台（独立页面，同一套视觉）
+│  │  └─ assets/          # admin.css / admin.js
+│  └─ assets/
+│     ├─ css/style.css    # 前台样式
+│     ├─ js/api.js        # 前台 API 客户端
+│     └─ js/app.js        # 前台 hash 路由
+├─ data/
+│  ├─ seed/               # 人工撰写的种子（字母/词根/词缀/单词）
+│  ├─ db/etymology.db     # SQLite
+│  └─ md/                 # Markdown：索引、字母、词根、词缀、信息源总表、探源草稿
+├─ scripts/
+│  ├─ wiki.py             # Wiktionary 抓取 / 章节解析 / 缓存 / 限速
+│  ├─ fetch_*.py          # 原始证据采集
+│  ├─ build_db.py         # 从种子重建库与文档（带切分强校验）
+│  ├─ db_schema.py        # 后台扩展表结构（幂等迁移）
+│  ├─ migrate_admin.py    # 迁移脚本
+│  ├─ research.py         # 探源服务：抓原文 → 切分 → 可选 AI 总结 → 写草稿
+│  ├─ etymology_cli.py    # CLI：lookup / expand / batch / roots / sources
+│  ├─ export_md.py        # 从数据库导出 Markdown（含后台修改）
+│  ├─ clean_evidence.py   # 清理 Wiktionary 导航碎片
+│  └─ check_db.py         # 统计核查
+├─ skills/etymology-research/SKILL.md
+├─ _work/                 # 原始证据缓存
+└─ run.ps1 / run_backend.ps1 / run_frontend.ps1
+```
+
+---
+
+## 三、不编造原则
+
+流程固定为 **先取原文 → 再写中文 → 建库 → 页面**，顺序不颠倒。
+
+1. **取原文**
+   - 字母：Wiktionary 字母条目的 Translingual 词源，参照 Wikipedia 字母史；
+   - 词根：对应拉丁/希腊词条的 Etymology；
+   - 词缀：对应词缀条目的 Etymology。
+   抓取限速并有 429/SSL 退避，原文缓存于 `_work/`，避免二次转述失真。
+
+2. **来源分级**
+   - `official`：官方或授权词典；
+   - `academic`：学术出版物；
+   - `community`：Wiktionary / Wikipedia，**非官方**；
+   - `web`：一般网络来源，**未核实**。
+
+   当前 152 条 seed 证据全部为 `community`。前台证据卡与后台列表都会显示「非官方 · 社区编纂」，并给出原始页面链接。若后台新增未核实链接，标 `web`，同样显式提示。
+
+3. **写中文**
+   只做两件事：把原文说清楚，把演变链排清楚；原文没说清的不补，原文是假说的标明假说。
+   11 个词根（`tract`、`form`、`man`、`soph`、`phil`、`geo`、`chron`、`morph`、`micro`、`mono`、`pan`）标为「词源存疑」。
+
+4. **切分强校验**
+   所有单词的「前缀 / 词根 / 后缀 / 连接成分」拼接必须与拼写完全一致，否则构建退出。
+   这是词根金色高亮、逐段点击展开的前提。
+
+> 数据边界：只收可查证的拉丁/希腊词源词汇，不处理民间词源；不追求覆盖全部英语单词。
+
+---
+
+## 四、前台功能
+
+| 入口 | 内容 |
+|---|---|
+| 首页字母墙 | 26 个字母，进入字母档案：起源、含义、演变链、原文、相关词根与单词 |
+| 词根馆 | 67 个词根，拉丁/希腊筛选、按词根或释义搜索 |
+| 词缀廊 | 20 前缀 + 16 后缀，进入同缀词族 |
+| 词根/词缀详情 | 中文起源 + 演变链 + 原文依据（带来源性质徽章与链接）+ 同族词（当前词素金色高亮）+ 共现词素 |
+| 单词详情 | 前缀 / 词根 / 后缀 / 连接成分分成分支，每段可点回词素页；同族词中共享词素高亮 |
+| 库外单词 | 自动显示网络探源结果：英文原文、来源链接、切分、可信度；标注「非官方 · 待校订」 |
+| 未探源单词 | 提供「开始探源」按钮，后台抓取后轮询显示，不生成无依据内容 |
+| 搜索 | 顶栏实时检索词素与单词，回车跳第一条 |
+
+前台为 hash 路由：`#/letter/B`、`#/root/fer`、`#/affix/trans`、`#/word/transfer`。
+
+---
+
+## 五、后台功能（`/admin/`）
+
+侧栏六个模块：
+
+1. **概览**：词素、单词、信息源、草稿数量；来源性质分布；最近任务与操作。
+2. **词源条目**：按类型/状态/关键词筛选；抽屉内编辑中文含义、词源说明、发布状态、学界存疑标记；可跳前台核对。
+3. **信息源**：统一列出原文、站点、页面、性质、状态、链接；新增/编辑/删除；支持按性质与状态筛选。
+4. **探源记录**：查看抓取原文、机器切分与可信度；校订中文、词性、释义、核心词根；发布、退回、重新探源。
+5. **AI 拓展**：单单词探源；单词表批量探源（最多 200，1.2 秒间隔）；任务队列进度。
+6. **操作日志**：条目修改、来源增删、发布、任务等全部留痕。
+
+发布规则：只有当词素切分能完整还原单词、且核心词根存在于词库时，才写入 `words` / `word_parts` 并进入词族；否则仅作为网络探源公开显示。
+
+---
+
+## 六、AI 探源
+
+`scripts/research.py` 的标准流程：
+
+1. 规范化单词 → 查正式词库；已有则直接返回，不重复抓取。
+2. 抓 Wiktionary 英语 Etymology 章节（原词 / 小写；失败再试自动语言）。
+3. 清理 `Etymology tree` 导航碎片，只保留成句原文。
+4. 用库内词根/前缀/后缀做**受限最长匹配**（前缀只在词首、后缀只在词尾、词根至少 3 字母）；无词根则不硬拆。
+5. 可选调用 OpenAI 兼容接口生成中文，prompt 明确「只能依据原文，不得补写」。
+6. 写入 `research` 草稿，附来源、链接、切分、confidence、备注。
+
+配置 AI（可选）：
+
+```powershell
+$env:ETYMOLOGY_AI_BASE  = "https://api.openai.com/v1"
+$env:ETYMOLOGY_AI_KEY   = "sk-..."
+$env:ETYMOLOGY_AI_MODEL = "gpt-4o-mini"
+```
+
+**未配置时只保存英文原文，中文留空并标「待校订」**，不会用模型记忆补写词源。
+
+批量任务由后台线程逐个处理并更新 `research_jobs`；管理页轮询进度。
+
+---
+
+## 七、CLI 与 Skill
+
+CLI 位于 `scripts/etymology_cli.py`，所有命令在项目根运行：
+
+```powershell
+python scripts/etymology_cli.py status
+python scripts/etymology_cli.py lookup fer
+python scripts/etymology_cli.py lookup serendipity --json
+python scripts/etymology_cli.py sources fer
+python scripts/etymology_cli.py roots --lang 古希腊语 --limit 40
+python scripts/etymology_cli.py expand --file words.txt
+python scripts/etymology_cli.py expand invisible deportation serendipity
+```
+
+- `lookup`：库内直接读；库外抓原文并写草稿。
+- `sources`：列出某词素全部原文、站点、抓取日期、性质与备注。
+- `expand/batch`：单词表逐个探源，最多 200，默认间隔 1.2 秒。
+- `--no-ai`：强制只保存原文。
+
+Skill 已安装为 `etymology-research`（项目内副本：`skills/etymology-research/SKILL.md`），规定：
+
+- 先查库再联网；
+- 没有原文只报缺口，不猜；
+- 对外标注来源性质与链接；
+- 无词根不硬拆；
+- CLI 只写草稿，发布权在后台。
+
+选择 **Skill + 本地 CLI** 而不是 MCP：整套流程只依赖 Python 标准库与本地 SQLite，不需要常驻服务或额外进程；Skill 可直接调用同一套命令，部署成本更低。
+
+---
+
+## 八、API
+
+### 公开接口
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| GET | `/api/meta` | 总数、语言分布、AI 状态 |
+| GET | `/api/letters` | 26 个字母 |
+| GET | `/api/entries?type=root&lang=拉丁语` | 条目列表 |
+| GET | `/api/entry/{id}` | 条目详情：chain / origin / evidence / words / partners |
+| GET | `/api/words?q=&root=&morpheme=` | 单词列表 |
+| GET | `/api/word/{word}` | 单词详情：parts / family（库外返回 404） |
+| GET | `/api/lookup/{word}` | 库内单词或网络探源草稿；都没有返回 `research: null` |
+| POST | `/api/research/word` | 为库外单词启动一次后台探源，返回 `job_id` |
+| GET | `/api/search?q=` | 词素 + 单词联合搜索 |
+| GET | `/api/health` | 健康检查 |
+
+### 后台接口（`/api/admin/*`）
+
+- `GET /overview`
+- `GET/PATCH /entries`、`/entries/{id}`
+- `GET/POST /sources`、`PATCH/DELETE /sources/{id}`
+- `GET /research`、`GET/PATCH /research/{id}`、`POST /research/{id}/publish|retry`
+- `POST /expand`、`GET /jobs`、`GET /jobs/{id}`
+- `GET /log`、`GET /catalog`、`GET /entry/{id}/detail`
+
+---
+
+## 九、数据模型
+
+```
+entries(id, type, form, display, meaning_zh, meaning_en, language, etymon,
+        origin_zh, chain_json, uncertain, extra_json, family_count,
+        status, updated_at)
+words(id, word, pos, gloss_zh, root_id, status, source_url, added_by, updated_at)
+word_parts(word_id, seq, morpheme_id, surface, start_pos, end_pos, kind)
+evidence(id, entry_id, label, site, page, quote, retrieved_at,
+         url, tier, status, note, added_by, updated_at)
+research(id, word UNIQUE, pos, gloss_zh, etymology_en, etymology_zh, summary_zh,
+         source_site, source_page, source_url, source_tier, source_label,
+         morphemes_json, root_id, confidence, status, note, created_at, updated_at)
+research_jobs(id INTEGER PK, kind, query, total, done, failed, status, message,
+              created_at, finished_at)
+admin_log(id, action, target, detail, created_at)
+```
+
+- `tier`：`official / academic / community / web`
+- `status`：`published / draft / rejected`
+- `word_parts.kind`：`morpheme` 或 `link`
+- 来源优先存 `site + page`，后台可另填完整 `url`；公开页由 API 运行时拼链接。
+
+---
+
+## 十、重建与扩充
+
+日常扩充走后台或 CLI，不会重建数据库。只有在修改 `data/seed/` 后需要重建：
+
+```powershell
+python scripts/build_db.py --force
+```
+
+`build_db.py` 现在带保护：
+
+- 库已存在时，未加 `--force` 会直接退出，避免覆盖后台数据；
+- 加 `--force` 会先用 `data/db/etymology.before-rebuild-时间戳.db` 备份旧库，再重建；
+- 重建只还原 `data/seed/` 的初始数据，**后台新增的来源、探源草稿、单词不会自动回灌**；需要保留时应先导出或备份，再把旧库中的记录迁回。
+
+重建会：
+
+- 重新建 `entries / words / word_parts / evidence`；
+- 调用 `ensure_schema()` 建后台表；
+- 校验全部切分；
+- 生成 Markdown。
+
+后台修改或 CLI 新增后，同步 Markdown：
+
+```powershell
+python scripts/export_md.py
+```
+
+核查：
+
+```powershell
+python scripts/check_db.py
+```
+
+---
+
+## 十一、前端与后端分开部署
+
+- 8000 端口托管时，前端走同源 `/api/...`；
+- 其它端口或 `file://` 时，自动指向 `http://127.0.0.1:8000`。
+
+```powershell
+.\run_backend.ps1   # API
+.\run_frontend.ps1  # 静态前端 5173
+```
+
+生产环境把 `frontend/` 放任意静态服务器，把 `frontend/assets/js/api.js` 的 `BASE` 改成线上 API 地址即可。后台页面同理。
+
+---
+
+## 十二、技术栈与已知边界
+
+- Python 3.13 + FastAPI + Uvicorn + SQLite（标准库 sqlite3，无 ORM）
+- 原生 JS + CSS 变量双主题；Cormorant Garamond + Noto Serif SC
+- 无 npm、无打包、无框架
+
+边界：
+
+- Etymonline 直连被 Cloudflare 403，一手来源统一用 Wiktionary，字母史辅以 Wikipedia；
+- 无 OED / Merriam-Webster 授权数据，因此现状是「社区来源 + 显式非官方标注」，不是官方词典；
+- 词源覆盖 67 个核心词根，不是全部印欧词根；
+- 网络探源依赖 Wiktionary 页面质量，机器切分只表示匹配程度，需后台审核后进入词族；
+- 未配置 AI 时中文摘要为空，这是刻意的「不编造」默认。

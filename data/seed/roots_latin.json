@@ -1,0 +1,756 @@
+[
+  {
+    "id": "fer",
+    "kind": "root",
+    "form": "fer",
+    "variants": [
+      "fer",
+      "lat"
+    ],
+    "etymon": "ferre",
+    "language": "拉丁语",
+    "meaning": "携带；承受",
+    "meaning_en": "to bear, carry",
+    "origin": "拉丁动词 ferre（携带、承受）来自原始意大利语 *ferō、原始印欧语 *bʰéreti，词根为 *bʰer-“携带”。它是一个“异干互补”动词：完成时借用 tollere（举起），过去分词 lātus 又来自另一词根 *telh₂-。因此英语里的 -fer 与 -late（translate、relate）其实同属一族。",
+    "chain": [
+      "PIE *bʰer-（携带）",
+      "原始意大利语 *ferō",
+      "拉丁 ferre",
+      "古法语 -ferre / 英语 -fer"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "port",
+    "kind": "root",
+    "form": "port",
+    "variants": [
+      "port"
+    ],
+    "etymon": "portāre",
+    "language": "拉丁语",
+    "meaning": "搬运；运送",
+    "meaning_en": "to carry",
+    "origin": "拉丁 portāre（搬运）可能来自原始意大利语 *portāō，进一步追溯到 *per-“穿过、前行”；也有人把它解释为 *poritō，即 *poréyeti 的反复体。De Vaan 支持前一种解释。它与 porta（门）、portus（港口）同源。",
+    "chain": [
+      "PIE *per-（穿过）",
+      "原始意大利语 *portāō",
+      "拉丁 portāre",
+      "英语 -port"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "duc",
+    "kind": "root",
+    "form": "duc",
+    "variants": [
+      "duc",
+      "duct"
+    ],
+    "etymon": "dūcere",
+    "language": "拉丁语",
+    "meaning": "引导；带领",
+    "meaning_en": "to lead",
+    "origin": "拉丁 dūcere（引导）来自原始意大利语 *doukō，源自原始印欧语 *déwkti、词根 *dewk-“拉、牵引”。同源词包括英语 tow（拖）。过去分词 ductus 给出英语的 -duct。",
+    "chain": [
+      "PIE *dewk-（拉）",
+      "原始意大利语 *doukō",
+      "拉丁 dūcere",
+      "英语 -duce / -duct"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "dic",
+    "kind": "root",
+    "form": "dic",
+    "variants": [
+      "dic",
+      "dict"
+    ],
+    "etymon": "dīcere",
+    "language": "拉丁语",
+    "meaning": "说；宣告",
+    "meaning_en": "to say, declare",
+    "origin": "拉丁 dīcere（说）来自原始印欧语 *déyḱeti“显示、指出”，词根 *deyḱ-。本义偏“指明、展示”，后引申为“说出、宣告”。希腊 δείκνυμι（展示）、英语 teach 亦与此同源。",
+    "chain": [
+      "PIE *deyḱ-（显示）",
+      "原始意大利语 *deikō",
+      "拉丁 dīcere",
+      "英语 -dict"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "scrib",
+    "kind": "root",
+    "form": "scrib",
+    "variants": [
+      "scrib",
+      "script",
+      "scriv"
+    ],
+    "etymon": "scrībere",
+    "language": "拉丁语",
+    "meaning": "写；刻划",
+    "meaning_en": "to write",
+    "origin": "拉丁 scrībere（写）来自原始印欧语 *(s)kreybʰ-“刮、刻”。书写最初就是在硬物上刻划，词义随后扩展到“书写”。它与英语 carve、德语 schreiben、英语 scribe/shrive 同源。",
+    "chain": [
+      "PIE *(s)kreybʰ-（刮刻）",
+      "原始意大利语 *skreiβō",
+      "拉丁 scrībere",
+      "英语 -scribe / -script"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "spect",
+    "kind": "root",
+    "form": "spect",
+    "variants": [
+      "spect",
+      "spec"
+    ],
+    "etymon": "spectāre",
+    "language": "拉丁语",
+    "meaning": "看；观察",
+    "meaning_en": "to look at",
+    "origin": "拉丁 spectāre 是 specere（看）的反复动词，由过去分词 spectus 构成，故 spect- 与 spec- 同源。词根可上溯原始印欧语 *speḱ-“看”。",
+    "chain": [
+      "PIE *speḱ-（看）",
+      "拉丁 specere",
+      "拉丁 spectāre（反复体）",
+      "英语 -spect"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "vid",
+    "kind": "root",
+    "form": "vid",
+    "variants": [
+      "vid",
+      "vis"
+    ],
+    "etymon": "vidēre",
+    "language": "拉丁语",
+    "meaning": "看见",
+    "meaning_en": "to see",
+    "origin": "拉丁 vidēre（看见）来自原始意大利语 *widēō，源自印欧词根 *weyd-“知道、看见”。“看”与“知”在词源上本是一体，希腊 εἶδος（形相）、英语 wise 都与此相关。",
+    "chain": [
+      "PIE *weyd-（看见/知道）",
+      "原始意大利语 *widēō",
+      "拉丁 vidēre",
+      "英语 -vide / -vis"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "aud",
+    "kind": "root",
+    "form": "aud",
+    "variants": [
+      "aud",
+      "audit"
+    ],
+    "etymon": "audīre",
+    "language": "拉丁语",
+    "meaning": "听",
+    "meaning_en": "to hear",
+    "origin": "拉丁 audīre（听）来自原始意大利语 *awisdiō，由 *h₂ewis“清楚地、明显地”（词根 *h₂ew-“看见、察觉”）与 *dʰh₁-ye/o-“使成为”复合而成，本义是“使显现、察觉”。希腊 αἰσθάνομαι（感知）亦同源。",
+    "chain": [
+      "PIE *h₂ew-（察觉）",
+      "原始意大利语 *awisdiō",
+      "拉丁 audīre",
+      "英语 -aud / -audit"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "mit",
+    "kind": "root",
+    "form": "mit",
+    "variants": [
+      "mit",
+      "miss"
+    ],
+    "etymon": "mittere",
+    "language": "拉丁语",
+    "meaning": "送；放",
+    "meaning_en": "to send, let go",
+    "origin": "拉丁 mittere（送、放）可能来自原始印欧语 *meyth₂-“交换、移除”，是词根 *mey-“改变”的扩展。词义由“交换”经“给予”演变为“放走、送出”。",
+    "chain": [
+      "PIE *mey-（交换）",
+      "原始意大利语 *meitō",
+      "拉丁 mittere",
+      "英语 -mit / -miss"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "cap",
+    "kind": "root",
+    "form": "cap",
+    "variants": [
+      "cap",
+      "capt",
+      "cip",
+      "cept",
+      "ceiv"
+    ],
+    "etymon": "capere",
+    "language": "拉丁语",
+    "meaning": "抓取；拿",
+    "meaning_en": "to take, seize",
+    "origin": "拉丁 capere（抓取）来自原始印欧语词根 *kap-“抓住、攫取”。其过去分词 captus 给出 -capt/-cept，而 -cip/-ceiv 则是词根在复合词中的弱化形式。",
+    "chain": [
+      "PIE *kap-（抓）",
+      "原始意大利语 *kapjō",
+      "拉丁 capere",
+      "英语 -ceive / -cept / -capt"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "ten",
+    "kind": "root",
+    "form": "ten",
+    "variants": [
+      "ten",
+      "tain",
+      "tent",
+      "tens",
+      "tend"
+    ],
+    "etymon": "tenēre",
+    "language": "拉丁语",
+    "meaning": "握住；保持",
+    "meaning_en": "to hold",
+    "origin": "拉丁 tenēre（握住）是原始印欧语 *ten-“拉伸、拉长”的状态动词：握住，就是把东西拉紧、维持住。希腊 τείνω（拉伸）同源。",
+    "chain": [
+      "PIE *ten-（拉伸）",
+      "原始意大利语 *tenēō",
+      "拉丁 tenēre",
+      "英语 -tain / -tent"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "tract",
+    "kind": "root",
+    "form": "tract",
+    "variants": [
+      "tract"
+    ],
+    "etymon": "trahere",
+    "language": "拉丁语",
+    "meaning": "拉；拖",
+    "meaning_en": "to draw, pull",
+    "origin": "拉丁 trahere（拉、拖）来源不明。-h- 通常应对应原始印欧语 *-ǵʰ- 或 *-gʰ-，但它与日耳曼语 *draganą（拖）的对应并不规则，学界对二者是否同源仍有争议。英语中“拉、牵引”这一层意义是明确的，更古的来源则存疑。",
+    "chain": [
+      "来源不明",
+      "拉丁 trahere（拉）",
+      "过去分词 tractus",
+      "英语 -tract"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "ject",
+    "kind": "root",
+    "form": "ject",
+    "variants": [
+      "ject"
+    ],
+    "etymon": "iacere",
+    "language": "拉丁语",
+    "meaning": "投；掷",
+    "meaning_en": "to throw",
+    "origin": "拉丁 iacere（投掷）来自原始印欧语词根 *(H)yeh₁-“投、掷”。其过去分词 iactus 经法语进入英语，成为 -ject。",
+    "chain": [
+      "PIE *(H)yeh₁-（投掷）",
+      "原始意大利语 *jak-",
+      "拉丁 iacere",
+      "英语 -ject"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "vert",
+    "kind": "root",
+    "form": "vert",
+    "variants": [
+      "vert",
+      "vers"
+    ],
+    "etymon": "vertere",
+    "language": "拉丁语",
+    "meaning": "转；转向",
+    "meaning_en": "to turn",
+    "origin": "拉丁 vertere（转）来自原始意大利语 *wertō、原始印欧语 *wert-“转动”。同源词遍布印欧语：梵语 vártate、俄语 вертеть、英语 -ward 等。过去分词 versus 给出 -vers。",
+    "chain": [
+      "PIE *wert-（转）",
+      "原始意大利语 *wertō",
+      "拉丁 vertere",
+      "英语 -vert / -vers"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "struct",
+    "kind": "root",
+    "form": "struct",
+    "variants": [
+      "struct"
+    ],
+    "etymon": "struere",
+    "language": "拉丁语",
+    "meaning": "堆叠；建造",
+    "meaning_en": "to build, pile up",
+    "origin": "拉丁 struere（堆叠、建造）来自原始印欧语 *strew-“铺开、散布”，本义是把材料铺开垒起，因此 structure 既是“建造”也是“结构”。英语 strew（撒）同源。",
+    "chain": [
+      "PIE *strew-（铺开）",
+      "原始意大利语 *strowō",
+      "拉丁 struere",
+      "英语 -struct"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "form",
+    "kind": "root",
+    "form": "form",
+    "variants": [
+      "form"
+    ],
+    "etymon": "fōrma",
+    "language": "拉丁语",
+    "meaning": "形状；模型",
+    "meaning_en": "form, shape",
+    "origin": "拉丁 fōrma（形状）来源不明，可能借自伊特鲁里亚语，再上溯希腊 μορφή（形状）。它与希腊 morph- 的关系仍只是假说，并非定论。",
+    "chain": [
+      "来源不明（或借自伊特鲁里亚/希腊）",
+      "拉丁 fōrma",
+      "英语 -form"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "pos",
+    "kind": "root",
+    "form": "pos",
+    "variants": [
+      "pos",
+      "posit"
+    ],
+    "etymon": "pōnere",
+    "language": "拉丁语",
+    "meaning": "放置",
+    "meaning_en": "to place, put",
+    "origin": "拉丁 pōnere（放置）来自原始意大利语 *pozinō，即 *po-“离开”+ *sinō“放置”的复合，字面是“把东西放下去”。过去分词 positus 给出 -posit。",
+    "chain": [
+      "PIE *tḱey-（放置）",
+      "原始意大利语 *pozinō",
+      "拉丁 pōnere",
+      "英语 -pose / -posit"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "gress",
+    "kind": "root",
+    "form": "gress",
+    "variants": [
+      "gress"
+    ],
+    "etymon": "gradī",
+    "language": "拉丁语",
+    "meaning": "行走；步",
+    "meaning_en": "to walk, step",
+    "origin": "拉丁 gradī（行走）来自原始印欧语 *gʰredʰ-“走、步”，过去分词 gressus 给出 -gress。同源词有古爱尔兰语 do·gré、古威尔士语 grynnyaw。",
+    "chain": [
+      "PIE *gʰredʰ-（走）",
+      "拉丁 gradī",
+      "过去分词 gressus",
+      "英语 -gress"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "ven",
+    "kind": "root",
+    "form": "ven",
+    "variants": [
+      "ven",
+      "vent"
+    ],
+    "etymon": "venīre",
+    "language": "拉丁语",
+    "meaning": "来",
+    "meaning_en": "to come",
+    "origin": "拉丁 venīre（来）来自原始意大利语 *gʷəniō，源自原始印欧语 *gʷem-“走、来”加 *-yéti。梵语 gácchati、希腊 βαίνω、英语 come 都同源。",
+    "chain": [
+      "PIE *gʷem-（来）",
+      "原始意大利语 *gʷəniō",
+      "拉丁 venīre",
+      "英语 -vent"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "reg",
+    "kind": "root",
+    "form": "reg",
+    "variants": [
+      "reg",
+      "rect"
+    ],
+    "etymon": "regere",
+    "language": "拉丁语",
+    "meaning": "统治；校正",
+    "meaning_en": "to rule, straighten",
+    "origin": "拉丁 regere（统治、校正）来自原始印欧语 *h₃reǵ-“拉直、使正”，本义是“把弯的弄直”。因此 rex（王）本指“校正者、统治者”，rect- 则保留了“直”的原义。",
+    "chain": [
+      "PIE *h₃reǵ-（拉直）",
+      "原始意大利语 *regō",
+      "拉丁 regere",
+      "英语 -rect"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "pel",
+    "kind": "root",
+    "form": "pel",
+    "variants": [
+      "pel",
+      "puls"
+    ],
+    "etymon": "pellere",
+    "language": "拉丁语",
+    "meaning": "推；驱赶",
+    "meaning_en": "to drive, push",
+    "origin": "拉丁 pellere（推、驱赶）来自原始印欧语 *pel-“推动、打击”，是带鼻中缀的现在时形式。过去分词 pulsus 给出 -puls，并为 pulse 提供词源。",
+    "chain": [
+      "PIE *pel-（推动）",
+      "原始意大利语 *pelnō",
+      "拉丁 pellere",
+      "英语 -pel / -puls"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "viv",
+    "kind": "root",
+    "form": "viv",
+    "variants": [
+      "viv",
+      "vit"
+    ],
+    "etymon": "vīvere",
+    "language": "拉丁语",
+    "meaning": "活；生命",
+    "meaning_en": "to live",
+    "origin": "拉丁 vīvere（活）来自原始印欧语 *gʷih₃weti“活着”，与希腊 βίος（生命）、英语 quick（古义“活的”）同源。vit- 是其名词 vīta（生命）的词干。",
+    "chain": [
+      "PIE *gʷeyh₃-（活）",
+      "原始意大利语 *gʷīwō",
+      "拉丁 vīvere / vīta",
+      "英语 -viv / -vit"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "fac",
+    "kind": "root",
+    "form": "fac",
+    "variants": [
+      "fac",
+      "fact",
+      "fect",
+      "fic"
+    ],
+    "etymon": "facere",
+    "language": "拉丁语",
+    "meaning": "做；造",
+    "meaning_en": "to make, do",
+    "origin": "拉丁 facere（做、造）来自原始印欧语 *dʰeh₁k-“放置、做”，是 *dʰeh₁- 的扩展形式。英语 -fy/-ify 中的 -fic 正是它的弱化形式；其被动 fierī 则来自另一词根。",
+    "chain": [
+      "PIE *dʰeh₁-（放置）",
+      "原始意大利语 *fakjō",
+      "拉丁 facere",
+      "英语 -fect / -fic"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "lingu",
+    "kind": "root",
+    "form": "lingu",
+    "variants": [
+      "lingu"
+    ],
+    "etymon": "lingua",
+    "language": "拉丁语",
+    "meaning": "舌头；语言",
+    "meaning_en": "tongue, language",
+    "origin": "拉丁 lingua（舌头、语言）来自更早的 dingua（罕见形式），源自原始印欧语 *dn̥ǵʰwéh₂s“舌”。d- 变 l- 的原因，一说是借自发生此音变的意大利语族语言，一说是受 lingere（舔）的民间词源联想影响。",
+    "chain": [
+      "PIE *dn̥ǵʰwéh₂s（舌）",
+      "拉丁 dingua",
+      "拉丁 lingua",
+      "英语 -lingu-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "corp",
+    "kind": "root",
+    "form": "corp",
+    "variants": [
+      "corp",
+      "corpor"
+    ],
+    "etymon": "corpus",
+    "language": "拉丁语",
+    "meaning": "身体",
+    "meaning_en": "body",
+    "origin": "拉丁 corpus（身体）来自原始意大利语 *korpos、原始印欧语 *krépos“身体”，词根 *krep-。它与原始日耳曼语 *hrefaz（躯干）同源，古英语 hrif 即其後裔。",
+    "chain": [
+      "PIE *krep-（身体）",
+      "原始意大利语 *korpos",
+      "拉丁 corpus",
+      "英语 -corpor-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "ped",
+    "kind": "root",
+    "form": "ped",
+    "variants": [
+      "ped"
+    ],
+    "etymon": "pēs, pedis",
+    "language": "拉丁语",
+    "meaning": "脚",
+    "meaning_en": "foot",
+    "origin": "拉丁 pēs（属格 pedis，脚）来自原始意大利语 *pets、原始印欧语 *pṓds。梵语 pád、希腊 πούς、英语 foot 都同源。",
+    "chain": [
+      "PIE *pṓds（脚）",
+      "原始意大利语 *pets",
+      "拉丁 pēs / pedis",
+      "英语 -ped-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "man",
+    "kind": "root",
+    "form": "man",
+    "variants": [
+      "man",
+      "manu"
+    ],
+    "etymon": "manus",
+    "language": "拉丁语",
+    "meaning": "手",
+    "meaning_en": "hand",
+    "origin": "拉丁 manus（手）来源有争议，可能与原始印欧语 *(s)meh₂-“示意、招手”有关（Mallory 与 Adams 支持此说），但尚未定论。英语 manual、manuscript 中的 manu- 即其词干。",
+    "chain": [
+      "来源有争议",
+      "原始意大利语 *manus",
+      "拉丁 manus",
+      "英语 manu-"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "terr",
+    "kind": "root",
+    "form": "terr",
+    "variants": [
+      "terr"
+    ],
+    "etymon": "terra",
+    "language": "拉丁语",
+    "meaning": "土地；陆地",
+    "meaning_en": "earth, land",
+    "origin": "拉丁 terra（土地）来自原始意大利语 *tersā、原始印欧语 *ters-eh₂“干地”，出自动词 *ters-“干燥”。因此“土地”本指“干燥的陆地”，与 thirst（渴）同源。",
+    "chain": [
+      "PIE *ters-（干燥）",
+      "原始意大利语 *tersā",
+      "拉丁 terra",
+      "英语 -terr-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "aqu",
+    "kind": "root",
+    "form": "aqu",
+    "variants": [
+      "aqu",
+      "aque"
+    ],
+    "etymon": "aqua",
+    "language": "拉丁语",
+    "meaning": "水",
+    "meaning_en": "water",
+    "origin": "拉丁 aqua（水）来自原始意大利语 *akʷā、原始印欧语 *h₂ékʷeh₂，原义偏“流动的水”。英语 water 来自另一个印欧词 *wed-（见 hydr-），二者在拉丁语中并存。",
+    "chain": [
+      "PIE *h₂ékʷeh₂（水）",
+      "原始意大利语 *akʷā",
+      "拉丁 aqua",
+      "英语 -aqu-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "leg",
+    "kind": "root",
+    "form": "leg",
+    "variants": [
+      "leg",
+      "lect"
+    ],
+    "etymon": "legere",
+    "language": "拉丁语",
+    "meaning": "收集；挑选；读",
+    "meaning_en": "to gather, choose, read",
+    "origin": "拉丁 legere 本义是“收集、挑选”，来自原始印欧语 *leǵ-“聚集”。由“把字聚拢来辨认”引申出“阅读”，故 legend 与 lecture 都兼有“选、读”两层。过去分词 lectus 给出 -lect。",
+    "chain": [
+      "PIE *leǵ-（聚集）",
+      "原始意大利语 *legō",
+      "拉丁 legere",
+      "英语 -lect"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "voc",
+    "kind": "root",
+    "form": "voc",
+    "variants": [
+      "voc",
+      "vok",
+      "voic"
+    ],
+    "etymon": "vōx, vōcis",
+    "language": "拉丁语",
+    "meaning": "声音；呼唤",
+    "meaning_en": "voice, call",
+    "origin": "拉丁 vōx（属格 vōcis，声音）来自原始意大利语 *wōks、原始印欧语 *wṓkʷs“说话、声音”，是词根 *wekʷ-“说话”的 o 级词根名词。梵语 vā́c 同源。",
+    "chain": [
+      "PIE *wekʷ-（说话）",
+      "原始意大利语 *wōks",
+      "拉丁 vōx / vōcis",
+      "英语 -voc / -vok"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "nomin",
+    "kind": "root",
+    "form": "nomin",
+    "variants": [
+      "nomin"
+    ],
+    "etymon": "nōmen",
+    "language": "拉丁语",
+    "meaning": "名字",
+    "meaning_en": "name",
+    "origin": "拉丁 nōmen（名字）来自原始意大利语 *nōmn̥、原始印欧语 *h₁nómn̥“名字”。长元音 ō 及复合词中多余的 -g-，是受 gnōscō（知道、认出）联想影响的结果；英语 name、希腊 onoma 都同源。",
+    "chain": [
+      "PIE *h₁nómn̥（名字）",
+      "原始意大利语 *nōmn̥",
+      "拉丁 nōmen",
+      "英语 -nomin-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "patr",
+    "kind": "root",
+    "form": "patr",
+    "variants": [
+      "patr",
+      "pater"
+    ],
+    "etymon": "pater",
+    "language": "拉丁语",
+    "meaning": "父亲",
+    "meaning_en": "father",
+    "origin": "拉丁 pater（父亲）来自原始意大利语 *patēr、原始印欧语 *ph₂tḗr，可能与 *peh₂-“保护、牧养”加 *-tḗr 有关。它与英语 father 同源。",
+    "chain": [
+      "PIE *ph₂tḗr（父亲）",
+      "原始意大利语 *patēr",
+      "拉丁 pater",
+      "英语 -patr-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "matr",
+    "kind": "root",
+    "form": "matr",
+    "variants": [
+      "matr",
+      "mater"
+    ],
+    "etymon": "māter",
+    "language": "拉丁语",
+    "meaning": "母亲",
+    "meaning_en": "mother",
+    "origin": "拉丁 māter（母亲）来自原始意大利语 *mātēr、原始印欧语 *méh₂tēr，与英语 mother 同源。",
+    "chain": [
+      "PIE *méh₂tēr（母亲）",
+      "原始意大利语 *mātēr",
+      "拉丁 māter",
+      "英语 -matr-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "ment",
+    "kind": "root",
+    "form": "ment",
+    "variants": [
+      "ment"
+    ],
+    "etymon": "mēns, mentis",
+    "language": "拉丁语",
+    "meaning": "心智；思想",
+    "meaning_en": "mind, thought",
+    "origin": "拉丁 mēns（属格 mentis，心智）来自原始意大利语 *mentis、原始印欧语 *méntis“思想”。英语 mind 与梵语 matí 都同源。",
+    "chain": [
+      "PIE *men-（思考）",
+      "原始意大利语 *mentis",
+      "拉丁 mēns / mentis",
+      "英语 -ment-（心智）"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "clar",
+    "kind": "root",
+    "form": "clar",
+    "variants": [
+      "clar"
+    ],
+    "etymon": "clārus",
+    "language": "拉丁语",
+    "meaning": "明亮；清楚；著名",
+    "meaning_en": "clear, bright",
+    "origin": "拉丁 clārus（明亮、清楚）来自原始印欧语 *kl̥h₁rós、原始意大利语 *klāros，词根 *kelh₁-“呼喊”：本义或指“响亮、听得清”，再引申为“明亮、清楚”。它与希腊 καλέω（呼叫）、德语 hell（明亮）同源。",
+    "chain": [
+      "PIE *kelh₁-（呼喊）",
+      "PIE *kl̥h₁rós",
+      "原始意大利语 *klāros",
+      "拉丁 clārus",
+      "英语 -clar-"
+    ],
+    "uncertain": false
+  }
+]

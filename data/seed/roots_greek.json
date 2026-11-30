@@ -1,0 +1,615 @@
+[
+  {
+    "id": "graph",
+    "kind": "root",
+    "form": "graph",
+    "variants": [
+      "graph",
+      "gram"
+    ],
+    "etymon": "γράφω (gráphō)",
+    "language": "古希腊语",
+    "meaning": "写；刻画",
+    "meaning_en": "to write, draw",
+    "origin": "希腊 γράφω（gráphō，写、画）来自原始希腊语 *grə́pʰō、原始印欧语 *gerbʰ-“刮、刻”。与英语 carve（雕刻）同源：书写最初就是刻划。",
+    "chain": [
+      "PIE *gerbʰ-（刮刻）",
+      "原始希腊语 *grə́pʰō",
+      "希腊 γράφω",
+      "英语 -graph / -gram"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "log",
+    "kind": "root",
+    "form": "log",
+    "variants": [
+      "log"
+    ],
+    "etymon": "λόγος (lógos)",
+    "language": "古希腊语",
+    "meaning": "言词；道理；学科",
+    "meaning_en": "word, reason, study",
+    "origin": "希腊 λόγος（lógos，言词、道理、账目）来自原始希腊语 *lógos、原始印欧语 *leǵ-“收集”。把话收集起来，便成“叙述、道理”；-logy 因而表示“某学问”。它与拉丁 legere（收集、读）同源。",
+    "chain": [
+      "PIE *leǵ-（收集）",
+      "原始希腊语 *lógos",
+      "希腊 λόγος",
+      "英语 -logy"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "phon",
+    "kind": "root",
+    "form": "phon",
+    "variants": [
+      "phon"
+    ],
+    "etymon": "φωνή (phōnē)",
+    "language": "古希腊语",
+    "meaning": "声音；话音",
+    "meaning_en": "voice, sound",
+    "origin": "希腊 φωνή（phōnē，声音、话音）来自原始希腊语 *pʰōnā́、原始印欧语 *bʰoh₂-néh₂，词根 *bʰeh₂-“说话”。希腊 φημί（说）亦同源。",
+    "chain": [
+      "PIE *bʰeh₂-（说话）",
+      "原始希腊语 *pʰōnā́",
+      "希腊 φωνή",
+      "英语 -phone / -phon"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "soph",
+    "kind": "root",
+    "form": "soph",
+    "variants": [
+      "soph"
+    ],
+    "etymon": "σοφός (sophós)",
+    "language": "古希腊语",
+    "meaning": "有智慧的",
+    "meaning_en": "wise",
+    "origin": "希腊 σοφός（sophós，有智慧的）来源不明。若与 σαφής（saphḗs，清楚）及 Σίσυφος 有关，则可能来自前希腊语底层；此说并未定论。",
+    "chain": [
+      "来源存疑（或为前希腊语底层）",
+      "希腊 σοφός",
+      "英语 -soph-"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "phil",
+    "kind": "root",
+    "form": "phil",
+    "variants": [
+      "phil"
+    ],
+    "etymon": "φίλος (phílos)",
+    "language": "古希腊语",
+    "meaning": "亲爱的；所爱的",
+    "meaning_en": "beloved, dear",
+    "origin": "希腊 φίλος（phílos）来源有争议。一说来自原始印欧语 *bʰil-o-s（*bʰil-“好的、温和的”），与古爱尔兰语 bil（好、温顺）同源；但 Beekes 指出该词原义更像“自己的、伴随的”，因而否定此说，存疑。",
+    "chain": [
+      "PIE *bʰil-?（存疑）",
+      "希腊 φίλος",
+      "英语 -phil / -phile"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "psych",
+    "kind": "root",
+    "form": "psych",
+    "variants": [
+      "psych"
+    ],
+    "etymon": "ψυχή (psykhḗ)",
+    "language": "古希腊语",
+    "meaning": "呼吸；灵魂",
+    "meaning_en": "breath, soul",
+    "origin": "希腊 ψυχή（psykhḗ，呼吸、灵魂）由 ψύχω（psū́khō，呼吸、吹）加名词后缀 -η 构成，本义即“呼吸”。这与拉丁 anima（气息、灵魂）的构词思路一致。",
+    "chain": [
+      "希腊 ψύχω（呼吸）",
+      "ψυχή（呼吸→灵魂）",
+      "英语 -psych-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "bio",
+    "kind": "root",
+    "form": "bio",
+    "variants": [
+      "bio"
+    ],
+    "etymon": "βίος (bíos)",
+    "language": "古希腊语",
+    "meaning": "生命；生活",
+    "meaning_en": "life",
+    "origin": "希腊 βίος（bíos，生命）或来自原始希腊语 *gʷīwos、*gʷih₃wós“活的”，与拉丁 vīvus、英语 quick（古义“活的”）同源；也有人认为它是 βίοτος 的缩略。两种解释最终都指向印欧词根 *gʷeyh₃-“活”。",
+    "chain": [
+      "PIE *gʷeyh₃-（活）",
+      "原始希腊语 *gʷīwos",
+      "希腊 βίος",
+      "英语 -bio"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "geo",
+    "kind": "root",
+    "form": "geo",
+    "variants": [
+      "geo"
+    ],
+    "etymon": "γῆ (gê)",
+    "language": "古希腊语",
+    "meaning": "大地；土地",
+    "meaning_en": "earth",
+    "origin": "希腊 γῆ（gê，大地）是 γαῖα 的缩略，来自原始希腊语 *gaya，很可能借自前希腊语底层，而非印欧固有词。迈锡尼语 e-ne-si-da-o-ne（“震地者”）提供了旁证。",
+    "chain": [
+      "前希腊语底层（可能）",
+      "原始希腊语 *gaya",
+      "希腊 γαῖα → γῆ",
+      "英语 -geo"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "therm",
+    "kind": "root",
+    "form": "therm",
+    "variants": [
+      "therm"
+    ],
+    "etymon": "θερμός (thermós)",
+    "language": "古希腊语",
+    "meaning": "温暖的；热",
+    "meaning_en": "hot, warm",
+    "origin": "希腊 θερμός（thermós，温暖的）来自原始希腊语 *kʷʰermós、原始印欧语 *gʷʰer-mo-s，词根 *gʷʰer-“热”。英语 warm、波斯语 garm 都同源。",
+    "chain": [
+      "PIE *gʷʰer-（热）",
+      "原始希腊语 *kʷʰermós",
+      "希腊 θερμός",
+      "英语 -therm"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "hydr",
+    "kind": "root",
+    "form": "hydr",
+    "variants": [
+      "hydr"
+    ],
+    "etymon": "ὕδωρ (hýdōr)",
+    "language": "古希腊语",
+    "meaning": "水",
+    "meaning_en": "water",
+    "origin": "希腊 ὕδωρ（hýdōr，水）来自原始希腊语 *údōr、原始印欧语 *wódr̥（属格 *wednós），词根 *wed-。英语 water、德语 Wasser 都同源。",
+    "chain": [
+      "PIE *wed-（水）",
+      "原始希腊语 *údōr",
+      "希腊 ὕδωρ",
+      "英语 -hydr"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "chron",
+    "kind": "root",
+    "form": "chron",
+    "variants": [
+      "chron"
+    ],
+    "etymon": "χρόνος (khrónos)",
+    "language": "古希腊语",
+    "meaning": "时间",
+    "meaning_en": "time",
+    "origin": "希腊 χρόνος（khrónos，时间）来源不明。有假说把它与原始印欧语 *ǵʰer-“抓住、围住”联系起来（原义“围定的时限”），也有与 κορμός（砍断）相关的解释，均未定论。",
+    "chain": [
+      "来源不明（多种假说）",
+      "希腊 χρόνος",
+      "英语 -chron"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "metr",
+    "kind": "root",
+    "form": "metr",
+    "variants": [
+      "metr",
+      "meter"
+    ],
+    "etymon": "μέτρον (métron)",
+    "language": "古希腊语",
+    "meaning": "尺度；测量",
+    "meaning_en": "measure",
+    "origin": "希腊 μέτρον（métron，尺度）由原始印欧语 *meh₁-“测量”加工具后缀 -τρον 构成，本义是“用来量的东西”。",
+    "chain": [
+      "PIE *meh₁-（测量）",
+      "希腊 μέτρον",
+      "英语 -meter / -metr"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "morph",
+    "kind": "root",
+    "form": "morph",
+    "variants": [
+      "morph"
+    ],
+    "etymon": "μορφή (morphḗ)",
+    "language": "古希腊语",
+    "meaning": "形状；外形",
+    "meaning_en": "form, shape",
+    "origin": "希腊 μορφή（morphḗ，形状）来源不明。许多人尝试把它与拉丁 fōrma（形状）联系起来，但这一关系存在问题；Beekes 认为拉丁词可能是经伊特鲁里亚语中介借自希腊语，二者也可能同出原始印欧语 *mergʷʰ-。",
+    "chain": [
+      "来源不明",
+      "希腊 μορφή",
+      "英语 -morph"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "path",
+    "kind": "root",
+    "form": "path",
+    "variants": [
+      "path"
+    ],
+    "etymon": "πάθος (páthos)",
+    "language": "古希腊语",
+    "meaning": "感受；痛苦",
+    "meaning_en": "feeling, suffering",
+    "origin": "希腊 πάθος（páthos，感受、痛苦）来自 πάσχω（pắskhō，感受、受苦）的词根 παθ-（零级形式）。它与 πένθος（悲伤）同源。",
+    "chain": [
+      "希腊 πάσχω（受苦）",
+      "词根 παθ-",
+      "πάθος",
+      "英语 -path / -pathy"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "tele",
+    "kind": "root",
+    "form": "tele",
+    "variants": [
+      "tele"
+    ],
+    "etymon": "τῆλε (têle)",
+    "language": "古希腊语",
+    "meaning": "远；远方",
+    "meaning_en": "far off",
+    "origin": "希腊 τῆλε（têle，远）是原始印欧语 *kʷel-“转动”的地点格形式，与 τέλος（终点）、πάλαι（很久以前）相关：转到远处，即“远”。",
+    "chain": [
+      "PIE *kʷel-（转）",
+      "希腊 τῆλε",
+      "英语 tele-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "micro",
+    "kind": "root",
+    "form": "micro",
+    "variants": [
+      "micro"
+    ],
+    "etymon": "μικρός (mikrós)",
+    "language": "古希腊语",
+    "meaning": "小的",
+    "meaning_en": "small",
+    "origin": "希腊 μικρός（mikrós，小）来源有争议。传统上溯至原始印欧语 *(s)meyg-“小、细”，但无法解释希腊语中的 /k/；Beekes 依据 m-/sm- 交替及 μικός、μικκός 等变体，主张它是前希腊语词。",
+    "chain": [
+      "PIE *(s)meyg-?（存疑）",
+      "希腊 μικρός",
+      "英语 micro-"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "mega",
+    "kind": "root",
+    "form": "mega",
+    "variants": [
+      "mega"
+    ],
+    "etymon": "μέγας (mégas)",
+    "language": "古希腊语",
+    "meaning": "大的",
+    "meaning_en": "great, large",
+    "origin": "希腊 μέγας（mégas，大）由原始印欧语 *méǵh₂s“大”与其派生 *meǵh₂los 混合而成。拉丁 magnus、梵语 mahá、英语 much 都同源。",
+    "chain": [
+      "PIE *méǵh₂-（大）",
+      "原始希腊语 *mégas",
+      "希腊 μέγας",
+      "英语 mega-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "poly",
+    "kind": "root",
+    "form": "poly",
+    "variants": [
+      "poly"
+    ],
+    "etymon": "πολύς (polýs)",
+    "language": "古希腊语",
+    "meaning": "多",
+    "meaning_en": "many",
+    "origin": "希腊 πολύς（polýs，多）来自原始印欧语 *polh₁ús，是词根 *pleh₁-“充满”的 o 级派生：充满即多。拉丁 plūs（更多）同源。",
+    "chain": [
+      "PIE *pleh₁-（充满）",
+      "PIE *polh₁ús",
+      "希腊 πολύς",
+      "英语 poly-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "mono",
+    "kind": "root",
+    "form": "mono",
+    "variants": [
+      "mono",
+      "mon"
+    ],
+    "etymon": "μόνος (mónos)",
+    "language": "古希腊语",
+    "meaning": "单独；唯一",
+    "meaning_en": "alone, single",
+    "origin": "希腊 μόνος（mónos，单独）来自原始希腊语 *mónwos，首成分来源不确定，可能与原始印欧语 *men-“小”有关；词尾可与 οἶος（唯一）比较。",
+    "chain": [
+      "原始希腊语 *mónwos",
+      "希腊 μόνος",
+      "英语 mono-"
+    ],
+    "uncertain": true
+  },
+  {
+    "id": "auto",
+    "kind": "root",
+    "form": "auto",
+    "variants": [
+      "auto"
+    ],
+    "etymon": "αὐτός (autós)",
+    "language": "古希腊语",
+    "meaning": "自己；自身",
+    "meaning_en": "self",
+    "origin": "希腊 αὐτός（autós，自己）据 Beekes 来自原始印欧语 *h₂ew“再次、离开”+ *to-“那个”，即“自身、同一个”。弗里吉亚语 αυτος 是确切同源词。",
+    "chain": [
+      "PIE *h₂ew + *to-",
+      "希腊 αὐτός",
+      "英语 auto-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "demo",
+    "kind": "root",
+    "form": "demo",
+    "variants": [
+      "demo",
+      "dem"
+    ],
+    "etymon": "δῆμος (dêmos)",
+    "language": "古希腊语",
+    "meaning": "民众；分区",
+    "meaning_en": "people",
+    "origin": "希腊 δῆμος（dêmos，民众、行政区）可上溯迈锡尼语 da-mo、原始希腊语 *dā́mos、原始印欧语 *déh₂mos“部分、划分”，词根 *deh₂-“分配”。",
+    "chain": [
+      "PIE *deh₂-（分配）",
+      "原始希腊语 *dā́mos",
+      "希腊 δῆμος",
+      "英语 demo-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "crat",
+    "kind": "root",
+    "form": "crat",
+    "variants": [
+      "crat",
+      "crac"
+    ],
+    "etymon": "κράτος (krátos)",
+    "language": "古希腊语",
+    "meaning": "力量；统治",
+    "meaning_en": "power, strength",
+    "origin": "希腊 κράτος（krátos，力量、统治）来自原始印欧语 *krét-os，词根 *kret-“力量、智力”。梵语 krátu、英语 hard 同源。",
+    "chain": [
+      "PIE *kret-（力量）",
+      "PIE *krét-os",
+      "希腊 κράτος",
+      "英语 -crat / -cracy"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "arch",
+    "kind": "root",
+    "form": "arch",
+    "variants": [
+      "arch"
+    ],
+    "etymon": "ἀρχή (arkhḗ)",
+    "language": "古希腊语",
+    "meaning": "开端；统治",
+    "meaning_en": "beginning, rule",
+    "origin": "希腊 ἀρχή（arkhḗ，开端、统治）由 ἄρχω（árkhō，开始、领先）加名词后缀 -η 构成。“最早、领先”引申为“为首、统治”。",
+    "chain": [
+      "希腊 ἄρχω（开始）",
+      "ἀρχή",
+      "英语 arch- / -archy"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "cycl",
+    "kind": "root",
+    "form": "cycl",
+    "variants": [
+      "cycl"
+    ],
+    "etymon": "κύκλος (kýklos)",
+    "language": "古希腊语",
+    "meaning": "圆；轮",
+    "meaning_en": "circle, wheel",
+    "origin": "希腊 κύκλος（kýklos，圆、轮）来自原始希腊语 *kúklos、原始印欧语 *kʷékʷlos“轮、圆”。迈锡尼语 ku-ko-ro 可作旁证。",
+    "chain": [
+      "PIE *kʷékʷlos（轮）",
+      "原始希腊语 *kúklos",
+      "希腊 κύκλος",
+      "英语 -cycle"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "aster",
+    "kind": "root",
+    "form": "aster",
+    "variants": [
+      "aster",
+      "astro"
+    ],
+    "etymon": "ἄστρον (ástron)",
+    "language": "古希腊语",
+    "meaning": "星",
+    "meaning_en": "star",
+    "origin": "希腊 ἄστρον（ástron，星）来自 ἀστήρ（astḗr，星），与英语 star、拉丁 stella 同源。",
+    "chain": [
+      "PIE *ster-（星）",
+      "希腊 ἀστήρ",
+      "ἄστρον",
+      "英语 -aster / astro-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "kine",
+    "kind": "root",
+    "form": "kine",
+    "variants": [
+      "kine",
+      "kinet",
+      "cine"
+    ],
+    "etymon": "κίνησις (kínēsis)",
+    "language": "古希腊语",
+    "meaning": "运动",
+    "meaning_en": "movement",
+    "origin": "希腊 κίνησις（kínēsis，运动）由 κινέω（kīnéō，移动）加名词后缀 -σις 构成。",
+    "chain": [
+      "希腊 κινέω（移动）",
+      "κίνησις",
+      "英语 -kinesis / kinet-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "bibl",
+    "kind": "root",
+    "form": "bibl",
+    "variants": [
+      "bibl"
+    ],
+    "etymon": "βιβλίον (biblíon)",
+    "language": "古希腊语",
+    "meaning": "书；纸卷",
+    "meaning_en": "book",
+    "origin": "希腊 βιβλίον（biblíon，书）是 βύβλιον 的雅典方言变体，原指纸莎草（býblos）——古代的书写材料，后转指书。",
+    "chain": [
+      "希腊 βύβλος（纸莎草）",
+      "βιβλίον",
+      "英语 biblio-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "onym",
+    "kind": "root",
+    "form": "onym",
+    "variants": [
+      "onym"
+    ],
+    "etymon": "ὄνομα (ónoma)",
+    "language": "古希腊语",
+    "meaning": "名字",
+    "meaning_en": "name",
+    "origin": "希腊 ὄνομα（ónoma，名字）来自原始希腊语 *ónomə、原始印欧语 *h₁nómn̥，与拉丁 nōmen、英语 name 同源。",
+    "chain": [
+      "PIE *h₁nómn̥（名字）",
+      "原始希腊语 *ónomə",
+      "希腊 ὄνομα",
+      "英语 -onym"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "pseud",
+    "kind": "root",
+    "form": "pseud",
+    "variants": [
+      "pseud"
+    ],
+    "etymon": "ψευδής (pseudḗs)",
+    "language": "古希腊语",
+    "meaning": "假的；虚假",
+    "meaning_en": "false",
+    "origin": "希腊 ψευδής（pseudḗs，假的）来自 ψεύδω（pseúdō，欺骗）的词根加形容词后缀 -ής。",
+    "chain": [
+      "希腊 ψεύδω（欺骗）",
+      "ψευδής",
+      "英语 pseudo-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "orth",
+    "kind": "root",
+    "form": "orth",
+    "variants": [
+      "orth"
+    ],
+    "etymon": "ὀρθός (orthós)",
+    "language": "古希腊语",
+    "meaning": "直的；正确的",
+    "meaning_en": "straight, correct",
+    "origin": "希腊 ὀρθός（orthós，直的、正确的）来自原始希腊语 *ortʰwós、原始印欧语 *h₃r̥dʰwós，词根 *h₃erdʰ-“直立、正”。拉丁 arduus（高峻）同源。",
+    "chain": [
+      "PIE *h₃erdʰ-（直立）",
+      "原始希腊语 *ortʰwós",
+      "希腊 ὀρθός",
+      "英语 ortho-"
+    ],
+    "uncertain": false
+  },
+  {
+    "id": "pan",
+    "kind": "root",
+    "form": "pan",
+    "variants": [
+      "pan"
+    ],
+    "etymon": "πᾶς (pâs)",
+    "language": "古希腊语",
+    "meaning": "全部；所有",
+    "meaning_en": "all, every",
+    "origin": "希腊 πᾶς（pâs，全部）来自更早的 *πᾰ́ντς、原始希腊语 *pánts，常被解释为原始印欧语 *ph₂-ént-s，但这一来源仍不确定。迈锡尼语 pa-si 是最早的书面证据。",
+    "chain": [
+      "原始希腊语 *pánts",
+      "希腊 πᾶς",
+      "英语 pan-"
+    ],
+    "uncertain": true
+  }
+]

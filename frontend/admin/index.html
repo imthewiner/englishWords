@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>词源图谱 · 后台管理</title>
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/admin.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">Æ</span>
+      <span class="brand-text">词源图谱<em>ADMIN</em></span>
+    </a>
+    <div class="top-actions">
+      <span class="pill" id="aiPill">AI 状态检测中</span>
+      <a class="top-link" href="/" target="_blank" rel="noopener">返回前台 ↗</a>
+      <button class="icon-btn" id="tokenBtn" title="设置访问令牌">⚿</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="side">
+      <nav class="nav" id="nav">
+        <button class="nav-item on" data-tab="overview"><span>01</span>概览</button>
+        <button class="nav-item" data-tab="entries"><span>02</span>词源条目</button>
+        <button class="nav-item" data-tab="sources"><span>03</span>信息源</button>
+        <button class="nav-item" data-tab="research"><span>04</span>探源记录</button>
+        <button class="nav-item" data-tab="expand"><span>05</span>AI 拓展</button>
+        <button class="nav-item" data-tab="log"><span>06</span>操作日志</button>
+      </nav>
+      <div class="side-foot">
+        <div class="sf-line"></div>
+        <p>仅本机 127.0.0.1<br />所有来源均保留原文与链接</p>
+      </div>
+    </aside>
+
+    <section class="content" id="content">
+      <div class="boot">正在读取数据库…</div>
+    </section>
+  </main>
+
+  <div class="drawer-mask" id="drawerMask"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="kicker" id="drawerKicker">DETAIL</div>
+        <h2 id="drawerTitle">详情</h2>
+      </div>
+      <button class="icon-btn" id="drawerClose" title="关闭">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/admin.js"></script>
+</body>
+</html>

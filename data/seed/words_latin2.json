@@ -1,0 +1,660 @@
+[
+  {
+    "w": "progress",
+    "pos": "n./v.",
+    "gloss": "进步；前进",
+    "seg": "pro|gress",
+    "root": "gress"
+  },
+  {
+    "w": "regress",
+    "pos": "v.",
+    "gloss": "倒退；回归",
+    "seg": "re|gress",
+    "root": "gress"
+  },
+  {
+    "w": "congress",
+    "pos": "n.",
+    "gloss": "国会；代表大会",
+    "seg": "con|gress",
+    "root": "gress"
+  },
+  {
+    "w": "aggressive",
+    "pos": "adj.",
+    "gloss": "侵略性的；好斗的",
+    "seg": "ag|gress|ive",
+    "root": "gress"
+  },
+  {
+    "w": "egress",
+    "pos": "n.",
+    "gloss": "外出；出口",
+    "seg": "e|gress",
+    "root": "gress"
+  },
+  {
+    "w": "prevent",
+    "pos": "v.",
+    "gloss": "阻止；预防",
+    "seg": "pre|vent",
+    "root": "ven"
+  },
+  {
+    "w": "invent",
+    "pos": "v.",
+    "gloss": "发明",
+    "seg": "in_loc:in|vent",
+    "root": "ven"
+  },
+  {
+    "w": "convene",
+    "pos": "v.",
+    "gloss": "召集；开会",
+    "seg": "con|ven|~e",
+    "root": "ven"
+  },
+  {
+    "w": "event",
+    "pos": "n.",
+    "gloss": "事件",
+    "seg": "e|vent",
+    "root": "ven"
+  },
+  {
+    "w": "avenue",
+    "pos": "n.",
+    "gloss": "大道；途径",
+    "seg": "a|ven|~ue",
+    "root": "ven"
+  },
+  {
+    "w": "intervene",
+    "pos": "v.",
+    "gloss": "介入；干预",
+    "seg": "inter|ven|~e",
+    "root": "ven"
+  },
+  {
+    "w": "regular",
+    "pos": "adj.",
+    "gloss": "规则的；常规的",
+    "seg": "reg|~ul|ar",
+    "root": "reg"
+  },
+  {
+    "w": "regulate",
+    "pos": "v.",
+    "gloss": "调节；管理",
+    "seg": "reg|~ul|ate",
+    "root": "reg"
+  },
+  {
+    "w": "regime",
+    "pos": "n.",
+    "gloss": "政权；制度",
+    "seg": "reg|~ime",
+    "root": "reg"
+  },
+  {
+    "w": "region",
+    "pos": "n.",
+    "gloss": "地区；区域",
+    "seg": "reg|ion",
+    "root": "reg"
+  },
+  {
+    "w": "correct",
+    "pos": "adj./v.",
+    "gloss": "正确的；改正",
+    "seg": "cor|rect",
+    "root": "reg"
+  },
+  {
+    "w": "expel",
+    "pos": "v.",
+    "gloss": "驱逐；开除",
+    "seg": "ex|pel",
+    "root": "pel"
+  },
+  {
+    "w": "repel",
+    "pos": "v.",
+    "gloss": "击退；排斥",
+    "seg": "re|pel",
+    "root": "pel"
+  },
+  {
+    "w": "compel",
+    "pos": "v.",
+    "gloss": "强迫",
+    "seg": "com|pel",
+    "root": "pel"
+  },
+  {
+    "w": "pulse",
+    "pos": "n.",
+    "gloss": "脉搏；脉冲",
+    "seg": "puls|~e",
+    "root": "pel"
+  },
+  {
+    "w": "propeller",
+    "pos": "n.",
+    "gloss": "螺旋桨",
+    "seg": "pro|pel|~ler",
+    "root": "pel"
+  },
+  {
+    "w": "impel",
+    "pos": "v.",
+    "gloss": "驱使；推动",
+    "seg": "in_loc:im|pel",
+    "root": "pel"
+  },
+  {
+    "w": "revive",
+    "pos": "v.",
+    "gloss": "复活；复兴",
+    "seg": "re|viv|~e",
+    "root": "viv"
+  },
+  {
+    "w": "vivid",
+    "pos": "adj.",
+    "gloss": "生动的；鲜明的",
+    "seg": "viv|~id",
+    "root": "viv"
+  },
+  {
+    "w": "vital",
+    "pos": "adj.",
+    "gloss": "至关重要的；生命的",
+    "seg": "vit|al",
+    "root": "viv"
+  },
+  {
+    "w": "vitality",
+    "pos": "n.",
+    "gloss": "活力；生命力",
+    "seg": "vit|al|ity",
+    "root": "viv"
+  },
+  {
+    "w": "factory",
+    "pos": "n.",
+    "gloss": "工厂",
+    "seg": "fact|~ory",
+    "root": "fac"
+  },
+  {
+    "w": "perfect",
+    "pos": "adj.",
+    "gloss": "完美的",
+    "seg": "per|fect",
+    "root": "fac"
+  },
+  {
+    "w": "effect",
+    "pos": "n.",
+    "gloss": "效果；影响",
+    "seg": "ef|fect",
+    "root": "fac"
+  },
+  {
+    "w": "infect",
+    "pos": "v.",
+    "gloss": "感染；传染",
+    "seg": "in_loc:in|fect",
+    "root": "fac"
+  },
+  {
+    "w": "manufacture",
+    "pos": "v./n.",
+    "gloss": "制造；产品",
+    "seg": "manu|fact|ure",
+    "root": "fac"
+  },
+  {
+    "w": "facile",
+    "pos": "adj.",
+    "gloss": "容易的；表面的",
+    "seg": "fac|~ile",
+    "root": "fac"
+  },
+  {
+    "w": "lingual",
+    "pos": "adj.",
+    "gloss": "语言的；舌的",
+    "seg": "lingu|al",
+    "root": "lingu"
+  },
+  {
+    "w": "bilingual",
+    "pos": "adj.",
+    "gloss": "双语的",
+    "seg": "bi|lingu|al",
+    "root": "lingu"
+  },
+  {
+    "w": "linguist",
+    "pos": "n.",
+    "gloss": "语言学家",
+    "seg": "lingu|ist",
+    "root": "lingu"
+  },
+  {
+    "w": "linguistics",
+    "pos": "n.",
+    "gloss": "语言学",
+    "seg": "lingu|ist|ics",
+    "root": "lingu"
+  },
+  {
+    "w": "corporal",
+    "pos": "adj.",
+    "gloss": "身体的；肉体的",
+    "seg": "corp|~or|al",
+    "root": "corp"
+  },
+  {
+    "w": "incorporate",
+    "pos": "v.",
+    "gloss": "纳入；合并",
+    "seg": "in_loc:in|corp|~or|ate",
+    "root": "corp"
+  },
+  {
+    "w": "corporate",
+    "pos": "adj.",
+    "gloss": "公司的；法人的",
+    "seg": "corp|~or|ate",
+    "root": "corp"
+  },
+  {
+    "w": "corpse",
+    "pos": "n.",
+    "gloss": "尸体",
+    "seg": "corp|~se",
+    "root": "corp"
+  },
+  {
+    "w": "pedal",
+    "pos": "n./v.",
+    "gloss": "踏板；踩踏板",
+    "seg": "ped|al",
+    "root": "ped"
+  },
+  {
+    "w": "pedestrian",
+    "pos": "n.",
+    "gloss": "行人",
+    "seg": "ped|~estr|~ian",
+    "root": "ped"
+  },
+  {
+    "w": "expedite",
+    "pos": "v.",
+    "gloss": "加快；促进",
+    "seg": "ex|ped|~ite",
+    "root": "ped"
+  },
+  {
+    "w": "impede",
+    "pos": "v.",
+    "gloss": "阻碍；妨碍",
+    "seg": "in_loc:im|ped|~e",
+    "root": "ped"
+  },
+  {
+    "w": "manual",
+    "pos": "adj./n.",
+    "gloss": "手动的；手册",
+    "seg": "man|~ual",
+    "root": "man"
+  },
+  {
+    "w": "manage",
+    "pos": "v.",
+    "gloss": "管理；设法",
+    "seg": "man|~age",
+    "root": "man"
+  },
+  {
+    "w": "management",
+    "pos": "n.",
+    "gloss": "管理；管理层",
+    "seg": "man|~age|ment_suf:ment",
+    "root": "man"
+  },
+  {
+    "w": "manipulate",
+    "pos": "v.",
+    "gloss": "操纵；操作",
+    "seg": "man|~ipul|ate",
+    "root": "man"
+  },
+  {
+    "w": "territory",
+    "pos": "n.",
+    "gloss": "领土；领域",
+    "seg": "terr|~it|~ory",
+    "root": "terr"
+  },
+  {
+    "w": "terrain",
+    "pos": "n.",
+    "gloss": "地形；地势",
+    "seg": "terr|~ain",
+    "root": "terr"
+  },
+  {
+    "w": "terrace",
+    "pos": "n.",
+    "gloss": "露台；梯田",
+    "seg": "terr|~ace",
+    "root": "terr"
+  },
+  {
+    "w": "terrestrial",
+    "pos": "adj.",
+    "gloss": "地球的；陆地的",
+    "seg": "terr|~estr|~ial",
+    "root": "terr"
+  },
+  {
+    "w": "aquarium",
+    "pos": "n.",
+    "gloss": "水族馆；鱼缸",
+    "seg": "aqu|~ar|~ium",
+    "root": "aqu"
+  },
+  {
+    "w": "aquatic",
+    "pos": "adj.",
+    "gloss": "水生的；水中的",
+    "seg": "aqu|~at|ic",
+    "root": "aqu"
+  },
+  {
+    "w": "aqueduct",
+    "pos": "n.",
+    "gloss": "引水渠；高架渠",
+    "seg": "aque|duct",
+    "root": "aqu"
+  },
+  {
+    "w": "collect",
+    "pos": "v.",
+    "gloss": "收集；收藏",
+    "seg": "col|lect",
+    "root": "leg"
+  },
+  {
+    "w": "select",
+    "pos": "v.",
+    "gloss": "选择；挑选",
+    "seg": "~se|lect",
+    "root": "leg"
+  },
+  {
+    "w": "elect",
+    "pos": "v.",
+    "gloss": "选举",
+    "seg": "e|lect",
+    "root": "leg"
+  },
+  {
+    "w": "lecture",
+    "pos": "n./v.",
+    "gloss": "讲座；讲课",
+    "seg": "lect|ure",
+    "root": "leg"
+  },
+  {
+    "w": "legend",
+    "pos": "n.",
+    "gloss": "传说；图例",
+    "seg": "leg|~end",
+    "root": "leg"
+  },
+  {
+    "w": "legible",
+    "pos": "adj.",
+    "gloss": "可读的；清晰的",
+    "seg": "leg|ible",
+    "root": "leg"
+  },
+  {
+    "w": "vocal",
+    "pos": "adj.",
+    "gloss": "嗓音的；发声的",
+    "seg": "voc|al",
+    "root": "voc"
+  },
+  {
+    "w": "voice",
+    "pos": "n.",
+    "gloss": "声音；嗓音",
+    "seg": "voic|~e",
+    "root": "voc"
+  },
+  {
+    "w": "invoke",
+    "pos": "v.",
+    "gloss": "调用；援引",
+    "seg": "in_loc:in|vok|~e",
+    "root": "voc"
+  },
+  {
+    "w": "provoke",
+    "pos": "v.",
+    "gloss": "激怒；引起",
+    "seg": "pro|vok|~e",
+    "root": "voc"
+  },
+  {
+    "w": "nominate",
+    "pos": "v.",
+    "gloss": "提名；任命",
+    "seg": "nomin|ate",
+    "root": "nomin"
+  },
+  {
+    "w": "nominal",
+    "pos": "adj.",
+    "gloss": "名义上的；名义的",
+    "seg": "nomin|al",
+    "root": "nomin"
+  },
+  {
+    "w": "denominator",
+    "pos": "n.",
+    "gloss": "分母；命名者",
+    "seg": "de|nomin|~ator",
+    "root": "nomin"
+  },
+  {
+    "w": "paternal",
+    "pos": "adj.",
+    "gloss": "父亲的；父系的",
+    "seg": "pater|~n|al",
+    "root": "patr"
+  },
+  {
+    "w": "patron",
+    "pos": "n.",
+    "gloss": "赞助人；老主顾",
+    "seg": "patr|~on",
+    "root": "patr"
+  },
+  {
+    "w": "patriot",
+    "pos": "n.",
+    "gloss": "爱国者",
+    "seg": "patr|~iot",
+    "root": "patr"
+  },
+  {
+    "w": "paternity",
+    "pos": "n.",
+    "gloss": "父权；父系",
+    "seg": "pater|~n|ity",
+    "root": "patr"
+  },
+  {
+    "w": "maternal",
+    "pos": "adj.",
+    "gloss": "母亲的；母系的",
+    "seg": "mater|~n|al",
+    "root": "matr"
+  },
+  {
+    "w": "maternity",
+    "pos": "n.",
+    "gloss": "母性；产科",
+    "seg": "mater|~n|ity",
+    "root": "matr"
+  },
+  {
+    "w": "matron",
+    "pos": "n.",
+    "gloss": "主妇；女总管",
+    "seg": "matr|~on",
+    "root": "matr"
+  },
+  {
+    "w": "matrix",
+    "pos": "n.",
+    "gloss": "矩阵；母体",
+    "seg": "matr|~ix",
+    "root": "matr"
+  },
+  {
+    "w": "mental",
+    "pos": "adj.",
+    "gloss": "心理的；精神的",
+    "seg": "ment|al",
+    "root": "ment"
+  },
+  {
+    "w": "mention",
+    "pos": "v./n.",
+    "gloss": "提及",
+    "seg": "ment|ion",
+    "root": "ment"
+  },
+  {
+    "w": "comment",
+    "pos": "n./v.",
+    "gloss": "评论；注释",
+    "seg": "com|ment",
+    "root": "ment"
+  },
+  {
+    "w": "mentality",
+    "pos": "n.",
+    "gloss": "心态；思维方式",
+    "seg": "ment|al|ity",
+    "root": "ment"
+  },
+  {
+    "w": "dementia",
+    "pos": "n.",
+    "gloss": "痴呆症",
+    "seg": "de|ment|~ia",
+    "root": "ment"
+  },
+  {
+    "w": "clarify",
+    "pos": "v.",
+    "gloss": "澄清；阐明",
+    "seg": "clar|ify",
+    "root": "clar"
+  },
+  {
+    "w": "clarity",
+    "pos": "n.",
+    "gloss": "清晰；明确",
+    "seg": "clar|ity",
+    "root": "clar"
+  },
+  {
+    "w": "declare",
+    "pos": "v.",
+    "gloss": "宣布；声明",
+    "seg": "de|clar|~e",
+    "root": "clar"
+  },
+  {
+    "w": "invisible",
+    "pos": "adj.",
+    "gloss": "看不见的",
+    "seg": "in_neg:in|vis|ible",
+    "root": "vid"
+  },
+  {
+    "w": "incapable",
+    "pos": "adj.",
+    "gloss": "无能力的",
+    "seg": "in_neg:in|cap|able",
+    "root": "cap"
+  },
+  {
+    "w": "informal",
+    "pos": "adj.",
+    "gloss": "非正式的；日常的",
+    "seg": "in_neg:in|form|al",
+    "root": "form"
+  },
+  {
+    "w": "impossible",
+    "pos": "adj.",
+    "gloss": "不可能的",
+    "seg": "in_neg:im|pos|~s|ible",
+    "root": "pos"
+  },
+  {
+    "w": "misinform",
+    "pos": "v.",
+    "gloss": "误报；提供错误信息",
+    "seg": "mis|in_loc:in|form",
+    "root": "form"
+  },
+  {
+    "w": "unable",
+    "pos": "adj.",
+    "gloss": "不能的；不会的",
+    "seg": "un|able",
+    "root": null
+  },
+  {
+    "w": "misuse",
+    "pos": "v./n.",
+    "gloss": "误用；滥用",
+    "seg": "mis|~use",
+    "root": null
+  },
+  {
+    "w": "nonsense",
+    "pos": "n.",
+    "gloss": "胡说；无意义",
+    "seg": "non|~sense",
+    "root": null
+  },
+  {
+    "w": "antisocial",
+    "pos": "adj.",
+    "gloss": "反社会的；不合群的",
+    "seg": "anti|~soci|al",
+    "root": null
+  },
+  {
+    "w": "commitment",
+    "pos": "n.",
+    "gloss": "承诺；投入",
+    "seg": "com|mit|ment_suf:ment",
+    "root": "mit"
+  }
+]

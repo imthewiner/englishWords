@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地运行产物
+_work/*
+!_work/*.json
+data/db/*.before-rebuild-*.db
+data/db/*.db-journal
+*.log
+
+# 预览与临时文件
+_preview.html
+.preview/
+.DS_Store
+Thumbs.db
+
+# 密钥与本地配置
+.env
+.env.*

@@ -1,0 +1,28 @@
+# 前缀 anti-
+
+> 古希腊语  — 反对；对抗；替代
+
+## 词源
+
+来自希腊 ἀντι-（anti-，“对着、反对”）。与古英语 and-（“反对”）、德语 ent- 同源，是 ante- 与 un- 的双重形式。
+
+## 演变链
+
+1. PIE *h₂ent-（前）
+2. 希腊 ἀντί
+3. ἀντι-
+4. 英语 anti-
+
+## 相关单词（2）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| antibiotic | n. | 抗生素 | **anti** + bio + tic |
+| antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
+
+## 证据原文
+
+> From Ancient Greek ἀντι- (anti-, “against”). Cognate with Old English and- (“against, in return, back, un-”), German ent- (“off, away, un-”). Doublet of ante- and un-.
+
+来源：en.wiktionary.org / anti- · 社区·非官方 · 抓取于 2026-11-30 · 链接：https://en.wiktionary.org/wiki/anti-
+

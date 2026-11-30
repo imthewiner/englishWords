@@ -1,0 +1,660 @@
+[
+  {
+    "w": "graphic",
+    "pos": "adj.",
+    "gloss": "图形的；生动的",
+    "seg": "graph|ic",
+    "root": "graph"
+  },
+  {
+    "w": "biography",
+    "pos": "n.",
+    "gloss": "传记",
+    "seg": "bio|graph|~y",
+    "root": "graph"
+  },
+  {
+    "w": "geography",
+    "pos": "n.",
+    "gloss": "地理学",
+    "seg": "geo|graph|~y",
+    "root": "graph"
+  },
+  {
+    "w": "paragraph",
+    "pos": "n.",
+    "gloss": "段落",
+    "seg": "~para|graph",
+    "root": "graph"
+  },
+  {
+    "w": "bibliography",
+    "pos": "n.",
+    "gloss": "书目；参考书目",
+    "seg": "bibl|~io|graph|~y",
+    "root": "graph"
+  },
+  {
+    "w": "orthography",
+    "pos": "n.",
+    "gloss": "正字法；拼写法",
+    "seg": "orth|~o|graph|~y",
+    "root": "graph"
+  },
+  {
+    "w": "logic",
+    "pos": "n.",
+    "gloss": "逻辑；逻辑学",
+    "seg": "log|ic",
+    "root": "log"
+  },
+  {
+    "w": "biology",
+    "pos": "n.",
+    "gloss": "生物学",
+    "seg": "bio|log|~y",
+    "root": "log"
+  },
+  {
+    "w": "geology",
+    "pos": "n.",
+    "gloss": "地质学",
+    "seg": "geo|log|~y",
+    "root": "log"
+  },
+  {
+    "w": "dialogue",
+    "pos": "n.",
+    "gloss": "对话",
+    "seg": "~dia|log|~ue",
+    "root": "log"
+  },
+  {
+    "w": "apology",
+    "pos": "n.",
+    "gloss": "道歉",
+    "seg": "~apo|log|~y",
+    "root": "log"
+  },
+  {
+    "w": "psychology",
+    "pos": "n.",
+    "gloss": "心理学",
+    "seg": "psych|~o|log|~y",
+    "root": "log"
+  },
+  {
+    "w": "chronology",
+    "pos": "n.",
+    "gloss": "年表；年代学",
+    "seg": "chron|~o|log|~y",
+    "root": "log"
+  },
+  {
+    "w": "telephone",
+    "pos": "n.",
+    "gloss": "电话",
+    "seg": "tele|phon|~e",
+    "root": "phon"
+  },
+  {
+    "w": "microphone",
+    "pos": "n.",
+    "gloss": "麦克风",
+    "seg": "micro|phon|~e",
+    "root": "phon"
+  },
+  {
+    "w": "phonetics",
+    "pos": "n.",
+    "gloss": "语音学",
+    "seg": "phon|~et|ics",
+    "root": "phon"
+  },
+  {
+    "w": "symphony",
+    "pos": "n.",
+    "gloss": "交响乐",
+    "seg": "~sym|phon|~y",
+    "root": "phon"
+  },
+  {
+    "w": "megaphone",
+    "pos": "n.",
+    "gloss": "扩音器；喇叭筒",
+    "seg": "mega|phon|~e",
+    "root": "phon"
+  },
+  {
+    "w": "philosophy",
+    "pos": "n.",
+    "gloss": "哲学",
+    "seg": "phil|~o|soph|~y",
+    "root": "soph"
+  },
+  {
+    "w": "philosopher",
+    "pos": "n.",
+    "gloss": "哲学家",
+    "seg": "phil|~o|soph|er",
+    "root": "soph"
+  },
+  {
+    "w": "sophism",
+    "pos": "n.",
+    "gloss": "诡辩；诡辩术",
+    "seg": "soph|ism",
+    "root": "soph"
+  },
+  {
+    "w": "bibliophile",
+    "pos": "n.",
+    "gloss": "藏书家；书籍爱好者",
+    "seg": "bibl|~io|phil|~e",
+    "root": "phil"
+  },
+  {
+    "w": "philanthropy",
+    "pos": "n.",
+    "gloss": "慈善；博爱",
+    "seg": "phil|~anthrop|~y",
+    "root": "phil"
+  },
+  {
+    "w": "philharmonic",
+    "pos": "adj.",
+    "gloss": "爱乐的；交响乐团的",
+    "seg": "phil|~harmon|ic",
+    "root": "phil"
+  },
+  {
+    "w": "psychic",
+    "pos": "adj.",
+    "gloss": "通灵的；心灵的",
+    "seg": "psych|ic",
+    "root": "psych"
+  },
+  {
+    "w": "psychiatrist",
+    "pos": "n.",
+    "gloss": "精神科医生",
+    "seg": "psych|~iatr|ist",
+    "root": "psych"
+  },
+  {
+    "w": "antibiotic",
+    "pos": "n.",
+    "gloss": "抗生素",
+    "seg": "anti|bio|~tic",
+    "root": "bio"
+  },
+  {
+    "w": "autobiography",
+    "pos": "n.",
+    "gloss": "自传",
+    "seg": "auto|bio|graph|~y",
+    "root": "bio"
+  },
+  {
+    "w": "microbiology",
+    "pos": "n.",
+    "gloss": "微生物学",
+    "seg": "micro|bio|log|~y",
+    "root": "bio"
+  },
+  {
+    "w": "geometry",
+    "pos": "n.",
+    "gloss": "几何学",
+    "seg": "geo|metr|~y",
+    "root": "geo"
+  },
+  {
+    "w": "thermometer",
+    "pos": "n.",
+    "gloss": "温度计",
+    "seg": "therm|~o|meter",
+    "root": "therm"
+  },
+  {
+    "w": "thermal",
+    "pos": "adj.",
+    "gloss": "热的；保暖的",
+    "seg": "therm|al",
+    "root": "therm"
+  },
+  {
+    "w": "thermos",
+    "pos": "n.",
+    "gloss": "保温瓶",
+    "seg": "therm|~os",
+    "root": "therm"
+  },
+  {
+    "w": "hydrogen",
+    "pos": "n.",
+    "gloss": "氢",
+    "seg": "hydr|~o|~gen",
+    "root": "hydr"
+  },
+  {
+    "w": "dehydrate",
+    "pos": "v.",
+    "gloss": "脱水；使干燥",
+    "seg": "de|hydr|ate",
+    "root": "hydr"
+  },
+  {
+    "w": "hydraulic",
+    "pos": "adj.",
+    "gloss": "液压的；水力的",
+    "seg": "hydr|~aul|ic",
+    "root": "hydr"
+  },
+  {
+    "w": "chronic",
+    "pos": "adj.",
+    "gloss": "慢性的；长期的",
+    "seg": "chron|ic",
+    "root": "chron"
+  },
+  {
+    "w": "synchronize",
+    "pos": "v.",
+    "gloss": "同步；使同时",
+    "seg": "~syn|chron|ize",
+    "root": "chron"
+  },
+  {
+    "w": "chronicle",
+    "pos": "n.",
+    "gloss": "编年史；纪事",
+    "seg": "chron|~icle",
+    "root": "chron"
+  },
+  {
+    "w": "meter",
+    "pos": "n.",
+    "gloss": "米；仪表",
+    "seg": "meter",
+    "root": "metr"
+  },
+  {
+    "w": "symmetry",
+    "pos": "n.",
+    "gloss": "对称；匀称",
+    "seg": "~sym|metr|~y",
+    "root": "metr"
+  },
+  {
+    "w": "diameter",
+    "pos": "n.",
+    "gloss": "直径",
+    "seg": "~dia|meter",
+    "root": "metr"
+  },
+  {
+    "w": "morphology",
+    "pos": "n.",
+    "gloss": "形态学；词法",
+    "seg": "morph|~o|log|~y",
+    "root": "morph"
+  },
+  {
+    "w": "metamorphosis",
+    "pos": "n.",
+    "gloss": "变形；蜕变",
+    "seg": "~meta|morph|~osis",
+    "root": "morph"
+  },
+  {
+    "w": "amorphous",
+    "pos": "adj.",
+    "gloss": "无定形的；无组织的",
+    "seg": "~a|morph|ous",
+    "root": "morph"
+  },
+  {
+    "w": "sympathy",
+    "pos": "n.",
+    "gloss": "同情；同感",
+    "seg": "~sym|path|~y",
+    "root": "path"
+  },
+  {
+    "w": "empathy",
+    "pos": "n.",
+    "gloss": "共情；移情",
+    "seg": "~em|path|~y",
+    "root": "path"
+  },
+  {
+    "w": "pathology",
+    "pos": "n.",
+    "gloss": "病理学",
+    "seg": "path|~o|log|~y",
+    "root": "path"
+  },
+  {
+    "w": "apathy",
+    "pos": "n.",
+    "gloss": "冷漠；无动于衷",
+    "seg": "~a|path|~y",
+    "root": "path"
+  },
+  {
+    "w": "television",
+    "pos": "n.",
+    "gloss": "电视",
+    "seg": "tele|vis|ion",
+    "root": "tele"
+  },
+  {
+    "w": "telepathy",
+    "pos": "n.",
+    "gloss": "心灵感应",
+    "seg": "tele|path|~y",
+    "root": "tele"
+  },
+  {
+    "w": "telegraph",
+    "pos": "n.",
+    "gloss": "电报",
+    "seg": "tele|graph",
+    "root": "tele"
+  },
+  {
+    "w": "microwave",
+    "pos": "n.",
+    "gloss": "微波；微波炉",
+    "seg": "micro|~wave",
+    "root": "micro"
+  },
+  {
+    "w": "megabyte",
+    "pos": "n.",
+    "gloss": "兆字节",
+    "seg": "mega|~byte",
+    "root": "mega"
+  },
+  {
+    "w": "polygon",
+    "pos": "n.",
+    "gloss": "多边形",
+    "seg": "poly|~gon",
+    "root": "poly"
+  },
+  {
+    "w": "polyglot",
+    "pos": "n.",
+    "gloss": "通晓多语者",
+    "seg": "poly|~glot",
+    "root": "poly"
+  },
+  {
+    "w": "polytheism",
+    "pos": "n.",
+    "gloss": "多神教；多神论",
+    "seg": "poly|~the|ism",
+    "root": "poly"
+  },
+  {
+    "w": "monologue",
+    "pos": "n.",
+    "gloss": "独白",
+    "seg": "mono|log|~ue",
+    "root": "mono"
+  },
+  {
+    "w": "monotonous",
+    "pos": "adj.",
+    "gloss": "单调的",
+    "seg": "mono|~ton|ous",
+    "root": "mono"
+  },
+  {
+    "w": "monorail",
+    "pos": "n.",
+    "gloss": "单轨铁路",
+    "seg": "mono|~rail",
+    "root": "mono"
+  },
+  {
+    "w": "automatic",
+    "pos": "adj.",
+    "gloss": "自动的",
+    "seg": "auto|~mat|ic",
+    "root": "auto"
+  },
+  {
+    "w": "automobile",
+    "pos": "n.",
+    "gloss": "汽车",
+    "seg": "auto|~mobil|~e",
+    "root": "auto"
+  },
+  {
+    "w": "autonomy",
+    "pos": "n.",
+    "gloss": "自治；自主",
+    "seg": "auto|~nom|~y",
+    "root": "auto"
+  },
+  {
+    "w": "democracy",
+    "pos": "n.",
+    "gloss": "民主；民主制",
+    "seg": "demo|crac|~y",
+    "root": "demo"
+  },
+  {
+    "w": "demographic",
+    "pos": "adj.",
+    "gloss": "人口统计的",
+    "seg": "demo|graph|ic",
+    "root": "demo"
+  },
+  {
+    "w": "epidemic",
+    "pos": "n.",
+    "gloss": "流行病",
+    "seg": "~epi|dem|ic",
+    "root": "demo"
+  },
+  {
+    "w": "pandemic",
+    "pos": "adj.",
+    "gloss": "大流行的；全球流行的",
+    "seg": "pan|dem|ic",
+    "root": "demo"
+  },
+  {
+    "w": "aristocracy",
+    "pos": "n.",
+    "gloss": "贵族政治；贵族",
+    "seg": "~aristo|crac|~y",
+    "root": "crat"
+  },
+  {
+    "w": "bureaucracy",
+    "pos": "n.",
+    "gloss": "官僚制；官僚",
+    "seg": "~bureau|crac|~y",
+    "root": "crat"
+  },
+  {
+    "w": "autocrat",
+    "pos": "n.",
+    "gloss": "独裁者",
+    "seg": "auto|crat",
+    "root": "crat"
+  },
+  {
+    "w": "monarchy",
+    "pos": "n.",
+    "gloss": "君主制",
+    "seg": "mon|arch|~y",
+    "root": "arch"
+  },
+  {
+    "w": "anarchy",
+    "pos": "n.",
+    "gloss": "无政府状态",
+    "seg": "~an|arch|~y",
+    "root": "arch"
+  },
+  {
+    "w": "hierarchy",
+    "pos": "n.",
+    "gloss": "等级制；层级",
+    "seg": "~hier|arch|~y",
+    "root": "arch"
+  },
+  {
+    "w": "architecture",
+    "pos": "n.",
+    "gloss": "建筑；建筑学",
+    "seg": "arch|~itect|ure",
+    "root": "arch"
+  },
+  {
+    "w": "bicycle",
+    "pos": "n.",
+    "gloss": "自行车",
+    "seg": "bi|cycl|~e",
+    "root": "cycl"
+  },
+  {
+    "w": "recycle",
+    "pos": "v.",
+    "gloss": "回收利用",
+    "seg": "re|cycl|~e",
+    "root": "cycl"
+  },
+  {
+    "w": "cyclone",
+    "pos": "n.",
+    "gloss": "气旋；旋风",
+    "seg": "cycl|~one",
+    "root": "cycl"
+  },
+  {
+    "w": "disaster",
+    "pos": "n.",
+    "gloss": "灾难",
+    "seg": "dis|aster",
+    "root": "aster"
+  },
+  {
+    "w": "asteroid",
+    "pos": "n.",
+    "gloss": "小行星",
+    "seg": "aster|~oid",
+    "root": "aster"
+  },
+  {
+    "w": "asterisk",
+    "pos": "n.",
+    "gloss": "星号",
+    "seg": "aster|~isk",
+    "root": "aster"
+  },
+  {
+    "w": "astronomy",
+    "pos": "n.",
+    "gloss": "天文学",
+    "seg": "astro|~nom|~y",
+    "root": "aster"
+  },
+  {
+    "w": "kinetic",
+    "pos": "adj.",
+    "gloss": "动能的；运动的",
+    "seg": "kinet|ic",
+    "root": "kine"
+  },
+  {
+    "w": "cinema",
+    "pos": "n.",
+    "gloss": "电影；电影院",
+    "seg": "cine|~ma",
+    "root": "kine"
+  },
+  {
+    "w": "telekinesis",
+    "pos": "n.",
+    "gloss": "隔空移物",
+    "seg": "tele|kine|~sis",
+    "root": "kine"
+  },
+  {
+    "w": "bible",
+    "pos": "n.",
+    "gloss": "圣经",
+    "seg": "bibl|~e",
+    "root": "bibl"
+  },
+  {
+    "w": "synonym",
+    "pos": "n.",
+    "gloss": "同义词",
+    "seg": "~syn|onym",
+    "root": "onym"
+  },
+  {
+    "w": "pseudonym",
+    "pos": "n.",
+    "gloss": "笔名；假名",
+    "seg": "pseud|onym",
+    "root": "onym"
+  },
+  {
+    "w": "anonymous",
+    "pos": "adj.",
+    "gloss": "匿名的",
+    "seg": "~an|onym|ous",
+    "root": "onym"
+  },
+  {
+    "w": "pseudoscience",
+    "pos": "n.",
+    "gloss": "伪科学",
+    "seg": "pseud|~o|~sci|~ence",
+    "root": "pseud"
+  },
+  {
+    "w": "pseudo",
+    "pos": "adj.",
+    "gloss": "假的；伪的",
+    "seg": "pseud|~o",
+    "root": "pseud"
+  },
+  {
+    "w": "orthodox",
+    "pos": "adj.",
+    "gloss": "正统的；东正教的",
+    "seg": "orth|~o|~dox",
+    "root": "orth"
+  },
+  {
+    "w": "orthopedic",
+    "pos": "adj.",
+    "gloss": "骨科的",
+    "seg": "orth|~o|ped|ic",
+    "root": "orth"
+  },
+  {
+    "w": "panorama",
+    "pos": "n.",
+    "gloss": "全景；全貌",
+    "seg": "pan|~o|~rama",
+    "root": "pan"
+  },
+  {
+    "w": "pantheon",
+    "pos": "n.",
+    "gloss": "万神殿；众神",
+    "seg": "pan|~the|~on",
+    "root": "pan"
+  }
+]

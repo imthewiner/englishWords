@@ -1,0 +1,37 @@
+# 词根 log
+
+> 古希腊语 λόγος (lógos) — 言词；道理；学科
+
+## 词源
+
+希腊 λόγος（lógos，言词、道理、账目）来自原始希腊语 *lógos、原始印欧语 *leǵ-“收集”。把话收集起来，便成“叙述、道理”；-logy 因而表示“某学问”。它与拉丁 legere（收集、读）同源。
+
+## 演变链
+
+1. PIE *leǵ-（收集）
+2. 原始希腊语 *lógos
+3. 希腊 λόγος
+4. 英语 -logy
+
+## 相关单词（11）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| logic | n. | 逻辑；逻辑学 | **log** + ic |
+| biology | n. | 生物学 | bio + **log** + y |
+| geology | n. | 地质学 | geo + **log** + y |
+| apology | n. | 道歉 | apo + **log** + y |
+| dialogue | n. | 对话 | dia + **log** + ue |
+| psychology | n. | 心理学 | psych + o + **log** + y |
+| chronology | n. | 年表；年代学 | chron + o + **log** + y |
+| pathology | n. | 病理学 | path + o + **log** + y |
+| monologue | n. | 独白 | mono + **log** + ue |
+| morphology | n. | 形态学；词法 | morph + o + **log** + y |
+| microbiology | n. | 微生物学 | micro + bio + **log** + y |
+
+## 证据原文
+
+> From Proto-Hellenic *lógos, from Proto-Indo-European *leǵ- (“to collect (words)”). See also λέγω (légō, “to reckon, say”).
+
+来源：en.wiktionary.org / λόγος · 社区·非官方 · 抓取于 2026-11-30 · 链接：https://en.wiktionary.org/wiki/%CE%BB%CF%8C%CE%B3%CE%BF%CF%82
+

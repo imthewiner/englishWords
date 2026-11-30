@@ -1,0 +1,648 @@
+[
+  {
+    "id": "trans",
+    "kind": "prefix",
+    "form": "trans-",
+    "variants": [
+      "trans"
+    ],
+    "meaning": "横过；越过；转移",
+    "language": "拉丁语",
+    "origin": "借自拉丁 trans-（“横过、越过、在彼侧”），可上溯原始意大利语 *trāns。它是英语中构词力最强的方位前缀之一。",
+    "chain": [
+      "PIE *terh₂-（穿过）",
+      "原始意大利语 *trāns",
+      "拉丁 trans-",
+      "英语 trans-"
+    ]
+  },
+  {
+    "id": "pre",
+    "kind": "prefix",
+    "form": "pre-",
+    "variants": [
+      "pre"
+    ],
+    "meaning": "在前；预先",
+    "language": "拉丁语",
+    "origin": "经中古英语 pre- 借自拉丁 prae-，来自介词 prae（“在前、预先”）。",
+    "chain": [
+      "PIE *preh₂-（在前）",
+      "拉丁 prae",
+      "拉丁 prae-",
+      "英语 pre-"
+    ]
+  },
+  {
+    "id": "re",
+    "kind": "prefix",
+    "form": "re-",
+    "variants": [
+      "re"
+    ],
+    "meaning": "回；再；反",
+    "language": "拉丁语",
+    "origin": "经古法语、中古英语 re- 来自拉丁 re- / red-（“向后、重新、相反”）。它取代了英语本土的 ed-、eft-、with- 等同类前缀。",
+    "chain": [
+      "原始意大利语 *wre-",
+      "拉丁 re-",
+      "古法语 re-",
+      "英语 re-"
+    ]
+  },
+  {
+    "id": "sub",
+    "kind": "prefix",
+    "form": "sub-",
+    "variants": [
+      "sub",
+      "suc",
+      "suf",
+      "sup",
+      "sus",
+      "su"
+    ],
+    "meaning": "在下；次级；副",
+    "language": "拉丁语",
+    "origin": "来自拉丁 sub（“在……之下”）。在 c 前作 suc-，f 前作 suf-，p 前作 sup-，s 前作 sus-。与希腊 hypo- 同源，是其后缀双重形式。",
+    "chain": [
+      "PIE *upó（在下）",
+      "原始意大利语 *supo",
+      "拉丁 sub",
+      "英语 sub-"
+    ]
+  },
+  {
+    "id": "con",
+    "kind": "prefix",
+    "form": "con-",
+    "variants": [
+      "con",
+      "com",
+      "col",
+      "cor",
+      "co"
+    ],
+    "meaning": "共同；一起；加强",
+    "language": "拉丁语",
+    "origin": "来自拉丁 cum（“与、一起”）的复合形式。在 b/p/m 前同化为 com-，l 前作 col-，r 前作 cor-，元音前作 co-。",
+    "chain": [
+      "PIE *ḱóm（与）",
+      "原始意大利语 *kom",
+      "拉丁 con-",
+      "英语 con-"
+    ]
+  },
+  {
+    "id": "dis",
+    "kind": "prefix",
+    "form": "dis-",
+    "variants": [
+      "dis",
+      "dif",
+      "di"
+    ],
+    "meaning": "分开；否定；相反",
+    "language": "拉丁语",
+    "origin": "经古法语 des- 与拉丁 dis- 进入英语，源自原始印欧语 *dwís。在 f 前作 dif-，部分词中简作 di-。它与 bis-、twi- 同源，常与另源前缀 dys- 混淆。",
+    "chain": [
+      "PIE *dwís（分开）",
+      "拉丁 dis-",
+      "古法语 des-",
+      "英语 dis-"
+    ]
+  },
+  {
+    "id": "de",
+    "kind": "prefix",
+    "form": "de-",
+    "variants": [
+      "de"
+    ],
+    "meaning": "向下；离开；去除",
+    "language": "拉丁语",
+    "origin": "经古法语借自拉丁 dē-，来自介词 dē（“从……而下、关于”）。其“去除、降低”义在英语中最为能产。",
+    "chain": [
+      "PIE *de（向下）",
+      "拉丁 dē",
+      "古法语 de-",
+      "英语 de-"
+    ]
+  },
+  {
+    "id": "pro",
+    "kind": "prefix",
+    "form": "pro-",
+    "variants": [
+      "pro"
+    ],
+    "meaning": "向前；在前；支持",
+    "language": "拉丁语",
+    "origin": "来自拉丁 prō（“为了、在……之前”），源自原始意大利语 *prō、原始印欧语 *pró。",
+    "chain": [
+      "PIE *per-（前）",
+      "PIE *pró",
+      "拉丁 prō",
+      "英语 pro-"
+    ]
+  },
+  {
+    "id": "ex",
+    "kind": "prefix",
+    "form": "ex-",
+    "variants": [
+      "ex",
+      "e",
+      "ef"
+    ],
+    "meaning": "出；向外；前任",
+    "language": "拉丁语",
+    "origin": "经中古法语借自拉丁 ex（“从……出”），源自原始印欧语 *eǵʰs。在 f 前作 ef-，在辅音前常简作 e-。",
+    "chain": [
+      "PIE *eǵʰs（出）",
+      "拉丁 ex",
+      "中古法语 ex-",
+      "英语 ex-"
+    ]
+  },
+  {
+    "id": "in_loc",
+    "kind": "prefix",
+    "form": "in-（内）",
+    "variants": [
+      "in",
+      "im",
+      "il",
+      "ir"
+    ],
+    "meaning": "在内；进入",
+    "language": "拉丁语／日耳曼语",
+    "origin": "英语中这一形式有两个来源：本土的 in- 来自古英语 in-、原始日耳曼语 *in、原始印欧语 *h₁én；拉丁借词中的 in- 则来自拉丁介词 in。二者拼写与“在内、进入”义重合，遂合流。",
+    "chain": [
+      "PIE *h₁én（在内）",
+      "古英语 in-",
+      "拉丁 in-",
+      "英语 in-（内）"
+    ]
+  },
+  {
+    "id": "in_neg",
+    "kind": "prefix",
+    "form": "in-（不）",
+    "variants": [
+      "in",
+      "im",
+      "il",
+      "ir"
+    ],
+    "meaning": "不；无；非",
+    "language": "拉丁语",
+    "origin": "借自拉丁 in-（“不”），多经法语进入英语（incapable、impossible）。它与本土的 un- 同出原始印欧语 *n̥-，是同一否定的两支：in- 多接拉丁词干，un- 多接英语本族词。",
+    "chain": [
+      "PIE *n̥-（否定）",
+      "拉丁 in-（不）",
+      "法语/英语 in-",
+      "英语 in-（不）"
+    ]
+  },
+  {
+    "id": "inter",
+    "kind": "prefix",
+    "form": "inter-",
+    "variants": [
+      "inter"
+    ],
+    "meaning": "在……之间；相互",
+    "language": "拉丁语",
+    "origin": "借自拉丁 inter-，来自介词 inter（“在……之间”），源自原始印欧语 *h₁n̥tér。",
+    "chain": [
+      "PIE *h₁én（在内）",
+      "PIE *h₁n̥tér",
+      "拉丁 inter",
+      "英语 inter-"
+    ]
+  },
+  {
+    "id": "anti",
+    "kind": "prefix",
+    "form": "anti-",
+    "variants": [
+      "anti"
+    ],
+    "meaning": "反对；对抗；替代",
+    "language": "古希腊语",
+    "origin": "来自希腊 ἀντι-（anti-，“对着、反对”）。与古英语 and-（“反对”）、德语 ent- 同源，是 ante- 与 un- 的双重形式。",
+    "chain": [
+      "PIE *h₂ent-（前）",
+      "希腊 ἀντί",
+      "ἀντι-",
+      "英语 anti-"
+    ]
+  },
+  {
+    "id": "un",
+    "kind": "prefix",
+    "form": "un-",
+    "variants": [
+      "un"
+    ],
+    "meaning": "不；相反动作",
+    "language": "古英语",
+    "origin": "来自古英语 un-，经原始西日耳曼语、原始日耳曼语 *un-，上溯原始印欧语 *n̥-（否定）。它是英语本土最常用的否定前缀。",
+    "chain": [
+      "PIE *n̥-（否定）",
+      "原始日耳曼语 *un-",
+      "古英语 un-",
+      "英语 un-"
+    ]
+  },
+  {
+    "id": "non",
+    "kind": "prefix",
+    "form": "non-",
+    "variants": [
+      "non"
+    ],
+    "meaning": "非；不是；缺乏",
+    "language": "中古英语",
+    "origin": "来自中古英语 non-（“不、缺乏”），源自中古英语 non（“没有、并非任何”），与 none 同源，最终出自古英语 nān（“一个也不”）。",
+    "chain": [
+      "原始印欧语 *né（不）",
+      "古英语 nān",
+      "中古英语 non-",
+      "英语 non-"
+    ]
+  },
+  {
+    "id": "mis",
+    "kind": "prefix",
+    "form": "mis-",
+    "variants": [
+      "mis"
+    ],
+    "meaning": "错误地；坏地",
+    "language": "古英语",
+    "origin": "来自古英语 mis-，经原始西日耳曼语 *missa-、原始日耳曼语 *missa-（“错误地、坏地”），与 miss 同源。",
+    "chain": [
+      "原始日耳曼语 *missa-",
+      "古英语 mis-",
+      "中古英语 mis-",
+      "英语 mis-"
+    ]
+  },
+  {
+    "id": "ad",
+    "kind": "prefix",
+    "form": "ad-",
+    "variants": [
+      "ad",
+      "ac",
+      "af",
+      "ag",
+      "al",
+      "ap",
+      "ar",
+      "as",
+      "at",
+      "a"
+    ],
+    "meaning": "向；朝；附加",
+    "language": "拉丁语",
+    "origin": "借自拉丁 ad（“向、朝”）。为便于发音，在后续辅音前发生同化：ac-、af-、ag-、al-、ap-、ar-、as-、at-，部分词中简作 a-。",
+    "chain": [
+      "PIE *h₂éd（向）",
+      "原始意大利语 *ad",
+      "拉丁 ad-",
+      "英语 ad-"
+    ]
+  },
+  {
+    "id": "ob",
+    "kind": "prefix",
+    "form": "ob-",
+    "variants": [
+      "ob",
+      "oc",
+      "of",
+      "op"
+    ],
+    "meaning": "对着；反对；阻碍",
+    "language": "拉丁语",
+    "origin": "借自拉丁 ob-（“对着、由于、反对”）。在 c 前作 oc-，f 前作 of-，p 前作 op-。",
+    "chain": [
+      "拉丁 ob",
+      "拉丁 ob-",
+      "英语 ob-"
+    ]
+  },
+  {
+    "id": "per",
+    "kind": "prefix",
+    "form": "per-",
+    "variants": [
+      "per"
+    ],
+    "meaning": "穿过；彻底；自始至终",
+    "language": "拉丁语",
+    "origin": "借自拉丁 per 与 per-（“穿过、经由、彻底”），源自原始印欧语 *pér。",
+    "chain": [
+      "PIE *per-（穿过）",
+      "拉丁 per",
+      "拉丁 per-",
+      "英语 per-"
+    ]
+  },
+  {
+    "id": "bi",
+    "kind": "prefix",
+    "form": "bi-",
+    "variants": [
+      "bi"
+    ],
+    "meaning": "二；双；两",
+    "language": "拉丁语",
+    "origin": "借自拉丁 bi-，来自原始意大利语 *dwi-、原始印欧语 *dwi-（“二”）。与 twi-、di- 同源。",
+    "chain": [
+      "PIE *dwi-（二）",
+      "原始意大利语 *dwi-",
+      "拉丁 bi-",
+      "英语 bi-"
+    ]
+  },
+  {
+    "id": "tion",
+    "kind": "suffix",
+    "form": "-tion",
+    "variants": [
+      "tion",
+      "sion",
+      "ation",
+      "ition",
+      "ion"
+    ],
+    "meaning": "名词后缀：动作、结果、状态",
+    "language": "拉丁语",
+    "origin": "经古法语 -tion 借自拉丁 -tiō（属格 -tiōnis）。中古英语原写作 -cioun，后受中古法语 -tion 与拉丁原拼法影响，定型为 -tion。",
+    "chain": [
+      "拉丁 -tiō",
+      "古法语 -tion",
+      "中古英语 -cioun/-tion",
+      "英语 -tion"
+    ]
+  },
+  {
+    "id": "ment_suf",
+    "kind": "suffix",
+    "form": "-ment",
+    "variants": [
+      "ment"
+    ],
+    "meaning": "名词后缀：行为、结果、手段",
+    "language": "拉丁语",
+    "origin": "经古法语 -ment 来自拉丁 -mentum（工具/结果名词后缀），中古英语已大量使用。",
+    "chain": [
+      "PIE *-mn̥（名词后缀）",
+      "拉丁 -mentum",
+      "古法语 -ment",
+      "英语 -ment"
+    ]
+  },
+  {
+    "id": "able",
+    "kind": "suffix",
+    "form": "-able",
+    "variants": [
+      "able",
+      "ible"
+    ],
+    "meaning": "形容词后缀：能……的；可……的",
+    "language": "拉丁语",
+    "origin": "经古法语 -able 来自拉丁 -ābilis（-a-/-i- + -bilis“能被……的”）。-ible 是其在拉丁 i- 词干上的变体。",
+    "chain": [
+      "PIE *-dʰlom（工具）",
+      "拉丁 -bilis / -ābilis",
+      "古法语 -able",
+      "英语 -able"
+    ]
+  },
+  {
+    "id": "ive",
+    "kind": "suffix",
+    "form": "-ive",
+    "variants": [
+      "ive"
+    ],
+    "meaning": "形容词后缀：有……性质的",
+    "language": "拉丁语",
+    "origin": "经盎格鲁-诺曼语 -if 来自拉丁 -īvus。14 世纪前借词多作 -if，后受新拉丁语影响改为 -ive。",
+    "chain": [
+      "PIE *-iHwós",
+      "拉丁 -īvus",
+      "古法语 -if",
+      "英语 -ive"
+    ]
+  },
+  {
+    "id": "ous",
+    "kind": "suffix",
+    "form": "-ous",
+    "variants": [
+      "ous"
+    ],
+    "meaning": "形容词后缀：充满……的",
+    "language": "拉丁语",
+    "origin": "经古法语 -ous/-us 来自拉丁 -ōsus（“充满……的”），与 -ose 为双重形式。",
+    "chain": [
+      "拉丁 -ōsus",
+      "古法语 -ous",
+      "中古英语 -ous",
+      "英语 -ous"
+    ]
+  },
+  {
+    "id": "al",
+    "kind": "suffix",
+    "form": "-al",
+    "variants": [
+      "al"
+    ],
+    "meaning": "形容词后缀：……的；与……有关",
+    "language": "拉丁语",
+    "origin": "来自拉丁形容词后缀 -ālis，或经法语 -el/-al 进入英语。与 -ar 为远亲双重形式。",
+    "chain": [
+      "拉丁 -ālis",
+      "法语 -al",
+      "中古英语 -al",
+      "英语 -al"
+    ]
+  },
+  {
+    "id": "ic",
+    "kind": "suffix",
+    "form": "-ic",
+    "variants": [
+      "ic"
+    ],
+    "meaning": "形容词后缀：……的；属于……的",
+    "language": "拉丁语／希腊语",
+    "origin": "经古法语 -ique 来自拉丁 -icus，再上溯原始印欧语 *-kos（构成“具有……特征”的形容词）。希腊 -ικός 同源。",
+    "chain": [
+      "PIE *-kos",
+      "拉丁 -icus",
+      "古法语 -ique",
+      "英语 -ic"
+    ]
+  },
+  {
+    "id": "ity",
+    "kind": "suffix",
+    "form": "-ity",
+    "variants": [
+      "ity"
+    ],
+    "meaning": "名词后缀：性质、状态",
+    "language": "拉丁语",
+    "origin": "经古法语 -ite 来自拉丁 -itās（属格 -itātis），源自原始印欧语 *-teh₂ts。",
+    "chain": [
+      "PIE *-teh₂ts",
+      "拉丁 -itās",
+      "古法语 -ite",
+      "英语 -ity"
+    ]
+  },
+  {
+    "id": "ize",
+    "kind": "suffix",
+    "form": "-ize",
+    "variants": [
+      "ize",
+      "ise"
+    ],
+    "meaning": "动词后缀：使……化；使成为",
+    "language": "古希腊语",
+    "origin": "经中古法语 -iser、晚期拉丁 -izāre 来自希腊 -ίζω（-ízō）。英式英语常用 -ise，美式多用 -ize。",
+    "chain": [
+      "PIE *-idyé-",
+      "希腊 -ίζω",
+      "晚期拉丁 -izāre",
+      "英语 -ize"
+    ]
+  },
+  {
+    "id": "ify",
+    "kind": "suffix",
+    "form": "-ify",
+    "variants": [
+      "ify"
+    ],
+    "meaning": "动词后缀：使……；使成为",
+    "language": "拉丁语",
+    "origin": "经古法语 -ifier 来自拉丁 -ificāre，即 -i- + -ficāre（facere“做”的复合形式），本义“使成为”。",
+    "chain": [
+      "PIE *dʰeh₁-（做）",
+      "拉丁 -ficus / -ficāre",
+      "古法语 -ifier",
+      "英语 -ify"
+    ]
+  },
+  {
+    "id": "er",
+    "kind": "suffix",
+    "form": "-er",
+    "variants": [
+      "er"
+    ],
+    "meaning": "名词后缀：做……的人或物",
+    "language": "古英语／拉丁语",
+    "origin": "本土的 -er 来自古英语 -ere、原始日耳曼语 *-ārijaz，更早借自拉丁 -ārius；拉丁来源的 -or、-ar 也表施事，三者在英语中并存。",
+    "chain": [
+      "拉丁 -ārius",
+      "原始日耳曼语 *-ārijaz",
+      "古英语 -ere",
+      "英语 -er"
+    ]
+  },
+  {
+    "id": "ism",
+    "kind": "suffix",
+    "form": "-ism",
+    "variants": [
+      "ism"
+    ],
+    "meaning": "名词后缀：主义、学说、行为",
+    "language": "古希腊语",
+    "origin": "来自希腊 -ισμός（-ismós），由动词后缀 -ίζω 与名词后缀 -μός 构成，经拉丁、法语进入英语，表示学说、制度或行为。",
+    "chain": [
+      "希腊 -ίζω + -μός",
+      "希腊 -ισμός",
+      "拉丁/法语 -ismus/-isme",
+      "英语 -ism"
+    ]
+  },
+  {
+    "id": "ure",
+    "kind": "suffix",
+    "form": "-ure",
+    "variants": [
+      "ure"
+    ],
+    "meaning": "名词后缀：行为、结果",
+    "language": "拉丁语",
+    "origin": "经古法语 -ure 来自拉丁 -(ā)tūra（未来分词 -tūrus 的名词化），表示行为或结果。",
+    "chain": [
+      "拉丁 -tūra",
+      "古法语 -ure",
+      "中古英语 -ure",
+      "英语 -ure"
+    ]
+  },
+  {
+    "id": "ist",
+    "kind": "suffix",
+    "form": "-ist",
+    "variants": [
+      "ist"
+    ],
+    "meaning": "名词后缀：……者；……家",
+    "language": "古希腊语",
+    "origin": "经拉丁 -ista、古法语 -iste 来自希腊 -ιστής（-istḗs），由 -ίζω（-ize）与施事后缀 -τής 构成。",
+    "chain": [
+      "希腊 -ίζω + -τής",
+      "希腊 -ιστής",
+      "拉丁 -ista",
+      "英语 -ist"
+    ]
+  },
+  {
+    "id": "ics",
+    "kind": "suffix",
+    "form": "-ics",
+    "variants": [
+      "ics"
+    ],
+    "meaning": "名词后缀：……学；……研究",
+    "language": "古希腊语",
+    "origin": "由 -ic 加复数 -s 构成，模仿希腊中性复数 -ικά（如 τὰ φυσικά“自然之事”），后用来命名学科。",
+    "chain": [
+      "希腊 -ικός / -ικά",
+      "拉丁 -ica",
+      "英语 -ics"
+    ]
+  },
+  {
+    "id": "ate",
+    "kind": "suffix",
+    "form": "-ate",
+    "variants": [
+      "ate"
+    ],
+    "meaning": "动词／形容词后缀：使……；具有……的",
+    "language": "拉丁语",
+    "origin": "15世纪借自拉丁 -ātus，即第一变位动词的完成被动分词词尾，也用来由名词构成分词性形容词。中古英语早期借入的拉丁分词形容词多保留原形，-ate 作为能产后缀是后来定型的。",
+    "chain": [
+      "拉丁 -ātus（完成被动分词）",
+      "中古英语 -at/-ate",
+      "英语 -ate"
+    ]
+  }
+]

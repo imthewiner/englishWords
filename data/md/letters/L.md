@@ -1,0 +1,35 @@
+# 字母 L
+
+> 赶牛刺棒；牧杖
+
+## 起源
+
+腓尼基字母 lamed 可能描绘赶牛的刺棒或牧杖。希腊人借作 lambda，经伊特鲁里亚传入拉丁，成为 L。
+
+## 形制演变
+
+1. 埃及圣书体 — 𓌅 — 刺棒
+2. 腓尼基 — 𐤋 — lamed
+3. 古希腊 — Λ — lambda
+4. 伊特鲁里亚 — 𐌋 — 
+5. 拉丁 — L — 
+
+## 含义
+
+赶牛刺棒；牧杖
+
+## 证据原文
+
+> From the Etruscan letter 𐌋 (l, “el”), from the Ancient Greek letter Λ (L, “lambda”), derived from the Phoenician letter 𐤋 (l, “lamed”), from the Egyptian hieroglyph 𓌅.
+
+来源：en.wiktionary.org / L · 社区·非官方 · 抓取于 2026-11-30 · 链接：https://en.wiktionary.org/wiki/L
+
+> Egyptian hieroglyph Phoenician lamedh Western Greek Lambda Etruscan L Latin L Lamedh may have come from a pictogram of an ox goad or cattle prod. Some have suggested that it represents a shepherd's staff. "ℓ" redirects here. For the azimuthal quantum number, see Azimuthal quantum number. In most sans-serif typefaces, the lowercase letter ⟨l⟩ (ell), written as the glyph l, may be difficult to distinguish from the uppercase letter ⟨I⟩ (eye), written as the glyph I); in some serif typefaces, the glyph l may be confused with the glyph 1, the digit one. To avoid such confusion, some newer computer fonts (such as Trebuchet MS) have a finial, a curve to the right at the bottom of the lowercase …
+
+来源：en.wikipedia.org / L · 社区·非官方 · 抓取于 2026-11-30
+
+## 以该字母开头的词根
+
+- [leg](leg.md) — 收集；挑选；读
+- [lingu](lingu.md) — 舌头；语言
+- [log](log.md) — 言词；道理；学科

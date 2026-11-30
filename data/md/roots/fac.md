@@ -1,0 +1,32 @@
+# 词根 fac
+
+> 拉丁语 facere — 做；造
+
+## 词源
+
+拉丁 facere（做、造）来自原始印欧语 *dʰeh₁k-“放置、做”，是 *dʰeh₁- 的扩展形式。英语 -fy/-ify 中的 -fic 正是它的弱化形式；其被动 fierī 则来自另一词根。
+
+## 演变链
+
+1. PIE *dʰeh₁-（放置）
+2. 原始意大利语 *fakjō
+3. 拉丁 facere
+4. 英语 -fect / -fic
+
+## 相关单词（6）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| effect | n. | 效果；影响 | ef + **fect** |
+| infect | v. | 感染；传染 | in + **fect** |
+| facile | adj. | 容易的；表面的 | **fac** + ile |
+| factory | n. | 工厂 | **fact** + ory |
+| perfect | adj. | 完美的 | per + **fect** |
+| manufacture | v./n. | 制造；产品 | manu + **fact** + ure |
+
+## 证据原文
+
+> Inherited from Proto-Italic *fakjō, from Proto-Indo-European *dʰh₁k-yé-ti (“to put, place”). Doublet of -ficō. The passive voice is suppletively provided by the etymologically unrelated fīō (“to become”).
+
+来源：en.wiktionary.org / facio · 社区·非官方 · 抓取于 2026-11-30 · 链接：https://en.wiktionary.org/wiki/facio
+
