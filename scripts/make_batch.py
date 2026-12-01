@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import random
 import sqlite3
 import sys
 
@@ -67,7 +68,35 @@ def main() -> int:
     p.add_argument("--index", type=int, default=0, help="批次序号，从 1 开始；0 表示不写批次文件")
     p.add_argument("--count", type=int, default=200)
     p.add_argument("--report", action="store_true")
+    p.add_argument("--sample", default="", help="跨字母分层抽样，如 c,m,s,t：每个前缀各取 --count 个词")
+    p.add_argument("--out", default="", help="输出文件（默认 batch-NNN.txt）")
+    p.add_argument("--seed", type=int, default=20261201, help="抽样随机种子，保证可复现")
     args = p.parse_args()
+
+    if args.sample:
+        master = load_master(args.master)
+        words, research = db_sets()
+        info = report(master, words, research)
+        all_research: set[str] = set()
+        for s in research.values():
+            all_research |= s
+        picked: list[str] = []
+        per: dict[str, int] = {}
+        rng = random.Random(args.seed)
+        for prefix in [x.strip().lower() for x in args.sample.split(",") if x.strip()]:
+            bucket = [w for w in master if w.startswith(prefix) and w not in words and w not in all_research]
+            take = rng.sample(bucket, min(args.count, len(bucket)))
+            take.sort()
+            picked += take
+            per[prefix] = len(take)
+        out = args.out or os.path.join(BATCH_DIR, "sample-001.txt")
+        with open(out, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(picked) + "\n")
+        info["sample_file"] = os.path.relpath(out, ROOT).replace("\\", "/")
+        info["sample_size"] = len(picked)
+        info["per_prefix"] = per
+        print(json.dumps(info, ensure_ascii=False, indent=2))
+        return 0
 
     master = load_master(args.master)
     words, research = db_sets()
