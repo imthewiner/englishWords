@@ -1,0 +1,51 @@
+{
+  "create": [
+    {
+      "id": "a",
+      "form": "a",
+      "type": "prefix",
+      "df": 75
+    },
+    {
+      "id": "gram.root",
+      "form": "gram",
+      "type": "root",
+      "df": 39
+    },
+    {
+      "id": "meter.root",
+      "form": "meter",
+      "type": "root",
+      "df": 33
+    },
+    {
+      "id": "al.prefix",
+      "form": "al",
+      "type": "prefix",
+      "df": 5
+    },
+    {
+      "id": "mon.root",
+      "form": "mon",
+      "type": "root",
+      "df": 3
+    },
+    {
+      "id": "s.prefix",
+      "form": "s",
+      "type": "prefix",
+      "df": 1
+    }
+  ],
+  "sgraffito_fix": [
+    {
+      "seq": 0,
+      "surface": "s",
+      "from": "suffix",
+      "to": "prefix",
+      "new_mid": "s.prefix"
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261201-211619",
+  "entries_after": 5203
+}

@@ -106,18 +106,25 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
     low = word.lower()
     n = len(low)
     INF = (10 ** 6, 0)
-    # best[i] = (未覆盖字母数, -已匹配字母数, 片段列表)
-    best: list[tuple[int, int, list[dict]] | None] = [None] * (n + 1)
-    best[0] = (0, 0, [])
+    # best[i] = (未覆盖字母数, -已匹配字母数, -片段数, 片段列表)
+    # 第三项用于平局裁决：覆盖与匹配长度都相同时，优先更细的分解
+    # （否则 abnormal 会被整词 normal 吃掉，得不到 ab|norm|al）。
+    best: list[tuple[int, int, int, list[dict]] | None] = [None] * (n + 1)
+    best[0] = (0, 0, 0, [])
     for i in range(n):
         cur = best[i]
         if cur is None:
             continue
-        uncovered, neg_matched, pieces = cur
+        uncovered, neg_matched, neg_parts, pieces = cur
         # 1) 单字母未匹配
-        cand = (uncovered + 1, neg_matched, pieces + [{"surface": low[i], "id": None, "type": "link"}])
+        cand = (
+            uncovered + 1,
+            neg_matched,
+            neg_parts - 1,
+            pieces + [{"surface": low[i], "id": None, "type": "link"}],
+        )
         nxt = best[i + 1]
-        if nxt is None or (cand[0], cand[1]) < (nxt[0], nxt[1]):
+        if nxt is None or cand[:3] < nxt[:3]:
             best[i + 1] = cand
         # 2) 词素匹配
         for form, mid, typ in catalog:
@@ -129,14 +136,22 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
                 continue
             if typ == "root" and len(form) < 3:
                 continue
+            # 禁止自匹配（维护者 2026-12-01）：一个词不得以自身作为唯一部件
+            if i == 0 and i + len(form) == n and form == low:
+                continue
             j = i + len(form)
-            cand = (uncovered, neg_matched - len(form), pieces + [{"surface": word[i:j], "id": mid, "type": typ}])
+            cand = (
+                uncovered,
+                neg_matched - len(form),
+                neg_parts - 1,
+                pieces + [{"surface": word[i:j], "id": mid, "type": typ}],
+            )
             nxt = best[j]
-            if nxt is None or (cand[0], cand[1]) < (nxt[0], nxt[1]):
+            if nxt is None or cand[:3] < nxt[:3]:
                 best[j] = cand
     if best[n] is None:
         return [], 0.0
-    uncovered, neg_matched, raw = best[n]
+    uncovered, neg_matched, _neg_parts, raw = best[n]
     # 合并连续未匹配字符
     merged: list[dict] = []
     for p in raw:
@@ -144,6 +159,10 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
             merged[-1]["surface"] += p["surface"]
         else:
             merged.append(p)
+    # 禁止自匹配（维护者 2026-12-01）：单部件且该部件就是整词本身，判切分失败，
+    # 不再让「词形自己当词根」吃满覆盖率（abnormal→abnormal 这类退化）。
+    if len(merged) == 1 and merged[0].get("id") and str(merged[0]["surface"]).lower() == low:
+        return [], 0.0
     coverage = (-neg_matched) / max(n, 1)
     return merged, coverage
 

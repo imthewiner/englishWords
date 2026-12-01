@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | economics | noun |  | economic + **s** |
 | liturgics | noun |  | liturgic + **s** |
 | sometimes | adv |  | sometime + **s** |
-| sgraffito | noun |  | **s** + graffito |
 | jackanapes | noun |  | jackanape + **s** |
 | ballistics | noun |  | ballistic + **s** |
 | hereabouts | adv |  | hereabout + **s** |

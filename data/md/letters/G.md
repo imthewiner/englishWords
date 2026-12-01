@@ -146,6 +146,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gradation](gradation.md) — 
 - [graffito](graffito.md) — 
 - [graft](graft.md) — 
+- [gram](gram.root.md) — 
 - [gramme](gramme.md) — 
 - [grand](grand.md) — 
 - [granite](granite.md) — 
