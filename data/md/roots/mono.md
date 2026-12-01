@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（31）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | monolith | noun |  | **mono** + lith |
 | monogram | noun |  | **mono** + gram |
 | monocarp | noun |  | **mono** + carp |
+| monogamy | noun |  | **mono** + gamy |
+| monotype | noun |  | **mono** + type |
 | monologue | n. | 独白 | **mono** + log + ue |
 | monocracy |  |  | **mono** + crac + y |
 | monomania | noun |  | **mono** + man + ia |
@@ -36,18 +38,27 @@
 | monogenic | adj |  | **mono** + genic |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
 | monophonic | adj |  | **mono** + phon + ic |
+| monogamous | adj |  | **mono** + gamous |
 | monohydrate | noun |  | **mono** + hydr + ate |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
 | monoplane | adj |  | **mono** + plane |
 | monoploid | adj |  | **mono** + ploid |
 | monophony | noun |  | **mono** + phony |
+| monotypic |  |  | **mono** + typic |
 | monochrome | noun |  | **mono** + chrome |
 | monotheist | noun |  | **mono** + theist |
 | monovalent | adj |  | **mono** + valent |
 | monoplegia | noun |  | **mono** + plegia |
 | monoclinal | adj |  | **mono** + clinal |
+| monohybrid | noun |  | **mono** + hybrid |
+| monotheism | noun |  | **mono** + theism |
 | monometallic | adj |  | **mono** + metallic |
+| mononucleate | adj |  | **mono** + nucleate |
+| monosyllabic | noun |  | **mono** + syllabic |
+| monosyllable | noun |  | **mono** + syllable |
+| monocotyledon | noun |  | **mono** + cotyledon |
+| monomorphemic | adj |  | **mono** + morphemic |
 | monochromatism | noun |  | **mono** + chromatism |
 
 ## 证据原文

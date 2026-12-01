@@ -9,11 +9,18 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| carbonyl | noun |  | **carbon** + yl |
 | carbonize | verb |  | **carbon** + ize |
+| carbonate | verb |  | **carbon** + ate |
+| carbonise | verb |  | **carbon** + ise |
+| carbonous | adj |  | **carbon** + ous |
+| radiocarbon | noun |  | radio + **carbon** |
+| carbonaceous | adj |  | **carbon** + aceous |
+| carbonization | noun |  | **carbon** + ization |
 
 ## 证据原文
 

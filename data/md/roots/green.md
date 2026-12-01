@@ -9,11 +9,21 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| greens | noun |  | **green** + s |
+| greenly | adv |  | **green** + ly |
+| greenish | adj |  | **green** + ish |
+| greenway | noun |  | **green** + way |
 | greenling | noun |  | **green** + ling |
+| greenback | noun |  | **green** + back |
+| greenhorn | noun |  | **green** + horn |
+| greenness | noun |  | **green** + ness |
+| greenside | adj |  | **green** + side |
+| greenhouse | noun |  | **green** + house |
+| wintergreen | noun |  | winter + **green** |
 
 ## 证据原文
 

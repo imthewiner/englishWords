@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | internality | noun |  | **internal** + ity |
+| internalise | verb |  | **internal** + ise |
+| internalize | verb |  | **internal** + ize |
+| internalization | noun |  | **internal** + ization |
 
 ## 证据原文
 

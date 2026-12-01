@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| indispensable | noun |  | in + **dispensable** |
 | dispensableness | noun |  | **dispensable** + ness |
 
 ## 证据原文

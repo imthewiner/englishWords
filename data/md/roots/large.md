@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| enlarge | verb |  | en + **large** |
+| largely | adv |  | **large** + ly |
 | overlarge | adj |  | over + **large** |
+| largeness | noun |  | **large** + ness |
 
 ## 证据原文
 

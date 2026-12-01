@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bender | noun |  | **bend** + er |
 | unbend | verb |  | un + **bend** |
+| prebend | verb |  | pre + **bend** |
 | bendability | noun |  | **bend** + ability |
 
 ## 证据原文

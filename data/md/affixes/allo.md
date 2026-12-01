@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | allopathic | adj |  | **allo** + pathic |
 | allomerous | adj |  | **allo** + merous |
 | allogamous |  |  | **allo** + gamous |
+| allogeneic |  |  | **allo** + gene + ic |
+| allotropic | adj |  | **allo** + tropic |
 | allotropism | noun |  | **allo** + tropism |
 | allochronic |  |  | **allo** + chronic |
 | alloantibody |  |  | **allo** + antibody |

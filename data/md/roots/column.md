@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| columned | adj |  | **column** + ed |
+| columnist | noun |  | **column** + ist |
 | columnlike | adj |  | **column** + like |
 | columniform | adj |  | **column** + iform |
 

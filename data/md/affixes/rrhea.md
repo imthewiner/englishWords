@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | menorrhea | noun |  | meno + **rrhea** |
 | rhinorrhea | noun |  | rhino + **rrhea** |
 | amenorrhea | noun |  | a + meno + **rrhea** |
+| leukorrhea | noun |  | leuko + **rrhea** |
 | steatorrhea | noun |  | steato + **rrhea** |
 
 ## 证据原文

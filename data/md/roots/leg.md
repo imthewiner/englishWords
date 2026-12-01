@@ -13,7 +13,7 @@
 3. 拉丁 legere
 4. 英语 -lect
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | dialect | noun |  | di + a + **lect** |
 | legless | adj |  | **leg** + less |
 | leglike | adj |  | **leg** + like |
+| foreleg | noun |  | fore + **leg** |
 | electrograph | noun |  | e + **lect** + ro + graph |
 | electrometer | noun |  | e + **lect** + ro + meter |
 

@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（114）
+## 相关单词（132）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,9 @@
 | photic | adj |  | phot + **ic** |
 | enolic | adj |  | enol + **ic** |
 | lithic | adj |  | lith + **ic** |
+| acidic |  |  | acid + **ic** |
+| amebic | adj |  | ameb + **ic** |
+| aortic | adj |  | aort + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -47,6 +50,9 @@
 | mesonic | adj |  | meson + **ic** |
 | cometic | adj |  | comet + **ic** |
 | auxinic | adj |  | auxin + **ic** |
+| classic | adj |  | class + **ic** |
+| gastric | adj |  | gastr + **ic** |
+| splenic | adj |  | splen + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | pathetic | adj |  | path + et + **ic** |
@@ -61,6 +67,7 @@
 | tartaric | adj |  | tartar + **ic** |
 | neuronic | adj |  | neuron + **ic** |
 | acetylic |  |  | acetyl + **ic** |
+| symbolic | adj |  | symbol + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -101,6 +108,14 @@
 | collagenic | adj |  | collagen + **ic** |
 | alkahestic | adj |  | alkahest + **ic** |
 | cannibalic | adj |  | cannibal + **ic** |
+| allogeneic |  |  | allo + gene + **ic** |
+| alphabetic | adj |  | alphabet + **ic** |
+| electronic | adj |  | electron + **ic** |
+| epigastric | adj |  | epi + gastr + **ic** |
+| helminthic | adj |  | helminth + **ic** |
+| phosphoric | adj |  | phosphor + **ic** |
+| planktonic | adj |  | plankton + **ic** |
+| pyrolignic | adj |  | pyro + lign + **ic** |
 | allomorphic | adj |  | all + o + morph + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
@@ -110,6 +125,7 @@
 | cytoplastic | adj |  | cytoplast + **ic** |
 | batholithic | adj |  | batholith + **ic** |
 | pachydermic | adj |  | pachyderm + **ic** |
+| holographic | adj |  | holo + graph + **ic** |
 | orthographic | adj |  | orth + o + graph + **ic** |
 | polysemantic | adj |  | poly + se + man + t + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
@@ -122,9 +138,11 @@
 | blastocoelic | adj |  | blastocoel + **ic** |
 | specialistic | adj |  | specialist + **ic** |
 | centralistic | adj |  | centralist + **ic** |
+| ecclesiastic | adj |  | ecclesiast + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |
+| anthelminthic | adj |  | ant + helminth + **ic** |
 | propagandistic | adj |  | propagandist + **ic** |
 | collectivistic | adj |  | collectivist + **ic** |
 | boustrophedonic | adj |  | boustrophedon + **ic** |

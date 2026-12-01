@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | mixed | verb |  | **mix** + ed |
 | admix |  |  | ad + **mix** |
+| commix | verb |  | com + **mix** |
+| premix | noun |  | pre + **mix** |
+| mixology | noun |  | **mix** + ology |
 
 ## 证据原文
 

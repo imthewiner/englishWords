@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,13 @@
 | radiometer | noun |  | **radio** + meter |
 | radiolysis | noun |  | **radio** + lysis |
 | radiophonic | adj |  | **radio** + phonic |
+| radiocarbon | noun |  | **radio** + carbon |
+| radioactivity | noun |  | **radio** + activity |
+| radiolocation | noun |  | **radio** + location |
+| radiosensitive | adj |  | **radio** + sensitive |
+| radiotherapist | noun |  | **radio** + therapist |
+| radioprotection | noun |  | **radio** + protection |
+| radiocommunication | noun |  | **radio** + communication |
 
 ## 证据原文
 

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | metricise | verb |  | **metric** + ise |
+| metricate | verb |  | **metric** + ate |
+| metricize | verb |  | **metric** + ize |
 | bolometric | adj |  | bolo + **metric** |
 | allometric | adj |  | allo + **metric** |
 | photometric | adj |  | photo + **metric** |

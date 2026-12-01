@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sheepish | adj |  | **sheep** + ish |
+| sheepdog | noun |  | **sheep** + dog |
+| sheeprun | noun |  | **sheep** + run |
+| sheepfold | noun |  | **sheep** + fold |
+| sheeplike | adj |  | **sheep** + like |
 
 ## 证据原文
 

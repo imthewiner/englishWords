@@ -73,6 +73,7 @@ englishWords/
 │  ├─ reclassify_affixes.py     # 按白名单纠正误定型词缀（可 dry-run）
 │  ├─ build_polyvalent_roots.py # 同形词缀/词根建关联（两栖词形）
 │  ├─ publish_templates.py      # 按词缀型模板补词素并发布
+│  ├─ publish_etym_compose.py   # 按「词源构词式全等」发布（原文 A + B 与切分逐段一致）
 │  ├─ blocked_breakdown.py      # 模板词挡下原因分桶
 │  ├─ dp_sim.py                 # DP 切分模拟（--db 可指向旧库对比）
 │  ├─ validate_parts.py         # word_parts 与 entries 的角色一致性校验
@@ -329,6 +330,23 @@ python scripts/build_polyvalent_roots.py --apply      # 永远在 publish_templa
 - 同形既有 root 又有词缀、且词形本身是 `master.txt` 的独立词 → 一律互相关联，避免新造出的词缀条目把真词根挤出 DP 目录（`-flash` 曾把 `flash` 挤掉，`flashing` 退化成 `f|lash|ing`）。
 - `research.load_catalog` 只对**标了 `polyvalent` 的同形 root** 放行；未标记的（`ment`、`nes` 那类位置推断出来的假根）仍按原规则排除。
 - `publish_templates.py` 发布后会新建词缀条目，所以两栖关联这一步要**跟着再跑一次**，否则新同形会重新遮住词根。
+
+### 词源构词式全等（etym_compose）
+
+DP-only 切分整体太脏（40 条抽检错切 17.5%），不能整批发。但其中一类可以：**`etymology_en` 原文自己写出的构词式**（`ab- + norm + al`、`xantho- + -phyll`）拼接后正好等于该词，**且与 DP 切分逐段一致**（段数、顺序、词面全同）。这是 Wiktionary 写出来的拆分，不是 DP 猜的。
+
+```powershell
+python scripts/publish_etym_compose.py --dry-run     # 出漏斗、40 条跨字母抽检
+python scripts/publish_etym_compose.py --apply       # 备份 → 写库 → 导出
+```
+
+规则：
+
+- 证据 = 构词式全等，**不接受 etymon-only**（`etymon` 只证明词根在原文出现过，证明不了切在该位置）。
+- 结构门照旧：部件全在 `entries`、拼接全等、≥1 `root`、`morphemes_json` 非空、`word_parts` 行数 = 部件数。
+- 复合型（`_work/tpl_compound.jsonl` 列出的词）不进 `words`，只留探源展示。
+- 缺部件按位置补条目，`extra_json.provenance=etymology_expression`，允许 `df=1`。
+- 每条发布写 `admin_log(action='words.publish_etym_compose')`，并记 `research.note = evidence:etym_compose | quote: <词源首句>`，可逐条回溯。
 
 ---
 

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | faithful | adj |  | **faith** + ful |
 | faithless | adj |  | **faith** + less |
+| interfaith | adj |  | inter + **faith** |
 
 ## 证据原文
 

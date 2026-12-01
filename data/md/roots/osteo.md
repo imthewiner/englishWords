@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | osteoclast | noun |  | **osteo** + clast |
 | osteologist | noun |  | **osteo** + logist |
 | osteoclasis | noun |  | **osteo** + clasis |
+| osteomalacia | noun |  | **osteo** + malacia |
+| osteosarcoma | noun |  | **osteo** + sarcoma |
+| osteosclerosis | noun |  | **osteo** + sclerosis |
 
 ## 证据原文
 

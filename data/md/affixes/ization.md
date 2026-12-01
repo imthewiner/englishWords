@@ -9,12 +9,17 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（49）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| atomization | noun |  | atom + **ization** |
 | humanization | noun |  | human + **ization** |
 | moralization | noun |  | moral + **ization** |
+| civilization | name |  | civil + **ization** |
+| focalization | noun |  | focal + **ization** |
+| vaporization | noun |  | vapor + **ization** |
+| vitalization | noun |  | vital + **ization** |
 | symbolization | noun |  | symbol + **ization** |
 | socialization | noun |  | social + **ization** |
 | myelinization | noun |  | myelin + **ization** |
@@ -26,14 +31,37 @@
 | marbleization | noun |  | marble + **ization** |
 | tenderization | noun |  | tender + **ization** |
 | tribalization | noun |  | tribal + **ization** |
+| carbonization | noun |  | carbon + **ization** |
+| formalization | noun |  | formal + **ization** |
+| normalization | noun |  | normal + **ization** |
+| solemnization | noun |  | solemn + **ization** |
+| vulgarization | noun |  | vulgar + **ization** |
 | liberalization | noun |  | liberal + **ization** |
 | glamourization | noun |  | glamour + **ization** |
+| channelization | noun |  | channel + **ization** |
+| decimalization | noun |  | decimal + **ization** |
+| digitalization | noun |  | digital + **ization** |
+| federalization | noun |  | federal + **ization** |
+| keratinization | noun |  | keratin + **ization** |
+| neutralization | noun |  | neutral + **ization** |
+| popularization | noun |  | popular + **ization** |
+| regularization | noun |  | regular + **ization** |
 | destalinization | noun |  | de + stalin + **ization** |
 | familiarization | noun |  | familiar + **ization** |
 | exteriorization | noun |  | exterior + **ization** |
+| catheterization | noun |  | catheter + **ization** |
+| internalization | noun |  | internal + **ization** |
+| materialization | noun |  | material + **ization** |
+| nationalization | noun |  | national + **ization** |
+| rationalization | noun |  | rational + **ization** |
+| vascularization | noun |  | vascular + **ization** |
 | sectionalization | noun |  | sectional + **ization** |
+| spiritualization | noun |  | spiritual + **ization** |
 | conceptualization | noun |  | conceptual + **ization** |
+| particularization | noun |  | particular + **ization** |
+| sentimentalization | noun |  | sentimental + **ization** |
 | intellectualization | noun |  | intellectual + **ization** |
+| conventionalization | noun |  | conventional + **ization** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | metagenesis | noun |  | meta + **genesis** |
 | autogenesis | noun |  | auto + **genesis** |
 | cacogenesis | noun |  | caco + **genesis** |
+| abiogenesis |  |  | abio + **genesis** |
 | pathogenesis | noun |  | patho + **genesis** |
 | angiogenesis | noun |  | angio + **genesis** |
 | neurogenesis | noun |  | neuro + **genesis** |
@@ -30,6 +31,8 @@
 | haemogenesis | noun |  | haemo + **genesis** |
 | androgenesis | noun |  | andro + **genesis** |
 | hypnogenesis | noun |  | hypno + **genesis** |
+| amelogenesis | noun |  | amelo + **genesis** |
+| phylogenesis | noun |  | phylo + **genesis** |
 | morphogenesis | noun |  | morpho + **genesis** |
 | teratogenesis | noun |  | terato + **genesis** |
 | hematogenesis | noun |  | hemato + **genesis** |

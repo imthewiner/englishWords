@@ -9,11 +9,17 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| beaten | adj |  | **beat** + en |
+| beater | noun |  | **beat** + er |
+| upbeat | noun |  | up + **beat** |
 | offbeat | noun |  | off + **beat** |
+| beating | noun |  | **beat** + ing |
+| backbeat | noun |  | back + **beat** |
+| deadbeat | noun |  | dead + **beat** |
 
 ## 证据原文
 

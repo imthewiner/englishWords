@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cockeyed | adj |  | **cock** + eyed |
 | cocksure | adj |  | **cock** + sure |
+| woodcock | noun |  | wood + **cock** |
 
 ## 证据原文
 

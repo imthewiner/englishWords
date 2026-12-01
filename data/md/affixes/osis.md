@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,10 +21,13 @@
 | varicosis | noun |  | varic + **osis** |
 | onychosis | noun |  | onych + **osis** |
 | fluorosis | noun |  | fluor + **osis** |
+| ankylosis | noun |  | ankyl + **osis** |
+| psychosis | noun |  | psych + **osis** |
 | acanthosis |  |  | acanth + **osis** |
 | anthracosis | noun |  | anthrac + **osis** |
 | hydatidosis | noun |  | hydatid + **osis** |
 | aspergillosis | noun |  | aspergill + **osis** |
+| mucoviscidosis | noun |  | muco + viscid + **osis** |
 | hemochromatosis | noun |  | hemo + chromat + **osis** |
 
 ## 证据原文

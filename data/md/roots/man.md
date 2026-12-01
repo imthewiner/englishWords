@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（29）
+## 相关单词（64）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,11 +27,24 @@
 | cowman | noun |  | co + w + **man** |
 | manful | adj |  | **man** + ful |
 | coalman | noun |  | co + al + **man** |
+| landman | noun |  | land + **man** |
+| manhood | noun |  | **man** + hood |
+| manikin | noun |  | **man** + ikin |
+| manlike |  |  | **man** + like |
+| postman | noun |  | post + **man** |
 | superman | name |  | super + **man** |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
 | merman | noun |  | mer + **man** |
 | pigman | noun |  | pig + **man** |
+| airman | noun |  | air + **man** |
+| bagman | noun |  | bag + **man** |
+| busman | noun |  | bus + **man** |
+| cabman | noun |  | cab + **man** |
+| gunman | noun |  | gun + **man** |
+| lawman | noun |  | law + **man** |
+| potman | noun |  | pot + **man** |
+| seaman | noun |  | sea + **man** |
 | freeman | noun |  | free + **man** |
 | dustman | noun |  | dust + **man** |
 | sandman | noun |  | sand + **man** |
@@ -40,13 +53,35 @@
 | roadman | noun |  | road + **man** |
 | tollman | noun |  | toll + **man** |
 | seedman | noun |  | seed + **man** |
+| bellman | noun |  | bell + **man** |
+| fireman | noun |  | fire + **man** |
+| footman | noun |  | foot + **man** |
+| hangman | noun |  | hang + **man** |
+| lineman | noun |  | line + **man** |
+| maltman | noun |  | malt + **man** |
+| mankind | name |  | **man** + kind |
+| milkman | noun |  | milk + **man** |
+| newsman | noun |  | news + **man** |
+| plowman | noun |  | plow + **man** |
+| showman | noun |  | show + **man** |
+| woodman | noun |  | wood + **man** |
+| workman | noun |  | work + **man** |
+| yardman | noun |  | yard + **man** |
 | geomancy | noun |  | geo + **man** + cy |
 | soundman | noun |  | sound + **man** |
+| houseman | noun |  | house + **man** |
+| motorman | noun |  | motor + **man** |
+| trainman | noun |  | train + **man** |
+| woodsman | noun |  | woods + **man** |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
 | roundsman | noun |  | rounds + **man** |
+| stableman | noun |  | stable + **man** |
 | manuscript | n. | 手稿 | **manu** + script |
+| lighterman | noun |  | lighter + **man** |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
+| businessman | noun |  | business + **man** |
+| outdoorsman | noun |  | outdoors + **man** |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
 
 ## 证据原文

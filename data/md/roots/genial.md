@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| genially | adv |  | **genial** + ly |
 | geniality | noun |  | **genial** + ity |
+| congenial | adj |  | con + **genial** |
 
 ## 证据原文
 

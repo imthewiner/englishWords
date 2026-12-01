@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | assayer | noun |  | **assay** + er |
+| bioassay | noun |  | bio + **assay** |
+| immunoassay | noun |  | immuno + **assay** |
 
 ## 证据原文
 

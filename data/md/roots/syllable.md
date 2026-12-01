@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| trisyllable | noun |  | tri + **syllable** |
 | decasyllable | noun |  | deca + **syllable** |
+| monosyllable | noun |  | mono + **syllable** |
+| octosyllable | noun |  | octo + **syllable** |
+| polysyllable | noun |  | poly + **syllable** |
 
 ## 证据原文
 

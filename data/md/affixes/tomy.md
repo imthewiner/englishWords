@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | laparotomy | noun |  | laparo + **tomy** |
 | enterotomy | noun |  | entero + **tomy** |
 | episiotomy | noun |  | episio + **tomy** |
+| phlebotomy | noun |  | phlebo + **tomy** |
 | hysterotomy | noun |  | hystero + **tomy** |
 | valvulotomy | noun |  | valvulo + **tomy** |
 | amygdalotomy | noun |  | amygdalo + **tomy** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | hygroscope | noun |  | hygro + **scope** |
 | orthoscope | noun |  | ortho + **scope** |
 | rhinoscope | noun |  | rhino + **scope** |
+| microscope | noun |  | micro + **scope** |
+| nephoscope | noun |  | nepho + **scope** |
 | fluoroscope | noun |  | fluoro + **scope** |
 | gastroscope | noun |  | gastro + **scope** |
 | laparoscope | noun |  | laparo + **scope** |
@@ -32,6 +34,7 @@
 | stereoscope | noun |  | stereo + **scope** |
 | keratoscope | noun |  | kerato + **scope** |
 | stethoscope | verb |  | stetho + **scope** |
+| epidiascope | noun |  | epi + dia + **scope** |
 | spectroscope | noun |  | spectro + **scope** |
 | synchroscope | noun |  | synchro + **scope** |
 | esophagoscope | noun |  | esophago + **scope** |

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | syncarpous | adj |  | syn + **carpous** |
+| apocarpous | adj |  | apo + **carpous** |
 | acrocarpous |  |  | acro + **carpous** |
 | angiocarpous | adj |  | angio + **carpous** |
 

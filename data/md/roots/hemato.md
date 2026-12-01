@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | hematogenic | adj |  | **hemato** + genic |
 | hematolysis | noun |  | **hemato** + lysis |
 | hematochezia | noun |  | **hemato** + chezia |
+| hematochrome | noun |  | **hemato** + chrome |
 | hematopoiesis | noun |  | **hemato** + poiesis |
 | hematogenesis | noun |  | **hemato** + genesis |
 

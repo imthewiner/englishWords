@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（35）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,10 @@
 | bedaze | verb |  | **be** + daze |
 | befool | verb |  | **be** + fool |
 | bespot | verb |  | **be** + spot |
+| befall | verb |  | **be** + fall |
+| befoul | verb |  | **be** + foul |
+| behalf | noun |  | **be** + half |
+| behind | prep |  | **be** + hind |
 | besmear | verb |  | **be** + smear |
 | benight | verb |  | **be** + night |
 | betoken | verb |  | **be** + token |
@@ -41,6 +45,10 @@
 | beguile | verb |  | **be** + guile |
 | bedizen | verb |  | **be** + dizen |
 | bestrew | verb |  | **be** + strew |
+| bedevil | verb |  | **be** + devil |
+| beshrew | verb |  | **be** + shrew |
+| bespeak | verb |  | **be** + speak |
+| bewitch | verb |  | **be** + witch |
 | belittle | verb |  | **be** + little |
 | bewilder | verb |  | **be** + wilder |
 | besprent | verb |  | **be** + sprent |

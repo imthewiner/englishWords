@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,13 +18,16 @@
 | hypertext | noun |  | **hyper** + text |
 | hypermedia | noun |  | **hyper** + media |
 | hypermarket | noun |  | **hyper** + market |
+| hyperextend | verb |  | **hyper** + extend |
 | hyperthermia | noun |  | **hyper** + therm + ia |
 | hypertension | noun |  | **hyper** + ten + sion |
 | hyperthermal | adj |  | **hyper** + thermal |
 | hypercoaster | noun |  | **hyper** + coaster |
 | hyperhidrosis | noun |  | **hyper** + hidrosis |
+| hypersplenism | noun |  | **hyper** + splen + ism |
 | hypersensitive | adj |  | **hyper** + sensitive |
 | hypermenorrhea | noun |  | **hyper** + menorrhea |
+| hyperextension | noun |  | **hyper** + extension |
 | hyperlipidaemia | noun |  | **hyper** + lipid + aemia |
 | hyperlipoidemia | noun |  | **hyper** + lipoid + emia |
 | hypercellularity | noun |  | **hyper** + cellularity |

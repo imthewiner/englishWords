@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（37）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,11 +23,32 @@
 | golden | adj |  | gold + **en** |
 | deaden | verb |  | dead + **en** |
 | tauten | verb |  | taut + **en** |
+| beaten | adj |  | beat + **en** |
+| dampen | verb |  | damp + **en** |
+| darken | verb |  | dark + **en** |
+| deafen | verb |  | deaf + **en** |
+| fallen | verb |  | fall + **en** |
+| fasten | verb |  | fast + **en** |
+| leaden | adj |  | lead + **en** |
+| lumpen | verb |  | lump + **en** |
+| maiden | noun |  | maid + **en** |
+| soften | verb |  | soft + **en** |
+| woolen | adj |  | wool + **en** |
 | harshen | verb |  | harsh + **en** |
 | quicken | verb |  | quick + **en** |
 | steepen | verb |  | steep + **en** |
 | birchen | adj |  | birch + **en** |
 | brisken | verb |  | brisk + **en** |
+| blacken | verb |  | black + **en** |
+| bounden | adj |  | bound + **en** |
+| broaden | verb |  | broad + **en** |
+| freshen | verb |  | fresh + **en** |
+| lighten | verb |  | light + **en** |
+| quieten | verb |  | quiet + **en** |
+| slacken | verb |  | slack + **en** |
+| christen | verb |  | christ + **en** |
+| frighten | verb |  | fright + **en** |
+| smoothen | verb |  | smooth + **en** |
 | straighten | verb |  | straight + **en** |
 
 ## 证据原文

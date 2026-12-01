@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lamenter | noun |  | **lament** + er |
+| lamentable | adj |  | **lament** + able |
+| lamentation | noun |  | **lament** + ation |
 
 ## 证据原文
 

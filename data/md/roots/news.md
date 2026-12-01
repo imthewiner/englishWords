@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| newsy | adj |  | **news** + y |
+| newsman | noun |  | **news** + man |
 | newsless | adj |  | **news** + less |
+| newscast | noun |  | **news** + cast |
+| newswoman | noun |  | **news** + woman |
 
 ## 证据原文
 

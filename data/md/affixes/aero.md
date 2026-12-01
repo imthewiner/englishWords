@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aerogram | noun |  | **aero** + gram |
 | aerophile | noun |  | **aero** + phile |
+| aeroplane | verb |  | **aero** + plane |
+| aerospace | noun |  | **aero** + space |
 | aerophilic | adj |  | **aero** + philic |
 | aerogramme | noun |  | **aero** + gramme |
 | aeromedical | adj |  | **aero** + medical |

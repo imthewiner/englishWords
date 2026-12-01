@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（100）
+## 相关单词（141）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,13 @@
 | liplike | adj |  | lip + **like** |
 | moblike | adj |  | mob + **like** |
 | godlike | adj |  | god + **like** |
+| airlike | adj |  | air + **like** |
+| boxlike | adj |  | box + **like** |
+| doglike | adj |  | dog + **like** |
+| manlike |  |  | man + **like** |
+| netlike | adj |  | net + **like** |
+| nutlike | adj |  | nut + **like** |
+| riblike | adj |  | rib + **like** |
 | treelike | adj |  | tree + **like** |
 | hornlike | adj |  | horn + **like** |
 | headlike | adj |  | head + **like** |
@@ -65,6 +72,18 @@
 | gibelike | adj |  | gibe + **like** |
 | burrlike | adj |  | burr + **like** |
 | babelike | adj |  | babe + **like** |
+| beaklike | adj |  | beak + **like** |
+| fernlike | adj |  | fern + **like** |
+| hairlike | adj |  | hair + **like** |
+| homelike | adj |  | home + **like** |
+| leaflike | adj |  | leaf + **like** |
+| moonlike | adj |  | moon + **like** |
+| ringlike | adj |  | ring + **like** |
+| songlike | adj |  | song + **like** |
+| starlike | adj |  | star + **like** |
+| wavelike | adj |  | wave + **like** |
+| wolflike | adj |  | wolf + **like** |
+| wormlike | adj |  | worm + **like** |
 | grasslike | adj |  | grass + **like** |
 | platelike | adj |  | plate + **like** |
 | toothlike | adj |  | tooth + **like** |
@@ -92,6 +111,20 @@
 | olivelike | adj |  | olive + **like** |
 | pouchlike | adj |  | pouch + **like** |
 | brasslike | adj |  | brass + **like** |
+| berrylike | adj |  | berry + **like** |
+| chantlike | adj |  | chant + **like** |
+| deathlike | adj |  | death + **like** |
+| earthlike | adj |  | earth + **like** |
+| ghostlike | adj |  | ghost + **like** |
+| honeylike | adj |  | honey + **like** |
+| humanlike | adj |  | human + **like** |
+| robotlike | adj |  | robot + **like** |
+| saintlike | adj |  | saint + **like** |
+| sheeplike | adj |  | sheep + **like** |
+| slavelike | adj |  | slave + **like** |
+| straplike | adj |  | strap + **like** |
+| vowellike | adj |  | vowel + **like** |
+| womanlike | adj |  | woman + **like** |
 | fatherlike | adj |  | father + **like** |
 | christlike | adj |  | christ + **like** |
 | priestlike | adj |  | priest + **like** |
@@ -104,6 +137,12 @@
 | buttonlike | adj |  | button + **like** |
 | funguslike | adj |  | fungus + **like** |
 | parrotlike | adj |  | parrot + **like** |
+| fingerlike | adj |  | finger + **like** |
+| prisonlike | adj |  | prison + **like** |
+| ribbonlike | adj |  | ribbon + **like** |
+| spiderlike | adj |  | spider + **like** |
+| springlike | adj |  | spring + **like** |
+| trancelike | adj |  | trance + **like** |
 | bladderlike | adj |  | bladder + **like** |
 | leatherlike | adj |  | leather + **like** |
 | soldierlike | adj |  | soldier + **like** |
@@ -111,7 +150,9 @@
 | granitelike | adj |  | granite + **like** |
 | gelatinlike | adj |  | gelatin + **like** |
 | thistlelike | adj |  | thistle + **like** |
+| featherlike | adj |  | feather + **like** |
 | umbrellalike | adj |  | umbrella + **like** |
+| businesslike | adj |  | business + **like** |
 | automatonlike | adj |  | automaton + **like** |
 
 ## 证据原文

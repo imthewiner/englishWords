@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（29）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | gunite | noun |  | gun + **ite** |
+| barite | noun |  | bar + **ite** |
+| pyrite | noun |  | pyr + **ite** |
 | cordite | noun |  | cord + **ite** |
 | biotite | noun |  | biot + **ite** |
 | kernite | noun |  | kern + **ite** |
@@ -25,6 +27,8 @@
 | gibbsite | noun |  | gibbs + **ite** |
 | pearlite | noun |  | pearl + **ite** |
 | copalite | noun |  | copal + **ite** |
+| hematite | noun |  | hemat + **ite** |
+| stannite | noun |  | stann + **ite** |
 | socialite | noun |  | social + **ite** |
 | bentonite | noun |  | benton + **ite** |
 | aragonite | noun |  | aragon + **ite** |
@@ -36,8 +40,13 @@
 | sylvanite | noun |  | sylvan + **ite** |
 | cementite | noun |  | cement + **ite** |
 | hiddenite | noun |  | hidden + **ite** |
+| bipartite | adj |  | bi + part + **ite** |
+| chondrite | noun |  | chondr + **ite** |
+| magnetite | noun |  | magnet + **ite** |
+| meteorite | noun |  | meteor + **ite** |
 | heulandite | noun |  | heuland + **ite** |
 | garnierite | noun |  | garnier + **ite** |
+| anthracite | noun |  | anthrac + **ite** |
 | hausmannite | noun |  | hausmann + **ite** |
 | strontianite | noun |  | strontian + **ite** |
 | wollastonite | noun |  | wollaston + **ite** |

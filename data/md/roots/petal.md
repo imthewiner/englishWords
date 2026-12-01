@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| petaled | verb |  | **petal** + ed |
 | petallike | adj |  | **petal** + like |
 | gamopetalous | adj |  | gamo + **petal** + ous |
 

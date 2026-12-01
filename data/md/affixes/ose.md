@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | triose | noun |  | tri + **ose** |
 | tetrose | noun |  | tetr + **ose** |
 | polyose | noun |  | poly + **ose** |
+| cormose | adj |  | corm + **ose** |
+| maltose | noun |  | malt + **ose** |
+| varicose | adj |  | varic + **ose** |
 
 ## 证据原文
 

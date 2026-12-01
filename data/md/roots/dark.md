@@ -9,12 +9,18 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| darky | noun |  | **dark** + y |
+| darken | verb |  | **dark** + en |
+| darkey | noun |  | **dark** + ey |
+| darkie | noun |  | **dark** + ie |
+| darkly | adv |  | **dark** + ly |
 | darkish | adj |  | **dark** + ish |
 | semidark | noun |  | semi + **dark** |
+| darkling | noun |  | **dark** + ling |
 
 ## 证据原文
 

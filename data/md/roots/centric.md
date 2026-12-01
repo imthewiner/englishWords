@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| centrical | adj |  | **centric** + al |
 | exocentric | adj |  | exo + **centric** |
+| egocentric | adj |  | ego + **centric** |
 | endocentric | adj |  | endo + **centric** |
 | acrocentric |  |  | acro + **centric** |
 | telocentric | adj |  | telo + **centric** |

@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（104）
+## 相关单词（221）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | poetise | verb |  | poet + **ise** |
 | unitise | verb |  | unit + **ise** |
 | laicise | verb |  | laic + **ise** |
+| agonize |  |  | agon + **ize** |
 | localize | verb |  | local + **ize** |
 | idealize | verb |  | ideal + **ize** |
 | canonise | verb |  | canon + **ise** |
@@ -34,6 +35,10 @@
 | focalize | verb |  | focal + **ize** |
 | cutinize | verb |  | cutin + **ize** |
 | avianize | verb |  | avian + **ize** |
+| colorise | verb |  | color + **ise** |
+| legalise | verb |  | legal + **ise** |
+| moralise | verb |  | moral + **ise** |
+| moralize | verb |  | moral + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -55,6 +60,51 @@
 | carbonize | verb |  | carbon + **ize** |
 | mercerize | verb |  | mercer + **ize** |
 | powderize | verb |  | powder + **ize** |
+| actualize |  |  | actual + **ize** |
+| animalise | verb |  | animal + **ise** |
+| carbonise | verb |  | carbon + **ise** |
+| colourise | verb |  | colour + **ise** |
+| colourize | verb |  | colour + **ize** |
+| feudalize | verb |  | feudal + **ize** |
+| formalise | verb |  | formal + **ise** |
+| formalize | verb |  | formal + **ize** |
+| fossilize | verb |  | fossil + **ize** |
+| hybridise | verb |  | hybrid + **ise** |
+| hybridize | verb |  | hybrid + **ize** |
+| linearize | verb |  | linear + **ize** |
+| liquidise | verb |  | liquid + **ise** |
+| liquidize | verb |  | liquid + **ize** |
+| magnetize | verb |  | magnet + **ize** |
+| marbleize | verb |  | marble + **ize** |
+| metricize | verb |  | metric + **ize** |
+| normalise | verb |  | normal + **ise** |
+| normalize | verb |  | normal + **ize** |
+| oxygenise | verb |  | oxygen + **ise** |
+| oxygenize | verb |  | oxygen + **ize** |
+| patronise | verb |  | patron + **ise** |
+| publicise | verb |  | public + **ise** |
+| publicize | verb |  | public + **ize** |
+| ritualise | verb |  | ritual + **ise** |
+| ritualize | verb |  | ritual + **ize** |
+| ruggedise | verb |  | rugged + **ise** |
+| ruggedize | verb |  | rugged + **ize** |
+| serialise | verb |  | serial + **ise** |
+| sexualize | verb |  | sexual + **ize** |
+| socialise | verb |  | social + **ise** |
+| socialize | verb |  | social + **ize** |
+| solemnise | verb |  | solemn + **ise** |
+| spiritize | verb |  | spirit + **ize** |
+| systemize | verb |  | system + **ize** |
+| tenderise | verb |  | tender + **ise** |
+| tenderize | verb |  | tender + **ize** |
+| terrorise | verb |  | terror + **ise** |
+| terrorize | verb |  | terror + **ize** |
+| victimise | verb |  | victim + **ise** |
+| victimize | verb |  | victim + **ize** |
+| vulgarise | verb |  | vulgar + **ise** |
+| weaponize | verb |  | weapon + **ize** |
+| winterise | verb |  | winter + **ise** |
+| winterize | verb |  | winter + **ize** |
 | burglarize | verb |  | burglar + **ize** |
 | polymerise | verb |  | polymer + **ise** |
 | polemicize | verb |  | polemic + **ize** |
@@ -83,6 +133,35 @@
 | eternalize | verb |  | eternal + **ize** |
 | vitaminise | verb |  | vitamin + **ise** |
 | keratinise | verb |  | keratin + **ise** |
+| alcoholize | verb |  | alcohol + **ize** |
+| antagonize | verb |  | ant + agon + **ize** |
+| bowdlerize | verb |  | bowdler + **ize** |
+| channelize | verb |  | channel + **ize** |
+| classicise | verb |  | classic + **ise** |
+| concertize | verb |  | concert + **ize** |
+| decimalise | verb |  | decimal + **ise** |
+| decimalize | verb |  | decimal + **ize** |
+| digitalise | verb |  | digital + **ise** |
+| federalise | verb |  | federal + **ise** |
+| gelatinise | verb |  | gelatin + **ise** |
+| gelatinize | verb |  | gelatin + **ize** |
+| keratinize | verb |  | keratin + **ize** |
+| lexicalize | verb |  | lexical + **ize** |
+| liberalise | verb |  | liberal + **ise** |
+| liberalize | verb |  | liberal + **ize** |
+| literalize | verb |  | literal + **ize** |
+| naturalise | verb |  | natural + **ise** |
+| neutralise | verb |  | neutral + **ise** |
+| neutralize | verb |  | neutral + **ize** |
+| popularise | verb |  | popular + **ise** |
+| popularize | verb |  | popular + **ize** |
+| regularise | verb |  | regular + **ise** |
+| regularize | verb |  | regular + **ize** |
+| revitalise | verb |  | re + vital + **ise** |
+| revitalize | verb |  | re + vital + **ize** |
+| slenderize | verb |  | slender + **ize** |
+| specialise | verb |  | special + **ise** |
+| vitaminize | verb |  | vitamin + **ize** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | immortalise | verb |  | immortal + **ise** |
 | exteriorize | verb |  | exterior + **ize** |
@@ -107,20 +186,58 @@
 | interiorize | verb |  | interior + **ize** |
 | officialize | verb |  | official + **ize** |
 | catheterise | verb |  | catheter + **ise** |
+| alphabetise | verb |  | alphabet + **ise** |
+| cannibalise | verb |  | cannibal + **ise** |
+| catheterize | verb |  | catheter + **ize** |
+| computerise | verb |  | computer + **ise** |
+| computerize | verb |  | computer + **ize** |
+| criminalize | verb |  | criminal + **ize** |
+| externalize | verb |  | external + **ize** |
+| familiarise | verb |  | familiar + **ise** |
+| familiarize | verb |  | familiar + **ize** |
+| hospitalise | verb |  | hospital + **ise** |
+| internalise | verb |  | internal + **ise** |
+| internalize | verb |  | internal + **ize** |
+| materialise | verb |  | material + **ise** |
+| materialize | verb |  | material + **ize** |
+| memorialise | verb |  | memorial + **ise** |
+| memorialize | verb |  | memorial + **ize** |
+| nationalize | verb |  | national + **ize** |
+| officialise | verb |  | official + **ise** |
+| parallelize | verb |  | parallel + **ize** |
+| personalise | verb |  | personal + **ise** |
+| personalize | verb |  | personal + **ize** |
+| rationalise | verb |  | rational + **ise** |
+| rationalize | verb |  | rational + **ize** |
+| vascularise | verb |  | vascular + **ise** |
+| vascularize | verb |  | vascular + **ize** |
 | containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | sectionalise | verb |  | sectional + **ise** |
 | diphthongize | verb |  | diphthong + **ize** |
 | porcelainize | verb |  | porcelain + **ize** |
 | spiritualise | verb |  | spiritual + **ise** |
+| fictionalize | verb |  | fictional + **ize** |
+| spiritualize | verb |  | spiritual + **ize** |
+| universalise | verb |  | universal + **ise** |
+| universalize | verb |  | universal + **ize** |
 | occidentalize | verb |  | occidental + **ize** |
 | antisepticize | verb |  | antiseptic + **ize** |
 | immaterialize | verb |  | immaterial + **ize** |
 | transistorise | verb |  | transistor + **ise** |
 | monumentalise | verb |  | monumental + **ise** |
+| conceptualize | verb |  | conceptual + **ize** |
+| monumentalize | verb |  | monumental + **ize** |
+| particularize | verb |  | particular + **ize** |
+| transistorize | verb |  | transistor + **ize** |
 | territorialize | verb |  | territorial + **ize** |
 | territorialise | verb |  | territorial + **ise** |
+| sentimentalize | verb |  | sentimental + **ize** |
+| conventionalise | verb |  | conventional + **ise** |
+| conventionalize | verb |  | conventional + **ize** |
 | unsubstantialize | verb |  | unsubstantial + **ize** |
+| anthropomorphise | verb |  | anthropo + morph + **ise** |
+| anthropomorphize | verb |  | anthropo + morph + **ize** |
 
 ## 证据原文
 

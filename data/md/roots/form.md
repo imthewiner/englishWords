@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（17）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,17 +24,24 @@
 | biform | adj |  | bi + **form** |
 | formula | n. | 公式；配方 | **form** + ula |
 | aliform | adj |  | al + i + **form** |
+| perform | verb |  | per + **form** |
+| preform | noun |  | pre + **form** |
 | informal | adj. | 非正式的；日常的 | in + **form** + al |
 | reniform | adj |  | re + ni + **form** |
+| formless | adj |  | **form** + less |
+| haloform | noun |  | halo + **form** |
 | transform | v. | 转变；改造 | trans + **form** |
 | misinform | v. | 误报；提供错误信息 | mis + in + **form** |
 | cordiform | adj |  | cor + di + **form** |
 | disciform | adj |  | dis + ci + **form** |
 | formation | noun |  | **form** + ation |
+| formative | adj |  | **form** + ative |
+| multiform | adj |  | multi + **form** |
 | variform | adj |  | vari + **form** |
 | iodoform | noun |  | iodo + **form** |
 | bromoform | noun |  | bromo + **form** |
 | fluoroform | noun |  | fluoro + **form** |
+| chloroform | verb |  | chloro + **form** |
 
 ## 证据原文
 

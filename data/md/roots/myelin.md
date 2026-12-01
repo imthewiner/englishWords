@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | myelinic | adj |  | **myelin** + ic |
+| demyelinate | verb |  | de + **myelin** + ate |
 | demyelination | noun |  | de + **myelin** + ation |
 | myelinization | noun |  | **myelin** + ization |
 | myelinisation | noun |  | **myelin** + isation |

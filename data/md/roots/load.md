@@ -9,11 +9,21 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| loaded | verb |  | **load** + ed |
+| reload | verb |  | re + **load** |
+| unload | verb |  | un + **load** |
+| loading | noun |  | **load** + ing |
+| offload | verb |  | off + **load** |
+| payload | noun |  | pay + **load** |
+| overload | verb |  | over + **load** |
 | superload | noun |  | super + **load** |
+| workload | noun |  | work + **load** |
+| trainload | noun |  | train + **load** |
+| freeloader | noun |  | free + **load** + er |
 
 ## 证据原文
 

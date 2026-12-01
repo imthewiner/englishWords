@@ -13,7 +13,7 @@
 3. 希腊 μέγας
 4. 英语 mega-
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | megaphone | n. | 扩音器；喇叭筒 | **mega** + phon + e |
 | megadeath | noun |  | **mega** + death |
 | megacolon | noun |  | **mega** + colon |
+| megascopic | adj |  | **mega** + scopic |
 | megacephaly | noun |  | **mega** + cephaly |
 | megakaryocyte | noun |  | **mega** + karyocyte |
 | megasporophyll | noun |  | **mega** + sporophyll |

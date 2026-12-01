@@ -12,7 +12,7 @@
 2. 希腊 μέτρον
 3. 英语 -meter / -metr
 
-## 相关单词（10）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,12 +20,21 @@
 | ametria | noun |  | a + **metr** + ia |
 | symmetry | n. | 对称；匀称 | sym + **metr** + y |
 | diameter | n. | 直径 | dia + **meter** |
+| metritis | noun |  | **metr** + itis |
+| barometer | noun |  | baro + **meter** |
+| nanometer | noun |  | nano + **meter** |
+| octameter | noun |  | octa + **meter** |
 | isometropia | noun |  | iso + **metr** + opia |
+| myometritis | noun |  | myo + **metr** + itis |
 | geometry | n. | 几何学 | geo + **metr** + y |
 | telemetry | noun |  | tele + **metr** + y |
 | metralgia | noun |  | **metr** + algia |
 | astrometry | noun |  | astro + **metr** + y |
+| pentameter | noun |  | penta + **meter** |
+| tetrameter | noun |  | tetra + **meter** |
 | thermometer | n. | 温度计 | therm + o + **meter** |
+| chronometer | noun |  | chrono + **meter** |
+| cytophotometer | noun |  | cyto + photo + **meter** |
 
 ## 证据原文
 

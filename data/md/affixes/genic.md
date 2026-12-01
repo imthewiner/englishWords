@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | cryogenic | adj |  | cryo + **genic** |
 | pyrogenic | adj |  | pyro + **genic** |
 | cacogenic | adj |  | caco + **genic** |
+| endogenic | adj |  | endo + **genic** |
 | photogenic | adj |  | photo + **genic** |
 | pathogenic | adj |  | patho + **genic** |
 | cosmogenic | adj |  | cosmo + **genic** |
@@ -34,7 +35,9 @@
 | somatogenic | adj |  | somato + **genic** |
 | icterogenic | adj |  | ictero + **genic** |
 | psychogenic | adj |  | psycho + **genic** |
+| teratogenic | adj |  | terato + **genic** |
 | haematogenic | adj |  | haemato + **genic** |
+| carcinogenic | adj |  | carcino + **genic** |
 | anthropogenic | adj |  | anthropo + **genic** |
 
 ## 证据原文

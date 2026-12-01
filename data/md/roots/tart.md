@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| tartly | adv |  | **tart** + ly |
 | tartlet | noun |  | **tart** + let |
+| tartness | noun |  | **tart** + ness |
 
 ## 证据原文
 

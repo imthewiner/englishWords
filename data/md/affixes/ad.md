@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（16）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,9 +24,15 @@
 | aspect | n. | 方面；外观 | **a** + spect |
 | accept | v. | 接受 | **ac** + cept |
 | avenue | n. | 大道；途径 | **a** + ven + ue |
+| adjust |  |  | **ad** + just |
+| adverb |  |  | **ad** + verb |
+| affirm | intj |  | **af** + firm |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
 | acronym |  |  | **ac** + r + onym |
+| affront | verb |  | **af** + front |
+| attempt | verb |  | **at** + tempt |
+| allocate |  |  | **al** + locate |
 | assembler | noun |  | **as** + sem + bl + er |
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |

@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（64）
+## 相关单词（78）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,11 +24,15 @@
 | detusk | verb |  | **de** + tusk |
 | defile | verb |  | **de** + file |
 | dethaw | verb |  | **de** + thaw |
+| debark | verb |  | **de** + bark |
+| debone | verb |  | **de** + bone |
 | deposit | n./v. | 存款；放置 | **de** + posit |
 | declare | v. | 宣布；声明 | **de** + clar + e |
 | detrain | verb |  | **de** + train |
 | deplane | verb |  | **de** + plane |
 | decrypt | verb |  | **de** + crypt |
+| degauss | verb |  | **de** + gauss |
+| demerit | verb |  | **de** + merit |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |
@@ -38,6 +42,7 @@
 | detoxify | verb |  | **de** + tox + ify |
 | depilous | adj |  | **de** + pilous |
 | denazify | verb |  | **de** + nazi + fy |
+| decouple | verb |  | **de** + couple |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
 | deodorize | verb |  | **de** + odor + ize |
 | deodorise | verb |  | **de** + odor + ise |
@@ -45,11 +50,14 @@
 | demystify | verb |  | **de** + mystify |
 | decalcify | verb |  | **de** + calcify |
 | devitrify | verb |  | **de** + vitrify |
+| deodorant | noun |  | **de** + odor + ant |
 | decolorize | verb |  | **de** + color + ize |
 | deployment | noun |  | **de** + ployment |
 | defeminize | verb |  | **de** + feminize |
 | depolarise | verb |  | **de** + polarise |
 | decompound | noun |  | **de** + compound |
+| derestrict | verb |  | **de** + restrict |
+| detoxicate | verb |  | **de** + toxic + ate |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
 | destalinize | verb |  | **de** + stalin + ize |
 | detribalize | verb |  | **de** + tribalize |
@@ -57,9 +65,14 @@
 | decerebrate | adj |  | **de** + cerebrate |
 | decarburize | verb |  | **de** + carburize |
 | dealignment | noun |  | **de** + alignment |
+| defibrinate | verb |  | **de** + fibrin + ate |
+| demyelinate | verb |  | **de** + myelin + ate |
 | defenestrate | verb |  | **de** + fenestrate |
 | demineralise | verb |  | **de** + mineralise |
 | demineralize | verb |  | **de** + mineralize |
+| deactivation | noun |  | **de** + activation |
+| demilitarise | verb |  | **de** + militarise |
+| demilitarize | verb |  | **de** + militarize |
 | demyelination | noun |  | **de** + myelin + ation |
 | demythologize | verb |  | **de** + mythologize |
 | decarboxylase | noun |  | **de** + carboxyl + ase |
@@ -68,6 +81,7 @@
 | demasculinize | verb |  | **de** + masculinize |
 | desynchronise | verb |  | **de** + synchronise |
 | demasculinise | verb |  | **de** + masculinise |
+| desegregation | noun |  | **de** + segregation |
 | depigmentation | noun |  | **de** + pigmentation |
 | demonetisation | noun |  | **de** + monetisation |
 | deossification | noun |  | **de** + ossification |

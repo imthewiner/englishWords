@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | venomed | adj |  | **venom** + ed |
 | envenom | verb |  | en + **venom** |
+| venomous | adj |  | **venom** + ous |
 
 ## 证据原文
 

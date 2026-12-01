@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | hemothorax | noun |  | hemo + **thorax** |
 | hydrothorax | noun |  | hydro + **thorax** |
 | haemothorax | noun |  | haemo + **thorax** |
+| pneumothorax | noun |  | pneumo + **thorax** |
 
 ## 证据原文
 

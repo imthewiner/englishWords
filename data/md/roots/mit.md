@@ -13,16 +13,18 @@
 3. 拉丁 mittere
 4. 英语 -mit / -miss
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | miss | noun |  | **miss** |
 | emit | v. | 发出；发射 | e + **mit** |
 | admit | v. | 承认；准许进入 | ad + **mit** |
+| missy | adj |  | **miss** + y |
 | submit | v. | 提交；屈服 | sub + **mit** |
 | permit | v. | 允许；许可 | per + **mit** |
 | mission | n. | 使命；任务 | **miss** + ion |
+| missing | verb |  | **miss** + ing |
 | transmit | v. | 传输；传播 | trans + **mit** |
 | commitment | n. | 承诺；投入 | com + **mit** + ment |
 

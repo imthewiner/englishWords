@@ -9,10 +9,14 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| doglike | adj |  | **dog** + like |
+| dogfish | noun |  | **dog** + fish |
+| doghouse | noun |  | **dog** + house |
+| sheepdog | noun |  | sheep + **dog** |
 
 ## 证据原文
 

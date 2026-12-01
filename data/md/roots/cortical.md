@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cortically | adv |  | **cortical** + ly |
+| neocortical | adj |  | neo + **cortical** |
+| subcortical | adj |  | sub + **cortical** |
 | paleocortical | adj |  | paleo + **cortical** |
 
 ## 证据原文

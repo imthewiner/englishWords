@@ -13,7 +13,7 @@
 3. 中古英语 non-
 4. 英语 non-
 
-## 相关单词（119）
+## 相关单词（142）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,10 @@
 | nonbeing | noun |  | **non** + being |
 | nonsweet | adj |  | **non** + sweet |
 | nonhairy | adj |  | **non** + hairy |
+| nonfatal | adj |  | **non** + fatal |
+| nonhuman | adj |  | **non** + human |
+| nonmetal | noun |  | **non** + metal |
+| nonunion | adj |  | **non** + union |
 | nonvisual | adj |  | **non** + visual |
 | nonleaded | adj |  | **non** + leaded |
 | nonviscid | adj |  | **non** + viscid |
@@ -32,6 +36,9 @@
 | noncyclic | adj |  | **non** + cyclic |
 | nonallele | noun |  | **non** + allele |
 | nonechoic | adj |  | **non** + echoic |
+| nonmodern | noun |  | **non** + modern |
+| nonperson | noun |  | **non** + person |
+| nonracial | adj |  | **non** + racial |
 | nonliteral | adj |  | **non** + literal |
 | nonnatural | adj |  | **non** + natural |
 | nonspatial | adj |  | **non** + spatial |
@@ -45,6 +52,7 @@
 | nonfissile | adj |  | **non** + fissile |
 | nonionised | adj |  | **non** + ionised |
 | nonopening | adj |  | **non** + opening |
+| noncitizen | noun |  | **non** + citizen |
 | nonsyllabic | adj |  | **non** + syllabic |
 | noncellular | adj |  | **non** + cellular |
 | noncyclical | adj |  | **non** + cyclical |
@@ -62,6 +70,11 @@
 | nonattender | noun |  | **non** + attender |
 | nonpartizan | adj |  | **non** + partizan |
 | nonresinous | adj |  | **non** + resinous |
+| nonbeliever | noun |  | **non** + believer |
+| nonmilitary | adj |  | **non** + military |
+| nonparallel | adj |  | **non** + parallel |
+| nonphysical | adj |  | **non** + physical |
+| nonrational | adj |  | **non** + rational |
 | nonvoluntary | adj |  | **non** + voluntary |
 | nonmedicinal | adj |  | **non** + medicinal |
 | nonsovereign | adj |  | **non** + sovereign |
@@ -85,6 +98,10 @@
 | nonindulgent | adj |  | **non** + indulgent |
 | noncivilised | adj |  | **non** + civilised |
 | noncombining | adj |  | **non** + combining |
+| nonglutinous | adj |  | **non** + glutinous |
+| nonparasitic | adj |  | **non** + parasitic |
+| nonrenewable | adj |  | **non** + renewable |
+| nonsensitive | adj |  | **non** + sensitive |
 | nonlinguistic | adj |  | **non** + linguistic |
 | nongregarious | adj |  | **non** + gregarious |
 | nondigestible | adj |  | **non** + digestible |
@@ -106,6 +123,8 @@
 | nonconcentric | adj |  | **non** + concentric |
 | nonarbitrable | adj |  | **non** + arbitrable |
 | nonreticulate | adj |  | **non** + reticulate |
+| nonconformist | noun |  | **non** + conformist |
+| nonfunctional | adj |  | **non** + functional |
 | nonsynchronous | adj |  | **non** + synchronous |
 | nonexploratory | adj |  | **non** + exploratory |
 | nonterritorial | adj |  | **non** + territorial |
@@ -123,6 +142,9 @@
 | nonsubmersible | adj |  | **non** + submersible |
 | nonmetamorphic | adj |  | **non** + metamorphic |
 | nonprotractile | adj |  | **non** + protractile |
+| nonoperational | adj |  | **non** + operational |
+| nonsignificant | adj |  | **non** + significant |
+| nontraditional | adj |  | **non** + traditional |
 | nonrecreational | adj |  | **non** + recreational |
 | nonpsychoactive | adj |  | **non** + psychoactive |
 | noneffervescent | adj |  | **non** + effervescent |
@@ -133,6 +155,7 @@
 | nonvolatilizable | adj |  | **non** + volatilizable |
 | nonaccomplishment | noun |  | **non** + accomplishment |
 | nonrepresentative | adj |  | **non** + representative |
+| nondenominational | adj |  | **non** + denominational |
 | noninstitutionalized | adj |  | **non** + institutionalized |
 | noninstitutionalised | adj |  | **non** + institutionalised |
 | nonsense | n. | 胡说；无意义 | **non** + sense |

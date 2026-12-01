@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | forbear | verb |  | **for** + bear |
 | forlorn | adj |  | **for** + lorn |
 | forfend | verb |  | **for** + fend |
+| forever | adv |  | **for** + ever |
+| forgive | verb |  | **for** + give |
 | forswear | verb |  | **for** + swear |
 | forgather | verb |  | **for** + gather |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,9 +20,12 @@
 | uniparous | adj |  | **uni** + parous |
 | unicuspid | adj |  | **uni** + cuspid |
 | uniovular | adj |  | **uni** + ovular |
+| univalent | adj |  | **uni** + valent |
 | unicameral | adj |  | **uni** + cameral |
 | uniovulate | adj |  | **uni** + ovulate |
+| unilateral | adj |  | **uni** + lateral |
 | uninucleate | adj |  | **uni** + nucleate |
+| unicellular | adj |  | **uni** + cellular |
 
 ## 证据原文
 

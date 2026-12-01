@@ -9,16 +9,18 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | motherly | adj |  | **mother** + ly |
+| motherese | noun |  | **mother** + ese |
 | stepmother | noun |  | step + **mother** |
 | motherhood | noun |  | **mother** + hood |
 | motherless | adj |  | **mother** + less |
 | foremother | noun |  | fore + **mother** |
 | motherlike | adj |  | **mother** + like |
+| motherland | noun |  | **mother** + land |
 
 ## 证据原文
 

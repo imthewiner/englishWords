@@ -13,16 +13,22 @@
 3. 古法语 -ifier
 4. 英语 -ify
 
-## 相关单词（6）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aurify | verb |  | aur + **ify** |
 | clarify | v. | 澄清；阐明 | clar + **ify** |
 | justify | verb |  | just + **ify** |
+| acidify |  |  | acid + **ify** |
+| pinkify | verb |  | pink + **ify** |
 | detoxify | verb |  | de + tox + **ify** |
+| etherify | verb |  | ether + **ify** |
+| solidify | verb |  | solid + **ify** |
 | personify | verb |  | person + **ify** |
 | preachify | verb |  | preach + **ify** |
+| speechify | verb |  | speech + **ify** |
+| complexify | verb |  | complex + **ify** |
 
 ## 证据原文
 

@@ -12,14 +12,16 @@
 2. κίνησις
 3. 英语 -kinesis / kinet-
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cinema | n. | 电影；电影院 | **cine** + ma |
 | kinetic | adj. | 动能的；运动的 | **kinet** + ic |
+| cytokine | noun |  | cyto + **kine** |
 | kinescope | noun |  | **kine** + scope |
 | telekinesis | n. | 隔空移物 | tele + **kine** + sis |
+| lymphokine | noun |  | lympho + **kine** |
 
 ## 证据原文
 

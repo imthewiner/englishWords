@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| indulgently | adv |  | **indulgent** + ly |
 | nonindulgent | adj |  | non + **indulgent** |
+| overindulgent | adj |  | over + **indulgent** |
 
 ## 证据原文
 

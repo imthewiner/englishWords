@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | antapex | noun |  | **ant** + apex |
+| anthill | noun |  | **ant** + hill |
+| antonym | noun |  | **ant** + onym |
+| antagonize | verb |  | **ant** + agon + ize |
+| anthelminthic | adj |  | **ant** + helminth + ic |
 
 ## 证据原文
 

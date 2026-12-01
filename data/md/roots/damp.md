@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | damper | adj |  | **damp** + er |
+| dampen | verb |  | **damp** + en |
+| damply | adv |  | **damp** + ly |
+| dampish | adj |  | **damp** + ish |
+| dampness | noun |  | **damp** + ness |
 | afterdamp | noun |  | after + **damp** |
 
 ## 证据原文

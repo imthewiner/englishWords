@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hexangular | adj |  | hex + **angular** |
+| angularity | noun |  | **angular** + ity |
+| octangular | adj |  | oct + **angular** |
+| triangular | adj |  | tri + **angular** |
 | pentangular | adj |  | pent + **angular** |
+| equiangular | adj |  | equi + **angular** |
 
 ## 证据原文
 

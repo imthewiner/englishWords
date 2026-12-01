@@ -9,21 +9,32 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| binary | noun |  | bin + **ary** |
 | honorary | adj |  | honor + **ary** |
+| boundary | noun |  | bound + **ary** |
 | legendary | adj |  | legend + **ary** |
 | legionary | noun |  | legion + **ary** |
+| customary | adj |  | custom + **ary** |
+| planetary | adj |  | planet + **ary** |
+| visionary | adj |  | vision + **ary** |
 | stationary | adj |  | station + **ary** |
 | pensionary | noun |  | pension + **ary** |
 | petitionary | adj |  | petition + **ary** |
+| fragmentary | adj |  | fragment + **ary** |
+| illusionary | adj |  | illusion + **ary** |
 | provisionary | adj |  | provision + **ary** |
+| abolitionary |  |  | abolition + **ary** |
 | revolutionary | adj |  | revolution + **ary** |
 | complementary | adj |  | complement + **ary** |
 | discretionary | adj |  | discretion + **ary** |
 | parliamentary | noun |  | parliament + **ary** |
+| integumentary | adj |  | integument + **ary** |
+| precautionary | adj |  | precaution + **ary** |
+| insurrectionary | adj |  | insurrection + **ary** |
 
 ## 证据原文
 

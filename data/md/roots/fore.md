@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | forego | verb |  | **fore** + go |
 | forearm | noun |  | **fore** + arm |
 | foretop | noun |  | **fore** + top |
+| foreleg | noun |  | **fore** + leg |
+| forepaw | noun |  | **fore** + paw |
 | forecast | verb |  | **fore** + cast |
 | forehead | noun |  | **fore** + head |
 | forebode | verb |  | **fore** + bode |
@@ -30,15 +32,34 @@
 | foreknow | verb |  | **fore** + know |
 | foredoom | noun |  | **fore** + doom |
 | foreshow | verb |  | **fore** + show |
+| foredeck | noun |  | **fore** + deck |
+| forehand | noun |  | **fore** + hand |
+| foreland | noun |  | **fore** + land |
+| forelimb | noun |  | **fore** + limb |
+| forelock | noun |  | **fore** + lock |
+| foremast | noun |  | **fore** + mast |
+| forename | verb |  | **fore** + name |
+| foreplay | noun |  | **fore** + play |
+| foreskin | noun |  | **fore** + skin |
+| foretell | verb |  | **fore** + tell |
+| forewoman | noun |  | **fore** + woman |
 | foretaste | verb |  | **fore** + taste |
 | forestage | noun |  | **fore** + stage |
 | foretoken | noun |  | **fore** + token |
+| forebrain | noun |  | **fore** + brain |
+| forecourt | noun |  | **fore** + court |
+| foreshore | noun |  | **fore** + shore |
+| foresight | noun |  | **fore** + sight |
 | forefather | noun |  | **fore** + father |
 | foreshadow | verb |  | **fore** + shadow |
 | foreordain | verb |  | **fore** + ordain |
 | foremother | noun |  | **fore** + mother |
+| foreground | noun |  | **fore** + ground |
+| foreperson | noun |  | **fore** + person |
 | forethought | noun |  | **fore** + thought |
 | foresighted | adj |  | **fore** + sight + ed |
+| foreshorten | verb |  | **fore** + shorten |
+| foreknowledge | noun |  | **fore** + knowledge |
 | foreordination | noun |  | **fore** + ordination |
 
 ## 证据原文

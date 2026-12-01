@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| officially | adv |  | **official** + ly |
 | officialize | verb |  | **official** + ize |
+| officialdom | noun |  | **official** + dom |
+| officialese | noun |  | **official** + ese |
+| officialise | verb |  | **official** + ise |
 
 ## 证据原文
 

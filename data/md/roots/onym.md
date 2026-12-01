@@ -13,12 +13,16 @@
 3. 希腊 ὄνομα
 4. 英语 -onym
 
-## 相关单词（7）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| anonym | noun |  | an + **onym** |
 | synonym | n. | 同义词 | syn + **onym** |
 | acronym |  |  | ac + r + **onym** |
+| antonym | noun |  | ant + **onym** |
+| holonym | noun |  | hol + **onym** |
+| homonym | noun |  | hom + **onym** |
 | retronym | noun |  | re + tr + **onym** |
 | troponym | noun |  | tro + p + **onym** |
 | pseudonym | n. | 笔名；假名 | pseud + **onym** |

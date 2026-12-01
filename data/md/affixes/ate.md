@@ -12,7 +12,7 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（15）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,10 +27,24 @@
 | astrogate | verb |  | astro + g + **ate** |
 | corporate | adj. | 公司的；法人的 | corp + or + **ate** |
 | dehydrate | v. | 脱水；使干燥 | de + hydr + **ate** |
+| carbonate | verb |  | carbon + **ate** |
+| fecundate | verb |  | fecund + **ate** |
+| metricate | verb |  | metric + **ate** |
+| pastorate | noun |  | pastor + **ate** |
+| rusticate | verb |  | rustic + **ate** |
 | manipulate | v. | 操纵；操作 | man + ipul + **ate** |
 | anticipate | verb |  | anti + cip + **ate** |
+| detoxicate | verb |  | de + toxic + **ate** |
+| intoxicate | verb |  | in + toxic + **ate** |
 | monohydrate | noun |  | mono + hydr + **ate** |
 | incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
+| cardinalate | noun |  | cardinal + **ate** |
+| consolidate | verb |  | con + solid + **ate** |
+| defibrinate | verb |  | de + fibrin + **ate** |
+| demyelinate | verb |  | de + myelin + **ate** |
+| domesticate | verb |  | domestic + **ate** |
+| impersonate | verb |  | im + person + **ate** |
+| inspectorate | noun |  | inspector + **ate** |
 
 ## 证据原文
 

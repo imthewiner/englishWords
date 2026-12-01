@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | vowelize | verb |  | **vowel** + ize |
 | vowelise | verb |  | **vowel** + ise |
+| vowellike | adj |  | **vowel** + like |
 
 ## 证据原文
 

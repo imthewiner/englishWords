@@ -9,11 +9,18 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| trusty | adj |  | **trust** + y |
+| entrust | verb |  | en + **trust** |
+| intrust | verb |  | in + **trust** |
+| trustee | noun |  | **trust** + ee |
+| truster | noun |  | **trust** + er |
 | distrust | noun |  | dis + **trust** |
+| trustful | adj |  | **trust** + ful |
+| trusting | verb |  | **trust** + ing |
 | trustworthy | adj |  | **trust** + worthy |
 
 ## 证据原文

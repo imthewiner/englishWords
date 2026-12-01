@@ -13,23 +13,31 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（18）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| active |  |  | act + **ive** |
+| abortive |  |  | abort + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
 | depictive | adj |  | depict + **ive** |
 | adjustive |  |  | adjust + **ive** |
+| assertive | adj |  | assert + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
 | detractive | adj |  | detract + **ive** |
+| consultive | adj |  | consult + **ive** |
+| exploitive | adj |  | exploit + **ive** |
+| possessive | adj |  | possess + **ive** |
+| suggestive | adj |  | suggest + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | coextensive | adj |  | co + ex + tens + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
+| contrastive | adj |  | contrast + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |

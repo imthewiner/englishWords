@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reanimate | verb |  | re + **animate** |
+| inanimate | adj |  | in + **animate** |
 | animateness | noun |  | **animate** + ness |
 
 ## 证据原文

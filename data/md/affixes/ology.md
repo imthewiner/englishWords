@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| mixology | noun |  | mix + **ology** |
 | hematology | noun |  | hemat + **ology** |
 | proctology | noun |  | proct + **ology** |
 | reflexology | noun |  | reflex + **ology** |
+| fossilology | noun |  | fossil + **ology** |
 
 ## 证据原文
 

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| anonym | noun |  | **an** + onym |
 | anosmatic | adj |  | **an** + osmatic |
 | anhydride | noun |  | **an** + hydride |
 | anestrous | adj |  | **an** + estrous |
@@ -20,6 +21,7 @@
 | analphabet | noun |  | **an** + alphabet |
 | anisometric | adj |  | **an** + isometric |
 | anovulation | noun |  | **an** + ovulation |
+| anaesthesia | noun |  | **an** + aesthesia |
 | anaphrodisia | noun |  | **an** + aphrodisia |
 
 ## 证据原文

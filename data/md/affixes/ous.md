@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（31）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | mucinous | adj |  | mucin + **ous** |
 | plumbous | adj |  | plumb + **ous** |
 | ichorous | adj |  | ichor + **ous** |
+| venomous | adj |  | venom + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -36,6 +37,11 @@
 | cavernous | adj |  | cavern + **ous** |
 | clamorous | adj |  | clamor + **ous** |
 | nectarous | adj |  | nectar + **ous** |
+| carbonous | adj |  | carbon + **ous** |
+| dangerous | adj |  | danger + **ous** |
+| poisonous | adj |  | poison + **ous** |
+| spiritous | adj |  | spirit + **ous** |
+| sulfurous | adj |  | sulfur + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -44,7 +50,13 @@
 | outrageous | adj |  | outrage + **ous** |
 | rampageous | adj |  | rampage + **ous** |
 | umbrageous | adj |  | umbrage + **ous** |
+| albuminous | adj |  | albumin + **ous** |
+| circuitous | adj |  | circuit + **ous** |
+| dimorphous | adj |  | di + morph + **ous** |
+| thunderous | adj |  | thunder + **ous** |
+| treasonous | adj |  | treason + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
+| collagenous | adj |  | collagen + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
 | monocotyledonous |  |  | mono + cotyledon + **ous** |

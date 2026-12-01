@@ -9,23 +9,27 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | epitope | noun |  | **epi** + tope |
 | epitaph | noun |  | **epi** + taph |
 | epitaxy | noun |  | **epi** + taxy |
+| epidural | adj |  | **epi** + dural |
 | epicentre | verb |  | **epi** + centre |
 | epiphysis | noun |  | **epi** + physis |
 | epidermis | noun |  | **epi** + dermis |
 | epilithic | adj |  | **epi** + lith + ic |
+| epidermal | adj |  | **epi** + derm + al |
 | epigenesis | noun |  | **epi** + genesis |
 | epimorphic | adj |  | **epi** + morphic |
 | epicanthus | noun |  | **epi** + canthus |
 | epicondyle | noun |  | **epi** + condyle |
 | epicranium | noun |  | **epi** + cranium |
+| epigastric | adj |  | **epi** + gastr + ic |
 | epicyclical | adj |  | **epi** + cyclical |
+| epidiascope | noun |  | **epi** + dia + scope |
 | epiphenomenon | noun |  | **epi** + phenomenon |
 
 ## 证据原文

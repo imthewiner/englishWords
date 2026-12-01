@@ -1,0 +1,273 @@
+{
+ "compose_total": 13067,
+ "blocked_still": 8822,
+ "missing_parts_distinct": 6248,
+ "missing_parts_rows": 9854,
+ "top20_missing_parts": [
+  {
+   "part": "weed",
+   "words": 72,
+   "examples": [
+    "agueweed",
+    "beetleweed",
+    "beggarweed"
+   ]
+  },
+  {
+   "part": "maker",
+   "words": 41,
+   "examples": [
+    "automaker",
+    "basketmaker",
+    "bookmaker"
+   ]
+  },
+  {
+   "part": "sun",
+   "words": 37,
+   "examples": [
+    "sunbathe",
+    "sunbeam",
+    "sunberry"
+   ]
+  },
+  {
+   "part": "wort",
+   "words": 31,
+   "examples": [
+    "awlwort",
+    "butterwort",
+    "colewort"
+   ]
+  },
+  {
+   "part": "bird",
+   "words": 30,
+   "examples": [
+    "birdbath",
+    "birdbrain",
+    "birdcage"
+   ]
+  },
+  {
+   "part": "hole",
+   "words": 29,
+   "examples": [
+    "armhole",
+    "arsehole",
+    "asshole"
+   ]
+  },
+  {
+   "part": "fly",
+   "words": 28,
+   "examples": [
+    "alderfly",
+    "blackfly",
+    "botfly"
+   ]
+  },
+  {
+   "part": "red",
+   "words": 26,
+   "examples": [
+    "infrared",
+    "redbelly",
+    "redberry"
+   ]
+  },
+  {
+   "part": "pin",
+   "words": 22,
+   "examples": [
+    "breastpin",
+    "candlepin",
+    "clothespin"
+   ]
+  },
+  {
+   "part": "cow",
+   "words": 22,
+   "examples": [
+    "cowbarn",
+    "cowbell",
+    "cowberry"
+   ]
+  },
+  {
+   "part": "keeper",
+   "words": 19,
+   "examples": [
+    "barkeeper",
+    "beekeeper",
+    "bookkeeper"
+   ]
+  },
+  {
+   "part": "bush",
+   "words": 18,
+   "examples": [
+    "brittlebush",
+    "bushbaby",
+    "bushbuck"
+   ]
+  },
+  {
+   "part": "milli",
+   "words": 18,
+   "examples": [
+    "milliammeter",
+    "milliampere",
+    "millicurie"
+   ]
+  },
+  {
+   "part": "cloth",
+   "words": 17,
+   "examples": [
+    "backcloth",
+    "breechcloth",
+    "broadcloth"
+   ]
+  },
+  {
+   "part": "ware",
+   "words": 16,
+   "examples": [
+    "agateware",
+    "chinaware",
+    "crackleware"
+   ]
+  },
+  {
+   "part": "cake",
+   "words": 16,
+   "examples": [
+    "ashcake",
+    "battercake",
+    "beefcake"
+   ]
+  },
+  {
+   "part": "stick",
+   "words": 16,
+   "examples": [
+    "billystick",
+    "breadstick",
+    "broomstick"
+   ]
+  },
+  {
+   "part": "making",
+   "words": 16,
+   "examples": [
+    "cabinetmaking",
+    "dressmaking",
+    "haymaking"
+   ]
+  },
+  {
+   "part": "headed",
+   "words": 15,
+   "examples": [
+    "airheaded",
+    "bareheaded",
+    "blockheaded"
+   ]
+  },
+  {
+   "part": "hearted",
+   "words": 15,
+   "examples": [
+    "brokenhearted",
+    "downhearted",
+    "fainthearted"
+   ]
+  }
+ ],
+ "top_type_quarrel": [
+  {
+   "part": "s",
+   "want": "root",
+   "has": [
+    "letter",
+    "prefix",
+    "suffix"
+   ],
+   "words": 26
+  },
+  {
+   "part": "o",
+   "want": "root",
+   "has": [
+    "letter"
+   ],
+   "words": 21
+  },
+  {
+   "part": "i",
+   "want": "root",
+   "has": [
+    "letter"
+   ],
+   "words": 12
+  },
+  {
+   "part": "ferous",
+   "want": "suffix",
+   "has": [
+    "root"
+   ],
+   "words": 4
+  },
+  {
+   "part": "n",
+   "want": "root",
+   "has": [
+    "letter"
+   ],
+   "words": 4
+  },
+  {
+   "part": "u",
+   "want": "root",
+   "has": [
+    "letter"
+   ],
+   "words": 3
+  },
+  {
+   "part": "er",
+   "want": "root",
+   "has": [
+    "suffix"
+   ],
+   "words": 3
+  },
+  {
+   "part": "insect",
+   "want": "prefix",
+   "has": [
+    "root"
+   ],
+   "words": 3
+  },
+  {
+   "part": "el",
+   "want": "root",
+   "has": [
+    "suffix"
+   ],
+   "words": 2
+  },
+  {
+   "part": "a",
+   "want": "root",
+   "has": [
+    "letter",
+    "prefix"
+   ],
+   "words": 2
+  }
+ ]
+}

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | polyphase | adj |  | poly + ph + **ase** |
 | fibrinase | noun |  | fibrin + **ase** |
 | oxygenase | noun |  | oxygen + **ase** |
+| proteinase | noun |  | protein + **ase** |
+| collagenase | noun |  | collagen + **ase** |
 | decarboxylase | noun |  | de + carboxyl + **ase** |
 | penicillinase | noun |  | penicillin + **ase** |
 | prothrombinase | noun |  | prothrombin + **ase** |

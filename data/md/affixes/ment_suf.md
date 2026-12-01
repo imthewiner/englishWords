@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（72）
+## 相关单词（84）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | movement | noun |  | move + **ment** |
 | abutment |  |  | abut + **ment** |
 | pavement | noun |  | pave + **ment** |
+| basement | noun |  | base + **ment** |
+| shipment | noun |  | ship + **ment** |
 | treatment | noun |  | treat + **ment** |
 | devilment | noun |  | devil + **ment** |
 | amusement | noun |  | amuse + **ment** |
@@ -31,6 +33,7 @@
 | endowment | noun |  | endow + **ment** |
 | catchment | noun |  | catch + **ment** |
 | remitment | noun |  | remit + **ment** |
+| agreement |  |  | agree + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -53,6 +56,9 @@
 | disownment | noun |  | disown + **ment** |
 | malignment | noun |  | malign + **ment** |
 | instilment | noun |  | instil + **ment** |
+| battlement | noun |  | battle + **ment** |
+| detachment | noun |  | detach + **ment** |
+| internment | noun |  | intern + **ment** |
 | containment | noun |  | con + tain + **ment** |
 | achievement |  |  | achieve + **ment** |
 | discernment | noun |  | discern + **ment** |
@@ -69,6 +75,10 @@
 | abscondment |  |  | abscond + **ment** |
 | traducement | noun |  | traduce + **ment** |
 | instillment | noun |  | instill + **ment** |
+| despoilment | noun |  | despoil + **ment** |
+| embroilment | noun |  | embroil + **ment** |
+| involvement | noun |  | involve + **ment** |
+| nourishment | noun |  | nourish + **ment** |
 | imprisonment | noun |  | imprison + **ment** |
 | displacement | noun |  | displace + **ment** |
 | bewilderment | noun |  | bewilder + **ment** |
@@ -83,10 +93,12 @@
 | rearrangement | noun |  | rearrange + **ment** |
 | dismantlement | noun |  | dismantle + **ment** |
 | encompassment | noun |  | encompass + **ment** |
+| apportionment | noun |  | apportion + **ment** |
 | accomplishment |  |  | accomplish + **ment** |
 | aggrandizement | noun |  | aggrandize + **ment** |
 | understatement | noun |  | understate + **ment** |
 | disconcertment | noun |  | disconcert + **ment** |
+| malnourishment | noun |  | mal + nourish + **ment** |
 | disillusionment | noun |  | dis + illusion + **ment** |
 | reapportionment | noun |  | reapportion + **ment** |
 

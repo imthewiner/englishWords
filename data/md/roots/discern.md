@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | discernable | adj |  | **discern** + able |
 | discernment | noun |  | **discern** + ment |
+| discernible | adj |  | **discern** + ible |
+| indiscernible | adj |  | in + **discern** + ible |
+| discernability | noun |  | **discern** + ability |
 
 ## 证据原文
 

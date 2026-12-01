@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | embitter | verb |  | em + **bitter** |
 | unbitter | adj |  | un + **bitter** |
 | bitterish | adj |  | **bitter** + ish |
+| bitterness | noun |  | **bitter** + ness |
+| bittersweet | adj |  | **bitter** + sweet |
 
 ## 证据原文
 

@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | priestly | adj |  | **priest** + ly |
+| priestess | noun |  | **priest** + ess |
 | archpriest | noun |  | arch + **priest** |
 | priestlike | adj |  | **priest** + like |
+| priesthood | noun |  | **priest** + hood |
 | priestcraft | noun |  | **priest** + craft |
 
 ## 证据原文

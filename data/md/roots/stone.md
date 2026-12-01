@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | stonelike | adj |  | **stone** + like |
 | stoneless | adj |  | **stone** + less |
 | millstone | noun |  | mill + **stone** |
+| sandstone | noun |  | sand + **stone** |
+| gravestone | noun |  | grave + **stone** |
 
 ## 证据原文
 

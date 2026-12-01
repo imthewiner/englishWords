@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | sialolith | noun |  | sialo + **lith** |
 | paleolith | noun |  | paleo + **lith** |
 | nephrolith | noun |  | nephro + **lith** |
+| enterolith | noun |  | entero + **lith** |
 
 ## 证据原文
 

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | unsusceptible | adj |  | un + **susceptible** |
+| insusceptible | adj |  | in + **susceptible** |
 | susceptibleness | noun |  | **susceptible** + ness |
 
 ## 证据原文

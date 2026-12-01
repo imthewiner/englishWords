@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| resole | verb |  | re + **sole** |
+| solely | adv |  | **sole** + ly |
+| outsole | noun |  | out + **sole** |
 | soleless | adj |  | **sole** + less |
 
 ## 证据原文

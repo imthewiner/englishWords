@@ -13,7 +13,7 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（40）
+## 相关单词（50）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,10 +23,12 @@
 | bigram | noun |  | **bi** + gram |
 | biaxal | adj |  | **bi** + axal |
 | biface | noun |  | **bi** + face |
+| bicorn | noun |  | **bi** + corn |
 | bicycle | n. | 自行车 | **bi** + cycl + e |
 | bifilar | adj |  | **bi** + filar |
 | biprism | noun |  | **bi** + prism |
 | bizonal | adj |  | **bi** + zonal |
+| bifocal | adj |  | **bi** + focal |
 | bivalent | adj |  | **bi** + valent |
 | bigamous | adj |  | **bi** + gamous |
 | biparous | adj |  | **bi** + parous |
@@ -35,6 +37,9 @@
 | bichrome | adj |  | **bi** + chrome |
 | bimanual | adj |  | **bi** + manual |
 | bivalved | adj |  | **bi** + valved |
+| binomial | adj |  | **bi** + nomial |
+| biracial | adj |  | **bi** + racial |
+| biweekly | adj |  | **bi** + weekly |
 | bilingual | adj. | 双语的 | **bi** + lingu + al |
 | bilobated | adj |  | **bi** + lobated |
 | bifurcate | verb |  | **bi** + furcate |
@@ -42,6 +47,9 @@
 | bisulcate | adj |  | **bi** + sulcate |
 | bicolored | adj |  | **bi** + colored |
 | bimotored | adj |  | **bi** + motored |
+| bilateral | adj |  | **bi** + lateral |
+| bipartite | adj |  | **bi** + part + ite |
+| bipinnate | adj |  | **bi** + pinnate |
 | bimetallic | adj |  | **bi** + metallic |
 | bicornuate | adj |  | **bi** + cornuate |
 | biquadrate | noun |  | **bi** + quadrate |
@@ -53,9 +61,11 @@
 | biauricular | adj |  | **bi** + auricular |
 | bimillenary | adj |  | **bi** + millenary |
 | bimorphemic | adj |  | **bi** + morphemic |
+| binucleated | adj |  | **bi** + nucleated |
 | biflagellate | adj |  | **bi** + flagellate |
 | bipinnatifid | adj |  | **bi** + pinnatifid |
 | bilaterality | noun |  | **bi** + laterality |
+| bicentennial | adj |  | **bi** + centennial |
 | bicylindrical | adj |  | **bi** + cylindrical |
 
 ## 证据原文

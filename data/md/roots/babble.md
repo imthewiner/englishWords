@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ecobabble | noun |  | eco + **babble** |
 | psychobabble | noun |  | psycho + **babble** |
+| technobabble | noun |  | techno + **babble** |
 
 ## 证据原文
 

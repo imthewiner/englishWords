@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（99）
+## 相关单词（136）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | impel | v. | 驱使；推动 | **im** + pel |
 | inset | verb |  | **in** + set |
 | input | noun |  | **in** + put |
+| inlay | verb |  | **in** + lay |
 | insert | noun |  | **in** + ser + t |
 | import | v. | 进口；输入 | **im** + port |
 | induce | v. | 诱导；引起 | **in** + duc + e |
@@ -38,9 +39,17 @@
 | inmate | noun |  | **in** + mate |
 | inpour | verb |  | **in** + pour |
 | indent | noun |  | **in** + dent |
+| inrush | noun |  | **in** + rush |
+| instar | verb |  | **in** + star |
 | inspect | v. | 检查；视察 | **in** + spect |
 | intense | adj |  | **in** + tens + e |
 | inweave | verb |  | **in** + weave |
+| implant | verb |  | **im** + plant |
+| incrust | verb |  | **in** + crust |
+| infield | verb |  | **in** + field |
+| inmarry | verb |  | **in** + marry |
+| insight | noun |  | **in** + sight |
+| intrust | verb |  | **in** + trust |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
 | inaction | noun |  | **in** + action |
@@ -50,6 +59,9 @@
 | informed | adj |  | **in** + formed |
 | inspirit | verb |  | **in** + spirit |
 | inequity | noun |  | **in** + equity |
+| immodest | adj |  | **im** + modest |
+| immortal | noun |  | **im** + mortal |
+| inhumane | adj |  | **in** + humane |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | intensive | adj |  | **in** + tens + ive |
 | introvert | noun |  | **in** + tro + vert |
@@ -62,6 +74,11 @@
 | inpouring | noun |  | **in** + pouring |
 | indweller | noun |  | **in** + dweller |
 | inerrable | adj |  | **in** + err + able |
+| illiberal | noun |  | **il** + liberal |
+| immediate | adj |  | **im** + mediate |
+| inanimate | adj |  | **in** + animate |
+| incorrect | noun |  | **in** + correct |
+| insoluble | adj |  | **in** + soluble |
 | introspect | verb |  | **in** + tro + spect |
 | incomplete | adj |  | **in** + complete |
 | inharmonic | adj |  | **in** + harmonic |
@@ -72,6 +89,12 @@
 | immaterial | adj |  | **im** + material |
 | inactivate | verb |  | **in** + activate |
 | indwelling | adj |  | **in** + dwelling |
+| indelicate | adj |  | **in** + delicate |
+| infeasible | adj |  | **in** + feasible |
+| inglorious | adj |  | **in** + glorious |
+| insatiable | adj |  | **in** + satiable |
+| intoxicate | verb |  | **in** + toxic + ate |
+| irreligion | noun |  | **ir** + religion |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
 | involuntary | adj |  | **in** + voluntary |
@@ -84,6 +107,11 @@
 | infrequency | noun |  | **in** + frequency |
 | incoherency | noun |  | **in** + coherency |
 | inaesthetic | adj |  | **in** + aesthetic |
+| impersonate | verb |  | **im** + person + ate |
+| implausible | adj |  | **im** + plausible |
+| ineffectual | adj |  | **in** + effectual |
+| inoperative | adj |  | **in** + operative |
+| insensitive | adj |  | **in** + sensitive |
 | inexpugnable | adj |  | **in** + expugn + able |
 | inexpungible | adj |  | **in** + expungible |
 | invalidation | noun |  | **in** + validation |
@@ -100,6 +128,8 @@
 | incommutable | adj |  | **in** + commutable |
 | incognizable | adj |  | **in** + cognizable |
 | incognizance | noun |  | **in** + cognizance |
+| incomparable | adj |  | **in** + comparable |
+| infelicitous | adj |  | **in** + felicitous |
 | impersonation | noun |  | **im** + person + ation |
 | incombustible | adj |  | **in** + combust + ible |
 | insubordinate | adj |  | **in** + subordinate |
@@ -110,11 +140,18 @@
 | irreligionist | noun |  | **ir** + religion + ist |
 | incognoscible | adj |  | **in** + cognoscible |
 | inculpability | noun |  | **in** + culpability |
+| inappropriate | adj |  | **in** + appropriate |
+| inconceivable | adj |  | **in** + conceivable |
+| indiscernible | adj |  | **in** + discern + ible |
+| indispensable | noun |  | **in** + dispensable |
+| insusceptible | adj |  | **in** + susceptible |
+| irretrievable | adj |  | **ir** + retrievable |
 | infelicitously | adv |  | **in** + felicitously |
 | inexterminable | adj |  | **in** + exterminable |
 | insubordination | noun |  | **in** + subordination |
 | irreversibility | noun |  | **ir** + reversibility |
 | incommunicative | adj |  | **in** + communicative |
+| incomprehensive | adj |  | **in** + comprehensive |
 | indiscriminating | adj |  | **in** + discriminating |
 
 ## 证据原文

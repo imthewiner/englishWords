@@ -9,12 +9,24 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| tailed | verb |  | **tail** + ed |
+| cattail | noun |  | cat + **tail** |
+| foxtail | noun |  | fox + **tail** |
+| pigtail | noun |  | pig + **tail** |
 | tailgate | name |  | **tail** + gate |
 | taillike | adj |  | **tail** + like |
+| tailless | adj |  | **tail** + less |
+| fishtail | noun |  | fish + **tail** |
+| hightail | verb |  | high + **tail** |
+| ringtail | noun |  | ring + **tail** |
+| blacktail | noun |  | black + **tail** |
+| browntail | noun |  | brown + **tail** |
+| horsetail | noun |  | horse + **tail** |
+| bristletail | noun |  | bristle + **tail** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,9 +19,13 @@
 | rookery | noun |  | rook + **ery** |
 | deanery | noun |  | dean + **ery** |
 | tushery | noun |  | tush + **ery** |
+| bindery | noun |  | bind + **ery** |
+| cookery | noun |  | cook + **ery** |
+| foolery | noun |  | fool + **ery** |
 | creamery | noun |  | cream + **ery** |
 | trickery | noun |  | trick + **ery** |
 | smeltery | noun |  | smelt + **ery** |
+| stitchery | noun |  | stitch + **ery** |
 | debauchery | noun |  | debauch + **ery** |
 | festoonery | noun |  | festoon + **ery** |
 | bewitchery | noun |  | bewitch + **ery** |

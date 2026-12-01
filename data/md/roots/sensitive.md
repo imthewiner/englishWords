@@ -9,12 +9,18 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| insensitive | adj |  | in + **sensitive** |
+| nonsensitive | adj |  | non + **sensitive** |
+| oversensitive | adj |  | over + **sensitive** |
+| sensitiveness | noun |  | **sensitive** + ness |
 | hypersensitive | adj |  | hyper + **sensitive** |
 | supersensitive | adj |  | super + **sensitive** |
+| photosensitive | adj |  | photo + **sensitive** |
+| radiosensitive | adj |  | radio + **sensitive** |
 
 ## 证据原文
 

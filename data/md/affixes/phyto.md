@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | phytophagic | adj |  | **phyto** + phagic |
 | phytophilous | adj |  | **phyto** + philous |
 | phytochemist | noun |  | **phyto** + chemist |
+| phytohormone | noun |  | **phyto** + hormone |
+| phytotherapy | noun |  | **phyto** + therapy |
 | phytoplankton | noun |  | **phyto** + plankton |
 
 ## 证据原文

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sectarian | noun |  | sect + **arian** |
 | parliamentarian | noun |  | parliament + **arian** |
 
 ## 证据原文

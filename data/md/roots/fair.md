@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fairly | adv |  | **fair** + ly |
+| unfair | adj |  | un + **fair** |
 | fairish | adj |  | **fair** + ish |
 | fairness | noun |  | **fair** + ness |
+| fairlead | noun |  | **fair** + lead |
 
 ## 证据原文
 

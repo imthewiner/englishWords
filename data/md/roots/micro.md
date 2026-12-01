@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（22）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,20 +26,30 @@
 | microtome | noun |  | **micro** + tome |
 | microsome | noun |  | **micro** + some |
 | microcopy | noun |  | **micro** + copy |
+| microcyte | noun |  | **micro** + cyte |
+| microfilm | noun |  | **micro** + film |
+| microglia | noun |  | **micro** + glia |
+| microvolt | noun |  | **micro** + volt |
 | microseism | noun |  | **micro** + se + ism |
 | micrometer | noun |  | **micro** + meter |
 | microfiche | noun |  | **micro** + fic + he |
 | microphage | noun |  | **micro** + ph + age |
 | micrometry | noun |  | **micro** + metry |
 | microgauss | noun |  | **micro** + gauss |
+| microscope | noun |  | **micro** + scope |
+| microspore | noun |  | **micro** + spore |
 | microbiologist | noun |  | **micro** + bio + log + ist |
 | microphone | n. | 麦克风 | **micro** + phon + e |
+| microfossil | noun |  | **micro** + fossil |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |
 | microcephaly | noun |  | **micro** + cephaly |
+| microcircuit | noun |  | **micro** + circuit |
+| microsurgery | adj |  | **micro** + surgery |
 | microeconomic | adj |  | **micro** + economic |
 | microcephalous | adj |  | **micro** + cephalous |
 | microeconomist | noun |  | **micro** + economist |
 | microsporophyll | noun |  | **micro** + sporophyll |
+| microsporangium | noun |  | **micro** + sporangium |
 
 ## 证据原文
 

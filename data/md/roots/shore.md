@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ashore | adv |  | a + **shore** |
+| offshore | adj |  | off + **shore** |
+| foreshore | noun |  | fore + **shore** |
+| shoreline | noun |  | **shore** + line |
+| shoreward | adj |  | **shore** + ward |
 
 ## 证据原文
 

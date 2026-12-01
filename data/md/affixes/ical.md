@@ -9,18 +9,22 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | poetical | adj |  | poet + **ical** |
 | satyrical | adj |  | satyr + **ical** |
+| angelical | adj |  | angel + **ical** |
+| canonical | noun |  | canon + **ical** |
+| classical | adj |  | class + **ical** |
 | geological | adj |  | geo + log + **ical** |
 | pantropical | adj |  | pan + tro + p + **ical** |
 | dialectical | adj |  | dialect + **ical** |
 | monarchical | adj |  | monarch + **ical** |
 | brahminical | adj |  | brahmin + **ical** |
 | algebraical | adj |  | algebra + **ical** |
+| alphabetical | adj |  | alphabet + **ical** |
 | archangelical | adj |  | archangel + **ical** |
 | ecclesiastical | adj |  | ecclesiast + **ical** |
 | hieroglyphical | adj |  | hieroglyph + **ical** |

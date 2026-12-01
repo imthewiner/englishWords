@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cupel | verb |  | **cup** + el |
+| cupful | noun |  | **cup** + ful |
 | cuplike | adj |  | **cup** + like |
+| cupboard | verb |  | **cup** + board |
 
 ## 证据原文
 

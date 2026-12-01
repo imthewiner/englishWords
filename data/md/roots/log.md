@@ -13,7 +13,7 @@
 3. 希腊 λόγος
 4. 英语 -logy
 
-## 相关单词（17）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,9 +22,11 @@
 | biology | n. | 生物学 | bio + **log** + y |
 | geology | n. | 地质学 | geo + **log** + y |
 | apology | n. | 道歉 | apo + **log** + y |
+| antilog | noun |  | anti + **log** |
 | dialogue | n. | 对话 | dia + **log** + ue |
 | psychology | n. | 心理学 | psych + o + **log** + y |
 | chronology | n. | 年表；年代学 | chron + o + **log** + y |
+| logbook | noun |  | **log** + book |
 | pedology | noun |  | ped + o + **log** + y |
 | logogram | noun |  | **log** + o + gram |
 | astrology | noun |  | astro + **log** + y |

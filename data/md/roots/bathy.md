@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | bathymetry | noun |  | **bathy** + metry |
 | bathymeter | noun |  | **bathy** + meter |
 | bathymetric | adj |  | **bathy** + metric |
+| bathysphere | noun |  | **bathy** + sphere |
 
 ## 证据原文
 

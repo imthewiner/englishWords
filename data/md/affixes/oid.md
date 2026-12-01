@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | sepaloid | adj |  | sepal + **oid** |
 | dendroid | adj |  | dendr + **oid** |
 | mucinoid | adj |  | mucin + **oid** |
+| ammonoid | noun |  | ammon + **oid** |
 | polyploid | adj |  | poly + pl + **oid** |
 
 ## 证据原文

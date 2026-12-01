@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,12 @@
 | gangdom | noun |  | gang + **dom** |
 | boredom | noun |  | bore + **dom** |
 | filmdom | noun |  | film + **dom** |
+| kingdom | noun |  | king + **dom** |
+| serfdom | noun |  | serf + **dom** |
+| stardom | noun |  | star + **dom** |
 | whoredom | noun |  | whore + **dom** |
 | martyrdom | noun |  | martyr + **dom** |
+| officialdom | noun |  | official + **dom** |
 
 ## 证据原文
 

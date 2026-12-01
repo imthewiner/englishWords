@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | hexapod | noun |  | hexa + **pod** |
 | tetrapod | noun |  | tetra + **pod** |
 | pseudopod | noun |  | pseudo + **pod** |
+| arthropod | noun |  | arthro + **pod** |
 | ornithopod | noun |  | ornitho + **pod** |
 | stomatopod | noun |  | stomato + **pod** |
 

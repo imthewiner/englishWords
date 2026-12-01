@@ -9,11 +9,16 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | amain | verb |  | a + **main** |
+| mainly | adv |  | **main** + ly |
+| mainmast | noun |  | **main** + mast |
+| mainsail | noun |  | **main** + sail |
+| mainstay | noun |  | **main** + stay |
+| mainframe | noun |  | **main** + frame |
 
 ## 证据原文
 

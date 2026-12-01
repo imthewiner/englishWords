@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| daughterly | adj |  | **daughter** + ly |
+| goddaughter | noun |  | god + **daughter** |
 | stepdaughter | noun |  | step + **daughter** |
+| granddaughter | noun |  | grand + **daughter** |
 
 ## 证据原文
 

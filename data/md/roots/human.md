@@ -9,14 +9,21 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| unhuman | adj |  | un + **human** |
 | humanoid | adj |  | **human** + oid |
 | humanism | noun |  | **human** + ism |
+| nonhuman | adj |  | non + **human** |
+| subhuman | adj |  | sub + **human** |
 | humanness | noun |  | **human** + ness |
+| humankind | noun |  | **human** + kind |
+| humanlike | adj |  | **human** + like |
+| superhuman | adj |  | super + **human** |
 | humanization | noun |  | **human** + ization |
+| humanisation | noun |  | **human** + isation |
 | infrahuman | adj |  | infra + **human** |
 
 ## 证据原文

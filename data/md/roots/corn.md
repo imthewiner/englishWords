@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | corned | adj |  | **corn** + ed |
+| bicorn | noun |  | bi + **corn** |
+| tricorn | noun |  | tri + **corn** |
+| cornmeal | noun |  | **corn** + meal |
 
 ## 证据原文
 

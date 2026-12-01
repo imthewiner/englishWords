@@ -13,7 +13,7 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（18）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,19 +22,29 @@
 | intervene | v. | 介入；干预 | **inter** + ven + e |
 | intersect | verb |  | **inter** + sect |
 | interlope | verb |  | **inter** + lope |
+| interlock | verb |  | **inter** + lock |
 | interphone | noun |  | **inter** + phone |
 | interloper | noun |  | **inter** + loper |
+| interbreed | verb |  | **inter** + breed |
+| interfaith | adj |  | **inter** + faith |
 | interchurch | adj |  | **inter** + church |
 | interdepend | verb |  | **inter** + depend |
+| interchange | verb |  | **inter** + change |
+| intertribal | adj |  | **inter** + tribal |
 | interlobular | adj |  | **inter** + lobular |
+| interconnect | verb |  | **inter** + connect |
 | interlanguage | noun |  | **inter** + language |
 | interoperable | adj |  | **inter** + operable |
 | interstratify | verb |  | **inter** + stratify |
+| intercellular | adj |  | **inter** + cellular |
+| interrelation | noun |  | **inter** + relation |
 | interferometer | noun |  | **inter** + fer + o + meter |
 | intercommunion | noun |  | **inter** + communion |
 | interreflection | noun |  | **inter** + reflection |
 | interoperability | noun |  | **inter** + operability |
 | interdepartmental | adj |  | **inter** + department + al |
+| intercommunication | noun |  | **inter** + communication |
+| interdenominational | adj |  | **inter** + denominational |
 
 ## 证据原文
 

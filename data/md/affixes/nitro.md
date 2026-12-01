@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nitrocotton | noun |  | **nitro** + cotton |
 | nitrocalcite | noun |  | **nitro** + calcite |
+| nitrobenzene | noun |  | **nitro** + benzene |
 | nitrochloroform | noun |  | **nitro** + chloroform |
 
 ## 证据原文

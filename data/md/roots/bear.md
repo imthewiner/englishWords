@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | forbear | verb |  | for + **bear** |
 | overbear | verb |  | over + **bear** |
 | bearable | adj |  | **bear** + able |
+| bearberry | noun |  | **bear** + berry |
 
 ## 证据原文
 

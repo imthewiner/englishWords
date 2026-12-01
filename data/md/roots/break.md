@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | breaker | noun |  | **break** + er |
 | outbreak | verb |  | out + **break** |
+| breakaway | adj |  | **break** + away |
+| breakwater | noun |  | **break** + water |
+| unbreakable | noun |  | un + **break** + able |
+| breakability | noun |  | **break** + ability |
 
 ## 证据原文
 

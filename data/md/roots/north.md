@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | norther | noun |  | **north** + er |
 | northern | adj |  | **north** + ern |
 | northland | name |  | **north** + land |
+| northward | noun |  | **north** + ward |
+| northbound | adj |  | **north** + bound |
 
 ## 证据原文
 

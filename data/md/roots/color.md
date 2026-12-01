@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| colored | adj |  | **color** + ed |
 | colorful | adj |  | **color** + ful |
 | tricolor | adj |  | tri + **color** |
+| colorise | verb |  | **color** + ise |
+| colorfast | adj |  | **color** + fast |
+| colorless | adj |  | **color** + less |
 | decolorize | verb |  | de + **color** + ize |
 | varicolored | adj |  | vari + **color** + ed |
 

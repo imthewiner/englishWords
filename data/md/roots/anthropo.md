@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | anthropomorphic | adj |  | **anthropo** + morphic |
 | anthropogenesis | noun |  | **anthropo** + genesis |
 | anthropocentrism | noun |  | **anthropo** + centrism |
+| anthropomorphise | verb |  | **anthropo** + morph + ise |
+| anthropomorphize | verb |  | **anthropo** + morph + ize |
 
 ## 证据原文
 

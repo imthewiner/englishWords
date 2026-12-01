@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | oospore | noun |  | oo + **spore** |
+| zygospore | noun |  | zygo + **spore** |
 | tetraspore | noun |  | tetra + **spore** |
 | carpospore | noun |  | carpo + **spore** |
+| microspore | noun |  | micro + **spore** |
 | arthrospore | noun |  | arthro + **spore** |
 | chlamydospore | noun |  | chlamydo + **spore** |
 

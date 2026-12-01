@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | mysophobia | noun |  | myso + **phobia** |
 | cryophobia | noun |  | cryo + **phobia** |
 | cynophobia | noun |  | cyno + **phobia** |
+| acrophobia |  |  | acro + **phobia** |
 | hydrophobia | noun |  | hydro + **phobia** |
 | cyberphobia | noun |  | cyber + **phobia** |
 | phonophobia | noun |  | phono + **phobia** |

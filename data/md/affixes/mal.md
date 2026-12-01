@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | maltreat | verb |  | **mal** + treat |
 | malnourish | verb |  | **mal** + nourish |
+| malnourishment | noun |  | **mal** + nourish + ment |
 
 ## 证据原文
 

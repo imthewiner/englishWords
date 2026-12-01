@@ -9,17 +9,21 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | saltine | noun |  | salt + **ine** |
+| acarine |  |  | acar + **ine** |
+| adenine |  |  | aden + **ine** |
 | sepaline | adj |  | sepal + **ine** |
 | hydrazine | noun |  | hydr + az + **ine** |
 | monoamine | noun |  | mono + am + **ine** |
 | monocline | noun |  | mono + cl + **ine** |
 | saturnine | adj |  | saturn + **ine** |
+| nectarine | noun |  | nectar + **ine** |
 | amygdaline | noun |  | amygdal + **ine** |
+| adrenaline |  |  | adrenal + **ine** |
 | biomedicine | noun |  | bio + me + dic + **ine** |
 | amaranthine | noun |  | amaranth + **ine** |
 | labyrinthine | adj |  | labyrinth + **ine** |

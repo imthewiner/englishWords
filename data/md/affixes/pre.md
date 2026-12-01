@@ -13,30 +13,48 @@
 3. 拉丁 prae-
 4. 英语 pre-
 
-## 相关单词（21）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | prefer | v. | 更喜欢；宁可 | **pre** + fer |
+| premix | noun |  | **pre** + mix |
+| preset | adj |  | **pre** + set |
 | predict | v. | 预测 | **pre** + dict |
 | prevent | v. | 阻止；预防 | **pre** + vent |
+| prebend | verb |  | **pre** + bend |
+| precook | verb |  | **pre** + cook |
+| preform | noun |  | **pre** + form |
+| preheat | verb |  | **pre** + heat |
+| preview | noun |  | **pre** + view |
 | premolar | noun |  | **pre** + molar |
 | prepupal | adj |  | **pre** + pupal |
+| preexist | verb |  | **pre** + exist |
+| prenatal | adj |  | **pre** + natal |
 | pretender | noun |  | **pre** + tend + er |
 | preoccupy | verb |  | **pre** + occupy |
 | prepacked | adj |  | **pre** + packed |
+| predigest | verb |  | **pre** + digest |
+| preordain | verb |  | **pre** + ordain |
+| prevalent | adj |  | **pre** + valent |
 | pretension | verb |  | **pre** + ten + sion |
 | prepossess | verb |  | **pre** + possess |
 | prepuberty | adj |  | **pre** + puberty |
 | prenominal | adj |  | **pre** + nominal |
 | preisolate | verb |  | **pre** + isolate |
+| prearrange | verb |  | **pre** + arrange |
 | prepubertal | adj |  | **pre** + pubertal |
 | prefixation | noun |  | **pre** + fixation |
 | preexistent | adj |  | **pre** + existent |
+| preconceive | verb |  | **pre** + conceive |
 | prescription | n. | 处方；规定 | **pre** + script + ion |
 | presentiment | noun |  | **pre** + sentiment |
+| preoperative | adj |  | **pre** + operative |
+| prerequisite | adj |  | **pre** + requisite |
 | preordination | noun |  | **pre** + ordination |
 | predetermined | verb |  | **pre** + determined |
+| prefabrication | noun |  | **pre** + fabrication |
+| presymptomatic | adj |  | **pre** + symptomatic |
 | prechlorination | noun |  | **pre** + chlorination |
 
 ## 证据原文

@@ -13,13 +13,14 @@
 3. 希腊 θερμός
 4. 英语 -therm
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | thermal | adj. | 热的；保暖的 | **therm** + al |
 | thermos | n. | 保温瓶 | **therm** + os |
 | thermion | noun |  | **therm** + ion |
+| isotherm | noun |  | iso + **therm** |
 | ectotherm | noun |  | ecto + **therm** |
 | diathermy | noun |  | dia + **therm** + y |
 | thermometer | n. | 温度计 | **therm** + o + meter |

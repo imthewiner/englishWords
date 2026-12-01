@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（95）
+## 相关单词（102）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -56,6 +56,8 @@
 | hoydenism | noun |  | hoyden + **ism** |
 | fetichism | noun |  | fetich + **ism** |
 | hoodooism | noun |  | hoodoo + **ism** |
+| symbolism | noun |  | symbol + **ism** |
+| terrorism | noun |  | terror + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
@@ -68,6 +70,9 @@
 | ruffianism | noun |  | ruffian + **ism** |
 | laconicism | noun |  | laconic + **ism** |
 | archaicism | noun |  | archaic + **ism** |
+| capitalism | noun |  | capital + **ism** |
+| geneticism | noun |  | genetic + **ism** |
+| liberalism | noun |  | liberal + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -96,6 +101,8 @@
 | provincialism | noun |  | provincial + **ism** |
 | expressionism | noun |  | expression + **ism** |
 | antinomianism | noun |  | antinomian + **ism** |
+| hypersplenism | noun |  | hyper + splen + **ism** |
+| protectionism | noun |  | protection + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |

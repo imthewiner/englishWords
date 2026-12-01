@@ -13,12 +13,16 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（36）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | digraph | noun |  | di + **graph** |
 | graphic | adj. | 图形的；生动的 | **graph** + ic |
+| isogram | noun |  | iso + **gram** |
+| trigram | noun |  | tri + **gram** |
+| decigram | noun |  | deci + **gram** |
+| nanogram | noun |  | nano + **gram** |
 | allograph |  |  | all + o + **graph** |
 | autograph | noun |  | auto + **graph** |
 | polygraph | noun |  | poly + **graph** |
@@ -37,22 +41,30 @@
 | phonograph | noun |  | phon + o + **graph** |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
 | thermograph | noun |  | thermo + **graph** |
+| holographic | adj |  | holo + **graph** + ic |
 | spectrograph |  |  | spec + tro + **graph** |
 | orthographic | adj |  | orth + o + **graph** + ic |
 | electrograph | noun |  | e + lect + ro + **graph** |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
+| lipogram | noun |  | lipo + **gram** |
 | telegraph | n. | 电报 | tele + **graph** |
+| hectogram | noun |  | hecto + **gram** |
+| pentagram | noun |  | penta + **gram** |
 | photograph | verb |  | photo + **graph** |
 | heliograph | noun |  | helio + **graph** |
 | radiograph | noun |  | radio + **graph** |
 | tachograph | noun |  | tacho + **graph** |
 | hectograph | noun |  | hecto + **graph** |
+| spirograph | noun |  | spiro + **graph** |
 | demographic | adj. | 人口统计的 | demo + **graph** + ic |
 | seismograph | noun |  | seismo + **graph** |
 | cryptograph | noun |  | crypto + **graph** |
+| chronograph | noun |  | chrono + **graph** |
 | magnetograph | noun |  | magneto + **graph** |
 | oscillograph | noun |  | oscillo + **graph** |
 | autobiography | n. | 自传 | auto + bio + **graph** + y |
+| electrocardiograph | noun |  | electro + cardio + **graph** |
+| pneumoencephalogram | noun |  | pneumo + encephalo + **gram** |
 
 ## 证据原文
 

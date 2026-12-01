@@ -9,11 +9,20 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| roomy | adj |  | **room** + y |
 | roomer | noun |  | **room** + er |
+| roomie | noun |  | **room** + ie |
+| bedroom | noun |  | bed + **room** |
+| roomful | noun |  | **room** + ful |
+| anteroom | noun |  | ante + **room** |
+| roomette | noun |  | **room** + ette |
+| backroom | noun |  | back + **room** |
+| restroom | noun |  | rest + **room** |
+| boardroom | noun |  | board + **room** |
 
 ## 证据原文
 

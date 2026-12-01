@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fruity | adj |  | **fruit** + y |
 | fruitful | adj |  | **fruit** + ful |
 | fruitlet | noun |  | **fruit** + let |
+| fruition | noun |  | **fruit** + ion |
 | fruitless | adj |  | **fruit** + less |
 
 ## 证据原文

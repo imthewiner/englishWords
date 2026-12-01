@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sixsome | noun |  | six + **some** |
+| twosome | noun |  | two + **some** |
 | handsome | verb |  | hand + **some** |
 | liposome | noun |  | lipo + **some** |
 | lysosome | noun |  | lyso + **some** |
@@ -22,20 +24,30 @@
 | tiresome | adj |  | tire + **some** |
 | gladsome | adj |  | glad + **some** |
 | acrosome |  |  | acro + **some** |
+| fivesome | noun |  | five + **some** |
+| foursome | noun |  | four + **some** |
 | lightsome | adj |  | light + **some** |
 | microsome | noun |  | micro + **some** |
 | sevensome | noun |  | seven + **some** |
 | sarcosome | noun |  | sarco + **some** |
 | lithesome | adj |  | lithe + **some** |
+| eightsome | noun |  | eight + **some** |
+| threesome | noun |  | three + **some** |
+| toothsome | adj |  | tooth + **some** |
 | centrosome | noun |  | centro + **some** |
 | dictyosome | noun |  | dictyo + **some** |
 | meddlesome | adj |  | meddle + **some** |
 | nettlesome | adj |  | nettle + **some** |
 | frolicsome | adj |  | frolic + **some** |
 | mettlesome | adj |  | mettle + **some** |
+| bothersome | adj |  | bother + **some** |
+| burdensome | adj |  | burden + **some** |
+| chromosome | noun |  | chromo + **some** |
+| flavorsome | adj |  | flavor + **some** |
 | flavoursome | adj |  | flavour + **some** |
 | quarrelsome | adj |  | quarrel + **some** |
 | torturesome | adj |  | torture + **some** |
+| adventuresome |  |  | adventure + **some** |
 
 ## 证据原文
 

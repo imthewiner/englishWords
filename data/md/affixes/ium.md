@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bohrium | noun |  | bohr + **ium** |
+| calcium | noun |  | calc + **ium** |
+| tritium | noun |  | trit + **ium** |
 | actinium |  |  | actin + **ium** |
 | nobelium | noun |  | nobel + **ium** |
 | seaborgium | noun |  | seaborg + **ium** |

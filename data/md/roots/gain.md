@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | gainer | noun |  | **gain** + er |
 | gainly | adv |  | **gain** + ly |
+| regain | verb |  | re + **gain** |
 | gainful | adj |  | **gain** + ful |
 | gainsay | verb |  | **gain** + say |
 

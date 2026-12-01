@@ -13,7 +13,7 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（62）
+## 相关单词（143）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,12 @@
 | renew | verb |  | **re** + new |
 | react | verb |  | **re** + act |
 | rejig | verb |  | **re** + jig |
+| rearm | verb |  | **re** + arm |
+| refit | noun |  | **re** + fit |
+| relay | verb |  | **re** + lay |
+| rerun | noun |  | **re** + run |
+| resew | verb |  | **re** + sew |
+| reuse | noun |  | **re** + use |
 | relate | v. | 使关联；讲述 | **re** + lat + e |
 | report | n./v. | 报告；报道 | **re** + port |
 | reduce | v. | 减少；降低 | **re** + duc + e |
@@ -39,6 +45,33 @@
 | repine | verb |  | **re** + pine |
 | resift | verb |  | **re** + sift |
 | reheel | verb |  | **re** + heel |
+| rebind | verb |  | **re** + bind |
+| reborn | adj |  | **re** + born |
+| recall | verb |  | **re** + call |
+| recopy | verb |  | **re** + copy |
+| refine | verb |  | **re** + fine |
+| regain | verb |  | **re** + gain |
+| regrow | verb |  | **re** + grow |
+| rehear | verb |  | **re** + hear |
+| reheat | noun |  | **re** + heat |
+| rejoin | verb |  | **re** + join |
+| reline | verb |  | **re** + line |
+| relive | verb |  | **re** + live |
+| reload | verb |  | **re** + load |
+| remind | verb |  | **re** + mind |
+| rename | verb |  | **re** + name |
+| reopen | verb |  | **re** + open |
+| replay | verb |  | **re** + play |
+| resale | noun |  | **re** + sale |
+| reseat | verb |  | **re** + seat |
+| reseed | verb |  | **re** + seed |
+| resole | verb |  | **re** + sole |
+| retake | verb |  | **re** + take |
+| retell | verb |  | **re** + tell |
+| return | verb |  | **re** + turn |
+| rewire | verb |  | **re** + wire |
+| reword | verb |  | **re** + word |
+| rework | noun |  | **re** + work |
 | respect | v./n. | 尊重；方面 | **re** + spect |
 | receive | v. | 收到；接收 | **re** + ceiv + e |
 | reverse | v./adj. | 反转；相反的 | **re** + vers + e |
@@ -48,11 +81,44 @@
 | resound | verb |  | **re** + sound |
 | reprint | noun |  | **re** + print |
 | resolve | verb |  | **re** + solve |
+| readapt | verb |  | **re** + adapt |
+| reclaim | verb |  | **re** + claim |
+| recount | noun |  | **re** + count |
+| recover | verb |  | **re** + cover |
+| reelect | verb |  | **re** + elect |
+| reenact | verb |  | **re** + enact |
+| refloat | verb |  | **re** + float |
+| refresh | verb |  | **re** + fresh |
+| rehouse | verb |  | **re** + house |
+| relearn | verb |  | **re** + learn |
+| remarry | verb |  | **re** + marry |
+| rematch | noun |  | **re** + match |
+| remould | verb |  | **re** + mould |
+| reorder | verb |  | **re** + order |
+| replant | verb |  | **re** + plant |
+| repoint | verb |  | **re** + point |
+| reproof | verb |  | **re** + proof |
+| reshoot | verb |  | **re** + shoot |
+| restart | noun |  | **re** + start |
+| rethink | verb |  | **re** + think |
+| reunion | noun |  | **re** + union |
 | retronym | noun |  | **re** + tr + onym |
 | reniform | adj |  | **re** + ni + form |
 | revivify | verb |  | **re** + vivify |
 | resmudge | verb |  | **re** + smudge |
 | reassail | verb |  | **re** + assail |
+| readjust | verb |  | **re** + adjust |
+| reaffirm | verb |  | **re** + affirm |
+| reassert | verb |  | **re** + assert |
+| redesign | noun |  | **re** + design |
+| redirect | verb |  | **re** + direct |
+| redouble | verb |  | **re** + double |
+| reforest | verb |  | **re** + forest |
+| reinsure | verb |  | **re** + insure |
+| relocate | verb |  | **re** + locate |
+| remember | verb |  | **re** + member |
+| republic | noun |  | **re** + public |
+| research | noun |  | **re** + search |
 | reanimate | verb |  | **re** + animate |
 | reimburse | verb |  | **re** + imburse |
 | refurbish | verb |  | **re** + furbish |
@@ -61,9 +127,20 @@
 | reconvict | verb |  | **re** + convict |
 | resublime | verb |  | **re** + sublime |
 | refreshen | verb |  | **re** + freshen |
+| rearrange | verb |  | **re** + arrange |
+| reconfirm | verb |  | **re** + confirm |
+| reconvert | verb |  | **re** + convert |
+| reenforce | verb |  | **re** + enforce |
+| reinstall | verb |  | **re** + install |
+| repossess | verb |  | **re** + possess |
 | retrospect | noun |  | **re** + tro + spect |
 | rearmament | noun |  | **re** + armament |
 | refracture | verb |  | **re** + fracture |
+| reacquaint | verb |  | **re** + acquaint |
+| relocation | noun |  | **re** + location |
+| repetition | verb |  | **re** + petition |
+| revitalise | verb |  | **re** + vital + ise |
+| revitalize | verb |  | **re** + vital + ize |
 | reapportion | verb |  | **re** + apportion |
 | reorientate | verb |  | **re** + orientate |
 | reformation | noun |  | **re** + formation |
@@ -72,11 +149,15 @@
 | reiteration | noun |  | **re** + iteration |
 | reattribute | verb |  | **re** + attribute |
 | retranslate | verb |  | **re** + translate |
+| reappraisal | noun |  | **re** + appraisal |
+| reinterpret | verb |  | **re** + interpret |
 | remilitarize | verb |  | **re** + militarize |
 | remilitarise | verb |  | **re** + militarise |
 | refabrication | noun |  | **re** + fabrication |
 | reaffiliation | noun |  | **re** + affiliation |
 | redisposition | noun |  | **re** + disposition |
+| redevelopment | noun |  | **re** + development |
+| reorganization | noun |  | **re** + organization |
 | reharmonization | noun |  | **re** + harmonization |
 | remilitarization | noun |  | **re** + militarization |
 

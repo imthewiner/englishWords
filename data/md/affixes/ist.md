@@ -13,12 +13,14 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（43）
+## 相关单词（79）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| artist | adj |  | art + **ist** |
 | tourist | verb |  | tour + **ist** |
 | tsarist | noun |  | tsar + **ist** |
+| palmist | noun |  | palm + **ist** |
 | linguist | n. | 语言学家 | lingu + **ist** |
 | canonist | noun |  | canon + **ist** |
 | ruralist | noun |  | rural + **ist** |
@@ -28,6 +30,7 @@
 | arsonist | noun |  | arson + **ist** |
 | hobbyist | noun |  | hobby + **ist** |
 | quietist | noun |  | quiet + **ist** |
+| annalist | noun |  | annal + **ist** |
 | preterist | noun |  | preter + **ist** |
 | racialist | noun |  | racial + **ist** |
 | ritualist | noun |  | ritual + **ist** |
@@ -37,29 +40,62 @@
 | mutualist | adj |  | mutual + **ist** |
 | reformist | noun |  | reform + **ist** |
 | internist | noun |  | intern + **ist** |
+| columnist | noun |  | column + **ist** |
+| defeatist | adj |  | defeat + **ist** |
+| fossilist | noun |  | fossil + **ist** |
+| modernist | adj |  | modern + **ist** |
+| publicist | noun |  | public + **ist** |
+| terrorist | adj |  | terror + **ist** |
 | naturalist | noun |  | natural + **ist** |
 | pacificist | noun |  | pacific + **ist** |
 | treasonist | noun |  | treason + **ist** |
 | federalist | noun |  | federal + **ist** |
+| algebraist | noun |  | algebra + **ist** |
+| classicist | noun |  | classic + **ist** |
+| liberalist | noun |  | liberal + **ist** |
+| neutralist | adj |  | neutral + **ist** |
+| nominalist | adj |  | nominal + **ist** |
+| polemicist | noun |  | polemic + **ist** |
+| presentist | adj |  | present + **ist** |
+| sensualist | noun |  | sensual + **ist** |
 | linguistics | n. | 语言学 | lingu + **ist** + ics |
 | reactionist | adj |  | reaction + **ist** |
 | eclecticist | adj |  | eclectic + **ist** |
 | teetotalist | noun |  | teetotal + **ist** |
+| illusionist | noun |  | illusion + **ist** |
+| imperialist | adj |  | imperial + **ist** |
+| materialist | noun |  | material + **ist** |
+| orientalist | adj |  | oriental + **ist** |
+| religionist | noun |  | religion + **ist** |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
 | deviationist | noun |  | deviation + **ist** |
 | abolitionist |  |  | abolition + **ist** |
 | receptionist | noun |  | reception + **ist** |
 | diversionist | noun |  | diversion + **ist** |
 | partitionist | noun |  | partition + **ist** |
+| evolutionist | noun |  | evolution + **ist** |
+| isolationist | adj |  | isolation + **ist** |
+| secessionist | noun |  | secession + **ist** |
+| spiritualist | noun |  | spiritual + **ist** |
+| universalist | noun |  | universal + **ist** |
 | ornamentalist | noun |  | ornamental + **ist** |
 | separationist | noun |  | separation + **ist** |
 | distortionist | noun |  | distortion + **ist** |
 | irreligionist | noun |  | ir + religion + **ist** |
+| expressionist | adj |  | expression + **ist** |
+| functionalist | noun |  | functional + **ist** |
+| protectionist | noun |  | protection + **ist** |
 | microbiologist | noun |  | micro + bio + log + **ist** |
 | fundamentalist | noun |  | fundamental + **ist** |
 | operationalist | noun |  | operational + **ist** |
+| segregationist | noun |  | segregation + **ist** |
+| sentimentalist | noun |  | sentimental + **ist** |
+| traditionalist | adj |  | traditional + **ist** |
 | conversationist | noun |  | conversation + **ist** |
+| insurrectionist | noun |  | insurrection + **ist** |
+| collaborationist | noun |  | collaboration + **ist** |
 | predestinationist | noun |  | predestination + **ist** |
+| deconstructionist | adj |  | deconstruction + **ist** |
 
 ## 证据原文
 

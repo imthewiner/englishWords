@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | megalocyte | noun |  | **megalo** + cyte |
 | megalopolis | noun |  | **megalo** + polis |
 | megalocardia | noun |  | **megalo** + cardia |
+| megalomaniac | noun |  | **megalo** + maniac |
+| cytomegalovirus | noun |  | cyto + **megalo** + virus |
 | megalocephaly | noun |  | **megalo** + cephaly |
 
 ## 证据原文

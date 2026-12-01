@@ -9,17 +9,42 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（55）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | haptically | adv |  | haptic + **ally** |
+| ironically | adv |  | ironic + **ally** |
+| publically | adv |  | public + **ally** |
+| chronically | adv |  | chronic + **ally** |
+| generically | adv |  | generic + **ally** |
+| genetically | adv |  | genetic + **ally** |
+| laconically | adv |  | laconic + **ally** |
+| pacifically | adv |  | pacific + **ally** |
 | academically |  |  | academic + **ally** |
 | syllabically | adv |  | syllabic + **ally** |
 | symbolically | adv |  | symbolic + **ally** |
+| climatically | adv |  | climatic + **ally** |
+| domestically | adv |  | domestic + **ally** |
+| esthetically | adv |  | esthetic + **ally** |
+| harmonically | adv |  | harmonic + **ally** |
+| historically | adv |  | historic + **ally** |
+| magnetically | adv |  | magnetic + **ally** |
+| neurotically | adv |  | neurotic + **ally** |
+| thematically | adv |  | thematic + **ally** |
 | taxonomically | adv |  | taxonomic + **ally** |
 | vitriolically | adv |  | vitriolic + **ally** |
 | pyramidically | adv |  | pyramidic + **ally** |
+| aesthetically | adv |  | aesthetic + **ally** |
+| chromatically | adv |  | chromatic + **ally** |
+| energetically | adv |  | energetic + **ally** |
+| metabolically | adv |  | metabolic + **ally** |
+| parasitically | adv |  | parasitic + **ally** |
+| patriotically | adv |  | patriotic + **ally** |
+| prophetically | adv |  | prophetic + **ally** |
+| sarcastically | adv |  | sarcastic + **ally** |
+| symbiotically | adv |  | symbiotic + **ally** |
+| synthetically | adv |  | synthetic + **ally** |
 | philatelically | adv |  | philatelic + **ally** |
 | pathogenically | adv |  | pathogenic + **ally** |
 | democratically | adv |  | democratic + **ally** |
@@ -27,13 +52,18 @@
 | stochastically | adv |  | stochastic + **ally** |
 | volumetrically | adv |  | volumetric + **ally** |
 | undramatically | adv |  | undramatic + **ally** |
+| linguistically | adv |  | linguistic + **ally** |
+| systematically | adv |  | systematic + **ally** |
 | ideographically | adv |  | ideographic + **ally** |
 | unpatriotically | adv |  | unpatriotic + **ally** |
 | homeostatically | adv |  | homeostatic + **ally** |
+| symptomatically | adv |  | symptomatic + **ally** |
+| therapeutically | adv |  | therapeutic + **ally** |
 | polysyllabically | adv |  | polysyllabic + **ally** |
 | undiplomatically | adv |  | undiplomatic + **ally** |
 | monosyllabically | adv |  | monosyllabic + **ally** |
 | kinaesthetically | adv |  | kinaesthetic + **ally** |
+| ecclesiastically | adv |  | ecclesiastic + **ally** |
 | spectrographically | adv |  | spectrographic + **ally** |
 | individualistically | adv |  | individualistic + **ally** |
 | cytophotometrically | adv |  | cytophotometric + **ally** |

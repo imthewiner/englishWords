@@ -13,13 +13,14 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（104）
+## 相关单词（131）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | vital | adj. | 至关重要的；生命的 | vit + **al** |
 | pedal | n./v. | 踏板；踩踏板 | ped + **al** |
 | vocal | adj. | 嗓音的；发声的 | voc + **al** |
+| octal | noun |  | oct + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
 | verbal | noun |  | verb + **al** |
@@ -28,6 +29,7 @@
 | lienal | adj |  | lien + **al** |
 | thenal | adj |  | then + **al** |
 | postal | adj |  | post + **al** |
+| normal | adj |  | norm + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -41,6 +43,8 @@
 | plantal | adj |  | plant + **al** |
 | basinal | adj |  | basin + **al** |
 | bathyal | adj |  | bathy + **al** |
+| cynical | adj |  | cynic + **al** |
+| frontal | adj |  | front + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
@@ -54,6 +58,9 @@
 | duodenal | adj |  | duoden + **al** |
 | trigonal | adj |  | trigon + **al** |
 | antheral | adj |  | anther + **al** |
+| defrayal | noun |  | defray + **al** |
+| planetal | adj |  | planet + **al** |
+| urethral | adj |  | urethr + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
 | fictional | adj |  | fiction + **al** |
@@ -63,6 +70,13 @@
 | bismuthal | adj |  | bismuth + **al** |
 | discoidal | adj |  | discoid + **al** |
 | botulinal | adj |  | botulin + **al** |
+| abdominal |  |  | abdomin + **al** |
+| centrical | adj |  | centric + **al** |
+| epidermal | adj |  | epi + derm + **al** |
+| genetical | adj |  | genetic + **al** |
+| polemical | adj |  | polemic + **al** |
+| skeptical | adj |  | skeptic + **al** |
+| stomachal | adj |  | stomach + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -81,6 +95,9 @@
 | euphonical | adj |  | euphonic + **al** |
 | eremitical | adj |  | eremitic + **al** |
 | vestmental | adj |  | vestment + **al** |
+| economical | adj |  | economic + **al** |
+| illusional | adj |  | illusion + **al** |
+| positional | adj |  | position + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -96,6 +113,8 @@
 | continental | noun |  | continent + **al** |
 | chancroidal | adj |  | chancroid + **al** |
 | pachydermal | adj |  | pachy + derm + **al** |
+| sensational | adj |  | sensation + **al** |
+| synthetical | adj |  | synthetic + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |
@@ -111,14 +130,22 @@
 | precautional | adj |  | precaution + **al** |
 | discretional | adj |  | discretion + **al** |
 | redemptional | adj |  | redemption + **al** |
+| navigational | adj |  | navigation + **al** |
 | combinational | adj |  | combination + **al** |
 | arbitrational | adj |  | arbitration + **al** |
 | interactional | adj |  | interaction + **al** |
 | suppositional | adj |  | supposition + **al** |
 | connotational | adj |  | connotation + **al** |
 | postulational | adj |  | postulation + **al** |
+| developmental | adj |  | development + **al** |
+| therapeutical | adj |  | therapeutic + **al** |
+| conversational | adj |  | conversation + **al** |
+| distributional | adj |  | distribution + **al** |
+| insurrectional | adj |  | insurrection + **al** |
+| organizational | adj |  | organization + **al** |
 | communicational | adj |  | communication + **al** |
 | decompositional | adj |  | decomposition + **al** |
+| configurational | adj |  | configuration + **al** |
 | interdepartmental | adj |  | inter + department + **al** |
 | antisocial | adj. | 反社会的；不合群的 | anti + soci + **al** |
 

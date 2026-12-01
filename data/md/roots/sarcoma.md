@@ -9,14 +9,17 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | myosarcoma | noun |  | myo + **sarcoma** |
+| liposarcoma | noun |  | lipo + **sarcoma** |
 | angiosarcoma | noun |  | angio + **sarcoma** |
 | neurosarcoma | noun |  | neuro + **sarcoma** |
+| osteosarcoma | noun |  | osteo + **sarcoma** |
 | rhabdosarcoma | noun |  | rhabdo + **sarcoma** |
+| rhabdomyosarcoma | noun |  | rhabdo + myo + **sarcoma** |
 | chondrosarcoma | noun |  | chondro + **sarcoma** |
 | carcinosarcoma | noun |  | carcino + **sarcoma** |
 

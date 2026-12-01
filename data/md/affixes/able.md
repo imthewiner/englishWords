@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（75）
+## 相关单词（116）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,6 +35,18 @@
 | clubable | adj |  | club + **able** |
 | wearable | adj |  | wear + **able** |
 | foldable | adj |  | fold + **able** |
+| bankable | adj |  | bank + **able** |
+| bondable | adj |  | bond + **able** |
+| bookable | adj |  | book + **able** |
+| burnable | adj |  | burn + **able** |
+| callable | adj |  | call + **able** |
+| damnable | adj |  | damn + **able** |
+| likeable | adj |  | like + **able** |
+| playable | adj |  | play + **able** |
+| tillable | adj |  | till + **able** |
+| undoable | adj |  | undo + **able** |
+| viewable | adj |  | view + **able** |
+| voidable | adj |  | void + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -53,6 +65,13 @@
 | decayable | adj |  | decay + **able** |
 | inerrable | adj |  | in + err + **able** |
 | meritable | adj |  | merit + **able** |
+| adaptable |  |  | adapt + **able** |
+| avertible | adj |  | avert + **ible** |
+| honorable | adj |  | honor + **able** |
+| laughable | adj |  | laugh + **able** |
+| miserable | adj |  | miser + **able** |
+| thinkable | noun |  | think + **able** |
+| utterable | adj |  | utter + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -64,6 +83,14 @@
 | attainable | adj |  | attain + **able** |
 | revertible | adj |  | revert + **ible** |
 | impugnable | adj |  | impugn + **able** |
+| assertable | adj |  | assert + **able** |
+| changeable | adj |  | change + **able** |
+| chargeable | adj |  | charge + **able** |
+| conveyable | adj |  | convey + **able** |
+| expendable | adj |  | expend + **able** |
+| lamentable | adj |  | lament + **able** |
+| marketable | adj |  | market + **able** |
+| reasonable | adj |  | reason + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -78,6 +105,14 @@
 | extractible | adj |  | extract + **ible** |
 | distortable | adj |  | distort + **able** |
 | disavowable | adj |  | disavow + **able** |
+| contestable | adj |  | contest + **able** |
+| discernible | adj |  | discern + **ible** |
+| pensionable | adj |  | pension + **able** |
+| presentable | adj |  | present + **able** |
+| suggestible | adj |  | suggest + **ible** |
+| treasonable | adj |  | treason + **able** |
+| unbreakable | noun |  | un + break + **able** |
+| unthinkable | adj |  | un + think + **able** |
 | transferable | adj |  | transfer + **able** |
 | compressible | adj |  | compress + **ible** |
 | positionable | adj |  | position + **able** |
@@ -85,12 +120,18 @@
 | unfathomable | adj |  | un + fathom + **able** |
 | contractable | adj |  | contract + **able** |
 | protractible | adj |  | protract + **ible** |
+| unattainable | adj |  | un + attain + **able** |
+| unsufferable | adj |  | un + suffer + **able** |
 | incombustible | adj |  | in + combust + **ible** |
 | interpretable | adj |  | interpret + **able** |
 | challengeable | adj |  | challenge + **able** |
 | apportionable | adj |  | apportion + **able** |
 | sacrificeable | adj |  | sacrifice + **able** |
+| indiscernible | adj |  | in + discern + **ible** |
+| knowledgeable | noun |  | knowledge + **able** |
 | comprehendible | adj |  | comprehend + **ible** |
+| accomplishable |  |  | accomplish + **able** |
+| unquestionable | adj |  | un + question + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

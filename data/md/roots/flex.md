@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reflex | noun |  | re + **flex** |
+| flexion | noun |  | **flex** + ion |
+| flexure | noun |  | **flex** + ure |
 | flexible | adj |  | **flex** + ible |
+| flexibility | noun |  | **flex** + ibility |
 
 ## 证据原文
 

@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pointer | noun |  | **point** + er |
+| repoint | verb |  | re + **point** |
+| outpoint | verb |  | out + **point** |
+| viewpoint | noun |  | view + **point** |
+| flashpoint | noun |  | flash + **point** |
 | counterpoint | noun |  | counter + **point** |
 
 ## 证据原文

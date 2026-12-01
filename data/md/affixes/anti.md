@@ -13,17 +13,20 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（29）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| antilog | noun |  | **anti** + log |
 | antigram | noun |  | **anti** + gram |
 | antinomy | noun |  | **anti** + nomy |
 | antiacid | noun |  | **anti** + acid |
 | antipope | noun |  | **anti** + pope |
+| antibody | noun |  | **anti** + body |
 | antiserum | noun |  | **anti** + ser + um |
 | antitypic | adj |  | **anti** + typic |
 | antivenin | noun |  | **anti** + venin |
+| antiblack | adj |  | **anti** + black |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
 | anticipate | verb |  | **anti** + cip + ate |
 | antivenene | noun |  | **anti** + venene |
@@ -36,14 +39,17 @@
 | antidiabetic | adj |  | **anti** + diabetic |
 | antimicrobic | adj |  | **anti** + microbic |
 | anticatalyst | noun |  | **anti** + catalyst |
+| antiparallel | adj |  | **anti** + parallel |
 | antipollution | adj |  | **anti** + pollution |
 | antiflatulent | adj |  | **anti** + flatulent |
 | antifertility | adj |  | **anti** + fertility |
 | antiheretical | adj |  | **anti** + heretical |
+| antisubmarine | adj |  | **anti** + submarine |
 | antiadrenergic | adj |  | **anti** + adrenergic |
 | antisyphilitic | adj |  | **anti** + syphilitic |
 | anticlimactical | adj |  | **anti** + climactical |
 | anticoagulative | adj |  | **anti** + coagulative |
+| anticoagulation | noun |  | **anti** + coagulation |
 | antihypertensive | noun |  | **anti** + hypertensive |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 

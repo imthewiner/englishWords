@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pleasantly | adv |  | **pleasant** + ly |
 | pleasantry | noun |  | **pleasant** + ry |
+| unpleasant | adj |  | un + **pleasant** |
 
 ## 证据原文
 

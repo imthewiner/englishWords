@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | cytoplasm | noun |  | cyto + **plasm** |
 | ectoplasm | noun |  | ecto + **plasm** |
 | karyoplasm | noun |  | karyo + **plasm** |
+| protoplasm | noun |  | proto + **plasm** |
+| sarcoplasm | noun |  | sarco + **plasm** |
 
 ## 证据原文
 

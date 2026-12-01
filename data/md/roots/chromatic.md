@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | chromaticity | noun |  | **chromatic** + ity |
 | trichromatic |  |  | tri + **chromatic** |
 | homochromatic | adj |  | homo + **chromatic** |
+| chromatically | adv |  | **chromatic** + ally |
 
 ## 证据原文
 

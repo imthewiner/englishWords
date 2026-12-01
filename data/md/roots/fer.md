@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | relate | v. | 使关联；讲述 | re + **lat** + e |
 | conifer | noun |  | con + i + **fer** |
 | transfer | v. | 转移；换乘 | trans + **fer** |
+| efferent | noun |  | ef + **fer** + ent |
 | translate | v. | 翻译；转化 | trans + **lat** + e |
 | monolatry | noun |  | mono + **lat** + ry |
 | interferometer | noun |  | inter + **fer** + o + meter |

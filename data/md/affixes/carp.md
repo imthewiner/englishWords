@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | monocarp | noun |  | mono + **carp** |
 | mesocarp | noun |  | meso + **carp** |
 | angiocarp | noun |  | angio + **carp** |
+| sporocarp | noun |  | sporo + **carp** |
 | schizocarp | noun |  | schizo + **carp** |
 | pleurocarp | noun |  | pleuro + **carp** |
 | pseudocarp | noun |  | pseudo + **carp** |

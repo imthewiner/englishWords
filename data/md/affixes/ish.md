@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（56）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | oddish | adj |  | odd + **ish** |
+| boyish | adj |  | boy + **ish** |
+| elfish | adj |  | elf + **ish** |
+| oldish | adj |  | old + **ish** |
+| owlish | adj |  | owl + **ish** |
 | puckish | adj |  | puck + **ish** |
 | darkish | adj |  | dark + **ish** |
 | fairish | adj |  | fair + **ish** |
@@ -25,6 +29,17 @@
 | softish | adj |  | soft + **ish** |
 | huffish | adj |  | huff + **ish** |
 | waspish | adj |  | wasp + **ish** |
+| beamish | adj |  | beam + **ish** |
+| blueish | adj |  | blue + **ish** |
+| bookish | adj |  | book + **ish** |
+| bullish | adj |  | bull + **ish** |
+| coltish | adj |  | colt + **ish** |
+| dampish | adj |  | damp + **ish** |
+| grayish | adj |  | gray + **ish** |
+| greyish | adj |  | grey + **ish** |
+| longish | adj |  | long + **ish** |
+| pinkish | adj |  | pink + **ish** |
+| wolfish | adj |  | wolf + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
@@ -34,9 +49,22 @@
 | blimpish | adj |  | blimp + **ish** |
 | yokelish | adj |  | yokel + **ish** |
 | sissyish | adj |  | sissy + **ish** |
+| blockish | adj |  | block + **ish** |
+| brownish | adj |  | brown + **ish** |
+| devilish | adj |  | devil + **ish** |
+| greenish | adj |  | green + **ish** |
+| roundish | adj |  | round + **ish** |
+| smallish | adj |  | small + **ish** |
+| steepish | adj |  | steep + **ish** |
+| sweetish | adj |  | sweet + **ish** |
+| tokenish | adj |  | token + **ish** |
+| womanish | adj |  | woman + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |
+| hoydenish | adj |  | hoyden + **ish** |
+| yellowish | adj |  | yellow + **ish** |
+| outlandish | adj |  | outland + **ish** |
 | introvertish | adj |  | introvert + **ish** |
 | schoolboyish | adj |  | schoolboy + **ish** |
 | scarecrowish | adj |  | scarecrow + **ish** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | perimeter | noun |  | **peri** + meter |
 | perilymph | noun |  | **peri** + lymph |
 | perinasal | adj |  | **peri** + nasal |
+| perinatal | adj |  | **peri** + natal |
+| peristome | noun |  | **peri** + stome |
 | perigonium | noun |  | **peri** + gonium |
 | perirhinal | adj |  | **peri** + rhinal |
 | perithecium | noun |  | **peri** + thecium |

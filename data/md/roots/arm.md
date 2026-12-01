@@ -9,14 +9,17 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| rearm | verb |  | re + **arm** |
+| unarm | verb |  | un + **arm** |
 | armlet | noun |  | **arm** + let |
 | armful | noun |  | **arm** + ful |
 | armless | adj |  | **arm** + less |
 | armlike | adj |  | **arm** + like |
+| overarm | adv |  | over + **arm** |
 | forearm | noun |  | fore + **arm** |
 
 ## 证据原文

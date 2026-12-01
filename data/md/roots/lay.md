@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | layer | noun |  | **lay** + er |
+| inlay | verb |  | in + **lay** |
+| relay | verb |  | re + **lay** |
 | mislay | verb |  | mis + **lay** |
+| outlay | noun |  | out + **lay** |
+| overlay | verb |  | over + **lay** |
 | underlay | verb |  | under + **lay** |
 
 ## 证据原文

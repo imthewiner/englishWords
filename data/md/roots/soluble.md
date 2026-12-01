@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| insoluble | adj |  | in + **soluble** |
+| unsoluble | adj |  | un + **soluble** |
 | solubleness | noun |  | **soluble** + ness |
 
 ## 证据原文

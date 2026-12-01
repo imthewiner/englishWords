@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sensually | adv |  | **sensual** + ly |
 | sensualize | verb |  | **sensual** + ize |
 | sensualise | verb |  | **sensual** + ise |
+| sensualist | noun |  | **sensual** + ist |
 | sensualness | noun |  | **sensual** + ness |
 
 ## 证据原文

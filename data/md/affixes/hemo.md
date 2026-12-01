@@ -9,14 +9,16 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hemolysin | noun |  | **hemo** + lysin |
 | hemophilia | noun |  | **hemo** + philia |
 | hemostasis | noun |  | **hemo** + stasis |
 | hemophilic | adj |  | **hemo** + philic |
 | hemothorax | noun |  | **hemo** + thorax |
+| hemostatic | adj |  | **hemo** + static |
 | hemopoiesis | noun |  | **hemo** + poiesis |
 | hemophiliac | noun |  | **hemo** + philiac |
 | hemodialyzer | noun |  | **hemo** + dialyzer |

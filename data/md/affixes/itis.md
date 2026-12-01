@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,17 +19,23 @@
 | neuritis | noun |  | neur + **itis** |
 | angiitis | noun |  | angi + **itis** |
 | aortitis | noun |  | aort + **itis** |
+| metritis | noun |  | metr + **itis** |
 | gastritis | noun |  | gastr + **itis** |
 | proctitis | noun |  | proct + **itis** |
 | splenitis | noun |  | splen + **itis** |
 | enteritis | noun |  | enter + **itis** |
+| arthritis | noun |  | arthr + **itis** |
+| nephritis | noun |  | nephr + **itis** |
 | urethritis | noun |  | urethr + **itis** |
 | alveolitis | noun |  | alveol + **itis** |
 | cephalitis | noun |  | cephal + **itis** |
 | ureteritis | noun |  | ureter + **itis** |
 | tympanitis | noun |  | tympan + **itis** |
+| laryngitis | noun |  | laryng + **itis** |
 | esophagitis | noun |  | esophag + **itis** |
 | salpingitis | noun |  | salping + **itis** |
+| mastoiditis | noun |  | mastoid + **itis** |
+| myometritis | noun |  | myo + metr + **itis** |
 | appendicitis | noun |  | appendic + **itis** |
 | encephalitis | noun |  | encephal + **itis** |
 | oesophagitis | noun |  | oesophag + **itis** |

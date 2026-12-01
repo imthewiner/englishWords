@@ -13,7 +13,7 @@
 3. 中古法语 ex-
 4. 英语 ex-
 
-## 相关单词（17）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | extract | v. | 提取；摘录 | **ex** + tract |
 | evidence | n. | 证据 | **e** + vid + ence |
 | expedite | v. | 加快；促进 | **ex** + ped + ite |
+| efferent | noun |  | **ef** + fer + ent |
 | extrovert | adj |  | **ex** + tro + vert |
 | extravert | noun |  | **ex** + tra + vert |
 | exterritorial | adj |  | **ex** + territorial |

@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（55）
+## 相关单词（86）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,12 +24,17 @@
 | dialog | verb |  | **di** + a + log |
 | digram | noun |  | **di** + gram |
 | diatom | noun |  | **di** + atom |
+| disuse | noun |  | **dis** + use |
 | digraph | noun |  | **di** + graph |
 | dialect | noun |  | **di** + a + lect |
 | disavow | verb |  | **dis** + avow |
 | diamine | noun |  | **di** + amine |
 | diarchy | noun |  | **di** + archy |
 | discard | verb |  | **dis** + card |
+| diploid | adj |  | **di** + ploid |
+| disband | verb |  | **dis** + band |
+| disease | verb |  | **dis** + ease |
+| disjoin | verb |  | **dis** + join |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
 | dismount | verb |  | **dis** + mount |
@@ -40,6 +45,13 @@
 | disproof | noun |  | **dis** + proof |
 | disabuse | verb |  | **dis** + abuse |
 | dislodge | verb |  | **dis** + lodge |
+| disagree | verb |  | **dis** + agree |
+| disallow | verb |  | **dis** + allow |
+| disclose | noun |  | **dis** + close |
+| discount | verb |  | **dis** + count |
+| disorder | noun |  | **dis** + order |
+| displume | verb |  | **dis** + plume |
+| disquiet | noun |  | **dis** + quiet |
 | diachrony | noun |  | **di** + a + chron + y |
 | disciform | adj |  | **dis** + ci + form |
 | disengage | verb |  | **dis** + engage |
@@ -47,19 +59,36 @@
 | digenesis | noun |  | **di** + genesis |
 | disforest | verb |  | **dis** + forest |
 | disenable | verb |  | **dis** + enable |
+| dipterous | adj |  | **di** + pterous |
+| disaffect | verb |  | **dis** + affect |
+| disburden | verb |  | **dis** + burden |
+| discharge | verb |  | **dis** + charge |
+| discolour | verb |  | **dis** + colour |
+| dislocate | verb |  | **dis** + locate |
 | diachronic | adj |  | **di** + a + chron + ic |
 | dimorphism | noun |  | **di** + morphism |
 | dispossess | verb |  | **dis** + possess |
 | disembroil | verb |  | **dis** + embroil |
 | disinvolve | verb |  | **dis** + involve |
+| dimorphous | adj |  | **di** + morph + ous |
+| disarrange | verb |  | **dis** + arrange |
+| discomfort | noun |  | **dis** + comfort |
+| discompose | verb |  | **dis** + compose |
+| disconnect | verb |  | **dis** + connect |
+| disenchant | verb |  | **dis** + enchant |
+| disinherit | verb |  | **dis** + inherit |
+| disyllabic | adj |  | **di** + syllabic |
 | disillusion | verb |  | **dis** + illusion |
 | disbeliever | noun |  | **dis** + believer |
+| displeasing | adj |  | **dis** + pleasing |
+| dissymmetry | noun |  | **dis** + symmetry |
 | disorientate | verb |  | **dis** + orientate |
 | dichromatism | noun |  | **di** + chromatism |
 | dibranchiate | adj |  | **di** + branchiate |
 | discorporate | verb |  | **dis** + corporate |
 | disengagement | noun |  | **dis** + engage + ment |
 | dissolubility | noun |  | **dis** + solubility |
+| disarticulate | verb |  | **dis** + articulate |
 | disforestation | noun |  | **dis** + forestation |
 | disintegration | noun |  | **dis** + integration |
 | disorientation | noun |  | **dis** + orientation |
@@ -71,6 +100,8 @@
 | disillusionment | noun |  | **dis** + illusion + ment |
 | disorganization | noun |  | **dis** + organization |
 | dissatisfactory | adj |  | **dis** + satisfactory |
+| disproportional | adj |  | **dis** + proportional |
+| disproportionate | adj |  | **dis** + proportionate |
 | dihydroxyphenylalanine | noun |  | **di** + hydroxyphenyl + alanine |
 
 ## 证据原文

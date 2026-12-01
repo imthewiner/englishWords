@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| immortal | noun |  | im + **mortal** |
+| mortally | adv |  | **mortal** + ly |
 | mortality | noun |  | **mortal** + ity |
 | postmortal | adj |  | post + **mortal** |
 

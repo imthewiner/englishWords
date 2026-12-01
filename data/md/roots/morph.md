@@ -14,17 +14,23 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | allomorph | noun |  | all + o + **morph** |
 | polymorph | noun |  | poly + **morph** |
 | amorphous | adj. | 无定形的；无组织的 | a + **morph** + ous |
+| ectomorph | noun |  | ecto + **morph** |
+| endomorph | noun |  | endo + **morph** |
+| mesomorph | noun |  | meso + **morph** |
 | morphology | n. | 形态学；词法 | **morph** + o + log + y |
+| dimorphous | adj |  | di + **morph** + ous |
 | allomorphic | adj |  | all + o + **morph** + ic |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
 | rhizomorph | noun |  | rhizo + **morph** |
+| anthropomorphise | verb |  | anthropo + **morph** + ise |
+| anthropomorphize | verb |  | anthropo + **morph** + ize |
 
 ## 证据原文
 

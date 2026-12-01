@@ -9,19 +9,23 @@
 ## 演变链
 
 
-## 相关单词（54）
+## 相关单词（64）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | township | noun |  | town + **ship** |
 | hardship | verb |  | hard + **ship** |
 | headship | noun |  | head + **ship** |
+| deanship | noun |  | dean + **ship** |
+| kingship | noun |  | king + **ship** |
+| lordship | noun |  | lord + **ship** |
 | lightship | noun |  | light + **ship** |
 | vicarship | noun |  | vicar + **ship** |
 | courtship | noun |  | court + **ship** |
 | cadetship | noun |  | cadet + **ship** |
 | thaneship | noun |  | thane + **ship** |
 | priorship | noun |  | prior + **ship** |
+| ownership | noun |  | owner + **ship** |
 | fellowship | noun |  | fellow + **ship** |
 | seamanship | noun |  | seaman + **ship** |
 | airmanship | noun |  | airman + **ship** |
@@ -30,6 +34,9 @@
 | pastorship | noun |  | pastor + **ship** |
 | viziership | noun |  | vizier + **ship** |
 | wardership | noun |  | warder + **ship** |
+| internship | noun |  | intern + **ship** |
+| mastership | noun |  | master + **ship** |
+| membership | noun |  | member + **ship** |
 | captainship | noun |  | captain + **ship** |
 | soldiership | noun |  | soldier + **ship** |
 | workmanship | noun |  | workman + **ship** |
@@ -42,11 +49,14 @@
 | primateship | noun |  | primate + **ship** |
 | oarsmanship | noun |  | oarsman + **ship** |
 | bailiffship | noun |  | bailiff + **ship** |
+| citizenship | noun |  | citizen + **ship** |
+| comradeship | noun |  | comrade + **ship** |
 | gamesmanship | noun |  | gamesman + **ship** |
 | marksmanship | noun |  | marksman + **ship** |
 | overlordship | noun |  | overlord + **ship** |
 | cardinalship | noun |  | cardinal + **ship** |
 | chaplainship | noun |  | chaplain + **ship** |
+| relationship | noun |  | relation + **ship** |
 | chieftainship | noun |  | chieftain + **ship** |
 | containership | noun |  | container + **ship** |
 | proconsulship | noun |  | proconsul + **ship** |

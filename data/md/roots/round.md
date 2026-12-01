@@ -9,14 +9,19 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | around | prep |  | a + **round** |
 | roundly | adv |  | **round** + ly |
 | rounder | noun |  | **round** + er |
+| rounding | adj |  | **round** + ing |
+| roundish | adj |  | **round** + ish |
 | roundness | noun |  | **round** + ness |
+| roundhead | adj |  | **round** + head |
+| turnround | noun |  | turn + **round** |
+| roundhouse | noun |  | **round** + house |
 
 ## 证据原文
 

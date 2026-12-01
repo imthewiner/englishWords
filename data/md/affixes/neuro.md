@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | neurotropism | noun |  | **neuro** + tropism |
 | neurosarcoma | noun |  | **neuro** + sarcoma |
 | neurohormone | noun |  | **neuro** + hormone |
+| neurosurgery | noun |  | **neuro** + surgery |
 | neurolinguist | noun |  | **neuro** + linguist |
 | neuropsychological | adj |  | **neuro** + psychological |
 

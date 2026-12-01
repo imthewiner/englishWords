@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | outsail | verb |  | out + **sail** |
+| sailing | noun |  | **sail** + ing |
+| topsail | noun |  | top + **sail** |
+| parasail | noun |  | para + **sail** |
 | foresail | noun |  | fore + **sail** |
+| mainsail | noun |  | main + **sail** |
 
 ## 证据原文
 
