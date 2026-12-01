@@ -320,6 +320,15 @@ def _publish(con, rec) -> dict:
     if not root_id:
         return {"published": True, "added": False, "reason": "未匹配到库内词根，仅作为网络探源公开，不进入词族"}
 
+    # 硬门：anchor_ok=1 才可发布（维护者 2026-12-01 授权）。
+    # anchor_ok 由 scripts/evidence_gate.py --apply 计算。
+    try:
+        anchor_ok = int(rec["anchor_ok"] or 0)
+    except (KeyError, IndexError, TypeError):
+        anchor_ok = 0
+    if not anchor_ok:
+        return {"published": False, "added": False, "reason": "词根未在原文锚定（anchor_ok=0），保持草稿"}
+
     old = con.execute("select id from words where word=?", (word,)).fetchone()
     if old:
         wid = old["id"]

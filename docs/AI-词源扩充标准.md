@@ -2,7 +2,10 @@
 
 > 给任何接手本项目的 AI 的唯一操作规范。先完整读完本文，再执行查词、补词源、扩充词根词缀或批量入库。
 >
-> 版本：1.0 · 更新：2026-12-01 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+> 版本：1.1 · 更新：2026-12-01 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+>
+> v1.1 变更依据：维护者 2026-12-01 授权「全自动，不设人工审核」。原「新词根/词缀提案交维护者审核」条款作废，
+> 改为机器按六条硬条件自动建档（见第 9.2 节）；第 8 节发布门改为证据锚定（见第 8 节）。
 
 ## 0. 一句话原则
 
@@ -227,7 +230,9 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 
 ## 8. 发布硬门
 
-对每条 `research` 草稿逐项检查：
+对每条 `research` 草稿逐项检查。
+
+### 8.1 结构条件（必须全过）
 
 - [ ] `etymology_en` 非空，且不是 `Etymology tree` 导航碎片；
 - [ ] `source_url` 可打开，能对应到具体词条页面；
@@ -236,9 +241,40 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 - [ ] 所有 `surface` 拼接后与单词拼写完全一致（不区分大小写）；
 - [ ] 每个 `morpheme.id` 都存在于 `entries`；
 - [ ] 至少有一个 `type = root` 的片段；
-- [ ] `root_id` 存在于 `entries` 且类型为 `root`；
-- [ ] `confidence` 为 `high`；`medium` 必须人工复核，`low` 不发布；
-- [ ] 不是 `no_source`，不是空原文。
+- [ ] `root_id` 存在于 `entries` 且类型为 `root`。
+
+### 8.2 证据锚定条件（必须过）
+
+- [ ] `research.anchor_ok = 1`。
+
+`anchor_ok` 由 `scripts/evidence_gate.py --apply` 计算：
+
+1. 词根形式（`entries.form` 及其 `variants`）在 `etymology_en` 里以**词素位置**出现——
+   独立词形（前后不是字母）、带连字符的写法（`-rog-`、`rog-`、`-rog`），或原文自身的
+   连字符切分（`ab- + rog-`）；
+2. 若该词根有 `etymon`，**etymon 也必须在原文出现**。
+
+第 2 条不可省：`manhunt` 的 `man` 表面出现在原文（`man + hunt`），但词根 `man` 的 etymon 是
+`manus`，原文没有；只查表面会把同形异源放进来。`monument → mon[mono]` 同理。
+
+### 8.3 confidence 的含义（记录字段，不再判门）
+
+| 值 | 定义 |
+|---|---|
+| `high` | 有库内词根，且 `anchor_ok = 1` |
+| `medium` | 有库内词根，但 `anchor_ok = 0` |
+| `low` | 没有库内词根 |
+
+`coverage`（被词库解释掉的字母比例）只写进报告，用于观察词库完备度，**不参与任何发布判定**。
+
+### 8.4 回归用例（口径改动必须复跑）
+
+```powershell
+python scripts/test_anchor_gate.py
+```
+
+四个用例必须全过：`abandonment`（无根，不可发布）、`manhunt`（etymon `manus` 不在原文，不可发布）、
+`monument`（`mon` 误配 `mono`，不可发布）、`abnormal`（`norma` 与 etymon 都在原文，可发布）。
 
 通过后调用发布接口（默认本机无需令牌；设置 `ADMIN_TOKEN` 时加 `X-Admin-Token`）：
 
@@ -251,7 +287,7 @@ Invoke-RestMethod -Method Post `
 
 - `published: true, added: true`：已写入 `words` 与 `word_parts`，真正进入词族；
 - `published: true, added: false`：仅作为网络探源展示，不算正式收录；
-- `published: false`：有硬门不通过，保持草稿，按 `reason` 修正。
+- `published: false`：硬门不通过（含 `anchor_ok = 0`），保持草稿，按 `reason` 修正。
 
 **不要**为了“让 added 变 true”去手工往 `words` 插记录，也不要改 `morphemes_json` 来迎合切分。
 
@@ -269,9 +305,35 @@ python scripts/etymology_cli.py sources fer --json
 
 `sources` 返回该词素的所有 `evidence`：标签、站点、页面、链接、原文、抓取日期、性质、状态、备注。
 
-### 9.2 词库中没有的新词根/词缀
+### 9.2 词库中没有的新词根/词缀（v1.1：候选只取连字符词素 + 机器审核）
 
-当前版本没有“AI 自动新增词根/词缀”的后台入口。AI **不得**直接 `INSERT entries`，也不得把候选词根硬塞进单词切分。正确做法是写提案，交给维护者审核：
+**候选来源**：只从 `etymology_en` 里取**连字符形式的束缚词素**——Wiktionary 用 `ab-`、`-rog-`、
+`-ation` 这种写法标的是词素；整词祖先（`abattre`、`aborior`）从不带连字符，这条规则天然把噪声挡在外面，
+比 `df` 阈值可靠。
+
+提取规则（`scripts/mine_roots.py`，无人工环节）：
+
+1. 只取原文中带连字符的写法（`ab-` / `-rog-` / `fer-`），独立词形也接受，但必须能落在词素位置；
+2. `df ≥ 2`——单次证成的词素是同形异源高发区，**不放宽到 1**；
+3. 不等于 `master.txt` 里的任何英语词（排除整词祖先）；
+4. 词形长度 ≥ 3；
+5. 能回填 ≥ 2 条草稿：前缀在词首、后缀在词尾、词根在词中。
+
+**审核**（`scripts/review_proposals.py`，机器执行，无人工档）：
+
+六条硬条件全过才写 `entries`：
+
+1. 原文非空，且候选词形在原文里逐字出现（忽略大小写，允许连字符变体）；
+2. `source_url` 可打开且指向具体词条页；
+3. 语言阶段在原文里明写，不靠推断（比对 `entries.language_en`，见 9.4）；
+4. 与现有 `entries` 归一化后不重名；
+5. 能回填 ≥2 条已有草稿的切分；
+6. 写入前备份库，写入后 `evidence` 记一条（site/page/url/quote/retrieved_at/tier=community）并记 `admin_log`。
+
+单次新增 ≤200；建档后随机抽 10%（不足 3 条抽 3 条）重抓 `source_url` 校验 quote 仍是 Etymology 段子串，
+不通过率 >10% 则整批回滚并写 `admin_log`。
+
+提案文件仍落在：
 
 ```
 data/proposals/morphemes/root-<id>.md

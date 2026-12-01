@@ -107,7 +107,7 @@ def sentences(text: str) -> list[str]:
     return [p.strip() for p in parts if p.strip()]
 
 
-def mine() -> list[dict]:
+def mine(hyphen_only: bool = False) -> list[dict]:
     con = sqlite3.connect(DB)
     con.row_factory = sqlite3.Row
     master = load_master()
@@ -144,6 +144,9 @@ def mine() -> list[dict]:
                 continue
             hyphened.add(form)
             found.add(form)
+        if hyphen_only:
+            # 只保留连字符形式的束缚词素：整词祖先从不带连字符，天然被排除
+            found = set(hyphened)
         for form in found:
             c = cand.setdefault(
                 form,
@@ -193,6 +196,23 @@ def mine() -> list[dict]:
         out.append(c)
     out.sort(key=lambda x: (-x["stem_match"], -x["no_root_drafts"], -x["df"], x["form"]))
     return out
+
+
+def cover_positional(con, form: str, role: str = "root") -> int:
+    """能回填多少条草稿：前缀在词首、后缀在词尾、词根在词中。"""
+    bare = strip_diacritics(form).strip("-").lower()
+    if len(bare) < 3:
+        return 0
+    n = 0
+    for (word,) in con.execute("select word from research"):
+        w = strip_diacritics(word).lower()
+        if role == "prefix" and w.startswith(bare) and len(bare) < len(w):
+            n += 1
+        elif role == "suffix" and w.endswith(bare) and len(bare) < len(w):
+            n += 1
+        elif role not in ("prefix", "suffix") and bare in w[1:-1]:
+            n += 1
+    return n
 
 
 def seg_form(c: dict) -> str:
@@ -266,6 +286,7 @@ def main() -> int:
     p = argparse.ArgumentParser(description="挖词根候选并按覆盖草稿数排序")
     p.add_argument("--top", type=int, default=40)
     p.add_argument("--min-df", type=int, default=2)
+    p.add_argument("--hyphen-only", action="store_true", help="只取原文连字符形式的束缚词素")
     p.add_argument("--write-proposals", action="store_true")
     p.add_argument("--proposal-top", type=int, default=200)
     p.add_argument("--only", default="", help="只写这些词形的提案（逗号分隔，调试用）")
@@ -274,9 +295,13 @@ def main() -> int:
 
     # 规则化选取（维护者 2026-12-01 授权，不再留人审）：
     #   候选须 df ≥ 2；在 etymology_en 里以连字符或独立词形出现；
-    #   不等于 master.txt 里任何一个英语词（排除整词祖先）；词形长度 ≥3。
-    # mine() 已在抽取阶段执行后三条，这里只剩 df 门槛。
-    allc = [c for c in mine() if c["df"] >= max(2, args.min_df)]
+    #   不等于 master.txt 里任何一个英语词（排除整词祖先）；词形长度 ≥3；
+    #   --hyphen-only 时只取连字符形式的束缚词素，并要求能回填 ≥2 条草稿。
+    allc = [c for c in mine(hyphen_only=args.hyphen_only) if c["df"] >= max(2, args.min_df)]
+    if args.hyphen_only:
+        con = sqlite3.connect(DB)
+        allc = [c for c in allc if cover_positional(con, c["form"], c.get("role", "root")) >= 2]
+        con.close()
     cands = allc[: args.top]
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     with open(args.out, "w", encoding="utf-8", newline="\n") as f:

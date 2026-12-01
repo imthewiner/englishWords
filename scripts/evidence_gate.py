@@ -64,9 +64,36 @@ def anchored(forms: set[str], text: str) -> bool:
     return False
 
 
+def etymon_of(con, entry_id: str) -> str:
+    row = con.execute("select coalesce(etymon,'') from entries where id=?", (entry_id,)).fetchone()
+    return (row[0] if row else "").strip()
+
+
+def anchor_for_entry(con, entry_id: str, text: str) -> tuple[bool, str]:
+    """硬门判定：词根表面锚定 且（若有 etymon）etymon 也在原文出现。
+
+    只用「表面或 etymon 之一」会让 manhunt→man(manus) 混过去：man 作为英语词出现在
+    「man + hunt」里，但词根 man 的 etymon 是 manus，原文没有。所以两条都要过。
+    """
+    if not entry_id or not text:
+        return False, "无词根或无原文"
+    forms = forms_of(con, entry_id)
+    if not anchored(forms, text):
+        return False, "词根表面未在原文以词素位置出现"
+    et = etymon_of(con, entry_id)
+    if et:
+        et_forms = {x.strip().lower() for x in re.split(r"[()（）,;/]", et) if x.strip()}
+        et_forms.add(et.lower())
+        low = text.lower()
+        if not any(len(x) >= 3 and x in low for x in et_forms):
+            return False, "词根 etymon（%s）未在原文出现" % et[:40]
+    return True, "锚定"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--words", default="")
+    ap.add_argument("--apply", action="store_true", help="把 anchor_ok / confidence 写回 research（硬门依据）")
     ap.add_argument("--out", default=os.path.join(ROOT, "_work", "evidence_gate.json"))
     args = ap.parse_args()
 
@@ -84,21 +111,45 @@ def main() -> int:
         rows = [r for r in rows if r["word"].lower() in only]
 
     res = {"total": len(rows), "with_root": 0, "anchored": 0, "downgraded_by_coverage": 0, "details": []}
+    conf_dist = {"high": 0, "medium": 0, "low": 0}
     for r in rows:
         if not r["root_id"]:
+            conf_dist["low"] += 1
+            if args.apply:
+                con.execute(
+                    "update research set anchor_ok=0, anchor_note=?, confidence='low' where id=?",
+                    ("无库内词根", r["id"]),
+                )
             continue
         res["with_root"] += 1
-        ok = anchored(forms_of(con, r["root_id"]), r["en"])
+        forms = forms_of(con, r["root_id"])
+        ok, why = anchor_for_entry(con, r["root_id"], r["en"])
         if ok:
             res["anchored"] += 1
             if r["cf"] != "high":
                 res["downgraded_by_coverage"] += 1
                 res["details"].append({"word": r["word"], "root": r["root_id"], "conf": r["cf"]})
-    res["anchored_pct"] = round(100.0 * res["anchored"] / max(res["total"], 1), 1)
+        conf = "high" if ok else "medium"   # high = 有根且锚定；medium = 有根未锚定；low = 无根
+        conf_dist[conf] += 1
+        if args.apply:
+            note = ("锚定：" + "/".join(sorted(forms)[:3])) if ok else why
+            con.execute(
+                "update research set anchor_ok=?, anchor_note=?, confidence=? where id=?",
+                (1 if ok else 0, note, conf, r["id"]),
+            )
+    if args.apply:
+        con.commit()
+    res["confidence"] = conf_dist
+    res["anchored_pct"] = round(100.0 * res["anchored"] / max(len(rows), 1), 1)
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     with open(args.out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
-    print(json.dumps({k: res[k] for k in ("total", "with_root", "anchored", "downgraded_by_coverage", "anchored_pct")}, ensure_ascii=False))
+    print(
+        json.dumps(
+            {k: res[k] for k in ("total", "with_root", "anchored", "downgraded_by_coverage", "anchored_pct", "confidence")},
+            ensure_ascii=False,
+        )
+    )
     con.close()
     return 0
 

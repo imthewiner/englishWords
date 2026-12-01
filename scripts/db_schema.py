@@ -71,6 +71,11 @@ def ensure_schema(con: sqlite3.Connection) -> None:
         )
         """
     )
+    # 证据锚定硬门（维护者 2026-12-01 授权）：anchor_ok=1 才可发布
+    _add(con, "research", "anchor_ok", "INTEGER DEFAULT 0")
+    _add(con, "research", "anchor_note", "TEXT")
+    # 语言标签的英文侧（entries.language 存中文，etymology_en 是英文）
+    _add(con, "entries", "language_en", "TEXT")
     # 旧的 research_jobs 用 TEXT 主键，插入会得到 NULL；这里直接重建为空表
     info = con.execute("PRAGMA table_info(research_jobs)").fetchall()
     if info and str(info[1][2]).upper() != "INTEGER":

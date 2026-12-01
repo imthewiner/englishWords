@@ -35,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import research  # noqa: E402
 import wiki  # noqa: E402
+import language_map  # noqa: E402
 
 DB = os.path.join(ROOT, "data", "db", "etymology.db")
 PROPOSAL_DIR = os.path.join(ROOT, "data", "proposals", "morphemes")
@@ -194,8 +195,11 @@ def evaluate(con, p: dict, live_fetch: bool = True) -> dict:
 
     if not lang or lang in ("待核实", "unknown", "?"):
         reasons.append("语言阶段未在原文明确")
-    elif text and lang.lower() not in text.lower():
-        reasons.append(f"语言阶段 {lang} 未在原文出现")
+    elif text:
+        # 语言标签可能是中文（拉丁语）或英文（Latin），统一映射后与 etymology_en 比对
+        cand = language_map.to_en(lang)
+        if not any(part.lower() in text.lower() for part in cand.split(" / ") if part):
+            reasons.append(f"语言阶段 {lang}（{cand}）未在原文出现")
 
     ex = existing_forms(con)
     if norm_form(form) in ex or norm_form(p.get("id", "")) in ex:
@@ -319,9 +323,16 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
             reasons["无库内词根"] = reasons.get("无库内词根", 0) + 1
             continue
         root_id = max(roots, key=lambda i: max(len(p["surface"]) for p in parts if p.get("id") == i))
-        if gate == "anchored" and not evidence_gate.anchored(evidence_gate.forms_of(con, root_id), rec["etymology_en"] or ""):
-            reasons["词根未在原文锚定"] = reasons.get("词根未在原文锚定", 0) + 1
-            continue
+        if gate == "anchored":
+            # 硬门（维护者 2026-12-01 授权）：anchor_ok=1 才可发布。
+            # anchor_ok 由 scripts/evidence_gate.py --apply 计算：
+            # 词根表面或其 etymon 在 etymology_en 里以词素位置/连字符形式出现。
+            ok = bool(rec.get("anchor_ok"))
+            if not ok:
+                ok, _why = evidence_gate.anchor_for_entry(con, root_id, rec["etymology_en"] or "")
+            if not ok:
+                reasons["词根未锚定（anchor_ok=0）"] = reasons.get("词根未锚定（anchor_ok=0）", 0) + 1
+                continue
         old = con.execute("select id from words where word=?", (word,)).fetchone()
         if old:
             kept += 1
