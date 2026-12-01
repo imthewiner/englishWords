@@ -49,6 +49,37 @@ def master_words() -> set[str]:
             _MASTER = set()
     return _MASTER
 
+
+_AFFIX_FORMS: set[str] | None = None
+
+
+def two_free_word_compound(surfs: list[str], pids: list, known: dict) -> bool:
+    """两部件都是自由词（master 且无 kaikki 词缀标注）且都不是 prefix/suffix → 复合词。"""
+    if len(surfs) != 2:
+        return False
+    mw = master_words()
+    aff = kaikki_affix_forms()
+    return (all(s in mw and s not in aff for s in surfs)
+            and not any(known.get(i) in ("prefix", "suffix") for i in pids if i))
+
+
+def kaikki_affix_forms() -> set[str]:
+    """kaikki 标注为 Prefix/Suffix/Combining form 的词形。
+
+    WordNet 的 master.txt 收 pel/phon/vi/t/s 这类单位词与字母，不能单独判「自由词」；
+    自由词 = master 内 且 没有 kaikki 词缀/组合形式标注。
+    """
+    global _AFFIX_FORMS
+    if _AFFIX_FORMS is None:
+        path = os.path.join(ROOT, "_work", "affix_whitelist.json")
+        try:
+            counts = json.load(open(path, encoding="utf-8")).get("counts") or {}
+            _AFFIX_FORMS = {str(w).strip().strip("-").lower()
+                            for k in ("prefix", "suffix") for w in (counts.get(k) or {})}
+        except (FileNotFoundError, json.JSONDecodeError):
+            _AFFIX_FORMS = set()
+    return _AFFIX_FORMS
+
 import research  # noqa: E402
 import wiki  # noqa: E402
 import language_map  # noqa: E402
@@ -344,11 +375,7 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
         if len(parts) == 2:
             surfs = [str(p.get("surface", "")).lower() for p in parts]
             pids = [p.get("id") for p in parts]
-            mw = master_words()
-            if (
-                all(s in mw for s in surfs)
-                and not any(known.get(i) in ("prefix", "suffix") for i in pids if i)
-            ):
+            if two_free_word_compound(surfs, pids, known):
                 reasons["复合词（两自由词）"] = reasons.get("复合词（两自由词）", 0) + 1
                 continue
         ok_res, why_res = research.residue_ok(parts, word)
