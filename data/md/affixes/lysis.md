@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,9 @@
 | necrolysis | noun |  | necro + **lysis** |
 | osteolysis | noun |  | osteo + **lysis** |
 | karyolysis | noun |  | karyo + **lysis** |
+| amylolysis | noun |  | amylo + **lysis** |
 | hematolysis | noun |  | hemato + **lysis** |
+| onycholysis | noun |  | onycho + **lysis** |
 | electrolysis | noun |  | electro + **lysis** |
 | thrombolysis |  |  | thrombo + **lysis** |
 | haematolysis | noun |  | haemato + **lysis** |

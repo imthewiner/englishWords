@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（29）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,10 +37,12 @@
 | mannered | adj |  | manner + **ed** |
 | weaponed | adj |  | weapon + **ed** |
 | garmented | adj |  | garment + **ed** |
+| ungrasped | adj |  | ungrasp + **ed** |
 | vestmented | adj |  | vestment + **ed** |
 | introverted | adj |  | introvert + **ed** |
 | varicolored | adj |  | vari + color + **ed** |
 | foresighted | adj |  | fore + sight + **ed** |
+| ungarmented | adj |  | ungarment + **ed** |
 | accomplished |  |  | accomplish + **ed** |
 
 ## 证据原文

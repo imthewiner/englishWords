@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（66）
+## 相关单词（70）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -58,6 +58,9 @@
 | polemicise | verb |  | polemic + **ise** |
 | sensualise | verb |  | sensual + **ise** |
 | literalise | verb |  | literal + **ise** |
+| severalize | verb |  | several + **ize** |
+| bowdlerise | verb |  | bowdler + **ise** |
+| gormandise | verb |  | gormand + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | immortalise | verb |  | immortal + **ise** |
 | exteriorize | verb |  | exterior + **ize** |
@@ -77,6 +80,7 @@
 | singularise | verb |  | singular + **ise** |
 | arterialise | verb |  | arterial + **ise** |
 | domesticise | verb |  | domestic + **ise** |
+| telepathize | verb |  | telepath + **ize** |
 | containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | sectionalise | verb |  | sectional + **ise** |

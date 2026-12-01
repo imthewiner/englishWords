@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（69）
+## 相关单词（85）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | christly | adj |  | christ + **ly** |
 | reflexly | adv |  | reflex + **ly** |
 | spiderly | adj |  | spider + **ly** |
+| gibingly | adv |  | gibing + **ly** |
 | cordially | adv |  | cordial + **ly** |
 | purposely | adv |  | purpose + **ly** |
 | presently | adv |  | present + **ly** |
@@ -55,6 +56,9 @@
 | restfully | adv |  | restful + **ly** |
 | sottishly | adv |  | sottish + **ly** |
 | stiltedly | adv |  | stilted + **ly** |
+| sprightly | adj |  | spright + **ly** |
+| poutingly | adv |  | pouting + **ly** |
+| lispingly | adv |  | lisping + **ly** |
 | singularly | adv |  | singular + **ly** |
 | pleasantly | adv |  | pleasant + **ly** |
 | pleasingly | adv |  | pleasing + **ly** |
@@ -71,16 +75,28 @@
 | uxoriously | adv |  | uxorious + **ly** |
 | thievishly | adv |  | thievish + **ly** |
 | cortically | adv |  | cortical + **ly** |
+| laughingly | adv |  | laughing + **ly** |
+| unfriendly | noun |  | unfriend + **ly** |
+| cajolingly | adv |  | cajoling + **ly** |
+| vauntingly | adv |  | vaunting + **ly** |
+| twirlingly | adv |  | twirling + **ly** |
+| dreamfully | adv |  | dreamful + **ly** |
 | wholesomely | adv |  | wholesome + **ly** |
 | christianly | adv |  | christian + **ly** |
 | unadvisedly | adv |  | un + advised + **ly** |
 | unmindfully | adv |  | unmindful + **ly** |
+| simperingly | adv |  | simpering + **ly** |
+| slouchingly | adv |  | slouching + **ly** |
 | electrically | adv |  | electrical + **ly** |
 | immoderately | adv |  | immoderate + **ly** |
 | thriftlessly | adv |  | thriftless + **ly** |
+| meanderingly | adv |  | meandering + **ly** |
+| ineloquently | adv |  | ineloquent + **ly** |
 | defencelessly | adv |  | defenceless + **ly** |
 | unrighteously | adv |  | unrighteous + **ly** |
+| complainingly | adv |  | complaining + **ly** |
 | unpropitiously | adv |  | unpropitious + **ly** |
+| reprehensively | adv |  | reprehensive + **ly** |
 | inefficaciously | adv |  | inefficacious + **ly** |
 
 ## 证据原文

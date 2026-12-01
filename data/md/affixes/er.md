@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（83）
+## 相关单词（91）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -51,6 +51,8 @@
 | needer | noun |  | need + **er** |
 | towner | noun |  | town + **er** |
 | necker | name |  | neck + **er** |
+| pamper | verb |  | pamp + **er** |
+| digger | noun |  | digg + **er** |
 | monomer | noun |  | mono + m + **er** |
 | polymer | noun |  | poly + m + **er** |
 | trucker | noun |  | truck + **er** |
@@ -77,6 +79,7 @@
 | souther | adj |  | south + **er** |
 | sevener |  |  | seven + **er** |
 | flasher | noun |  | flash + **er** |
+| blooper | noun |  | bloop + **er** |
 | deserter | noun |  | desert + **er** |
 | engineer | verb |  | engine + **er** |
 | poisoner | noun |  | poison + **er** |
@@ -84,6 +87,7 @@
 | ordainer | noun |  | ordain + **er** |
 | flavorer | noun |  | flavor + **er** |
 | sorrower | noun |  | sorrow + **er** |
+| naysayer | noun |  | naysay + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |
@@ -92,14 +96,18 @@
 | neglecter | noun |  | neglect + **er** |
 | subsister | noun |  | subsist + **er** |
 | flavourer | noun |  | flavour + **er** |
+| outlander | noun |  | outland + **er** |
 | questioner | noun |  | question + **er** |
 | petitioner | noun |  | petition + **er** |
 | subtracter | noun |  | subtract + **er** |
 | positioner | noun |  | position + **er** |
 | reproacher | noun |  | reproach + **er** |
+| langlaufer | noun |  | langlauf + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
 | interpreter | noun |  | interpret + **er** |
+| frankfurter | noun |  | frankfurt + **er** |
 | supermarketer | noun |  | supermarket + **er** |
+| cinematographer | noun |  | cinematograph + **er** |
 
 ## 证据原文
 

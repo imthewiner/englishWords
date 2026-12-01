@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | gastrectomy | noun |  | gastr + **ectomy** |
 | nephrectomy | noun |  | nephr + **ectomy** |
 | embolectomy | noun |  | embol + **ectomy** |
+| hysterectomy | noun |  | hyster + **ectomy** |
+| laryngectomy | noun |  | laryng + **ectomy** |
+| myringectomy | noun |  | myring + **ectomy** |
 | mastoidectomy | noun |  | mastoid + **ectomy** |
 | adrenalectomy |  |  | adrenal + **ectomy** |
 | appendicectomy | noun |  | appendic + **ectomy** |

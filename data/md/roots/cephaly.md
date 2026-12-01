@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | plagiocephaly | noun |  | plagio + **cephaly** |
 | brachycephaly | noun |  | brachy + **cephaly** |
 | megalocephaly | noun |  | megalo + **cephaly** |
+| scaphocephaly | noun |  | scapho + **cephaly** |
 | dolichocephaly | noun |  | dolicho + **cephaly** |
 
 ## 证据原文

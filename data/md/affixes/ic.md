@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（47）
+## 相关单词（54）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | bromic | adj |  | brom + **ic** |
 | iridic | adj |  | irid + **ic** |
 | echoic | adj |  | echo + **ic** |
+| gothic | name |  | goth + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -36,6 +37,8 @@
 | embolic | adj |  | embol + **ic** |
 | amoebic | adj |  | amoeb + **ic** |
 | ergotic | adj |  | ergot + **ic** |
+| acrylic |  |  | acryl + **ic** |
+| voltaic | adj |  | volta + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | pathetic | adj |  | path + et + **ic** |
@@ -49,6 +52,7 @@
 | polymeric | adj |  | polymer + **ic** |
 | acronymic |  |  | acronym + **ic** |
 | brahminic | adj |  | brahmin + **ic** |
+| pietistic | adj |  | pietist + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | diachronic | adj |  | di + a + chron + **ic** |
@@ -58,12 +62,15 @@
 | monophonic | adj |  | mono + phon + **ic** |
 | aldermanic | adj |  | alderman + **ic** |
 | catapultic | adj |  | catapult + **ic** |
+| theocratic | adj |  | theocrat + **ic** |
+| totalistic | adj |  | totalist + **ic** |
 | allomorphic | adj |  | all + o + morph + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | orthographic | adj |  | orth + o + graph + **ic** |
 | polysemantic | adj |  | poly + se + man + t + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
+| polarographic | adj |  | polarograph + **ic** |
 
 ## 证据原文
 

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | biometry | noun |  | bio + **metry** |
+| optometry | noun |  | opto + **metry** |
+| tonometry | noun |  | tono + **metry** |
 | photometry | noun |  | photo + **metry** |
 | spirometry | noun |  | spiro + **metry** |
 | sociometry | noun |  | socio + **metry** |
@@ -23,6 +25,8 @@
 | anemometry | noun |  | anemo + **metry** |
 | gravimetry | noun |  | gravi + **metry** |
 | micrometry | noun |  | micro + **metry** |
+| viscometry | noun |  | visco + **metry** |
+| foetometry | noun |  | foeto + **metry** |
 | actinometry |  |  | actino + **metry** |
 | spectrometry | noun |  | spectro + **metry** |
 | anthropometry | noun |  | anthropo + **metry** |

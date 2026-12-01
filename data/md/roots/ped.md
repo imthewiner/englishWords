@@ -13,7 +13,7 @@
 3. 拉丁 pēs / pedis
 4. 英语 -ped-
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | pedestrian | n. | 行人 | **ped** + estr + ian |
 | pedometer | noun |  | **ped** + o + meter |
 | orthopedic | adj. | 骨科的 | orth + o + **ped** + ic |
+| pediatrics | noun |  | **ped** + iatrics |
 
 ## 证据原文
 

@@ -12,7 +12,7 @@
 2. 希腊 μέτρον
 3. 英语 -meter / -metr
 
-## 相关单词（39）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | cryometer | noun |  | cryo + **meter** |
 | rheometer | noun |  | rheo + **meter** |
 | hodometer | noun |  | hodo + **meter** |
+| gasometer | noun |  | gaso + **meter** |
 | anemometer | noun |  | a + nem + o + **meter** |
 | audiometer | noun |  | aud + io + **meter** |
 | pelvimeter | noun |  | pel + vi + **meter** |
@@ -50,11 +51,14 @@
 | gravimeter | noun |  | gravi + **meter** |
 | hypsometer | noun |  | hypso + **meter** |
 | bathymeter | noun |  | bathy + **meter** |
+| tachymeter | noun |  | tachy + **meter** |
+| piezometer | noun |  | piezo + **meter** |
 | thermometer | n. | 温度计 | therm + o + **meter** |
 | craniometer | noun |  | cranio + **meter** |
 | sclerometer | noun |  | sclero + **meter** |
 | spherometer | noun |  | sphero + **meter** |
 | magnetometer | noun |  | magneto + **meter** |
+| psychrometer | noun |  | psychro + **meter** |
 
 ## 证据原文
 

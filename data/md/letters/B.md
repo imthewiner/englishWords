@@ -31,7 +31,9 @@
 ## 以该字母开头的词根
 
 - [back](back.md) — 
+- [bacter](bacter.md) — 
 - [bacteri](bacteri.md) — 
+- [bacterio](bacterio.md) — 
 - [balsam](balsam.md) — 
 - [bandon](bandon.md) — 
 - [bandum](bandum.md) — 
@@ -42,20 +44,24 @@
 - [basket](basket.md) — 
 - [batho](batho.md) — 
 - [bathy](bathy.md) — 
+- [batt](batt.md) — 
 - [bean](bean.md) — 
 - [bear](bear.md) — 
 - [bed](bed.md) — 
+- [begot](begot.md) — 
 - [being](being.md) — 
 - [belly](belly.md) — 
 - [belt](belt.md) — 
 - [bend](bend.md) — 
 - [benign](benign.md) — 
+- [benton](benton.md) — 
 - [bestial](bestial.md) — 
 - [betalipoprotein](betalipoprotein.md) — 
 - [bibl](bibl.md) — 书；纸卷
 - [biblio](biblio.md) — 
 - [bio](bio.md) — 生命；生活
 - [biology](biology.md) — 
+- [biot](biot.md) — 
 - [bitter](bitter.md) — 
 - [bladder](bladder.md) — 
 - [blame](blame.md) — 
@@ -63,13 +69,17 @@
 - [blissful](blissful.md) — 
 - [block](block.md) — 
 - [blood](blood.md) — 
+- [bloop](bloop.md) — 
 - [bode](bode.md) — 
 - [body](body.md) — 
+- [bohr](bohr.md) — 
 - [bolo](bolo.md) — 
 - [bone](bone.md) — 
+- [borne](borne.md) — 
 - [boss](boss.md) — 
 - [bough](bough.md) — 
 - [bound](bound.md) — 
+- [bowdler](bowdler.md) — 
 - [brace](brace.md) — 
 - [bract](bract.md) — 
 - [brahmin](brahmin.md) — 
@@ -81,6 +91,7 @@
 - [brew](brew.md) — 
 - [broad](broad.md) — 
 - [brom](brom.md) — 
+- [bromo](bromo.md) — 
 - [bronchitis](bronchitis.md) — 
 - [bulb](bulb.md) — 
 - [burglar](burglar.md) — 

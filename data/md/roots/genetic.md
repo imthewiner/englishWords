@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | autogenetic | adj |  | auto + **genetic** |
 | pyrogenetic | adj |  | pyro + **genetic** |
 | androgenetic | adj |  | andro + **genetic** |
+| phylogenetic | adj |  | phylo + **genetic** |
 | psychogenetic | adj |  | psycho + **genetic** |
 | blastogenetic | adj |  | blasto + **genetic** |
 

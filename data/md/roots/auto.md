@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（25）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | autograph | noun |  | **auto** + graph |
 | autolytic | adj |  | **auto** + lytic |
 | autogamous | adj |  | **auto** + gamous |
+| autosexing | noun |  | **auto** + sexing |
 | autotrophic | adj |  | **auto** + trophic |
 | autogenesis | noun |  | **auto** + genesis |
 | autogenetic | adj |  | **auto** + genetic |

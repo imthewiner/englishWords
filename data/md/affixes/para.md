@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | paraplegic | adj |  | **para** + plegic |
 | paranormal | adj |  | **para** + normal |
 | paraphysis | noun |  | **para** + physis |
+| paraphrenia | noun |  | **para** + phrenia |
 | paramagnetic | adj |  | **para** + magnetic |
 | paracentesis | noun |  | **para** + centesis |
 

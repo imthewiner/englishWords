@@ -29,3 +29,4 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 ## 以该字母开头的词根
 
 - [year](year.md) — 
+- [yester](yester.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,16 +26,21 @@
 | wilding | verb |  | wild + **ing** |
 | hunting | verb |  | hunt + **ing** |
 | playing | noun |  | play + **ing** |
+| batting | noun |  | batt + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |
 | guessing | noun |  | guess + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
+| farseeing | adj |  | farsee + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
 | questioning | noun |  | question + **ing** |
+| overweening | adj |  | overween + **ing** |
+| unaffecting | adj |  | unaffect + **ing** |
+| strikebreaking | verb |  | strikebreak + **ing** |
 
 ## 证据原文
 

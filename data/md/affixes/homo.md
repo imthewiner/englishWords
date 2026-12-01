@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | homograph | noun |  | **homo** + graph |
 | homophile | adj |  | **homo** + phile |
 | homomorphy | noun |  | **homo** + morphy |
+| homocercal | adj |  | **homo** + cercal |
+| homostyled | adj |  | **homo** + styled |
 | homosporous | adj |  | **homo** + sporous |
 | homochromatic | adj |  | **homo** + chromatic |
 

@@ -13,7 +13,7 @@
 3. 中古英语 non-
 4. 英语 non-
 
-## 相关单词（25）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,6 +32,8 @@
 | noncyclical | adj |  | **non** + cyclical |
 | nonharmonic | adj |  | **non** + harmonic |
 | nonpurulent | adj |  | **non** + purulent |
+| nondescript | noun |  | **non** + descript |
+| nonflavored | adj |  | **non** + flavored |
 | nonvoluntary | adj |  | **non** + voluntary |
 | nonmedicinal | adj |  | **non** + medicinal |
 | nonsovereign | adj |  | **non** + sovereign |
@@ -41,6 +43,7 @@
 | nonsynchronous | adj |  | **non** + synchronous |
 | nonexploratory | adj |  | **non** + exploratory |
 | nonterritorial | adj |  | **non** + territorial |
+| nontelescoping | adj |  | **non** + telescoping |
 | nonsense | n. | 胡说；无意义 | **non** + sense |
 
 ## 证据原文

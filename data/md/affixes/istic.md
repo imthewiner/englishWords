@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | idealistic | adj |  | ideal + **istic** |
 | cabalistic | adj |  | cabal + **istic** |
+| pugilistic | adj |  | pugil + **istic** |
+| annalistic | adj |  | annal + **istic** |
 | liberalistic | adj |  | liberal + **istic** |
 | rationalistic | adj |  | rational + **istic** |
 | maternalistic | adj |  | maternal + **istic** |

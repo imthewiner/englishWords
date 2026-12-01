@@ -13,7 +13,7 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,8 +22,13 @@
 | antiacid | noun |  | **anti** + acid |
 | antiserum | noun |  | **anti** + ser + um |
 | antitypic | adj |  | **anti** + typic |
+| antivenin | noun |  | **anti** + venin |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
 | anticipate | verb |  | **anti** + cip + ate |
+| antivenene | noun |  | **anti** + venene |
+| antimacassar | noun |  | **anti** + macassar |
+| anticlimactical | adj |  | **anti** + climactical |
+| anticoagulative | adj |  | **anti** + coagulative |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 
 ## 证据原文

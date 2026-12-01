@@ -13,7 +13,7 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | coextensive | adj |  | co + ex + tens + **ive** |
 | introvertive | adj |  | introvert + **ive** |
+| extrospective | adj |  | extrospect + **ive** |
 
 ## 证据原文
 

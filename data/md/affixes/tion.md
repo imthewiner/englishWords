@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（33）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | mention | v./n. | 提及 | ment + **ion** |
 | thermion | noun |  | therm + **ion** |
 | position | n. | 位置；立场 | posit + **ion** |
+| gnathion | noun |  | gnath + **ion** |
 | formation | noun |  | form + **ation** |
 | television | n. | 电视 | tele + vis + **ion** |
 | pretension | verb |  | pre + ten + **sion** |

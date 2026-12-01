@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,13 @@
 | rhizotomy | noun |  | rhizo + **tomy** |
 | iridotomy | noun |  | irido + **tomy** |
 | rhinotomy | noun |  | rhino + **tomy** |
+| valvotomy | noun |  | valvo + **tomy** |
 | laparotomy | noun |  | laparo + **tomy** |
 | enterotomy | noun |  | entero + **tomy** |
+| episiotomy | noun |  | episio + **tomy** |
 | hysterotomy | noun |  | hystero + **tomy** |
+| valvulotomy | noun |  | valvulo + **tomy** |
+| amygdalotomy | noun |  | amygdalo + **tomy** |
 
 ## 证据原文
 

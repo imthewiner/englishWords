@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,11 @@
 | keratosis | noun |  | kerat + **osis** |
 | lipidosis | noun |  | lipid + **osis** |
 | melanosis | noun |  | melan + **osis** |
+| varicosis | noun |  | varic + **osis** |
+| onychosis | noun |  | onych + **osis** |
 | acanthosis |  |  | acanth + **osis** |
+| anthracosis | noun |  | anthrac + **osis** |
+| hemochromatosis | noun |  | hemo + chromat + **osis** |
 
 ## 证据原文
 

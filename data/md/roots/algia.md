@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | myalgia | noun |  | my + **algia** |
 | metralgia | noun |  | metr + **algia** |
+| chiralgia | noun |  | chir + **algia** |
 | gastralgia | noun |  | gastr + **algia** |
 | nephralgia | noun |  | nephr + **algia** |
 | proctalgia | noun |  | proct + **algia** |

@@ -9,14 +9,16 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| perijove | noun |  | **peri** + jove |
 | perimeter | noun |  | **peri** + meter |
 | perilymph | noun |  | **peri** + lymph |
 | perinasal | adj |  | **peri** + nasal |
 | perigonium | noun |  | **peri** + gonium |
+| perithecium | noun |  | **peri** + thecium |
 | periarteritis | noun |  | **peri** + arteritis |
 
 ## 证据原文

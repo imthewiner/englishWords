@@ -7,8 +7,11 @@
        首部件 → prefix，末部件 → suffix，中间 → root
      两部件时：末件是已知后缀 → 首件 root；首件是已知前缀 → 末件 root；
                都不是 → 较长者为 root（另一件按位置定 prefix/suffix）。
-  2. 建档门槛：长度 ≥2、df ≥2；单字母部件（a/y/s/o）要求 df ≥30；
+  2. 建档门槛：长度 ≥2；单字母部件（a/y/s/o）要求 df ≥30；
      单字母只允许作词缀（a→prefix，y/s→suffix），不建 root；
+     词缀（prefix/suffix）按 --min-df（默认 2），root 按 --root-min-df（默认 2）；
+     --df1-bound-only 时，df 不到门槛的部件只有「不在 WordNet 词表」（不是英语整词）才放行——
+     挡掉 articulation/ear/gain 这类整词，放行 lexico/abdomin/hecto 这类黏着词根；
      与已有 prefix/suffix 同形的不得建 root；类型与位置冲突的词整条跳过。
   3. 发布条件：全部部件都在 entries + 拼接全等 + ≥1 root + 残留 30%/3。
      evidence_kind='template'（写入 admin_log 与 research.note）。
@@ -16,7 +19,8 @@
 用法
   python scripts/publish_templates.py --dry-run            # 只测算 + 20 条自检
   python scripts/publish_templates.py --apply              # 备份 → 写库 → 导出
-  python scripts/publish_templates.py --dry-run --min-df 1 # 门槛敏感性测算
+  python scripts/publish_templates.py --dry-run --min-df 1 # 词缀门槛敏感性测算
+  python scripts/publish_templates.py --apply --df1-bound-only
 """
 from __future__ import annotations
 
@@ -33,10 +37,19 @@ from datetime import datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "data", "db", "etymology.db")
 SRC = os.path.join(ROOT, "_work", "tpl_affix.jsonl")
+MASTER = os.path.join(ROOT, "data", "wordlists", "master.txt")
 BACKUP_DIR = os.path.join(ROOT, "_work", "backups")
 
 SINGLE_LETTER_AFFIX = {"a": "prefix", "y": "suffix", "s": "suffix"}
 SINGLE_LETTER_DF = {"a", "y", "s", "o"}
+
+
+def load_master() -> set[str]:
+    """WordNet 词表（68,251 词），用来区分「英语整词」与「黏着词根」。"""
+    if not os.path.exists(MASTER):
+        return set()
+    with open(MASTER, encoding="utf-8", errors="replace") as f:
+        return {l.strip().lower() for l in f if l.strip()}
 
 
 def now() -> str:
@@ -119,15 +132,39 @@ def assign_types(
     return gtype, df
 
 
-def form_ok(f: str, df: int, min_df: int) -> bool:
+def form_ok(
+    f: str,
+    df: int,
+    typ: str,
+    min_df: int,
+    root_min_df: int,
+    standalone: set[str],
+    df1_bound_only: bool,
+) -> bool:
+    """建档门槛。词缀按 min_df，root 按 root_min_df。
+
+    df1_bound_only=True 时，df 不到门槛的部件只有「不是英语整词」（黏着形式）才放行——
+    挡掉 articulation/ear/gain 这类整词，放行 lexico/abdomin/hecto 这类黏着词根。
+    """
     if not f.isalpha():
         return False
     if len(f) < 2:
         return f in SINGLE_LETTER_DF and df >= 30
-    return df >= min_df
+    need = root_min_df if typ == "root" else min_df
+    if df >= need:
+        return True
+    return bool(df1_bound_only) and df >= 1 and f not in standalone
 
 
-def plan(con: sqlite3.Connection, rows: list[dict], min_df: int) -> dict:
+def plan(
+    con: sqlite3.Connection,
+    rows: list[dict],
+    min_df: int = 2,
+    root_min_df: int = 2,
+    df1_bound_only: bool = False,
+    standalone: set[str] | None = None,
+) -> dict:
+    standalone = standalone or set()
     existing = load_entries(con)
     P = {f for f, ts in existing.items() if "prefix" in ts}
     S = {f for f, ts in existing.items() if "suffix" in ts}
@@ -146,15 +183,18 @@ def plan(con: sqlite3.Connection, rows: list[dict], min_df: int) -> dict:
                 entry_of.setdefault((f, typ), eid)
 
     blocked_forms: collections.Counter = collections.Counter()
+    df1_roots = 0
     for f, t in sorted(gtype.items()):
         if (f, t) in entry_of:
             continue
         if t == "root" and f in (P | S):
             blocked_forms[f] += 1
             continue
-        if not form_ok(f, df[f], min_df):
+        if not form_ok(f, df[f], t, min_df, root_min_df, standalone, df1_bound_only):
             blocked_forms[f] += 1
             continue
+        if t == "root" and df[f] < root_min_df:
+            df1_roots += 1
         eid = f if f not in used_ids else "%s.%s" % (f, t)
         used_ids.add(eid)
         entry_of[(f, t)] = eid
@@ -218,6 +258,7 @@ def plan(con: sqlite3.Connection, rows: list[dict], min_df: int) -> dict:
         "blocked_part": blocked_part,
         "blocked_df1_only": blocked_df1_only,
         "blocked_forms": blocked_forms,
+        "df1_roots": df1_roots,
         "df": df,
         "gtype": gtype,
         "words_now": len(words_now),
@@ -330,7 +371,13 @@ def selfcheck(con: sqlite3.Connection, p: dict, n: int = 20) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", default=SRC)
-    ap.add_argument("--min-df", type=int, default=2)
+    ap.add_argument("--min-df", type=int, default=2, help="prefix/suffix 建档门槛")
+    ap.add_argument("--root-min-df", type=int, default=2, help="root 建档门槛")
+    ap.add_argument(
+        "--df1-bound-only",
+        action="store_true",
+        help="df 不到门槛的部件只允许「不在 WordNet 词表」的黏着形式（挡整词，放黏着词根/词缀）",
+    )
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--check", type=int, default=20)
@@ -346,15 +393,27 @@ def main() -> int:
     ]
     con = sqlite3.connect(DB, timeout=30)
     con.row_factory = sqlite3.Row
-    p = plan(con, rows, args.min_df)
+    master = load_master()
+    p = plan(
+        con,
+        rows,
+        args.min_df,
+        args.root_min_df,
+        args.df1_bound_only,
+        master,
+    )
 
     by_type = collections.Counter(e["type"] for e in p["create"])
     report = {
         "source": os.path.relpath(args.file, ROOT).replace("\\", "/"),
         "rows": len(rows),
         "min_df": args.min_df,
+        "root_min_df": args.root_min_df,
+        "df1_bound_only": args.df1_bound_only,
+        "master_words": len(master),
         "entries_new": len(p["create"]),
         "entries_new_by_type": dict(by_type),
+        "entries_new_df1_roots": p["df1_roots"],
         "words_now": p["words_now"],
         "publishable": len(p["pub"]),
         "words_after": p["words_now"] + len(p["pub"]),

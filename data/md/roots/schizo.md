@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | schizocarp | noun |  | **schizo** + carp |
+| schizogony | noun |  | **schizo** + gony |
 | schizothymia | noun |  | **schizo** + thymia |
 
 ## 证据原文

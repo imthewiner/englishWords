@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [zoite](zoite.md) — 
 - [zonal](zonal.md) — 
 - [zygous](zygous.md) — 
 - [zymo](zymo.md) — 

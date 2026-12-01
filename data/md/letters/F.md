@@ -31,17 +31,24 @@
 ## 以该字母开头的词根
 
 - [fac](fac.md) — 做；造
+- [facient](facient.md) — 
 - [faint](faint.md) — 
 - [fair](fair.md) — 
 - [faith](faith.md) — 
 - [faithful](faithful.md) — 
 - [familiar](familiar.md) — 
+- [farsee](farsee.md) — 
 - [father](father.md) — 
+- [fatted](fatted.md) — 
+- [fearing](fearing.md) — 
+- [fenestrate](fenestrate.md) — 
 - [fer](fer.md) — 携带；承受
 - [fern](fern.md) — 
+- [ferous](ferous.md) — 
 - [fibrin](fibrin.md) — 
 - [field](field.md) — 
 - [filar](filar.md) — 
+- [fini](fini.md) — 
 - [fire](fire.md) — 
 - [firm](firm.md) — 
 - [fish](fish.md) — 
@@ -51,6 +58,7 @@
 - [flat](flat.md) — 
 - [flatter](flatter.md) — 
 - [flavor](flavor.md) — 
+- [flavored](flavored.md) — 
 - [flavour](flavour.md) — 
 - [flaw](flaw.md) — 
 - [flex](flex.md) — 
@@ -58,12 +66,18 @@
 - [flow](flow.md) — 
 - [flowing](flowing.md) — 
 - [fluoro](fluoro.md) — 
+- [flurried](flurried.md) — 
+- [foeto](foeto.md) — 
 - [fore](fore.md) — 
+- [forestation](forestation.md) — 
+- [forfeitable](forfeitable.md) — 
 - [form](form.md) — 形状；模型
 - [formal](formal.md) — 
 - [fragment](fragment.md) — 
+- [frankfurt](frankfurt.md) — 
 - [free](free.md) — 
 - [fruit](fruit.md) — 
+- [fuffle](fuffle.md) — 
 - [full](full.md) — 
 - [fulsome](fulsome.md) — 
 - [fundamental](fundamental.md) — 

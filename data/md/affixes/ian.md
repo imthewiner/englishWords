@@ -9,16 +9,18 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | vulgarian | noun |  | vulgar + **ian** |
+| gorgonian | adj |  | gorgon + **ian** |
 | academician |  |  | academic + **ian** |
 | logistician | noun |  | logistic + **ian** |
 | catapultian | adj |  | catapult + **ian** |
 | geometrician | noun |  | geometric + **ian** |
 | arithmetician | noun |  | arithmetic + **ian** |
+| sesquipedalian | adj |  | sesquipedal + **ian** |
 
 ## 证据原文
 

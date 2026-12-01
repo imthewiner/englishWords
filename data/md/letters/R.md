@@ -41,10 +41,14 @@
 - [refer](refer.md) — 
 - [reflex](reflex.md) — 
 - [reg](reg.md) — 统治；校正
+- [regenerated](regenerated.md) — 
 - [relax](relax.md) — 
+- [remedied](remedied.md) — 
+- [reprehensive](reprehensive.md) — 
 - [reproach](reproach.md) — 
 - [resin](resin.md) — 
 - [restful](restful.md) — 
+- [reticulo](reticulo.md) — 
 - [retino](retino.md) — 
 - [retract](retract.md) — 
 - [retro](retro.md) — 
@@ -52,14 +56,22 @@
 - [rhabdo](rhabdo.md) — 
 - [rhino](rhino.md) — 
 - [rhizo](rhizo.md) — 
+- [rhodo](rhodo.md) — 
 - [rhombo](rhombo.md) — 
+- [ribo](ribo.md) — 
+- [ricketts](ricketts.md) — 
 - [right](right.md) — 
+- [rightful](rightful.md) — 
+- [rigourous](rigourous.md) — 
 - [rise](rise.md) — 
 - [ritual](ritual.md) — 
 - [road](road.md) — 
 - [robot](robot.md) — 
 - [rotation](rotation.md) — 
 - [round](round.md) — 
+- [rounds](rounds.md) — 
+- [rrhagia](rrhagia.md) — 
+- [rrhoea](rrhoea.md) — 
 - [rule](rule.md) — 
 - [rural](rural.md) — 
 - [rush](rush.md) — 

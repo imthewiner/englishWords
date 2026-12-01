@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,9 +35,11 @@
 | hematogenesis | noun |  | hemato + **genesis** |
 | psychogenesis | noun |  | psycho + **genesis** |
 | blastogenesis | noun |  | blasto + **genesis** |
+| atherogenesis | noun |  | athero + **genesis** |
 | haematogenesis | noun |  | haemato + **genesis** |
 | spermatogenesis | noun |  | spermato + **genesis** |
 | anthropogenesis | noun |  | anthropo + **genesis** |
+| parthenogenesis | noun |  | partheno + **genesis** |
 
 ## 证据原文
 

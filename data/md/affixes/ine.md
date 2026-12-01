@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | hydrazine | noun |  | hydr + az + **ine** |
 | monoamine | noun |  | mono + am + **ine** |
 | monocline | noun |  | mono + cl + **ine** |
+| saturnine | adj |  | saturn + **ine** |
 | amygdaline | noun |  | amygdal + **ine** |
 | biomedicine | noun |  | bio + me + dic + **ine** |
 | labyrinthine | adj |  | labyrinth + **ine** |

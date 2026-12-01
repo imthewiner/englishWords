@@ -13,12 +13,14 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（46）
+## 相关单词（53）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
+| holism | noun |  | hol + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
+| onanism | noun |  | onan + **ism** |
 | asterism | noun |  | aster + **ism** |
 | humanism | noun |  | human + **ism** |
 | actinism |  |  | actin + **ism** |
@@ -31,6 +33,7 @@
 | totemism | noun |  | totem + **ism** |
 | demonism | noun |  | demon + **ism** |
 | cabalism | noun |  | cabal + **ism** |
+| ophidism | noun |  | ophid + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -38,12 +41,14 @@
 | amoralism | noun |  | amoral + **ism** |
 | sovietism | noun |  | soviet + **ism** |
 | rusticism | noun |  | rustic + **ism** |
+| mesmerism | noun |  | mesmer + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
 | naturalism | noun |  | natural + **ism** |
 | pacificism | noun |  | pacific + **ism** |
 | popularism | noun |  | popular + **ism** |
+| spoonerism | noun |  | spooner + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -55,6 +60,7 @@
 | reactionism | noun |  | reaction + **ism** |
 | syndactylism | noun |  | syn + dactyl + **ism** |
 | deviationism | noun |  | deviation + **ism** |
+| monorchidism | noun |  | monorchid + **ism** |
 | particularism | noun |  | particular + **ism** |
 | ornamentalism | noun |  | ornamental + **ism** |
 | revolutionism | noun |  | revolution + **ism** |
@@ -63,6 +69,7 @@
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | supernaturalism | noun |  | supernatural + **ism** |
+| establishmentarianism | noun |  | establishmentarian + **ism** |
 
 ## 证据原文
 

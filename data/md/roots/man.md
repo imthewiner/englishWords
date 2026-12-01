@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（28）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | soundman | noun |  | sound + **man** |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
+| roundsman | noun |  | rounds + **man** |
 | manuscript | n. | 手稿 | **manu** + script |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | polysemantic | adj |  | poly + se + **man** + t + ic |

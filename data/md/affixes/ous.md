@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,7 +31,9 @@
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
 | acronymous |  |  | acronym + **ous** |
+| abdominous |  |  | abdomin + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
+| gamopetalous | adj |  | gamo + petal + **ous** |
 
 ## 证据原文
 

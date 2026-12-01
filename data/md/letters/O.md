@@ -31,28 +31,55 @@
 ## 以该字母开头的词根
 
 - [object](object.md) — 
+- [obligated](obligated.md) — 
 - [occidental](occidental.md) — 
 - [occult](occult.md) — 
+- [ochlo](ochlo.md) — 
 - [oct](oct.md) — 
+- [octa](octa.md) — 
+- [octo](octo.md) — 
+- [oculo](oculo.md) — 
 - [odd](odd.md) — 
 - [odont](odont.md) — 
+- [odontia](odontia.md) — 
+- [odonto](odonto.md) — 
 - [odor](odor.md) — 
 - [oecious](oecious.md) — 
+- [oesophag](oesophag.md) — 
+- [oestrous](oestrous.md) — 
 - [ol](ol.md) — 
+- [olatry](olatry.md) — 
 - [oligo](oligo.md) — 
+- [omphalo](omphalo.md) — 
+- [onan](onan.md) — 
 - [oneir](oneir.md) — 
 - [oneiro](oneiro.md) — 
+- [onomato](onomato.md) — 
+- [ont](ont.md) — 
 - [onto](onto.md) — 
+- [onych](onych.md) — 
+- [onycho](onycho.md) — 
 - [onym](onym.md) — 名字
+- [onymy](onymy.md) — 
 - [opal](opal.md) — 
+- [operability](operability.md) — 
+- [ophid](ophid.md) — 
+- [ophio](ophio.md) — 
 - [ophthalmo](ophthalmo.md) — 
+- [opto](opto.md) — 
 - [ordain](ordain.md) — 
 - [ordination](ordination.md) — 
 - [oriental](oriental.md) — 
 - [orientate](orientate.md) — 
 - [ornamental](ornamental.md) — 
+- [ornitho](ornitho.md) — 
 - [orphan](orphan.md) — 
 - [orth](orth.md) — 直的；正确的
 - [ortho](ortho.md) — 
 - [oscillo](oscillo.md) — 
+- [osmatic](osmatic.md) — 
 - [osteo](osteo.md) — 
+- [ot](ot.md) — 
+- [outland](outland.md) — 
+- [overween](overween.md) — 
+- [oxygenated](oxygenated.md) — 

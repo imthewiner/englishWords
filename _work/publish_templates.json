@@ -2,24 +2,28 @@
   "source": "_work/tpl_affix.jsonl",
   "rows": 5932,
   "min_df": 2,
-  "entries_new": 1153,
+  "root_min_df": 2,
+  "df1_bound_only": true,
+  "master_words": 68251,
+  "entries_new": 557,
   "entries_new_by_type": {
-    "prefix": 128,
-    "root": 896,
-    "suffix": 129
+    "root": 429,
+    "prefix": 82,
+    "suffix": 46
   },
-  "words_now": 441,
-  "publishable": 2125,
-  "words_after": 2566,
+  "entries_new_df1_roots": 429,
+  "words_now": 2566,
+  "publishable": 468,
+  "words_after": 3034,
   "blocked": {
-    "部件未建档": 3503,
-    "类型与位置冲突": 77,
+    "已在 words": 2188,
+    "部件未建档": 3032,
+    "类型与位置冲突": 80,
     "无 root": 147,
-    "已在 words": 63,
     "部件含非字母": 17
   },
-  "blocked_df1_only_words": 3501,
-  "blocked_forms": 3624,
+  "blocked_df1_only_words": 3030,
+  "blocked_forms": 3067,
   "top_blocked_parts": [
     {
       "part": "o",
@@ -28,25 +32,7 @@
       "type": "root"
     },
     {
-      "part": "lexico",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "nym",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "suffix"
-    },
-    {
       "part": "articulation",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "abdomin",
       "blocked_words": 1,
       "df": 1,
       "type": "root"
@@ -140,6 +126,24 @@
       "blocked_words": 1,
       "df": 1,
       "type": "root"
+    },
+    {
+      "part": "music",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "rout",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "nine",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
     }
   ],
   "blocked_parts_df_ge_2": [
@@ -152,189 +156,188 @@
   ],
   "selfcheck": [
     {
-      "word": "aback",
+      "word": "abdominous",
       "parts": [
-        "a(prefix)",
-        "back(root)"
+        "abdomin(root)",
+        "ous(suffix)"
       ],
-      "root": "back",
+      "root": "abdomin",
       "evidence": "template"
     },
     {
-      "word": "bacteriaemia",
+      "word": "bacteremia",
       "parts": [
-        "bacteri(root)",
-        "aemia(suffix)"
+        "bacter(root)",
+        "emia(suffix)"
       ],
-      "root": "bacteri",
+      "root": "bacter",
       "evidence": "template"
     },
     {
-      "word": "cabalism",
+      "word": "caesarean",
       "parts": [
-        "cabal(root)",
-        "ism(suffix)"
+        "caesar(root)",
+        "ean(suffix)"
       ],
-      "root": "cabal",
+      "root": "caesar",
       "evidence": "template"
     },
     {
-      "word": "damper",
+      "word": "dactylomegaly",
       "parts": [
-        "damp(root)",
+        "dactylo(root)",
+        "megaly(suffix)"
+      ],
+      "root": "dactylo",
+      "evidence": "template"
+    },
+    {
+      "word": "eaves",
+      "parts": [
+        "eave(root)",
+        "s(suffix)"
+      ],
+      "root": "eave",
+      "evidence": "template"
+    },
+    {
+      "word": "farseeing",
+      "parts": [
+        "farsee(root)",
+        "ing(suffix)"
+      ],
+      "root": "farsee",
+      "evidence": "template"
+    },
+    {
+      "word": "galactocele",
+      "parts": [
+        "galacto(root)",
+        "cele(suffix)"
+      ],
+      "root": "galacto",
+      "evidence": "template"
+    },
+    {
+      "word": "haplotype",
+      "parts": [
+        "haplo(root)",
+        "type(suffix)"
+      ],
+      "root": "haplo",
+      "evidence": "template"
+    },
+    {
+      "word": "iatrogenic",
+      "parts": [
+        "iatro(root)",
+        "genic(suffix)"
+      ],
+      "root": "iatro",
+      "evidence": "template"
+    },
+    {
+      "word": "jackanapes",
+      "parts": [
+        "jackanape(root)",
+        "s(suffix)"
+      ],
+      "root": "jackanape",
+      "evidence": "template"
+    },
+    {
+      "word": "kafkaesque",
+      "parts": [
+        "kafka(root)",
+        "esque(suffix)"
+      ],
+      "root": "kafka",
+      "evidence": "template"
+    },
+    {
+      "word": "langlaufer",
+      "parts": [
+        "langlauf(root)",
         "er(suffix)"
       ],
-      "root": "damp",
+      "root": "langlauf",
       "evidence": "template"
     },
     {
-      "word": "eagerly",
+      "word": "macrencephalic",
       "parts": [
-        "eager(root)",
-        "ly(suffix)"
+        "macr(prefix)",
+        "encephalic(root)"
       ],
-      "root": "eager",
+      "root": "encephalic",
       "evidence": "template"
     },
     {
-      "word": "factoid",
+      "word": "natrolite",
       "parts": [
-        "fact(root)",
-        "oid(suffix)"
+        "natro(root)",
+        "lite(suffix)"
       ],
-      "root": "fac",
+      "root": "natro",
       "evidence": "template"
     },
     {
-      "word": "gainer",
+      "word": "ochlocracy",
       "parts": [
-        "gain(root)",
-        "er(suffix)"
+        "ochlo(root)",
+        "cracy(suffix)"
       ],
-      "root": "gain",
+      "root": "ochlo",
       "evidence": "template"
     },
     {
-      "word": "hackee",
+      "word": "pachydermatous",
       "parts": [
-        "hack(root)",
-        "ee(suffix)"
+        "pachy(prefix)",
+        "dermatous(root)"
       ],
-      "root": "hack",
+      "root": "dermatous",
       "evidence": "template"
     },
     {
-      "word": "ichthyolatry",
+      "word": "quadriceps",
       "parts": [
-        "ichthyo(root)",
-        "latry(suffix)"
+        "quadri(root)",
+        "ceps(suffix)"
       ],
-      "root": "ichthyo",
+      "root": "quadri",
       "evidence": "template"
     },
     {
-      "word": "jejunoileitis",
+      "word": "reimburse",
       "parts": [
-        "jejuno(root)",
-        "ile(root)",
+        "re(prefix)",
+        "imburse(root)"
+      ],
+      "root": "imburse",
+      "evidence": "template"
+    },
+    {
+      "word": "salpingitis",
+      "parts": [
+        "salping(root)",
         "itis(suffix)"
       ],
-      "root": "jejuno",
+      "root": "salping",
       "evidence": "template"
     },
     {
-      "word": "karyokinesis",
+      "word": "tachymeter",
       "parts": [
-        "karyo(root)",
-        "kinesis(root)"
+        "tachy(root)",
+        "meter(root)"
       ],
-      "root": "kinesis",
-      "evidence": "template"
-    },
-    {
-      "word": "labyrinthine",
-      "parts": [
-        "labyrinth(root)",
-        "ine(suffix)"
-      ],
-      "root": "labyrinth",
-      "evidence": "template"
-    },
-    {
-      "word": "macrocephalous",
-      "parts": [
-        "macro(prefix)",
-        "cephalous(root)"
-      ],
-      "root": "cephalous",
-      "evidence": "template"
-    },
-    {
-      "word": "nanocephalic",
-      "parts": [
-        "nano(prefix)",
-        "cephalic(root)"
-      ],
-      "root": "cephalic",
-      "evidence": "template"
-    },
-    {
-      "word": "objectification",
-      "parts": [
-        "object(root)",
-        "ification(root)"
-      ],
-      "root": "ification",
-      "evidence": "template"
-    },
-    {
-      "word": "pacificism",
-      "parts": [
-        "pacific(root)",
-        "ism(suffix)"
-      ],
-      "root": "pacific",
-      "evidence": "template"
-    },
-    {
-      "word": "quadraphonic",
-      "parts": [
-        "quadra(root)",
-        "phonic(root)"
-      ],
-      "root": "quadra",
-      "evidence": "template"
-    },
-    {
-      "word": "racialism",
-      "parts": [
-        "racial(root)",
-        "ism(suffix)"
-      ],
-      "root": "racial",
-      "evidence": "template"
-    },
-    {
-      "word": "saltine",
-      "parts": [
-        "salt(root)",
-        "ine(suffix)"
-      ],
-      "root": "salt",
-      "evidence": "template"
-    },
-    {
-      "word": "tachograph",
-      "parts": [
-        "tacho(root)",
-        "graph(root)"
-      ],
-      "root": "tacho",
+      "root": "tachy",
       "evidence": "template"
     }
   ],
-  "backup": "_work/backups/etymology.db.bak-20261201-193908",
-  "entries_added": 1153,
-  "words_added": 2125,
-  "entries_after": 1340
+  "backup": "_work/backups/etymology.db.bak-20261201-200106",
+  "entries_added": 557,
+  "words_added": 468,
+  "entries_after": 1897
 }

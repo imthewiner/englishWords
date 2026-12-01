@@ -9,20 +9,31 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| otitis | noun |  | ot + **itis** |
 | ileitis | noun |  | ile + **itis** |
 | neuritis | noun |  | neur + **itis** |
 | angiitis | noun |  | angi + **itis** |
+| aortitis | noun |  | aort + **itis** |
 | gastritis | noun |  | gastr + **itis** |
 | proctitis | noun |  | proct + **itis** |
+| splenitis | noun |  | splen + **itis** |
+| urethritis | noun |  | urethr + **itis** |
+| alveolitis | noun |  | alveol + **itis** |
+| cephalitis | noun |  | cephal + **itis** |
+| esophagitis | noun |  | esophag + **itis** |
+| salpingitis | noun |  | salping + **itis** |
 | appendicitis | noun |  | appendic + **itis** |
+| encephalitis | noun |  | encephal + **itis** |
+| oesophagitis | noun |  | oesophag + **itis** |
 | lymphadenitis | noun |  | lymph + aden + **itis** |
 | iridocyclitis | noun |  | irido + cycl + **itis** |
 | labyrinthitis | noun |  | labyrinth + **itis** |
 | jejunoileitis | noun |  | jejuno + ile + **itis** |
+| spondylarthritis | noun |  | spondyl + arthr + **itis** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,7 +26,10 @@
 | betoken | verb |  | **be** + token |
 | bedewed | adj |  | **be** + dew + ed |
 | bethink | verb |  | **be** + think |
+| beneath | adv |  | **be** + neath |
 | belittle | verb |  | **be** + little |
+| bewilder | verb |  | **be** + wilder |
+| besprent | verb |  | **be** + sprent |
 
 ## 证据原文
 

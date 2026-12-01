@@ -33,20 +33,26 @@
 - [labyrinth](labyrinth.md) — 
 - [lacto](lacto.md) — 
 - [lalia](lalia.md) — 
+- [langlauf](langlauf.md) — 
 - [lap](lap.md) — 
 - [laparo](laparo.md) — 
+- [laryng](laryng.md) — 
 - [lash](lash.md) — 
 - [lateral](lateral.md) — 
+- [laughing](laughing.md) — 
 - [law](law.md) — 
 - [lay](lay.md) — 
 - [leaded](leaded.md) — 
 - [leather](leather.md) — 
 - [leg](leg.md) — 收集；挑选；读
 - [legal](legal.md) — 
+- [leptic](leptic.md) — 
 - [leuko](leuko.md) — 
+- [lexico](lexico.md) — 
 - [liberal](liberal.md) — 
 - [lie](lie.md) — 
 - [light](light.md) — 
+- [lign](lign.md) — 
 - [line](line.md) — 
 - [linear](linear.md) — 
 - [lingu](lingu.md) — 舌头；语言
@@ -55,10 +61,12 @@
 - [lipid](lipid.md) — 
 - [lipo](lipo.md) — 
 - [lipoid](lipoid.md) — 
+- [lisping](lisping.md) — 
 - [literal](literal.md) — 
 - [litho](litho.md) — 
 - [litre](litre.md) — 
 - [little](little.md) — 
+- [liturgic](liturgic.md) — 
 - [lobate](lobate.md) — 
 - [lobated](lobated.md) — 
 - [lobed](lobed.md) — 
@@ -70,11 +78,15 @@
 - [logist](logist.md) — 
 - [logistic](logistic.md) — 
 - [long](long.md) — 
+- [loper](loper.md) — 
 - [lord](lord.md) — 
+- [lorn](lorn.md) — 
 - [loud](loud.md) — 
 - [lover](lover.md) — 
 - [low](low.md) — 
+- [lunary](lunary.md) — 
 - [lustful](lustful.md) — 
 - [lymph](lymph.md) — 
+- [lympho](lympho.md) — 
 - [lyso](lyso.md) — 
 - [lytic](lytic.md) — 

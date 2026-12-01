@@ -29,11 +29,20 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 
 ## 以该字母开头的词根
 
+- [unaffect](unaffect.md) — 
+- [undeca](undeca.md) — 
 - [under](under.md) — 
+- [unfriend](unfriend.md) — 
+- [ungarment](ungarment.md) — 
+- [ungrasp](ungrasp.md) — 
 - [unmindful](unmindful.md) — 
 - [unpropitious](unpropitious.md) — 
 - [unrighteous](unrighteous.md) — 
+- [unuseful](unuseful.md) — 
 - [uretero](uretero.md) — 
+- [urethr](urethr.md) — 
+- [urethro](urethro.md) — 
+- [urgy](urgy.md) — 
 - [use](use.md) — 
 - [utter](utter.md) — 
 - [uxorious](uxorious.md) — 

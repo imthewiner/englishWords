@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（58）
+## 相关单词（67）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -55,11 +55,15 @@
 | astatic | adj |  | **a** + static |
 | agamous | adj |  | **a** + gamous |
 | azygous | adj |  | **a** + zygous |
+| astylar | adj |  | **a** + stylar |
+| amastia | noun |  | **a** + mastia |
+| acapnic |  |  | **a** + capnic |
 | agenesis | noun |  | **a** + genesis |
 | aspheric | adj |  | **a** + spheric |
 | acephaly |  |  | **a** + cephaly |
 | akinesis | noun |  | **a** + kinesis |
 | adactyly |  |  | **a** + dactyl + y |
+| asthenic | adj |  | **a** + sthenic |
 | assembler | noun |  | **as** + sem + bl + er |
 | alabaster | noun |  | **al** + ab + aster |
 | advertise | v. | 做广告 | **ad** + vert + ise |
@@ -68,6 +72,9 @@
 | areflexia | noun |  | **a** + reflex + ia |
 | acellular |  |  | **a** + cellular |
 | amyotonia | noun |  | **a** + myotonia |
+| asyndeton | noun |  | **a** + syndeton |
+| acephalia |  |  | **a** + cephalia |
+| asynergic | adj |  | **a** + synergic |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
 | achromatic |  |  | **a** + chromatic |
 | aplacental | adj |  | **a** + placental |
@@ -75,6 +82,8 @@
 | arteriogram | noun |  | **ar** + ter + io + gram |
 | abranchiate |  |  | **a** + branchiate |
 | agnosticism | noun |  | **a** + gnostic + ism |
+| achlorhydria |  |  | **a** + chlorhydria |
+| agammaglobulinemia | noun |  | **a** + gammaglobulin + emia |
 
 ## 证据原文
 

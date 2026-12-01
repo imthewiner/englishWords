@@ -31,14 +31,17 @@
 ## 以该字母开头的词根
 
 - [hack](hack.md) — 
+- [haemat](haemat.md) — 
 - [haemato](haemato.md) — 
 - [hagio](hagio.md) — 
 - [hair](hair.md) — 
 - [hand](hand.md) — 
 - [hang](hang.md) — 
+- [haplo](haplo.md) — 
 - [hard](hard.md) — 
 - [harmonic](harmonic.md) — 
 - [harsh](harsh.md) — 
+- [hausmann](hausmann.md) — 
 - [hazardous](hazardous.md) — 
 - [head](head.md) — 
 - [heal](heal.md) — 
@@ -46,26 +49,36 @@
 - [hecto](hecto.md) — 
 - [hedral](hedral.md) — 
 - [hedron](hedron.md) — 
+- [heeding](heeding.md) — 
 - [helio](helio.md) — 
+- [hellene](hellene.md) — 
 - [help](help.md) — 
 - [hemat](hemat.md) — 
 - [hemato](hemato.md) — 
+- [hept](hept.md) — 
 - [herald](herald.md) — 
+- [heuland](heuland.md) — 
 - [hex](hex.md) — 
 - [hideous](hideous.md) — 
 - [hiero](hiero.md) — 
+- [hinged](hinged.md) — 
+- [histio](histio.md) — 
 - [histo](histo.md) — 
+- [hol](hol.md) — 
 - [hold](hold.md) — 
 - [holo](holo.md) — 
 - [home](home.md) — 
 - [homeo](homeo.md) — 
 - [hoof](hoof.md) — 
+- [hoped](hoped.md) — 
 - [horn](horn.md) — 
 - [human](human.md) — 
 - [hundred](hundred.md) — 
 - [hunt](hunt.md) — 
 - [hurt](hurt.md) — 
 - [hydr](hydr.md) — 水
+- [hydroxyphenyl](hydroxyphenyl.md) — 
 - [hygro](hygro.md) — 
 - [hypso](hypso.md) — 
+- [hyster](hyster.md) — 
 - [hystero](hystero.md) — 

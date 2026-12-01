@@ -31,19 +31,28 @@
 ## 以该字母开头的词根
 
 - [tacho](tacho.md) — 
+- [tachy](tachy.md) — 
 - [tail](tail.md) — 
 - [take](take.md) — 
 - [tap](tap.md) — 
+- [taph](taph.md) — 
 - [taste](taste.md) — 
+- [taught](taught.md) — 
+- [taxy](taxy.md) — 
 - [tear](tear.md) — 
+- [technic](technic.md) — 
 - [techno](techno.md) — 
 - [tedious](tedious.md) — 
 - [tele](tele.md) — 远；远方
+- [telepath](telepath.md) — 
+- [telescoping](telescoping.md) — 
+- [tellable](tellable.md) — 
 - [telo](telo.md) — 
 - [temporal](temporal.md) — 
 - [tempt](tempt.md) — 
 - [tempting](tempting.md) — 
 - [ten](ten.md) — 握住；保持
+- [tensive](tensive.md) — 
 - [ter](ter.md) — 
 - [terato](terato.md) — 
 - [terr](terr.md) — 土地；陆地
@@ -51,7 +60,11 @@
 - [tetr](tetr.md) — 
 - [tetra](tetra.md) — 
 - [tetracycline](tetracycline.md) — 
+- [thalamically](thalamically.md) — 
+- [thaumato](thaumato.md) — 
+- [thecium](thecium.md) — 
 - [theist](theist.md) — 
+- [theocrat](theocrat.md) — 
 - [therapist](therapist.md) — 
 - [therapy](therapy.md) — 
 - [therm](therm.md) — 温暖的；热
@@ -67,14 +80,21 @@
 - [thunder](thunder.md) — 
 - [thwart](thwart.md) — 
 - [thymia](thymia.md) — 
+- [tiddlywink](tiddlywink.md) — 
 - [token](token.md) — 
 - [toll](toll.md) — 
+- [tono](tono.md) — 
 - [tooth](tooth.md) — 
 - [tope](tope.md) — 
+- [topo](topo.md) — 
 - [total](total.md) — 
+- [totalist](totalist.md) — 
 - [totem](totem.md) — 
 - [tour](tour.md) — 
+- [toward](toward.md) — 
 - [town](town.md) — 
+- [tox](tox.md) — 
+- [toxico](toxico.md) — 
 - [toxin](toxin.md) — 
 - [tra](tra.md) — 
 - [tracheo](tracheo.md) — 
@@ -85,17 +105,26 @@
 - [tre](tre.md) — 
 - [treat](treat.md) — 
 - [tree](tree.md) — 
+- [tribalize](tribalize.md) — 
+- [tribo](tribo.md) — 
+- [trink](trink.md) — 
+- [triskaideka](triskaideka.md) — 
+- [trit](trit.md) — 
 - [tro](tro.md) — 
+- [troph](troph.md) — 
 - [trophic](trophic.md) — 
 - [tropho](tropho.md) — 
 - [trophy](trophy.md) — 
 - [tropic](tropic.md) — 
 - [tropism](tropism.md) — 
 - [tropo](tropo.md) — 
+- [tropy](tropy.md) — 
 - [truck](truck.md) — 
 - [trust](trust.md) — 
 - [tumid](tumid.md) — 
 - [tune](tune.md) — 
 - [turn](turn.md) — 
 - [tusk](tusk.md) — 
+- [twirling](twirling.md) — 
+- [tympano](tympano.md) — 
 - [typic](typic.md) — 

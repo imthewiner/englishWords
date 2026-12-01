@@ -1,0 +1,339 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 1,
+  "root_min_df": 2,
+  "allow_bound_root_df1": true,
+  "master_words": 68251,
+  "entries_new": 661,
+  "entries_new_by_type": {
+    "root": 429,
+    "prefix": 119,
+    "suffix": 113
+  },
+  "entries_new_df1_roots": 429,
+  "words_now": 2566,
+  "publishable": 545,
+  "words_after": 3111,
+  "blocked": {
+    "已在 words": 2188,
+    "部件未建档": 2943,
+    "类型与位置冲突": 92,
+    "无 root": 147,
+    "部件含非字母": 17
+  },
+  "blocked_df1_only_words": 2941,
+  "blocked_forms": 2963,
+  "top_blocked_parts": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    },
+    {
+      "part": "articulation",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "bide",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abolition",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abort",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "broach",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abrupt",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abstract",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "absurd",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abysm",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abyss",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accept",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accident",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "proportional",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "hardware",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "skill",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abut",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "music",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "rout",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "nine",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    }
+  ],
+  "selfcheck": [
+    {
+      "word": "abdominous",
+      "parts": [
+        "abdomin(root)",
+        "ous(suffix)"
+      ],
+      "root": "abdomin",
+      "evidence": "template"
+    },
+    {
+      "word": "bacteremia",
+      "parts": [
+        "bacter(root)",
+        "emia(suffix)"
+      ],
+      "root": "bacter",
+      "evidence": "template"
+    },
+    {
+      "word": "caesarean",
+      "parts": [
+        "caesar(root)",
+        "ean(suffix)"
+      ],
+      "root": "caesar",
+      "evidence": "template"
+    },
+    {
+      "word": "dactylomegaly",
+      "parts": [
+        "dactylo(root)",
+        "megaly(suffix)"
+      ],
+      "root": "dactylo",
+      "evidence": "template"
+    },
+    {
+      "word": "earpiece",
+      "parts": [
+        "ear(prefix)",
+        "piece(root)"
+      ],
+      "root": "piece",
+      "evidence": "template"
+    },
+    {
+      "word": "farseeing",
+      "parts": [
+        "farsee(root)",
+        "ing(suffix)"
+      ],
+      "root": "farsee",
+      "evidence": "template"
+    },
+    {
+      "word": "gainsay",
+      "parts": [
+        "gain(root)",
+        "say(suffix)"
+      ],
+      "root": "gain",
+      "evidence": "template"
+    },
+    {
+      "word": "haematemesis",
+      "parts": [
+        "haemat(root)",
+        "emesis(suffix)"
+      ],
+      "root": "haemat",
+      "evidence": "template"
+    },
+    {
+      "word": "iatrogenic",
+      "parts": [
+        "iatro(root)",
+        "genic(suffix)"
+      ],
+      "root": "iatro",
+      "evidence": "template"
+    },
+    {
+      "word": "jackanapes",
+      "parts": [
+        "jackanape(root)",
+        "s(suffix)"
+      ],
+      "root": "jackanape",
+      "evidence": "template"
+    },
+    {
+      "word": "kafkaesque",
+      "parts": [
+        "kafka(root)",
+        "esque(suffix)"
+      ],
+      "root": "kafka",
+      "evidence": "template"
+    },
+    {
+      "word": "langlaufer",
+      "parts": [
+        "langlauf(root)",
+        "er(suffix)"
+      ],
+      "root": "langlauf",
+      "evidence": "template"
+    },
+    {
+      "word": "macrencephalic",
+      "parts": [
+        "macr(prefix)",
+        "encephalic(root)"
+      ],
+      "root": "encephalic",
+      "evidence": "template"
+    },
+    {
+      "word": "natrolite",
+      "parts": [
+        "natro(root)",
+        "lite(suffix)"
+      ],
+      "root": "natro",
+      "evidence": "template"
+    },
+    {
+      "word": "ochlocracy",
+      "parts": [
+        "ochlo(root)",
+        "cracy(suffix)"
+      ],
+      "root": "ochlo",
+      "evidence": "template"
+    },
+    {
+      "word": "pachydermatous",
+      "parts": [
+        "pachy(prefix)",
+        "dermatous(root)"
+      ],
+      "root": "dermatous",
+      "evidence": "template"
+    },
+    {
+      "word": "quadriceps",
+      "parts": [
+        "quadri(root)",
+        "ceps(suffix)"
+      ],
+      "root": "quadri",
+      "evidence": "template"
+    },
+    {
+      "word": "reimburse",
+      "parts": [
+        "re(prefix)",
+        "imburse(root)"
+      ],
+      "root": "imburse",
+      "evidence": "template"
+    },
+    {
+      "word": "salpingitis",
+      "parts": [
+        "salping(root)",
+        "itis(suffix)"
+      ],
+      "root": "salping",
+      "evidence": "template"
+    },
+    {
+      "word": "tachymeter",
+      "parts": [
+        "tachy(root)",
+        "meter(root)"
+      ],
+      "root": "tachy",
+      "evidence": "template"
+    }
+  ]
+}

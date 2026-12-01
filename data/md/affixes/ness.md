@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（82）
+## 相关单词（87）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -43,6 +43,7 @@
 | vitalness | noun |  | vital + **ness** |
 | tumidness | noun |  | tumid + **ness** |
 | planeness | noun |  | plane + **ness** |
+| sunniness | noun |  | sunni + **ness** |
 | littleness | noun |  | little + **ness** |
 | chasteness | noun |  | chaste + **ness** |
 | morbidness | noun |  | morbid + **ness** |
@@ -62,6 +63,7 @@
 | logicalness | noun |  | logical + **ness** |
 | sensualness | noun |  | sensual + **ness** |
 | musicalness | noun |  | musical + **ness** |
+| gladfulness | noun |  | gladful + **ness** |
 | wretchedness | noun |  | wretched + **ness** |
 | cheerfulness | noun |  | cheerful + **ness** |
 | faithfulness | noun |  | faithful + **ness** |
@@ -79,10 +81,13 @@
 | thievishness | noun |  | thievish + **ness** |
 | rationalness | noun |  | rational + **ness** |
 | comatoseness | noun |  | comatose + **ness** |
+| rightfulness | noun |  | rightful + **ness** |
+| unusefulness | noun |  | unuseful + **ness** |
 | wholesomeness | noun |  | wholesome + **ness** |
 | maliciousness | noun |  | malicious + **ness** |
 | hazardousness | noun |  | hazardous + **ness** |
 | unmindfulness | noun |  | unmindful + **ness** |
+| rigourousness | noun |  | rigourous + **ness** |
 | vindictiveness | noun |  | vindictive + **ness** |
 | thriftlessness | noun |  | thriftless + **ness** |
 | immoderateness | noun |  | immoderate + **ness** |

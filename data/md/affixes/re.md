@@ -13,7 +13,7 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | retronym | noun |  | **re** + tr + onym |
 | reniform | adj |  | **re** + ni + form |
 | reanimate | verb |  | **re** + animate |
+| reimburse | verb |  | **re** + imburse |
 | retrospect | noun |  | **re** + tro + spect |
 | reapportion | verb |  | **re** + apportion |
 | reorientate | verb |  | **re** + orientate |

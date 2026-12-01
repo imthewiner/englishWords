@@ -13,7 +13,7 @@
 3. 中古英语 mis-
 4. 英语 mis-
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | misspeak | verb |  | **mis** + speak |
 | miscount | verb |  | **mis** + count |
 | misspend | verb |  | **mis** + spend |
+| misbegot | adj |  | **mis** + begot |
 | misinform | v. | 误报；提供错误信息 | **mis** + in + form |
 | misconduct | noun |  | **mis** + conduct |
 | misdeliver | verb |  | **mis** + deliver |

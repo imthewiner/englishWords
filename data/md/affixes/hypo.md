@@ -9,16 +9,22 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hyponym | noun |  | **hypo** + nym |
 | hypopnea | noun |  | **hypo** + pnea |
 | hypostasis | noun |  | **hypo** + stasis |
 | hypoplasia | noun |  | **hypo** + plasia |
 | hypognathous | adj |  | **hypo** + gnathous |
+| hypocalcemia | noun |  | **hypo** + calc + emia |
+| hyponatremia | noun |  | **hypo** + natr + emia |
+| hypovolaemic | adj |  | **hypo** + volaemic |
 | hypoadrenalism | noun |  | **hypo** + adrenal + ism |
 | hypocellularity | noun |  | **hypo** + cellularity |
+| hypoproteinemia | noun |  | **hypo** + proteinemia |
+| hypothalamically | adv |  | **hypo** + thalamically |
 | hypobetalipoproteinemia | noun |  | **hypo** + betalipoprotein + emia |
 
 ## 证据原文

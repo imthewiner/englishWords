@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | prototype | noun |  | proto + **type** |
 | phenotype | noun |  | pheno + **type** |
 | heliotype | noun |  | helio + **type** |
+| haplotype | noun |  | haplo + **type** |
 
 ## 证据原文
 

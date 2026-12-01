@@ -1,0 +1,338 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 1,
+  "root_min_df": 2,
+  "df1_bound_only": false,
+  "master_words": 68251,
+  "entries_new": 232,
+  "entries_new_by_type": {
+    "prefix": 119,
+    "suffix": 113
+  },
+  "entries_new_df1_roots": 0,
+  "words_now": 2566,
+  "publishable": 124,
+  "words_after": 2690,
+  "blocked": {
+    "部件未建档": 3367,
+    "已在 words": 2188,
+    "类型与位置冲突": 89,
+    "无 root": 147,
+    "部件含非字母": 17
+  },
+  "blocked_df1_only_words": 3365,
+  "blocked_forms": 3392,
+  "top_blocked_parts": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    },
+    {
+      "part": "lexico",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "nym",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "articulation",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abdomin",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "bide",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abolition",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abort",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "broach",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abrupt",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abstract",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "absurd",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abysm",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abyss",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accept",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accident",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "proportional",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "hardware",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "skill",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abut",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    }
+  ],
+  "selfcheck": [
+    {
+      "word": "abdominovesical",
+      "parts": [
+        "abdomino(root)",
+        "vesical(suffix)"
+      ],
+      "root": "abdomino",
+      "evidence": "template"
+    },
+    {
+      "word": "basifixed",
+      "parts": [
+        "basi(prefix)",
+        "fixed(root)"
+      ],
+      "root": "fixed",
+      "evidence": "template"
+    },
+    {
+      "word": "cardiospasm",
+      "parts": [
+        "cardio(root)",
+        "spasm(suffix)"
+      ],
+      "root": "cardio",
+      "evidence": "template"
+    },
+    {
+      "word": "earpiece",
+      "parts": [
+        "ear(prefix)",
+        "piece(root)"
+      ],
+      "root": "piece",
+      "evidence": "template"
+    },
+    {
+      "word": "flatworm",
+      "parts": [
+        "flat(root)",
+        "worm(suffix)"
+      ],
+      "root": "flat",
+      "evidence": "template"
+    },
+    {
+      "word": "gainsay",
+      "parts": [
+        "gain(root)",
+        "say(suffix)"
+      ],
+      "root": "gain",
+      "evidence": "template"
+    },
+    {
+      "word": "hectoliter",
+      "parts": [
+        "hecto(root)",
+        "liter(suffix)"
+      ],
+      "root": "hecto",
+      "evidence": "template"
+    },
+    {
+      "word": "indictability",
+      "parts": [
+        "indict(prefix)",
+        "ability(root)"
+      ],
+      "root": "ability",
+      "evidence": "template"
+    },
+    {
+      "word": "kymograph",
+      "parts": [
+        "kymo(prefix)",
+        "graph(root)"
+      ],
+      "root": "graph",
+      "evidence": "template"
+    },
+    {
+      "word": "mammography",
+      "parts": [
+        "mammo(prefix)",
+        "graphy(root)"
+      ],
+      "root": "graphy",
+      "evidence": "template"
+    },
+    {
+      "word": "nullification",
+      "parts": [
+        "null(prefix)",
+        "ification(root)"
+      ],
+      "root": "ification",
+      "evidence": "template"
+    },
+    {
+      "word": "oenologist",
+      "parts": [
+        "oeno(prefix)",
+        "logist(root)"
+      ],
+      "root": "logist",
+      "evidence": "template"
+    },
+    {
+      "word": "payola",
+      "parts": [
+        "pay(root)",
+        "ola(suffix)"
+      ],
+      "root": "pay",
+      "evidence": "template"
+    },
+    {
+      "word": "quadriceps",
+      "parts": [
+        "quadri(root)",
+        "ceps(suffix)"
+      ],
+      "root": "quadri",
+      "evidence": "template"
+    },
+    {
+      "word": "rhabdomyoma",
+      "parts": [
+        "rhabdo(root)",
+        "myoma(suffix)"
+      ],
+      "root": "rhabdo",
+      "evidence": "template"
+    },
+    {
+      "word": "sandwich",
+      "parts": [
+        "sand(root)",
+        "wich(suffix)"
+      ],
+      "root": "sand",
+      "evidence": "template"
+    },
+    {
+      "word": "technophobe",
+      "parts": [
+        "techno(root)",
+        "phobe(suffix)"
+      ],
+      "root": "techno",
+      "evidence": "template"
+    },
+    {
+      "word": "underbred",
+      "parts": [
+        "under(root)",
+        "bred(suffix)"
+      ],
+      "root": "under",
+      "evidence": "template"
+    },
+    {
+      "word": "viticulture",
+      "parts": [
+        "viti(prefix)",
+        "culture(root)"
+      ],
+      "root": "culture",
+      "evidence": "template"
+    },
+    {
+      "word": "xylophone",
+      "parts": [
+        "xylo(prefix)",
+        "phone(root)"
+      ],
+      "root": "phone",
+      "evidence": "template"
+    }
+  ]
+}

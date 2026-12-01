@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | chlorophyte | noun |  | chloro + **phyte** |
 | cryptophyte | noun |  | crypto + **phyte** |
 | myrmecophyte | noun |  | myrmeco + **phyte** |
+| pteridophyte | noun |  | pterido + **phyte** |
 | spermatophyte | noun |  | spermato + **phyte** |
 
 ## 证据原文

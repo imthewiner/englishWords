@@ -30,16 +30,22 @@
 
 ## 以该字母开头的词根
 
+- [abdomin](abdomin.md) — 
 - [abdomino](abdomino.md) — 
 - [ability](ability.md) — 
+- [absolvitor](absolvitor.md) — 
 - [academic](academic.md) — 
 - [acanth](acanth.md) — 
+- [acar](acar.md) — 
+- [accelerin](accelerin.md) — 
 - [accomplish](accomplish.md) — 
 - [accord](accord.md) — 
 - [account](account.md) — 
+- [aceous](aceous.md) — 
 - [achieve](achieve.md) — 
 - [acid](acid.md) — 
 - [acronym](acronym.md) — 
+- [acryl](acryl.md) — 
 - [actin](actin.md) — 
 - [actino](actino.md) — 
 - [action](action.md) — 
@@ -50,29 +56,51 @@
 - [advised](advised.md) — 
 - [after](after.md) — 
 - [aged](aged.md) — 
+- [agro](agro.md) — 
+- [ailuro](ailuro.md) — 
 - [air](air.md) — 
 - [alderman](alderman.md) — 
 - [algia](algia.md) — 
+- [alpen](alpen.md) — 
 - [alpine](alpine.md) — 
+- [alveol](alveol.md) — 
+- [alway](alway.md) — 
+- [ambidexter](ambidexter.md) — 
 - [ameb](ameb.md) — 
+- [amelo](amelo.md) — 
 - [amine](amine.md) — 
+- [ammon](ammon.md) — 
 - [amoeb](amoeb.md) — 
 - [amoral](amoral.md) — 
 - [amygdal](amygdal.md) — 
+- [amygdalo](amygdalo.md) — 
+- [amylo](amylo.md) — 
 - [anaesthesia](anaesthesia.md) — 
+- [analytics](analytics.md) — 
+- [andry](andry.md) — 
 - [anemo](anemo.md) — 
 - [angi](angi.md) — 
+- [angiosclerosis](angiosclerosis.md) — 
 - [anglo](anglo.md) — 
 - [angular](angular.md) — 
 - [animate](animate.md) — 
+- [ankyl](ankyl.md) — 
+- [ankylo](ankylo.md) — 
+- [annal](annal.md) — 
+- [annealed](annealed.md) — 
+- [anthrac](anthrac.md) — 
 - [anthropo](anthropo.md) — 
 - [antibody](antibody.md) — 
 - [antiferro](antiferro.md) — 
+- [aort](aort.md) — 
+- [app](app.md) — 
 - [appendic](appendic.md) — 
 - [apportion](apportion.md) — 
 - [aqu](aqu.md) — 水
 - [aqua](aqua.md) — 
+- [aragon](aragon.md) — 
 - [arch](arch.md) — 开端；统治
+- [archaeo](archaeo.md) — 
 - [archangel](archangel.md) — 
 - [archeo](archeo.md) — 
 - [archy](archy.md) — 
@@ -82,13 +110,20 @@
 - [arterial](arterial.md) — 
 - [arterio](arterio.md) — 
 - [arteritis](arteritis.md) — 
+- [arthr](arthr.md) — 
 - [arthro](arthro.md) — 
+- [ascar](ascar.md) — 
 - [ascend](ascend.md) — 
 - [aster](aster.md) — 星
 - [asthenia](asthenia.md) — 
+- [atory](atory.md) — 
 - [attest](attest.md) — 
+- [auctor](auctor.md) — 
 - [aud](aud.md) — 听
 - [audio](audio.md) — 
 - [aur](aur.md) — 
+- [auri](auri.md) — 
 - [auto](auto.md) — 自己；自身
 - [avow](avow.md) — 
+- [avowed](avowed.md) — 
+- [axal](axal.md) — 

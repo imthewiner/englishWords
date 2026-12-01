@@ -30,9 +30,14 @@
 
 ## 以该字母开头的词根
 
+- [kafka](kafka.md) — 
+- [kalm](kalm.md) — 
 - [karyo](karyo.md) — 
+- [karyocyte](karyocyte.md) — 
 - [kerat](kerat.md) — 
 - [kerato](kerato.md) — 
+- [ketoacid](ketoacid.md) — 
+- [kieser](kieser.md) — 
 - [kind](kind.md) — 
 - [kine](kine.md) — 运动
 - [kinesis](kinesis.md) — 

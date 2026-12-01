@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | endozoic | adj |  | endo + **zoic** |
 | saprozoic | adj |  | sapro + **zoic** |
 | archeozoic | name |  | archeo + **zoic** |
+| proterozoic | adj |  | protero + **zoic** |
+| archaeozoic | name |  | archaeo + **zoic** |
 
 ## 证据原文
 

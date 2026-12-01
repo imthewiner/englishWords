@@ -31,6 +31,8 @@
 ## 以该字母开头的词根
 
 - [dactyl](dactyl.md) — 
+- [dactylo](dactylo.md) — 
+- [dactyly](dactyly.md) — 
 - [damn](damn.md) — 
 - [damp](damp.md) — 
 - [dark](dark.md) — 
@@ -39,29 +41,45 @@
 - [death](death.md) — 
 - [deck](deck.md) — 
 - [defenceless](defenceless.md) — 
+- [deka](deka.md) — 
 - [deliver](deliver.md) — 
 - [demo](demo.md) — 民众；分区
 - [demon](demon.md) — 
 - [dendr](dendr.md) — 
+- [dermatous](dermatous.md) — 
+- [dermia](dermia.md) — 
+- [descended](descended.md) — 
+- [descript](descript.md) — 
 - [desert](desert.md) — 
+- [desiring](desiring.md) — 
 - [deviation](deviation.md) — 
 - [devil](devil.md) — 
 - [dew](dew.md) — 
+- [diaconate](diaconate.md) — 
 - [dialect](dialect.md) — 
 - [dic](dic.md) — 说；宣告
+- [dictyo](dictyo.md) — 
 - [digestible](digestible.md) — 
+- [digg](digg.md) — 
+- [dilative](dilative.md) — 
 - [diluvian](diluvian.md) — 
+- [diplo](diplo.md) — 
+- [dipso](dipso.md) — 
 - [discern](discern.md) — 
 - [discretion](discretion.md) — 
 - [disembark](disembark.md) — 
 - [doctor](doctor.md) — 
+- [dodeca](dodeca.md) — 
 - [dolicho](dolicho.md) — 
 - [domestic](domestic.md) — 
 - [doubt](doubt.md) — 
 - [doubtful](doubtful.md) — 
 - [down](down.md) — 
 - [draw](draw.md) — 
+- [dreamful](dreamful.md) — 
 - [dress](dress.md) — 
+- [dromous](dromous.md) — 
 - [duc](duc.md) — 引导；带领
 - [duke](duke.md) — 
+- [duoden](duoden.md) — 
 - [dust](dust.md) — 

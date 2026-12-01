@@ -13,7 +13,7 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（28）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -40,10 +40,12 @@
 | polygraph | noun |  | **poly** + graph |
 | polymorph | noun |  | **poly** + morph |
 | oligopoly | noun |  | oligo + **poly** |
+| polyandry | noun |  | **poly** + andry |
 | polyhedral | adj |  | **poly** + hedral |
 | polygamous | adj |  | **poly** + gamous |
 | polychrome | adj |  | **poly** + chrome |
 | polyvalent | adj |  | **poly** + valent |
+| polyoestrous | adj |  | **poly** + oestrous |
 | polyarteritis | noun |  | **poly** + arteritis |
 
 ## 证据原文

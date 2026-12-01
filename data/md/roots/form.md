@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,6 +32,8 @@
 | disciform | adj |  | dis + ci + **form** |
 | formation | noun |  | **form** + ation |
 | variform | adj |  | vari + **form** |
+| iodoform | noun |  | iodo + **form** |
+| bromoform | noun |  | bromo + **form** |
 | fluoroform | noun |  | fluoro + **form** |
 
 ## 证据原文

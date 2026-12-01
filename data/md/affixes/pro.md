@@ -13,7 +13,7 @@
 3. 拉丁 prō
 4. 英语 pro-
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,7 +26,9 @@
 | prospect | noun |  | **pro** + spect |
 | propeller | n. | 螺旋桨 | **pro** + pel + ler |
 | prothorax | noun |  | **pro** + thorax |
+| prognathic | adj |  | **pro** + gnathic |
 | prognathous | adj |  | **pro** + gnathous |
+| proaccelerin | noun |  | **pro** + accelerin |
 
 ## 证据原文
 

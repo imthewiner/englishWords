@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（41）
+## 相关单词（46）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -51,13 +51,18 @@
 | introspect | verb |  | **in** + tro + spect |
 | incomplete | adj |  | **in** + complete |
 | inharmonic | adj |  | **in** + harmonic |
+| inimitable | adj |  | **in** + imitable |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
 | involuntary | adj |  | **in** + voluntary |
+| inscrutable | adj |  | **in** + scrutable |
+| inexpugnable | adj |  | **in** + expugn + able |
+| inexpungible | adj |  | **in** + expungible |
 | impersonation | noun |  | **im** + person + ation |
 | incombustible | adj |  | **in** + combust + ible |
 | insubordinate | adj |  | **in** + subordinate |
 | inconvertible | adj |  | **in** + convertible |
+| incontestible | adj |  | **in** + contestible |
 
 ## 证据原文
 

@@ -30,19 +30,32 @@
 
 ## 以该字母开头的词根
 
+- [iatrics](iatrics.md) — 
+- [iatro](iatro.md) — 
+- [iatry](iatry.md) — 
 - [ichthyo](ichthyo.md) — 
+- [icono](icono.md) — 
+- [ictero](ictero.md) — 
 - [ideal](ideal.md) — 
 - [ification](ification.md) — 
 - [ile](ile.md) — 
+- [ileo](ileo.md) — 
+- [illion](illion.md) — 
 - [illusion](illusion.md) — 
+- [imburse](imburse.md) — 
+- [imitable](imitable.md) — 
 - [immoderate](immoderate.md) — 
 - [immortal](immortal.md) — 
 - [immuno](immuno.md) — 
+- [impregnated](impregnated.md) — 
+- [indign](indign.md) — 
 - [inefficacious](inefficacious.md) — 
+- [ineloquent](ineloquent.md) — 
 - [infra](infra.md) — 
 - [insect](insect.md) — 
 - [intellectual](intellectual.md) — 
 - [interpret](interpret.md) — 
 - [introvert](introvert.md) — 
+- [iodo](iodo.md) — 
 - [irid](irid.md) — 
 - [irido](irido.md) — 

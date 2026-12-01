@@ -13,7 +13,7 @@
 3. 希腊 θερμός
 4. 英语 -therm
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | hyperthermia | noun |  | hyper + **therm** + ia |
 | normothermia | noun |  | norm + o + **therm** + ia |
 | homeotherm | noun |  | homeo + **therm** |
+| poikilotherm | adj |  | poikilo + **therm** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（33）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -49,6 +49,7 @@
 | dichromatism | noun |  | **di** + chromatism |
 | dibranchiate | adj |  | **di** + branchiate |
 | disengagement | noun |  | **dis** + engage + ment |
+| disforestation | noun |  | **dis** + forestation |
 | disillusionment | noun |  | **dis** + illusion + ment |
 
 ## 证据原文

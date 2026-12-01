@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（72）
+## 相关单词（75）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -47,6 +47,7 @@
 | angiogram | noun |  | angio + **gram** |
 | barograph | noun |  | baro + **graph** |
 | pyelogram | noun |  | pyelo + **gram** |
+| kymograph | noun |  | kymo + **graph** |
 | stenograph | noun |  | s + ten + o + **graph** |
 | phonograph | noun |  | phon + o + **graph** |
 | thermogram | noun |  | thermo + **gram** |
@@ -62,6 +63,7 @@
 | monogram | noun |  | mono + **gram** |
 | bologram | noun |  | bolo + **gram** |
 | echogram | noun |  | echo + **gram** |
+| dekagram | noun |  | deka + **gram** |
 | microgram | noun |  | micro + **gram** |
 | telegraph | n. | 电报 | tele + **graph** |
 | heliogram | noun |  | helio + **gram** |
@@ -69,6 +71,7 @@
 | phonogram | noun |  | phono + **gram** |
 | spirogram | noun |  | spiro + **gram** |
 | myelogram | noun |  | myelo + **gram** |
+| cladogram | noun |  | clado + **gram** |
 | photograph | verb |  | photo + **graph** |
 | cryptogram | noun |  | crypto + **gram** |
 | heliograph | noun |  | helio + **graph** |

@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（33）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,12 +39,14 @@
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
 | ascendable | adj |  | ascend + **able** |
+| extirpable | adj |  | extirp + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
 | transferable | adj |  | transfer + **able** |
 | compressible | adj |  | compress + **ible** |
 | positionable | adj |  | position + **able** |
+| inexpugnable | adj |  | in + expugn + **able** |
 | incombustible | adj |  | in + combust + **ible** |
 | interpretable | adj |  | interpret + **able** |
 | challengeable | adj |  | challenge + **able** |

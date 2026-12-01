@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | anemophilous | adj |  | anemo + **philous** |
 | anthophilous | adj |  | antho + **philous** |
 | phytophilous | adj |  | phyto + **philous** |
+| acidophilous |  |  | acido + **philous** |
+| entomophilous | adj |  | entomo + **philous** |
 | myrmecophilous | adj |  | myrmeco + **philous** |
 
 ## 证据原文

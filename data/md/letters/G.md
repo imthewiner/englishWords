@@ -30,15 +30,23 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 ## 以该字母开头的词根
 
 - [gain](gain.md) — 
+- [galacto](galacto.md) — 
+- [gamesman](gamesman.md) — 
 - [gamete](gamete.md) — 
 - [gameto](gameto.md) — 
+- [gammaglobulin](gammaglobulin.md) — 
 - [gamous](gamous.md) — 
 - [gang](gang.md) — 
+- [ganglio](ganglio.md) — 
 - [garment](garment.md) — 
+- [garnier](garnier.md) — 
+- [gascon](gascon.md) — 
 - [gastr](gastr.md) — 
 - [gastro](gastro.md) — 
 - [gate](gate.md) — 
 - [gather](gather.md) — 
+- [gaw](gaw.md) — 
+- [geneic](geneic.md) — 
 - [generator](generator.md) — 
 - [genesis](genesis.md) — 
 - [genetic](genetic.md) — 
@@ -46,16 +54,25 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [geo](geo.md) — 大地；土地
 - [geology](geology.md) — 
 - [geometric](geometric.md) — 
+- [geronto](geronto.md) — 
+- [gibbs](gibbs.md) — 
+- [gibing](gibing.md) — 
 - [gild](gild.md) — 
+- [gladful](gladful.md) — 
 - [glamour](glamour.md) — 
 - [glass](glass.md) — 
 - [glosso](glosso.md) — 
 - [glutton](glutton.md) — 
 - [glyco](glyco.md) — 
+- [gnath](gnath.md) — 
+- [gnathic](gnathic.md) — 
 - [gnathous](gnathous.md) — 
 - [gnostic](gnostic.md) — 
 - [goat](goat.md) — 
 - [gonium](gonium.md) — 
+- [gorgon](gorgon.md) — 
+- [gormand](gormand.md) — 
+- [goth](goth.md) — 
 - [gracious](gracious.md) — 
 - [grand](grand.md) — 
 - [graph](graph.md) — 写；刻画
@@ -68,4 +85,9 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [grey](grey.md) — 
 - [grim](grim.md) — 
 - [ground](ground.md) — 
+- [grue](grue.md) — 
 - [guess](guess.md) — 
+- [gymno](gymno.md) — 
+- [gynaeco](gynaeco.md) — 
+- [gyneco](gyneco.md) — 
+- [gyny](gyny.md) — 

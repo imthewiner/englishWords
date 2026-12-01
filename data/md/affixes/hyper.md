@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hyperlink | noun |  | **hyper** + link |
 | hyperpnea | noun |  | **hyper** + pnea |
+| hypermedia | noun |  | **hyper** + media |
 | hyperthermia | noun |  | **hyper** + therm + ia |
 | hypertension | noun |  | **hyper** + ten + sion |
 | hyperthermal | adj |  | **hyper** + thermal |

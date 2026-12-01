@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | anglophil | noun |  | anglo + **phil** |
 | philosophy | n. | 哲学 | **phil** + o + soph + y |
 | philosopher | n. | 哲学家 | **phil** + o + soph + er |
+| philhellene | adj |  | **phil** + hellene |
 
 ## 证据原文
 

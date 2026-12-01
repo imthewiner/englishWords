@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,11 @@
 | pathogenic | adj |  | patho + **genic** |
 | cosmogenic | adj |  | cosmo + **genic** |
 | lactogenic | adj |  | lacto + **genic** |
+| iatrogenic | adj |  | iatro + **genic** |
 | immunogenic | adj |  | immuno + **genic** |
 | hematogenic | adj |  | hemato + **genic** |
+| somatogenic | adj |  | somato + **genic** |
+| icterogenic | adj |  | ictero + **genic** |
 | haematogenic | adj |  | haemato + **genic** |
 | anthropogenic | adj |  | anthropo + **genic** |
 

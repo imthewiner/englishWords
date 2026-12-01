@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ecologist | noun |  | eco + **logist** |
 | otologist | noun |  | oto + **logist** |
+| enologist | noun |  | eno + **logist** |
 | mycologist | noun |  | myco + **logist** |
+| oenologist | noun |  | oeno + **logist** |
 | ethnologist | noun |  | ethno + **logist** |
 | osteologist | noun |  | osteo + **logist** |
 | phytologist | noun |  | phyto + **logist** |

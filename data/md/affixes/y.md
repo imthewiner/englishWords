@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（26）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | adactyly |  |  | a + dactyl + **y** |
 | diathermy | noun |  | dia + therm + **y** |
 | viscounty | noun |  | viscount + **y** |
+| absolvitory |  |  | absolvitor + **y** |
 
 ## 证据原文
 

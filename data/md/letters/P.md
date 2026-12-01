@@ -35,11 +35,13 @@
 - [palaeo](palaeo.md) — 
 - [pallium](pallium.md) — 
 - [palm](palm.md) — 
+- [pamp](pamp.md) — 
 - [pan](pan.md) — 全部；所有
 - [pancreat](pancreat.md) — 
 - [parallel](parallel.md) — 
 - [parliament](parliament.md) — 
 - [parous](parous.md) — 
+- [partheno](partheno.md) — 
 - [particular](particular.md) — 
 - [path](path.md) — 感受；痛苦
 - [pathic](pathic.md) — 
@@ -49,17 +51,23 @@
 - [patron](patron.md) — 
 - [pay](pay.md) — 
 - [ped](ped.md) — 脚
+- [pedi](pedi.md) — 
 - [peer](peer.md) — 
 - [pel](pel.md) — 推；驱赶
 - [pellucid](pellucid.md) — 
+- [pelvi](pelvi.md) — 
 - [pent](pent.md) — 
 - [penta](penta.md) — 
+- [perceiving](perceiving.md) — 
 - [person](person.md) — 
 - [petal](petal.md) — 
 - [petition](petition.md) — 
 - [phagia](phagia.md) — 
+- [phagic](phagic.md) — 
+- [phago](phago.md) — 
 - [phagous](phagous.md) — 
 - [phagy](phagy.md) — 
+- [phallo](phallo.md) — 
 - [phasia](phasia.md) — 
 - [pheno](pheno.md) — 
 - [phil](phil.md) — 亲爱的；所爱的
@@ -80,6 +88,9 @@
 - [phony](phony.md) — 
 - [phoresis](phoresis.md) — 
 - [photo](photo.md) — 
+- [phragmo](phragmo.md) — 
+- [phrenia](phrenia.md) — 
+- [phyco](phyco.md) — 
 - [phyll](phyll.md) — 
 - [physio](physio.md) — 
 - [physiology](physiology.md) — 
@@ -87,10 +98,14 @@
 - [pi](pi.md) — 
 - [pick](pick.md) — 
 - [piece](piece.md) — 
+- [pietist](pietist.md) — 
+- [piezo](piezo.md) — 
 - [pig](pig.md) — 
 - [pigmentation](pigmentation.md) — 
+- [pigmented](pigmented.md) — 
 - [pinnatifid](pinnatifid.md) — 
 - [placental](placental.md) — 
+- [placo](placo.md) — 
 - [plagio](plagio.md) — 
 - [plane](plane.md) — 
 - [plankton](plankton.md) — 
@@ -98,20 +113,27 @@
 - [plasia](plasia.md) — 
 - [plasm](plasm.md) — 
 - [plasma](plasma.md) — 
+- [plasmatic](plasmatic.md) — 
 - [plate](plate.md) — 
 - [play](play.md) — 
 - [pleasant](pleasant.md) — 
 - [pleasing](pleasing.md) — 
 - [plegia](plegia.md) — 
 - [plegic](plegic.md) — 
+- [plesio](plesio.md) — 
+- [pleur](pleur.md) — 
 - [pleuro](pleuro.md) — 
 - [plex](plex.md) — 
 - [ploid](ploid.md) — 
+- [ployment](ployment.md) — 
 - [pnea](pnea.md) — 
+- [pneumato](pneumato.md) — 
 - [poet](poet.md) — 
 - [poiesis](poiesis.md) — 
+- [poikilo](poikilo.md) — 
 - [point](point.md) — 
 - [poison](poison.md) — 
+- [polarograph](polarograph.md) — 
 - [polemic](polemic.md) — 
 - [poly](poly.md) — 多
 - [polymer](polymer.md) — 
@@ -121,6 +143,8 @@
 - [position](position.md) — 
 - [possess](possess.md) — 
 - [pour](pour.md) — 
+- [pouting](pouting.md) — 
+- [practic](practic.md) — 
 - [preach](preach.md) — 
 - [prefer](prefer.md) — 
 - [pres](pres.md) — 
@@ -134,13 +158,21 @@
 - [prism](prism.md) — 
 - [proct](proct.md) — 
 - [procto](procto.md) — 
+- [promised](promised.md) — 
 - [proof](proof.md) — 
+- [proteinemia](proteinemia.md) — 
+- [protero](protero.md) — 
 - [proto](proto.md) — 
 - [provision](provision.md) — 
 - [pseud](pseud.md) — 假的；虚假
 - [pseudo](pseudo.md) — 
 - [psych](psych.md) — 呼吸；灵魂
+- [psychro](psychro.md) — 
+- [pterido](pterido.md) — 
+- [pterous](pterous.md) — 
 - [public](public.md) — 
 - [puck](puck.md) — 
+- [pugil](pugil.md) — 
 - [purpose](purpose.md) — 
 - [purulent](purulent.md) — 
+- [pyr](pyr.md) — 
