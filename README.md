@@ -9,6 +9,7 @@
 - 后端：FastAPI，前台只读、后台可写，前后端通过 JSON API 完全分离
 - 后台：`/admin/` 统一管理信息源、探源草稿、批量任务与操作日志
 - 扩展：`scripts/etymology_cli.py` + `etymology-research` Skill，可按标准查词源、批量扩充
+- AI 操作规范：[docs/AI-词源扩充标准.md](docs/AI-词源扩充标准.md)
 
 ---
 
@@ -69,6 +70,7 @@ englishWords/
 │  ├─ clean_evidence.py   # 清理 Wiktionary 导航碎片
 │  └─ check_db.py         # 统计核查
 ├─ skills/etymology-research/SKILL.md
+├─ docs/AI-词源扩充标准.md
 ├─ _work/                 # 原始证据缓存
 └─ run.ps1 / run_backend.ps1 / run_frontend.ps1
 ```
@@ -190,6 +192,8 @@ Skill 已安装为 `etymology-research`（项目内副本：`skills/etymology-re
 - CLI 只写草稿，发布权在后台。
 
 选择 **Skill + 本地 CLI** 而不是 MCP：整套流程只依赖 Python 标准库与本地 SQLite，不需要常驻服务或额外进程；Skill 可直接调用同一套命令，部署成本更低。
+
+给外部 AI 的标准操作手册见 [docs/AI-词源扩充标准.md](docs/AI-词源扩充标准.md)：其中定义了先查库、抓原文、发布硬门、批量循环、目标词表与“词根/词缀只提案不自动建档”的边界。
 
 ---
 

@@ -1,0 +1,375 @@
+# AI 词源扩充标准（englishWords）
+
+> 给任何接手本项目的 AI 的唯一操作规范。先完整读完本文，再执行查词、补词源、扩充词根词缀或批量入库。
+>
+> 版本：1.0 · 更新：2026-12-01 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+
+## 0. 一句话原则
+
+**先查库，再抓原文；只写草稿，过了硬门才发布；没有原文就不写词源，没有词根就不硬拆，AI 不造词。**
+
+本项目所谓“生成单词”，不是让模型创造英文单词，而是把真实存在的单词生成一条**可追溯的词库记录**：单词拼写、构词切分、词根、原文依据、来源链接、审核状态。
+
+---
+
+## 1. 项目坐标
+
+| 项 | 位置 |
+|---|---|
+| 项目根 | `D:\000data\002amdyData\000gitData\englishWords` |
+| SQLite | `data/db/etymology.db` |
+| Markdown | `data/md/`（索引、字母、词根、词缀、信息源总表、探源草稿） |
+| 词源抓取 | `scripts/wiki.py`、`scripts/research.py` |
+| 命令行 | `scripts/etymology_cli.py` |
+| Markdown 导出 | `scripts/export_md.py` |
+| 后台 | `http://127.0.0.1:8000/admin/` |
+| 前台 | `http://127.0.0.1:8000/` |
+| Skill | `skills/etymology-research/SKILL.md` |
+
+所有命令默认在项目根执行：
+
+```powershell
+cd "D:\000data\002amdyData\000gitData\englishWords"
+```
+
+---
+
+## 2. 硬约束（违反即停止）
+
+1. **只能依据已抓取的原文写词源。** 原文可以来自 Wiktionary、Wikipedia、学术出版物或经许可的官方词典；模型记忆、常识、推测都不算来源。
+2. **没有原文就写 `no_source`，不得补写。** 不得用“可能来自……”“一般认为……”填空，除非原文本身就这么说，并且保留原文的假说语气。
+3. **不得把假说写成定论。** 原文用 `perhaps`、`probably`、`possibly` 时，中文必须保留“可能/或许”；学界存疑的词根继续标 `uncertain`。
+4. **不得硬拆单词。** 只有命中库内已有的词根、前缀、后缀才给出切分；没有命中就留空，并标低可信度。
+5. **AI 不直接新增词根/词缀到 `entries`。** 新词根/词缀先写成 `data/proposals/morphemes/` 提案，交给维护者审核；详见第 9 节。
+6. **不覆盖已发布数据。** 已进入 `words` 的词只读；需要改，先备份数据库并在后台留日志。
+7. **不并发写库。** 同一时间只允许一个 `expand` 任务或一个后台批量任务写 SQLite。
+8. **所有结论必须同时留痕**：英文原文、站点、页面、链接、抓取日期、来源性质、审核状态。缺一不可。
+9. **来源性质必须如实标注。** 当前项目没有 OED / Merriam-Webster 授权数据，Wiktionary 一律是 `community`，对外写「社区编纂 · 非官方」。
+10. **AI 只负责查证与起草。** 发布由硬门和后台审核控制；不通过就留在草稿或退回，不得强行入库。
+
+---
+
+## 3. 数据模型
+
+```
+entries      词素条目：letter / root / prefix / suffix
+words        正式单词：word, pos, gloss_zh, root_id, status
+word_parts   构词切分：word_id, seq, morpheme_id, surface, start_pos, end_pos, kind
+evidence     信息源：entry_id, label, site, page, url, quote, retrieved_at, tier, status
+research     库外词探源草稿：word, etymology_en/zh, source_*, morphemes_json, root_id, confidence, status
+research_jobs 批量任务进度
+admin_log    后台操作日志
+```
+
+状态：
+
+- `entries.status`：`published / draft / rejected`
+- `words.status`：当前全部为 `published`
+- `evidence.status`：`published / draft / rejected`
+- `research.status`：`draft / published / rejected / no_source`
+
+来源性质：
+
+- `official`：官方/授权词典
+- `academic`：学术出版物
+- `community`：Wiktionary / Wikipedia，**非官方**
+- `web`：一般网络来源，**未核实**，默认不自动发布
+
+---
+
+## 4. 启动与健康检查
+
+启动：
+
+```powershell
+python -m uvicorn backend.app:app --port 8000 --host 127.0.0.1
+```
+
+检查：
+
+```powershell
+Invoke-WebRequest -UseBasicParsing http://127.0.0.1:8000/api/health
+python scripts/etymology_cli.py status
+```
+
+`/api/health` 返回 `{"ok":true,"db":true}` 才继续。若 8000 被占用，先确认旧进程是否是本项目，不要盲目再起一个。
+
+---
+
+## 5. CLI 指令（唯一标准入口）
+
+```powershell
+python scripts/etymology_cli.py status
+python scripts/etymology_cli.py lookup WORD
+python scripts/etymology_cli.py lookup WORD --json --no-ai
+python scripts/etymology_cli.py lookup WORD1 WORD2 --json
+python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-ai
+python scripts/etymology_cli.py batch --file data/wordlists/batch-001.txt --no-ai
+python scripts/etymology_cli.py roots --lang 拉丁语 --limit 80 --json
+python scripts/etymology_cli.py sources fer --json
+```
+
+| 命令 | 作用 | 写库行为 |
+|---|---|---|
+| `status` | 统计词素、单词、来源、草稿、AI 状态，并给出 `words_status` / `research_status` / `jobs_running` | 只读 |
+| `lookup` | 查一个或多个单词 | 库内只读；库外抓原文后写 `research` 草稿 |
+| `expand` | 批量探源，最多 200 个/次，逐个间隔 1.2 秒 | 每个库外词写一条 `research` 草稿 |
+| `batch` | 同 `expand`，但必须 `--file` | 同上 |
+| `roots` | 列出库内词根，可按语言过滤 | 只读 |
+| `sources` | 列出一个词素的全部信息源 | 只读 |
+
+注意事项：
+
+- `--json` 输出机器可读结果；批量 `expand --json` 是逐行 JSON。
+- `--no-ai` 强制只保存英文原文。未配置 `ETYMOLOGY_AI_KEY` 时必须使用，避免误以为中文会被生成。
+- `lookup` 只对**已发布单词**短路。对已有草稿再执行 `lookup` 会重新抓取并覆盖该草稿；只想查看草稿而不重抓时，用后台或 `GET /api/lookup/{word}`。
+- `lookup` / `expand` 都不发布。发布走第 8 节的硬门。
+- 一次最多 200 个；超过请拆文件。不要用两个终端同时跑批量。
+
+---
+
+## 6. 单词扩充标准流程
+
+### 第一步：确认单词
+
+从目标词表中取一个词：小写、去标点、只保留 `[a-z][a-z'\-]{0,40}` 的形式。不要收录专有名词、多词短语、缩写、拼写变体堆叠。
+
+### 第二步：先查库
+
+```powershell
+python scripts/etymology_cli.py lookup WORD --json --no-ai
+```
+
+按结果分流：
+
+- `in_db: true`：已正式收录，直接引用库内 `parts` / `root_id` / `family`，不得重抓、不得改写。
+- `status: no_source`：没有可引用原文，记录为缺口，停止。
+- `status: draft`：拿到原文与切分后，进入审核；不要直接当正式词条对外讲。
+- 已有 `research` 草稿：先看后台，避免重复抓取覆盖。
+
+### 第三步：读原文，不读模型记忆
+
+必须检查这些字段：
+
+- `etymology_en`：英文原文，是否为空，是否只是导航碎片；
+- `source_site` / `source_page` / `source_url`：能否打开核对；
+- `source_tier` / `source_label`：是否如实标注非官方；
+- `morphemes`：每个片段的 `surface` 拼接是否等于单词；
+- `root_id`：是否命中库内词根；
+- `confidence`：`high / medium / low`，只是机器匹配程度，不是词源学定论。
+
+### 第四步：决定发布还是留草稿
+
+只有通过第 8 节硬门才发布。通不过就保留 `draft`，在 `note` 写清原因；没有来源的标 `no_source`，不得删除痕迹。
+
+### 第五步：同步 Markdown
+
+发布成功后：
+
+```powershell
+python scripts/export_md.py
+```
+
+确认 `data/md/00-索引.md`、对应单词词根页、`99-信息源总表.md`、`98-探源草稿.md` 已更新。
+
+---
+
+## 7. 批量循环（直到目标词表耗尽）
+
+### 7.1 目标词表
+
+“所有英语单词”不是无限抓取。先确定一个有版本、有出处的目标词表，例如 WordNet、wordfreq、SCOWL 或用户提供的词表，保存为：
+
+```
+data/wordlists/master.txt
+```
+
+每行一个单词。记录词表名称、版本、许可、总词数。没有目标词表，不允许声称“已覆盖所有英语单词”。
+
+### 7.2 每轮批量
+
+1. 从 `master.txt` 中筛选尚未进入 `words`、也未被标记 `no_source/rejected` 的词；
+2. 每 200 个写成一个批次文件，例如 `data/wordlists/batch-001.txt`；
+3. 执行：
+
+```powershell
+python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-ai
+```
+
+4. 读取 `research` 结果，逐条按第 8 节判断；
+5. 通过的发布，不通过的留草稿；
+6. 执行 `python scripts/export_md.py`；
+7. 记录本轮 `status` 的 `words`、`research_status`、`jobs_running`：新增单词数、草稿数、无来源数、失败数；
+8. 下一批。同一时间只跑一个批量任务。
+
+### 7.3 遇到限流
+
+- 出现 429 / 403 / 连接重置：立刻停止本批，等待 30–60 秒，下一批缩到 50 个以内；
+- 不要通过换 UA、代理、并发来绕过限流；
+- Wikipedia 与 Wiktionary 都按社区站点对待，保留 `community` 性质。
+
+### 7.4 完成标准
+
+当且仅当以下都成立，才可报告“这个目标词表已处理完”：
+
+- `master.txt` 中每个词都处于以下状态之一：
+  - 已进入 `words`（正式收录）；
+  - `research.status = no_source`（明确无来源缺口）；
+  - `research.status = rejected`（人工判定不收录）；
+- 没有 `running` 的 `research_jobs`；
+- 没有未处理的 `draft`（要么发布，要么退回并写原因）；
+- `export_md.py` 已成功执行；
+- 统计数字与 `data/db/etymology.db` 一致。
+
+注意：`published: true, added: false` 只表示“作为网络探源公开展示”，**不算正式收录**。只有 `words` 表里有的词，才算进入词族。
+
+---
+
+## 8. 发布硬门
+
+对每条 `research` 草稿逐项检查：
+
+- [ ] `etymology_en` 非空，且不是 `Etymology tree` 导航碎片；
+- [ ] `source_url` 可打开，能对应到具体词条页面；
+- [ ] `source_tier` 为 `community / academic / official`；`web` 必须人工复核后才可发布；
+- [ ] `morphemes` 非空；
+- [ ] 所有 `surface` 拼接后与单词拼写完全一致（不区分大小写）；
+- [ ] 每个 `morpheme.id` 都存在于 `entries`；
+- [ ] 至少有一个 `type = root` 的片段；
+- [ ] `root_id` 存在于 `entries` 且类型为 `root`；
+- [ ] `confidence` 为 `high`；`medium` 必须人工复核，`low` 不发布；
+- [ ] 不是 `no_source`，不是空原文。
+
+通过后调用发布接口（默认本机无需令牌；设置 `ADMIN_TOKEN` 时加 `X-Admin-Token`）：
+
+```powershell
+Invoke-RestMethod -Method Post `
+  -Uri "http://127.0.0.1:8000/api/admin/research/<ID>/publish"
+```
+
+返回：
+
+- `published: true, added: true`：已写入 `words` 与 `word_parts`，真正进入词族；
+- `published: true, added: false`：仅作为网络探源展示，不算正式收录；
+- `published: false`：有硬门不通过，保持草稿，按 `reason` 修正。
+
+**不要**为了“让 added 变 true”去手工往 `words` 插记录，也不要改 `morphemes_json` 来迎合切分。
+
+---
+
+## 9. 词根 / 词缀扩充
+
+### 9.1 先查现有词根或词缀
+
+```powershell
+python scripts/etymology_cli.py roots --lang 拉丁语 --limit 80 --json
+python scripts/etymology_cli.py roots --lang 古希腊语 --limit 80 --json
+python scripts/etymology_cli.py sources fer --json
+```
+
+`sources` 返回该词素的所有 `evidence`：标签、站点、页面、链接、原文、抓取日期、性质、状态、备注。
+
+### 9.2 词库中没有的新词根/词缀
+
+当前版本没有“AI 自动新增词根/词缀”的后台入口。AI **不得**直接 `INSERT entries`，也不得把候选词根硬塞进单词切分。正确做法是写提案，交给维护者审核：
+
+```
+data/proposals/morphemes/root-<id>.md
+data/proposals/morphemes/prefix-<id>.md
+data/proposals/morphemes/suffix-<id>.md
+```
+
+提案模板：
+
+```markdown
+---
+type: root              # root / prefix / suffix
+form: fer
+id: fer                 # 小写，避免与现有 id 冲突
+language: 拉丁语
+status: pending
+source_site: en.wiktionary.org
+source_page: fer
+source_url: https://en.wiktionary.org/wiki/fer
+retrieved_at: 2026-12-01
+---
+
+## 原文摘录
+
+> 逐字粘贴抓取到的原文；不要改写、不要摘要替代原文。
+
+## 拟议中文
+
+只写原文能支撑的内容；原文没有的年代、语言阶段、学者观点不得补写。
+
+## 关联单词
+
+- transfer
+- refer
+- fertile
+
+## 审核意见
+
+- [ ] 原文可核对
+- [ ] 词形与语言阶段一致
+- [ ] 不与现有词根重复
+- [ ] 同意建档
+```
+
+维护者审核后，按项目既定的种子/数据库变更流程建档；建档后重新导出 Markdown。AI 只能提交提案，不能自行批准。
+
+### 9.3 词缀与词根同等对待
+
+前缀、后缀也必须有原文、站点、页面、链接和抓取日期。不得因为“常见”就跳过来源。词缀的变体（如 `in-` 的 `im-/il-/ir-`）必须来自原文或库内既有 `variants`，不得凭语感补。
+
+---
+
+## 10. 异常处理
+
+| 现象 | 处理 |
+|---|---|
+| `no_source` | 记录缺口，不发布，不推断；换词条页面/语言章节重试一次后仍无来源就结案 |
+| `already in db` | 停止，不改写；需要补充来源就在后台加 `evidence` |
+| 已有 `draft` | 先看后台；重新 `lookup` 会覆盖草稿，确认需要刷新才执行 |
+| 429 / 403 | 停批，等待 30–60 秒，缩小批次；不得绕过 |
+| 数据库锁 | 确认没有第二个批量任务；等待当前任务结束，不删 `-journal` |
+| 切分拼不回单词 | 不发布；这是硬错误，修数据或留草稿 |
+| 没有库内词根 | 不硬拆；只能作为网络探源展示，不能进词族 |
+| 服务未启动 | 先启动后端；不要用 `file://` 直接打开前端当正式验收 |
+
+---
+
+## 11. 给 AI 的开场指令（可直接粘贴）
+
+```text
+你负责 englishWords 项目的词源扩充。请先完整读取
+D:\000data\002amdyData\000gitData\englishWords\docs\AI-词源扩充标准.md，
+然后严格按其中的 CLI 命令、发布硬门和来源标准执行。
+
+要求：
+1. 先 python scripts/etymology_cli.py status 和 health 检查，确认服务与数据库可用；
+2. 每个词先 lookup，已在库的只读，库外的才抓原文；
+3. 只依据 etymology_en 与可核对来源写中文，没有原文就报 no_source，不得凭记忆补写；
+4. 不硬拆没有库内词根的单词；不直接新增词根/词缀，只写提案；
+5. 发布前逐条通过第 8 节硬门，只把 added=true 计入正式收录；
+6. 每批最多 200 词，单写入、限速，遇 429 停批等待；
+7. 每批结束运行 export_md.py，并汇报 status 计数、新增、草稿、无来源、失败、待审；
+8. 不要声称覆盖“所有英语单词”，只声称覆盖当前目标词表并给出词表名称与版本。
+```
+
+---
+
+## 12. 交付前验收清单
+
+- [ ] `/api/health` 返回 `{"ok":true,"db":true}`；
+- [ ] `python scripts/etymology_cli.py status` 能正常输出；
+- [ ] 新增单词都有 `research` 记录，且 `etymology_en` 非空（除 `no_source`）；
+- [ ] 每条正式单词的 `word_parts` 拼接等于单词；
+- [ ] 每条正式单词至少有一个库内 `root`；
+- [ ] 所有来源都有 `site / page / url / retrieved_at / tier / status`；
+- [ ] 非官方来源在前台显示「非官方」徽章，链接可点；
+- [ ] `python scripts/export_md.py` 成功，Markdown 与数据库一致；
+- [ ] 没有并发写入、没有残留 `running` 任务；
+- [ ] 汇报中写明目标词表名称、版本、总词数、已处理数、正式收录数、缺口数。
+
+**最后一条：不能证明的，不要写。写不出原文的，就写“未找到可引用词源”。**

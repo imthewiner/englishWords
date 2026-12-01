@@ -202,8 +202,11 @@ def cmd_status(args) -> int:
     data = {
         "entries": {r["type"]: r["count"] for r in con.execute("select type,count(*) count from entries group by type")},
         "words": con.execute("select count(*) from words").fetchone()[0],
+        "words_status": {r["status"]: r["count"] for r in con.execute("select coalesce(status,'published') status,count(*) count from words group by 1")},
         "evidence": con.execute("select count(*) from evidence").fetchone()[0],
         "research": con.execute("select count(*) from research").fetchone()[0],
+        "research_status": {r["status"]: r["count"] for r in con.execute("select status,count(*) count from research group by status")},
+        "jobs_running": con.execute("select count(*) from research_jobs where status='running'").fetchone()[0],
         "ai": research.ai_enabled(),
         "db": DB,
     }
