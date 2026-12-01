@@ -13,7 +13,7 @@
 3. 古法语 -ite
 4. 英语 -ity
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | paternity | n. | 父权；父系 | pater + n + **ity** |
 | maternity | n. | 母性；产科 | mater + n + **ity** |
 | mentality | n. | 心态；思维方式 | ment + al + **ity** |
+| abnormality |  |  | ab + norma + l + **ity** |
 
 ## 证据原文
 

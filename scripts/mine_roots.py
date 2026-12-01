@@ -54,6 +54,10 @@ LANG_RE = re.compile("|".join(re.escape(x) for x in sorted(LANGS, key=len, rever
 FORM_RE = re.compile(
     r"(?<![A-Za-z\u00c0-\u024f])\*?[a-z\u00df-\u00ff\u0101-\u017f]{3,}(?:-[a-z\u00df-\u00ff\u0101-\u017f]{3,})*(?![A-Za-z\u00c0-\u024f])"
 )
+# 连字符词素写法：ab- / -rog- / fer-
+HYPHEN_RE = re.compile(
+    r"(?<![A-Za-z\u00c0-\u024f])-?([a-z\u00df-\u00ff\u0101-\u017f]{3,})-(?![A-Za-z\u00c0-\u024f])"
+)
 
 # 原文里的功能词/虚词/编辑用语，不作为候选
 STOP = {
@@ -130,6 +134,16 @@ def mine() -> list[dict]:
             if form in master or form in catalog:
                 continue
             found.add(form)
+        # 连字符词素写法：原文写作 ab- / -rog- / fer- 的形式也算「以词素位置出现」
+        hyphened: set[str] = set()
+        for m in HYPHEN_RE.finditer(cleaned):
+            form = m.group(1).lower()
+            if len(form) < 3 or form in STOP or form.isdigit():
+                continue
+            if form in master or form in catalog:
+                continue
+            hyphened.add(form)
+            found.add(form)
         for form in found:
             c = cand.setdefault(
                 form,
@@ -140,6 +154,8 @@ def mine() -> list[dict]:
             )
             c["drafts"].append(word)
             c["urls"].append(r["source_url"] or "")
+            if form in hyphened:
+                c["hyphen"] = c.get("hyphen", 0) + 1
             if not r["root_id"]:
                 c["no_root_drafts"] += 1
             bare = strip_diacritics(form)
@@ -249,14 +265,18 @@ no_root_drafts: {c['no_root_drafts']}
 def main() -> int:
     p = argparse.ArgumentParser(description="挖词根候选并按覆盖草稿数排序")
     p.add_argument("--top", type=int, default=40)
-    p.add_argument("--min-df", type=int, default=1)
+    p.add_argument("--min-df", type=int, default=2)
     p.add_argument("--write-proposals", action="store_true")
-    p.add_argument("--proposal-top", type=int, default=20)
-    p.add_argument("--only", default="", help="只写这些词形的提案（逗号分隔）")
+    p.add_argument("--proposal-top", type=int, default=200)
+    p.add_argument("--only", default="", help="只写这些词形的提案（逗号分隔，调试用）")
     p.add_argument("--out", default=os.path.join(ROOT, "_work", "root_candidates.json"))
     args = p.parse_args()
 
-    allc = [c for c in mine() if c["df"] >= args.min_df]
+    # 规则化选取（维护者 2026-12-01 授权，不再留人审）：
+    #   候选须 df ≥ 2；在 etymology_en 里以连字符或独立词形出现；
+    #   不等于 master.txt 里任何一个英语词（排除整词祖先）；词形长度 ≥3。
+    # mine() 已在抽取阶段执行后三条，这里只剩 df 门槛。
+    allc = [c for c in mine() if c["df"] >= max(2, args.min_df)]
     cands = allc[: args.top]
     os.makedirs(os.path.dirname(args.out), exist_ok=True)
     with open(args.out, "w", encoding="utf-8", newline="\n") as f:
@@ -266,7 +286,7 @@ def main() -> int:
     if args.write_proposals:
         os.makedirs(PROPOSAL_DIR, exist_ok=True)
         today = datetime.now().strftime("%Y-%m-%d")
-        picked = [c for c in cands if c["df"] >= 2 and c["stem_match"] >= 1][: args.proposal_top]
+        picked = allc[: args.proposal_top]
         if args.only:
             want = {x.strip() for x in args.only.split(",") if x.strip()}
             picked = [c for c in allc if c["form"] in want]

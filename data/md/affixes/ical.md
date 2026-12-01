@@ -1,0 +1,23 @@
+# 后缀 ical
+
+> Middle English ical — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（0）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+
+## 证据原文
+
+> Middle English -al Middle English -ical English -ical English methodological Proto-Indo-European *leyg-der.
+
+来源：en.wiktionary.org / methodologically · 社区·非官方 · 抓取于 2026-12-01 · 链接：https://en.wiktionary.org/wiki/methodologically
+备注：auto_approve 自动建档
+

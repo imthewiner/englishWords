@@ -131,8 +131,8 @@ def form_in_text(form: str, text: str) -> bool:
     return re.search(pat, low) is not None
 
 
-def count_coverable(con, form: str, seg_form: str = "") -> int:
-    """能回填多少条已有草稿：草稿单词里包含该词形（或切分建议形式）。"""
+def count_coverable(con, form: str, seg_form: str = "", typ: str = "root") -> int:
+    """能回填多少条已有草稿：词形必须出现在合法的词素位置（前缀词首、后缀词尾、词根词中）。"""
     keys = {norm_form(form), norm_form(seg_form or "")}
     keys = {k for k in keys if len(k) >= 3}
     if not keys:
@@ -140,8 +140,16 @@ def count_coverable(con, form: str, seg_form: str = "") -> int:
     n = 0
     for (word,) in con.execute("select word from research"):
         w = norm_form(word)
-        if any(k in w for k in keys):
-            n += 1
+        for k in keys:
+            if typ == "prefix" and w.startswith(k) and len(k) < len(w):
+                n += 1
+                break
+            if typ == "suffix" and w.endswith(k) and len(k) < len(w):
+                n += 1
+                break
+            if typ not in ("prefix", "suffix") and k in w[1:-1]:
+                n += 1
+                break
     return n
 
 
@@ -193,7 +201,7 @@ def evaluate(con, p: dict, live_fetch: bool = True) -> dict:
     if norm_form(form) in ex or norm_form(p.get("id", "")) in ex:
         reasons.append("与现有 entries 归一化后重名")
 
-    cover = count_coverable(con, form, seg)
+    cover = count_coverable(con, form, seg, p.get("type", "root"))
     if cover < 2:
         reasons.append(f"只能回填 {cover} 条草稿（要求 ≥2）")
 

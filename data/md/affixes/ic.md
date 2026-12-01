@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,9 +27,11 @@
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
+| monotypic |  |  | mono + typ + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
+| thermoelectric |  |  | therm + oe + lect + r + **ic** |
 
 ## 证据原文
 

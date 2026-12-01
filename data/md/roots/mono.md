@@ -14,12 +14,13 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monorail | n. | 单轨铁路 | **mono** + rail |
 | monologue | n. | 独白 | **mono** + log + ue |
+| monotypic |  |  | **mono** + typ + ic |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 

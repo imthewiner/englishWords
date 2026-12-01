@@ -31,3 +31,4 @@
 ## 以该字母开头的词根
 
 - [nomin](nomin.md) — 名字
+- [norma](norma.md) — 
