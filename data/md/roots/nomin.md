@@ -13,13 +13,19 @@
 3. 拉丁 nōmen
 4. 英语 -nomin-
 
-## 相关单词（3）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nominal | adj. | 名义上的；名义的 | **nomin** + al |
 | nominate | v. | 提名；任命 | **nomin** + ate |
+| ignominy | noun |  | ig + **nomin** + y |
+| nominally | adv |  | **nomin** + ally |
+| uninominal | adj |  | un + i + **nomin** + al |
+| nominalist | adj |  | **nomin** + al + ist |
 | denominator | n. | 分母；命名者 | de + **nomin** + ator |
+| ignominious | adj |  | ig + **nomin** + i + ous |
+| nominalistic | adj |  | **nomin** + al + istic |
 
 ## 证据原文
 

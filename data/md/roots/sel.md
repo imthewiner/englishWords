@@ -9,10 +9,20 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| self | pron |  | **sel** + f |
+| sell | noun |  | **sel** + l |
+| resell | verb |  | re + **sel** + l |
+| seller | noun |  | **sel** + l + er |
+| selfish | adj |  | **sel** + f + ish |
+| selvage | noun |  | **sel** + v + age |
+| seltzer | noun |  | **sel** + tz + er |
+| sellable | adj |  | **sel** + l + able |
+| selection | noun |  | **sel** + ec + tion |
+| tersely |  |  | ter + **sel** + y |
 
 ## 证据原文
 

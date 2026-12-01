@@ -14,13 +14,22 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（5）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| philology | noun |  | **phil** + o + log + y |
+| philologue | noun |  | **phil** + o + log + ue |
 | bibliophile | n. | 藏书家；书籍爱好者 | bibl + io + **phil** + e |
+| philosophic | adj |  | **phil** + o + soph + ic |
+| philologist | noun |  | **phil** + o + log + ist |
 | philanthropy | n. | 慈善；博爱 | **phil** + anthrop + y |
 | philharmonic | adj. | 爱乐的；交响乐团的 | **phil** + harmon + ic |
+| philosophize | verb |  | **phil** + o + soph + ize |
+| philological | adj |  | **phil** + o + log + ical |
+| anemophilous | adj |  | a + nem + o + **phil** + ous |
+| philosophizer | noun |  | **phil** + o + soph + iz + er |
+| philosophically | adv |  | **phil** + o + soph + ic + ally |
 | philosophy | n. | 哲学 | **phil** + o + soph + y |
 | philosopher | n. | 哲学家 | **phil** + o + soph + er |
 

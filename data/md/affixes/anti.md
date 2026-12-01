@@ -13,12 +13,18 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（3）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| antiphon | noun |  | **anti** + phon |
+| antigram | noun |  | **anti** + gram |
 | antiserum | noun |  | **anti** + ser + um |
+| antipathy | noun |  | **anti** + path + y |
+| antitrade | noun |  | **anti** + tra + de |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
+| anticipate | verb |  | **anti** + cip + ate |
+| anticyclonic | adj |  | **anti** + cycl + on + ic |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 
 ## 证据原文

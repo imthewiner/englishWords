@@ -13,7 +13,7 @@
 3. 拉丁 trans-
 4. 英语 trans-
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,11 @@
 | transport | v./n. | 运输；交通工具 | **trans** + port |
 | transform | v. | 转变；改造 | **trans** + form |
 | transporter | noun |  | **trans** + port + er |
+| transformer | noun |  | **trans** + form + er |
 | transportable | adj |  | **trans** + port + able |
+| transformable | adj |  | **trans** + form + able |
 | transportation | noun |  | **trans** + port + ation |
+| transliteration | noun |  | **trans** + li + ter + ation |
 
 ## 证据原文
 

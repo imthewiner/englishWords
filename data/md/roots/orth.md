@@ -13,13 +13,16 @@
 3. 希腊 ὀρθός
 4. 英语 ortho-
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | orthodox | adj. | 正统的；东正教的 | **orth** + o + dox |
 | anorthite | noun |  | an + **orth** + ite |
+| orthopter | noun |  | **orth** + op + ter |
 | orthopedic | adj. | 骨科的 | **orth** + o + ped + ic |
+| orthopedics | noun |  | **orth** + o + ped + ics |
+| orthopedical | adj |  | **orth** + o + ped + ical |
 | orthography | n. | 正字法；拼写法 | **orth** + o + graph + y |
 | orthographic | adj |  | **orth** + o + graph + ic |
 

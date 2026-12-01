@@ -12,14 +12,23 @@
 2. ἀρχή
 3. 英语 arch- / -archy
 
-## 相关单词（5）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | archive | verb |  | **arch** + ive |
 | anarchy | n. | 无政府状态 | an + **arch** + y |
+| archaic | noun |  | **arch** + a + ic |
+| monarch | noun |  | mon + **arch** |
 | monarchy | n. | 君主制 | mon + **arch** + y |
+| anarchic | adj |  | an + **arch** + ic |
+| archaism | noun |  | **arch** + a + ism |
+| archness | noun |  | **arch** + ness |
 | hierarchy | n. | 等级制；层级 | hier + **arch** + y |
+| anarchism | noun |  | an + **arch** + ism |
+| anarchist | noun |  | an + **arch** + ist |
+| archduchy | noun |  | **arch** + duc + hy |
+| anarchistic | adj |  | an + **arch** + istic |
 | architecture | n. | 建筑；建筑学 | **arch** + itect + ure |
 
 ## 证据原文

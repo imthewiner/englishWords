@@ -13,12 +13,18 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（2）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| biped | noun |  | **bi** + ped |
+| biform | adj |  | **bi** + form |
+| bigram | noun |  | **bi** + gram |
 | bicycle | n. | 自行车 | **bi** + cycl + e |
+| bicyclic | adj |  | **bi** + cycl + ic |
 | bilingual | adj. | 双语的 | **bi** + lingu + al |
+| bicyclist | noun |  | **bi** + cycl + ist |
+| bimorphemic | adj |  | **bi** + morph + em + ic |
 
 ## 证据原文
 

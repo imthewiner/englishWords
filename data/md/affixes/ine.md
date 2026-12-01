@@ -9,10 +9,26 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| serine | noun |  | ser + **ine** |
+| morphine | noun |  | morph + **ine** |
+| tramline | noun |  | tra + ml + **ine** |
+| trotline | noun |  | tro + tl + **ine** |
+| linguine | noun |  | lingu + **ine** |
+| trephine | noun |  | tre + ph + **ine** |
+| serotine | noun |  | ser + ot + **ine** |
+| determine | verb |  | de + ter + m + **ine** |
+| hydrazine | noun |  | hydr + az + **ine** |
+| monoamine | noun |  | mono + am + **ine** |
+| monocline | noun |  | mono + cl + **ine** |
+| reserpine | noun |  | re + ser + p + **ine** |
+| cycloserine | noun |  | cycl + o + ser + **ine** |
+| biomedicine | noun |  | bio + me + dic + **ine** |
+| apomorphine | noun |  | apo + morph + **ine** |
+| tetracycline | noun |  | te + tra + cycl + **ine** |
 
 ## 证据原文
 

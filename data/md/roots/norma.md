@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | abnormal |  |  | ab + **norma** + l |
 | abnormality |  |  | ab + **norma** + l + ity |
+| renormalise | verb |  | re + **norma** + l + ise |
+| normalization | noun |  | **norma** + l + ization |
 
 ## 证据原文
 

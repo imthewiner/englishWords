@@ -9,10 +9,17 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| apologue | noun |  | **apo** + log + ue |
+| apologise | verb |  | **apo** + log + ise |
+| apologize | verb |  | **apo** + log + ize |
+| apologist | noun |  | **apo** + log + ist |
+| apotropaic | adj |  | **apo** + tro + pa + ic |
+| apologetics | noun |  | **apo** + log + et + ics |
+| apomorphine | noun |  | **apo** + morph + ine |
 
 ## 证据原文
 

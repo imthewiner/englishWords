@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（11）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,11 +23,22 @@
 | suspect | v. | 怀疑 | **su** + spect |
 | sustain | v. | 维持；支撑 | **sus** + tain |
 | subject | n. | 主题；主语 | **sub** + ject |
+| suntrap | noun |  | **su** + n + tra + p |
 | subtract | v. | 减去 | **sub** + tract |
+| suppress | verb |  | **sup** + pres + s |
+| subserve | verb |  | **sub** + ser + ve |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
+| subnormal | adj |  | **sub** + norm + al |
+| subtropic | noun |  | **sub** + tro + p + ic |
 | sublingual | adj |  | **sub** + lingu + al |
 | subaquatic | adj |  | **sub** + aqu + at + ic |
 | suppression | noun |  | **sup** + pres + sion |
+| supposition | noun |  | **sup** + pos + ition |
+| superscribe | verb |  | **sup** + er + scrib + e |
+| subtropical | adj |  | **sub** + tro + p + ical |
+| subvocalize | verb |  | **sub** + voc + al + ize |
+| supernormal | adj |  | **sup** + er + norm + al |
+| supranormal | adj |  | **sup** + ra + norm + al |
 
 ## 证据原文
 

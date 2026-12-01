@@ -13,10 +13,16 @@
 3. 中古英语 non-
 4. 英语 non-
 
-## 相关单词（1）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| nonthermal | adj |  | **non** + therm + al |
+| nonmaterial | adj |  | **non** + mater + ial |
+| nonnormative | adj |  | **non** + norm + ative |
+| nonaggression | noun |  | **non** + ag + gress + ion |
+| nonlinguistic | adj |  | **non** + lingu + istic |
+| nontransferable | adj |  | **non** + tra + ns + fer + able |
 | nonsense | n. | 胡说；无意义 | **non** + sense |
 
 ## 证据原文

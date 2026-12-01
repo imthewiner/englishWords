@@ -9,10 +9,28 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| vocally | adv |  | voc + **ally** |
+| normally | adv |  | norm + **ally** |
+| serially | adv |  | ser + i + **ally** |
+| nominally | adv |  | nomin + **ally** |
+| thermally | adv |  | therm + **ally** |
+| lingually | adv |  | lingu + **ally** |
+| abnormally |  |  | ab + norm + **ally** |
+| informally | adv |  | in + form + **ally** |
+| materially | adv |  | mater + i + **ally** |
+| maternally | adv |  | mater + n + **ally** |
+| paternally | adv |  | pater + n + **ally** |
+| chronically | adv |  | chron + ic + **ally** |
+| graphically | adv |  | graph + ic + **ally** |
+| academically |  |  | ac + a + dem + ic + **ally** |
+| biologically | adv |  | bio + log + ic + **ally** |
+| pathologically | adv |  | path + o + log + ic + **ally** |
+| morphologically | adv |  | morph + o + log + ic + **ally** |
+| philosophically | adv |  | phil + o + soph + ic + **ally** |
 
 ## 证据原文
 

@@ -12,7 +12,7 @@
 2. 拉丁 ob-
 3. 英语 ob-
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,9 @@
 | obtain | verb |  | **ob** + tain |
 | object | n./v. | 物体；反对 | **ob** + ject |
 | observe | verb |  | **ob** + ser + ve |
+| oppress | verb |  | **op** + pres + s |
 | obstruct | v. | 阻碍 | **ob** + struct |
+| oppression | noun |  | **op** + pres + sion |
 
 ## 证据原文
 

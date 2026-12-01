@@ -13,7 +13,7 @@
 3. 拉丁 legere
 4. 英语 -lect
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,13 @@
 | collect | v. | 收集；收藏 | col + **lect** |
 | lecture | n./v. | 讲座；讲课 | **lect** + ure |
 | legible | adj. | 可读的；清晰的 | **leg** + ible |
+| dialect | noun |  | di + a + **lect** |
+| legerity | noun |  | **leg** + er + ity |
 | electrograph | noun |  | e + **lect** + ro + graph |
+| electrometer | noun |  | e + **lect** + ro + meter |
+| reflectometer | noun |  | re + f + **lect** + o + meter |
 | thermoelectric |  |  | therm + oe + **lect** + r + ic |
+| thermoelectrical | adj |  | therm + oe + **lect** + r + ical |
 
 ## 证据原文
 

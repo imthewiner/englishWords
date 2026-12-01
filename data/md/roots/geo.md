@@ -15,13 +15,21 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（3）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| geoduck | noun |  | **geo** + duc + k |
 | geometry | n. | 几何学 | **geo** + metr + y |
+| geomancy | noun |  | **geo** + man + cy |
+| geological | adj |  | **geo** + log + ical |
+| geotropism | noun |  | **geo** + tro + p + ism |
 | geology | n. | 地质学 | **geo** + log + y |
 | geography | n. | 地理学 | **geo** + graph + y |
+| geographer | noun |  | **geo** + graph + er |
+| geomorphology | noun |  | **geo** + morph + o + log + y |
+| geomorphologic | adj |  | **geo** + morph + o + log + ic |
+| geomorphological | adj |  | **geo** + morph + o + log + ical |
 
 ## 证据原文
 

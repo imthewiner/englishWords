@@ -13,17 +13,46 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（7）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| facer | noun |  | fac + **er** |
+| tender | adj |  | tend + **er** |
+| trader | noun |  | tra + d + **er** |
+| termer | noun |  | ter + m + **er** |
+| seller | noun |  | sel + l + **er** |
+| phoner | noun |  | phon + **er** |
+| serger | noun |  | ser + g + **er** |
+| server | name |  | ser + v + **er** |
 | monomer | noun |  | mono + m + **er** |
 | polymer | noun |  | poly + m + **er** |
+| trailer | verb |  | tra + il + **er** |
+| tracker | noun |  | tra + ck + **er** |
+| trapper | noun |  | tra + pp + **er** |
+| trooper | noun |  | tro + op + **er** |
+| terrier | noun |  | terr + i + **er** |
+| seltzer | noun |  | sel + tz + **er** |
+| troller | noun |  | tro + ll + **er** |
+| scriber | noun |  | scrib + **er** |
 | demander | noun |  | de + man + d + **er** |
+| traducer | noun |  | tra + duc + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
+| pretender | noun |  | pre + tend + **er** |
+| container | noun |  | con + tain + **er** |
+| copolymer | noun |  | co + poly + m + **er** |
 | biographer | noun |  | bio + graph + **er** |
+| dissembler | noun |  | dis + sem + bl + **er** |
+| astrologer | noun |  | astro + log + **er** |
+| geographer | noun |  | geo + graph + **er** |
+| telephoner | noun |  | tele + phon + **er** |
+| sermonizer | noun |  | ser + mon + iz + **er** |
 | transporter | noun |  | trans + port + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
+| transformer | noun |  | trans + form + **er** |
+| demographer | noun |  | demo + graph + **er** |
+| synchronizer | noun |  | syn + chron + iz + **er** |
+| philosophizer | noun |  | phil + o + soph + iz + **er** |
 
 ## 证据原文
 

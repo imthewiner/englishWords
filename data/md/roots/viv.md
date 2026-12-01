@@ -13,7 +13,7 @@
 3. 拉丁 vīvere / vīta
 4. 英语 -viv / -vit
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | vital | adj. | 至关重要的；生命的 | **vit** + al |
 | revive | v. | 复活；复兴 | re + **viv** + e |
 | vitality | n. | 活力；生命力 | **vit** + al + ity |
+| aquavit | noun |  | aqu + a + **vit** |
+| servitor | noun |  | ser + **vit** + or |
 
 ## 证据原文
 

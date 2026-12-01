@@ -14,17 +14,35 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| form | verb |  | **form** |
 | inform | v. | 通知；告知 | in + **form** |
 | reform | v./n. | 改革 | re + **form** |
 | formal | adj. | 正式的 | **form** + al |
+| biform | adj |  | bi + **form** |
 | formula | n. | 公式；配方 | **form** + ula |
+| aliform | adj |  | al + i + **form** |
 | informal | adj. | 非正式的；日常的 | in + **form** + al |
+| reniform | adj |  | re + ni + **form** |
 | transform | v. | 转变；改造 | trans + **form** |
 | misinform | v. | 误报；提供错误信息 | mis + in + **form** |
+| formalism | noun |  | **form** + al + ism |
+| cordiform | adj |  | cor + di + **form** |
+| formalize | verb |  | **form** + al + ize |
+| formalise | verb |  | **form** + al + ise |
+| disciform | adj |  | dis + ci + **form** |
+| informally | adv |  | in + **form** + ally |
+| semiformal | adj |  | sem + i + **form** + al |
+| information | noun |  | in + **form** + ation |
+| transformer | noun |  | trans + **form** + er |
+| formalistic | adj |  | **form** + al + istic |
+| preformation | noun |  | pre + **form** + ation |
+| transformable | adj |  | trans + **form** + able |
+| formalization | noun |  | **form** + al + ization |
+| misinformation | noun |  | mis + in + **form** + ation |
 
 ## 证据原文
 

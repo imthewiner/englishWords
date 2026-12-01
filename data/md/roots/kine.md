@@ -12,13 +12,15 @@
 2. κίνησις
 3. 英语 -kinesis / kinet-
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| kine | noun |  | **kine** |
 | cinema | n. | 电影；电影院 | **cine** + ma |
 | kinetic | adj. | 动能的；运动的 | **kinet** + ic |
 | telekinesis | n. | 隔空移物 | tele + **kine** + sis |
+| hydrokinetic | adj |  | hydro + **kinet** + ic |
 
 ## 证据原文
 

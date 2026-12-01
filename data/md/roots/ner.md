@@ -9,10 +9,17 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| unnerve | verb |  | un + **ner** + ve |
+| nervous | adj |  | **ner** + v + ous |
+| nervure | noun |  | **ner** + v + ure |
+| aneroid | adj |  | a + **ner** + oid |
+| neritic | adj |  | **ner** + it + ic |
+| innervate | verb |  | in + **ner** + v + ate |
+| innervation | noun |  | in + **ner** + v + ation |
 | unmannerly | adj |  | un + man + **ner** + ly |
 
 ## 证据原文

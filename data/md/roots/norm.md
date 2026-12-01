@@ -9,10 +9,18 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| norm | noun |  | **norm** |
+| normally | adv |  | **norm** + ally |
+| normative | adj |  | **norm** + ative |
+| subnormal | adj |  | sub + **norm** + al |
+| abnormally |  |  | ab + **norm** + ally |
+| supernormal | adj |  | sup + er + **norm** + al |
+| supranormal | adj |  | sup + ra + **norm** + al |
+| nonnormative | adj |  | non + **norm** + ative |
 | normothermia | noun |  | **norm** + o + therm + ia |
 
 ## 证据原文

@@ -13,17 +13,34 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（7）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | differ | v. | 不同；相异 | **dif** + fer |
 | divert | v. | 转移；使转向 | **di** + vert |
+| dialog | verb |  | **di** + a + log |
+| digram | noun |  | **di** + gram |
 | digraph | noun |  | **di** + graph |
+| dialect | noun |  | **di** + a + lect |
+| dismiss | verb |  | **dis** + miss |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
+| diaphone | noun |  | **di** + a + phon + e |
+| diachrony | noun |  | **di** + a + chron + y |
+| dimorphic | adj |  | **di** + morph + ic |
+| disciform | adj |  | **dis** + ci + form |
 | disastrous | adj |  | **dis** + astro + us |
 | dimorphous | adj |  | **di** + morph + ous |
+| dissembler | noun |  | **dis** + sem + bl + er |
+| diachronic | adj |  | **di** + a + chron + ic |
+| digression | noun |  | **di** + gress + ion |
+| dimorphism | noun |  | **di** + morph + ism |
+| digressive | adj |  | **di** + gress + ive |
+| disseminate | verb |  | **dis** + sem + in + ate |
+| discography | noun |  | **dis** + co + graph + y |
+| dismissible | adj |  | **dis** + miss + ible |
+| dissemination | noun |  | **dis** + sem + in + ation |
 
 ## 证据原文
 

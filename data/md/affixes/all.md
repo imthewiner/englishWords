@@ -9,13 +9,18 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | allograph |  |  | **all** + o + graph |
 | allomorph | noun |  | **all** + o + morph |
+| allotrope | noun |  | **all** + o + tro + pe |
+| allotropy | noun |  | **all** + o + tro + py |
+| allotropic | adj |  | **all** + o + tro + p + ic |
+| allophonic | adj |  | **all** + o + phon + ic |
 | allomorphic | adj |  | **all** + o + morph + ic |
+| allotropism | noun |  | **all** + o + tro + p + ism |
 
 ## 证据原文
 

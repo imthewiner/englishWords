@@ -13,10 +13,11 @@
 3. 拉丁 regere
 4. 英语 -rect
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| regal | adj |  | **reg** + al |
 | regime | n. | 政权；制度 | **reg** + ime |
 | region | n. | 地区；区域 | **reg** + ion |
 | regular | adj. | 规则的；常规的 | **reg** + ul + ar |
@@ -24,6 +25,7 @@
 | register | noun |  | **reg** + i + ster |
 | regulate | v. | 调节；管理 | **reg** + ul + ate |
 | autoregulation | noun |  | auto + **reg** + u + lat + ion |
+| thermoregulator | noun |  | therm + o + **reg** + u + lat + or |
 
 ## 证据原文
 

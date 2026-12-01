@@ -13,7 +13,7 @@
 3. 拉丁 pōnere
 4. 英语 -pose / -posit
 
-## 相关单词（7）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,11 @@
 | propose | v. | 提议；求婚 | pro + **pos** + e |
 | deposit | n./v. | 存款；放置 | de + **posit** |
 | position | n. | 位置；立场 | **posit** + ion |
+| apposite | adj |  | ap + **pos** + ite |
 | impossible | adj. | 不可能的 | im + **pos** + s + ible |
+| supposition | noun |  | sup + **pos** + ition |
+| presuppose | verb |  | pres + up + **pos** + e |
+| presupposition | noun |  | pres + up + **pos** + ition |
 
 ## 证据原文
 

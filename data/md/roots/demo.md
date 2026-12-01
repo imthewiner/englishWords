@@ -13,16 +13,26 @@
 3. 希腊 δῆμος
 4. 英语 demo-
 
-## 相关单词（6）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| demo | noun |  | **demo** |
+| academe |  |  | ac + a + **dem** + e |
+| endemic | noun |  | en + **dem** + ic |
+| demotic | adj |  | **demo** + t + ic |
 | epidemic | n. | 流行病 | epi + **dem** + ic |
 | pandemic | adj. | 大流行的；全球流行的 | pan + **dem** + ic |
+| democrat | noun |  | **demo** + crat |
 | democracy | n. | 民主；民主制 | **demo** + crac + y |
+| academism |  |  | ac + a + **dem** + ism |
 | democratic | adj |  | **demo** + crat + ic |
 | demographic | adj. | 人口统计的 | **demo** + graph + ic |
+| academicism |  |  | ac + a + **dem** + ic + ism |
+| academically |  |  | ac + a + **dem** + ic + ally |
+| undemocratic | adj |  | un + **demo** + crat + ic |
 | demography | noun |  | **demo** + graph + y |
+| demographer | noun |  | **demo** + graph + er |
 
 ## 证据原文
 

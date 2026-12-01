@@ -120,6 +120,42 @@ def anchor_for_entry(con, entry_id: str, text: str) -> tuple[bool, str]:
     return True, "锚定"
 
 
+def hyphen_morpheme_present(con, entry_id: str, text: str) -> bool:
+    """证据②：词根以连字符词素形式出现在原文（ab- + norm、-rog-、fer-）。"""
+    if not entry_id or not text:
+        return False
+    L = "a-z\u00c0-\u024f\u0101-\u017f"
+    low = text.lower()
+    for f in forms_of(con, entry_id):
+        bare = f.strip("-").lower()
+        if len(bare) < 2:
+            continue
+        if re.search("(?<![" + L + "])-?" + re.escape(bare) + "-(?![" + L + "])", low) or re.search(
+            "(?<![" + L + "])-" + re.escape(bare) + "(?![" + L + "])", low
+        ):
+            return True
+    return False
+
+
+def evidence_kind(con, word: str, parts: list[dict], text: str, root_id: str, template_parts: list[str] | None) -> str | None:
+    """证据择一（维护者 2026-12-01）：①模板部件 ②连字符词素 ③etymon 命中。
+
+    模板与 etymon 冲突时以模板为准：有模板且部件一致即算通过，不再看 etymon。
+    """
+    if template_parts:
+        want = [p.strip("-") for p in template_parts]
+        got = [str(p.get("surface", "")).strip("-") for p in parts]
+        if got == want:
+            return "template"
+        return None  # 有模板但切分不符 → 不放行（模板优先）
+    if hyphen_morpheme_present(con, root_id, text):
+        return "hyphen"
+    et = etymon_of(con, root_id)
+    if et and etymon_present(et, text):
+        return "etymon"
+    return None
+
+
 def ancestor_guard(con, entry_id: str, text: str, pieces: list[dict] | None = None) -> tuple[bool, str]:
     """整词祖先守卫（维护者 2026-12-01 授权）。
 

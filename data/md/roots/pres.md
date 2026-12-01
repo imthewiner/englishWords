@@ -9,12 +9,34 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| press | verb |  | **pres** + s |
+| impress | verb |  | im + **pres** + s |
+| oppress | verb |  | op + **pres** + s |
+| presage | noun |  | **pres** + age |
+| depress | verb |  | de + **pres** + s |
 | pressure | noun |  | **pres** + s + ure |
+| compress | noun |  | com + **pres** + s |
+| suppress | verb |  | sup + **pres** + s |
+| pressman | noun |  | **pres** + s + man |
+| presbyter | noun |  | **pres** + by + ter |
+| presenter | noun |  | **pres** + en + ter |
+| expression | noun |  | ex + **pres** + sion |
+| presuppose | verb |  | **pres** + up + pos + e |
+| oppression | noun |  | op + **pres** + sion |
+| presidency | noun |  | **pres** + id + ency |
+| presbytery | noun |  | **pres** + by + ter + y |
+| repression | noun |  | re + **pres** + sion |
+| repressive | adj |  | re + **pres** + s + ive |
+| presumable | adj |  | **pres** + um + able |
 | suppression | noun |  | sup + **pres** + sion |
+| acupressure |  |  | ac + u + **pres** + s + ure |
+| presocratic | noun |  | **pres** + o + crat + ic |
+| irrepressible | adj |  | ir + re + **pres** + s + ible |
+| presupposition | noun |  | **pres** + up + pos + ition |
 
 ## 证据原文
 

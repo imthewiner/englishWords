@@ -335,15 +335,20 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
             continue
         root_id = max(roots, key=lambda i: max(len(p["surface"]) for p in parts if p.get("id") == i))
         if gate == "anchored":
-            # 硬门（维护者 2026-12-01 授权）：anchor_ok=1 才可发布。
-            # anchor_ok 由 scripts/evidence_gate.py --apply 计算：
-            # 词根表面或其 etymon 在 etymology_en 里以词素位置/连字符形式出现。
-            ok = bool(rec.get("anchor_ok"))
-            if not ok:
-                ok, _why = evidence_gate.anchor_for_entry(con, root_id, rec["etymology_en"] or "")
-            if not ok:
-                reasons["词根未锚定（anchor_ok=0）"] = reasons.get("词根未锚定（anchor_ok=0）", 0) + 1
+            # 证据择一 + 结构全过（维护者 2026-12-01）：
+            # ① 模板部件 ② 连字符词素 ③ etymon 命中；结构条件另判。
+            tpl = None
+            trow = con.execute("select parts_json from word_templates where word=?", (word,)).fetchone()
+            if trow:
+                try:
+                    tpl = json.loads(trow["parts_json"])
+                except Exception:
+                    tpl = None
+            kind = evidence_gate.evidence_kind(con, word, parts, rec["etymology_en"] or "", root_id, tpl)
+            if not kind:
+                reasons["无证据（模板/连字符/etymon 都不成立）"] = reasons.get("无证据（模板/连字符/etymon 都不成立）", 0) + 1
                 continue
+            rec["_evidence"] = kind
         old = con.execute("select id from words where word=?", (word,)).fetchone()
         if old:
             kept += 1

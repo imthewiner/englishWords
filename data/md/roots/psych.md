@@ -12,11 +12,13 @@
 2. ψυχή（呼吸→灵魂）
 3. 英语 -psych-
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| psyche | noun |  | **psych** + e |
 | psychic | adj. | 通灵的；心灵的 | **psych** + ic |
+| psychopath | noun |  | **psych** + o + path |
 | psychiatrist | n. | 精神科医生 | **psych** + iatr + ist |
 | psychology | n. | 心理学 | **psych** + o + log + y |
 

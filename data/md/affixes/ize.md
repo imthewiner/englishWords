@@ -13,12 +13,27 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（2）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| treatise | noun |  | tre + at + **ise** |
+| televise | verb |  | tele + v + **ise** |
+| vocalize | verb |  | voc + al + **ize** |
+| vocalise | verb |  | voc + al + **ise** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
+| apologise | verb |  | apo + log + **ise** |
+| apologize | verb |  | apo + log + **ize** |
+| sermonize | verb |  | ser + mon + **ize** |
+| formalize | verb |  | form + al + **ize** |
+| formalise | verb |  | form + al + **ise** |
+| sermonise | verb |  | ser + mon + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
+| subvocalize | verb |  | sub + voc + al + **ize** |
+| renormalise | verb |  | re + norma + l + **ise** |
+| telepathize | verb |  | tele + path + **ize** |
+| philosophize | verb |  | phil + o + soph + **ize** |
+| containerize | verb |  | con + tain + er + **ize** |
 
 ## 证据原文
 

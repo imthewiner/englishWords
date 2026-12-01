@@ -13,19 +13,25 @@
 3. ἄστρον
 4. 英语 -aster / astro-
 
-## 相关单词（9）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | disaster | n. | 灾难 | dis + **aster** |
 | asteroid | n. | 小行星 | **aster** + oid |
 | asterisk | n. | 星号 | **aster** + isk |
+| asterism | noun |  | **aster** + ism |
+| plastron | noun |  | pl + **astro** + n |
 | astrology | noun |  | **astro** + log + y |
 | alabaster | noun |  | al + ab + **aster** |
 | astrogate | verb |  | **astro** + g + ate |
 | astronomy | n. | 天文学 | **astro** + nom + y |
 | disastrous | adj |  | dis + **astro** + us |
 | astrometry | noun |  | **astro** + metr + y |
+| astrologer | noun |  | **astro** + log + er |
+| astrologist | noun |  | **astro** + log + ist |
+| astrological | adj |  | **astro** + log + ical |
+| astrobiology | noun |  | **astro** + bio + log + y |
 
 ## 证据原文
 

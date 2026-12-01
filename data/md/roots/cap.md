@@ -13,7 +13,7 @@
 3. 拉丁 capere
 4. 英语 -ceive / -cept / -capt
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | capable | adj. | 有能力的 | **cap** + able |
 | intercept | v. | 拦截；截获 | inter + **cept** |
 | incapable | adj. | 无能力的 | in + **cap** + able |
+| anticipate | verb |  | anti + **cip** + ate |
 
 ## 证据原文
 

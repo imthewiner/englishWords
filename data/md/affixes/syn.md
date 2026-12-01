@@ -9,10 +9,15 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| synchrony | noun |  | **syn** + chron + y |
+| synchronic | adj |  | **syn** + chron + ic |
+| synchronism | noun |  | **syn** + chron + ism |
+| synchronizer | noun |  | **syn** + chron + iz + er |
+| synchronization | noun |  | **syn** + chron + ization |
 
 ## 证据原文
 
