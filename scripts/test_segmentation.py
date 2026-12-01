@@ -33,7 +33,10 @@ DB = os.path.join(ROOT, "data", "db", "etymology.db")
 CASES = {
     "abruptness": ("abrupt|ness", "abrupt", True),        # abrupt 已是合法 root，残留 0
     "abstemiousness": ("abstemious|ness", None, False),   # 不许出现 abs/nes 这类 root
-    "abandonment": ("a|bandon|ment", "bandon", True),
+    # 2026-12-02 DXK-72：补 abandon root 条目后（abandonment 原文构词式 abandon + -ment），
+    # 正确切分为 abandon|ment。旧基线 a|bandon|ment 是 bandon（法语整词）假祖先的产物，
+    # 与本文件「不许把整词残片当 root」的意图相悖，故改期望。
+    "abandonment": ("abandon|ment", "abandon", True),
     "abnormal": ("ab|norm|al", "norm", True),             # DP：norm + al，不再吃整词 normal
     # 残留门收紧回归（2026-12-01）
     "gate": (None, None, False),        # g|ate —— 非元音单字母残留

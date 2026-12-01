@@ -5,41 +5,26 @@
   "root_min_df": 1,
   "df1_bound_only": false,
   "master_words": 68251,
-  "entries_new": 85,
-  "entries_new_by_type": {
-    "prefix": 39,
-    "suffix": 46
-  },
+  "entries_new": 0,
+  "entries_new_by_type": {},
   "entries_new_df1_roots": 0,
-  "words_now": 6090,
-  "publishable": 161,
-  "words_after": 6251,
+  "words_now": 10427,
+  "publishable": 0,
+  "words_after": 10427,
   "blocked": {
-    "已在 words": 5712,
-    "部件未建档": 18,
-    "无 root": 24,
-    "部件含非字母": 17
+    "已在 words": 5900,
+    "部件未建档": 12,
+    "部件含非字母": 17,
+    "无 root": 3
   },
-  "blocked_df1_only_words": 4,
-  "blocked_forms": 34,
+  "blocked_df1_only_words": 1,
+  "blocked_forms": 0,
   "top_blocked_parts": [
-    {
-      "part": "be",
-      "blocked_words": 2,
-      "df": 37,
-      "type": "prefix"
-    },
     {
       "part": "in",
       "blocked_words": 2,
       "df": 79,
       "type": "prefix"
-    },
-    {
-      "part": "o",
-      "blocked_words": 2,
-      "df": 2,
-      "type": "root"
     },
     {
       "part": "an",
@@ -48,16 +33,10 @@
       "type": "prefix"
     },
     {
-      "part": "t",
+      "part": "be",
       "blocked_words": 1,
-      "df": 1,
-      "type": "suffix"
-    },
-    {
-      "part": "n",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "suffix"
+      "df": 37,
+      "type": "prefix"
     },
     {
       "part": "di",
@@ -72,10 +51,10 @@
       "type": "prefix"
     },
     {
-      "part": "ic",
+      "part": "o",
       "blocked_words": 1,
-      "df": 91,
-      "type": "suffix"
+      "df": 2,
+      "type": "root"
     },
     {
       "part": "k",
@@ -100,21 +79,9 @@
       "blocked_words": 1,
       "df": 32,
       "type": "prefix"
-    },
-    {
-      "part": "i",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "suffix"
     }
   ],
   "blocked_parts_df_ge_2": [
-    {
-      "part": "be",
-      "blocked_words": 2,
-      "df": 37,
-      "type": "prefix"
-    },
     {
       "part": "in",
       "blocked_words": 2,
@@ -122,15 +89,15 @@
       "type": "prefix"
     },
     {
-      "part": "o",
-      "blocked_words": 2,
-      "df": 2,
-      "type": "root"
-    },
-    {
       "part": "an",
       "blocked_words": 2,
       "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "be",
+      "blocked_words": 1,
+      "df": 37,
       "type": "prefix"
     },
     {
@@ -146,10 +113,10 @@
       "type": "prefix"
     },
     {
-      "part": "ic",
+      "part": "o",
       "blocked_words": 1,
-      "df": 91,
-      "type": "suffix"
+      "df": 2,
+      "type": "root"
     },
     {
       "part": "bi",
@@ -170,190 +137,5 @@
       "type": "prefix"
     }
   ],
-  "selfcheck": [
-    {
-      "word": "acrogen",
-      "parts": [
-        "acro(root)",
-        "gen(suffix)"
-      ],
-      "root": "acro.root",
-      "evidence": "template"
-    },
-    {
-      "word": "blastoma",
-      "parts": [
-        "blast(root)",
-        "oma(suffix)"
-      ],
-      "root": "blast.root",
-      "evidence": "template"
-    },
-    {
-      "word": "cacogenic",
-      "parts": [
-        "caco(root)",
-        "genic(suffix)"
-      ],
-      "root": "caco.root",
-      "evidence": "template"
-    },
-    {
-      "word": "decagon",
-      "parts": [
-        "deca(root)",
-        "gon(suffix)"
-      ],
-      "root": "deca.root",
-      "evidence": "template"
-    },
-    {
-      "word": "ectoblast",
-      "parts": [
-        "ecto(root)",
-        "blast(suffix)"
-      ],
-      "root": "ecto.root",
-      "evidence": "template"
-    },
-    {
-      "word": "fetology",
-      "parts": [
-        "feto(root)",
-        "logy(suffix)"
-      ],
-      "root": "feto.root",
-      "evidence": "template"
-    },
-    {
-      "word": "godless",
-      "parts": [
-        "god(root)",
-        "less(suffix)"
-      ],
-      "root": "god.root",
-      "evidence": "template"
-    },
-    {
-      "word": "haemostat",
-      "parts": [
-        "haemo(root)",
-        "stat(suffix)"
-      ],
-      "root": "haemo.root",
-      "evidence": "template"
-    },
-    {
-      "word": "idiolatry",
-      "parts": [
-        "idio(root)",
-        "latry(suffix)"
-      ],
-      "root": "idio.root",
-      "evidence": "template"
-    },
-    {
-      "word": "likewise",
-      "parts": [
-        "like(root)",
-        "wise(suffix)"
-      ],
-      "root": "like.root",
-      "evidence": "template"
-    },
-    {
-      "word": "macrophage",
-      "parts": [
-        "macro(root)",
-        "phage(suffix)"
-      ],
-      "root": "macro.root",
-      "evidence": "template"
-    },
-    {
-      "word": "neolith",
-      "parts": [
-        "neo(root)",
-        "lith(suffix)"
-      ],
-      "root": "neo.root",
-      "evidence": "template"
-    },
-    {
-      "word": "offing",
-      "parts": [
-        "off(root)",
-        "ing(suffix)"
-      ],
-      "root": "off.root",
-      "evidence": "template"
-    },
-    {
-      "word": "pachyderma",
-      "parts": [
-        "pachy(root)",
-        "derma(suffix)"
-      ],
-      "root": "pachy.root",
-      "evidence": "template"
-    },
-    {
-      "word": "sexless",
-      "parts": [
-        "sex(root)",
-        "less(suffix)"
-      ],
-      "root": "sex.root",
-      "evidence": "template"
-    },
-    {
-      "word": "theocracy",
-      "parts": [
-        "theo(root)",
-        "cracy(suffix)"
-      ],
-      "root": "theo.root",
-      "evidence": "template"
-    },
-    {
-      "word": "urocele",
-      "parts": [
-        "uro(root)",
-        "cele(suffix)"
-      ],
-      "root": "uro.root",
-      "evidence": "template"
-    },
-    {
-      "word": "vasotomy",
-      "parts": [
-        "vaso(root)",
-        "tomy(suffix)"
-      ],
-      "root": "vaso.root",
-      "evidence": "template"
-    },
-    {
-      "word": "wearable",
-      "parts": [
-        "wear(root)",
-        "able(suffix)"
-      ],
-      "root": "wear.root",
-      "evidence": "template"
-    },
-    {
-      "word": "xenolith",
-      "parts": [
-        "xeno(root)",
-        "lith(suffix)"
-      ],
-      "root": "xeno.root",
-      "evidence": "template"
-    }
-  ],
-  "backup": "_work/backups/etymology.db.bak-20261201-225914",
-  "entries_added": 85,
-  "words_added": 161,
-  "entries_after": 5361
+  "selfcheck": []
 }

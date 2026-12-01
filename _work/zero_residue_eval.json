@@ -1,0 +1,1379 @@
+{
+  "generated_at": "2026-12-02 00:40:23",
+  "db": "data/db/etymology.db",
+  "words_published": 11766,
+  "candidates": 56485,
+  "no_evidence": 56453,
+  "zero_residue_pool": 8840,
+  "gates": {
+    "锚定门": 7396,
+    "整词祖先门": 866,
+    "全过": 515,
+    "复合型（政策": 63
+  },
+  "gate_pass": 515,
+  "sample": [
+    {
+      "word": "abactinal",
+      "seg": "ab|actin|al",
+      "parts": [
+        {
+          "surface": "ab",
+          "type": "prefix",
+          "id": "ab",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "actin",
+          "type": "root",
+          "id": "actin",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "al",
+          "type": "suffix",
+          "id": "al",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Indo-European *h₂ep Proto-Indo-European *-o Proto-Indo-European *h₂epó Proto-Italic *ap Latin abder.",
+      "_etym_full": "Proto-Indo-European *h₂ep Proto-Indo-European *-o Proto-Indo-European *h₂epó Proto-Italic *ap Latin abder."
+    },
+    {
+      "word": "antihero",
+      "seg": "anti|hero",
+      "parts": [
+        {
+          "surface": "anti",
+          "type": "prefix",
+          "id": "anti",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "hero",
+          "type": "root",
+          "id": "hero",
+          "is_master_word": true,
+          "df": 5
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Indo-European *h₂ent- Proto-Indo-European *-s Proto-Indo-European *h₂énts Proto-Indo-European *-i Proto-Indo-European *h₂énti Ancient Greek ᾰ̓ντῐ́ (ăntĭ́) Ancient Greek ἀντι- (anti-)der.",
+      "_etym_full": "Proto-Indo-European *h₂ent- Proto-Indo-European *-s Proto-Indo-European *h₂énts Proto-Indo-European *-i Proto-Indo-European *h₂énti Ancient Greek ᾰ̓ντῐ́ (ăntĭ́) Ancient Greek ἀντι- (anti-)der."
+    },
+    {
+      "word": "beaked",
+      "seg": "beak|ed",
+      "parts": [
+        {
+          "surface": "beak",
+          "type": "root",
+          "id": "beak",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed",
+          "is_master_word": false,
+          "df": 68
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "canonisation",
+      "seg": "canon|isation",
+      "parts": [
+        {
+          "surface": "canon",
+          "type": "root",
+          "id": "canon",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "isation",
+          "type": "suffix",
+          "id": "isation",
+          "is_master_word": false,
+          "df": 16
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "competence",
+      "seg": "com|pet|ence",
+      "parts": [
+        {
+          "surface": "com",
+          "type": "prefix",
+          "id": "con",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "pet",
+          "type": "root",
+          "id": "pet",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "ence",
+          "type": "suffix",
+          "id": "ence",
+          "is_master_word": false,
+          "df": 7
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "dactylic",
+      "seg": "dactyl|ic",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "type": "root",
+          "id": "dactyl",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "整词祖先门：词根表面 dactyl 以整词形式出现（无连字符），判为整词祖先",
+      "etym_first": "English dactyl Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor.",
+      "_etym_full": "English dactyl Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor."
+    },
+    {
+      "word": "deterrent",
+      "seg": "de|terr|ent",
+      "parts": [
+        {
+          "surface": "de",
+          "type": "prefix",
+          "id": "de",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "terr",
+          "type": "root",
+          "id": "terr",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "ent",
+          "type": "suffix",
+          "id": "ent",
+          "is_master_word": false,
+          "df": 1
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：etymon 未在原文出现",
+      "etym_first": "Learned borrowing from Latin dēterrēns, dēterrentem.",
+      "_etym_full": "Learned borrowing from Latin dēterrēns, dēterrentem."
+    },
+    {
+      "word": "divided",
+      "seg": "di|vid|ed",
+      "parts": [
+        {
+          "surface": "di",
+          "type": "prefix",
+          "id": "dis",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "vid",
+          "type": "root",
+          "id": "vid",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed",
+          "is_master_word": false,
+          "df": 68
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "See the etymology of the corresponding lemma form.",
+      "_etym_full": "See the etymology of the corresponding lemma form."
+    },
+    {
+      "word": "entertain",
+      "seg": "enter|tain",
+      "parts": [
+        {
+          "surface": "enter",
+          "type": "root",
+          "id": "enter",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "tain",
+          "type": "root",
+          "id": "ten",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Middle English entertenen, from Middle French entretenir, from Old French entretenir, from entre (“among”) + tenir (“to hold”), from Latin inter + teneō (“hold, keep”).",
+      "_etym_full": "From Middle English entertenen, from Middle French entretenir, from Old French entretenir, from entre (“among”) + tenir (“to hold”), from Latin inter + teneō (“hold, keep”). For the noun, compare French entretien. Sense of answering a phone call in Malaysian English is influenced by Malay layan “to serve, to attend to or engage with something”."
+    },
+    {
+      "word": "fatten",
+      "seg": "fat|ten",
+      "parts": [
+        {
+          "surface": "fat",
+          "type": "root",
+          "id": "fat",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "ten",
+          "type": "root",
+          "id": "ten",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "整词祖先门：词根表面 fat 以整词形式出现（无连字符），判为整词祖先",
+      "etym_first": "English fat Proto-Germanic *-in- Proto-Indo-European *-h₂ Proto-Indo-European *-éh₂ Proto-Indo-European *-yéti Proto-Indo-European *-eh₂yéti Proto-Indo-European *-h₂ti Proto-Germanic *-ōną Proto-Germanic *-inōną Proto-West Germanic *-inōn O",
+      "_etym_full": "English fat Proto-Germanic *-in- Proto-Indo-European *-h₂ Proto-Indo-European *-éh₂ Proto-Indo-European *-yéti Proto-Indo-European *-eh₂yéti Proto-Indo-European *-h₂ti Proto-Germanic *-ōną Proto-Germanic *-inōną Proto-West Germanic *-inōn Old English -nian Middle English -enen /-nen English -en English fatten From fat + -en."
+    },
+    {
+      "word": "gagman",
+      "seg": "gag|man",
+      "parts": [
+        {
+          "surface": "gag",
+          "type": "root",
+          "id": "gag",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "man",
+          "type": "root",
+          "id": "man",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Korean 개그우먼 (gaegeuumeon).",
+      "_etym_full": "From Korean 개그우먼 (gaegeuumeon)."
+    },
+    {
+      "word": "hagiographer",
+      "seg": "hagio|graph|er",
+      "parts": [
+        {
+          "surface": "hagio",
+          "type": "root",
+          "id": "hagio",
+          "is_master_word": false,
+          "df": 2
+        },
+        {
+          "surface": "graph",
+          "type": "root",
+          "id": "graph",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "er",
+          "type": "suffix",
+          "id": "er",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From hagiography + -er.",
+      "_etym_full": "From hagiography + -er."
+    },
+    {
+      "word": "homogenous",
+      "seg": "homo|genous",
+      "parts": [
+        {
+          "surface": "homo",
+          "type": "prefix",
+          "id": "homo",
+          "is_master_word": true,
+          "df": 11
+        },
+        {
+          "surface": "genous",
+          "type": "root",
+          "id": "genous",
+          "is_master_word": false,
+          "df": 2
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From homo- + gene + -ous.",
+      "_etym_full": "From homo- + gene + -ous."
+    },
+    {
+      "word": "imperfective",
+      "seg": "im|perfect|ive",
+      "parts": [
+        {
+          "surface": "im",
+          "type": "prefix",
+          "id": "in_loc",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "perfect",
+          "type": "root",
+          "id": "perfect",
+          "is_master_word": true,
+          "df": 7
+        },
+        {
+          "surface": "ive",
+          "type": "suffix",
+          "id": "ive",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "instillator",
+      "seg": "instil|lat|or",
+      "parts": [
+        {
+          "surface": "instil",
+          "type": "root",
+          "id": "instil",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "lat",
+          "type": "root",
+          "id": "fer",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "or",
+          "type": "suffix",
+          "id": "or",
+          "is_master_word": false,
+          "df": 12
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "keeping",
+      "seg": "keep|ing",
+      "parts": [
+        {
+          "surface": "keep",
+          "type": "root",
+          "id": "keep",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "ing",
+          "type": "suffix",
+          "id": "ing",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "lifter",
+      "seg": "lift|er",
+      "parts": [
+        {
+          "surface": "lift",
+          "type": "root",
+          "id": "lift",
+          "is_master_word": true,
+          "df": 5
+        },
+        {
+          "surface": "er",
+          "type": "suffix",
+          "id": "er",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Indo-European *-o- Proto-Indo-European *-so- Proto-Indo-European *-eh₂so- Proto-Indo-European *-yós Proto-Indo-European *-eh₂s(i)yós Proto-Italic *-āsijos Proto-Italic *-āsios Latin -āriusnom.",
+      "_etym_full": "Proto-Indo-European *-o- Proto-Indo-European *-so- Proto-Indo-European *-eh₂so- Proto-Indo-European *-yós Proto-Indo-European *-eh₂s(i)yós Proto-Italic *-āsijos Proto-Italic *-āsios Latin -āriusnom. Proto-Germanic *-ārijaz Proto-West Germanic *-ārī Old English -ere Middle English -ere ▲ Latin -ārius Old French -ierbor."
+    },
+    {
+      "word": "lustrum",
+      "seg": "lust|rum",
+      "parts": [
+        {
+          "surface": "lust",
+          "type": "root",
+          "id": "lust",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "rum",
+          "type": "root",
+          "id": "rum",
+          "is_master_word": true,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Latin lūstrum.",
+      "_etym_full": "From Latin lūstrum."
+    },
+    {
+      "word": "meatball",
+      "seg": "meat|ball",
+      "parts": [
+        {
+          "surface": "meat",
+          "type": "root",
+          "id": "meat",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ball",
+          "type": "root",
+          "id": "ball",
+          "is_master_word": true,
+          "df": 24
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "mixable",
+      "seg": "mix|able",
+      "parts": [
+        {
+          "surface": "mix",
+          "type": "root",
+          "id": "mix",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "able",
+          "type": "suffix",
+          "id": "able",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "整词祖先门：词根表面 mix 以整词形式出现（无连字符），判为整词祖先",
+      "etym_first": "English mix Proto-Indo-European *-dʰlom Proto-Italic *-ðlom Proto-Italic *-ðlis Latin -bilis Latin -ābilis Old French -ablebor.",
+      "_etym_full": "English mix Proto-Indo-European *-dʰlom Proto-Italic *-ðlom Proto-Italic *-ðlis Latin -bilis Latin -ābilis Old French -ablebor."
+    },
+    {
+      "word": "nailfile",
+      "seg": "nail|file",
+      "parts": [
+        {
+          "surface": "nail",
+          "type": "root",
+          "id": "nail",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "file",
+          "type": "root",
+          "id": "file",
+          "is_master_word": true,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "oncologic",
+      "seg": "onco|log|ic",
+      "parts": [
+        {
+          "surface": "onco",
+          "type": "prefix",
+          "id": "onco",
+          "is_master_word": false,
+          "df": 3
+        },
+        {
+          "surface": "log",
+          "type": "root",
+          "id": "log",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "English oncology Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor.",
+      "_etym_full": "English oncology Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor."
+    },
+    {
+      "word": "passel",
+      "seg": "pass|el",
+      "parts": [
+        {
+          "surface": "pass",
+          "type": "root",
+          "id": "pass",
+          "is_master_word": true,
+          "df": 11
+        },
+        {
+          "surface": "el",
+          "type": "suffix",
+          "id": "el",
+          "is_master_word": true,
+          "df": 2
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "A variant of parcel with dialectal assimilation of /ɹ/ before a coronal consonant.",
+      "_etym_full": "A variant of parcel with dialectal assimilation of /ɹ/ before a coronal consonant."
+    },
+    {
+      "word": "pillage",
+      "seg": "pill|age",
+      "parts": [
+        {
+          "surface": "pill",
+          "type": "root",
+          "id": "pill",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "age",
+          "type": "suffix",
+          "id": "age",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Old French pillage, from piller (“plunder”), from an unattested meaning of Late Latin piliō, probably a figurative use of Latin pilō (“to remove (hair)”), from pilus (“hair”).",
+      "_etym_full": "From Old French pillage, from piller (“plunder”), from an unattested meaning of Late Latin piliō, probably a figurative use of Latin pilō (“to remove (hair)”), from pilus (“hair”)."
+    },
+    {
+      "word": "presage",
+      "seg": "pre|sage",
+      "parts": [
+        {
+          "surface": "pre",
+          "type": "prefix",
+          "id": "pre",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "sage",
+          "type": "root",
+          "id": "sage",
+          "is_master_word": true,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Middle English presage, from Latin praesāgium.",
+      "_etym_full": "From Middle English presage, from Latin praesāgium."
+    },
+    {
+      "word": "quadrangle",
+      "seg": "quadr|angle",
+      "parts": [
+        {
+          "surface": "quadr",
+          "type": "prefix",
+          "id": "quadr",
+          "is_master_word": false,
+          "df": 2
+        },
+        {
+          "surface": "angle",
+          "type": "root",
+          "id": "angle",
+          "is_master_word": true,
+          "df": 3
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Inherited from Middle English quadrangle, borrowed from Old French quadrangle, from Late Latin quadrangulum.",
+      "_etym_full": "Inherited from Middle English quadrangle, borrowed from Old French quadrangle, from Late Latin quadrangulum."
+    },
+    {
+      "word": "retrogress",
+      "seg": "re|tro|gress",
+      "parts": [
+        {
+          "surface": "re",
+          "type": "prefix",
+          "id": "re",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "tro",
+          "type": "root",
+          "id": "tro",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "gress",
+          "type": "root",
+          "id": "gress",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Latin retrōgressus, perfect active participle of retrōgradior (“retrograde”).",
+      "_etym_full": "From Latin retrōgressus, perfect active participle of retrōgradior (“retrograde”)."
+    },
+    {
+      "word": "sharpen",
+      "seg": "sharp|en",
+      "parts": [
+        {
+          "surface": "sharp",
+          "type": "root",
+          "id": "sharp",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "en",
+          "type": "suffix",
+          "id": "en",
+          "is_master_word": true,
+          "df": 32
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From earlier blurre, probably an alteration of blear, from Middle English bleren, from Old English *blerian (attested in āblered (“made bare, made bald”)), from Proto-West Germanic *blaʀjan, from Proto-Germanic *blazjaną (“to make pale”), f",
+      "_etym_full": "From earlier blurre, probably an alteration of blear, from Middle English bleren, from Old English *blerian (attested in āblered (“made bare, made bald”)), from Proto-West Germanic *blaʀjan, from Proto-Germanic *blazjaną (“to make pale”), from Proto-Germanic *blasaz (“pale”). Compare Scots blore, bloar (“to blur, cover with blots”), Low German bleeroged (“blear-eyed”). More at blear."
+    },
+    {
+      "word": "stonecress",
+      "seg": "stone|cress",
+      "parts": [
+        {
+          "surface": "stone",
+          "type": "root",
+          "id": "stone",
+          "is_master_word": true,
+          "df": 4
+        },
+        {
+          "surface": "cress",
+          "type": "root",
+          "id": "cress",
+          "is_master_word": true,
+          "df": 4
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "tenuous",
+      "seg": "ten|uous",
+      "parts": [
+        {
+          "surface": "ten",
+          "type": "root",
+          "id": "ten",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "uous",
+          "type": "suffix",
+          "id": "uous",
+          "is_master_word": false,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Irregularly formed from Latin tenuis (“thin, slight”) + -ous.",
+      "_etym_full": "Irregularly formed from Latin tenuis (“thin, slight”) + -ous. Compare tenuious."
+    },
+    {
+      "word": "ulteriority",
+      "seg": "ulterior|ity",
+      "parts": [
+        {
+          "surface": "ulterior",
+          "type": "root",
+          "id": "ulterior",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ity",
+          "type": "suffix",
+          "id": "ity",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "unfruitful",
+      "seg": "un|fruit|ful",
+      "parts": [
+        {
+          "surface": "un",
+          "type": "prefix",
+          "id": "un",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "fruit",
+          "type": "root",
+          "id": "fruit",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "ful",
+          "type": "suffix",
+          "id": "ful",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "untreated",
+      "seg": "un|treat|ed",
+      "parts": [
+        {
+          "surface": "un",
+          "type": "prefix",
+          "id": "un",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "treat",
+          "type": "root",
+          "id": "treat",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed",
+          "is_master_word": false,
+          "df": 68
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "ventail",
+      "seg": "ven|tail",
+      "parts": [
+        {
+          "surface": "ven",
+          "type": "root",
+          "id": "ven",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "tail",
+          "type": "root",
+          "id": "tail",
+          "is_master_word": true,
+          "df": 2
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "From Middle English ventaile (“mail over lower face and neck; lower front piece of helmet; air hole in helmet”), from Old French ventaille (“lower opening in helmet for air”).",
+      "_etym_full": "From Middle English ventaile (“mail over lower face and neck; lower front piece of helmet; air hole in helmet”), from Old French ventaille (“lower opening in helmet for air”). Related to aventail."
+    },
+    {
+      "word": "waterproofed",
+      "seg": "water|proof|ed",
+      "parts": [
+        {
+          "surface": "water",
+          "type": "root",
+          "id": "water",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "proof",
+          "type": "root",
+          "id": "proof",
+          "is_master_word": true,
+          "df": 6
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed",
+          "is_master_word": false,
+          "df": 68
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "xenograft",
+      "seg": "xeno|graft",
+      "parts": [
+        {
+          "surface": "xeno",
+          "type": "prefix",
+          "id": "xeno",
+          "is_master_word": false,
+          "df": 3
+        },
+        {
+          "surface": "graft",
+          "type": "root",
+          "id": "graft",
+          "is_master_word": true,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Hellenic *ksénwos Ancient Greek ξένϝος (xénwos) Ancient Greek ξένος (xénos)der.",
+      "_etym_full": "Proto-Hellenic *ksénwos Ancient Greek ξένϝος (xénwos) Ancient Greek ξένος (xénos)der."
+    },
+    {
+      "word": "xeric",
+      "seg": "xer|ic",
+      "parts": [
+        {
+          "surface": "xer",
+          "type": "root",
+          "id": "xer",
+          "is_master_word": false,
+          "df": 1
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic",
+          "is_master_word": true,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Ancient Greek ξηρός (xērós) Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor.",
+      "_etym_full": "Ancient Greek ξηρός (xērós) Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor. Middle English -ik English -ic English xeric From Ancient Greek ξηρός (xērós, “dry”) + English -ic."
+    },
+    {
+      "word": "xylose",
+      "seg": "xyl|ose",
+      "parts": [
+        {
+          "surface": "xyl",
+          "type": "root",
+          "id": "xyl",
+          "is_master_word": false,
+          "df": 1
+        },
+        {
+          "surface": "ose",
+          "type": "suffix",
+          "id": "ose",
+          "is_master_word": false,
+          "df": 3
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Indo-European *kes-der.",
+      "_etym_full": "Proto-Indo-European *kes-der. Proto-Indo-European *ksewlo-der.? Pre-Greekder.? Ancient Greek ξῠ́λον (xŭ́lon) English xylo- Proto-Hellenic *dléukus? Ancient Greek γλεῦκος (gleûkos)der. French glucose English glucosebf. English -ose English xylose From xylo- + -ose."
+    },
+    {
+      "word": "yelled",
+      "seg": "yell|ed",
+      "parts": [
+        {
+          "surface": "yell",
+          "type": "root",
+          "id": "yell",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed",
+          "is_master_word": false,
+          "df": 68
+        }
+      ],
+      "n_parts": 2,
+      "gate": "锚定门：无词根或无原文",
+      "etym_first": "",
+      "_etym_full": ""
+    },
+    {
+      "word": "zoological",
+      "seg": "zoo|log|ical",
+      "parts": [
+        {
+          "surface": "zoo",
+          "type": "prefix",
+          "id": "zoo",
+          "is_master_word": true,
+          "df": 13
+        },
+        {
+          "surface": "log",
+          "type": "root",
+          "id": "log",
+          "is_master_word": true,
+          "df": null
+        },
+        {
+          "surface": "ical",
+          "type": "suffix",
+          "id": "ical",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "etym_first": "Proto-Indo-European *gʷeyh₃- Proto-Indo-European *gʷyéh₃-w-os Proto-Hellenic *d͏̌ōwós Ancient Greek ζωός (zōós) Proto-Indo-European *-yóm Proto-Hellenic Ancient Greek -ῐον (-ĭon) Ancient Greek ζώῐ̈ον (zṓĭ̈on) Ancient Greek ζῷον (zōîon) Prot",
+      "_etym_full": "Proto-Indo-European *gʷeyh₃- Proto-Indo-European *gʷyéh₃-w-os Proto-Hellenic *d͏̌ōwós Ancient Greek ζωός (zōós) Proto-Indo-European *-yóm Proto-Hellenic Ancient Greek -ῐον (-ĭon) Ancient Greek ζώῐ̈ον (zṓĭ̈on) Ancient Greek ζῷον (zōîon) Proto-Indo-European *leǵ- Proto-Indo-European *-os Proto-Indo-European *lóǵos Proto-Hellenic *lógos Ancient Greek λόγος (lógos) English zoology Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor. Middle English -ic Proto-Indo-European *h₂el- Proto-Indo-European *-is Proto-Indo-European *h₂élisder.? Middle English -al Middle English -ical English -ical English zoological From zoology + -ical."
+    }
+  ],
+  "sample_gate_pass": [
+    {
+      "word": "aberrate",
+      "seg": "ab|err|ate",
+      "parts": [
+        {
+          "surface": "ab",
+          "type": "prefix",
+          "id": "ab",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "err",
+          "type": "root",
+          "id": "err",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ate",
+          "type": "suffix",
+          "id": "ate",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "全过",
+      "etym_first": "From Latin aberrātus, perfect passive participle of aberrō (“wander, stray or deviate from”), formed from ab (“from, away from”) + errō (“stray”).",
+      "_etym_full": "From Latin aberrātus, perfect passive participle of aberrō (“wander, stray or deviate from”), formed from ab (“from, away from”) + errō (“stray”)."
+    },
+    {
+      "word": "arthroscopy",
+      "seg": "arthro|scopy",
+      "parts": [
+        {
+          "surface": "arthro",
+          "type": "root",
+          "id": "arthro",
+          "is_master_word": false,
+          "df": 6
+        },
+        {
+          "surface": "scopy",
+          "type": "suffix",
+          "id": "scopy",
+          "is_master_word": false,
+          "df": 9
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "Proto-Indo-European *-tḗr Proto-Indo-European *-om Proto-Indo-European *-trom Ancient Greek ᾰ̓́ρθρον (ắrthron)der.",
+      "_etym_full": "Proto-Indo-European *-tḗr Proto-Indo-European *-om Proto-Indo-European *-trom Ancient Greek ᾰ̓́ρθρον (ắrthron)der. English arthro- Proto-Indo-European *speḱ- Proto-Indo-European *-yeti Proto-Indo-European *spéḱyeti Proto-Hellenic *sképt͏̌omai Ancient Greek σκέπτομαι (sképtomai) Proto-Indo-European *-os Proto-Indo-European *-ós Proto-Indo-European *-ós Proto-Hellenic *-ós ▲ Ancient Greek -ος (-os)influ. Ancient Greek -ός (-ós) Ancient Greek σκοπός (skopós) Proto-Indo-European *-eti Proto-Indo-European *-eyéti Proto-Indo-European *-esyéti Proto-Indo-European *-éh₁ti Proto-Indo-European *-yeti Proto-Indo-European *-éh₁yeti Proto-Indo-European *-yeti Proto-Indo-European *-éyeti Ancient Greek -έω (-éō) Ancient Greek σκοπέω (skopéō)der."
+    },
+    {
+      "word": "calcine",
+      "seg": "calc|ine",
+      "parts": [
+        {
+          "surface": "calc",
+          "type": "root",
+          "id": "calc",
+          "is_master_word": false,
+          "df": 1
+        },
+        {
+          "surface": "ine",
+          "type": "suffix",
+          "id": "ine",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "The verb is derived from Late Middle English calcinen (“(alchemy, medicine) to heat (something) until it turns to powder;",
+      "_etym_full": "The verb is derived from Late Middle English calcinen (“(alchemy, medicine) to heat (something) until it turns to powder; to change the nature of (something) by heating”) [and other forms], from Old French calciner (modern French calciner (“to calcinate; to calcine”)) and from its etymon Medieval Latin calcināre (“(alchemy) to burn like lime; to reduce to calx”), from Late Latin calcīna (“inorganic material containing calcium, lime”) + -āre (suffix forming present active infinitive forms of verbs). Calcīna is derived from Latin calcis, the genitive singular of calx (“chalk; limestone”), possibly from Ancient Greek χᾰ́λῐξ (khắlĭx, “small stone, pebble; gravel, rubble”); further etymology unknown, possibly Pre-Greek."
+    },
+    {
+      "word": "crowbar",
+      "seg": "crow|bar",
+      "parts": [
+        {
+          "surface": "crow",
+          "type": "root",
+          "id": "crow",
+          "is_master_word": true,
+          "df": 3
+        },
+        {
+          "surface": "bar",
+          "type": "root",
+          "id": "bar",
+          "is_master_word": true,
+          "df": 3
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "From crow (“crow (bird)\" also \"metal lever, crowbar”) + bar, probably because the forked end looks like a crow's foot.",
+      "_etym_full": "From crow (“crow (bird)\" also \"metal lever, crowbar”) + bar, probably because the forked end looks like a crow's foot."
+    },
+    {
+      "word": "dissonance",
+      "seg": "dis|son|ance",
+      "parts": [
+        {
+          "surface": "dis",
+          "type": "prefix",
+          "id": "dis",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "son",
+          "type": "root",
+          "id": "son",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ance",
+          "type": "suffix",
+          "id": "ance",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 3,
+      "gate": "全过",
+      "etym_first": "From Middle English consonance, from Middle French consonance, from Latin cōnsonantia.",
+      "_etym_full": "From Middle English consonance, from Middle French consonance, from Latin cōnsonantia. Doublet of consonancy. By surface analysis, con- + son- + -ance."
+    },
+    {
+      "word": "fuller",
+      "seg": "full|er",
+      "parts": [
+        {
+          "surface": "full",
+          "type": "root",
+          "id": "full",
+          "is_master_word": true,
+          "df": 2
+        },
+        {
+          "surface": "er",
+          "type": "suffix",
+          "id": "er",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "Inherited from Middle English fullere, from Old English fullere, from Latin fullō (“fuller”) + -ere;",
+      "_etym_full": "Inherited from Middle English fullere, from Old English fullere, from Latin fullō (“fuller”) + -ere; equivalent to full (“to densen cloth”) + -er."
+    },
+    {
+      "word": "impotence",
+      "seg": "im|pot|ence",
+      "parts": [
+        {
+          "surface": "im",
+          "type": "prefix",
+          "id": "in_loc",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "pot",
+          "type": "root",
+          "id": "pot",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ence",
+          "type": "suffix",
+          "id": "ence",
+          "is_master_word": false,
+          "df": 7
+        }
+      ],
+      "n_parts": 3,
+      "gate": "全过",
+      "etym_first": "From Middle English power, poer, from Old French poeir, from Vulgar Latin potēre, from Latin posse, whence English potent.",
+      "_etym_full": "From Middle English power, poer, from Old French poeir, from Vulgar Latin potēre, from Latin posse, whence English potent. Compare French pouvoir. Displaced the native Old English anweald."
+    },
+    {
+      "word": "lovely",
+      "seg": "love|ly",
+      "parts": [
+        {
+          "surface": "love",
+          "type": "root",
+          "id": "love",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "ly",
+          "type": "suffix",
+          "id": "ly",
+          "is_master_word": false,
+          "df": 306
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "From Middle English lofly, lovely (“praiseworthy; laudatory”), equivalent to lofe + -ly.",
+      "_etym_full": "From Middle English lofly, lovely (“praiseworthy; laudatory”), equivalent to lofe + -ly. Cognate with Dutch loffelijk (“laudable, praiseworthy”), German löblich (“commendable, laudable, praiseworthy”), Swedish lovlig (“permissible”). More at lofe, love."
+    },
+    {
+      "word": "octet",
+      "seg": "oct|et",
+      "parts": [
+        {
+          "surface": "oct",
+          "type": "root",
+          "id": "oct",
+          "is_master_word": false,
+          "df": 2
+        },
+        {
+          "surface": "et",
+          "type": "suffix",
+          "id": "et",
+          "is_master_word": false,
+          "df": 13
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "From oct- (“eight”) + -et.",
+      "_etym_full": "From oct- (“eight”) + -et."
+    },
+    {
+      "word": "preface",
+      "seg": "pre|face",
+      "parts": [
+        {
+          "surface": "pre",
+          "type": "prefix",
+          "id": "pre",
+          "is_master_word": false,
+          "df": null
+        },
+        {
+          "surface": "face",
+          "type": "root",
+          "id": "face",
+          "is_master_word": true,
+          "df": 1
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "Late 14th century, from Middle English preface, prefas, from Old French preface (from which derives the modern French préface), from Medieval Latin prefātia, for classical Latin praefātiō (“a saying beforehand”), from praefor (“to speak bef",
+      "_etym_full": "Late 14th century, from Middle English preface, prefas, from Old French preface (from which derives the modern French préface), from Medieval Latin prefātia, for classical Latin praefātiō (“a saying beforehand”), from praefor (“to speak beforehand”), from prae- (“beforehand”) + for (“to speak”)."
+    },
+    {
+      "word": "shoveler",
+      "seg": "shovel|er",
+      "parts": [
+        {
+          "surface": "shovel",
+          "type": "root",
+          "id": "shovel",
+          "is_master_word": true,
+          "df": 1
+        },
+        {
+          "surface": "er",
+          "type": "suffix",
+          "id": "er",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "From Middle English shoulere, shovellewre, shovelere, schoueler, alteration of earlier schovelerd, schulerde, schevelard (“shovelard”), from schovel (“shovel”), perhaps influenced by malard (“mallard”), on model of Middle Dutch lepelaar (“s",
+      "_etym_full": "From Middle English shoulere, shovellewre, shovelere, schoueler, alteration of earlier schovelerd, schulerde, schevelard (“shovelard”), from schovel (“shovel”), perhaps influenced by malard (“mallard”), on model of Middle Dutch lepelaar (“spoonbill”), with Middle English -ard replacing -aar and later itself replaced by Middle English -er, but not completely certain. Probably at least influenced by the shape of the bill and its feeding behavior."
+    },
+    {
+      "word": "toxoid",
+      "seg": "tox|oid",
+      "parts": [
+        {
+          "surface": "tox",
+          "type": "root",
+          "id": "tox",
+          "is_master_word": false,
+          "df": 1
+        },
+        {
+          "surface": "oid",
+          "type": "suffix",
+          "id": "oid",
+          "is_master_word": false,
+          "df": null
+        }
+      ],
+      "n_parts": 2,
+      "gate": "全过",
+      "etym_first": "Ancient Greek τόξον (tóxon) Proto-Indo-European *-kos Proto-Hellenic *-kos Ancient Greek -κός (-kós) Ancient Greek -ῐκός (-ĭkós) Ancient Greek τοξῐκός (toxĭkós) Ancient Greek τοξικόν (toxikón)der.",
+      "_etym_full": "Ancient Greek τόξον (tóxon) Proto-Indo-European *-kos Proto-Hellenic *-kos Ancient Greek -κός (-kós) Ancient Greek -ῐκός (-ĭkós) Ancient Greek τοξῐκός (toxĭkós) Ancient Greek τοξικόν (toxikón)der. Latin toxicum Proto-Indo-European *-nós Proto-Indo-European *-iHnos Proto-Italic *-īnos Latin -īnusder. Latin -o- Proto-Indo-European *weyd- Proto-Indo-European *-os Proto-Indo-European *wéydos Proto-Hellenic *wéidos Ancient Greek εἶδος (eîdos) Proto-Indo-European *-os Proto-Indo-European *-ēs Proto-Hellenic *-ēs Ancient Greek -ης (-ēs) Ancient Greek -ειδής (-eidḗs) Latin -oīdēslbor."
+    }
+  ]
+}

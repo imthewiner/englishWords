@@ -163,6 +163,7 @@ def plan(
     root_min_df: int = 2,
     df1_bound_only: bool = False,
     standalone: set[str] | None = None,
+    create_entries: bool = True,
 ) -> dict:
     standalone = standalone or set()
     existing = load_entries(con)
@@ -204,6 +205,8 @@ def plan(
         if (f, t) in entry_of:
             if t != "root":
                 new_affix.add(f)
+            continue
+        if not create_entries:
             continue
         if t == "root" and f in (P | S | new_affix):
             blocked_forms[f] += 1
@@ -415,6 +418,8 @@ def main() -> int:
     )
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--no-create", action="store_true",
+                    help="只发布，不新建 entries（DXK-72 任务2：补条目由 fill_gap_parts2 负责）")
     ap.add_argument("--check", type=int, default=20)
     ap.add_argument("--out", default=os.path.join(ROOT, "_work", "publish_templates.json"))
     args = ap.parse_args()
@@ -436,7 +441,10 @@ def main() -> int:
         args.root_min_df,
         args.df1_bound_only,
         master,
+        create_entries=not args.no_create,
     )
+    if args.no_create:
+        p["create"] = []
 
     by_type = collections.Counter(e["type"] for e in p["create"])
     report = {

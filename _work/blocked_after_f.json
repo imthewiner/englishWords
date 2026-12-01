@@ -1,0 +1,1659 @@
+{
+  "generated_at": "2026-12-02 00:26:23",
+  "db": "data/db/etymology.db",
+  "master_total": 68251,
+  "words_published": 10427,
+  "candidates": 57824,
+  "evidence_pool": {
+    "has_template": 32,
+    "has_compose": 11985,
+    "no_evidence": 45807,
+    "dp_zero_allin_root": 8200
+  },
+  "cat1_template_missing": {
+    "total": 20,
+    "by_missing": {
+      "1": 19,
+      "2": 1
+    },
+    "distinct_missing_parts": 20,
+    "top_parts": [
+      {
+        "part": "high-handed",
+        "words": 2,
+        "occurrences": 2,
+        "positions": {
+          "first": 2
+        },
+        "types": {
+          "prefix": 2
+        },
+        "src": {
+          "template": 2
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "high-handedly",
+          "high-handedness"
+        ]
+      },
+      {
+        "part": "dog-ear",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "dog-eared"
+        ]
+      },
+      {
+        "part": "fair-minded",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "fair-mindedness"
+        ]
+      },
+      {
+        "part": "flat-foot",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": false,
+        "examples": [
+          "flat-footed"
+        ]
+      },
+      {
+        "part": "gaw",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 1,
+        "is_master_word": false,
+        "examples": [
+          "gawk"
+        ]
+      },
+      {
+        "part": "k",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "last": 1
+        },
+        "types": {
+          "suffix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "gawk"
+        ]
+      },
+      {
+        "part": "good-natured",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "good-naturedness"
+        ]
+      },
+      {
+        "part": "half-hour",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "half-hourly"
+        ]
+      },
+      {
+        "part": "half-year",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": false,
+        "examples": [
+          "half-yearly"
+        ]
+      },
+      {
+        "part": "an",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "middle": 1
+        },
+        "types": {
+          "root": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 1,
+        "with_tpl_param": 1,
+        "is_master_word": false,
+        "examples": [
+          "hemianopia"
+        ]
+      },
+      {
+        "part": "kind-hearted",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "kind-heartedness"
+        ]
+      },
+      {
+        "part": "light-handed",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "light-handedly"
+        ]
+      },
+      {
+        "part": "light-headed",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "light-headedly"
+        ]
+      },
+      {
+        "part": "light-hearted",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "light-heartedly"
+        ]
+      },
+      {
+        "part": "mouse-ear",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": false,
+        "examples": [
+          "mouse-eared"
+        ]
+      },
+      {
+        "part": "o",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "middle": 1
+        },
+        "types": {
+          "root": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "nomogram"
+        ]
+      },
+      {
+        "part": "old-fashioned",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "old-fashionedness"
+        ]
+      },
+      {
+        "part": "self-indulgent",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "self-indulgently"
+        ]
+      },
+      {
+        "part": "small-minded",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "small-mindedly"
+        ]
+      },
+      {
+        "part": "up-to-date",
+        "words": 1,
+        "occurrences": 1,
+        "positions": {
+          "first": 1
+        },
+        "types": {
+          "prefix": 1
+        },
+        "src": {
+          "template": 1
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "up-to-dateness"
+        ]
+      }
+    ]
+  },
+  "cat2_compose_gate_blocked": {
+    "total": 11993,
+    "by_missing": {
+      "1": 8025,
+      "2": 334,
+      "3+": 5
+    },
+    "gates": {
+      "复合型（政策": 2194,
+      "整词祖先门": 861,
+      "锚定门": 409,
+      "无 root": 96,
+      "位置与词素类型冲突（首段是后缀）": 34,
+      "位置与词素类型冲突（末段是前缀）": 23,
+      "模板路径/无 root": 12
+    },
+    "gate_detail_top": {
+      "复合型（政策：不进 words）": 2194,
+      "锚定门：词根表面未在原文以词素位置出现": 388,
+      "无 root": 96,
+      "位置与词素类型冲突（首段是后缀）": 34,
+      "位置与词素类型冲突（末段是前缀）": 23,
+      "锚定门：etymon 未在原文出现": 21,
+      "模板路径/无 root": 12,
+      "整词祖先门：词根表面 cross 以整词形式出现（无连字符），判为整词祖先": 8,
+      "整词祖先门：词根表面 draft 以整词形式出现（无连字符），判为整词祖先": 7,
+      "整词祖先门：词根表面 place 以整词形式出现（无连字符），判为整词祖先": 7,
+      "整词祖先门：词根表面 chair 以整词形式出现（无连字符），判为整词祖先": 6,
+      "整词祖先门：词根表面 wheel 以整词形式出现（无连字符），判为整词祖先": 6,
+      "整词祖先门：词根表面 second 以整词形式出现（无连字符），判为整词祖先": 6,
+      "整词祖先门：词根表面 general 以整词形式出现（无连字符），判为整词祖先": 6,
+      "整词祖先门：词根表面 school 以整词形式出现（无连字符），判为整词祖先": 6
+    },
+    "distinct_missing_parts": 6523
+  },
+  "cat3_zero_residue_other_gate": {
+    "total": 7714,
+    "gates": {
+      "锚定门": 6851,
+      "整词祖先门": 805,
+      "复合型（政策": 58
+    },
+    "gate_pass_not_published": 486,
+    "examples": {
+      "锚定门": [
+        "abactinal",
+        "abalone",
+        "abash",
+        "abashed",
+        "abdicable",
+        "abdicate",
+        "abdication",
+        "abducent"
+      ],
+      "整词祖先门": [
+        "aberrant",
+        "abolitionism",
+        "abstractor",
+        "academicism",
+        "accentual",
+        "accustom",
+        "acetylate",
+        "acetylation"
+      ],
+      "复合型（政策": [
+        "belowground",
+        "billhook",
+        "blackface",
+        "blackfish",
+        "blacksmith",
+        "blowfly",
+        "bluebird",
+        "bluegrass"
+      ]
+    }
+  },
+  "cat4_dp_only": {
+    "total": 37607,
+    "sub": {
+      "DP 有残留": 37215,
+      "DP 零残留但无 root": 392
+    },
+    "examples": {
+      "DP 有残留": [
+        "a",
+        "aa",
+        "aah",
+        "aalii",
+        "aardvark",
+        "aardwolf",
+        "ab",
+        "aba"
+      ],
+      "DP 零残留但无 root": [
+        "abate",
+        "abet",
+        "able",
+        "ably",
+        "aby",
+        "acidophil",
+        "acidophile",
+        "acres"
+      ]
+    }
+  },
+  "template_publishable_unpublished": 0,
+  "compose_publishable_unpublished": 4,
+  "compose_publishable_examples": [
+    "abnormal",
+    "adduction",
+    "kilometer",
+    "millivoltmeter"
+  ],
+  "missing_pool": {
+    "distinct_parts": 6543,
+    "freq_ge2_len_ge2": 1735,
+    "freq_ge2_len_ge2_with_evidence": 676,
+    "top50": [
+      {
+        "part": "byte",
+        "words": 14,
+        "occurrences": 14,
+        "positions": {
+          "last": 14
+        },
+        "types": {},
+        "src": {
+          "compose": 14
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 8,
+        "is_master_word": true,
+        "examples": [
+          "exabyte",
+          "exbibyte",
+          "gibibyte",
+          "gigabyte",
+          "kibibyte",
+          "mebibyte"
+        ]
+      },
+      {
+        "part": "bit",
+        "words": 12,
+        "occurrences": 12,
+        "positions": {
+          "first": 2,
+          "last": 10
+        },
+        "types": {},
+        "src": {
+          "compose": 12
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 11,
+        "is_master_word": true,
+        "examples": [
+          "bitmap",
+          "bitstock",
+          "exabit",
+          "frogbit",
+          "gibibit",
+          "henbit"
+        ]
+      },
+      {
+        "part": "chemical",
+        "words": 10,
+        "occurrences": 10,
+        "positions": {
+          "last": 9,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 10
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "biochemical",
+          "chemically",
+          "electrochemical",
+          "immunochemical",
+          "neurochemical",
+          "petrochemical"
+        ]
+      },
+      {
+        "part": "goer",
+        "words": 8,
+        "occurrences": 8,
+        "positions": {
+          "last": 8
+        },
+        "types": {},
+        "src": {
+          "compose": 8
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 5,
+        "is_master_word": true,
+        "examples": [
+          "chapelgoer",
+          "churchgoer",
+          "moviegoer",
+          "operagoer",
+          "partygoer",
+          "playgoer"
+        ]
+      },
+      {
+        "part": "hen",
+        "words": 8,
+        "occurrences": 8,
+        "positions": {
+          "first": 6,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 8
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 7,
+        "is_master_word": true,
+        "examples": [
+          "henbane",
+          "henbit",
+          "hencoop",
+          "henhouse",
+          "henpecked",
+          "henroost"
+        ]
+      },
+      {
+        "part": "id",
+        "words": 7,
+        "occurrences": 7,
+        "positions": {
+          "last": 6,
+          "middle": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 7
+        },
+        "with_hyphen": 7,
+        "with_tpl_param": 2,
+        "is_master_word": true,
+        "examples": [
+          "arachnid",
+          "botryoid",
+          "botryoidal",
+          "eurypterid",
+          "leporid",
+          "salmonid"
+        ]
+      },
+      {
+        "part": "critical",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "last": 4,
+          "first": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "acritical",
+          "criticality",
+          "criticalness",
+          "hypercritical",
+          "noncritical",
+          "overcritical"
+        ]
+      },
+      {
+        "part": "electricity",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "last": 6
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "bioelectricity",
+          "hydroelectricity",
+          "photoelectricity",
+          "piezoelectricity",
+          "pyroelectricity",
+          "thermoelectricity"
+        ]
+      },
+      {
+        "part": "saccharide",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "last": 6
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "disaccharide",
+          "monosaccharide",
+          "oligosaccharide",
+          "polysaccharide",
+          "tetrasaccharide",
+          "trisaccharide"
+        ]
+      },
+      {
+        "part": "individual",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "first": 6
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "individualise",
+          "individualist",
+          "individuality",
+          "individualization",
+          "individualize",
+          "individually"
+        ]
+      },
+      {
+        "part": "plural",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "first": 6
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "pluralisation",
+          "pluralise",
+          "pluralist",
+          "pluralistic",
+          "pluralization",
+          "pluralize"
+        ]
+      },
+      {
+        "part": "signal",
+        "words": 6,
+        "occurrences": 6,
+        "positions": {
+          "first": 6
+        },
+        "types": {},
+        "src": {
+          "compose": 6
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "signalisation",
+          "signalise",
+          "signalization",
+          "signalize",
+          "signally",
+          "signalman"
+        ]
+      },
+      {
+        "part": "brained",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 5,
+        "is_master_word": false,
+        "examples": [
+          "addlebrained",
+          "crackbrained",
+          "harebrained",
+          "rattlebrained",
+          "scatterbrained"
+        ]
+      },
+      {
+        "part": "arc",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 2,
+        "with_tpl_param": 3,
+        "is_master_word": true,
+        "examples": [
+          "arccosecant",
+          "arccotangent",
+          "arcdegree",
+          "arcminute",
+          "arcsecond"
+        ]
+      },
+      {
+        "part": "molecular",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "bimolecular",
+          "intermolecular",
+          "intramolecular",
+          "macromolecular",
+          "orthomolecular"
+        ]
+      },
+      {
+        "part": "ier",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 5,
+        "with_tpl_param": 3,
+        "is_master_word": false,
+        "examples": [
+          "bombardier",
+          "boulevardier",
+          "clothier",
+          "courtier",
+          "haulier"
+        ]
+      },
+      {
+        "part": "brutal",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "brutalisation",
+          "brutalise",
+          "brutality",
+          "brutalize",
+          "brutally"
+        ]
+      },
+      {
+        "part": "constitutional",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 4,
+          "last": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "constitutionalise",
+          "constitutionalist",
+          "constitutionalize",
+          "constitutionally",
+          "unconstitutional"
+        ]
+      },
+      {
+        "part": "tropin",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 4,
+        "with_tpl_param": 1,
+        "is_master_word": false,
+        "examples": [
+          "corticotropin",
+          "gonadotropin",
+          "luteotropin",
+          "somatotropin",
+          "thyrotropin"
+        ]
+      },
+      {
+        "part": "balance",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "counterbalance",
+          "microbalance",
+          "outbalance",
+          "overbalance",
+          "unbalance"
+        ]
+      },
+      {
+        "part": "country",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 4,
+          "last": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "countryman",
+          "countryside",
+          "countrywide",
+          "countrywoman",
+          "upcountry"
+        ]
+      },
+      {
+        "part": "bearer",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 5,
+        "is_master_word": true,
+        "examples": [
+          "cupbearer",
+          "pallbearer",
+          "talebearer",
+          "torchbearer",
+          "trainbearer"
+        ]
+      },
+      {
+        "part": "size",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "downsize",
+          "outsize",
+          "oversize",
+          "resize",
+          "undersize"
+        ]
+      },
+      {
+        "part": "dumb",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 4,
+        "is_master_word": true,
+        "examples": [
+          "dumbass",
+          "dumbly",
+          "dumbness",
+          "dumbstricken",
+          "dumbstruck"
+        ]
+      },
+      {
+        "part": "value",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 4,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 1,
+        "is_master_word": true,
+        "examples": [
+          "eigenvalue",
+          "overvalue",
+          "revalue",
+          "undervalue",
+          "valueless"
+        ]
+      },
+      {
+        "part": "mechanical",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 4,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "electromechanical",
+          "mechanically",
+          "nonmechanical",
+          "photomechanical",
+          "unmechanical"
+        ]
+      },
+      {
+        "part": "jet",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 4,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 5,
+        "is_master_word": true,
+        "examples": [
+          "fanjet",
+          "jetliner",
+          "propjet",
+          "ramjet",
+          "twinjet"
+        ]
+      },
+      {
+        "part": "tale",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 3,
+          "first": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 5,
+        "is_master_word": true,
+        "examples": [
+          "folktale",
+          "talebearer",
+          "taleteller",
+          "tattletale",
+          "telltale"
+        ]
+      },
+      {
+        "part": "marginal",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "marginalia",
+          "marginalise",
+          "marginality",
+          "marginalization",
+          "marginally"
+        ]
+      },
+      {
+        "part": "muck",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 4,
+        "is_master_word": true,
+        "examples": [
+          "muckheap",
+          "muckhill",
+          "muckrake",
+          "muckraker",
+          "mucky"
+        ]
+      },
+      {
+        "part": "professional",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "last": 4,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "nonprofessional",
+          "paraprofessional",
+          "professionalisation",
+          "semiprofessional",
+          "unprofessional"
+        ]
+      },
+      {
+        "part": "rubber",
+        "words": 5,
+        "occurrences": 5,
+        "positions": {
+          "first": 5
+        },
+        "types": {},
+        "src": {
+          "compose": 5
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "rubberise",
+          "rubberize",
+          "rubberlike",
+          "rubberneck",
+          "rubbery"
+        ]
+      },
+      {
+        "part": "acet",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 4,
+        "with_tpl_param": 0,
+        "is_master_word": false,
+        "examples": [
+          "acetaminophen",
+          "acetanilide",
+          "acetate",
+          "acetic"
+        ]
+      },
+      {
+        "part": "acoustic",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "acoustical",
+          "acoustically",
+          "acousticophobia",
+          "acoustics"
+        ]
+      },
+      {
+        "part": "axial",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 3,
+          "first": 1
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "adaxial",
+          "axially",
+          "biaxial",
+          "coaxial"
+        ]
+      },
+      {
+        "part": "shaft",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 3,
+        "is_master_word": true,
+        "examples": [
+          "aftershaft",
+          "crankshaft",
+          "driveshaft",
+          "mineshaft"
+        ]
+      },
+      {
+        "part": "aggressive",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 2,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "aggressively",
+          "aggressiveness",
+          "nonaggressive",
+          "unaggressive"
+        ]
+      },
+      {
+        "part": "ambitious",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 2,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "ambitiously",
+          "ambitiousness",
+          "overambitious",
+          "unambitious"
+        ]
+      },
+      {
+        "part": "glyph",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "anaglyph",
+          "diaglyph",
+          "hieroglyph",
+          "petroglyph"
+        ]
+      },
+      {
+        "part": "periodic",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 2,
+          "first": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "aperiodic",
+          "nonperiodic",
+          "periodically",
+          "periodicity"
+        ]
+      },
+      {
+        "part": "assembly",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 2,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "assemblyman",
+          "assemblywoman",
+          "disassembly",
+          "reassembly"
+        ]
+      },
+      {
+        "part": "physics",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "astrophysics",
+          "geophysics",
+          "metaphysics",
+          "psychophysics"
+        ]
+      },
+      {
+        "part": "ator",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 1,
+          "last": 3
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 4,
+        "with_tpl_param": 1,
+        "is_master_word": false,
+        "examples": [
+          "atorvastatin",
+          "aviator",
+          "commentator",
+          "trafficator"
+        ]
+      },
+      {
+        "part": "authentic",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 2,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "authentically",
+          "authenticate",
+          "inauthentic",
+          "unauthentic"
+        ]
+      },
+      {
+        "part": "awn",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "awned",
+          "awning",
+          "awnless",
+          "awny"
+        ]
+      },
+      {
+        "part": "atic",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 4,
+        "with_tpl_param": 1,
+        "is_master_word": false,
+        "examples": [
+          "axiomatic",
+          "problematic",
+          "symptomatic",
+          "systematic"
+        ]
+      },
+      {
+        "part": "bake",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 2,
+          "last": 2
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 3,
+        "is_master_word": true,
+        "examples": [
+          "bakeapple",
+          "bakeshop",
+          "clambake",
+          "hardbake"
+        ]
+      },
+      {
+        "part": "buster",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "last": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 4,
+        "is_master_word": true,
+        "examples": [
+          "blockbuster",
+          "broncobuster",
+          "sodbuster",
+          "trustbuster"
+        ]
+      },
+      {
+        "part": "centi",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 4,
+        "with_tpl_param": 4,
+        "is_master_word": false,
+        "examples": [
+          "centiliter",
+          "centilitre",
+          "centimetre",
+          "centipede"
+        ]
+      },
+      {
+        "part": "character",
+        "words": 4,
+        "occurrences": 4,
+        "positions": {
+          "first": 4
+        },
+        "types": {},
+        "src": {
+          "compose": 4
+        },
+        "with_hyphen": 0,
+        "with_tpl_param": 0,
+        "is_master_word": true,
+        "examples": [
+          "characterise",
+          "characteristic",
+          "characterize",
+          "characterless"
+        ]
+      }
+    ]
+  },
+  "elapsed_sec": 12.5
+}
