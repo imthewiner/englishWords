@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | geography | n. | 地理学 | geo + **graph** + y |
 | paragraph | n. | 段落 | para + **graph** |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
+| adoxography |  |  | ad + oxo + **graph** + y |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | telegraph | n. | 电报 | tele + **graph** |
 | demographic | adj. | 人口统计的 | demo + **graph** + ic |

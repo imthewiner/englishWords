@@ -13,7 +13,7 @@
 3. 希腊 κράτος
 4. 英语 -crat / -cracy
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | aristocracy | n. | 贵族政治；贵族 | aristo + **crac** + y |
 | bureaucracy | n. | 官僚制；官僚 | bureau + **crac** + y |
 | democracy | n. | 民主；民主制 | demo + **crac** + y |
+| monocracy |  |  | mono + **crac** + y |
 
 ## 证据原文
 

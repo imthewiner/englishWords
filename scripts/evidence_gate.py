@@ -69,6 +69,32 @@ def etymon_of(con, entry_id: str) -> str:
     return (row[0] if row else "").strip()
 
 
+def fold(s: str) -> str:
+    """变音符号折叠：abrogō → abrogo，portāre → portare。"""
+    n = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in n if not unicodedata.combining(c)).lower()
+
+
+def etymon_present(et: str, text: str) -> bool:
+    """etymon 是否在原文出现：折叠变音后整词命中，或前 4 位以上公共前缀命中。
+
+    允许屈折（abrogō vs abrogare）与变音差异（portāre vs portare），
+    但仍要求字面出现在文本里，不做语义相似。前缀下限 4，避免 manus 靠 man 蒙混。
+    """
+    t = fold(text)
+    cands = {fold(x) for x in re.split(r"[()（）,;/]", et) if x.strip()}
+    cands.add(fold(et))
+    for c in cands:
+        if len(c) < 3:
+            continue
+        if c in t:
+            return True
+        for n in range(len(c) - 1, 3, -1):
+            if c[:n] in t:
+                return True
+    return False
+
+
 def anchor_for_entry(con, entry_id: str, text: str) -> tuple[bool, str]:
     """硬门判定：词根表面锚定 且（若有 etymon）etymon 也在原文出现。
 
@@ -81,12 +107,8 @@ def anchor_for_entry(con, entry_id: str, text: str) -> tuple[bool, str]:
     if not anchored(forms, text):
         return False, "词根表面未在原文以词素位置出现"
     et = etymon_of(con, entry_id)
-    if et:
-        et_forms = {x.strip().lower() for x in re.split(r"[()（）,;/]", et) if x.strip()}
-        et_forms.add(et.lower())
-        low = text.lower()
-        if not any(len(x) >= 3 and x in low for x in et_forms):
-            return False, "词根 etymon（%s）未在原文出现" % et[:40]
+    if et and not etymon_present(et, text):
+        return False, "词根 etymon（%s）未在原文出现" % et[:40]
     return True, "锚定"
 
 

@@ -30,6 +30,9 @@
 
 ## 以该字母开头的词根
 
+- [bandon](bandon.md) — 
+- [bandum](bandum.md) — 
 - [bibl](bibl.md) — 书；纸卷
 - [bio](bio.md) — 生命；生活
 - [breviō](brevio.md) — 
+- [brevis](brevis.md) — 

@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（9）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,12 @@
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
 | advertise | v. | 做广告 | **ad** + vert + ise |
+| adduction |  |  | **ad** + duct + ion |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
+| acidimetric |  |  | **ac** + idi + metr + ic |
+| adoxography |  |  | **ad** + oxo + graph + y |
+| acid-forming |  |  | **ac** + id- + form + ing |
+| actinomorphic |  |  | **ac** + tino + morph + ic |
 
 ## 证据原文
 

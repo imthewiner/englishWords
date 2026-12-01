@@ -13,12 +13,13 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
+| abandonment |  |  | a + bandon + **ment** |
 
 ## 证据原文
 
