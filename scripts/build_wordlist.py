@@ -40,7 +40,7 @@ SOURCE_URL = "https://wordnetcode.princeton.edu/3.0/WNdb-3.0.tar.gz"
 SOURCE_NAME = "Princeton WordNet"
 SOURCE_VERSION = "3.0"
 SOURCE_LICENSE = "WordNet License (Princeton University)"
-SOURCE_LICENSE_URL = "https://wordnet.princeton.edu/license-and-commercial-use"
+SOURCE_LICENSE_URL = "https://wordnetcode.princeton.edu/3.0/LICENSE"
 DATA_FILES = ("data.noun", "data.verb", "data.adj", "data.adv")
 WORD_RE = re.compile(r"[a-z][a-z'\-]{0,40}")
 

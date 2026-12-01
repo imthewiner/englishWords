@@ -2,7 +2,7 @@
   "list_name": "Princeton WordNet",
   "list_version": "3.0",
   "license": "WordNet License (Princeton University)",
-  "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+  "license_url": "https://wordnetcode.princeton.edu/3.0/LICENSE",
   "source_url": "https://wordnetcode.princeton.edu/3.0/WNdb-3.0.tar.gz",
   "retrieved_at": "2026-12-01",
   "raw_lemmas": 149229,
