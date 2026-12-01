@@ -1,0 +1,2688 @@
+{
+  "generated_at": "2026-12-01 22:32:40",
+  "db": "data/db/etymology.db",
+  "master_total": 68251,
+  "words_published": 6090,
+  "catalog_forms": 5013,
+  "dp_consistency": {
+    "checked": 2000,
+    "mismatch": 0,
+    "examples": []
+  },
+  "counts": {
+    "candidates": 62161,
+    "segmentable": 56425,
+    "zero_residue": 12498,
+    "all_parts_in_entries": 12498,
+    "has_root": 33884,
+    "candidate_upper": 11509,
+    "residue_gate_pass": 17927,
+    "upper_with_etym": 9304,
+    "upper_etym_plus": 7365,
+    "upper_etym_part_hit": 6401,
+    "upper_etym_plus_and_hit": 5856,
+    "upper_etym_root_hit": 5148,
+    "upper_plus_and_root_hit": 4729,
+    "upper_etym_compose_match": 5617,
+    "upper_etym_parts_equal": 3921,
+    "upper_no_etym": 2205,
+    "elapsed_sec": 23.5
+  },
+  "note_on_conditions": "DP 匹配出的部件必然带 entries id（catalog 只来自 entries），故「部件全在 entries」与「零残留」在度量上等价；真正独立的过滤项只有「≥1 root」。",
+  "no_root_examples": [
+    {
+      "word": "aba",
+      "seg": "ab|a"
+    },
+    {
+      "word": "abaca",
+      "seg": "ab|aca"
+    },
+    {
+      "word": "abacinate",
+      "seg": "ab|acin|ate"
+    },
+    {
+      "word": "abacus",
+      "seg": "ab|acu|s"
+    },
+    {
+      "word": "abaft",
+      "seg": "ab|aft"
+    },
+    {
+      "word": "abamp",
+      "seg": "ab|amp"
+    },
+    {
+      "word": "abampere",
+      "seg": "ab|ampere"
+    },
+    {
+      "word": "abasia",
+      "seg": "ab|as|ia"
+    },
+    {
+      "word": "abasic",
+      "seg": "ab|as|ic"
+    },
+    {
+      "word": "abatable",
+      "seg": "ab|at|able"
+    },
+    {
+      "word": "abate",
+      "seg": "ab|ate"
+    },
+    {
+      "word": "abatement",
+      "seg": "ab|ate|ment"
+    },
+    {
+      "word": "abatic",
+      "seg": "ab|a|tic"
+    },
+    {
+      "word": "abatis",
+      "seg": "ab|ati|s"
+    },
+    {
+      "word": "abator",
+      "seg": "ab|at|or"
+    },
+    {
+      "word": "abaxial",
+      "seg": "ab|ax|ial"
+    },
+    {
+      "word": "abaya",
+      "seg": "ab|aya"
+    },
+    {
+      "word": "abbacy",
+      "seg": "ab|ba|cy"
+    },
+    {
+      "word": "abbatial",
+      "seg": "ab|bat|ial"
+    },
+    {
+      "word": "abbe",
+      "seg": "ab|be"
+    }
+  ],
+  "sample": [
+    {
+      "word": "abactinal",
+      "seg": "ab|actin|al",
+      "parts": [
+        {
+          "surface": "ab",
+          "type": "prefix",
+          "id": "ab"
+        },
+        {
+          "surface": "actin",
+          "type": "root",
+          "id": "actin"
+        },
+        {
+          "surface": "al",
+          "type": "suffix",
+          "id": "al"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "ab",
+          "id": "ab",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 3,
+          "is_master_word": true
+        },
+        {
+          "surface": "actin",
+          "id": "actin",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 2,
+          "is_master_word": true
+        },
+        {
+          "surface": "al",
+          "id": "al",
+          "type": "suffix",
+          "types_in_entries": [
+            "prefix",
+            "suffix"
+          ],
+          "df": 5,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Proto-Indo-European *h₂ep Proto-Indo-European *-o Proto-Indo-European *h₂epó Proto-Italic *ap Latin abder."
+    },
+    {
+      "word": "anticipant",
+      "seg": "anti|cip|ant",
+      "parts": [
+        {
+          "surface": "anti",
+          "type": "prefix",
+          "id": "anti"
+        },
+        {
+          "surface": "cip",
+          "type": "root",
+          "id": "cap"
+        },
+        {
+          "surface": "ant",
+          "type": "suffix",
+          "id": "ant"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "anti",
+          "id": "anti",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "cip",
+          "id": "cap",
+          "type": "root",
+          "types_in_entries": [],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "ant",
+          "id": "ant",
+          "type": "suffix",
+          "types_in_entries": [
+            "prefix",
+            "suffix"
+          ],
+          "df": 11,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From Latin anticipans, present participle of anticipo (“anticipate”)."
+    },
+    {
+      "word": "bewildered",
+      "seg": "be|wilder|ed",
+      "parts": [
+        {
+          "surface": "be",
+          "type": "prefix",
+          "id": "be"
+        },
+        {
+          "surface": "wilder",
+          "type": "root",
+          "id": "wilder"
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": false,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "be",
+          "id": "be",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 37,
+          "is_master_word": true
+        },
+        {
+          "surface": "wilder",
+          "id": "wilder",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": false
+        },
+        {
+          "surface": "ed",
+          "id": "ed",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 68,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": ""
+    },
+    {
+      "word": "cantillate",
+      "seg": "can|till|ate",
+      "parts": [
+        {
+          "surface": "can",
+          "type": "root",
+          "id": "can"
+        },
+        {
+          "surface": "till",
+          "type": "root",
+          "id": "till"
+        },
+        {
+          "surface": "ate",
+          "type": "suffix",
+          "id": "ate"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "ate"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "can",
+          "id": "can",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "till",
+          "id": "till",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ate",
+          "id": "ate",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "First attested in 1864;"
+    },
+    {
+      "word": "comradely",
+      "seg": "comrade|ly",
+      "parts": [
+        {
+          "surface": "comrade",
+          "type": "root",
+          "id": "comrade"
+        },
+        {
+          "surface": "ly",
+          "type": "suffix",
+          "id": "ly"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "comrade"
+      ],
+      "etym_root_hits": [
+        "comrade"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "comrade",
+          "id": "comrade",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ly",
+          "id": "ly",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 306,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From comrade + -ly."
+    },
+    {
+      "word": "dactylic",
+      "seg": "dactyl|ic",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "type": "root",
+          "id": "dactyl"
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [
+        "dactyl"
+      ],
+      "etym_root_hits": [
+        "dactyl"
+      ],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "dactyl",
+          "id": "dactyl",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 3,
+          "is_master_word": true
+        },
+        {
+          "surface": "ic",
+          "id": "ic",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "English dactyl Proto-Indo-European *-ikos Proto-Italic *-ikos Latin -icuslbor."
+    },
+    {
+      "word": "detox",
+      "seg": "de|tox",
+      "parts": [
+        {
+          "surface": "de",
+          "type": "prefix",
+          "id": "de"
+        },
+        {
+          "surface": "tox",
+          "type": "root",
+          "id": "tox"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "de",
+          "id": "de",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "tox",
+          "id": "tox",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Clipping of detoxification."
+    },
+    {
+      "word": "dogmatically",
+      "seg": "dogmatical|ly",
+      "parts": [
+        {
+          "surface": "dogmatical",
+          "type": "root",
+          "id": "dogmatical"
+        },
+        {
+          "surface": "ly",
+          "type": "suffix",
+          "id": "ly"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "dogmatical",
+          "id": "dogmatical",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ly",
+          "id": "ly",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 306,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Middle English -al Middle English -ly Middle English -ally English -ally English dogmatically From dogmatic + -ally."
+    },
+    {
+      "word": "epigastric",
+      "seg": "epi|gastr|ic",
+      "parts": [
+        {
+          "surface": "epi",
+          "type": "prefix",
+          "id": "epi"
+        },
+        {
+          "surface": "gastr",
+          "type": "root",
+          "id": "gastr"
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 4,
+      "etym_part_hits": [
+        "epi",
+        "gastr"
+      ],
+      "etym_root_hits": [
+        "gastr"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "epi",
+          "id": "epi",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "gastr",
+          "id": "gastr",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 3,
+          "is_master_word": false
+        },
+        {
+          "surface": "ic",
+          "id": "ic",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From international scientific vocabulary, reflecting New Latin combining forms."
+    },
+    {
+      "word": "fiercely",
+      "seg": "fierce|ly",
+      "parts": [
+        {
+          "surface": "fierce",
+          "type": "root",
+          "id": "fierce"
+        },
+        {
+          "surface": "ly",
+          "type": "suffix",
+          "id": "ly"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "fierce"
+      ],
+      "etym_root_hits": [
+        "fierce"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "fierce",
+          "id": "fierce",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ly",
+          "id": "ly",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 306,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From Middle English fersly;"
+    },
+    {
+      "word": "gadgetry",
+      "seg": "gadget|ry",
+      "parts": [
+        {
+          "surface": "gadget",
+          "type": "root",
+          "id": "gadget"
+        },
+        {
+          "surface": "ry",
+          "type": "suffix",
+          "id": "ry"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "gadget"
+      ],
+      "etym_root_hits": [
+        "gadget"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "gadget",
+          "id": "gadget",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ry",
+          "id": "ry",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 17,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From gadget + -ry."
+    },
+    {
+      "word": "halfbeak",
+      "seg": "half|beak",
+      "parts": [
+        {
+          "surface": "half",
+          "type": "root",
+          "id": "half"
+        },
+        {
+          "surface": "beak",
+          "type": "root",
+          "id": "beak"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "half",
+        "beak"
+      ],
+      "etym_root_hits": [
+        "half",
+        "beak"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "half",
+          "id": "half",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "beak",
+          "id": "beak",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From half + beak."
+    },
+    {
+      "word": "homocyclic",
+      "seg": "homo|cycl|ic",
+      "parts": [
+        {
+          "surface": "homo",
+          "type": "prefix",
+          "id": "homo"
+        },
+        {
+          "surface": "cycl",
+          "type": "root",
+          "id": "cycl"
+        },
+        {
+          "surface": "ic",
+          "type": "suffix",
+          "id": "ic"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "homo",
+          "id": "homo",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 11,
+          "is_master_word": true
+        },
+        {
+          "surface": "cycl",
+          "id": "cycl",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "ic",
+          "id": "ic",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Proto-Indo-European *sem- Proto-Indo-European *-os Proto-Indo-European *-ós Proto-Indo-European *-ós Proto-Indo-European *somHós Proto-Hellenic *homós Ancient Greek ὁμός (homós)der."
+    },
+    {
+      "word": "immunological",
+      "seg": "immuno|log|ical",
+      "parts": [
+        {
+          "surface": "immuno",
+          "type": "prefix",
+          "id": "immuno.prefix"
+        },
+        {
+          "surface": "log",
+          "type": "root",
+          "id": "log"
+        },
+        {
+          "surface": "ical",
+          "type": "suffix",
+          "id": "ical"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "ical"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "immuno",
+          "id": "immuno.prefix",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix",
+            "root"
+          ],
+          "df": 3,
+          "is_master_word": false
+        },
+        {
+          "surface": "log",
+          "id": "log",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "ical",
+          "id": "ical",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Proto-Italic *moinos Latin mūnus Proto-Indo-European *né Proto-Indo-European *n̥- Proto-Italic *n̥- Latin in- Proto-Indo-European *-is Proto-Indo-European *-h₂ Proto-Indo-European *-ih₂der.? English -o- Proto-Indo-European *leǵ- Proto-Indo-"
+    },
+    {
+      "word": "insertion",
+      "seg": "in|ser|tion",
+      "parts": [
+        {
+          "surface": "in",
+          "type": "prefix",
+          "id": "in_loc"
+        },
+        {
+          "surface": "ser",
+          "type": "root",
+          "id": "ser"
+        },
+        {
+          "surface": "tion",
+          "type": "suffix",
+          "id": "tion"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": false,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "in",
+          "id": "in_loc",
+          "type": "prefix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 79,
+          "is_master_word": true
+        },
+        {
+          "surface": "ser",
+          "id": "ser",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "tion",
+          "id": "tion",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": ""
+    },
+    {
+      "word": "keenly",
+      "seg": "keen|ly",
+      "parts": [
+        {
+          "surface": "keen",
+          "type": "root",
+          "id": "keen"
+        },
+        {
+          "surface": "ly",
+          "type": "suffix",
+          "id": "ly"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "keen"
+      ],
+      "etym_root_hits": [
+        "keen"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "keen",
+          "id": "keen",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ly",
+          "id": "ly",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 306,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From Middle English kenely, kenliche, from Old English cēnlīċe (“keenly, boldly, courageously”), equivalent to keen + -ly."
+    },
+    {
+      "word": "lightproof",
+      "seg": "light|proof",
+      "parts": [
+        {
+          "surface": "light",
+          "type": "root",
+          "id": "light"
+        },
+        {
+          "surface": "proof",
+          "type": "suffix",
+          "id": "proof.suffix"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "light",
+        "proof"
+      ],
+      "etym_root_hits": [
+        "light"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "light",
+          "id": "light",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 5,
+          "is_master_word": true
+        },
+        {
+          "surface": "proof",
+          "id": "proof.suffix",
+          "type": "suffix",
+          "types_in_entries": [
+            "root",
+            "suffix"
+          ],
+          "df": 6,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Proto-Germanic *leuhtą Proto-West Germanic *leuht Old English lēoht Middle English light English light English -proof English lightproof From light + -proof."
+    },
+    {
+      "word": "macroscopically",
+      "seg": "macro|scopic|ally",
+      "parts": [
+        {
+          "surface": "macro",
+          "type": "prefix",
+          "id": "macro"
+        },
+        {
+          "surface": "scopic",
+          "type": "root",
+          "id": "scopic"
+        },
+        {
+          "surface": "ally",
+          "type": "suffix",
+          "id": "ally"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "macro",
+        "scopic",
+        "ally"
+      ],
+      "etym_root_hits": [
+        "scopic"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "macro",
+          "id": "macro",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 5,
+          "is_master_word": true
+        },
+        {
+          "surface": "scopic",
+          "id": "scopic",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": false
+        },
+        {
+          "surface": "ally",
+          "id": "ally",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Proto-Indo-European *meh₂ḱ- Proto-Indo-European *-rós Proto-Indo-European *mh₂ḱrós Proto-Hellenic *makrós Ancient Greek μᾰκρός (măkrós)der."
+    },
+    {
+      "word": "memorialize",
+      "seg": "memorial|ize",
+      "parts": [
+        {
+          "surface": "memorial",
+          "type": "root",
+          "id": "memorial"
+        },
+        {
+          "surface": "ize",
+          "type": "suffix",
+          "id": "ize"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "memorial",
+        "ize"
+      ],
+      "etym_root_hits": [
+        "memorial"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "memorial",
+          "id": "memorial",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ize",
+          "id": "ize",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "English memorial Proto-Indo-European *-id- Proto-Indo-European *-yéti Proto-Indo-European *-idyéti Proto-Hellenic *-íd͏̌d͏̌ō Ancient Greek -ῐ́ζω (-ĭ́zō)bor."
+    },
+    {
+      "word": "mitotic",
+      "seg": "mit|otic",
+      "parts": [
+        {
+          "surface": "mit",
+          "type": "root",
+          "id": "mit"
+        },
+        {
+          "surface": "otic",
+          "type": "suffix",
+          "id": "otic"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": false,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "mit",
+          "id": "mit",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "otic",
+          "id": "otic",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 2,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": ""
+    },
+    {
+      "word": "nailfile",
+      "seg": "nail|file",
+      "parts": [
+        {
+          "surface": "nail",
+          "type": "root",
+          "id": "nail"
+        },
+        {
+          "surface": "file",
+          "type": "root",
+          "id": "file"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": false,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "nail",
+          "id": "nail",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "file",
+          "id": "file",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": ""
+    },
+    {
+      "word": "obliteration",
+      "seg": "ob|liter|ation",
+      "parts": [
+        {
+          "surface": "ob",
+          "type": "prefix",
+          "id": "ob"
+        },
+        {
+          "surface": "liter",
+          "type": "root",
+          "id": "liter"
+        },
+        {
+          "surface": "ation",
+          "type": "suffix",
+          "id": "tion"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "ation"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "ob",
+          "id": "ob",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "liter",
+          "id": "liter",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ation",
+          "id": "tion",
+          "type": "suffix",
+          "types_in_entries": [],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "English obliterate Proto-Indo-European *-tis Proto-Indo-European *-Hō Proto-Indo-European *-tiHō Proto-Italic *-tiō Latin -tiō Latin -ātiōlbor."
+    },
+    {
+      "word": "overrun",
+      "seg": "over|run",
+      "parts": [
+        {
+          "surface": "over",
+          "type": "prefix",
+          "id": "over"
+        },
+        {
+          "surface": "run",
+          "type": "root",
+          "id": "run"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "over",
+        "run"
+      ],
+      "etym_root_hits": [
+        "run"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "over",
+          "id": "over",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 61,
+          "is_master_word": true
+        },
+        {
+          "surface": "run",
+          "id": "run",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Proto-Indo-European *úp Proto-Indo-European *-er Proto-Indo-European *upér Proto-Germanic *uber Old English ofer- Middle English over- English over- English run English overrun From over- + run."
+    },
+    {
+      "word": "phony",
+      "seg": "phon|y",
+      "parts": [
+        {
+          "surface": "phon",
+          "type": "root",
+          "id": "phon"
+        },
+        {
+          "surface": "y",
+          "type": "suffix",
+          "id": "y"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "phon",
+          "id": "phon",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "y",
+          "id": "y",
+          "type": "suffix",
+          "types_in_entries": [
+            "letter",
+            "suffix"
+          ],
+          "df": 102,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Of unknown origin."
+    },
+    {
+      "word": "preconcerted",
+      "seg": "pre|concert|ed",
+      "parts": [
+        {
+          "surface": "pre",
+          "type": "prefix",
+          "id": "pre"
+        },
+        {
+          "surface": "concert",
+          "type": "root",
+          "id": "concert"
+        },
+        {
+          "surface": "ed",
+          "type": "suffix",
+          "id": "ed"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "pre"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "pre",
+          "id": "pre",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "concert",
+          "id": "concert",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ed",
+          "id": "ed",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 68,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Proto-Indo-European *per- Proto-Indo-European *preh₂- Proto-Indo-European *-i Proto-Indo-European *préh₂i? Middle English pre- English pre- English concerted English preconcerted From pre- + concerted."
+    },
+    {
+      "word": "quadraphony",
+      "seg": "quadra|phon|y",
+      "parts": [
+        {
+          "surface": "quadra",
+          "type": "root",
+          "id": "quadra"
+        },
+        {
+          "surface": "phon",
+          "type": "root",
+          "id": "phon"
+        },
+        {
+          "surface": "y",
+          "type": "suffix",
+          "id": "y"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "quadra"
+      ],
+      "etym_root_hits": [
+        "quadra"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "quadra",
+          "id": "quadra",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 2,
+          "is_master_word": false
+        },
+        {
+          "surface": "phon",
+          "id": "phon",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "y",
+          "id": "y",
+          "type": "suffix",
+          "types_in_entries": [
+            "letter",
+            "suffix"
+          ],
+          "df": 102,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From quadra- + -phony."
+    },
+    {
+      "word": "reuse",
+      "seg": "re|use",
+      "parts": [
+        {
+          "surface": "re",
+          "type": "prefix",
+          "id": "re"
+        },
+        {
+          "surface": "use",
+          "type": "root",
+          "id": "use"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "use"
+      ],
+      "etym_root_hits": [
+        "use"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "re",
+          "id": "re",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "use",
+          "id": "use",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 3,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Middle English re- English re- English use English reuse From re- + use."
+    },
+    {
+      "word": "sexcapade",
+      "seg": "sex|cap|ade",
+      "parts": [
+        {
+          "surface": "sex",
+          "type": "prefix",
+          "id": "sex"
+        },
+        {
+          "surface": "cap",
+          "type": "root",
+          "id": "cap"
+        },
+        {
+          "surface": "ade",
+          "type": "suffix",
+          "id": "ade"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "sex"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "sex",
+          "id": "sex",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix",
+            "suffix"
+          ],
+          "df": 2,
+          "is_master_word": true
+        },
+        {
+          "surface": "cap",
+          "id": "cap",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "ade",
+          "id": "ade",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": 2,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Blend of sex + escapade."
+    },
+    {
+      "word": "stander",
+      "seg": "stand|er",
+      "parts": [
+        {
+          "surface": "stand",
+          "type": "root",
+          "id": "stand"
+        },
+        {
+          "surface": "er",
+          "type": "suffix",
+          "id": "er"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [
+        "stand"
+      ],
+      "etym_root_hits": [
+        "stand"
+      ],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "stand",
+          "id": "stand",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "er",
+          "id": "er",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Proto-Germanic *standaną Proto-West Germanic *standan Old English standan Middle English stonden English stand Proto-Indo-European *-eh₂ Proto-Indo-European *-os? Proto-Indo-European *-o- Proto-Indo-European *-so- Proto-Indo-European *-eh₂s"
+    },
+    {
+      "word": "techy",
+      "seg": "tech|y",
+      "parts": [
+        {
+          "surface": "tech",
+          "type": "root",
+          "id": "tech"
+        },
+        {
+          "surface": "y",
+          "type": "suffix",
+          "id": "y"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "tech",
+          "id": "tech",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "y",
+          "id": "y",
+          "type": "suffix",
+          "types_in_entries": [
+            "letter",
+            "suffix"
+          ],
+          "df": 102,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Variant of tetchy, of uncertain etymology."
+    },
+    {
+      "word": "ulteriority",
+      "seg": "ulterior|ity",
+      "parts": [
+        {
+          "surface": "ulterior",
+          "type": "root",
+          "id": "ulterior"
+        },
+        {
+          "surface": "ity",
+          "type": "suffix",
+          "id": "ity"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": false,
+      "etym_plus": 0,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "ulterior",
+          "id": "ulterior",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ity",
+          "id": "ity",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": ""
+    },
+    {
+      "word": "undrinkable",
+      "seg": "un|drink|able",
+      "parts": [
+        {
+          "surface": "un",
+          "type": "prefix",
+          "id": "un"
+        },
+        {
+          "surface": "drink",
+          "type": "root",
+          "id": "drink"
+        },
+        {
+          "surface": "able",
+          "type": "suffix",
+          "id": "able"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "un",
+          "id": "un",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": null,
+          "is_master_word": false
+        },
+        {
+          "surface": "drink",
+          "id": "drink",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "able",
+          "id": "able",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "Proto-Indo-European *né Proto-Indo-European *n̥- Proto-Germanic *un- Proto-West Germanic *un- Old English un- Middle English un- English un- English drinkable English undrinkable From un- + drinkable."
+    },
+    {
+      "word": "unoriginality",
+      "seg": "unoriginal|ity",
+      "parts": [
+        {
+          "surface": "unoriginal",
+          "type": "root",
+          "id": "unoriginal"
+        },
+        {
+          "surface": "ity",
+          "type": "suffix",
+          "id": "ity"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "unoriginal",
+          "id": "unoriginal",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ity",
+          "id": "ity",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Proto-Indo-European *né Proto-Indo-European *n̥- Proto-Germanic *un- Proto-West Germanic *un- Old English un- Middle English un- English un- English originality English unoriginality From un- + originality."
+    },
+    {
+      "word": "upholster",
+      "seg": "up|hol|ster",
+      "parts": [
+        {
+          "surface": "up",
+          "type": "prefix",
+          "id": "up"
+        },
+        {
+          "surface": "hol",
+          "type": "root",
+          "id": "hol"
+        },
+        {
+          "surface": "ster",
+          "type": "suffix",
+          "id": "ster"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "ster"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "up",
+          "id": "up",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 15,
+          "is_master_word": true
+        },
+        {
+          "surface": "hol",
+          "id": "hol",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": false
+        },
+        {
+          "surface": "ster",
+          "id": "ster",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "Back-formation from upholsterer (“tradesman who finishes furniture”), from Middle English upholdester, variant of Middle English upholder (“dealer in small goods”), from upholden (“to repair, uphold”); equivalent to uphold + -ster."
+    },
+    {
+      "word": "wastebin",
+      "seg": "waste|bin",
+      "parts": [
+        {
+          "surface": "waste",
+          "type": "root",
+          "id": "waste"
+        },
+        {
+          "surface": "bin",
+          "type": "root",
+          "id": "bin"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "waste",
+        "bin"
+      ],
+      "etym_root_hits": [
+        "waste",
+        "bin"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "waste",
+          "id": "waste",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "bin",
+          "id": "bin",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From waste + bin."
+    },
+    {
+      "word": "xanthophyll",
+      "seg": "xantho|phyll",
+      "parts": [
+        {
+          "surface": "xantho",
+          "type": "root",
+          "id": "xantho"
+        },
+        {
+          "surface": "phyll",
+          "type": "suffix",
+          "id": "phyll.suffix"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "xantho",
+        "phyll"
+      ],
+      "etym_root_hits": [
+        "xantho"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "xantho",
+          "id": "xantho",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": false
+        },
+        {
+          "surface": "phyll",
+          "id": "phyll.suffix",
+          "type": "suffix",
+          "types_in_entries": [
+            "root",
+            "suffix"
+          ],
+          "df": 2,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From xantho- + -phyll."
+    },
+    {
+      "word": "xylophonist",
+      "seg": "xylo|phon|ist",
+      "parts": [
+        {
+          "surface": "xylo",
+          "type": "prefix",
+          "id": "xylo"
+        },
+        {
+          "surface": "phon",
+          "type": "root",
+          "id": "phon"
+        },
+        {
+          "surface": "ist",
+          "type": "suffix",
+          "id": "ist"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "ist"
+      ],
+      "etym_root_hits": [],
+      "etym_compose_match": false,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "xylo",
+          "id": "xylo",
+          "type": "prefix",
+          "types_in_entries": [
+            "prefix"
+          ],
+          "df": 1,
+          "is_master_word": false
+        },
+        {
+          "surface": "phon",
+          "id": "phon",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": null,
+          "is_master_word": true
+        },
+        {
+          "surface": "ist",
+          "id": "ist",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "English xylophone Proto-Indo-European *-id- Proto-Indo-European *-yéti Proto-Indo-European *-idyéti Proto-Hellenic *-íd͏̌d͏̌ō Ancient Greek -ῐ́ζω (-ĭ́zō) Proto-Hellenic *-tās Ancient Greek -τής (-tḗs) Ancient Greek -ῐστής (-ĭstḗs)bor."
+    },
+    {
+      "word": "yardmaster",
+      "seg": "yard|master",
+      "parts": [
+        {
+          "surface": "yard",
+          "type": "root",
+          "id": "yard"
+        },
+        {
+          "surface": "master",
+          "type": "root",
+          "id": "master"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "yard",
+        "master"
+      ],
+      "etym_root_hits": [
+        "yard",
+        "master"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "yard",
+          "id": "yard",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "master",
+          "id": "master",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "From yard + master."
+    },
+    {
+      "word": "yellowish",
+      "seg": "yellow|ish",
+      "parts": [
+        {
+          "surface": "yellow",
+          "type": "root",
+          "id": "yellow"
+        },
+        {
+          "surface": "ish",
+          "type": "suffix",
+          "id": "ish"
+        }
+      ],
+      "n_parts": 2,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [
+        "yellow",
+        "ish"
+      ],
+      "etym_root_hits": [
+        "yellow"
+      ],
+      "etym_compose_match": true,
+      "etym_parts_equal": true,
+      "part_detail": [
+        {
+          "surface": "yellow",
+          "id": "yellow",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "ish",
+          "id": "ish",
+          "type": "suffix",
+          "types_in_entries": [
+            "suffix"
+          ],
+          "df": null,
+          "is_master_word": false
+        }
+      ],
+      "etym_first": "From Middle English ȝelowisch;"
+    },
+    {
+      "word": "zestfully",
+      "seg": "zest|full|y",
+      "parts": [
+        {
+          "surface": "zest",
+          "type": "root",
+          "id": "zest"
+        },
+        {
+          "surface": "full",
+          "type": "root",
+          "id": "full"
+        },
+        {
+          "surface": "y",
+          "type": "suffix",
+          "id": "y"
+        }
+      ],
+      "n_parts": 3,
+      "has_etym": true,
+      "etym_plus": 1,
+      "etym_part_hits": [],
+      "etym_root_hits": [],
+      "etym_compose_match": true,
+      "etym_parts_equal": false,
+      "part_detail": [
+        {
+          "surface": "zest",
+          "id": "zest",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 1,
+          "is_master_word": true
+        },
+        {
+          "surface": "full",
+          "id": "full",
+          "type": "root",
+          "types_in_entries": [
+            "root"
+          ],
+          "df": 2,
+          "is_master_word": true
+        },
+        {
+          "surface": "y",
+          "id": "y",
+          "type": "suffix",
+          "types_in_entries": [
+            "letter",
+            "suffix"
+          ],
+          "df": 102,
+          "is_master_word": true
+        }
+      ],
+      "etym_first": "English zestful Middle English -ly English -ly English zestfully From zestful + -ly."
+    }
+  ],
+  "assessment": {
+    "reviewed": 40,
+    "wrong": 7,
+    "error_rate": 0.175,
+    "error_rate_ci95": [
+      0.057,
+      0.293
+    ],
+    "error_types": {
+      "同形异源": 3,
+      "缺词素": 2,
+      "整词祖先": 1,
+      "其他": 1
+    },
+    "wrong_words": [
+      "anticipant",
+      "cantillate",
+      "phony",
+      "sexcapade",
+      "techy",
+      "upholster",
+      "zestfully"
+    ],
+    "verdicts": [
+      {
+        "word": "abactinal",
+        "seg": "ab|actin|al",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "ab- + actin(射线) + -al，切分与构词一致",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "anticipant",
+        "seg": "anti|cip|ant",
+        "verdict": "wrong",
+        "error_type": "同形异源",
+        "note": "拉丁 anticipare = ante- + capere；anti- 是无关前缀的借形",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "bewildered",
+        "seg": "be|wilder|ed",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "be- + wilder + -ed",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "cantillate",
+        "seg": "can|till|ate",
+        "verdict": "wrong",
+        "error_type": "缺词素",
+        "note": "拉丁 cantillare = cant-(唱) + -ill- + -are；cant- 未入库，DP 借 can+till",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "comradely",
+        "seg": "comrade|ly",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 comrade + -ly",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "dactylic",
+        "seg": "dactyl|ic",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "dactyl + -ic",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "detox",
+        "seg": "de|tox",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "detoxification 截短，de- + tox- 成立",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "dogmatically",
+        "seg": "dogmatical|ly",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "dogmatical + -ly",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "epigastric",
+        "seg": "epi|gastr|ic",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "epi- + gastr- + -ic",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "fiercely",
+        "seg": "fierce|ly",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "fierce + -ly",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "gadgetry",
+        "seg": "gadget|ry",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 gadget + -ry",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "halfbeak",
+        "seg": "half|beak",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 half + beak",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "homocyclic",
+        "seg": "homo|cycl|ic",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "homo- + cycl- + -ic",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "immunological",
+        "seg": "immuno|log|ical",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "immuno- + -log- + -ical",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "insertion",
+        "seg": "in|ser|tion",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "in- + ser-(serere 连接) + -tion，分解与拉丁构词一致",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "keenly",
+        "seg": "keen|ly",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 equivalent to keen + -ly",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "lightproof",
+        "seg": "light|proof",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 light + -proof",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "macroscopically",
+        "seg": "macro|scopic|ally",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "macro- + scopic + -ally",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "memorialize",
+        "seg": "memorial|ize",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "memorial + -ize",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "mitotic",
+        "seg": "mit|otic",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "mit(os) + -otic 的标准分解",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "nailfile",
+        "seg": "nail|file",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "nail + file 复合",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "obliteration",
+        "seg": "ob|liter|ation",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "ob- + liter(字母) + -ation",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "overrun",
+        "seg": "over|run",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 over- + run",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "phony",
+        "seg": "phon|y",
+        "verdict": "wrong",
+        "error_type": "同形异源",
+        "note": "phony 源自 fawney(假戒指)，与 phon-(声音) 无关",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "preconcerted",
+        "seg": "pre|concert|ed",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 pre- + concerted",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "quadraphony",
+        "seg": "quadra|phon|y",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 quadra- + -phony",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "reuse",
+        "seg": "re|use",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 re- + use",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "sexcapade",
+        "seg": "sex|cap|ade",
+        "verdict": "wrong",
+        "error_type": "缺词素",
+        "note": "blend of sex + escapade；escapade 未入库，DP 借 cap- 拼凑",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "stander",
+        "seg": "stand|er",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "stand + -er",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "techy",
+        "seg": "tech|y",
+        "verdict": "wrong",
+        "error_type": "同形异源",
+        "note": "techy 是 tetchy 的变体，与 tech(技术) 无关",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "ulteriority",
+        "seg": "ulterior|ity",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "ulterior + -ity",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "undrinkable",
+        "seg": "un|drink|able",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "un- + drink + -able，与 un- + drinkable 等价",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "unoriginality",
+        "seg": "unoriginal|ity",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "unoriginal + -ity",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "upholster",
+        "seg": "up|hol|ster",
+        "verdict": "wrong",
+        "error_type": "整词祖先",
+        "note": "upholsterer 逆向构词；非 up- + hol- + -ster，词源式 uphold + -ster 拼不回原词",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "wastebin",
+        "seg": "waste|bin",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 waste + bin",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "xanthophyll",
+        "seg": "xantho|phyll",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 xantho- + -phyll",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "xylophonist",
+        "seg": "xylo|phon|ist",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "xylo- + phon- + -ist",
+        "etym_parts_equal": false
+      },
+      {
+        "word": "yardmaster",
+        "seg": "yard|master",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "词源明写 yard + master",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "yellowish",
+        "seg": "yellow|ish",
+        "verdict": "ok",
+        "error_type": "",
+        "note": "yellow + -ish",
+        "etym_parts_equal": true
+      },
+      {
+        "word": "zestfully",
+        "seg": "zest|full|y",
+        "verdict": "wrong",
+        "error_type": "其他",
+        "note": "zestful + -ly；DP 把 -ful 吃成独立词 full，词形错配",
+        "etym_parts_equal": false
+      }
+    ],
+    "projection": {
+      "usable_rate": 0.825,
+      "usable_rate_ci95": [
+        0.707,
+        0.943
+      ],
+      "safe_publish_point": 9495,
+      "safe_publish_range": [
+        8140,
+        10850
+      ],
+      "words_after": 15585,
+      "tier1_parts_equal": 3921,
+      "tier1_sample": 14,
+      "tier1_sample_wrong": 0,
+      "tier2_rest": 7588,
+      "tier2_sample": 26,
+      "tier2_sample_wrong": 7
+    },
+    "recommendation": {
+      "tier1": "词源原文的「A + B」构词式与 DP 切分部件集合完全一致（3921 条，样本 14/14 正确）：可作为 word_parts 直接发布，evidence_kind='etym_compose'，附词源 quote。",
+      "tier2": "其余 7588 条（样本 7/26 错切）：不发布到 words，只保留 research 表做探源展示；若要发须先补词素条目或引入模板证据。",
+      "condition": "发布前置硬条件：morphemes_json 非空（已有）+ 零残留（本轮口径）+ 词源构词式全等（新增）。仅靠 DP 零残留不够——样本里 phony/techy/anticipant 全是零残留错切。",
+      "note_on_14134": "DXK-67 报的 14,134 与本次 11,509 口径不同：本次要求「零残留 + ≥1 root」（更严）。放宽到现行残留门（research.residue_ok）为 17,927 条。"
+    }
+  }
+}
