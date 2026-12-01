@@ -14,11 +14,10 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（34）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| monism | noun |  | **mon** + ism |
 | monomer | noun |  | **mono** + m + er |
 | monopoly | noun |  | **mono** + poly |
 | monorail | n. | 单轨铁路 | **mono** + rail |
@@ -38,8 +37,6 @@
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
 | monophonic | adj |  | **mono** + phon + ic |
 | monohydrate | noun |  | **mono** + hydr + ate |
-| sermon | noun |  | ser + **mon** |
-| monarch | noun |  | **mon** + arch |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
 | monoplane | adj |  | **mono** + plane |

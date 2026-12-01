@@ -74,14 +74,21 @@ def load_catalog(con: sqlite3.Connection) -> list[tuple[str, str, str]]:
     items: list[tuple[str, str, str]] = []
     for row in rows:
         forms = [row["form"]]
+        extra: dict = {}
         try:
             extra = json.loads(row["extra_json"] or "{}")
             forms += extra.get("variants", []) or []
         except Exception:
-            pass
+            extra = {}
+        df = extra.get("df")
         for f in forms:
             f = str(f).strip().strip("-").lower()
-            if len(f) < 2 or " " in f or not f.isalpha():
+            if len(f) < 2:
+                # 单字母后缀 s / y（df 43 / 102）必须进 catalog，
+                # 否则 marbles → marble|s 会被算成「1 个真词素」而误挡（维护者 2026-12-01）
+                if not (f in ("s", "y") and row["type"] == "suffix" and (df is None or df >= 30)):
+                    continue
+            if " " in f or not f.isalpha():
                 continue
             if row["type"] == "root" and f in affix_forms:
                 continue  # 类型约束：与词缀同形者不得当 root
@@ -175,13 +182,34 @@ def residue_stats(pieces: list[dict], word: str) -> tuple[int, int, float]:
     return longest, total, total / max(len(word), 1)
 
 
-def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.30) -> tuple[bool, str]:
-    """最小残留约束（维护者 2026-12-01 修订）：
+VOWELS = set("aeiouy")
+
+
+def residue_ok(
+    pieces: list[dict],
+    word: str,
+    max_link: int = 3,
+    max_ratio: float = 0.30,
+    min_morphemes: int = 2,
+) -> tuple[bool, str]:
+    """最小残留约束（维护者 2026-12-01 二次修订）：
+    - 非元音单字母残留一律拒（只允许 a/e/i/o/u/y 当连接段）；
+    - 真词素（有 id 的部件）必须 ≥2；
     - 任一未匹配段 ≥3 个字母 → 拒；
-    - 全词残留 ≥ 词长 50% → 拒；
-    - 单字母连接段（-l-、连接元音）属正常构词现象，不计入总残留。
+    - 全词残留 ≥ 词长 30% → 拒；
+    - 元音单字母连接段（-l-、-o-）属正常构词现象，不计入总残留。
+
+    单靠「单字母 link 计入残留」挡不住 heat（1/4=25% < 30%），
+    要挡的是「非元音单字母」，不是「单字母」。
     """
     links = [p for p in pieces if not p.get("id")]
+    morphemes = [p for p in pieces if p.get("id")]
+    for p in links:
+        s = str(p.get("surface", ""))
+        if len(s) == 1 and s.lower() not in VOWELS:
+            return False, "非元音单字母残留（%s）" % s
+    if len(morphemes) < min_morphemes:
+        return False, "真词素不足（%d < %d）" % (len(morphemes), min_morphemes)
     longest = max((len(str(p.get("surface", ""))) for p in links), default=0)
     total = sum(len(str(p.get("surface", ""))) for p in links if len(str(p.get("surface", ""))) > 1)
     ratio = total / max(len(word), 1)

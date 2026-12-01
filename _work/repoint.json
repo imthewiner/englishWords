@@ -1,0 +1,141 @@
+{
+  "rows_scanned": 11710,
+  "changed": 155,
+  "changed_sample": [
+    {
+      "word_id": 411,
+      "seq": 1,
+      "surface": "gram",
+      "kind": "root",
+      "old": "graph",
+      "new": "gram.root"
+    },
+    {
+      "word_id": 433,
+      "seq": 0,
+      "surface": "al",
+      "kind": "prefix",
+      "old": "ad",
+      "new": "al.prefix"
+    },
+    {
+      "word_id": 454,
+      "seq": 0,
+      "surface": "mon",
+      "kind": "root",
+      "old": "mono",
+      "new": "mon.root"
+    },
+    {
+      "word_id": 479,
+      "seq": 1,
+      "surface": "mon",
+      "kind": "root",
+      "old": "mono",
+      "new": "mon.root"
+    },
+    {
+      "word_id": 487,
+      "seq": 1,
+      "surface": "gram",
+      "kind": "root",
+      "old": "graph",
+      "new": "gram.root"
+    },
+    {
+      "word_id": 514,
+      "seq": 0,
+      "surface": "al",
+      "kind": "prefix",
+      "old": "ad",
+      "new": "al.prefix"
+    },
+    {
+      "word_id": 532,
+      "seq": 2,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    },
+    {
+      "word_id": 545,
+      "seq": 3,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    },
+    {
+      "word_id": 557,
+      "seq": 2,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    },
+    {
+      "word_id": 658,
+      "seq": 0,
+      "surface": "al",
+      "kind": "prefix",
+      "old": "ad",
+      "new": "al.prefix"
+    },
+    {
+      "word_id": 658,
+      "seq": 2,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    },
+    {
+      "word_id": 659,
+      "seq": 0,
+      "surface": "mon",
+      "kind": "root",
+      "old": "mono",
+      "new": "mon.root"
+    },
+    {
+      "word_id": 790,
+      "seq": 3,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    },
+    {
+      "word_id": 880,
+      "seq": 2,
+      "surface": "gram",
+      "kind": "root",
+      "old": "graph",
+      "new": "gram.root"
+    },
+    {
+      "word_id": 885,
+      "seq": 1,
+      "surface": "meter",
+      "kind": "root",
+      "old": "metr",
+      "new": "meter.root"
+    }
+  ],
+  "one_to_many_keys": 1,
+  "one_to_many_rows": 72,
+  "one_to_many_detail": [
+    {
+      "surface": "in",
+      "kind": "prefix",
+      "rows": 72
+    }
+  ],
+  "no_target_keys": 28,
+  "no_target_rows": 182,
+  "many_to_one_entries": 0,
+  "many_to_one_detail": [],
+  "backup": "_work/backups/etymology.db.bak-20261201-213019",
+  "rows_after_check": 11710
+}
