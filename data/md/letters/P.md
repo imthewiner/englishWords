@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [pachy](pachy.root.md) — 
 - [pachyderm](pachyderm.md) — 
 - [pacific](pacific.md) — 
 - [pack](pack.md) — 
@@ -41,6 +42,7 @@
 - [palatability](palatability.md) — 
 - [palatal](palatal.md) — 
 - [pale](pale.md) — 
+- [paleo](paleo.root.md) — 
 - [pallium](pallium.md) — 
 - [palm](palm.md) — 
 - [pamp](pamp.md) — 
@@ -49,6 +51,7 @@
 - [panegyric](panegyric.md) — 
 - [pantaloon](pantaloon.md) — 
 - [paper](paper.md) — 
+- [para](para.root.md) — 
 - [paraboloid](paraboloid.md) — 
 - [paragraph](paragraph.md) — 
 - [parallel](parallel.md) — 
@@ -122,6 +125,7 @@
 - [perceivable](perceivable.md) — 
 - [perceiving](perceiving.md) — 
 - [perch](perch.md) — 
+- [peri](peri.root.md) — 
 - [perilous](perilous.md) — 
 - [perineal](perineal.md) — 
 - [peripatetic](peripatetic.md) — 
@@ -185,6 +189,7 @@
 - [physio](physio.md) — 
 - [physiology](physiology.md) — 
 - [physis](physis.md) — 
+- [phyto](phyto.root.md) — 
 - [pi](pi.md) — 
 - [pick](pick.md) — 
 - [pictograph](pictograph.md) — 
@@ -218,6 +223,7 @@
 - [plane](plane.md) — 
 - [planet](planet.md) — 
 - [plankton](plankton.md) — 
+- [plano](plano.root.md) — 
 - [plant](plant.md) — 
 - [plasia](plasia.md) — 
 - [plasm](plasm.md) — 
@@ -286,6 +292,7 @@
 - [position](position.md) — 
 - [possess](possess.md) — 
 - [possible](possible.md) — 
+- [post](post.root.md) — 
 - [posterior](posterior.md) — 
 - [postulation](postulation.md) — 
 - [pot](pot.md) — 
@@ -390,6 +397,7 @@
 - [pseud](pseud.md) — 假的；虚假
 - [pseudo](pseudo.md) — 
 - [psych](psych.md) — 呼吸；灵魂
+- [psycho](psycho.root.md) — 
 - [psychoactive](psychoactive.md) — 
 - [psychological](psychological.md) — 
 - [psychro](psychro.md) — 
@@ -415,6 +423,9 @@
 - [put](put.md) — 
 - [putrid](putrid.md) — 
 - [puzzle](puzzle.md) — 
+- [pyelo](pyelo.root.md) — 
+- [pyo](pyo.root.md) — 
 - [pyr](pyr.md) — 
 - [pyramidic](pyramidic.md) — 
 - [pyrite](pyrite.md) — 
+- [pyro](pyro.root.md) — 

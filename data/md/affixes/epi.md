@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | epicentre | verb |  | **epi** + centre |
 | epiphysis | noun |  | **epi** + physis |
 | epidermis | noun |  | **epi** + dermis |
+| epilithic | adj |  | **epi** + lith + ic |
 | epigenesis | noun |  | **epi** + genesis |
 | epimorphic | adj |  | **epi** + morphic |
 | epicanthus | noun |  | **epi** + canthus |

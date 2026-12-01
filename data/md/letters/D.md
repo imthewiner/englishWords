@@ -52,8 +52,10 @@
 - [dean](dean.md) — 
 - [death](death.md) — 
 - [debauch](debauch.md) — 
+- [deca](deca.root.md) — 
 - [decant](decant.md) — 
 - [decay](decay.md) — 
+- [deci](deci.root.md) — 
 - [decimal](decimal.md) — 
 - [deciphered](deciphered.md) — 
 - [deck](deck.md) — 
@@ -95,6 +97,8 @@
 - [derisive](derisive.md) — 
 - [derivative](derivative.md) — 
 - [derived](derived.md) — 
+- [derm](derm.root.md) — 
+- [derma](derma.root.md) — 
 - [dermatous](dermatous.md) — 
 - [dermia](dermia.md) — 
 - [dermic](dermic.md) — 
@@ -125,6 +129,7 @@
 - [devour](devour.md) — 
 - [dew](dew.md) — 
 - [dextrous](dextrous.md) — 
+- [dia](dia.root.md) — 
 - [diabetic](diabetic.md) — 
 - [diaconate](diaconate.md) — 
 - [dialect](dialect.md) — 
@@ -154,6 +159,7 @@
 - [direct](direct.md) — 
 - [directive](directive.md) — 
 - [direful](direful.md) — 
+- [dis](dis.root.md) — 
 - [disappear](disappear.md) — 
 - [disavow](disavow.md) — 
 - [disband](disband.md) — 
@@ -243,4 +249,5 @@
 - [dweller](dweller.md) — 
 - [dwelling](dwelling.md) — 
 - [dynamo](dynamo.md) — 
+- [dys](dys.root.md) — 
 - [dystrophy](dystrophy.md) — 

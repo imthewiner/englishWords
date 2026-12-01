@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（96）
+## 相关单词（100）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,10 @@
 | boylike | adj |  | boy + **like** |
 | saclike | adj |  | sac + **like** |
 | furlike | adj |  | fur + **like** |
+| dislike | noun |  | dis + **like** |
+| liplike | adj |  | lip + **like** |
+| moblike | adj |  | mob + **like** |
+| godlike | adj |  | god + **like** |
 | treelike | adj |  | tree + **like** |
 | hornlike | adj |  | horn + **like** |
 | headlike | adj |  | head + **like** |

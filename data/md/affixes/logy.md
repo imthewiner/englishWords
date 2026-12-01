@@ -9,15 +9,20 @@
 ## 演变链
 
 
-## 相关单词（31）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| myology | noun |  | myo + **logy** |
+| neology | noun |  | neo + **logy** |
 | zymology | noun |  | zymo + **logy** |
 | ethology | noun |  | etho + **logy** |
 | agrology |  |  | agro + **logy** |
 | serology | noun |  | sero + **logy** |
 | virology | noun |  | viro + **logy** |
+| cytology | noun |  | cyto + **logy** |
+| aerology | noun |  | aero + **logy** |
+| fetology | noun |  | feto + **logy** |
 | histology | noun |  | histo + **logy** |
 | tetralogy | noun |  | tetra + **logy** |
 | necrology | noun |  | necro + **logy** |
@@ -29,6 +34,9 @@
 | tribology | noun |  | tribo + **logy** |
 | nephology | noun |  | nepho + **logy** |
 | phycology | noun |  | phyco + **logy** |
+| ethnology | noun |  | ethno + **logy** |
+| chirology | noun |  | chiro + **logy** |
+| paleology | noun |  | paleo + **logy** |
 | cryptology | noun |  | crypto + **logy** |
 | seismology | noun |  | seismo + **logy** |
 | craniology | noun |  | cranio + **logy** |

@@ -1,30 +1,40 @@
 {
   "source": "_work/tpl_affix.jsonl",
   "rows": 5932,
-  "min_df": 2,
-  "root_min_df": 2,
-  "df1_bound_only": true,
+  "min_df": 1,
+  "root_min_df": 1,
+  "df1_bound_only": false,
   "master_words": 68251,
-  "entries_new": 557,
+  "entries_new": 85,
   "entries_new_by_type": {
-    "root": 429,
-    "prefix": 82,
+    "prefix": 39,
     "suffix": 46
   },
-  "entries_new_df1_roots": 429,
-  "words_now": 2566,
-  "publishable": 468,
-  "words_after": 3034,
+  "entries_new_df1_roots": 0,
+  "words_now": 6090,
+  "publishable": 161,
+  "words_after": 6251,
   "blocked": {
-    "已在 words": 2188,
-    "部件未建档": 3032,
-    "类型与位置冲突": 80,
-    "无 root": 147,
+    "已在 words": 5712,
+    "部件未建档": 18,
+    "无 root": 24,
     "部件含非字母": 17
   },
-  "blocked_df1_only_words": 3030,
-  "blocked_forms": 3067,
+  "blocked_df1_only_words": 4,
+  "blocked_forms": 34,
   "top_blocked_parts": [
+    {
+      "part": "be",
+      "blocked_words": 2,
+      "df": 37,
+      "type": "prefix"
+    },
+    {
+      "part": "in",
+      "blocked_words": 2,
+      "df": 79,
+      "type": "prefix"
+    },
     {
       "part": "o",
       "blocked_words": 2,
@@ -32,312 +42,318 @@
       "type": "root"
     },
     {
-      "part": "articulation",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "part": "an",
+      "blocked_words": 2,
+      "df": 13,
+      "type": "prefix"
     },
     {
-      "part": "bide",
+      "part": "t",
       "blocked_words": 1,
       "df": 1,
-      "type": "root"
+      "type": "suffix"
     },
     {
-      "part": "abolition",
+      "part": "n",
       "blocked_words": 1,
       "df": 1,
-      "type": "root"
+      "type": "suffix"
     },
     {
-      "part": "abort",
+      "part": "di",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 15,
+      "type": "prefix"
     },
     {
-      "part": "broach",
+      "part": "oo",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 3,
+      "type": "prefix"
     },
     {
-      "part": "abrupt",
+      "part": "ic",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 91,
+      "type": "suffix"
     },
     {
-      "part": "abstract",
+      "part": "k",
       "blocked_words": 1,
       "df": 1,
-      "type": "root"
+      "type": "suffix"
     },
     {
-      "part": "absurd",
+      "part": "bi",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 39,
+      "type": "prefix"
     },
     {
-      "part": "abysm",
+      "part": "up",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 15,
+      "type": "prefix"
     },
     {
-      "part": "abyss",
+      "part": "en",
       "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "df": 32,
+      "type": "prefix"
     },
     {
-      "part": "accept",
+      "part": "i",
       "blocked_words": 1,
       "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "accident",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "proportional",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "hardware",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "skill",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "abut",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "music",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "rout",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
-    },
-    {
-      "part": "nine",
-      "blocked_words": 1,
-      "df": 1,
-      "type": "root"
+      "type": "suffix"
     }
   ],
   "blocked_parts_df_ge_2": [
     {
+      "part": "be",
+      "blocked_words": 2,
+      "df": 37,
+      "type": "prefix"
+    },
+    {
+      "part": "in",
+      "blocked_words": 2,
+      "df": 79,
+      "type": "prefix"
+    },
+    {
       "part": "o",
       "blocked_words": 2,
       "df": 2,
       "type": "root"
+    },
+    {
+      "part": "an",
+      "blocked_words": 2,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "di",
+      "blocked_words": 1,
+      "df": 15,
+      "type": "prefix"
+    },
+    {
+      "part": "oo",
+      "blocked_words": 1,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "ic",
+      "blocked_words": 1,
+      "df": 91,
+      "type": "suffix"
+    },
+    {
+      "part": "bi",
+      "blocked_words": 1,
+      "df": 39,
+      "type": "prefix"
+    },
+    {
+      "part": "up",
+      "blocked_words": 1,
+      "df": 15,
+      "type": "prefix"
+    },
+    {
+      "part": "en",
+      "blocked_words": 1,
+      "df": 32,
+      "type": "prefix"
     }
   ],
   "selfcheck": [
     {
-      "word": "abdominous",
+      "word": "acrogen",
       "parts": [
-        "abdomin(root)",
-        "ous(suffix)"
+        "acro(root)",
+        "gen(suffix)"
       ],
-      "root": "abdomin",
+      "root": "acro.root",
       "evidence": "template"
     },
     {
-      "word": "bacteremia",
+      "word": "blastoma",
       "parts": [
-        "bacter(root)",
-        "emia(suffix)"
+        "blast(root)",
+        "oma(suffix)"
       ],
-      "root": "bacter",
+      "root": "blast.root",
       "evidence": "template"
     },
     {
-      "word": "caesarean",
+      "word": "cacogenic",
       "parts": [
-        "caesar(root)",
-        "ean(suffix)"
-      ],
-      "root": "caesar",
-      "evidence": "template"
-    },
-    {
-      "word": "dactylomegaly",
-      "parts": [
-        "dactylo(root)",
-        "megaly(suffix)"
-      ],
-      "root": "dactylo",
-      "evidence": "template"
-    },
-    {
-      "word": "eaves",
-      "parts": [
-        "eave(root)",
-        "s(suffix)"
-      ],
-      "root": "eave",
-      "evidence": "template"
-    },
-    {
-      "word": "farseeing",
-      "parts": [
-        "farsee(root)",
-        "ing(suffix)"
-      ],
-      "root": "farsee",
-      "evidence": "template"
-    },
-    {
-      "word": "galactocele",
-      "parts": [
-        "galacto(root)",
-        "cele(suffix)"
-      ],
-      "root": "galacto",
-      "evidence": "template"
-    },
-    {
-      "word": "haplotype",
-      "parts": [
-        "haplo(root)",
-        "type(suffix)"
-      ],
-      "root": "haplo",
-      "evidence": "template"
-    },
-    {
-      "word": "iatrogenic",
-      "parts": [
-        "iatro(root)",
+        "caco(root)",
         "genic(suffix)"
       ],
-      "root": "iatro",
+      "root": "caco.root",
       "evidence": "template"
     },
     {
-      "word": "jackanapes",
+      "word": "decagon",
       "parts": [
-        "jackanape(root)",
-        "s(suffix)"
+        "deca(root)",
+        "gon(suffix)"
       ],
-      "root": "jackanape",
+      "root": "deca.root",
       "evidence": "template"
     },
     {
-      "word": "kafkaesque",
+      "word": "ectoblast",
       "parts": [
-        "kafka(root)",
-        "esque(suffix)"
+        "ecto(root)",
+        "blast(suffix)"
       ],
-      "root": "kafka",
+      "root": "ecto.root",
       "evidence": "template"
     },
     {
-      "word": "langlaufer",
+      "word": "fetology",
       "parts": [
-        "langlauf(root)",
-        "er(suffix)"
+        "feto(root)",
+        "logy(suffix)"
       ],
-      "root": "langlauf",
+      "root": "feto.root",
       "evidence": "template"
     },
     {
-      "word": "macrencephalic",
+      "word": "godless",
       "parts": [
-        "macr(prefix)",
-        "encephalic(root)"
+        "god(root)",
+        "less(suffix)"
       ],
-      "root": "encephalic",
+      "root": "god.root",
       "evidence": "template"
     },
     {
-      "word": "natrolite",
+      "word": "haemostat",
       "parts": [
-        "natro(root)",
-        "lite(suffix)"
+        "haemo(root)",
+        "stat(suffix)"
       ],
-      "root": "natro",
+      "root": "haemo.root",
       "evidence": "template"
     },
     {
-      "word": "ochlocracy",
+      "word": "idiolatry",
       "parts": [
-        "ochlo(root)",
+        "idio(root)",
+        "latry(suffix)"
+      ],
+      "root": "idio.root",
+      "evidence": "template"
+    },
+    {
+      "word": "likewise",
+      "parts": [
+        "like(root)",
+        "wise(suffix)"
+      ],
+      "root": "like.root",
+      "evidence": "template"
+    },
+    {
+      "word": "macrophage",
+      "parts": [
+        "macro(root)",
+        "phage(suffix)"
+      ],
+      "root": "macro.root",
+      "evidence": "template"
+    },
+    {
+      "word": "neolith",
+      "parts": [
+        "neo(root)",
+        "lith(suffix)"
+      ],
+      "root": "neo.root",
+      "evidence": "template"
+    },
+    {
+      "word": "offing",
+      "parts": [
+        "off(root)",
+        "ing(suffix)"
+      ],
+      "root": "off.root",
+      "evidence": "template"
+    },
+    {
+      "word": "pachyderma",
+      "parts": [
+        "pachy(root)",
+        "derma(suffix)"
+      ],
+      "root": "pachy.root",
+      "evidence": "template"
+    },
+    {
+      "word": "sexless",
+      "parts": [
+        "sex(root)",
+        "less(suffix)"
+      ],
+      "root": "sex.root",
+      "evidence": "template"
+    },
+    {
+      "word": "theocracy",
+      "parts": [
+        "theo(root)",
         "cracy(suffix)"
       ],
-      "root": "ochlo",
+      "root": "theo.root",
       "evidence": "template"
     },
     {
-      "word": "pachydermatous",
+      "word": "urocele",
       "parts": [
-        "pachy(prefix)",
-        "dermatous(root)"
+        "uro(root)",
+        "cele(suffix)"
       ],
-      "root": "dermatous",
+      "root": "uro.root",
       "evidence": "template"
     },
     {
-      "word": "quadriceps",
+      "word": "vasotomy",
       "parts": [
-        "quadri(root)",
-        "ceps(suffix)"
+        "vaso(root)",
+        "tomy(suffix)"
       ],
-      "root": "quadri",
+      "root": "vaso.root",
       "evidence": "template"
     },
     {
-      "word": "reimburse",
+      "word": "wearable",
       "parts": [
-        "re(prefix)",
-        "imburse(root)"
+        "wear(root)",
+        "able(suffix)"
       ],
-      "root": "imburse",
+      "root": "wear.root",
       "evidence": "template"
     },
     {
-      "word": "salpingitis",
+      "word": "xenolith",
       "parts": [
-        "salping(root)",
-        "itis(suffix)"
+        "xeno(root)",
+        "lith(suffix)"
       ],
-      "root": "salping",
-      "evidence": "template"
-    },
-    {
-      "word": "tachymeter",
-      "parts": [
-        "tachy(root)",
-        "meter(root)"
-      ],
-      "root": "tachy",
+      "root": "xeno.root",
       "evidence": "template"
     }
   ],
-  "backup": "_work/backups/etymology.db.bak-20261201-200106",
-  "entries_added": 557,
-  "words_added": 468,
-  "entries_after": 1897
+  "backup": "_work/backups/etymology.db.bak-20261201-225914",
+  "entries_added": 85,
+  "words_added": 161,
+  "entries_after": 5361
 }

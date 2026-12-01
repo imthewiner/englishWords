@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| adenomegaly |  |  | adeno + **megaly** |
 | splenomegaly | noun |  | spleno + **megaly** |
 | dactylomegaly | noun |  | dactylo + **megaly** |
 

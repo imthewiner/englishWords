@@ -141,6 +141,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [urethr](urethr.md) — 
 - [urethro](urethro.md) — 
 - [urgy](urgy.md) — 
+- [uro](uro.root.md) — 
 - [usable](usable.md) — 
 - [use](use.md) — 
 - [useable](useable.md) — 

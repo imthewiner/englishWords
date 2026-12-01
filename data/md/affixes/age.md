@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | eatage | noun |  | eat + **age** |
 | towage | noun |  | tow + **age** |
 | ohmage | noun |  | ohm + **age** |
+| outage | noun |  | out + **age** |
+| nonage | noun |  | non + **age** |
 | package | verb |  | pack + **age** |
 | signage | noun |  | sign + **age** |
 | corkage | noun |  | cork + **age** |

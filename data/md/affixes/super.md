@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | superman | name |  | **super** + man |
 | superload | noun |  | **super** + load |
 | supergrass | noun |  | **super** + grass |
+| supersonic | adj |  | **super** + sonic |
 | supernormal | adj |  | **super** + normal |
 | superfatted | adj |  | **super** + fatted |
 | superstring | noun |  | **super** + string |

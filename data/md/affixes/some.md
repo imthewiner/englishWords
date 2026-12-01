@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | gruesome | adj |  | grue + **some** |
 | tiresome | adj |  | tire + **some** |
 | gladsome | adj |  | glad + **some** |
+| acrosome |  |  | acro + **some** |
 | lightsome | adj |  | light + **some** |
 | microsome | noun |  | micro + **some** |
 | sevensome | noun |  | seven + **some** |

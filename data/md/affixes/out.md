@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| outgo | verb |  | **out** + go |
 | outcry | noun |  | **out** + cry |
 | outvie | verb |  | **out** + vie |
+| outfit | noun |  | **out** + fit |
 | outward | verb |  | **out** + ward |
 | outtake | prep |  | **out** + take |
 | outsail | verb |  | **out** + sail |

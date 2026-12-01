@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| lipectomy | noun |  | lip + **ectomy** |
 | iridectomy | noun |  | irid + **ectomy** |
 | gastrectomy | noun |  | gastr + **ectomy** |
 | nephrectomy | noun |  | nephr + **ectomy** |

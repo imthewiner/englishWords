@@ -54,6 +54,7 @@
 - [tau](tau.md) — 
 - [taught](taught.md) — 
 - [taut](taut.md) — 
+- [tax](tax.root.md) — 
 - [taxonomic](taxonomic.md) — 
 - [taxy](taxy.md) — 
 - [teacup](teacup.md) — 
@@ -106,6 +107,7 @@
 - [theist](theist.md) — 
 - [thematic](thematic.md) — 
 - [then](then.md) — 
+- [theo](theo.root.md) — 
 - [theocrat](theocrat.md) — 
 - [therapeutic](therapeutic.md) — 
 - [therapist](therapist.md) — 
@@ -114,6 +116,7 @@
 - [therm](therm.md) — 温暖的；热
 - [thermal](thermal.md) — 
 - [thermic](thermic.md) — 
+- [thermo](thermo.root.md) — 
 - [thermometer](thermometer.md) — 
 - [thiazine](thiazine.md) — 
 - [thievish](thievish.md) — 
@@ -155,6 +158,7 @@
 - [toilsome](toilsome.md) — 
 - [token](token.md) — 
 - [toll](toll.md) — 
+- [tomo](tomo.root.md) — 
 - [tonal](tonal.md) — 
 - [tonality](tonality.md) — 
 - [tone](tone.md) — 
@@ -221,6 +225,7 @@
 - [treat](treat.md) — 
 - [tree](tree.md) — 
 - [trepid](trepid.md) — 
+- [tri](tri.root.md) — 
 - [tribal](tribal.md) — 
 - [tribalisation](tribalisation.md) — 
 - [tribalization](tribalization.md) — 

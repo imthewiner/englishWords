@@ -91,10 +91,12 @@
 - [festoon](festoon.md) — 
 - [fetch](fetch.md) — 
 - [fetich](fetich.md) — 
+- [feto](feto.root.md) — 
 - [feudal](feudal.md) — 
 - [few](few.md) — 
 - [fibrin](fibrin.md) — 
 - [fibrinogen](fibrinogen.md) — 
+- [fibro](fibro.root.md) — 
 - [fickle](fickle.md) — 
 - [fiction](fiction.md) — 
 - [fictional](fictional.md) — 
@@ -160,6 +162,7 @@
 - [flurried](flurried.md) — 
 - [focal](focal.md) — 
 - [foeto](foeto.md) — 
+- [fold](fold.root.md) — 
 - [foliate](foliate.md) — 
 - [foliolate](foliolate.md) — 
 - [foment](foment.md) — 
@@ -210,6 +213,7 @@
 - [fret](fret.md) — 
 - [friend](friend.md) — 
 - [fright](fright.md) — 
+- [fro](fro.root.md) — 
 - [frolic](frolic.md) — 
 - [frolicsome](frolicsome.md) — 
 - [front](front.md) — 

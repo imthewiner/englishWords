@@ -34,6 +34,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cabal](cabal.md) — 
 - [cabin](cabin.md) — 
 - [cable](cable.md) — 
+- [caco](caco.root.md) — 
 - [cadet](cadet.md) — 
 - [caesar](caesar.md) — 
 - [cajoling](cajoling.md) — 
@@ -84,6 +85,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [caste](caste.md) — 
 - [castle](castle.md) — 
 - [cat](cat.md) — 
+- [cata](cata.root.md) — 
 - [catalepsy](catalepsy.md) — 
 - [catalyst](catalyst.md) — 
 - [cataphasia](cataphasia.md) — 
@@ -156,7 +158,10 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [chieftain](chieftain.md) — 
 - [chin](chin.md) — 
 - [chintz](chintz.md) — 
+- [chir](chir.root.md) — 
+- [chiro](chiro.root.md) — 
 - [chlamydo](chlamydo.md) — 
+- [chlor](chlor.root.md) — 
 - [chlorhydria](chlorhydria.md) — 
 - [chlorination](chlorination.md) — 
 - [chlorine](chlorine.md) — 
@@ -241,6 +246,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cognoscible](cognoscible.md) — 
 - [coherency](coherency.md) — 
 - [coin](coin.md) — 
+- [col](col.md) — 
 - [coldhearted](coldhearted.md) — 
 - [coll](coll.md) — 
 - [collaboration](collaboration.md) — 
@@ -256,6 +262,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [colpo](colpo.md) — 
 - [colt](colt.md) — 
 - [column](column.md) — 
+- [com](com.md) — 
 - [coma](coma.md) — 
 - [comatose](comatose.md) — 
 - [comb](comb.md) — 
@@ -426,6 +433,8 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [crush](crush.md) — 
 - [crust](crust.md) — 
 - [cry](cry.md) — 
+- [cryo](cryo.root.md) — 
+- [crypt](crypt.root.md) — 
 - [crypto](crypto.md) — 
 - [cryptogam](cryptogam.md) — 
 - [cteno](cteno.md) — 
@@ -464,7 +473,9 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cyclone](cyclone.md) — 
 - [cylindrical](cylindrical.md) — 
 - [cynic](cynic.md) — 
+- [cyno](cyno.root.md) — 
 - [cyst](cyst.md) — 
 - [cysto](cysto.md) — 
+- [cyto](cyto.root.md) — 
 - [cytophotometric](cytophotometric.md) — 
 - [cytoplast](cytoplast.md) — 

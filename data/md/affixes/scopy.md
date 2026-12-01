@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fetoscopy | noun |  | feto + **scopy** |
 | radioscopy | noun |  | radio + **scopy** |
 | rhinoscopy | noun |  | rhino + **scopy** |
 | laparoscopy | noun |  | laparo + **scopy** |

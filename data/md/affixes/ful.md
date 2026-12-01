@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（122）
+## 相关单词（123）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | boxful | noun |  | box + **ful** |
 | canful | noun |  | can + **ful** |
 | binful | noun |  | bin + **ful** |
+| fitful | adj |  | fit + **ful** |
 | mindful | adj |  | mind + **ful** |
 | helpful | adj |  | help + **ful** |
 | playful | adj |  | play + **ful** |

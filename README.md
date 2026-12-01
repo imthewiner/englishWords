@@ -71,6 +71,7 @@ englishWords/
 │  ├─ export_md.py        # 从数据库导出 Markdown（含后台修改）
 │  ├─ build_affix_whitelist.py  # 从 kaikki 抽词缀证据 → _work/affix_whitelist.json
 │  ├─ reclassify_affixes.py     # 按白名单纠正误定型词缀（可 dry-run）
+│  ├─ build_polyvalent_roots.py # 同形词缀/词根建关联（两栖词形）
 │  ├─ publish_templates.py      # 按词缀型模板补词素并发布
 │  ├─ blocked_breakdown.py      # 模板词挡下原因分桶
 │  ├─ dp_sim.py                 # DP 切分模拟（--db 可指向旧库对比）
@@ -312,6 +313,22 @@ python scripts/diff_word_parts.py --old <旧库> --new data/db/etymology.db   # 
 - 既不在白名单也不是独立词（`hymeno-`、`viti-` 这类黏着形式）→ 不动。
 
 `word_parts` 的 `surface / start_pos / end_pos` 与键集合不动；只有该行指向的条目类型被纠正时，`kind` 与 `morpheme_id` 跟着同步，否则 `validate_parts.py` 会报角色缺失。白名单与全量改动清单分别落在 `_work/affix_whitelist.json`、`_work/reclassify_affixes.json`，可复跑。
+
+### 词缀 / 词根两栖（polyvalence）
+
+英语里一个词形不排斥既是词缀又是词根：`pyro-` 是前缀，`pyrogenic` 里它当根；`crypt-` 是前缀，`decrypt` 里它是根。库里因此允许同形并存 prefix 与 root 两条，**用关联标明**，不是二选一。
+
+```powershell
+python scripts/build_polyvalent_roots.py --dry-run
+python scripts/build_polyvalent_roots.py --apply      # 永远在 publish_templates --apply 之后再跑一次
+```
+
+规则：
+
+- 模板需要某词形当 root、而库里只有它的词缀条目 → 建同形 root（id 用 `<form>.root` 避让，词形长度须 ≥3，与 `research.segment` 的 root 长度约束一致），`extra_json.polyvalent=true` + `related_affix`；词缀侧写 `related_root`，双向关联。
+- 同形既有 root 又有词缀、且词形本身是 `master.txt` 的独立词 → 一律互相关联，避免新造出的词缀条目把真词根挤出 DP 目录（`-flash` 曾把 `flash` 挤掉，`flashing` 退化成 `f|lash|ing`）。
+- `research.load_catalog` 只对**标了 `polyvalent` 的同形 root** 放行；未标记的（`ment`、`nes` 那类位置推断出来的假根）仍按原规则排除。
+- `publish_templates.py` 发布后会新建词缀条目，所以两栖关联这一步要**跟着再跑一次**，否则新同形会重新遮住词根。
 
 ---
 

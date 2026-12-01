@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（14）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,6 +30,8 @@
 | assembler | noun |  | **as** + sem + bl + er |
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
+| amenorrhea | noun |  | **a** + meno + rrhea |
+| amyotrophy | noun |  | **a** + myo + trophy |
 | arteriogram | noun |  | **ar** + ter + io + gram |
 
 ## 证据原文

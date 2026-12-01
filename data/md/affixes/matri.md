@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| matrikin | noun |  | **matri** + kin |
 | matrilinear | adj |  | **matri** + linear |
 | matricentric | adj |  | **matri** + centric |
 | matrilineage | noun |  | **matri** + lineage |

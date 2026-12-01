@@ -13,13 +13,14 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（94）
+## 相关单词（95）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
 | holism | noun |  | hol + **ism** |
 | obiism | noun |  | obi + **ism** |
+| ageism | noun |  | age + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | onanism | noun |  | onan + **ism** |
 | cultism | noun |  | cult + **ism** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | comradery | noun |  | comrade + **ry** |
 | touristry | noun |  | tourist + **ry** |
 | trinketry | noun |  | trinket + **ry** |
+| palmistry | noun |  | palm + ist + **ry** |
 | pleasantry | noun |  | pleasant + **ry** |
 | housewifery | noun |  | housewife + **ry** |
 | archdeaconry | noun |  | archdeacon + **ry** |

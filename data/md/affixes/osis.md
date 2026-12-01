@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| zymosis | noun |  | zym + **osis** |
 | adenosis |  |  | aden + **osis** |
 | keratosis | noun |  | kerat + **osis** |
 | lipidosis | noun |  | lipid + **osis** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | lysogeny | noun |  | lyso + **geny** |
 | endogeny | noun |  | endo + **geny** |
 | autogeny | noun |  | auto + **geny** |
+| homogeny | noun |  | homo + **geny** |
+| cytogeny | noun |  | cyto + **geny** |
 | anthropogeny | noun |  | anthropo + **geny** |
 
 ## 证据原文

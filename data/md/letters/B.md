@@ -68,6 +68,7 @@
 - [bark](bark.md) — 
 - [barm](barm.md) — 
 - [barn](barn.md) — 
+- [baro](baro.root.md) — 
 - [barograph](barograph.md) — 
 - [baron](baron.md) — 
 - [baronet](baronet.md) — 
@@ -149,6 +150,7 @@
 - [blame](blame.md) — 
 - [bland](bland.md) — 
 - [blandish](blandish.md) — 
+- [blast](blast.root.md) — 
 - [blasto](blasto.md) — 
 - [blastocoel](blastocoel.md) — 
 - [blastoderm](blastoderm.md) — 
@@ -205,6 +207,7 @@
 - [box](box.md) — 
 - [boy](boy.md) — 
 - [brace](brace.md) — 
+- [brachy](brachy.root.md) — 
 - [bract](bract.md) — 
 - [brahmin](brahmin.md) — 
 - [brain](brain.md) — 

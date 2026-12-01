@@ -52,6 +52,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [garnier](garnier.md) — 
 - [gascon](gascon.md) — 
 - [gaseous](gaseous.md) — 
+- [gaso](gaso.root.md) — 
 - [gastr](gastr.md) — 
 - [gastric](gastric.md) — 
 - [gastro](gastro.md) — 
@@ -131,6 +132,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gnostic](gnostic.md) — 
 - [go](go.md) — 
 - [goat](goat.md) — 
+- [god](god.root.md) — 
 - [going](going.md) — 
 - [gold](gold.md) — 
 - [gonadal](gonadal.md) — 
@@ -196,4 +198,6 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gymnosperm](gymnosperm.md) — 
 - [gynaeco](gynaeco.md) — 
 - [gyneco](gyneco.md) — 
+- [gyno](gyno.root.md) — 
 - [gyny](gyny.md) — 
+- [gyro](gyro.root.md) — 

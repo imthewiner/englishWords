@@ -90,8 +90,10 @@ def load_catalog(con: sqlite3.Connection) -> list[tuple[str, str, str]]:
                     continue
             if " " in f or not f.isalpha():
                 continue
-            if row["type"] == "root" and f in affix_forms:
-                continue  # 类型约束：与词缀同形者不得当 root
+            if row["type"] == "root" and f in affix_forms and not extra.get("polyvalent"):
+                # 类型约束（维护者 2026-12-01 二次定调）：与词缀同形的词素默认不得当 root（ment/nes 那类假根由此挡住）；
+                # 但标了 polyvalent 的两栖词形放行——pyro- 既是前缀，也是 pyrogenic 的根，英语不排斥一个词形两种身份。
+                continue
             items.append((f, row["id"], row["type"]))
     # 去重，保留最长
     seen: dict[tuple[str, str], str] = {}

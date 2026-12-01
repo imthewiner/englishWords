@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（465）
+## 相关单词（466）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -51,6 +51,7 @@
 | haleness | noun |  | hale + **ness** |
 | awayness | noun |  | away + **ness** |
 | sereness | noun |  | sere + **ness** |
+| wiseness | noun |  | wise + **ness** |
 | eagerness | noun |  | eager + **ness** |
 | lightness | noun |  | light + **ness** |
 | faintness | noun |  | faint + **ness** |

@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（62）
+## 相关单词（66）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| going | verb |  | go + **ing** |
 | airing | noun |  | air + **ing** |
 | sewing | noun |  | sew + **ing** |
+| offing | noun |  | off + **ing** |
+| outing | noun |  | out + **ing** |
 | drawing | verb |  | draw + **ing** |
 | meaning | noun |  | mean + **ing** |
 | hanging | noun |  | hang + **ing** |
@@ -34,6 +37,7 @@
 | finding | noun |  | find + **ing** |
 | galling | adj |  | gall + **ing** |
 | belling | noun |  | bell + **ing** |
+| footing | noun |  | foot + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |

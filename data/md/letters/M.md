@@ -33,6 +33,7 @@
 - [ma](ma.md) — 
 - [macadam](macadam.md) — 
 - [macassar](macassar.md) — 
+- [macro](macro.root.md) — 
 - [magnet](magnet.md) — 
 - [magnetic](magnetic.md) — 
 - [magnetism](magnetism.md) — 
@@ -53,6 +54,7 @@
 - [malt](malt.md) — 
 - [maltreat](maltreat.md) — 
 - [mammalogy](mammalogy.md) — 
+- [mammo](mammo.root.md) — 
 - [man](man.md) — 手
 - [manager](manager.md) — 
 - [managerial](managerial.md) — 
@@ -83,6 +85,7 @@
 - [mash](mash.md) — 
 - [mask](mask.md) — 
 - [mass](mass.md) — 
+- [mast](mast.root.md) — 
 - [master](master.md) — 
 - [mastia](mastia.md) — 
 - [mastigote](mastigote.md) — 
@@ -135,6 +138,7 @@
 - [mend](mend.md) — 
 - [meningitis](meningitis.md) — 
 - [meningo](meningo.md) — 
+- [meno](meno.root.md) — 
 - [menorrhea](menorrhea.md) — 
 - [ment](ment.md) — 心智；思想
 - [mental](mental.md) — 
@@ -147,7 +151,9 @@
 - [meritorious](meritorious.md) — 
 - [merous](merous.md) — 
 - [mesmer](mesmer.md) — 
+- [meso](meso.root.md) — 
 - [meson](meson.md) — 
+- [meta](meta.root.md) — 
 - [metabolic](metabolic.md) — 
 - [metal](metal.md) — 
 - [metallic](metallic.md) — 
@@ -167,6 +173,7 @@
 - [mettlesome](mettlesome.md) — 
 - [micro](micro.md) — 小的
 - [microbic](microbic.md) — 
+- [mid](mid.root.md) — 
 - [middle](middle.md) — 
 - [migration](migration.md) — 
 - [militarise](militarise.md) — 
@@ -192,6 +199,7 @@
 - [ministerial](ministerial.md) — 
 - [minor](minor.md) — 
 - [mint](mint.md) — 
+- [mis](mis.root.md) — 
 - [mischievous](mischievous.md) — 
 - [miser](miser.md) — 
 - [misinterpret](misinterpret.md) — 
@@ -237,6 +245,7 @@
 - [morphemic](morphemic.md) — 
 - [morphic](morphic.md) — 
 - [morphism](morphism.md) — 
+- [morpho](morpho.root.md) — 
 - [morphologic](morphologic.md) — 
 - [morphous](morphous.md) — 
 - [morphy](morphy.md) — 
@@ -276,9 +285,11 @@
 - [mutilated](mutilated.md) — 
 - [mutual](mutual.md) — 
 - [mycelium](mycelium.md) — 
+- [myco](myco.root.md) — 
 - [mycosis](mycosis.md) — 
 - [myelin](myelin.md) — 
 - [myelo](myelo.md) — 
+- [myo](myo.root.md) — 
 - [myoglobin](myoglobin.md) — 
 - [myoma](myoma.md) — 
 - [myosarcoma](myosarcoma.md) — 
@@ -287,9 +298,11 @@
 - [myring](myring.md) — 
 - [myringo](myringo.md) — 
 - [myrmeco](myrmeco.md) — 
+- [myso](myso.root.md) — 
 - [mysophobia](mysophobia.md) — 
 - [mysterious](mysterious.md) — 
 - [mystify](mystify.md) — 
 - [mythologisation](mythologisation.md) — 
 - [mythologize](mythologize.md) — 
+- [myxo](myxo.root.md) — 
 - [myxovirus](myxovirus.md) — 

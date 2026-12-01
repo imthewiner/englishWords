@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（272）
+## 相关单词（273）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -102,6 +102,7 @@
 | yanker | noun |  | yank + **er** |
 | balker | noun |  | balk + **er** |
 | swayer | noun |  | sway + **er** |
+| poster | verb |  | post + **er** |
 | monomer | noun |  | mono + m + **er** |
 | polymer | noun |  | poly + m + **er** |
 | trucker | noun |  | truck + **er** |

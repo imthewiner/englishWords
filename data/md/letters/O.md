@@ -60,8 +60,10 @@
 - [odor](odor.md) — 
 - [odorous](odorous.md) — 
 - [oecious](oecious.md) — 
+- [oeno](oeno.root.md) — 
 - [oesophag](oesophag.md) — 
 - [oestrous](oestrous.md) — 
+- [off](off.root.md) — 
 - [offence](offence.md) — 
 - [offense](offense.md) — 
 - [offer](offer.md) — 
@@ -72,6 +74,7 @@
 - [olatry](olatry.md) — 
 - [old](old.md) — 
 - [oleaginous](oleaginous.md) — 
+- [oleo](oleo.root.md) — 
 - [oligo](oligo.md) — 
 - [olive](olive.md) — 
 - [omphalo](omphalo.md) — 
@@ -126,11 +129,14 @@
 - [osteo](osteo.md) — 
 - [ot](ot.md) — 
 - [other](other.md) — 
+- [oto](oto.root.md) — 
+- [out](out.root.md) — 
 - [outdoors](outdoors.md) — 
 - [outgo](outgo.md) — 
 - [outland](outland.md) — 
 - [outrage](outrage.md) — 
 - [outward](outward.md) — 
+- [over](over.root.md) — 
 - [overbearing](overbearing.md) — 
 - [overlord](overlord.md) — 
 - [overmuch](overmuch.md) — 
@@ -142,5 +148,6 @@
 - [ovulation](ovulation.md) — 
 - [owl](owl.md) — 
 - [owner](owner.md) — 
+- [oxy](oxy.root.md) — 
 - [oxygen](oxygen.md) — 
 - [oxygenated](oxygenated.md) — 

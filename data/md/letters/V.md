@@ -54,6 +54,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [variola](variola.md) — 
 - [vas](vas.md) — 
 - [vascular](vascular.md) — 
+- [vaso](vaso.root.md) — 
 - [vaunt](vaunt.md) — 
 - [vaunting](vaunting.md) — 
 - [vegetarian](vegetarian.md) — 

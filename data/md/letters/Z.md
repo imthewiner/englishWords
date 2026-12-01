@@ -34,8 +34,11 @@
 - [zest](zest.md) — 
 - [zoite](zoite.md) — 
 - [zonal](zonal.md) — 
+- [zoo](zoo.root.md) — 
 - [zoologist](zoologist.md) — 
 - [zoology](zoology.md) — 
+- [zygo](zygo.root.md) — 
 - [zygote](zygote.md) — 
 - [zygous](zygous.md) — 
+- [zym](zym.root.md) — 
 - [zymo](zymo.md) — 

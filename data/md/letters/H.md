@@ -37,12 +37,14 @@
 - [hack](hack.md) — 
 - [haemat](haemat.md) — 
 - [haemato](haemato.md) — 
+- [haemo](haemo.root.md) — 
 - [haemoglobin](haemoglobin.md) — 
 - [hagio](hagio.md) — 
 - [hair](hair.md) — 
 - [hairy](hairy.md) — 
 - [hale](hale.md) — 
 - [half](half.md) — 
+- [halo](halo.root.md) — 
 - [hand](hand.md) — 
 - [handle](handle.md) — 
 - [handsome](handsome.md) — 
@@ -91,6 +93,7 @@
 - [hemato](hemato.md) — 
 - [hematoma](hematoma.md) — 
 - [heme](heme.md) — 
+- [hemo](hemo.root.md) — 
 - [hept](hept.md) — 
 - [herald](herald.md) — 
 - [hereabout](hereabout.md) — 
@@ -103,6 +106,7 @@
 - [heuland](heuland.md) — 
 - [hewn](hewn.md) — 
 - [hex](hex.md) — 
+- [hexa](hexa.root.md) — 
 - [hidden](hidden.md) — 
 - [hideous](hideous.md) — 
 - [hidrosis](hidrosis.md) — 
@@ -124,6 +128,7 @@
 - [history](history.md) — 
 - [hoarse](hoarse.md) — 
 - [hobby](hobby.md) — 
+- [hodo](hodo.root.md) — 
 - [hog](hog.md) — 
 - [hoggish](hoggish.md) — 
 - [hoist](hoist.md) — 
@@ -134,6 +139,7 @@
 - [home](home.md) — 
 - [homeo](homeo.md) — 
 - [homeostatic](homeostatic.md) — 
+- [homo](homo.root.md) — 
 - [homogenised](homogenised.md) — 
 - [honey](honey.md) — 
 - [honor](honor.md) — 
@@ -171,10 +177,14 @@
 - [hydatid](hydatid.md) — 
 - [hydr](hydr.md) — 水
 - [hydride](hydride.md) — 
+- [hydro](hydro.root.md) — 
 - [hydroxyphenyl](hydroxyphenyl.md) — 
 - [hygro](hygro.md) — 
+- [hyper](hyper.root.md) — 
 - [hypertensive](hypertensive.md) — 
 - [hypertonic](hypertonic.md) — 
+- [hypno](hypno.root.md) — 
+- [hypo](hypo.root.md) — 
 - [hypotonic](hypotonic.md) — 
 - [hypso](hypso.md) — 
 - [hyster](hyster.md) — 

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | otitis | noun |  | ot + **itis** |
 | ileitis | noun |  | ile + **itis** |
+| colitis | noun |  | col + **itis** |
 | neuritis | noun |  | neur + **itis** |
 | angiitis | noun |  | angi + **itis** |
 | aortitis | noun |  | aort + **itis** |

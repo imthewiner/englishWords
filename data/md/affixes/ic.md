@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（112）
+## 相关单词（114）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | gothic | name |  | goth + **ic** |
 | photic | adj |  | phot + **ic** |
 | enolic | adj |  | enol + **ic** |
+| lithic | adj |  | lith + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -76,6 +77,7 @@
 | camphoric | adj |  | camphor + **ic** |
 | vibrionic | adj |  | vibrion + **ic** |
 | amoristic | adj |  | amorist + **ic** |
+| epilithic | adj |  | epi + lith + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | diachronic | adj |  | di + a + chron + **ic** |

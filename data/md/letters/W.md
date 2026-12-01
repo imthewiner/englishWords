@@ -54,6 +54,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [way](way.md) — 
 - [weal](weal.md) — 
 - [weapon](weapon.md) — 
+- [wear](wear.root.md) — 
 - [weary](weary.md) — 
 - [weave](weave.md) — 
 - [wee](wee.md) — 
@@ -84,6 +85,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [windless](windless.md) — 
 - [winter](winter.md) — 
 - [wire](wire.md) — 
+- [wise](wise.root.md) — 
 - [wish](wish.md) — 
 - [wisp](wisp.md) — 
 - [wistful](wistful.md) — 
@@ -99,6 +101,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wolf](wolf.md) — 
 - [wolfish](wolfish.md) — 
 - [wollaston](wollaston.md) — 
+- [woman](woman.root.md) — 
 - [womanish](womanish.md) — 
 - [wood](wood.md) — 
 - [wooded](wooded.md) — 

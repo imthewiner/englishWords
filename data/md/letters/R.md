@@ -165,6 +165,7 @@
 - [revolution](revolution.md) — 
 - [reward](reward.md) — 
 - [rhabdo](rhabdo.md) — 
+- [rheo](rheo.root.md) — 
 - [rhetorical](rhetorical.md) — 
 - [rheum](rheum.md) — 
 - [rhinal](rhinal.md) — 

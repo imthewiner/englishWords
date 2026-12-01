@@ -98,6 +98,7 @@
 - [lightless](lightless.md) — 
 - [lightsome](lightsome.md) — 
 - [lign](lign.md) — 
+- [like](like.root.md) — 
 - [limb](limb.md) — 
 - [limited](limited.md) — 
 - [limnological](limnological.md) — 
@@ -111,6 +112,7 @@
 - [link](link.md) — 
 - [links](links.md) — 
 - [lino](lino.md) — 
+- [lip](lip.root.md) — 
 - [lipid](lipid.md) — 
 - [lipo](lipo.md) — 
 - [lipoid](lipoid.md) — 
@@ -125,6 +127,7 @@
 - [literal](literal.md) — 
 - [literary](literary.md) — 
 - [literate](literate.md) — 
+- [lith](lith.root.md) — 
 - [lithe](lithe.md) — 
 - [lithic](lithic.md) — 
 - [litho](litho.md) — 
@@ -160,6 +163,7 @@
 - [logical](logical.md) — 
 - [logist](logist.md) — 
 - [logistic](logistic.md) — 
+- [logo](logo.root.md) — 
 - [long](long.md) — 
 - [longsighted](longsighted.md) — 
 - [look](look.md) — 

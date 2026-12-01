@@ -293,10 +293,10 @@ def residue_stats(pieces: list[dict], word: str) -> tuple[int, int, float]:
     return longest, total, total / max(len(word), 1)
 
 
-def backup_db() -> str:
+def backup_db(db: str | None = None) -> str:
     os.makedirs(BACKUP_DIR, exist_ok=True)
     dst = os.path.join(BACKUP_DIR, "etymology.db.bak-" + datetime.now().strftime("%Y%m%d-%H%M%S"))
-    shutil.copy2(DB, dst)
+    shutil.copy2(db or DB, dst)
     return dst
 
 
@@ -405,6 +405,7 @@ def selfcheck(con: sqlite3.Connection, p: dict, n: int = 20) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", default=SRC)
+    ap.add_argument("--db", default=DB, help="目标库（可指向副本做试验）")
     ap.add_argument("--min-df", type=int, default=1, help="prefix/suffix 建档门槛（模板部件允许 df=1）")
     ap.add_argument("--root-min-df", type=int, default=1, help="root 建档门槛（模板部件允许 df=1）")
     ap.add_argument(
@@ -425,7 +426,7 @@ def main() -> int:
         {"word": r["word"].lower(), "parts": [str(x).strip().lower() for x in r["parts"]]}
         for r in rows
     ]
-    con = sqlite3.connect(DB, timeout=30)
+    con = sqlite3.connect(args.db, timeout=30)
     con.row_factory = sqlite3.Row
     master = load_master()
     p = plan(
@@ -477,7 +478,7 @@ def main() -> int:
     ]
 
     if args.apply:
-        report["backup"] = os.path.relpath(backup_db(), ROOT).replace("\\", "/")
+        report["backup"] = os.path.relpath(backup_db(args.db), ROOT).replace("\\", "/")
         report.update(apply(con, p))
         report["words_after"] = con.execute("select count(*) from words").fetchone()[0]
         report["entries_after"] = con.execute("select count(*) from entries").fetchone()[0]

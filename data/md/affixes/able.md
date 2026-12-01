@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（73）
+## 相关单词（75）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,8 @@
 | lendable | adj |  | lend + **able** |
 | fineable | adj |  | fine + **able** |
 | clubable | adj |  | club + **able** |
+| wearable | adj |  | wear + **able** |
+| foldable | adj |  | fold + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |

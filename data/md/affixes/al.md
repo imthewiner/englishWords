@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（102）
+## 相关单词（104）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | veinal | adj |  | vein + **al** |
 | lienal | adj |  | lien + **al** |
 | thenal | adj |  | then + **al** |
+| postal | adj |  | post + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -94,6 +95,7 @@
 | arthropodal | adj |  | arthropod + **al** |
 | continental | noun |  | continent + **al** |
 | chancroidal | adj |  | chancroid + **al** |
+| pachydermal | adj |  | pachy + derm + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |

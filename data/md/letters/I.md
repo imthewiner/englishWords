@@ -36,9 +36,12 @@
 - [ichor](ichor.md) — 
 - [ichthyo](ichthyo.md) — 
 - [icono](icono.md) — 
+- [icosa](icosa.root.md) — 
 - [ictero](ictero.md) — 
 - [ideal](ideal.md) — 
+- [ideo](ideo.root.md) — 
 - [ideographic](ideographic.md) — 
+- [idio](idio.root.md) — 
 - [ification](ification.md) — 
 - [ignoble](ignoble.md) — 
 - [ignominious](ignominious.md) — 
@@ -166,6 +169,7 @@
 - [integument](integument.md) — 
 - [intellectual](intellectual.md) — 
 - [intemperate](intemperate.md) — 
+- [inter](inter.root.md) — 
 - [interaction](interaction.md) — 
 - [interchangeable](interchangeable.md) — 
 - [interested](interested.md) — 
@@ -187,6 +191,7 @@
 - [iodo](iodo.md) — 
 - [ionised](ionised.md) — 
 - [ionized](ionized.md) — 
+- [iono](iono.root.md) — 
 - [ire](ire.md) — 
 - [irid](irid.md) — 
 - [irido](irido.md) — 
@@ -197,9 +202,11 @@
 - [irresistible](irresistible.md) — 
 - [irresponsible](irresponsible.md) — 
 - [irritant](irritant.md) — 
+- [iso](iso.root.md) — 
 - [isogon](isogon.md) — 
 - [isolate](isolate.md) — 
 - [isolation](isolation.md) — 
 - [isometric](isometric.md) — 
 - [isotherm](isotherm.md) — 
+- [ist](ist.root.md) — 
 - [iteration](iteration.md) — 

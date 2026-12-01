@@ -29,5 +29,8 @@ X 经伊特鲁里亚字母传入拉丁，表 /ks/。它的形状可追溯到西�
 ## 以该字母开头的词根
 
 - [xantho](xantho.md) — 
+- [xeno](xeno.root.md) — 
 - [xer](xer.md) — 
+- [xero](xero.root.md) — 
 - [xyl](xyl.md) — 
+- [xylo](xylo.root.md) — 

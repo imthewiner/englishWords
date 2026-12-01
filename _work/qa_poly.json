@@ -1,0 +1,1464 @@
+{
+ "strong": [
+  [
+   "decrypt",
+   "de+crypt",
+   "affix"
+  ],
+  [
+   "gyroscope",
+   "gyro+scope",
+   "confix"
+  ],
+  [
+   "outage",
+   "out+age",
+   "suffix"
+  ],
+  [
+   "womanly",
+   "woman+ly",
+   "suffix"
+  ],
+  [
+   "decagon",
+   "deca+gon",
+   "confix,ety:af"
+  ],
+  [
+   "trigon",
+   "tri+gon",
+   "confix"
+  ],
+  [
+   "logorrhea",
+   "logo+rrhea",
+   "confix"
+  ],
+  [
+   "macrophage",
+   "macro+phage",
+   "affix"
+  ],
+  [
+   "dislike",
+   "dis+like",
+   "prefix"
+  ],
+  [
+   "theocracy",
+   "theo+cracy",
+   "confix"
+  ],
+  [
+   "lithic",
+   "lith+ic",
+   "confix"
+  ],
+  [
+   "triode",
+   "tri+ode",
+   "confix,ety:af"
+  ],
+  [
+   "likewise",
+   "like+wise",
+   "suffix"
+  ],
+  [
+   "acrogen",
+   "acro+gen",
+   "confix"
+  ],
+  [
+   "ethnology",
+   "ethno+logy",
+   "confix"
+  ],
+  [
+   "going",
+   "go+ing",
+   "suffix"
+  ],
+  [
+   "homogeny",
+   "homo+geny",
+   "confix"
+  ],
+  [
+   "ageism",
+   "age+ism",
+   "affix"
+  ],
+  [
+   "outfit",
+   "out+fit",
+   "prefix"
+  ],
+  [
+   "isogon",
+   "iso+gon",
+   "confix"
+  ],
+  [
+   "fibroblast",
+   "fibro+blast",
+   "confix"
+  ],
+  [
+   "cytology",
+   "cyto+logy",
+   "confix"
+  ],
+  [
+   "triose",
+   "tri+ose",
+   "confix"
+  ],
+  [
+   "offing",
+   "off+ing",
+   "suffix"
+  ],
+  [
+   "godless",
+   "god+less",
+   "suffix"
+  ],
+  [
+   "outing",
+   "out+ing",
+   "ety:af,suffix"
+  ],
+  [
+   "menopause",
+   "meno+pause",
+   "confix"
+  ],
+  [
+   "poster",
+   "post+er",
+   "ety:af"
+  ],
+  [
+   "dysuria",
+   "dys+uria",
+   "confix"
+  ],
+  [
+   "postal",
+   "post+al",
+   "suffix"
+  ],
+  [
+   "isometry",
+   "iso+metry",
+   "confix"
+  ],
+  [
+   "nonage",
+   "non+age",
+   "prefix"
+  ],
+  [
+   "supersonic",
+   "super+sonic",
+   "prefix"
+  ],
+  [
+   "myology",
+   "myo+logy",
+   "confix"
+  ],
+  [
+   "aerology",
+   "aero+logy",
+   "confix"
+  ],
+  [
+   "colitis",
+   "col+itis",
+   "confix"
+  ],
+  [
+   "neuropathy",
+   "neuro+pathy",
+   "confix,ety:af"
+  ],
+  [
+   "footing",
+   "foot+ing",
+   "suffix"
+  ],
+  [
+   "zoophyte",
+   "zoo+phyte",
+   "confix"
+  ],
+  [
+   "hyperopia",
+   "hyper+opia",
+   "confix"
+  ],
+  [
+   "palmistry",
+   "palm+ist+ry",
+   "suffix"
+  ],
+  [
+   "neurogenic",
+   "neuro+genic",
+   "confix"
+  ],
+  [
+   "periscope",
+   "peri+scope",
+   "confix"
+  ],
+  [
+   "thermostat",
+   "thermo+stat",
+   "confix"
+  ],
+  [
+   "amenorrhea",
+   "a+meno+rrhea",
+   "confix"
+  ],
+  [
+   "zymosis",
+   "zym+osis",
+   "confix"
+  ],
+  [
+   "exogamy",
+   "exo+gamy",
+   "confix"
+  ],
+  [
+   "ectoderm",
+   "ecto+derm",
+   "confix"
+  ],
+  [
+   "otoscope",
+   "oto+scope",
+   "confix"
+  ],
+  [
+   "cryolite",
+   "cryo+lite",
+   "confix"
+  ],
+  [
+   "haemostat",
+   "haemo+stat",
+   "confix"
+  ],
+  [
+   "aerolite",
+   "aero+lite",
+   "confix"
+  ],
+  [
+   "lipoid",
+   "lip+oid",
+   "confix"
+  ],
+  [
+   "xerophyte",
+   "xero+phyte",
+   "confix"
+  ],
+  [
+   "ectoblast",
+   "ecto+blast",
+   "confix"
+  ],
+  [
+   "xeroderma",
+   "xero+derma",
+   "confix"
+  ],
+  [
+   "sexless",
+   "sex+less",
+   "suffix"
+  ],
+  [
+   "pyogenic",
+   "pyo+genic",
+   "confix"
+  ],
+  [
+   "angioplasty",
+   "angio+plasty",
+   "confix"
+  ],
+  [
+   "pyrogen",
+   "pyro+gen",
+   "confix"
+  ],
+  [
+   "pyrolatry",
+   "pyro+latry",
+   "confix"
+  ],
+  [
+   "pyromancy",
+   "pyro+mancy",
+   "confix"
+  ],
+  [
+   "pyroscope",
+   "pyro+scope",
+   "confix"
+  ],
+  [
+   "pyrostat",
+   "pyro+stat",
+   "confix"
+  ],
+  [
+   "xenolith",
+   "xeno+lith",
+   "confix"
+  ],
+  [
+   "psychopathy",
+   "psycho+pathy",
+   "confix"
+  ],
+  [
+   "fitful",
+   "fit+ful",
+   "suffix"
+  ],
+  [
+   "wearable",
+   "wear+able",
+   "suffix"
+  ],
+  [
+   "dermatome",
+   "derma+tome",
+   "confix"
+  ],
+  [
+   "dysgenic",
+   "dys+genic",
+   "confix"
+  ],
+  [
+   "psychogenic",
+   "psycho+genic",
+   "confix"
+  ],
+  [
+   "allometry",
+   "allo+metry",
+   "confix"
+  ],
+  [
+   "mesoblast",
+   "meso+blast",
+   "confix"
+  ],
+  [
+   "aeronaut",
+   "aero+naut",
+   "affix"
+  ],
+  [
+   "exocarp",
+   "exo+carp",
+   "confix"
+  ],
+  [
+   "hydromancy",
+   "hydro+mancy",
+   "confix"
+  ],
+  [
+   "hydrometry",
+   "hydro+metry",
+   "confix"
+  ],
+  [
+   "epizoic",
+   "epi+zoic",
+   "prefix,suffix"
+  ],
+  [
+   "blastoma",
+   "blast+oma",
+   "confix"
+  ],
+  [
+   "epiphyte",
+   "epi+phyte",
+   "confix"
+  ],
+  [
+   "overtone",
+   "over+tone",
+   "prefix"
+  ],
+  [
+   "outgo",
+   "out+go",
+   "prefix"
+  ],
+  [
+   "hexapod",
+   "hexa+pod",
+   "affix,confix"
+  ],
+  [
+   "wiseness",
+   "wise+ness",
+   "suffix"
+  ],
+  [
+   "allopathy",
+   "allo+pathy",
+   "confix"
+  ],
+  [
+   "overtax",
+   "over+tax",
+   "prefix"
+  ],
+  [
+   "hydrophyte",
+   "hydro+phyte",
+   "confix"
+  ],
+  [
+   "midmost",
+   "mid+most",
+   "suffix"
+  ],
+  [
+   "allogamy",
+   "allo+gamy",
+   "confix"
+  ],
+  [
+   "zoolatry",
+   "zoo+latry",
+   "confix"
+  ],
+  [
+   "halophyte",
+   "halo+phyte",
+   "confix"
+  ],
+  [
+   "epicarp",
+   "epi+carp",
+   "confix"
+  ],
+  [
+   "adenopathy",
+   "adeno+pathy",
+   "confix"
+  ],
+  [
+   "gynophore",
+   "gyno+phore",
+   "confix"
+  ],
+  [
+   "mesocarp",
+   "meso+carp",
+   "affix"
+  ],
+  [
+   "mesophyte",
+   "meso+phyte",
+   "confix"
+  ],
+  [
+   "foldable",
+   "fold+able",
+   "suffix"
+  ],
+  [
+   "hemolysis",
+   "hemo+lysis",
+   "affix"
+  ],
+  [
+   "exogenic",
+   "exo+genic",
+   "confix"
+  ],
+  [
+   "lipemia",
+   "lip+emia",
+   "confix"
+  ],
+  [
+   "neuroblast",
+   "neuro+blast",
+   "confix"
+  ],
+  [
+   "myopathy",
+   "myo+pathy",
+   "confix"
+  ],
+  [
+   "hypoblast",
+   "hypo+blast",
+   "confix"
+  ],
+  [
+   "psychometry",
+   "psycho+metry",
+   "confix"
+  ],
+  [
+   "angiopathy",
+   "angio+pathy",
+   "confix"
+  ],
+  [
+   "cytoplast",
+   "cyto+plast",
+   "confix"
+  ],
+  [
+   "thermometry",
+   "thermo+metry",
+   "confix"
+  ],
+  [
+   "lipless",
+   "lip+less",
+   "suffix"
+  ],
+  [
+   "uropathy",
+   "uro+pathy",
+   "confix"
+  ],
+  [
+   "liplike",
+   "lip+like",
+   "suffix"
+  ],
+  [
+   "anabiosis",
+   "ana+biosis",
+   "affix"
+  ],
+  [
+   "urolith",
+   "uro+lith",
+   "confix"
+  ],
+  [
+   "supertax",
+   "super+tax",
+   "prefix"
+  ],
+  [
+   "epilithic",
+   "epi+lith+ic",
+   "affix"
+  ],
+  [
+   "mesotron",
+   "meso+tron",
+   "confix"
+  ],
+  [
+   "idiolatry",
+   "idio+latry",
+   "confix"
+  ],
+  [
+   "cryogen",
+   "cryo+gen",
+   "confix"
+  ],
+  [
+   "moblike",
+   "mob+like",
+   "suffix"
+  ],
+  [
+   "fetology",
+   "feto+logy",
+   "confix"
+  ],
+  [
+   "chirology",
+   "chiro+logy",
+   "confix"
+  ],
+  [
+   "acrosome",
+   "acro+some",
+   "confix,ety:af"
+  ],
+  [
+   "oospore",
+   "oo+spore",
+   "affix"
+  ],
+  [
+   "cacogenic",
+   "caco+genic",
+   "confix"
+  ],
+  [
+   "amyotrophy",
+   "a+myo+trophy",
+   "affix"
+  ],
+  [
+   "hodoscope",
+   "hodo+scope",
+   "confix"
+  ],
+  [
+   "menorrhea",
+   "meno+rrhea",
+   "confix"
+  ],
+  [
+   "epizoon",
+   "epi+zoon",
+   "confix"
+  ],
+  [
+   "neuroplasty",
+   "neuro+plasty",
+   "confix"
+  ],
+  [
+   "neology",
+   "neo+logy",
+   "confix"
+  ],
+  [
+   "overlip",
+   "over+lip",
+   "prefix"
+  ],
+  [
+   "shipside",
+   "ship+side",
+   "suffix"
+  ],
+  [
+   "urocele",
+   "uro+cele",
+   "confix"
+  ],
+  [
+   "metamere",
+   "meta+mere",
+   "confix"
+  ],
+  [
+   "lipectomy",
+   "lip+ectomy",
+   "confix"
+  ],
+  [
+   "ectozoon",
+   "ecto+zoon",
+   "prefix"
+  ],
+  [
+   "cytogeny",
+   "cyto+geny",
+   "confix"
+  ],
+  [
+   "exogen",
+   "exo+gen",
+   "confix"
+  ],
+  [
+   "syncarp",
+   "syn+carp",
+   "affix"
+  ],
+  [
+   "vasovasostomy",
+   "vaso+vaso+stomy",
+   "prefix"
+  ],
+  [
+   "paleolith",
+   "paleo+lith",
+   "confix"
+  ],
+  [
+   "fetoscopy",
+   "feto+scopy",
+   "confix"
+  ],
+  [
+   "mycophage",
+   "myco+phage",
+   "confix"
+  ],
+  [
+   "pachyderma",
+   "pachy+derma",
+   "confix"
+  ],
+  [
+   "adenomegaly",
+   "adeno+megaly",
+   "confix"
+  ],
+  [
+   "paleology",
+   "paleo+logy",
+   "confix"
+  ],
+  [
+   "aerophyte",
+   "aero+phyte",
+   "confix"
+  ],
+  [
+   "angiocarp",
+   "angio+carp",
+   "confix"
+  ],
+  [
+   "algometry",
+   "algo+metry",
+   "confix"
+  ],
+  [
+   "neolith",
+   "neo+lith",
+   "confix"
+  ],
+  [
+   "vasotomy",
+   "vaso+tomy",
+   "confix"
+  ],
+  [
+   "cryopathy",
+   "cryo+pathy",
+   "confix"
+  ],
+  [
+   "pachydermal",
+   "pachy+derm+al",
+   "confix,suffix"
+  ],
+  [
+   "fetometry",
+   "feto+metry",
+   "confix"
+  ],
+  [
+   "patrikin",
+   "patri+kin",
+   "prefix"
+  ],
+  [
+   "matrikin",
+   "matri+kin",
+   "prefix"
+  ],
+  [
+   "godlike",
+   "god+like",
+   "ety:af"
+  ]
+ ],
+ "prose": [],
+ "none": [
+  [
+   "cryogenic",
+   "cryo+genic",
+   "not-found"
+  ],
+  [
+   "pyrogenic",
+   "pyro+genic",
+   "not-found"
+  ],
+  [
+   "chiromancy",
+   "chiro+mancy",
+   "not-found"
+  ],
+  [
+   "mesoderm",
+   "meso+derm",
+   "not-found"
+  ],
+  [
+   "fetoscope",
+   "feto+scope",
+   "not-found"
+  ]
+ ],
+ "pub_all": {
+  "decrypt": [
+   "de",
+   "crypt"
+  ],
+  "gyroscope": [
+   "gyro",
+   "scope"
+  ],
+  "outage": [
+   "out",
+   "age"
+  ],
+  "womanly": [
+   "woman",
+   "ly"
+  ],
+  "decagon": [
+   "deca",
+   "gon"
+  ],
+  "trigon": [
+   "tri",
+   "gon"
+  ],
+  "logorrhea": [
+   "logo",
+   "rrhea"
+  ],
+  "macrophage": [
+   "macro",
+   "phage"
+  ],
+  "dislike": [
+   "dis",
+   "like"
+  ],
+  "theocracy": [
+   "theo",
+   "cracy"
+  ],
+  "lithic": [
+   "lith",
+   "ic"
+  ],
+  "triode": [
+   "tri",
+   "ode"
+  ],
+  "likewise": [
+   "like",
+   "wise"
+  ],
+  "acrogen": [
+   "acro",
+   "gen"
+  ],
+  "ethnology": [
+   "ethno",
+   "logy"
+  ],
+  "going": [
+   "go",
+   "ing"
+  ],
+  "homogeny": [
+   "homo",
+   "geny"
+  ],
+  "ageism": [
+   "age",
+   "ism"
+  ],
+  "outfit": [
+   "out",
+   "fit"
+  ],
+  "isogon": [
+   "iso",
+   "gon"
+  ],
+  "fibroblast": [
+   "fibro",
+   "blast"
+  ],
+  "cytology": [
+   "cyto",
+   "logy"
+  ],
+  "triose": [
+   "tri",
+   "ose"
+  ],
+  "offing": [
+   "off",
+   "ing"
+  ],
+  "godless": [
+   "god",
+   "less"
+  ],
+  "outing": [
+   "out",
+   "ing"
+  ],
+  "menopause": [
+   "meno",
+   "pause"
+  ],
+  "poster": [
+   "post",
+   "er"
+  ],
+  "dysuria": [
+   "dys",
+   "uria"
+  ],
+  "postal": [
+   "post",
+   "al"
+  ],
+  "isometry": [
+   "iso",
+   "metry"
+  ],
+  "cryogenic": [
+   "cryo",
+   "genic"
+  ],
+  "pyrogenic": [
+   "pyro",
+   "genic"
+  ],
+  "nonage": [
+   "non",
+   "age"
+  ],
+  "supersonic": [
+   "super",
+   "sonic"
+  ],
+  "myology": [
+   "myo",
+   "logy"
+  ],
+  "aerology": [
+   "aero",
+   "logy"
+  ],
+  "colitis": [
+   "col",
+   "itis"
+  ],
+  "neuropathy": [
+   "neuro",
+   "pathy"
+  ],
+  "footing": [
+   "foot",
+   "ing"
+  ],
+  "zoophyte": [
+   "zoo",
+   "phyte"
+  ],
+  "chiromancy": [
+   "chiro",
+   "mancy"
+  ],
+  "hyperopia": [
+   "hyper",
+   "opia"
+  ],
+  "palmistry": [
+   "palm",
+   "ist",
+   "ry"
+  ],
+  "neurogenic": [
+   "neuro",
+   "genic"
+  ],
+  "periscope": [
+   "peri",
+   "scope"
+  ],
+  "thermostat": [
+   "thermo",
+   "stat"
+  ],
+  "amenorrhea": [
+   "a",
+   "meno",
+   "rrhea"
+  ],
+  "zymosis": [
+   "zym",
+   "osis"
+  ],
+  "exogamy": [
+   "exo",
+   "gamy"
+  ],
+  "mesoderm": [
+   "meso",
+   "derm"
+  ],
+  "ectoderm": [
+   "ecto",
+   "derm"
+  ],
+  "fetoscope": [
+   "feto",
+   "scope"
+  ],
+  "otoscope": [
+   "oto",
+   "scope"
+  ],
+  "cryolite": [
+   "cryo",
+   "lite"
+  ],
+  "haemostat": [
+   "haemo",
+   "stat"
+  ],
+  "aerolite": [
+   "aero",
+   "lite"
+  ],
+  "lipoid": [
+   "lip",
+   "oid"
+  ],
+  "xerophyte": [
+   "xero",
+   "phyte"
+  ],
+  "ectoblast": [
+   "ecto",
+   "blast"
+  ],
+  "xeroderma": [
+   "xero",
+   "derma"
+  ],
+  "sexless": [
+   "sex",
+   "less"
+  ],
+  "pyogenic": [
+   "pyo",
+   "genic"
+  ],
+  "angioplasty": [
+   "angio",
+   "plasty"
+  ],
+  "pyrogen": [
+   "pyro",
+   "gen"
+  ],
+  "pyrolatry": [
+   "pyro",
+   "latry"
+  ],
+  "pyromancy": [
+   "pyro",
+   "mancy"
+  ],
+  "pyroscope": [
+   "pyro",
+   "scope"
+  ],
+  "pyrostat": [
+   "pyro",
+   "stat"
+  ],
+  "xenolith": [
+   "xeno",
+   "lith"
+  ],
+  "psychopathy": [
+   "psycho",
+   "pathy"
+  ],
+  "fitful": [
+   "fit",
+   "ful"
+  ],
+  "wearable": [
+   "wear",
+   "able"
+  ],
+  "dermatome": [
+   "derma",
+   "tome"
+  ],
+  "dysgenic": [
+   "dys",
+   "genic"
+  ],
+  "psychogenic": [
+   "psycho",
+   "genic"
+  ],
+  "allometry": [
+   "allo",
+   "metry"
+  ],
+  "mesoblast": [
+   "meso",
+   "blast"
+  ],
+  "aeronaut": [
+   "aero",
+   "naut"
+  ],
+  "exocarp": [
+   "exo",
+   "carp"
+  ],
+  "hydromancy": [
+   "hydro",
+   "mancy"
+  ],
+  "hydrometry": [
+   "hydro",
+   "metry"
+  ],
+  "epizoic": [
+   "epi",
+   "zoic"
+  ],
+  "blastoma": [
+   "blast",
+   "oma"
+  ],
+  "epiphyte": [
+   "epi",
+   "phyte"
+  ],
+  "overtone": [
+   "over",
+   "tone"
+  ],
+  "outgo": [
+   "out",
+   "go"
+  ],
+  "hexapod": [
+   "hexa",
+   "pod"
+  ],
+  "wiseness": [
+   "wise",
+   "ness"
+  ],
+  "allopathy": [
+   "allo",
+   "pathy"
+  ],
+  "overtax": [
+   "over",
+   "tax"
+  ],
+  "hydrophyte": [
+   "hydro",
+   "phyte"
+  ],
+  "midmost": [
+   "mid",
+   "most"
+  ],
+  "allogamy": [
+   "allo",
+   "gamy"
+  ],
+  "zoolatry": [
+   "zoo",
+   "latry"
+  ],
+  "halophyte": [
+   "halo",
+   "phyte"
+  ],
+  "epicarp": [
+   "epi",
+   "carp"
+  ],
+  "adenopathy": [
+   "adeno",
+   "pathy"
+  ],
+  "gynophore": [
+   "gyno",
+   "phore"
+  ],
+  "mesocarp": [
+   "meso",
+   "carp"
+  ],
+  "mesophyte": [
+   "meso",
+   "phyte"
+  ],
+  "foldable": [
+   "fold",
+   "able"
+  ],
+  "hemolysis": [
+   "hemo",
+   "lysis"
+  ],
+  "exogenic": [
+   "exo",
+   "genic"
+  ],
+  "lipemia": [
+   "lip",
+   "emia"
+  ],
+  "neuroblast": [
+   "neuro",
+   "blast"
+  ],
+  "myopathy": [
+   "myo",
+   "pathy"
+  ],
+  "hypoblast": [
+   "hypo",
+   "blast"
+  ],
+  "psychometry": [
+   "psycho",
+   "metry"
+  ],
+  "angiopathy": [
+   "angio",
+   "pathy"
+  ],
+  "cytoplast": [
+   "cyto",
+   "plast"
+  ],
+  "thermometry": [
+   "thermo",
+   "metry"
+  ],
+  "lipless": [
+   "lip",
+   "less"
+  ],
+  "uropathy": [
+   "uro",
+   "pathy"
+  ],
+  "liplike": [
+   "lip",
+   "like"
+  ],
+  "anabiosis": [
+   "ana",
+   "biosis"
+  ],
+  "urolith": [
+   "uro",
+   "lith"
+  ],
+  "supertax": [
+   "super",
+   "tax"
+  ],
+  "epilithic": [
+   "epi",
+   "lith",
+   "ic"
+  ],
+  "mesotron": [
+   "meso",
+   "tron"
+  ],
+  "idiolatry": [
+   "idio",
+   "latry"
+  ],
+  "cryogen": [
+   "cryo",
+   "gen"
+  ],
+  "moblike": [
+   "mob",
+   "like"
+  ],
+  "fetology": [
+   "feto",
+   "logy"
+  ],
+  "chirology": [
+   "chiro",
+   "logy"
+  ],
+  "acrosome": [
+   "acro",
+   "some"
+  ],
+  "oospore": [
+   "oo",
+   "spore"
+  ],
+  "cacogenic": [
+   "caco",
+   "genic"
+  ],
+  "amyotrophy": [
+   "a",
+   "myo",
+   "trophy"
+  ],
+  "hodoscope": [
+   "hodo",
+   "scope"
+  ],
+  "menorrhea": [
+   "meno",
+   "rrhea"
+  ],
+  "epizoon": [
+   "epi",
+   "zoon"
+  ],
+  "neuroplasty": [
+   "neuro",
+   "plasty"
+  ],
+  "neology": [
+   "neo",
+   "logy"
+  ],
+  "overlip": [
+   "over",
+   "lip"
+  ],
+  "shipside": [
+   "ship",
+   "side"
+  ],
+  "urocele": [
+   "uro",
+   "cele"
+  ],
+  "metamere": [
+   "meta",
+   "mere"
+  ],
+  "lipectomy": [
+   "lip",
+   "ectomy"
+  ],
+  "ectozoon": [
+   "ecto",
+   "zoon"
+  ],
+  "cytogeny": [
+   "cyto",
+   "geny"
+  ],
+  "exogen": [
+   "exo",
+   "gen"
+  ],
+  "syncarp": [
+   "syn",
+   "carp"
+  ],
+  "vasovasostomy": [
+   "vaso",
+   "vaso",
+   "stomy"
+  ],
+  "paleolith": [
+   "paleo",
+   "lith"
+  ],
+  "fetoscopy": [
+   "feto",
+   "scopy"
+  ],
+  "mycophage": [
+   "myco",
+   "phage"
+  ],
+  "pachyderma": [
+   "pachy",
+   "derma"
+  ],
+  "adenomegaly": [
+   "adeno",
+   "megaly"
+  ],
+  "paleology": [
+   "paleo",
+   "logy"
+  ],
+  "aerophyte": [
+   "aero",
+   "phyte"
+  ],
+  "angiocarp": [
+   "angio",
+   "carp"
+  ],
+  "algometry": [
+   "algo",
+   "metry"
+  ],
+  "neolith": [
+   "neo",
+   "lith"
+  ],
+  "vasotomy": [
+   "vaso",
+   "tomy"
+  ],
+  "cryopathy": [
+   "cryo",
+   "pathy"
+  ],
+  "pachydermal": [
+   "pachy",
+   "derm",
+   "al"
+  ],
+  "fetometry": [
+   "feto",
+   "metry"
+  ],
+  "patrikin": [
+   "patri",
+   "kin"
+  ],
+  "matrikin": [
+   "matri",
+   "kin"
+  ],
+  "godlike": [
+   "god",
+   "like"
+  ]
+ }
+}

@@ -46,6 +46,7 @@
 - [kettle](kettle.md) — 
 - [kibitz](kibitz.md) — 
 - [kieser](kieser.md) — 
+- [kin](kin.root.md) — 
 - [kinaesthetic](kinaesthetic.md) — 
 - [kinase](kinase.md) — 
 - [kind](kind.md) — 
@@ -57,3 +58,4 @@
 - [kneel](kneel.md) — 
 - [know](know.md) — 
 - [knowledge](knowledge.md) — 
+- [kymo](kymo.root.md) — 

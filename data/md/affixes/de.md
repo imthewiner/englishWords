@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（63）
+## 相关单词（64）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | declare | v. | 宣布；声明 | **de** + clar + e |
 | detrain | verb |  | **de** + train |
 | deplane | verb |  | **de** + plane |
+| decrypt | verb |  | **de** + crypt |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |

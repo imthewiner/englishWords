@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-01 23:02:06",
+ "db": "data/db/etymology.db",
+ "min_root_len": 3,
+ "need_root_forms": 4449,
+ "candidates_create": 1,
+ "candidates_link": 117,
+ "skipped": {
+  "词形短于 3，不建根（与 DP 的 root≥3 一致）": 16,
+  "无同形词缀条目": 17
+ },
+ "whitelist_sizes": {
+  "prefix": 2353,
+  "suffix": 1459,
+  "infix": 53,
+  "interfix": 36,
+  "circumfix": 3,
+  "combining": 326
+ },
+ "create_examples": [
+  "myxo"
+ ],
+ "create_detail": [
+  {
+   "form": "myxo",
+   "affix": "myxo",
+   "affix_type": "prefix",
+   "whitelisted_affix": true,
+   "standalone_word": false,
+   "template_need": 1
+  }
+ ],
+ "backup": "_work/backups/etymology.db.poly-20261201-230206",
+ "roots_created": 1,
+ "existing_roots_linked": 117,
+ "entries_by_type_after": {
+  "letter": 26,
+  "prefix": 404,
+  "root": 4585,
+  "suffix": 347
+ },
+ "words_after": 6251,
+ "word_parts_after": 12861
+}

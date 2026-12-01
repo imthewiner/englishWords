@@ -73,6 +73,7 @@
 - [scandalmonger](scandalmonger.md) — 
 - [scandalous](scandalous.md) — 
 - [scant](scant.md) — 
+- [scapho](scapho.root.md) — 
 - [scapulo](scapulo.md) — 
 - [scarecrow](scarecrow.md) — 
 - [scato](scato.md) — 
@@ -158,6 +159,7 @@
 - [seven](seven.md) — 
 - [several](several.md) — 
 - [sew](sew.md) — 
+- [sex](sex.root.md) — 
 - [sexing](sexing.md) — 
 - [sexual](sexual.md) — 
 - [sexuality](sexuality.md) — 
@@ -178,6 +180,7 @@
 - [shelled](shelled.md) — 
 - [shield](shield.md) — 
 - [shimmer](shimmer.md) — 
+- [ship](ship.root.md) — 
 - [shit](shit.md) — 
 - [shoal](shoal.md) — 
 - [shock](shock.md) — 
@@ -473,6 +476,7 @@
 - [stunted](stunted.md) — 
 - [stylar](stylar.md) — 
 - [styled](styled.md) — 
+- [sub](sub.root.md) — 
 - [subdivided](subdivided.md) — 
 - [subdued](subdued.md) — 
 - [subjective](subjective.md) — 
@@ -510,6 +514,7 @@
 - [summation](summation.md) — 
 - [summer](summer.md) — 
 - [sunni](sunni.md) — 
+- [super](super.root.md) — 
 - [supermarket](supermarket.md) — 
 - [supernatural](supernatural.md) — 
 - [supine](supine.md) — 
@@ -550,6 +555,7 @@
 - [sympathetic](sympathetic.md) — 
 - [sympathising](sympathising.md) — 
 - [symptomatic](symptomatic.md) — 
+- [syn](syn.root.md) — 
 - [synchro](synchro.md) — 
 - [synchronisation](synchronisation.md) — 
 - [synchronise](synchronise.md) — 

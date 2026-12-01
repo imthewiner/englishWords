@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| lipoid | adj |  | lip + **oid** |
 | adenoid |  |  | aden + **oid** |
 | factoid | noun |  | fact + **oid** |
 | humanoid | adj |  | human + **oid** |

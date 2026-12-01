@@ -9,19 +9,26 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | geophyte | noun |  | geo + **phyte** |
+| zoophyte | noun |  | zoo + **phyte** |
+| epiphyte | noun |  | epi + **phyte** |
 | autophyte | noun |  | auto + **phyte** |
 | holophyte | noun |  | holo + **phyte** |
+| xerophyte | noun |  | xero + **phyte** |
+| halophyte | noun |  | halo + **phyte** |
+| mesophyte | noun |  | meso + **phyte** |
+| aerophyte | noun |  | aero + **phyte** |
 | saprophyte | noun |  | sapro + **phyte** |
 | sporophyte | noun |  | sporo + **phyte** |
 | osteophyte | noun |  | osteo + **phyte** |
 | lithophyte | noun |  | litho + **phyte** |
 | hygrophyte | noun |  | hygro + **phyte** |
 | cyanophyte | noun |  | cyano + **phyte** |
+| hydrophyte | noun |  | hydro + **phyte** |
 | gametophyte | noun |  | gameto + **phyte** |
 | chlorophyte | noun |  | chloro + **phyte** |
 | cryptophyte | noun |  | crypto + **phyte** |

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| epizoon | noun |  | epi + **zoon** |
+| ectozoon | noun |  | ecto + **zoon** |
 | protozoon | noun |  | proto + **zoon** |
 
 ## 证据原文

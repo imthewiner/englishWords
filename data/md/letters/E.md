@@ -44,9 +44,12 @@
 - [echo](echo.md) — 
 - [echoic](echoic.md) — 
 - [eclectic](eclectic.md) — 
+- [eco](eco.root.md) — 
+- [econo](econo.root.md) — 
 - [economic](economic.md) — 
 - [economist](economist.md) — 
 - [ectasia](ectasia.md) — 
+- [ecto](ecto.root.md) — 
 - [ectoderm](ectoderm.md) — 
 - [ecumenic](ecumenic.md) — 
 - [edit](edit.md) — 
@@ -56,6 +59,7 @@
 - [effervescent](effervescent.md) — 
 - [efficacious](efficacious.md) — 
 - [effort](effort.md) — 
+- [ego](ego.root.md) — 
 - [eight](eight.md) — 
 - [einstein](einstein.md) — 
 - [elect](elect.md) — 
@@ -107,12 +111,15 @@
 - [enjoyable](enjoyable.md) — 
 - [enliven](enliven.md) — 
 - [enlivened](enlivened.md) — 
+- [eno](eno.root.md) — 
 - [enol](enol.md) — 
 - [enroll](enroll.md) — 
 - [enter](enter.md) — 
 - [entero](entero.md) — 
 - [enterolith](enterolith.md) — 
 - [ento](ento.md) — 
+- [entomo](entomo.root.md) — 
+- [epi](epi.root.md) — 
 - [epicurean](epicurean.md) — 
 - [epigraph](epigraph.md) — 
 - [epinephrine](epinephrine.md) — 
@@ -151,6 +158,7 @@
 - [eternal](eternal.md) — 
 - [ether](ether.md) — 
 - [ethic](ethic.md) — 
+- [ethno](ethno.root.md) — 
 - [ethnography](ethnography.md) — 
 - [etho](etho.md) — 
 - [ethylene](ethylene.md) — 
@@ -170,6 +178,7 @@
 - [exilic](exilic.md) — 
 - [exist](exist.md) — 
 - [existent](existent.md) — 
+- [exo](exo.root.md) — 
 - [expansive](expansive.md) — 
 - [expect](expect.md) — 
 - [expend](expend.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（297）
+## 相关单词（298）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | fleshly | adv |  | flesh + **ly** |
 | buxomly | adv |  | buxom + **ly** |
 | fugally | adv |  | fugal + **ly** |
+| womanly | adv |  | woman + **ly** |
 | actually |  |  | actual + **ly** |
 | motherly | adj |  | mother + **ly** |
 | priestly | adj |  | priest + **ly** |

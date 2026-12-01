@@ -34,6 +34,7 @@
 - [abdomin](abdomin.md) — 
 - [abdomino](abdomino.md) — 
 - [ability](ability.md) — 
+- [abio](abio.root.md) — 
 - [abnormal](abnormal.md) — 
 - [abolition](abolition.md) — 
 - [abort](abort.md) — 
@@ -69,8 +70,11 @@
 - [achieve](achieve.md) — 
 - [achiever](achiever.md) — 
 - [acid](acid.md) — 
+- [acido](acido.root.md) — 
 - [acquaint](acquaint.md) — 
 - [acquisitive](acquisitive.md) — 
+- [acr](acr.root.md) — 
+- [acro](acro.root.md) — 
 - [acronym](acronym.md) — 
 - [acryl](acryl.md) — 
 - [act](act.md) — 
@@ -91,6 +95,7 @@
 - [addicted](addicted.md) — 
 - [adduct](adduct.md) — 
 - [aden](aden.md) — 
+- [adeno](adeno.root.md) — 
 - [adenoma](adenoma.md) — 
 - [adenosine](adenosine.md) — 
 - [adjourn](adjourn.md) — 
@@ -105,6 +110,7 @@
 - [advise](advise.md) — 
 - [advised](advised.md) — 
 - [aerated](aerated.md) — 
+- [aero](aero.root.md) — 
 - [aesthesia](aesthesia.md) — 
 - [aesthetic](aesthetic.md) — 
 - [affect](affect.md) — 
@@ -114,6 +120,7 @@
 - [affirmative](affirmative.md) — 
 - [affixed](affixed.md) — 
 - [after](after.md) — 
+- [age](age.root.md) — 
 - [aged](aged.md) — 
 - [aggrandize](aggrandize.md) — 
 - [aggress](aggress.md) — 
@@ -133,14 +140,17 @@
 - [algebraical](algebraical.md) — 
 - [algia](algia.md) — 
 - [algid](algid.md) — 
+- [algo](algo.root.md) — 
 - [alienable](alienable.md) — 
 - [alignment](alignment.md) — 
 - [alkahest](alkahest.md) — 
 - [alkaloid](alkaloid.md) — 
 - [alkapton](alkapton.md) — 
 - [allele](allele.md) — 
+- [allelo](allelo.root.md) — 
 - [alliance](alliance.md) — 
 - [alligator](alligator.md) — 
+- [allo](allo.root.md) — 
 - [allow](allow.md) — 
 - [alone](alone.md) — 
 - [alpen](alpen.md) — 
@@ -172,6 +182,7 @@
 - [amygdalo](amygdalo.md) — 
 - [amyl](amyl.md) — 
 - [amylo](amylo.md) — 
+- [ana](ana.root.md) — 
 - [anaesthesia](anaesthesia.md) — 
 - [anaglyph](anaglyph.md) — 
 - [analysis](analysis.md) — 
@@ -179,6 +190,7 @@
 - [analytic](analytic.md) — 
 - [analytics](analytics.md) — 
 - [ancient](ancient.md) — 
+- [andro](andro.root.md) — 
 - [andry](andry.md) — 
 - [anemo](anemo.md) — 
 - [aneurism](aneurism.md) — 
@@ -186,6 +198,7 @@
 - [angel](angel.md) — 
 - [angelical](angelical.md) — 
 - [angi](angi.md) — 
+- [angio](angio.root.md) — 
 - [angioma](angioma.md) — 
 - [angiosclerosis](angiosclerosis.md) — 
 - [anglo](anglo.md) — 
@@ -201,9 +214,11 @@
 - [answer](answer.md) — 
 - [anterior](anterior.md) — 
 - [anther](anther.md) — 
+- [antho](antho.root.md) — 
 - [anthrac](anthrac.md) — 
 - [anthropo](anthropo.md) — 
 - [anthropocentric](anthropocentric.md) — 
+- [anti](anti.root.md) — 
 - [antibody](antibody.md) — 
 - [antiferro](antiferro.md) — 
 - [antinomian](antinomian.md) — 
@@ -280,6 +295,7 @@
 - [asterisked](asterisked.md) — 
 - [asthenia](asthenia.md) — 
 - [astringent](astringent.md) — 
+- [athero](athero.root.md) — 
 - [atom](atom.md) — 
 - [atonal](atonal.md) — 
 - [atone](atone.md) — 
@@ -313,4 +329,5 @@
 - [avowed](avowed.md) — 
 - [awakened](awakened.md) — 
 - [away](away.md) — 
+- [awk](awk.root.md) — 
 - [axal](axal.md) — 
