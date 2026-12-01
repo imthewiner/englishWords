@@ -252,11 +252,13 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 | 原因 | 词数 | 含义 |
 |---|---:|---|
 | `no_etymology` | 14,704 | 无原文（14,512 词从未抓取、192 词原文为空） |
-| `etymology_junk` | 3,358 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
-| `no_morpheme` | 104 | 只剩专名基 67、连字符复合基 17、残片 4；单字母部件不建条 |
+| `etymology_junk` | 3,359 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
+| `no_morpheme` | 104 | 模板路径缺部件 35、构词式路径缺部件 69；单字母部件不建条 |
 | `structure_fail` | 4,199 | 3,940 复合型政策、245 无 root、13 位置冲突、1 锚定 |
-| `dp_only` | 27,745 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
-| 可发未发 | 1 | `benedictine`（专名拆法，按规则不建条） |
+| `dp_only` | 27,748 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
+| 可发未发 | 252 | 构词式路径结构门全过但未写库（发布收尾缺口） |
+
+五类合计 50,114，加「可发未发」252 = 未收录 50,366 = 68,251 − 17,885，账完全吻合。复跑 `python scripts/uncaptured_report.py` 可重现同一组数。
 
 操作约束：
 

@@ -296,8 +296,8 @@ def write_md(out: dict, path: str) -> None:
         "",
         f"`master.txt` 共 **{out['master_total']:,}** 词，已进入 `words` **{out['words_published']:,}** 词"
         f"（覆盖率 **{out['coverage_pct']}%**），剩余 **{total:,}** 词未收录。"
-        "这 5.6 万词里 **大部分不是词根词缀结构**，硬切就是造假；能靠证据发布的量已到顶，"
-        "约八成词只适合作为词源探源展示，不进词族。",
+        f"这 {total / 10000:.1f} 万词里 **大部分不是词根词缀结构**，硬切就是造假；能靠证据发布的量已到顶，"
+        "约七成词只适合作为词源探源展示，不进词族。",
         "",
         f"**先纠正一个口径**：父任务的进度说明写「68,251 词已全部处理完毕」，实际不成立。"
         f"有 **{out['sub'].get('no_etymology', {}).get('no_research_row', 0):,}** 个词在 `research` 表里"
