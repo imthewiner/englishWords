@@ -1,0 +1,542 @@
+{
+  "words": 3034,
+  "stats": {
+    "无 research 行（seed，跳过）": 284,
+    "已一致": 165,
+    "morphemes_json 与 word_parts 不一致 → 以 word_parts 为准": 1049,
+    "morphemes_json 为空 → 回填": 1536
+  },
+  "fill": 2585,
+  "revert": 0,
+  "mismatch_sample": [
+    {
+      "word": "patronage",
+      "old": [
+        {
+          "surface": "patr",
+          "id": "patr",
+          "type": "root"
+        },
+        {
+          "surface": "on",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "age",
+          "id": "age",
+          "type": "suffix"
+        }
+      ],
+      "new": [
+        {
+          "surface": "patron",
+          "id": "patron",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "age",
+          "id": "age",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "academically",
+      "old": [
+        {
+          "surface": "ac",
+          "id": "ad",
+          "type": "prefix"
+        },
+        {
+          "surface": "a",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "dem",
+          "id": "demo",
+          "type": "root"
+        },
+        {
+          "surface": "ic",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "ally",
+          "id": "ally",
+          "type": "suffix"
+        }
+      ],
+      "new": [
+        {
+          "surface": "academic",
+          "id": "academic",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ally",
+          "id": "ally",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "accountant",
+      "old": [
+        {
+          "surface": "account",
+          "id": null,
+          "type": "link",
+          "from": "template"
+        },
+        {
+          "surface": "ant",
+          "id": null,
+          "type": "link",
+          "from": "template"
+        }
+      ],
+      "new": [
+        {
+          "surface": "account",
+          "id": "account",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ant",
+          "id": "ant",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "retrovirus",
+      "old": [
+        {
+          "surface": "re",
+          "id": "re",
+          "type": "prefix"
+        },
+        {
+          "surface": "tro",
+          "id": "tro",
+          "type": "root"
+        },
+        {
+          "surface": "virus",
+          "id": null,
+          "type": "link"
+        }
+      ],
+      "new": [
+        {
+          "surface": "retro",
+          "id": "retro",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "virus",
+          "id": "virus",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "academician",
+      "old": [
+        {
+          "surface": "ac",
+          "id": "ad",
+          "type": "prefix"
+        },
+        {
+          "surface": "a",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "dem",
+          "id": "demo",
+          "type": "root"
+        },
+        {
+          "surface": "ic",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "ian",
+          "id": "ian",
+          "type": "suffix"
+        }
+      ],
+      "new": [
+        {
+          "surface": "academic",
+          "id": "academic",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ian",
+          "id": "ian",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "seventeen",
+      "old": [
+        {
+          "surface": "se",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "vent",
+          "id": "ven",
+          "type": "root"
+        },
+        {
+          "surface": "een",
+          "id": null,
+          "type": "link"
+        }
+      ],
+      "new": [
+        {
+          "surface": "seven",
+          "id": "seven",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "teen",
+          "id": "teen",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "expression",
+      "old": [
+        {
+          "surface": "ex",
+          "id": "ex",
+          "type": "prefix"
+        },
+        {
+          "surface": "pres",
+          "id": "pres",
+          "type": "root"
+        },
+        {
+          "surface": "sion",
+          "id": "tion",
+          "type": "suffix"
+        }
+      ],
+      "new": [
+        {
+          "surface": "express",
+          "id": "express",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ion",
+          "id": "tion",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "update",
+      "old": [
+        {
+          "surface": "up",
+          "id": null,
+          "type": "link",
+          "from": "template"
+        },
+        {
+          "surface": "date",
+          "id": null,
+          "type": "link",
+          "from": "template"
+        }
+      ],
+      "new": [
+        {
+          "surface": "up",
+          "id": "up",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "date",
+          "id": "date",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "homophone",
+      "old": [
+        {
+          "surface": "homo",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "phon",
+          "id": "phon",
+          "type": "root"
+        },
+        {
+          "surface": "e",
+          "id": null,
+          "type": "link"
+        }
+      ],
+      "new": [
+        {
+          "surface": "homo",
+          "id": "homo",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "phone",
+          "id": "phone",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "forego",
+      "old": [
+        {
+          "surface": "fo",
+          "id": null,
+          "type": "link"
+        },
+        {
+          "surface": "reg",
+          "id": "reg",
+          "type": "root"
+        },
+        {
+          "surface": "o",
+          "id": null,
+          "type": "link"
+        }
+      ],
+      "new": [
+        {
+          "surface": "fore",
+          "id": "fore",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "go",
+          "id": "go",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    }
+  ],
+  "fill_sample": [
+    {
+      "word": "patronage",
+      "mj": [
+        {
+          "surface": "patron",
+          "id": "patron",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "age",
+          "id": "age",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "aback",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "back",
+          "id": "back",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abase",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "base",
+          "id": "base",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abed",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "bed",
+          "id": "bed",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abode",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "bode",
+          "id": "bode",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abranchiate",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "branchiate",
+          "id": "branchiate",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abroad",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "broad",
+          "id": "broad",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "abuzz",
+      "mj": [
+        {
+          "surface": "a",
+          "id": "ad",
+          "type": "prefix",
+          "from": "template"
+        },
+        {
+          "surface": "buzz",
+          "id": "buzz",
+          "type": "root",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "academically",
+      "mj": [
+        {
+          "surface": "academic",
+          "id": "academic",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ally",
+          "id": "ally",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    },
+    {
+      "word": "accordant",
+      "mj": [
+        {
+          "surface": "accord",
+          "id": "accord",
+          "type": "root",
+          "from": "template"
+        },
+        {
+          "surface": "ant",
+          "id": "ant",
+          "type": "suffix",
+          "from": "template"
+        }
+      ]
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261201-201949",
+  "remaining_empty_auto": 0,
+  "words_after": 3034
+}

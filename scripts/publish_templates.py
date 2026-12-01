@@ -299,6 +299,9 @@ def apply(con: sqlite3.Connection, p: dict) -> dict:
     added = 0
     for rec in p["pub"]:
         w = rec["word"]
+        # 发布前置硬条件（维护者 2026-12-01）：部件非空，且落库后 word_parts 行数必须等于部件数
+        if not rec["parts"]:
+            continue
         rr = con.execute(
             "select id, pos, gloss_zh, source_url from research where word=?", (w,)
         ).fetchone()
@@ -320,11 +323,18 @@ def apply(con: sqlite3.Connection, p: dict) -> dict:
                 (wid, seq, piece["id"], surf, pos_i, pos_i + len(surf), piece["type"]),
             )
             pos_i += len(surf)
+        n_parts = con.execute("select count(*) from word_parts where word_id=?", (wid,)).fetchone()[0]
+        if n_parts != len(rec["parts"]):
+            raise RuntimeError("%s: word_parts 行数 %d != 部件数 %d" % (w, n_parts, len(rec["parts"])))
+        mj = [
+            {"surface": x["surface"], "id": x["id"], "type": x["type"], "from": "template"}
+            for x in rec["parts"]
+        ]
         if rr:
             con.execute(
                 "update research set status='published', root_id=?, confidence='high', "
-                "note='evidence:template', updated_at=? where id=?",
-                (rec["root_id"], ts, rr[0]),
+                "morphemes_json=?, note='evidence:template', updated_at=? where id=?",
+                (rec["root_id"], json.dumps(mj, ensure_ascii=False), ts, rr[0]),
             )
         con.execute(
             "insert into admin_log(action,target,detail,created_at) values(?,?,?,?)",
