@@ -33,6 +33,22 @@ from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
+
+_MASTER: set[str] | None = None
+
+
+def master_words() -> set[str]:
+    """master.txt 的自由词集合（用于复合词守卫：两自由词直接拼接不是词根词缀结构）。"""
+    global _MASTER
+    if _MASTER is None:
+        path = os.path.join(ROOT, "data", "wordlists", "master.txt")
+        try:
+            with open(path, encoding="utf-8") as f:
+                _MASTER = {w.strip().lower() for w in f if w.strip()}
+        except FileNotFoundError:
+            _MASTER = set()
+    return _MASTER
+
 import research  # noqa: E402
 import wiki  # noqa: E402
 import language_map  # noqa: E402
@@ -325,6 +341,16 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
         if not roots:
             reasons["无库内词根"] = reasons.get("无库内词根", 0) + 1
             continue
+        if len(parts) == 2:
+            surfs = [str(p.get("surface", "")).lower() for p in parts]
+            pids = [p.get("id") for p in parts]
+            mw = master_words()
+            if (
+                all(s in mw for s in surfs)
+                and not any(known.get(i) in ("prefix", "suffix") for i in pids if i)
+            ):
+                reasons["复合词（两自由词）"] = reasons.get("复合词（两自由词）", 0) + 1
+                continue
         ok_res, why_res = research.residue_ok(parts, word)
         if not ok_res:
             reasons["残留过大（%s）" % why_res] = reasons.get("残留过大（%s）" % why_res, 0) + 1
