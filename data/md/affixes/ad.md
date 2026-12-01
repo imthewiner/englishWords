@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（14）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,7 +29,6 @@
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
 | acidimetric |  |  | **ac** + idi + metr + ic |
 | adoxography |  |  | **ad** + oxo + graph + y |
-| acid-forming |  |  | **ac** + id- + form + ing |
 | actinomorphic |  |  | **ac** + tino + morph + ic |
 
 ## 证据原文

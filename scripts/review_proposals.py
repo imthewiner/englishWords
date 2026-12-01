@@ -301,6 +301,9 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
     reasons: dict[str, int] = {}
     for rec in rows:
         word = rec["word"].lower()
+        if "-" in word:
+            reasons["含连字符复合词"] = reasons.get("含连字符复合词", 0) + 1
+            continue
         parts = json.loads(rec["morphemes_json"] or "[]")
         en = (rec["etymology_en"] or "").strip()
         if not en or en.startswith("Etymology tree"):
