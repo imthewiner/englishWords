@@ -13,16 +13,11 @@
 3. 中古英语 mis-
 4. 英语 mis-
 
-## 相关单词（7）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| misology | noun |  | **mis** + o + log + y |
-| mistreat | verb |  | **mis** + tre + at |
 | misinform | v. | 误报；提供错误信息 | **mis** + in + form |
-| mismanage | verb |  | **mis** + man + age |
-| misinformation | noun |  | **mis** + in + form + ation |
-| mistranslation | noun |  | **mis** + tra + ns + lat + ion |
 | misuse | v./n. | 误用；滥用 | **mis** + use |
 
 ## 证据原文

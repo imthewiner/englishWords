@@ -13,43 +13,22 @@
 3. 希腊 φωνή
 4. 英语 -phone / -phon
 
-## 相关单词（33）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| phone | verb |  | **phon** + e |
-| phonic | adj |  | **phon** + ic |
-| phoner | noun |  | **phon** + er |
-| euphony | noun |  | eu + **phon** + y |
 | phonics | noun |  | **phon** + ics |
-| phonate | verb |  | **phon** + ate |
 | symphony | n. | 交响乐 | sym + **phon** + y |
-| phonetic | adj |  | **phon** + et + ic |
-| antiphon | noun |  | anti + **phon** |
-| phonemic | adj |  | **phon** + em + ic |
-| diaphone | noun |  | di + a + **phon** + e |
 | telephone | n. | 电话 | tele + **phon** + e |
 | phonetics | n. | 语音学 | **phon** + et + ics |
 | megaphone | n. | 扩音器；喇叭筒 | mega + **phon** + e |
-| acrophony |  |  | ac + ro + **phon** + y |
-| phonemics | noun |  | **phon** + em + ics |
-| phonation | noun |  | **phon** + ation |
 | microphone | n. | 麦克风 | micro + **phon** + e |
-| euphonious | adj |  | eu + **phon** + i + ous |
-| allophonic | adj |  | all + o + **phon** + ic |
-| interphone | noun |  | inter + **phon** + e |
 | polyphone | noun |  | poly + **phon** + e |
-| telephony | noun |  | tele + **phon** + y |
 | polyphony | noun |  | poly + **phon** + y |
 | phonograph | noun |  | **phon** + o + graph |
 | polyphonic | adj |  | poly + **phon** + ic |
 | monophonic | adj |  | mono + **phon** + ic |
-| telephoner | noun |  | tele + **phon** + er |
-| telephonic | adj |  | tele + **phon** + ic |
-| telephonist | noun |  | tele + **phon** + ist |
 | polyphonous | adj |  | poly + **phon** + ous |
-| morphophonemic | adj |  | morph + o + **phon** + em + ic |
-| morphophonemics | noun |  | morph + o + **phon** + em + ics |
 
 ## 证据原文
 

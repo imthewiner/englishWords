@@ -13,14 +13,12 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（5）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| intermit | verb |  | **inter** + mit |
 | intercept | v. | 拦截；截获 | **inter** + cept |
 | intervene | v. | 介入；干预 | **inter** + ven + e |
-| interphone | noun |  | **inter** + phon + e |
 | interferometer | noun |  | **inter** + fer + o + meter |
 
 ## 证据原文

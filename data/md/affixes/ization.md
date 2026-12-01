@@ -9,14 +9,10 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| vocalization | noun |  | voc + al + **ization** |
-| normalization | noun |  | norma + l + **ization** |
-| formalization | noun |  | form + al + **ization** |
-| synchronization | noun |  | syn + chron + **ization** |
 
 ## 证据原文
 

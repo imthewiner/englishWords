@@ -13,31 +13,13 @@
 3. 希腊 κύκλος
 4. 英语 -cycle
 
-## 相关单词（23）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| cycle | verb |  | **cycl** + e |
 | bicycle | n. | 自行车 | bi + **cycl** + e |
 | recycle | v. | 回收利用 | re + **cycl** + e |
 | cyclone | n. | 气旋；旋风 | **cycl** + one |
-| acyclic |  |  | a + **cycl** + ic |
-| bicyclic | adj |  | bi + **cycl** + ic |
-| epicycle | noun |  | epi + **cycl** + e |
-| cyclical | adj |  | **cycl** + ical |
-| cyclonic | adj |  | **cycl** + on + ic |
-| cyclotron | noun |  | **cycl** + o + tro + n |
-| cyclicity | noun |  | **cycl** + ic + ity |
-| bicyclist | noun |  | bi + **cycl** + ist |
-| recyclable | adj |  | re + **cycl** + able |
-| encyclical | noun |  | en + **cycl** + ical |
-| heterocycle | noun |  | he + ter + o + **cycl** + e |
-| cycloserine | noun |  | **cycl** + o + ser + ine |
-| encyclopedic | adj |  | en + **cycl** + o + ped + ic |
-| heterocyclic | adj |  | he + ter + o + **cycl** + ic |
-| tetracycline | noun |  | te + tra + **cycl** + ine |
-| anticyclonic | adj |  | anti + **cycl** + on + ic |
-| encyclopedist | noun |  | en + **cycl** + o + ped + ist |
 | megacycle | noun |  | mega + **cycl** + e |
 | monocycle | noun |  | mono + **cycl** + e |
 

@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（11）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,10 +26,6 @@
 | geotropism | noun |  | **geo** + tro + p + ism |
 | geology | n. | 地质学 | **geo** + log + y |
 | geography | n. | 地理学 | **geo** + graph + y |
-| geographer | noun |  | **geo** + graph + er |
-| geomorphology | noun |  | **geo** + morph + o + log + y |
-| geomorphologic | adj |  | **geo** + morph + o + log + ic |
-| geomorphological | adj |  | **geo** + morph + o + log + ical |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 拉丁 pellere
 4. 英语 -pel / -puls
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | spell | noun |  | s + **pel** + l |
 | compel | v. | 强迫 | com + **pel** |
 | propeller | n. | 螺旋桨 | pro + **pel** + ler |
-| compulsive | adj |  | com + **puls** + ive |
 | pelvimeter | noun |  | **pel** + vi + meter |
 
 ## 证据原文

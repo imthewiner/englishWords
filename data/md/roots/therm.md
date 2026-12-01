@@ -13,32 +13,16 @@
 3. 希腊 θερμός
 4. 英语 -therm
 
-## 相关单词（22）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| therm | verb |  | **therm** |
-| thermic | adj |  | **therm** + ic |
 | thermal | adj. | 热的；保暖的 | **therm** + al |
 | thermos | n. | 保温瓶 | **therm** + os |
 | thermion | noun |  | **therm** + ion |
-| thermally | adv |  | **therm** + ally |
-| exothermic | noun |  | ex + o + **therm** + ic |
-| nonthermal | adj |  | non + **therm** + al |
-| thermogram | noun |  | **therm** + o + gram |
 | thermometer | n. | 温度计 | **therm** + o + meter |
-| thermograph | noun |  | **therm** + o + graph |
 | hyperthermia | noun |  | hyper + **therm** + ia |
 | normothermia | noun |  | norm + o + **therm** + ia |
-| thermometric | adj |  | **therm** + o + metr + ic |
-| thermography | noun |  | **therm** + o + graph + y |
-| hyperthermal | adj |  | hyper + **therm** + al |
-| thermotropism | noun |  | **therm** + o + tro + p + ism |
-| thermoelectric |  |  | **therm** + oe + lect + r + ic |
-| telethermometer | noun |  | tele + **therm** + o + meter |
-| thermoregulator | noun |  | **therm** + o + reg + u + lat + or |
-| thermohydrometer | noun |  | **therm** + o + hydr + o + meter |
-| thermoelectrical | adj |  | **therm** + oe + lect + r + ical |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 拉丁 iacere
 4. 英语 -ject
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | reject | v. | 拒绝；驳回 | re + **ject** |
 | inject | v. | 注射；注入 | in + **ject** |
 | object | n./v. | 物体；反对 | ob + **ject** |
-| deject | verb |  | de + **ject** |
 | project | n./v. | 项目；投射 | pro + **ject** |
 | subject | n. | 主题；主语 | sub + **ject** |
 

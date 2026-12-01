@@ -9,14 +9,10 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| serial | adj |  | ser + **ial** |
-| material | adj |  | mater + **ial** |
-| immaterial | adj |  | im + mater + **ial** |
-| nonmaterial | adj |  | non + mater + **ial** |
 
 ## 证据原文
 

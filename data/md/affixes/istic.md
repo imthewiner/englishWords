@@ -9,16 +9,10 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| logistic | adj |  | log + **istic** |
-| anarchistic | adj |  | an + arch + **istic** |
-| formalistic | adj |  | form + al + **istic** |
-| nominalistic | adj |  | nomin + al + **istic** |
-| nonlinguistic | adj |  | non + lingu + **istic** |
-| intralinguistic | adj |  | in + tra + lingu + **istic** |
 
 ## 证据原文
 

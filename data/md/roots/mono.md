@@ -14,11 +14,10 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（27）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| monk | noun |  | **mon** + k |
 | monism | noun |  | **mon** + ism |
 | monomer | noun |  | **mono** + m + er |
 | monopoly | noun |  | **mono** + poly |
@@ -39,12 +38,6 @@
 | monarch | noun |  | **mon** + arch |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
-| sermonize | verb |  | ser + **mon** + ize |
-| sermonise | verb |  | ser + **mon** + ise |
-| sermonizer | noun |  | ser + **mon** + iz + er |
-| monolingual | adj |  | **mono** + lingu + al |
-| pseudomonad | noun |  | pseud + o + **mon** + ad |
-| monomorphemic | adj |  | **mono** + morph + em + ic |
 
 ## 证据原文
 

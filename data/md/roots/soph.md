@@ -14,17 +14,13 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sophism | n. | 诡辩；诡辩术 | **soph** + ism |
 | philosophy | n. | 哲学 | phil + o + **soph** + y |
 | philosopher | n. | 哲学家 | phil + o + **soph** + er |
-| philosophic | adj |  | phil + o + **soph** + ic |
-| philosophize | verb |  | phil + o + **soph** + ize |
-| philosophizer | noun |  | phil + o + **soph** + iz + er |
-| philosophically | adv |  | phil + o + **soph** + ic + ally |
 
 ## 证据原文
 

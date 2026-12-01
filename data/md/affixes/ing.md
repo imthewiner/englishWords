@@ -9,15 +9,10 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| tracing | noun |  | tra + c + **ing** |
-| serving | noun |  | ser + v + **ing** |
-| trapping | noun |  | tra + pp + **ing** |
-| demanding | verb |  | de + man + d + **ing** |
-| undemanding | adj |  | un + de + man + d + **ing** |
 
 ## 证据原文
 

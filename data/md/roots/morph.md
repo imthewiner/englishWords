@@ -14,33 +14,16 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（23）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| morphine | noun |  | **morph** + ine |
 | allomorph | noun |  | all + o + **morph** |
 | polymorph | noun |  | poly + **morph** |
 | amorphous | adj. | 无定形的；无组织的 | a + **morph** + ous |
-| morphemic |  |  | **morph** + em + ic |
-| dimorphic | adj |  | di + **morph** + ic |
-| dimorphous | adj |  | di + **morph** + ous |
 | morphology | n. | 形态学；词法 | **morph** + o + log + y |
-| dimorphism | noun |  | di + **morph** + ism |
 | allomorphic | adj |  | all + o + **morph** + ic |
-| apomorphine | noun |  | apo + **morph** + ine |
-| morphologic | adj |  | **morph** + o + log + ic |
-| bimorphemic | adj |  | bi + **morph** + em + ic |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
-| morphological | adj |  | **morph** + o + log + ical |
-| geomorphology | noun |  | geo + **morph** + o + log + y |
-| monomorphemic | adj |  | mono + **morph** + em + ic |
-| polymorphemic | adj |  | poly + **morph** + em + ic |
-| geomorphologic | adj |  | geo + **morph** + o + log + ic |
-| morphophonemic | adj |  | **morph** + o + phon + em + ic |
-| morphologically | adv |  | **morph** + o + log + ic + ally |
-| morphophonemics | noun |  | **morph** + o + phon + em + ics |
-| geomorphological | adj |  | geo + **morph** + o + log + ical |
 
 ## 证据原文
 

@@ -13,20 +13,10 @@
 3. 古英语 un-
 4. 英语 un-
 
-## 相关单词（11）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| untrod | adj |  | **un** + tro + d |
-| unnerve | verb |  | **un** + ner + ve |
-| unmannerly | adj |  | **un** + man + ner + ly |
-| uninominal | adj |  | **un** + i + nomin + al |
-| unportable | adj |  | **un** + port + able |
-| undemanding | adj |  | **un** + de + man + d + ing |
-| untraceable | adj |  | **un** + tra + ce + able |
-| undemocratic | adj |  | **un** + demo + crat + ic |
-| untranslatable | noun |  | **un** + tra + ns + lat + able |
-| untransferable | adj |  | **un** + tra + ns + fer + able |
 | unable | adj. | 不能的；不会的 | **un** + able |
 
 ## 证据原文

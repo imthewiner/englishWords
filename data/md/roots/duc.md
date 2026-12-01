@@ -13,24 +13,19 @@
 3. 拉丁 dūcere
 4. 英语 -duce / -duct
 
-## 相关单词（14）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reduce | v. | 减少；降低 | re + **duc** + e |
 | deduct | v. | 扣除；减去 | de + **duct** |
 | induce | v. | 诱导；引起 | in + **duc** + e |
-| adduce |  |  | ad + **duc** + e |
-| deduce | verb |  | de + **duc** + e |
 | produce | v. | 生产；产生 | pro + **duc** + e |
 | conduct | v. | 进行；指挥 | con + **duct** |
 | educate | v. | 教育 | e + **duc** + ate |
-| traduce | verb |  | tra + **duc** + e |
 | geoduck | noun |  | geo + **duc** + k |
 | aqueduct | n. | 引水渠；高架渠 | aque + **duct** |
-| traducer | noun |  | tra + **duc** + er |
 | archduchy | noun |  | arch + **duc** + hy |
-| traducement | noun |  | tra + **duc** + e + ment |
 
 ## 证据原文
 

@@ -12,7 +12,7 @@
 2. 希腊 τῆλε
 3. 英语 tele-
 
-## 相关单词（23）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,25 +20,13 @@
 | teleport | noun |  | **tele** + port |
 | telegram | noun |  | **tele** + gram |
 | telecast | verb |  | **tele** + c + ast |
-| televise | verb |  | **tele** + v + ise |
 | telemetry | noun |  | **tele** + metr + y |
 | telepathy | n. | 心灵感应 | **tele** + path + y |
 | telegraph | n. | 电报 | **tele** + graph |
-| teleology | noun |  | **tele** + o + log + y |
-| telephony | noun |  | **tele** + phon + y |
 | television | n. | 电视 | **tele** + vis + ion |
-| telepathic | adj |  | **tele** + path + ic |
-| telephoner | noun |  | **tele** + phon + er |
-| telephonic | adj |  | **tele** + phon + ic |
-| telephonist | noun |  | **tele** + phon + ist |
-| telepathize | verb |  | **tele** + path + ize |
-| teleologist | noun |  | **tele** + o + log + ist |
-| teleological | adj |  | **tele** + o + log + ical |
 | teleportation | noun |  | **tele** + port + ation |
 | telephone | n. | 电话 | **tele** + phon + e |
-| telegraphy | noun |  | **tele** + graph + y |
 | telekinesis | n. | 隔空移物 | **tele** + kine + sis |
-| telethermometer | noun |  | **tele** + therm + o + meter |
 
 ## 证据原文
 

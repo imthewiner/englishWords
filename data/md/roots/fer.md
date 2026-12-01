@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（24）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,17 +30,8 @@
 | transfer | v. | 转移；换乘 | trans + **fer** |
 | translate | v. | 翻译；转化 | trans + **lat** + e |
 | monolatry | noun |  | mono + **lat** + ry |
-| vociferate | verb |  | voc + i + **fer** + ate |
-| speculator | noun |  | spec + u + **lat** + or |
-| vociferation | noun |  | voc + i + **fer** + ation |
-| bibliolatrous | adj |  | bibl + io + **lat** + r + ous |
 | interferometer | noun |  | inter + **fer** + o + meter |
 | autoregulation | noun |  | auto + reg + u + **lat** + ion |
-| untranslatable | noun |  | un + tra + ns + **lat** + able |
-| mistranslation | noun |  | mis + tra + ns + **lat** + ion |
-| untransferable | adj |  | un + tra + ns + **fer** + able |
-| nontransferable | adj |  | non + tra + ns + **fer** + able |
-| thermoregulator | noun |  | therm + o + reg + u + **lat** + or |
 
 ## 证据原文
 

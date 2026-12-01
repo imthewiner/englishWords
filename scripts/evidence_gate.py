@@ -137,10 +137,20 @@ def hyphen_morpheme_present(con, entry_id: str, text: str) -> bool:
     return False
 
 
-def evidence_kind(con, word: str, parts: list[dict], text: str, root_id: str, template_parts: list[str] | None) -> str | None:
-    """证据择一（维护者 2026-12-01）：①模板部件 ②连字符词素 ③etymon 命中。
+def evidence_kind(
+    con,
+    word: str,
+    parts: list[dict],
+    text: str,
+    root_id: str,
+    template_parts: list[str] | None,
+    allow_etymon: bool = False,
+) -> str | None:
+    """证据择一（维护者 2026-12-01，A 方案）：①模板部件 ②连字符词素。
 
-    模板与 etymon 冲突时以模板为准：有模板且部件一致即算通过，不再看 etymon。
+    etymon 只证明「词根在原文出现过」，证明不了「该切在这个位置」，
+    因此默认不作为发布证据（allow_etymon=False），只作记录字段。
+    模板与其它证据冲突时以模板为准。
     """
     if template_parts:
         want = [p.strip("-") for p in template_parts]
@@ -150,9 +160,10 @@ def evidence_kind(con, word: str, parts: list[dict], text: str, root_id: str, te
         return None  # 有模板但切分不符 → 不放行（模板优先）
     if hyphen_morpheme_present(con, root_id, text):
         return "hyphen"
-    et = etymon_of(con, root_id)
-    if et and etymon_present(et, text):
-        return "etymon"
+    if allow_etymon:
+        et = etymon_of(con, root_id)
+        if et and etymon_present(et, text):
+            return "etymon"
     return None
 
 

@@ -12,13 +12,11 @@
 2. βιβλίον
 3. 英语 biblio-
 
-## 相关单词（5）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bible | n. | 圣经 | **bibl** + e |
-| biblical | adj |  | **bibl** + ical |
-| bibliolatrous | adj |  | **bibl** + io + lat + r + ous |
 | bibliophile | n. | 藏书家；书籍爱好者 | **bibl** + io + phil + e |
 | bibliography | n. | 书目；参考书目 | **bibl** + io + graph + y |
 

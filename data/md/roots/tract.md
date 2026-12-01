@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | contract | n./v. | 合同；收缩 | con + **tract** |
 | distract | v. | 使分心 | dis + **tract** |
 | subtract | v. | 减去 | sub + **tract** |
-| traction | noun |  | **tract** + ion |
 
 ## 证据原文
 

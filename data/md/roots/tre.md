@@ -9,21 +9,10 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| tref | noun |  | **tre** + f |
-| trek | noun |  | **tre** + k |
-| trey | noun |  | **tre** + y |
-| trepan | noun |  | **tre** + pan |
-| retread | verb |  | re + **tre** + ad |
-| treasure | noun |  | **tre** + as + ure |
-| treatise | noun |  | **tre** + at + ise |
-| mistreat | verb |  | mis + **tre** + at |
-| trephine | noun |  | **tre** + ph + ine |
-| treatment | noun |  | **tre** + at + ment |
-| traitress | noun |  | tra + i + **tre** + ss |
 | monotreme | noun |  | mono + **tre** + me |
 
 ## 证据原文

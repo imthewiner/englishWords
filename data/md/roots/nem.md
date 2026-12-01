@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | anemometer | noun |  | a + **nem** + o + meter |
-| anemophilous | adj |  | a + **nem** + o + phil + ous |
 
 ## 证据原文
 

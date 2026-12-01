@@ -13,18 +13,15 @@
 3. 拉丁 facere
 4. 英语 -fect / -fic
 
-## 相关单词（11）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| facer | noun |  | **fac** + er |
 | effect | n. | 效果；影响 | ef + **fect** |
 | infect | v. | 感染；传染 | in + **fect** |
 | facile | adj. | 容易的；表面的 | **fac** + ile |
-| defect | noun |  | de + **fect** |
 | factory | n. | 工厂 | **fact** + ory |
 | perfect | adj. | 完美的 | per + **fect** |
-| confect | verb |  | con + **fect** |
 | manufacture | v./n. | 制造；产品 | manu + **fact** + ure |
 | traffic | noun |  | tra + f + **fic** |
 | microfiche | noun |  | micro + **fic** + he |

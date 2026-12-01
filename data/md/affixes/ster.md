@@ -9,14 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| register | noun |  | reg + i + **ster** |
-| semester | noun |  | sem + e + **ster** |
 | polyester | noun |  | poly + e + **ster** |
-| paternoster | noun |  | pater + no + **ster** |
 
 ## 证据原文
 

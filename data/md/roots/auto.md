@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（14）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,8 +27,6 @@
 | autoregulation | noun |  | **auto** + reg + u + lat + ion |
 | autocrat | n. | 独裁者 | **auto** + crat |
 | autograph | noun |  | **auto** + graph |
-| autographed | adj |  | **auto** + graph + ed |
-| autographic | adj |  | **auto** + graph + ic |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 
 ## 证据原文

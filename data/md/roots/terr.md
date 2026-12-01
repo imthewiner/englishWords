@@ -13,13 +13,12 @@
 3. 拉丁 terra
 4. 英语 -terr-
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | terrain | n. | 地形；地势 | **terr** + ain |
 | terrace | n. | 露台；梯田 | **terr** + ace |
-| terrier | noun |  | **terr** + i + er |
 | territory | n. | 领土；领域 | **terr** + it + ory |
 | terrestrial | adj. | 地球的；陆地的 | **terr** + estr + ial |
 

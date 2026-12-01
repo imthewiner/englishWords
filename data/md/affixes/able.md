@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（25）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,25 +22,9 @@
 | capable | adj. | 有能力的 | cap + **able** |
 | legible | adj. | 可读的；清晰的 | leg + **ible** |
 | portable | adj. | 便携的 | port + **able** |
-| sellable | adj |  | sel + l + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
-| inaudible | adj |  | in + aud + **ible** |
-| trackable | adj |  | tra + ck + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
-| recyclable | adj |  | re + cycl + **able** |
-| presumable | adj |  | pres + um + **able** |
-| revertible | adj |  | re + vert + **ible** |
-| unportable | adj |  | un + port + **able** |
-| convertible | noun |  | con + vert + **ible** |
-| untraceable | adj |  | un + tra + ce + **able** |
-| dismissible | adj |  | dis + miss + **ible** |
-| transportable | adj |  | trans + port + **able** |
-| transformable | adj |  | trans + form + **able** |
-| irrepressible | adj |  | ir + re + pres + s + **ible** |
-| untranslatable | noun |  | un + tra + ns + lat + **able** |
-| untransferable | adj |  | un + tra + ns + fer + **able** |
-| nontransferable | adj |  | non + tra + ns + fer + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

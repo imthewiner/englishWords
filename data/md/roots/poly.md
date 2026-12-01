@@ -13,15 +13,13 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（22）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| polyp | noun |  | **poly** + p |
 | polymer | noun |  | **poly** + m + er |
 | polygon | n. | 多边形 | **poly** + gon |
 | polyglot | n. | 通晓多语者 | **poly** + glot |
-| polysemy | noun |  | **poly** + sem + y |
 | polyphone | noun |  | **poly** + phon + e |
 | polyester | noun |  | **poly** + e + ster |
 | polyploid | adj |  | **poly** + pl + oid |
@@ -32,13 +30,11 @@
 | polybutene | noun |  | **poly** + bu + ten + e |
 | polytheism | n. | 多神教；多神论 | **poly** + the + ism |
 | polyphonic | adj |  | **poly** + phon + ic |
-| polysemant | noun |  | **poly** + se + man + t |
 | polyphonous | adj |  | **poly** + phon + ous |
 | polysemantic | adj |  | **poly** + se + man + t + ic |
 | monopoly | noun |  | mono + **poly** |
 | polygraph | noun |  | **poly** + graph |
 | polymorph | noun |  | **poly** + morph |
-| polymorphemic | adj |  | **poly** + morph + em + ic |
 
 ## 证据原文
 

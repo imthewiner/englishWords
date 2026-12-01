@@ -13,50 +13,28 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（40）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | alter | verb |  | **al** + ter |
 | admit | v. | 承认；准许进入 | **ad** + mit |
 | adman |  |  | **ad** + man |
-| assert | noun |  | **as** + ser + t |
 | addict | v./n. | 使上瘾；成瘾者 | **ad** + dict |
 | aspect | n. | 方面；外观 | **a** + spect |
 | accept | v. | 接受 | **ac** + cept |
 | avenue | n. | 大道；途径 | **a** + ven + ue |
-| adduce |  |  | **ad** + duc + e |
-| afters | noun |  | **af** + ter + s |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
-| academe |  |  | **ac** + a + dem + e |
 | acronym |  |  | **ac** + r + onym |
-| adapter |  |  | **ad** + ap + ter |
-| adverse |  |  | **ad** + vers + e |
-| aggress | noun |  | **ag** + gress |
-| ashtray | noun |  | **as** + h + tra + y |
 | aliform | adj |  | **al** + i + form |
-| algology | noun |  | **al** + go + log + y |
-| apposite | adj |  | **ap** + pos + ite |
 | assembler | noun |  | **as** + sem + bl + er |
 | alabaster | noun |  | **al** + ab + aster |
 | advertise | v. | 做广告 | **ad** + vert + ise |
-| academism |  |  | **ac** + a + dem + ism |
-| acrophony |  |  | **ac** + ro + phon + y |
 | altimeter | noun |  | **al** + ti + meter |
-| aggressor | noun |  | **ag** + gress + or |
-| asymmetry | noun |  | **as** + ym + metr + y |
-| altercate | verb |  | **al** + ter + c + ate |
-| atmometer | noun |  | **at** + mo + meter |
 | algometer | noun |  | **al** + go + meter |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
-| afterimage | noun |  | **af** + ter + im + age |
-| academicism |  |  | **ac** + a + dem + ic + ism |
-| acupressure |  |  | **ac** + u + pres + s + ure |
-| agrobiology |  |  | **ag** + ro + bio + log + y |
 | arteriogram | noun |  | **ar** + ter + io + gram |
-| academically |  |  | **ac** + a + dem + ic + ally |
-| arteriography | noun |  | **ar** + ter + io + graph + y |
 
 ## 证据原文
 

@@ -13,26 +13,15 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（16）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| serous | adj |  | ser + **ous** |
-| onymous | adj |  | onym + **ous** |
-| serious | adv |  | ser + i + **ous** |
-| nervous | adj |  | ner + v + **ous** |
-| hydrous | adj |  | hydr + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
-| anhydrous | adj |  | an + hydr + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
-| dimorphous | adj |  | di + morph + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
-| euphonious | adj |  | eu + phon + i + **ous** |
-| ignominious | adj |  | ig + nomin + i + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
-| anemophilous | adj |  | a + nem + o + phil + **ous** |
-| bibliolatrous | adj |  | bibl + io + lat + r + **ous** |
 
 ## 证据原文
 

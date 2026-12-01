@@ -13,11 +13,10 @@
 3. 拉丁 dīcere
 4. 英语 -dict
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| indict | verb |  | in + **dict** |
 | addict | v./n. | 使上瘾；成瘾者 | ad + **dict** |
 | predict | v. | 预测 | pre + **dict** |
 | dictate | v. | 口述；命令 | **dict** + ate |

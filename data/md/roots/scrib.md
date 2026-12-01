@@ -13,19 +13,14 @@
 3. 拉丁 scrībere
 4. 英语 -scribe / -script
 
-## 相关单词（10）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| scribe | noun |  | **scrib** + e |
-| ascribe | verb |  | a + **scrib** + e |
-| scriber | noun |  | **scrib** + er |
 | describe | v. | 描述 | de + **scrib** + e |
 | subscribe | v. | 订阅；认购 | sub + **scrib** + e |
-| proscribe | verb |  | pro + **scrib** + e |
 | manuscript | n. | 手稿 | manu + **script** |
 | inscription | n. | 铭文；题写 | in + **script** + ion |
-| superscribe | verb |  | sup + er + **scrib** + e |
 | prescription | n. | 处方；规定 | pre + **script** + ion |
 
 ## 证据原文

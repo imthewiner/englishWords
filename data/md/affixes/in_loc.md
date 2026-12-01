@@ -13,13 +13,12 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（35）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | infer | v. | 推断；推论 | **in** + fer |
 | impel | v. | 驱使；推动 | **im** + pel |
-| indict | verb |  | **in** + dict |
 | insert | noun |  | **in** + ser + t |
 | import | v. | 进口；输入 | **im** + port |
 | induce | v. | 诱导；引起 | **in** + duc + e |
@@ -31,27 +30,15 @@
 | impede | v. | 阻碍；妨碍 | **im** + ped + e |
 | invoke | v. | 调用；援引 | **in** + vok + e |
 | inspect | v. | 检查；视察 | **in** + spect |
-| impress | verb |  | **im** + pres + s |
-| inverse | adj |  | **in** + vers + e |
 | intense | adj |  | **in** + tens + e |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
-| invention | noun |  | **in** + vent + ion |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | intensive | adj |  | **in** + tens + ive |
-| inaudible | adj |  | **in** + aud + ible |
 | introvert | noun |  | **in** + tro + vert |
-| innervate | verb |  | **in** + ner + v + ate |
 | introspect | verb |  | **in** + tro + spect |
-| inseminate | verb |  | **in** + sem + in + ate |
-| informally | adv |  | **in** + form + ally |
-| immaterial | adj |  | **im** + mater + ial |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
-| information | noun |  | **in** + form + ation |
-| innervation | noun |  | **in** + ner + v + ation |
-| irrepressible | adj |  | **ir** + re + pres + s + ible |
-| intralinguistic | adj |  | **in** + tra + lingu + istic |
 
 ## 证据原文
 

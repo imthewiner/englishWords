@@ -9,15 +9,10 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| visage | noun |  | vis + **age** |
-| presage | noun |  | pres + **age** |
-| selvage | noun |  | sel + v + **age** |
-| mismanage | verb |  | mis + man + **age** |
-| afterimage | noun |  | af + ter + im + **age** |
 | microphage | noun |  | micro + ph + **age** |
 
 ## 证据原文

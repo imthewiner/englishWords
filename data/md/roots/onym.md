@@ -13,22 +13,17 @@
 3. 希腊 ὄνομα
 4. 英语 -onym
 
-## 相关单词（12）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | synonym | n. | 同义词 | syn + **onym** |
 | acronym |  |  | ac + r + **onym** |
-| onymous | adj |  | **onym** + ous |
 | retronym | noun |  | re + tr + **onym** |
 | troponym | noun |  | tro + p + **onym** |
 | pseudonym | n. | 笔名；假名 | pseud + **onym** |
 | anonymous | adj. | 匿名的 | an + **onym** + ous |
 | heteronym | noun |  | he + ter + **onym** |
-| patronym | noun |  | patr + **onym** |
-| patronymic | adj |  | patr + **onym** + ic |
-| matronymic | adj |  | matr + **onym** + ic |
-| metronymic | adj |  | metr + **onym** + ic |
 
 ## 证据原文
 

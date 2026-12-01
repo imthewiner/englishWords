@@ -13,27 +13,17 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（17）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
-| tropism | noun |  | tro + p + **ism** |
 | asterism | noun |  | aster + **ism** |
-| archaism | noun |  | arch + a + **ism** |
-| academism |  |  | ac + a + dem + **ism** |
-| anarchism | noun |  | an + arch + **ism** |
-| formalism | noun |  | form + al + **ism** |
-| biologism | noun |  | bio + log + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
-| dimorphism | noun |  | di + morph + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
-| academicism |  |  | ac + a + dem + ic + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
-| allotropism | noun |  | all + o + tro + p + **ism** |
-| thermotropism | noun |  | therm + o + tro + p + **ism** |
 
 ## 证据原文
 

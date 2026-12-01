@@ -9,14 +9,10 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| termite | noun |  | ter + m + **ite** |
-| graphite | noun |  | graph + **ite** |
-| apposite | adj |  | ap + pos + **ite** |
-| anorthite | noun |  | an + orth + **ite** |
 
 ## 证据原文
 

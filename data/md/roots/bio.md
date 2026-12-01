@@ -13,29 +13,20 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（20）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | biotic | noun |  | **bio** + t + ic |
 | bionic | adj |  | **bio** + n + ic |
 | bionics | noun |  | **bio** + n + ics |
-| biologic | adj |  | **bio** + log + ic |
-| biologist | noun |  | **bio** + log + ist |
-| biologism | noun |  | **bio** + log + ism |
 | antibiotic | n. | 抗生素 | anti + **bio** + tic |
-| biological | adj |  | **bio** + log + ical |
 | biomedical | adj |  | **bio** + me + dic + al |
-| agrobiology |  |  | ag + ro + **bio** + log + y |
 | biomedicine | noun |  | **bio** + me + dic + ine |
 | microbiology | n. | 微生物学 | micro + **bio** + log + y |
-| biologically | adv |  | **bio** + log + ic + ally |
 | autobiography | n. | 自传 | auto + **bio** + graph + y |
 | biology | n. | 生物学 | **bio** + log + y |
 | biography | n. | 传记 | **bio** + graph + y |
-| biographer | noun |  | **bio** + graph + er |
-| biographical | adj |  | **bio** + graph + ical |
-| astrobiology | noun |  | astro + **bio** + log + y |
 | microbiologist | noun |  | micro + **bio** + log + ist |
 
 ## 证据原文

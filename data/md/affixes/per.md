@@ -13,13 +13,12 @@
 3. 拉丁 per-
 4. 英语 per-
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | permit | v. | 允许；许可 | **per** + mit |
 | perfect | adj. | 完美的 | **per** + fect |
-| perverse | noun |  | **per** + vers + e |
 | perspective | n. | 视角；透视 | **per** + spect + ive |
 
 ## 证据原文

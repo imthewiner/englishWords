@@ -13,7 +13,7 @@
 3. 拉丁 vertere
 4. 英语 -vert / -vers
 
-## 相关单词（17）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,19 +21,10 @@
 | convert | v. | 转换；改变信仰 | con + **vert** |
 | reverse | v./adj. | 反转；相反的 | re + **vers** + e |
 | version | n. | 版本；说法 | **vers** + ion |
-| adverse |  |  | ad + **vers** + e |
-| inverse | adj |  | in + **vers** + e |
-| perverse | noun |  | per + **vers** + e |
-| traverse | noun |  | tra + **vers** + e |
 | advertise | v. | 做广告 | ad + **vert** + ise |
 | introvert | noun |  | in + tro + **vert** |
 | extrovert | adj |  | ex + tro + **vert** |
 | extravert | noun |  | ex + tra + **vert** |
-| retrovert | verb |  | re + tro + **vert** |
-| controvert | verb |  | con + tro + **vert** |
-| revertible | adj |  | re + **vert** + ible |
-| convertible | noun |  | con + **vert** + ible |
-| extroversion | noun |  | ex + tro + **vers** + ion |
 
 ## 证据原文
 
