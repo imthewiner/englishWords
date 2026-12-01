@@ -17,9 +17,9 @@
 | redo | verb |  | re + **do** |
 | undo | noun |  | un + **do** |
 | misdo | verb |  | mis + **do** |
-| doable | adj |  | **do** + able |
 | outdo | verb |  | out + **do** |
 | overdo | verb |  | over + **do** |
+| doable | adj |  | **do** + able |
 | hairdo | noun |  | hair + **do** |
 | wrongdoer | noun |  | wrong + **do** + er |
 

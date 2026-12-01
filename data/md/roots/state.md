@@ -19,6 +19,7 @@
 | statement | noun |  | **state** + ment |
 | statewide | adj |  | **state** + wide |
 | interstate | adj |  | inter + **state** |
+| understate | verb |  | under + **state** |
 | statecraft |  |  | **state** + craft |
 | intrastate | adj |  | intra + **state** |
 | restatement | noun |  | re + **state** + ment |
@@ -27,7 +28,6 @@
 | misstatement | noun |  | mis + **state** + ment |
 | statesmanlike | adj |  | **state** + s + man + like |
 | statesmanship | noun |  | **state** + s + man + ship |
-| understate | verb |  | under + **state** |
 
 ## 证据原文
 

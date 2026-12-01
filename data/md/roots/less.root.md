@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（57）
+## 相关单词（59）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lesser | adj |  | **less** + er |
 | sexlessness | noun |  | sex + **less** + ness |
+| rootless | adj |  | root + **less** |
 | lifelessly | adv |  | life + **less** + ly |
 | listlessly | adv |  | list + **less** + ly |
 | mindlessly | adv |  | mind + **less** + ly |
@@ -27,6 +28,7 @@
 | tirelessly | adv |  | tire + **less** + ly |
 | tonelessly | adv |  | tone + **less** + ly |
 | tunelessly | adv |  | tune + **less** + ly |
+| nonetheless | adv |  | none + the + **less** |
 | nervelessly | adv |  | nerve + **less** + ly |
 | shamelessly | adv |  | shame + **less** + ly |
 | shapelessly | adv |  | shape + **less** + ly |

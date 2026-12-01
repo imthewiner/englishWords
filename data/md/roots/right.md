@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,9 @@
 | copyright | noun |  | copy + **right** |
 | rightness | noun |  | **right** + ness |
 | uprightly | adv |  | up + **right** + ly |
-| forthright | adv |  | forth + **right** |
 | uprightness | noun |  | up + **right** + ness |
+| forthright | adv |  | forth + **right** |
+| birthright | noun |  | birth + **right** |
 
 ## 证据原文
 

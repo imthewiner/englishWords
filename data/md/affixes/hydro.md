@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | hydrodynamics | noun |  | **hydro** + dynamics |
 | hydrokinetics | noun |  | **hydro** + kinetics |
 | hydronephrosis | noun |  | **hydro** + nephrosis |
+| dehydroretinol | noun |  | de + **hydro** + retinol |
 | hydrocortisone | noun |  | **hydro** + cortisone |
 | hydroelectricity | noun |  | **hydro** + electricity |
 | hydrofluorocarbon | noun |  | **hydro** + fluorocarbon |

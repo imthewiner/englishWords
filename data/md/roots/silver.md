@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | silverish | adj |  | **silver** + ish |
 | silverwork | noun |  | **silver** + work |
 | silverware | noun |  | **silver** + ware |
+| silverback | noun |  | **silver** + back |
+| silversmith | noun |  | **silver** + smith |
 
 ## 证据原文
 

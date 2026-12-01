@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（79）
+## 相关单词（78）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -88,7 +88,6 @@
 | earthenware | noun |  | earth + **en** + ware |
 | straightener | noun |  | straight + **en** + er |
 | frighteningly | adv |  | fright + **en** + ing + ly |
-| parenthetical | adj |  | par + **en** + thetical |
 | threateningly | adv |  | threat + **en** + ing + ly |
 | unthreatening | adj |  | un + threat + **en** + ing |
 | parenthetically | adv |  | par + **en** + thetical + ly |

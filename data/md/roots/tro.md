@@ -13,17 +13,17 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| troponym | noun |  | **tro** + p + onym |
-| introvert | noun |  | in + **tro** + vert |
 | extrovert | adj |  | ex + **tro** + vert |
-| autotroph | noun |  | auto + **tro** + ph |
-| troponymy | noun |  | **tro** + p + onym + y |
 | introspect | verb |  | in + **tro** + spect |
 | retrospect | noun |  | re + **tro** + spect |
+| somatotropin | noun |  | somato + **tro** + pin |
+| troponym | noun |  | **tro** + p + onym |
+| introvert | noun |  | in + **tro** + vert |
+| autotroph | noun |  | auto + **tro** + ph |
+| troponymy | noun |  | **tro** + p + onym + y |
 | geotropism | noun |  | geo + **tro** + p + ism |
 | pantropical | adj |  | pan + **tro** + p + ical |
 | spectrograph |  |  | spec + **tro** + graph |
-| somatotropin | noun |  | somato + **tro** + pin |
 | retrospectively | adv |  | re + **tro** + spect + ive + ly |
 
 ## 证据原文

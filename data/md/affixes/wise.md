@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| endwise | adv |  | end + **wise** |
 | longwise | adv |  | long + **wise** |
 | likewise | adv |  | like + **wise** |
 | sidewise | adv |  | side + **wise** |
+| stepwise | adj |  | step + **wise** |
 | edgewise | adv |  | edge + **wise** |
 | crabwise | adj |  | crab + **wise** |
 | broadwise | adv |  | broad + **wise** |

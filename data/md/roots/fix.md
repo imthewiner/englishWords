@@ -16,10 +16,10 @@
 | affix | noun |  | af + **fix** |
 | fixate | verb |  | **fix** + ate |
 | prefix | noun |  | pre + **fix** |
+| postfix | verb |  | post + **fix** |
 | affixal | adj |  | af + **fix** + al |
 | fixation | noun |  | **fix** + ation |
 | affixation | noun |  | af + **fix** + ation |
-| postfix | verb |  | post + **fix** |
 
 ## 证据原文
 

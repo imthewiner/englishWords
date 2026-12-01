@@ -9,15 +9,17 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | flatly | adv |  | **flat** + ly |
+| flatbed | noun |  | **flat** + bed |
 | flatness | noun |  | **flat** + ness |
 | flatworm | noun |  | **flat** + worm |
 | flatmate | noun |  | **flat** + mate |
 | flatware | noun |  | **flat** + ware |
+| flatboat | noun |  | **flat** + boat |
 | flatbread | noun |  | **flat** + bread |
 
 ## 证据原文

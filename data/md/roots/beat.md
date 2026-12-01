@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | beating | noun |  | **beat** + ing |
 | unbeaten | adj |  | un + **beat** + en |
 | backbeat | noun |  | back + **beat** |
+| browbeat | verb |  | brow + **beat** |
+| deadbeat | noun |  | dead + **beat** |
 
 ## 证据原文
 

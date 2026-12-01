@@ -19,8 +19,8 @@
 | oxyacid | noun |  | oxy + **acid** |
 | antiacid | noun |  | anti + **acid** |
 | acidemia |  |  | **acid** + emia |
-| hyperacidity | noun |  | hyper + **acid** + ity |
 | acidophilic |  |  | **acid** + o + philic |
+| hyperacidity | noun |  | hyper + **acid** + ity |
 | acidification |  |  | **acid** + ification |
 | thermoacidophile | noun |  | thermo + **acid** + o + phile |
 

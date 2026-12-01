@@ -19,9 +19,9 @@
 | armful | noun |  | **arm** + ful |
 | armpit | noun |  | **arm** + pit |
 | armless | adj |  | **arm** + less |
+| forearm | noun |  | fore + **arm** |
 | armlike | adj |  | **arm** + like |
 | overarm | adv |  | over + **arm** |
-| forearm | noun |  | fore + **arm** |
 | armchair | noun |  | **arm** + chair |
 
 ## 证据原文

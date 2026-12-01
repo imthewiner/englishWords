@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ripely | adv |  | **ripe** + ly |
-| ripeness | noun |  | **ripe** + ness |
 | overripe | adj |  | over + **ripe** |
+| ripeness | noun |  | **ripe** + ness |
 
 ## 证据原文
 

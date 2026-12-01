@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@
 | headful | noun |  | **head** + ful |
 | heading | verb |  | **head** + ing |
 | headway | noun |  | **head** + way |
-| towhead | noun |  | tow + **head** |
+| forehead | noun |  | fore + **head** |
 | headship | noun |  | **head** + ship |
 | headlike | adj |  | **head** + like |
 | headless | adj |  | **head** + less |
@@ -29,20 +29,29 @@
 | headsman | noun |  | **head** + s + man |
 | hogshead | noun |  | hog + s + **head** |
 | headache | noun |  | **head** + ache |
+| headband | noun |  | **head** + band |
+| headwind | noun |  | **head** + wind |
 | subheading | noun |  | sub + **head** + ing |
-| forehead | noun |  | fore + **head** |
 | bulkhead | noun |  | bulk + **head** |
-| drumhead | noun |  | drum + **head** |
+| bitthead | noun |  | bitt + **head** |
+| deadhead | noun |  | dead + **head** |
+| dickhead | noun |  | dick + **head** |
+| fuckhead | noun |  | fuck + **head** |
+| shithead | noun |  | shit + **head** |
 | blockhead | noun |  | block + **head** |
 | blackhead | noun |  | black + **head** |
-| metalhead | noun |  | metal + **head** |
 | headscarf | noun |  | **head** + scarf |
+| arrowhead | noun |  | arrow + **head** |
+| beachhead | noun |  | beach + **head** |
+| headcount | noun |  | **head** + count |
+| thickhead | noun |  | thick + **head** |
 | sheepshead | noun |  | sheep + s + **head** |
 | bridgehead | noun |  | bridge + **head** |
-| maidenhead | noun |  | maiden + **head** |
 | showerhead | noun |  | shower + **head** |
+| headstream | noun |  | **head** + stream |
 | knucklehead | noun |  | knuckle + **head** |
 | headmistress | noun |  | **head** + mistress |
+| headquarters | verb |  | **head** + quarters |
 
 ## 证据原文
 

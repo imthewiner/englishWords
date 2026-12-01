@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| keratohyalin | noun |  | **kerato** + hyalin |
+| keratomycosis | noun |  | **kerato** + mycosis |
 | keratomalacia | noun |  | **kerato** + malacia |
 | keratoacanthoma | noun |  | **kerato** + acanthoma |
 | keratoscleritis | noun |  | **kerato** + scleritis |

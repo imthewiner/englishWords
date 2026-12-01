@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,23 +17,11 @@
 | downcast | adj |  | **down** + cast |
 | downpour | noun |  | **down** + pour |
 | downlike | adj |  | **down** + like |
-| downfall | noun |  | **down** + fall |
-| downhill | adv |  | **down** + hill |
-| downplay | verb |  | **down** + play |
-| downspin | noun |  | **down** + spin |
-| downturn | noun |  | **down** + turn |
 | downward | adj |  | **down** + ward |
-| downsize | verb |  | **down** + size |
-| downtrodden | adj |  | **down** + trodden |
-| downstage | adv |  | **down** + stage |
 | downwards | adj |  | **down** + wards |
-| downdraft | noun |  | **down** + draft |
-| downgrade | noun |  | **down** + grade |
-| downriver | adj |  | **down** + river |
-| downscale | adj |  | **down** + scale |
+| downtrodden | adj |  | **down** + trodden |
 | touchdown |  |  | touch + **down** |
-| downmarket | adj |  | **down** + market |
-| downstream | verb |  | **down** + stream |
+| countdown | noun |  | count + **down** |
 | thistledown | noun |  | thistle + **down** |
 
 ## 证据原文

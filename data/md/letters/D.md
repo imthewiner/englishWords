@@ -423,6 +423,7 @@
 - [disciplined](disciplined.md) — 
 - [disclaim](disclaim.md) — 
 - [disclosed](disclosed.md) — 
+- [disco](disco.md) — 
 - [discoid](discoid.md) — 
 - [discolor](discolor.md) — 
 - [discolour](discolour.md) — 
@@ -595,6 +596,7 @@
 - [doodle](doodle.md) — 
 - [doom](doom.suffix.md) — 
 - [door](door.md) — 
+- [dopa](dopa.md) — 
 - [dor](dor.md) — 
 - [dorm](dorm.md) — 
 - [dorsal](dorsal.md) — 
@@ -708,6 +710,7 @@
 - [dynamics](dynamics.md) — 
 - [dynamo](dynamo.md) — 
 - [dynamometer](dynamometer.md) — 
+- [dyne](dyne.md) — 
 - [dys](dys.root.md) — 
 - [dysfunction](dysfunction.md) — 
 - [dystrophy](dystrophy.md) — 

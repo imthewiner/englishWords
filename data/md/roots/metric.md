@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | metricate | verb |  | **metric** + ate |
 | metricize | verb |  | **metric** + ize |
 | geometric | adj |  | geo + **metric** |
-| bolometric | adj |  | bolo + **metric** |
 | allometric | adj |  | allo + **metric** |
 | photometric | adj |  | photo + **metric** |
 | gravimetric | adj |  | gravi + **metric** |
@@ -29,10 +28,10 @@
 | geometrical | adj |  | geo + **metric** + al |
 | metrication | noun |  | **metric** + ation |
 | thermometric | adj |  | thermo + **metric** |
+| psychometric | adj |  | psycho + **metric** |
 | geometrically | adv |  | geo + **metric** + ally |
 | photometrically | adv |  | photo + **metric** + ally |
 | craniometric | adj |  | cranio + **metric** |
-| psychometric | adj |  | psycho + **metric** |
 
 ## 证据原文
 

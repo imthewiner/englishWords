@@ -13,7 +13,7 @@
 3. 希腊 δῆμος
 4. 英语 demo-
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,6 @@
 | democrat | noun |  | **demo** + crat |
 | democracy | n. | 民主；民主制 | **demo** + crac + y |
 | demagogue | noun |  | **dem** + agogue |
-| democratic | adj |  | **demo** + crat + ic |
 | demographic | adj. | 人口统计的 | **demo** + graph + ic |
 | demography | noun |  | **demo** + graphy |
 | demographer | noun |  | **demo** + grapher |

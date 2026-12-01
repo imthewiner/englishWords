@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,12 +25,7 @@
 | endomorph | noun |  | **endo** + morph |
 | endoscopic | adj |  | **endo** + scopic |
 | endocentric | adj |  | **endo** + centric |
-| endothermal | adj |  | **endo** + thermal |
-| endometrial | adj |  | **endo** + metrial |
-| endocranium | noun |  | **endo** + cranium |
 | endothermic | adj |  | **endo** + thermic |
-| endoparasite | noun |  | **endo** + parasite |
-| endoparasitic | adj |  | **endo** + parasitic |
 
 ## 证据原文
 

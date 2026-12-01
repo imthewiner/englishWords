@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（38）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -48,6 +48,7 @@
 | tripinnatifid |  |  | **tri** + pinnatifid |
 | triangularity | noun |  | **tri** + angular + ity |
 | trisaccharide | noun |  | **tri** + saccharide |
+| tricentennial | noun |  | **tri** + centennial |
 | tribromoethanol | noun |  | **tri** + bromo + ethanol |
 | triiodothyronine | noun |  | **tri** + iodo + thyronine |
 | trichloroethylene | noun |  | **tri** + chloro + ethylene |

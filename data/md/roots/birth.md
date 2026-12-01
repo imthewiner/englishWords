@@ -9,14 +9,18 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | birthing | noun |  | **birth** + ing |
-| birthplace | noun |  | **birth** + place |
+| birthday | verb |  | **birth** + day |
+| birthrate | noun |  | **birth** + rate |
 | afterbirth | noun |  | after + **birth** |
+| birthplace | noun |  | **birth** + place |
+| birthright | noun |  | **birth** + right |
 | childbirth | noun |  | child + **birth** |
+| stillbirth | noun |  | still + **birth** |
 
 ## 证据原文
 

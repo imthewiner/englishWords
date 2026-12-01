@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | shortness | noun |  | **short** + ness |
 | shortfall | noun |  | **short** + fall |
 | shortstop | noun |  | **short** + stop |
+| shortcoming | noun |  | **short** + coming |
 
 ## 证据原文
 

@@ -15,13 +15,13 @@
 | --- | --- | --- | --- |
 | womanly | adv |  | **woman** + ly |
 | womanish | adj |  | **woman** + ish |
-| madwoman | noun |  | mad + **woman** |
 | womanhood | noun |  | **woman** + hood |
 | womanlike | adj |  | **woman** + like |
-| kinswoman | noun |  | kin + s + **woman** |
-| oarswoman | noun |  | oar + s + **woman** |
 | unwomanly | adj |  | un + **woman** + ly |
 | clanswoman | noun |  | clan + s + **woman** |
+| bondswoman | noun |  | bond + s + **woman** |
+| needlewoman | noun |  | needle + **woman** |
+| frontierswoman | noun |  | frontier + s + **woman** |
 
 ## 证据原文
 

@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [quad](quad.md) — 
 - [quad](quad.root.md) — 
 - [quadra](quadra.md) — 
 - [quadrant](quadrant.md) — 
@@ -71,6 +72,7 @@
 - [quill](quill.md) — 
 - [quinone](quinone.md) — 
 - [quinque](quinque.md) — 
+- [quint](quint.md) — 
 - [quintillion](quintillion.md) — 
 - [quirk](quirk.md) — 
 - [quisling](quisling.md) — 

@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | perishable | adj |  | **perish** + able |
 | imperishable | adj |  | im + **perish** + able |
+| perishability | noun |  | **perish** + ability |
 | perishableness | noun |  | **perish** + able + ness |
 | imperishableness | noun |  | im + **perish** + able + ness |
-| perishability | noun |  | **perish** + ability |
 
 ## 证据原文
 

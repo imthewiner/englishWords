@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | discount | verb |  | dis + **count** |
 | countable | adj |  | **count** + able |
 | countless | det |  | **count** + less |
+| countdown | noun |  | **count** + down |
+| headcount | noun |  | head + **count** |
 | discounter | noun |  | dis + **count** + er |
 | countlessness | noun |  | **count** + less + ness |
 

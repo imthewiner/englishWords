@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| astrodome | noun |  | **astro** + dome |
 | astrophysics | noun |  | **astro** + physics |
 | astrodynamics | noun |  | **astro** + dynamics |
 | astrophysical | adj |  | **astro** + physical |

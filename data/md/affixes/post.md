@@ -13,7 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| postman | noun |  | **post** + man |
+| postfix | verb |  | **post** + fix |
+| postwar | adj |  | **post** + war |
 | postcava | noun |  | **post** + cava |
 | postpaid | adj |  | **post** + paid |
 | postictal | adj |  | **post** + ictal |
@@ -21,7 +22,6 @@
 | postexilic | adj |  | **post** + exilic |
 | postmodern | adj |  | **post** + modern |
 | postscript | noun |  | **post** + script |
-| postmaster | noun |  | **post** + master |
 | postglacial | adj |  | **post** + glacial |
 | postdiluvian | adj |  | **post** + diluvian |
 | postbiblical | adj |  | **post** + biblical |

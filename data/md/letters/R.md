@@ -282,6 +282,7 @@
 - [renewable](renewable.md) — 
 - [renewed](renewed.md) — 
 - [renounce](renounce.md) — 
+- [rent](rent.md) — 
 - [rent](rent.root.md) — 
 - [rentable](rentable.md) — 
 - [repair](repair.md) — 

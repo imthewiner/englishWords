@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | offshoot | noun |  | **off** + shoot |
 | offshore | adj |  | **off** + shore |
 | offsaddle | verb |  | **off** + saddle |
+| offhanded | adj |  | **off** + handed |
 | offhandedly | adv |  | **off** + hand + ed + ly |
 
 ## 证据原文

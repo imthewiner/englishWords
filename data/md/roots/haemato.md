@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | haematogenic | adj |  | **haemato** + genic |
 | haematolysis | noun |  | **haemato** + lysis |
 | haematopoiesis | noun |  | **haemato** + poiesis |
-| haematogenesis | noun |  | **haemato** + genesis |
 | haematopoietic | adj |  | **haemato** + poietic |
 
 ## 证据原文

@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | busman | noun |  | **bus** + man |
-| autobus | noun |  | auto + **bus** |
 | minibus | noun |  | mini + **bus** |
+| autobus | noun |  | auto + **bus** |
 
 ## 证据原文
 

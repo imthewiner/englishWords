@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | heliolatry | noun |  | **helio** + latry |
 | heliotrope | noun |  | **helio** + trope |
 | heliosphere | noun |  | **helio** + sphere |
-| heliotherapy | noun |  | **helio** + therapy |
 | heliotropism | noun |  | **helio** + tropism |
 
 ## 证据原文

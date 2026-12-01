@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | holism | noun |  | **hol** + ism |
 | holistic | adj |  | **hol** + istic |
-| holonym | noun |  | **hol** + onym |
 | hollowware | noun |  | **hol** + low + ware |
+| holonym | noun |  | **hol** + onym |
 
 ## 证据原文
 

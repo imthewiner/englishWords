@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | carting | verb |  | **cart** + ing |
 | cartload | noun |  | **cart** + load |
 | cartwheel | noun |  | **cart** + wheel |
+| carthorse | noun |  | **cart** + horse |
+| cartwright | name |  | **cart** + wright |
 
 ## 证据原文
 

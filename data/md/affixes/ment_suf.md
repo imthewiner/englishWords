@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（260）
+## 相关单词（264）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -57,6 +57,7 @@
 | equipment | noun |  | equip + **ment** |
 | extolment | noun |  | extol + **ment** |
 | interment | noun |  | inter + **ment** |
+| atonement | noun |  | atone + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -82,6 +83,8 @@
 | battlement | noun |  | battle + **ment** |
 | detachment | noun |  | detach + **ment** |
 | internment | noun |  | intern + **ment** |
+| attainment | noun |  | attain + **ment** |
+| impairment | noun |  | impair + **ment** |
 | maturement | noun |  | mature + **ment** |
 | betterment | noun |  | better + **ment** |
 | punishment | noun |  | punish + **ment** |
@@ -244,6 +247,7 @@
 | dismantlement | noun |  | dismantle + **ment** |
 | encompassment | noun |  | encompass + **ment** |
 | apportionment | noun |  | apportion + **ment** |
+| entertainment | noun |  | entertain + **ment** |
 | disfigurement | noun |  | disfigure + **ment** |
 | disinvestment | noun |  | disinvest + **ment** |
 | dismemberment | noun |  | dismember + **ment** |

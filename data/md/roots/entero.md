@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,6 @@
 | enterolith | noun |  | **entero** + lith |
 | enteropathy | noun |  | **entero** + pathy |
 | enterostomy | noun |  | **entero** + stomy |
-| enterovirus | noun |  | **entero** + virus |
-| enteroptosis | noun |  | **entero** + ptosis |
-| enterostenosis | noun |  | **entero** + stenosis |
 | gastroenterostomy | noun |  | gastro + **entero** + stomy |
 
 ## 证据原文

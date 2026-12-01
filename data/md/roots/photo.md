@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| photocopy | noun |  | **photo** + copy |
 | photograph | verb |  | **photo** + graph |
 | photogenic | adj |  | **photo** + genic |
 | photometry | noun |  | **photo** + metry |
@@ -24,12 +23,6 @@
 | photometric | adj |  | **photo** + metric |
 | photography | noun |  | **photo** + graphy |
 | photographic | adj |  | **photo** + graphic |
-| photoelectron | noun |  | **photo** + electron |
-| photosensitive | adj |  | **photo** + sensitive |
-| photosensitize | verb |  | **photo** + sensitize |
-| photoelectrical | adj |  | **photo** + electrical |
-| photojournalist | noun |  | **photo** + journalist |
-| photocoagulation | noun |  | **photo** + coagulation |
 
 ## 证据原文
 

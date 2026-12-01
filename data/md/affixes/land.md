@@ -9,18 +9,14 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| midland | noun |  | mid + **land** |
-| foreland | noun |  | fore + **land** |
-| gangland | noun |  | gang + **land** |
-| farmland | noun |  | farm + **land** |
 | dreamland | noun |  | dream + **land** |
-| swampland | noun |  | swamp + **land** |
+| northland | name |  | north + **land** |
+| southland | name |  | south + **land** |
 | screenland | noun |  | screen + **land** |
-| ploughland | noun |  | plough + **land** |
 
 ## 证据原文
 

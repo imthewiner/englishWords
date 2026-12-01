@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（129）
+## 相关单词（131）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| kinship | noun |  | kin + **ship** |
 | township | noun |  | town + **ship** |
 | hardship | verb |  | hard + **ship** |
 | headship | noun |  | head + **ship** |
@@ -65,6 +66,7 @@
 | bailiffship | noun |  | bailiff + **ship** |
 | citizenship | noun |  | citizen + **ship** |
 | comradeship | noun |  | comrade + **ship** |
+| partnership | noun |  | partner + **ship** |
 | generalship | noun |  | general + **ship** |
 | speakership | noun |  | speaker + **ship** |
 | teachership | noun |  | teacher + **ship** |

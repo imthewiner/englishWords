@@ -16,8 +16,8 @@
 | readapt | verb |  | re + **adapt** |
 | adaptable |  |  | **adapt** + able |
 | adaptation |  |  | **adapt** + ation |
-| adaptational |  |  | **adapt** + ation + al |
 | adaptability |  |  | **adapt** + ability |
+| adaptational |  |  | **adapt** + ation + al |
 
 ## 证据原文
 

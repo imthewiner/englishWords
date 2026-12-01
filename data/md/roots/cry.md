@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | outcry | noun |  | out + **cry** |
 | crying | adj |  | **cry** + ing |
-| crybaby | noun |  | **cry** + baby |
 | cryesthesia | noun |  | **cry** + esthesia |
+| crybaby | noun |  | **cry** + baby |
 
 ## 证据原文
 

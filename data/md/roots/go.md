@@ -18,9 +18,9 @@
 | going | verb |  | **go** + ing |
 | outgo | verb |  | out + **go** |
 | forgo | verb |  | for + **go** |
-| gofer | noun |  | **go** + fer |
 | forego | verb |  | fore + **go** |
 | undergo | verb |  | under + **go** |
+| gofer | noun |  | **go** + fer |
 
 ## 证据原文
 

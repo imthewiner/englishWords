@@ -13,11 +13,12 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（171）
+## 相关单词（173）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | artist | adj |  | art + **ist** |
+| sexist | adj |  | sex + **ist** |
 | tourist | verb |  | tour + **ist** |
 | tsarist | noun |  | tsar + **ist** |
 | palmist | noun |  | palm + **ist** |
@@ -42,6 +43,7 @@
 | mutualist | adj |  | mutual + **ist** |
 | reformist | noun |  | reform + **ist** |
 | internist | noun |  | intern + **ist** |
+| palmistry | noun |  | palm + **ist** + ry |
 | columnist | noun |  | column + **ist** |
 | defeatist | adj |  | defeat + **ist** |
 | fossilist | noun |  | fossil + **ist** |

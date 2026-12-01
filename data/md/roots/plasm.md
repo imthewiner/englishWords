@@ -16,10 +16,10 @@
 | neoplasm | noun |  | neo + **plasm** |
 | cytoplasm | noun |  | cyto + **plasm** |
 | ectoplasm | noun |  | ecto + **plasm** |
+| karyoplasm | noun |  | karyo + **plasm** |
 | nucleoplasm | noun |  | nucleo + **plasm** |
 | cytoplasmic | adj |  | cyto + **plasm** + ic |
 | cytoplasmically | adv |  | cyto + **plasm** + ic + ally |
-| karyoplasm | noun |  | karyo + **plasm** |
 | protoplasm | noun |  | proto + **plasm** |
 | sarcoplasm | noun |  | sarco + **plasm** |
 

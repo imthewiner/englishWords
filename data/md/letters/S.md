@@ -335,6 +335,7 @@
 - [service](service.md) — 
 - [serviceable](serviceable.md) — 
 - [servile](servile.md) — 
+- [servo](servo.md) — 
 - [sesquipedal](sesquipedal.md) — 
 - [set](set.md) — 
 - [setter](setter.md) — 
@@ -480,7 +481,7 @@
 - [sickness](sickness.md) — 
 - [side](side.md) — 
 - [sided](sided.md) — 
-- [sider](sider.md) — 
+- [sider](sider.root.md) — 
 - [sidero](sidero.md) — 
 - [sides](sides.md) — 
 - [sidesplitting](sidesplitting.md) — 
@@ -531,6 +532,7 @@
 - [sinusoid](sinusoid.md) — 
 - [sinusoidal](sinusoidal.md) — 
 - [siphono](siphono.md) — 
+- [sis](sis.md) — 
 - [sissy](sissy.md) — 
 - [sister](sister.md) — 
 - [site](site.md) — 
@@ -611,6 +613,7 @@
 - [slog](slog.md) — 
 - [slogan](slogan.md) — 
 - [slogger](slogger.md) — 
+- [slop](slop.md) — 
 - [slope](slope.md) — 
 - [sloped](sloped.md) — 
 - [sloping](sloping.md) — 
@@ -697,6 +700,7 @@
 - [soil](soil.md) — 
 - [soiled](soiled.md) — 
 - [sojourn](sojourn.md) — 
+- [sol](sol.md) — 
 - [solace](solace.md) — 
 - [solar](solar.md) — 
 - [sold](sold.md) — 
@@ -793,6 +797,7 @@
 - [speaker](speaker.md) — 
 - [speaking](speaking.md) — 
 - [spear](spear.md) — 
+- [spec](spec.root.md) — 
 - [special](special.md) — 
 - [specialise](specialise.md) — 
 - [specialised](specialised.md) — 
@@ -820,6 +825,7 @@
 - [spent](spent.md) — 
 - [sperm](sperm.md) — 
 - [spermato](spermato.md) — 
+- [spermous](spermous.md) — 
 - [spew](spew.md) — 
 - [sphere](sphere.md) — 
 - [spheric](spheric.md) — 
@@ -872,7 +878,7 @@
 - [spore](spore.md) — 
 - [sporo](sporo.md) — 
 - [sporophyll](sporophyll.md) — 
-- [sporotrich](sporotrich.md) — 
+- [sporotrich](sporotrich.root.md) — 
 - [sporous](sporous.md) — 
 - [sport](sport.md) — 
 - [sporting](sporting.md) — 

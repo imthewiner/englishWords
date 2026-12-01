@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | boardroom | noun |  | **board** + room |
 | cardboard | noun |  | card + **board** |
 | snowboard | noun |  | snow + **board** |
+| baseboard | noun |  | base + **board** |
+| gameboard | noun |  | game + **board** |
 | scoreboard | noun |  | score + **board** |
 
 ## 证据原文

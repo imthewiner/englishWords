@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | showing | noun |  | **show** + ing |
 | showman | noun |  | **show** + man |
+| foreshow | verb |  | fore + **show** |
 | showboat | noun |  | **show** + boat |
 | showmanship | noun |  | **show** + man + ship |
-| foreshow | verb |  | fore + **show** |
 | sideshow | noun |  | side + **show** |
 
 ## 证据原文

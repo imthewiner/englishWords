@@ -16,9 +16,9 @@
 | surety | noun |  | **sure** + ty |
 | surely | adv |  | **sure** + ly |
 | unsure | adj |  | un + **sure** |
-| cocksure | adj |  | cock + **sure** |
 | sureness | noun |  | **sure** + ness |
 | cocksureness | noun |  | cock + **sure** + ness |
+| cocksure | adj |  | cock + **sure** |
 
 ## 证据原文
 

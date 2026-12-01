@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | polemist | noun |  | polem + **ist** |
-| palmistry | noun |  | palm + **ist** + ry |
-| sexist | adj |  | sex + **ist** |
 | artistic | adj |  | art + **ist** + ic |
 | artistry | noun |  | art + **ist** + ry |
 | touristy | adj |  | tour + **ist** + y |

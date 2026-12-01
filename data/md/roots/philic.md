@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | oleophilic | adj |  | oleo + **philic** |
 | basophilic | adj |  | baso + **philic** |
 | haemophilic | adj |  | haemo + **philic** |
-| acidophilic |  |  | acid + o + **philic** |
 | hydrophilic | adj |  | hydro + **philic** |
 | technophilic | adj |  | techno + **philic** |
 

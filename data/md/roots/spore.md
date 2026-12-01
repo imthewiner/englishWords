@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | microspore | noun |  | micro + **spore** |
 | arthrospore | noun |  | arthro + **spore** |
 | chlamydospore | noun |  | chlamydo + **spore** |
+| teliospore | noun |  | telio + **spore** |
 
 ## 证据原文
 

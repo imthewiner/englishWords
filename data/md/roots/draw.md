@@ -20,8 +20,8 @@
 | outdraw | verb |  | out + **draw** |
 | indrawn | adj |  | in + **draw** + n |
 | undrawn | adj |  | un + **draw** + n |
-| overdraw | verb |  | over + **draw** |
 | withdraw | verb |  | with + **draw** |
+| overdraw | verb |  | over + **draw** |
 | drawbridge | noun |  | **draw** + bridge |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,9 @@
 | horseplay | noun |  | **horse** + play |
 | horseshoe | noun |  | **horse** + shoe |
 | racehorse | noun |  | race + **horse** |
+| carthorse | noun |  | cart + **horse** |
+| horseshit | noun |  | **horse** + shit |
+| horsetail | noun |  | **horse** + tail |
 | horsewoman | noun |  | **horse** + woman |
 | horsepower | noun |  | **horse** + power |
 | ahorseback |  |  | a + **horse** + back |

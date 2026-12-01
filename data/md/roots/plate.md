@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,10 @@
 | tinplate | noun |  | tin + **plate** |
 | platelike | adj |  | **plate** + like |
 | faceplate | noun |  | face + **plate** |
+| electroplate | verb |  | electro + **plate** |
 | copperplate | noun |  | copper + **plate** |
 | breastplate | noun |  | breast + **plate** |
-| electroplate | verb |  | electro + **plate** |
+| boilerplate | noun |  | boiler + **plate** |
 
 ## 证据原文
 

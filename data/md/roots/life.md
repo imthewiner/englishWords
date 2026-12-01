@@ -9,19 +9,20 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lifeless | adj |  | **life** + less |
 | lifelike | adj |  | **life** + like |
 | lifelong | adj |  | **life** + long |
-| lifestyle | noun |  | **life** + style |
+| afterlife | noun |  | after + **life** |
 | lifelessly | adv |  | **life** + less + ly |
 | lifelessness | noun |  | **life** + less + ness |
 | wildlife | noun |  | wild + **life** |
-| afterlife | noun |  | after + **life** |
 | lifeguard | noun |  | **life** + guard |
+| lifestyle | noun |  | **life** + style |
+| lifeblood | noun |  | **life** + blood |
 
 ## 证据原文
 

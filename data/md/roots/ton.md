@@ -9,15 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| monotonously | adv |  | mono + **ton** + ous + ly |
 | kiloton | noun |  | kilo + **ton** |
-| doubleton | noun |  | double + **ton** |
-| simpleton | noun |  | simple + **ton** |
-| singleton | adj |  | single + **ton** |
+| monotonously | adv |  | mono + **ton** + ous + ly |
 
 ## 证据原文
 

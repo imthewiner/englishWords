@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sidesplitting | adj |  | side + **splitting** |
 | sidesplittingly | adv |  | side + **splitting** + ly |
 
 ## 证据原文

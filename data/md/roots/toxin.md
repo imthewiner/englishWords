@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | anatoxin | noun |  | ana + **toxin** |
 | zootoxin | noun |  | zoo + **toxin** |
-| hepatotoxin | noun |  | hepato + **toxin** |
 | nephrotoxin | noun |  | nephro + **toxin** |
+| hepatotoxin | noun |  | hepato + **toxin** |
 
 ## 证据原文
 

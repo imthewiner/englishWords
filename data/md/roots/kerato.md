@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,6 @@
 | keratoscopy | noun |  | **kerato** + scopy |
 | keratoderma | noun |  | **kerato** + derma |
 | keratoplasty | noun |  | **kerato** + plasty |
-| keratohyalin | noun |  | **kerato** + hyalin |
-| keratomycosis | noun |  | **kerato** + mycosis |
 
 ## 证据原文
 

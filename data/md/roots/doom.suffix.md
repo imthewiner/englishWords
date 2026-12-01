@@ -13,8 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| doomsday | noun |  | **doom** + s + day |
 | foredoom | noun |  | fore + **doom** |
+| doomsday | noun |  | **doom** + s + day |
 
 ## 证据原文
 

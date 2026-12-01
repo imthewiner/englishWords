@@ -16,9 +16,9 @@
 | decilitre | noun |  | deci + **litre** |
 | decalitre | noun |  | deca + **litre** |
 | kilolitre | noun |  | kilo + **litre** |
+| hectolitre | noun |  | hecto + **litre** |
 | millilitre | noun |  | milli + **litre** |
 | centilitre | noun |  | centi + **litre** |
-| hectolitre | noun |  | hecto + **litre** |
 
 ## 证据原文
 

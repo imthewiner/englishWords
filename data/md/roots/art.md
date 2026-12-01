@@ -17,6 +17,8 @@
 | artful | adj |  | **art** + ful |
 | artist | adj |  | **art** + ist |
 | artless | adj |  | **art** + less |
+| artwork | noun |  | **art** + work |
+| cyberart | noun |  | cyber + **art** |
 | artfully | adv |  | **art** + ful + ly |
 | artistic | adj |  | **art** + ist + ic |
 | artistry | noun |  | **art** + ist + ry |
@@ -24,8 +26,6 @@
 | artfulness | noun |  | **art** + ful + ness |
 | artlessness | noun |  | **art** + less + ness |
 | artistically | adv |  | **art** + ist + ic + ally |
-| artwork | noun |  | **art** + work |
-| cyberart | noun |  | cyber + **art** |
 
 ## 证据原文
 

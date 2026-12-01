@@ -14,9 +14,9 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | uncut | adj |  | un + **cut** |
-| linocut | noun |  | lino + **cut** |
 | undercut | noun |  | under + **cut** |
 | crosscut | noun |  | cross + **cut** |
+| linocut | noun |  | lino + **cut** |
 | shortcut | noun |  | short + **cut** |
 | cutthroat | noun |  | **cut** + throat |
 

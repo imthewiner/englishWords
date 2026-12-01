@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| shoplift | noun |  | **shop** + lift |
 | shopaholic | noun |  | **shop** + aholic |
 | bakeshop | noun |  | bake + **shop** |
 

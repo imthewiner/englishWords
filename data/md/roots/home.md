@@ -21,8 +21,8 @@
 | hometown | noun |  | **home** + town |
 | homesick | adj |  | **home** + sick |
 | homespun | adj |  | **home** + spun |
-| homesickness | noun |  | **home** + sick + ness |
 | homewards | adj |  | **home** + wards |
+| homesickness | noun |  | **home** + sick + ness |
 | homeowner | noun |  | **home** + owner |
 | homegrown | adj |  | **home** + grown |
 | homestead | noun |  | **home** + stead |

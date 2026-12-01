@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-02 02:28:44",
+  "dry_run": false,
+  "targets": 424,
+  "planned": 423,
+  "skipped": {
+    "条目缺失/无 root": 1
+  },
+  "by_reason": {
+    "pre_round_boundary": 403,
+    "affix_shaped": 20
+  },
+  "samples": [
+    "airheaded",
+    "allspice",
+    "anteater",
+    "anthill",
+    "atonement",
+    "backbone",
+    "backhanded",
+    "backspin",
+    "balldress",
+    "banknote",
+    "barefoot",
+    "barkeep",
+    "barkeeper",
+    "baseboard",
+    "bathrobe",
+    "beachhead",
+    "bedchamber",
+    "bedclothes",
+    "bedfast",
+    "bedfellow"
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261202-022844-pre-restore",
+  "restored": 423,
+  "words_after": 18808
+}

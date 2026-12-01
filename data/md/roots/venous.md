@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | endovenous | adj |  | endo + **venous** |
 | intravenous | adj |  | intra + **venous** |
-| intravenously | adv |  | intra + **venous** + ly |
 | arteriovenous | adj |  | arterio + **venous** |
+| intravenously | adv |  | intra + **venous** + ly |
 
 ## 证据原文
 

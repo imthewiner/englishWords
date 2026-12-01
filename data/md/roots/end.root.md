@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | upend | verb |  | up + **end** |
 | ending | verb |  | **end** + ing |
+| endwise | adv |  | **end** + wise |
 | unending | adj |  | un + **end** + ing |
 | unendingly | adv |  | un + **end** + ing + ly |
-| addend |  |  | add + **end** |
 
 ## 证据原文
 

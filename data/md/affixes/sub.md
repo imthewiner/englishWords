@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（99）
+## 相关单词（100）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
 | subsonic | adj |  | **sub** + sonic |
 | subtitle | noun |  | **sub** + title |
 | sufferer | noun |  | **suf** + fer + er |
+| subspace | noun |  | **sub** + space |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
 | subtropic | noun |  | **sub** + tropic |
 | subfigure | noun |  | **sub** + figure |

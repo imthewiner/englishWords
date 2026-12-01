@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | winterise | verb |  | **winter** + ise |
 | winterize | verb |  | **winter** + ize |
 | overwinter | verb |  | over + **winter** |
+| wintertime | noun |  | **winter** + time |
 | wintergreen | noun |  | **winter** + green |
 
 ## 证据原文

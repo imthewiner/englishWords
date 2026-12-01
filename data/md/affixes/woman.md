@@ -14,16 +14,17 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | airwoman | noun |  | air + **woman** |
+| madwoman | noun |  | mad + **woman** |
 | forewoman | noun |  | fore + **woman** |
 | newswoman | noun |  | news + **woman** |
+| kinswoman | noun |  | kin + s + **woman** |
+| oarswoman | noun |  | oar + s + **woman** |
 | charwoman | noun |  | char + **woman** |
 | horsewoman | noun |  | horse + **woman** |
 | chairwoman | noun |  | chair + **woman** |
 | saleswoman | noun |  | sales + **woman** |
-| bondswoman | noun |  | bond + s + **woman** |
 | noblewoman | noun |  | noble + **woman** |
 | gentlewoman | noun |  | gentle + **woman** |
-| needlewoman | noun |  | needle + **woman** |
 | sportswoman | noun |  | sports + **woman** |
 | washerwoman | noun |  | washer + **woman** |
 | policewoman | noun |  | police + **woman** |
@@ -37,7 +38,6 @@
 | assemblywoman | noun |  | assembly + **woman** |
 | congresswoman | noun |  | con + gress + **woman** |
 | committeewoman | noun |  | committee + **woman** |
-| frontierswoman | noun |  | frontier + s + **woman** |
 
 ## 证据原文
 

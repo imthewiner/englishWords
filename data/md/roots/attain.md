@@ -16,8 +16,8 @@
 | attainable | adj |  | **attain** + able |
 | attainment | noun |  | **attain** + ment |
 | unattainable | adj |  | un + **attain** + able |
-| attainableness | noun |  | **attain** + able + ness |
 | attainability | noun |  | **attain** + ability |
+| attainableness | noun |  | **attain** + able + ness |
 
 ## 证据原文
 

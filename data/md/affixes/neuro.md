@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（29）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | neuromotor | adj |  | **neuro** + motor |
+| neurolemma | noun |  | **neuro** + lemma |
 | neuroethics | noun |  | **neuro** + ethics |
 | neurogenesis | noun |  | **neuro** + genesis |
 | neurotropism | noun |  | **neuro** + tropism |

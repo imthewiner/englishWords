@@ -34,10 +34,12 @@
 | rawness | noun |  | raw + **ness** |
 | sadness | noun |  | sad + **ness** |
 | shyness | noun |  | shy + **ness** |
+| coyness | noun |  | coy + **ness** |
 | illness | noun |  | ill + **ness** |
 | laxness | noun |  | lax + **ness** |
 | nowness | noun |  | now + **ness** |
 | patness | noun |  | pat + **ness** |
+| wanness | noun |  | wan + **ness** |
 | archness | noun |  | arch + **ness** |
 | kindness | noun |  | kind + **ness** |
 | evilness | noun |  | evil + **ness** |
@@ -189,7 +191,6 @@
 | briefness | noun |  | brief + **ness** |
 | briskness | noun |  | brisk + **ness** |
 | brownness | noun |  | brown + **ness** |
-| buxomness | noun |  | buxom + **ness** |
 | closeness | noun |  | close + **ness** |
 | erectness | noun |  | erect + **ness** |
 | fixedness | noun |  | fixed + **ness** |
@@ -366,7 +367,6 @@
 | lavishness | noun |  | lavish + **ness** |
 | matureness | noun |  | mature + **ness** |
 | randomness | noun |  | random + **ness** |
-| scarceness | noun |  | scarce + **ness** |
 | suddenness | noun |  | sudden + **ness** |
 | wickedness | noun |  | wicked + **ness** |
 | woefulness | noun |  | woeful + **ness** |
@@ -652,6 +652,7 @@
 | wakefulness | noun |  | wake + ful + **ness** |
 | wishfulness | noun |  | wish + ful + **ness** |
 | zestfulness | noun |  | zest + ful + **ness** |
+| seasickness | noun |  | seasick + **ness** |
 | wretchedness | noun |  | wretched + **ness** |
 | cheerfulness | noun |  | cheerful + **ness** |
 | faithfulness | noun |  | faithful + **ness** |
@@ -1053,7 +1054,6 @@
 | secretiveness | noun |  | secret + ive + **ness** |
 | senselessness | noun |  | senseless + **ness** |
 | sleeplessness | noun |  | sleepless + **ness** |
-| sorrowfulness | noun |  | sorrow + ful + **ness** |
 | squeamishness | noun |  | squeamish + **ness** |
 | strenuousness | noun |  | strenuous + **ness** |
 | sumptuousness | noun |  | sumptuous + **ness** |

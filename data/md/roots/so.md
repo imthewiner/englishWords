@@ -13,8 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| whatsoever | det |  | what + **so** + ever |
 | wheresoever | conj |  | where + **so** + ever |
+| whatsoever | det |  | what + **so** + ever |
 
 ## 证据原文
 

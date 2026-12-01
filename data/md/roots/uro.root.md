@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | urocele | noun |  | **uro** + cele |
 | uropathy | noun |  | **uro** + pathy |
 | urologist | noun |  | **uro** + logist |
-| urokinase | noun |  | **uro** + kinase |
 
 ## 证据原文
 

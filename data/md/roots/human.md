@@ -21,11 +21,11 @@
 | humanness | noun |  | **human** + ness |
 | humankind | noun |  | **human** + kind |
 | humanlike | adj |  | **human** + like |
+| infrahuman | adj |  | infra + **human** |
 | superhuman | adj |  | super + **human** |
 | humanization | noun |  | **human** + ization |
 | humanisation | noun |  | **human** + isation |
 | dehumanisation | noun |  | de + **human** + isation |
-| infrahuman | adj |  | infra + **human** |
 
 ## 证据原文
 

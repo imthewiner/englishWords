@@ -21,8 +21,8 @@
 | overtake | verb |  | over + **take** |
 | mistaken | verb |  | mis + **take** + n |
 | reuptake | noun |  | re + up + **take** |
-| mistakenly | adv |  | mis + **take** + n + ly |
 | undertake | verb |  | under + **take** |
+| mistakenly | adv |  | mis + **take** + n + ly |
 
 ## 证据原文
 

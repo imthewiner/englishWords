@@ -48,13 +48,13 @@
 - [easy](easy.md) — 
 - [easygoing](easygoing.md) — 
 - [eat](eat.md) — 
-- [eate](eate.md) — 
+- [eate](eate.root.md) — 
 - [eater](eater.md) — 
 - [eave](eave.md) — 
 - [eaves](eaves.md) — 
 - [ebriety](ebriety.md) — 
 - [ebullient](ebullient.md) — 
-- [ec](ec.md) — 
+- [ec](ec.root.md) — 
 - [eccentric](eccentric.md) — 
 - [ecclesiast](ecclesiast.md) — 
 - [ecclesiastic](ecclesiastic.md) — 
@@ -73,6 +73,7 @@
 - [economist](economist.md) — 
 - [ecstatic](ecstatic.md) — 
 - [ectasia](ectasia.md) — 
+- [ectasis](ectasis.md) — 
 - [ectasis](ectasis.root.md) — 
 - [ecto](ecto.root.md) — 
 - [ectoderm](ectoderm.md) — 
@@ -136,7 +137,7 @@
 - [elf](elf.md) — 
 - [elicit](elicit.md) — 
 - [elk](elk.md) — 
-- [ella](ella.md) — 
+- [ella](ella.root.md) — 
 - [ellipsoid](ellipsoid.md) — 
 - [elliptic](elliptic.md) — 
 - [elm](elm.md) — 
@@ -308,7 +309,8 @@
 - [environment](environment.md) — 
 - [environmental](environmental.md) — 
 - [enzymatic](enzymatic.md) — 
-- [eole](eole.md) — 
+- [eole](eole.root.md) — 
+- [eosin](eosin.md) — 
 - [eosinophil](eosinophil.md) — 
 - [ephedrine](ephedrine.md) — 
 - [ephemeral](ephemeral.md) — 

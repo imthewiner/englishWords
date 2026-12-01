@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | pneumoencephalogram | noun |  | pneumo + **encephalo** + gram |
 | echoencephalography | noun |  | echo + **encephalo** + graphy |
 | electroencephalogram | noun |  | electro + **encephalo** + gram |
-| encephalomeningitis | noun |  | **encephalo** + meningitis |
 
 ## 证据原文
 

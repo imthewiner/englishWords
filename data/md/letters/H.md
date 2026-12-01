@@ -243,6 +243,7 @@
 - [hinge](hinge.md) — 
 - [hinged](hinged.md) — 
 - [hip](hip.md) — 
+- [hippo](hippo.md) — 
 - [hire](hire.md) — 
 - [hirsute](hirsute.md) — 
 - [hiss](hiss.md) — 
@@ -288,7 +289,7 @@
 - [homeostatic](homeostatic.md) — 
 - [homestead](homestead.md) — 
 - [homiletic](homiletic.md) — 
-- [homin](homin.md) — 
+- [homin](homin.root.md) — 
 - [homo](homo.root.md) — 
 - [homogeneity](homogeneity.md) — 
 - [homogeneous](homogeneous.md) — 
@@ -337,6 +338,7 @@
 - [hover](hover.md) — 
 - [howl](howl.md) — 
 - [hoyden](hoyden.md) — 
+- [hub](hub.md) — 
 - [huff](huff.md) — 
 - [huffish](huffish.md) — 
 - [huge](huge.md) — 

@@ -9,14 +9,18 @@
 ## 演变链
 
 
-## 相关单词（34）
+## 相关单词（40）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | biotech | noun |  | **bio** + tech |
 | biomass | noun |  | **bio** + mass |
+| biotype | noun |  | **bio** + type |
 | biochip | noun |  | **bio** + chip |
+| bioassay | noun |  | **bio** + assay |
 | biopiracy | noun |  | **bio** + piracy |
+| bioweapon | noun |  | **bio** + weapon |
+| bioattack | noun |  | **bio** + attack |
 | bioethics | noun |  | **bio** + ethics |
 | biohazard | noun |  | **bio** + hazard |
 | biosafety | noun |  | **bio** + safety |
@@ -28,7 +32,9 @@
 | bioscience | noun |  | **bio** + science |
 | biofeedback | noun |  | **bio** + feedback |
 | bioclimatic | adj |  | **bio** + climatic |
+| biocatalyst | noun |  | **bio** + catalyst |
 | biochemical | adj |  | **bio** + chemical |
+| biophysicist | noun |  | **bio** + physicist |
 | biocatalytic | adj |  | **bio** + catalytic |
 | biochemistry | noun |  | **bio** + chemistry |
 | biodiversity | noun |  | **bio** + diversity |

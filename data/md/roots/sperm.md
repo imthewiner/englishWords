@@ -15,10 +15,10 @@
 | --- | --- | --- | --- |
 | spermous | adj |  | **sperm** + ous |
 | angiosperm | noun |  | angio + **sperm** |
-| spermicide | noun |  | **sperm** + icide |
-| angiospermous | adj |  | angio + **sperm** + ous |
 | gymnosperm | noun |  | gymno + **sperm** |
+| spermicide | noun |  | **sperm** + icide |
 | pteridosperm | noun |  | pterido + **sperm** |
+| angiospermous | adj |  | angio + **sperm** + ous |
 
 ## 证据原文
 

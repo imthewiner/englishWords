@@ -9,16 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | unworthy | adj |  | un + **worthy** |
-| newsworthy | adj |  | news + **worthy** |
-| noteworthy | adj |  | note + **worthy** |
-| trustworthy | adj |  | trust + **worthy** |
-| blameworthy | adj |  | blame + **worthy** |
-| creditworthy | adj |  | credit + **worthy** |
 
 ## 证据原文
 

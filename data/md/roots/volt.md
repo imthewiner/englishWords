@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | voltage | noun |  | **volt** + age |
 | nanovolt | noun |  | nano + **volt** |
+| kilovolt | noun |  | kilo + **volt** |
 | picovolt | noun |  | pico + **volt** |
 | femtovolt | noun |  | femto + **volt** |
-| kilovolt | noun |  | kilo + **volt** |
 | microvolt | noun |  | micro + **volt** |
 | millivoltmeter | noun |  | milli + **volt** + meter |
 

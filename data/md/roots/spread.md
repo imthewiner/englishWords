@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | outspread | verb |  | out + **spread** |
 | spreading | verb |  | **spread** + ing |
 | overspread | verb |  | over + **spread** |
+| spreadhead | noun |  | **spread** + head |
 
 ## 证据原文
 

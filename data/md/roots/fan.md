@@ -9,14 +9,15 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | fandom | noun |  | **fan** + dom |
-| turbofan | noun |  | turbo + **fan** |
 | fanlike | adj |  | **fan** + like |
+| turbofan | noun |  | turbo + **fan** |
 | fanfare | noun |  | **fan** + fare |
+| fanlight | noun |  | **fan** + light |
 
 ## 证据原文
 

@@ -12,7 +12,7 @@
 2. ἀρχή
 3. 英语 arch- / -archy
 
-## 相关单词（12）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,13 +21,9 @@
 | monarch | noun |  | mon + **arch** |
 | monarchy | n. | 君主制 | mon + **arch** + y |
 | archness | noun |  | **arch** + ness |
-| archduke | noun |  | **arch** + duke |
 | hierarchy | n. | 等级制；层级 | hier + **arch** + y |
 | archduchy | noun |  | **arch** + duc + hy |
 | architecture | n. | 建筑；建筑学 | **arch** + itect + ure |
-| archangel | noun |  | **arch** + angel |
-| archpriest | noun |  | **arch** + priest |
-| archbishop | noun |  | **arch** + bishop |
 
 ## 证据原文
 

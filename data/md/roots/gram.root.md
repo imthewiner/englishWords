@@ -9,28 +9,32 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| anagram | noun |  | ana + **gram** |
+| decagram | noun |  | deca + **gram** |
+| dekagram | noun |  | deka + **gram** |
+| decigram | noun |  | deci + **gram** |
+| nanogram | noun |  | nano + **gram** |
+| kilogram | noun |  | kilo + **gram** |
+| microgram | noun |  | micro + **gram** |
+| hectogram | noun |  | hecto + **gram** |
+| milligram | noun |  | milli + **gram** |
+| myriagram | noun |  | myria + **gram** |
 | bigram | noun |  | bi + **gram** |
 | digram | noun |  | di + **gram** |
-| anagram | noun |  | ana + **gram** |
 | myogram | noun |  | myo + **gram** |
 | telegram | noun |  | tele + **gram** |
 | logogram | noun |  | log + o + **gram** |
 | venogram | noun |  | ven + o + **gram** |
 | antigram | noun |  | anti + **gram** |
-| decagram | noun |  | deca + **gram** |
 | hologram | noun |  | holo + **gram** |
 | monogram | noun |  | mono + **gram** |
 | hexagram | noun |  | hexa + **gram** |
 | aerogram | noun |  | aero + **gram** |
 | ideogram | noun |  | ideo + **gram** |
-| bologram | noun |  | bolo + **gram** |
-| echogram | noun |  | echo + **gram** |
-| dekagram | noun |  | deka + **gram** |
-| microgram | noun |  | micro + **gram** |
 | audiogram | noun |  | aud + io + **gram** |
 | tetragram | noun |  | te + tra + **gram** |
 | heliogram | noun |  | helio + **gram** |

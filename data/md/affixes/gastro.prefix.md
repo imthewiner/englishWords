@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| gastrogavage | noun |  | **gastro** + gavage |
 | gastroduodenal | adj |  | **gastro** + duodenal |
 | gastroenteritis | noun |  | **gastro** + enter + itis |
 | gastroenterology | noun |  | **gastro** + enterology |

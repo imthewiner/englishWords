@@ -13,7 +13,7 @@
 3. 拉丁 pōnere
 4. 英语 -pose / -posit
 
-## 相关单词（10）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,9 +24,6 @@
 | deposit | n./v. | 存款；放置 | de + **posit** |
 | position | n. | 位置；立场 | **posit** + ion |
 | impossible | adj. | 不可能的 | im + **pos** + s + ible |
-| reposition | verb |  | re + **posit** + ion |
-| malposition | noun |  | mal + **posit** + ion |
-| postposition | verb |  | post + **posit** + ion |
 
 ## 证据原文
 

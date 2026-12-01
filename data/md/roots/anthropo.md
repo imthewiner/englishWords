@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,10 +21,7 @@
 | anthropolatry | noun |  | **anthropo** + latry |
 | anthropomorphic | adj |  | **anthropo** + morphic |
 | anthropogenesis | noun |  | **anthropo** + genesis |
-| anthropophagite | noun |  | **anthropo** + phagite |
 | anthropocentrism | noun |  | **anthropo** + centrism |
-| anthropomorphise | verb |  | **anthropo** + morph + ise |
-| anthropomorphize | verb |  | **anthropo** + morph + ize |
 | anthropomorphous | adj |  | **anthropo** + morphous |
 | paleoanthropology | noun |  | paleo + **anthropo** + logy |
 | palaeoanthropology | noun |  | palaeo + **anthropo** + logy |

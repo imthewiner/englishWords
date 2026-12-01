@@ -16,8 +16,8 @@
 | dependance | noun |  | **depend** + ance |
 | dependency | noun |  | **depend** + ency |
 | interdepend | verb |  | inter + **depend** |
-| interdependency | noun |  | inter + **depend** + ency |
 | dependability | noun |  | **depend** + ability |
+| interdependency | noun |  | inter + **depend** + ency |
 
 ## 证据原文
 

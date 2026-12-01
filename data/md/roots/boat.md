@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | iceboat | noun |  | ice + **boat** |
 | boatload | noun |  | **boat** + load |
 | showboat | noun |  | show + **boat** |
+| flatboat | noun |  | flat + **boat** |
 
 ## 证据原文
 

@@ -104,7 +104,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [capital](capital.md) — 
 - [capitalization](capitalization.md) — 
 - [capitulate](capitulate.md) — 
-- [capn](capn.md) — 
+- [capn](capn.root.md) — 
 - [capnic](capnic.md) — 
 - [capped](capped.md) — 
 - [capricious](capricious.md) — 
@@ -145,7 +145,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [careless](careless.md) — 
 - [caring](caring.md) — 
 - [carious](carious.md) — 
-- [carn](carn.md) — 
+- [carn](carn.root.md) — 
 - [carnal](carnal.md) — 
 - [carol](carol.md) — 
 - [carp](carp.root.md) — 
@@ -203,7 +203,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [causative](causative.md) — 
 - [cause](cause.md) — 
 - [caused](caused.md) — 
-- [caust](caust.md) — 
+- [caust](caust.root.md) — 
 - [caustic](caustic.md) — 
 - [cautery](cautery.md) — 
 - [caution](caution.md) — 
@@ -227,6 +227,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cement](cement.md) — 
 - [censor](censor.md) — 
 - [censored](censored.md) — 
+- [cent](cent.md) — 
 - [cent](cent.root.md) — 
 - [centenary](centenary.md) — 
 - [centennial](centennial.md) — 
@@ -464,7 +465,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [clatter](clatter.md) — 
 - [claw](claw.md) — 
 - [clay](clay.md) — 
-- [cle](cle.md) — 
+- [cle](cle.root.md) — 
 - [clean](clean.md) — 
 - [clear](clear.md) — 
 - [clearcut](clearcut.md) — 
@@ -541,7 +542,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coddle](coddle.md) — 
 - [code](code.md) — 
 - [coeducation](coeducation.md) — 
-- [coel](coel.md) — 
+- [coel](coel.root.md) — 
 - [coerced](coerced.md) — 
 - [coffee](coffee.md) — 
 - [coffer](coffer.md) — 
@@ -562,6 +563,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [col](col.md) — 
 - [cold](cold.md) — 
 - [coldhearted](coldhearted.md) — 
+- [cole](cole.md) — 
 - [coli](coli.md) — 
 - [colic](colic.md) — 
 - [coll](coll.md) — 
@@ -916,6 +918,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coral](coral.md) — 
 - [cord](cord.md) — 
 - [cordial](cordial.md) — 
+- [core](core.md) — 
 - [cork](cork.md) — 
 - [corm](corm.md) — 
 - [corn](corn.md) — 
@@ -994,6 +997,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cow](cow.md) — 
 - [coward](coward.md) — 
 - [cowl](cowl.md) — 
+- [coy](coy.md) — 
 - [coy](coy.root.md) — 
 - [crab](crab.md) — 
 - [crabbed](crabbed.md) — 
@@ -1006,6 +1010,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [crag](crag.md) — 
 - [crake](crake.md) — 
 - [cramp](cramp.md) — 
+- [cran](cran.md) — 
 - [crane](crane.md) — 
 - [cranial](cranial.md) — 
 - [cranic](cranic.md) — 

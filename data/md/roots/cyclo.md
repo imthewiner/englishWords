@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cyclorama | noun |  | **cyclo** + rama |
-| cyclostyle | noun |  | **cyclo** + style |
 | cyclothymia | noun |  | **cyclo** + thymia |
-| cyclopropane | noun |  | **cyclo** + prop + ane |
 
 ## 证据原文
 

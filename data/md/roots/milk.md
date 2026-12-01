@@ -16,8 +16,8 @@
 | milker | noun |  | **milk** + er |
 | milkman | noun |  | **milk** + man |
 | milklike | adj |  | **milk** + like |
-| milkless | adj |  | **milk** + less |
 | foremilk | noun |  | fore + **milk** |
+| milkless | adj |  | **milk** + less |
 | milkshake | noun |  | **milk** + shake |
 | buttermilk | noun |  | butter + **milk** |
 

@@ -9,15 +9,18 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| geological | adj |  | **geo** + log + ical |
 | geophysics | noun |  | **geo** + physics |
 | geographics | noun |  | **geo** + graphics |
+| geophysical | adj |  | **geo** + physical |
 | geometrical | adj |  | **geo** + metric + al |
 | geopolitics | noun |  | **geo** + politics |
 | geostrategy | noun |  | **geo** + strategy |
+| geophysicist | noun |  | **geo** + physicist |
 | geochemistry | noun |  | **geo** + chemistry |
 | geologically | adv |  | **geo** + log + ical + ly |
 | geostrategic | adj |  | **geo** + strategic |

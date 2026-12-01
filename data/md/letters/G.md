@@ -86,12 +86,14 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gaw](gaw.md) — 
 - [gawk](gawk.md) — 
 - [gay](gay.md) — 
+- [gaze](gaze.md) — 
 - [gazer](gazer.md) — 
 - [gear](gear.md) — 
 - [gelatin](gelatin.md) — 
 - [gelatinous](gelatinous.md) — 
 - [geld](geld.md) — 
 - [gelid](gelid.md) — 
+- [gem](gem.md) — 
 - [geminal](geminal.md) — 
 - [gender](gender.md) — 
 - [gendered](gendered.md) — 
@@ -133,7 +135,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [germane](germane.md) — 
 - [geronto](geronto.md) — 
 - [gerund](gerund.md) — 
-- [gest](gest.md) — 
+- [gest](gest.root.md) — 
 - [gestation](gestation.md) — 
 - [gestational](gestational.md) — 
 - [get](get.md) — 
@@ -186,6 +188,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [globulin](globulin.md) — 
 - [gloom](gloom.md) — 
 - [glorious](glorious.md) — 
+- [gloss](gloss.md) — 
 - [gloss](gloss.root.md) — 
 - [glossal](glossal.md) — 
 - [glosso](glosso.md) — 

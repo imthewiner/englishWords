@@ -16,8 +16,8 @@
 | agate | noun |  | a + **gate** |
 | gatepost | noun |  | **gate** + post |
 | agateware | noun |  | a + **gate** + ware |
-| tailgate | name |  | tail + **gate** |
 | tollgate | noun |  | toll + **gate** |
+| gatekeeper | noun |  | **gate** + keeper |
 
 ## 证据原文
 

@@ -18,9 +18,9 @@
 | outclass | verb |  | out + **class** |
 | classical | adj |  | **class** + ical |
 | classless | adj |  | **class** + less |
+| underclass | noun |  | under + **class** |
 | neoclassical | adj |  | neo + **class** + ical |
 | nonclassical | adj |  | non + **class** + ical |
-| underclass | noun |  | under + **class** |
 
 ## 证据原文
 

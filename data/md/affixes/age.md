@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（58）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | towage | noun |  | tow + **age** |
 | ohmage | noun |  | ohm + **age** |
 | outage | noun |  | out + **age** |
-| nonage | noun |  | non + **age** |
 | package | verb |  | pack + **age** |
 | signage | noun |  | sign + **age** |
 | corkage | noun |  | cork + **age** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | lowset | adj |  | **low** + set |
 | lowness | noun |  | **low** + ness |
 | lowermost | adj |  | **low** + er + most |
+| lowbrow | adj |  | **low** + brow |
 | hollowware | noun |  | hol + **low** + ware |
 | lowerclassman | noun |  | **low** + er + classman |
 

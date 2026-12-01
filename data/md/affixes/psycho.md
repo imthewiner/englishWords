@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | psychomotor | adj |  | **psycho** + motor |
 | psychonomics | noun |  | **psycho** + nomics |
 | psychobabble | noun |  | **psycho** + babble |
+| psychoactive | adj |  | **psycho** + active |
+| psychometric | adj |  | **psycho** + metric |
 | psychokinesis | noun |  | **psycho** + kinesis |
 | psychogenesis | noun |  | **psycho** + genesis |
 | psychogenetic | adj |  | **psycho** + genetic |

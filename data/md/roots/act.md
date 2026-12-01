@@ -21,12 +21,12 @@
 | actual |  |  | **act** + u + al |
 | reactant | noun |  | re + **act** + ant |
 | reactance | noun |  | re + **act** + ance |
+| counteract | noun |  | counter + **act** |
 | interactive | adj |  | inter + **act** + ive |
 | transaction | noun |  | trans + **act** + ion |
 | overreaction | noun |  | over + re + **act** + ion |
 | radioactively | adv |  | radio + **act** + ive + ly |
 | retroactively | adv |  | retro + **act** + ive + ly |
-| counteract | noun |  | counter + **act** |
 | nonradioactive | adj |  | non + radio + **act** + ive |
 
 ## 证据原文

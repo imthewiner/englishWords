@@ -32,9 +32,9 @@
 | endomorphic | adj |  | endo + **morph** + ic |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
 | geomorphology | noun |  | geo + **morph** + o + log + y |
-| rhizomorph | noun |  | rhizo + **morph** |
 | anthropomorphise | verb |  | anthropo + **morph** + ise |
 | anthropomorphize | verb |  | anthropo + **morph** + ize |
+| rhizomorph | noun |  | rhizo + **morph** |
 
 ## 证据原文
 

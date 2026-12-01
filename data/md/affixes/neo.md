@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | neocortical | adj |  | **neo** + cortical |
 | neoclassical | adj |  | **neo** + class + ical |
 | neoliberalism | noun |  | **neo** + liberal + ism |
-| neocolonialism | noun |  | **neo** + colonialism |
 | neoromanticism | noun |  | **neo** + romanticism |
 | neoconservatism | noun |  | **neo** + conservatism |
 | neoconservative | noun |  | **neo** + conservative |

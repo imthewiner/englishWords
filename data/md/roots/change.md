@@ -18,11 +18,11 @@
 | changeable | adj |  | **change** + able |
 | changeless | adj |  | **change** + less |
 | interchange | verb |  | inter + **change** |
+| changeability | noun |  | **change** + ability |
 | changelessness | noun |  | **change** + less + ness |
 | interchangeable | adj |  | inter + **change** + able |
 | unchangeableness | noun |  | un + **change** + able + ness |
 | noninterchangeable | adj |  | non + inter + **change** + able |
-| changeability | noun |  | **change** + ability |
 
 ## 证据原文
 

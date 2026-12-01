@@ -23,13 +23,13 @@
 | phonetics | n. | 语音学 | **phon** + et + ics |
 | megaphone | n. | 扩音器；喇叭筒 | mega + **phon** + e |
 | microphone | n. | 麦克风 | micro + **phon** + e |
+| polyphonic | adj |  | poly + **phon** + ic |
+| monophonic | adj |  | mono + **phon** + ic |
+| polyphonous | adj |  | poly + **phon** + ous |
 | polyphonically | adv |  | poly + **phon** + ic + ally |
 | polyphone | noun |  | poly + **phon** + e |
 | polyphony | noun |  | poly + **phon** + y |
 | phonograph | noun |  | **phon** + o + graph |
-| polyphonic | adj |  | poly + **phon** + ic |
-| monophonic | adj |  | mono + **phon** + ic |
-| polyphonous | adj |  | poly + **phon** + ous |
 
 ## 证据原文
 

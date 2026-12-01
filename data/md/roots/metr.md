@@ -12,7 +12,7 @@
 2. 希腊 μέτρον
 3. 英语 -meter / -metr
 
-## 相关单词（26）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,24 +23,14 @@
 | metritis | noun |  | **metr** + itis |
 | odometer | noun |  | odo + **meter** |
 | barometer | noun |  | baro + **meter** |
-| nanometer | noun |  | nano + **meter** |
-| octameter | noun |  | octa + **meter** |
-| kilometer | noun |  | kilo + **meter** |
-| picometer | noun |  | pico + **meter** |
-| millimeter | noun |  | milli + **meter** |
-| myriameter | noun |  | myria + **meter** |
 | isometropia | noun |  | iso + **metr** + opia |
 | myometritis | noun |  | myo + **metr** + itis |
-| millivoltmeter | noun |  | milli + volt + **meter** |
 | geometry | n. | 几何学 | geo + **metr** + y |
 | telemetry | noun |  | tele + **metr** + y |
 | metralgia | noun |  | **metr** + algia |
 | astrometry | noun |  | astro + **metr** + y |
-| pentameter | noun |  | penta + **meter** |
-| tetrameter | noun |  | tetra + **meter** |
 | thermometer | n. | 温度计 | therm + o + **meter** |
 | chronometer | noun |  | chrono + **meter** |
-| speedometer | noun |  | speed + o + **meter** |
 | cytophotometer | noun |  | cyto + photo + **meter** |
 
 ## 证据原文

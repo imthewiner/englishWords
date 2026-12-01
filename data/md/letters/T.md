@@ -41,6 +41,7 @@
 - [tack](tack.md) — 
 - [tact](tact.md) — 
 - [tactful](tactful.md) — 
+- [tactic](tactic.md) — 
 - [tactic](tactic.root.md) — 
 - [tactical](tactical.md) — 
 - [tactless](tactless.md) — 
@@ -70,6 +71,7 @@
 - [tamed](tamed.md) — 
 - [tamp](tamp.md) — 
 - [tampon](tampon.md) — 
+- [tan](tan.md) — 
 - [tang](tang.md) — 
 - [tangent](tangent.md) — 
 - [tangential](tangential.md) — 
@@ -129,14 +131,14 @@
 - [techno](techno.md) — 
 - [technological](technological.md) — 
 - [technology](technology.md) — 
-- [tect](tect.md) — 
+- [tect](tect.root.md) — 
 - [tedious](tedious.md) — 
 - [teeming](teeming.md) — 
 - [teen](teen.root.md) — 
 - [teenager](teenager.md) — 
 - [teeter](teeter.md) — 
 - [teetotal](teetotal.md) — 
-- [tel](tel.md) — 
+- [tel](tel.root.md) — 
 - [tele](tele.md) — 远；远方
 - [telecast](telecast.md) — 
 - [telegraph](telegraph.md) — 
@@ -149,7 +151,7 @@
 - [telephony](telephony.md) — 
 - [telescopic](telescopic.md) — 
 - [telescoping](telescoping.md) — 
-- [telio](telio.md) — 
+- [telio](telio.root.md) — 
 - [tell](tell.md) — 
 - [tellable](tellable.md) — 
 - [teller](teller.md) — 
@@ -170,6 +172,7 @@
 - [tenacious](tenacious.md) — 
 - [tenant](tenant.md) — 
 - [tenanted](tenanted.md) — 
+- [tend](tend.root.md) — 
 - [tended](tended.md) — 
 - [tendentious](tendentious.md) — 
 - [tender](tender.md) — 
@@ -258,6 +261,7 @@
 - [thing](thing.md) — 
 - [think](think.md) — 
 - [thinking](thinking.md) — 
+- [thiouracil](thiouracil.md) — 
 - [third](third.md) — 
 - [thirst](thirst.md) — 
 - [thirsty](thirsty.md) — 
@@ -383,6 +387,7 @@
 - [toothsome](toothsome.md) — 
 - [top](top.md) — 
 - [tope](tope.md) — 
+- [topic](topic.md) — 
 - [topic](topic.root.md) — 
 - [topical](topical.md) — 
 - [topo](topo.md) — 
@@ -526,7 +531,7 @@
 - [tried](tried.md) — 
 - [trigger](trigger.md) — 
 - [trigon](trigon.md) — 
-- [trigono](trigono.md) — 
+- [trigono](trigono.root.md) — 
 - [trillion](trillion.md) — 
 - [trim](trim.md) — 
 - [trimmed](trimmed.md) — 
@@ -584,6 +589,7 @@
 - [tsar](tsar.md) — 
 - [tub](tub.md) — 
 - [tube](tube.md) — 
+- [tuber](tuber.md) — 
 - [tuber](tuber.root.md) — 
 - [tuck](tuck.md) — 
 - [tufted](tufted.md) — 

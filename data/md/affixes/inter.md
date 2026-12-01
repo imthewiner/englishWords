@@ -13,11 +13,12 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（66）
+## 相关单词（68）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | internet | verb |  | **inter** + net |
+| intersex | noun |  | **inter** + sex |
 | intercept | v. | 拦截；截获 | **inter** + cept |
 | intervene | v. | 介入；干预 | **inter** + ven + e |
 | intersect | verb |  | **inter** + sect |
@@ -50,6 +51,7 @@
 | interstratify | verb |  | **inter** + stratify |
 | intercellular | adj |  | **inter** + cellular |
 | interrelation | noun |  | **inter** + relation |
+| international | adj |  | **inter** + national |
 | interrogation | noun |  | **inter** + rogation |
 | intergalactic | adj |  | **inter** + galactic |
 | interpersonal | adj |  | **inter** + person + al |

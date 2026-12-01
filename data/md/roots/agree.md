@@ -16,9 +16,9 @@
 | disagree | verb |  | dis + **agree** |
 | agreeable |  |  | **agree** + able |
 | agreement |  |  | **agree** + ment |
+| agreeability |  |  | **agree** + ability |
 | disagreement | noun |  | dis + **agree** + ment |
 | agreeableness |  |  | **agree** + able + ness |
-| agreeability |  |  | **agree** + ability |
 
 ## 证据原文
 

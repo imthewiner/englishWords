@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | megawatt | noun |  | mega + **watt** |
-| milliwatt | noun |  | milli + **watt** |
 | kilowatt | noun |  | kilo + **watt** |
+| milliwatt | noun |  | milli + **watt** |
 
 ## 证据原文
 

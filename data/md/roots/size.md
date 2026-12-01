@@ -16,8 +16,8 @@
 | resize | verb |  | re + **size** |
 | outsize | noun |  | out + **size** |
 | oversize | adj |  | over + **size** |
-| undersize | adj |  | under + **size** |
 | downsize | verb |  | down + **size** |
+| undersize | adj |  | under + **size** |
 
 ## 证据原文
 

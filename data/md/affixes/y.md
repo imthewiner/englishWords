@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（468）
+## 相关单词（475）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -105,6 +105,7 @@
 | dicky | adj |  | dick + **y** |
 | foamy | adj |  | foam + **y** |
 | goody | adj |  | good + **y** |
+| holey | adj |  | hole + **y** |
 | lucky | adj |  | luck + **y** |
 | mossy | adj |  | moss + **y** |
 | rainy | adj |  | rain + **y** |
@@ -128,6 +129,7 @@
 | pulpy | adj |  | pulp + **y** |
 | snowy | adj |  | snow + **y** |
 | weedy | adj |  | weed + **y** |
+| misty | adj |  | mist + **y** |
 | antsy | adj |  | ants + **y** |
 | aunty | noun |  | aunt + **y** |
 | bawdy | adj |  | bawd + **y** |
@@ -244,6 +246,7 @@
 | trusty | adj |  | trust + **y** |
 | twisty | adj |  | twist + **y** |
 | watery | adj |  | water + **y** |
+| misery | noun |  | miser + **y** |
 | bunchy | adj |  | bunch + **y** |
 | cloudy | adj |  | cloud + **y** |
 | creepy | adj |  | creep + **y** |
@@ -370,7 +373,9 @@
 | stringy | adj |  | string + **y** |
 | thirsty | adj |  | thirst + **y** |
 | velvety | adj |  | velvet + **y** |
+| mastery | noun |  | master + **y** |
 | thready | adj |  | thread + **y** |
+| weighty | adj |  | weight + **y** |
 | gossipy | adj |  | gossip + **y** |
 | grocery | verb |  | grocer + **y** |
 | jittery | adj |  | jitter + **y** |
@@ -427,6 +432,7 @@
 | soldiery | noun |  | soldier + **y** |
 | stretchy | adj |  | stretch + **y** |
 | whiskery | adj |  | whisker + **y** |
+| recovery | noun |  | recover + **y** |
 | bastardy | noun |  | bastard + **y** |
 | slumbery | adj |  | slumber + **y** |
 | almighty | adj |  | al + might + **y** |
@@ -476,6 +482,7 @@
 | haberdashery | noun |  | haberdasher + **y** |
 | greengrocery | noun |  | greengrocer + **y** |
 | biogeography | noun |  | bio + geo + graph + **y** |
+| bloodthirsty | adj |  | blood + thirst + **y** |
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
 | cinematography | noun |  | cinematograph + **y** |

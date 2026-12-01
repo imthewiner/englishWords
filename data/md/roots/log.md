@@ -28,6 +28,7 @@
 | unlogical | adj |  | un + **log** + ic + al |
 | psychology | n. | 心理学 | psych + o + **log** + y |
 | chronology | n. | 年表；年代学 | chron + o + **log** + y |
+| geological | adj |  | geo + **log** + ical |
 | homological | adj |  | homo + **log** + ic + al |
 | geologically | adv |  | geo + **log** + ical + ly |
 | physiologically | adv |  | physio + **log** + ic + al + ly |
@@ -38,7 +39,6 @@
 | pathology | n. | 病理学 | path + o + **log** + y |
 | monologue | n. | 独白 | mono + **log** + ue |
 | morphology | n. | 形态学；词法 | morph + o + **log** + y |
-| geological | adj |  | geo + **log** + ical |
 | microbiology | n. | 微生物学 | micro + bio + **log** + y |
 | geomorphology | noun |  | geo + morph + o + **log** + y |
 | microbiologist | noun |  | micro + bio + **log** + ist |

@@ -83,6 +83,7 @@
 - [lass](lass.md) — 
 - [last](last.md) — 
 - [lasting](lasting.md) — 
+- [lat](lat.root.md) — 
 - [latch](latch.md) — 
 - [late](late.md) — 
 - [lateral](lateral.md) — 
@@ -149,7 +150,7 @@
 - [lenient](lenient.md) — 
 - [lens](lens.md) — 
 - [leopard](leopard.md) — 
-- [lepor](lepor.md) — 
+- [lepor](lepor.root.md) — 
 - [leptic](leptic.md) — 
 - [lepton](lepton.md) — 
 - [less](less.root.md) — 
@@ -160,6 +161,7 @@
 - [letting](letting.md) — 
 - [leucine](leucine.md) — 
 - [leuko](leuko.md) — 
+- [lev](lev.md) — 
 - [levant](levant.md) — 
 - [level](level.md) — 
 - [lever](lever.md) — 
@@ -167,6 +169,7 @@
 - [lexical](lexical.md) — 
 - [lexico](lexico.md) — 
 - [lexicographic](lexicographic.md) — 
+- [ley](ley.md) — 
 - [libel](libel.md) — 
 - [liberal](liberal.md) — 
 - [liberalism](liberalism.md) — 
@@ -203,6 +206,7 @@
 - [limit](limit.md) — 
 - [limitable](limitable.md) — 
 - [limited](limited.md) — 
+- [limn](limn.md) — 
 - [limn](limn.root.md) — 
 - [limnological](limnological.md) — 
 - [limp](limp.md) — 
@@ -324,7 +328,7 @@
 - [loper](loper.md) — 
 - [lopsided](lopsided.md) — 
 - [loquacious](loquacious.md) — 
-- [lor](lor.md) — 
+- [lor](lor.root.md) — 
 - [lord](lord.md) — 
 - [lore](lore.md) — 
 - [lorn](lorn.md) — 
@@ -347,7 +351,8 @@
 - [loyal](loyal.md) — 
 - [lubber](lubber.md) — 
 - [lubricated](lubricated.md) — 
-- [luci](luci.md) — 
+- [lucent](lucent.md) — 
+- [luci](luci.root.md) — 
 - [lucid](lucid.md) — 
 - [luck](luck.md) — 
 - [lucrative](lucrative.md) — 

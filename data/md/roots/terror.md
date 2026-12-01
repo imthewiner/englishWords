@@ -19,8 +19,8 @@
 | terrorize | verb |  | **terror** + ize |
 | bioterrorism | noun |  | bio + **terror** + ism |
 | ecoterrorism | noun |  | eco + **terror** + ism |
-| counterterrorist | adj |  | counter + **terror** + ist |
 | counterterror | noun |  | counter + **terror** |
+| counterterrorist | adj |  | counter + **terror** + ist |
 
 ## 证据原文
 

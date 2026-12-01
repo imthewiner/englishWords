@@ -9,20 +9,23 @@
 ## 演变链
 
 
-## 相关单词（182）
+## 相关单词（192）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| overdo | verb |  | **over** + do |
 | overlap | verb |  | **over** + lap |
 | oversew | verb |  | **over** + sew |
+| overtax | verb |  | **over** + tax |
+| overlip | noun |  | **over** + lip |
 | overarm | adv |  | **over** + arm |
 | overbid | verb |  | **over** + bid |
 | overjoy | verb |  | **over** + joy |
 | overlay | verb |  | **over** + lay |
 | overlie | verb |  | **over** + lie |
 | overrun | verb |  | **over** + run |
-| oversea | adj |  | **over** + sea |
 | overtop | verb |  | **over** + top |
+| overfed | adj |  | **over** + fed |
 | oversee | verb |  | **over** + see |
 | overdue | adj |  | **over** + due |
 | overcast | noun |  | **over** + cast |
@@ -61,7 +64,14 @@
 | overtire | verb |  | **over** + tire |
 | overview | noun |  | **over** + view |
 | overwork | verb |  | **over** + work |
+| overfond | adj |  | **over** + fond |
+| overnice | adj |  | **over** + nice |
+| overpass | verb |  | **over** + pass |
+| overrate | verb |  | **over** + rate |
 | override | verb |  | **over** + ride |
+| overripe | adj |  | **over** + ripe |
+| overbite | noun |  | **over** + bite |
+| overboil | verb |  | **over** + boil |
 | overhaul | noun |  | **over** + haul |
 | overseas | adj |  | **over** + sea + s |
 | oversize | adj |  | **over** + size |
@@ -79,7 +89,6 @@
 | overweary | verb |  | **over** + weary |
 | overgorge | verb |  | **over** + gorge |
 | overdress | noun |  | **over** + dress |
-| overnight | adv |  | **over** + night |
 | overprice | verb |  | **over** + price |
 | overprint | noun |  | **over** + print |
 | overreact | verb |  | **over** + react |
@@ -88,6 +97,7 @@
 | overspill | noun |  | **over** + spill |
 | overstuff | verb |  | **over** + stuff |
 | overthrow | verb |  | **over** + throw |
+| overstock | verb |  | **over** + stock |
 | overreach | verb |  | **over** + reach |
 | overcloud | verb |  | **over** + cloud |
 | overdraft | noun |  | **over** + draft |

@@ -13,11 +13,11 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cardiospasm | noun |  | cardio + **spasm** |
 | spasmolysis | noun |  | **spasm** + o + lysis |
 | graphospasm | noun |  | grapho + **spasm** |
 | laryngospasm | noun |  | laryngo + **spasm** |
 | bronchospasm | noun |  | broncho + **spasm** |
-| cardiospasm | noun |  | cardio + **spasm** |
 
 ## 证据原文
 

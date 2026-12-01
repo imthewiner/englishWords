@@ -12,15 +12,13 @@
 2. 希腊 τῆλε
 3. 英语 tele-
 
-## 相关单词（21）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | telex | name |  | **tele** + x |
-| teleport | noun |  | **tele** + port |
 | telegram | noun |  | **tele** + gram |
 | telecast | verb |  | **tele** + c + ast |
-| telefilm | noun |  | **tele** + film |
 | telemetry | noun |  | **tele** + metr + y |
 | telepathy | n. | 心灵感应 | **tele** + path + y |
 | telegraph | n. | 电报 | **tele** + graph |
@@ -32,11 +30,7 @@
 | telegraphy | noun |  | **tele** + graphy |
 | telescopic | adj |  | **tele** + scopic |
 | telekinesis | n. | 隔空移物 | **tele** + kine + sis |
-| telegnostic | adj |  | **tele** + gnostic |
 | nontelescopic | adj |  | non + **tele** + scopic |
-| teleprocessing | noun |  | **tele** + processing |
-| telephotograph | noun |  | **tele** + photograph |
-| telecommunication | noun |  | **tele** + communication |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（79）
+## 相关单词（80）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -95,6 +95,7 @@
 | antihypertensive | noun |  | **anti** + hypertensive |
 | antiauthoritarian | adj |  | **anti** + authoritarian |
 | anticholinesterase | noun |  | **anti** + cholinesterase |
+| antiestablishmentarianism | noun |  | **anti** + establishment + arian + ism |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 
 ## 证据原文

@@ -47,6 +47,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wallop](wallop.md) — 
 - [wallpaper](wallpaper.md) — 
 - [waltz](waltz.md) — 
+- [wan](wan.md) — 
 - [wan](wan.root.md) — 
 - [wander](wander.md) — 
 - [wanna](wanna.md) — 
@@ -173,6 +174,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [whore](whore.md) — 
 - [whorl](whorl.md) — 
 - [whortle](whortle.md) — 
+- [wick](wick.md) — 
 - [wicked](wicked.md) — 
 - [wicker](wicker.md) — 
 - [wide](wide.md) — 
@@ -216,6 +218,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [withal](withal.md) — 
 - [withdraw](withdraw.md) — 
 - [withdrawn](withdrawn.md) — 
+- [wither](wither.md) — 
 - [wither](wither.root.md) — 
 - [withering](withering.md) — 
 - [withhold](withhold.md) — 

@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（64）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,6 @@
 | graphic | adj. | 图形的；生动的 | **graph** + ic |
 | isogram | noun |  | iso + **gram** |
 | trigram | noun |  | tri + **gram** |
-| decigram | noun |  | deci + **gram** |
-| nanogram | noun |  | nano + **gram** |
 | allograph |  |  | all + o + **graph** |
 | autograph | noun |  | auto + **graph** |
 | polygraph | noun |  | poly + **graph** |
@@ -37,11 +35,10 @@
 | tomograph | noun |  | tomo + **graph** |
 | barograph | noun |  | baro + **graph** |
 | kymograph | noun |  | kymo + **graph** |
-| milligram | noun |  | milli + **gram** |
-| myriagram | noun |  | myria + **gram** |
 | cymograph | noun |  | cymo + **graph** |
 | stenograph | noun |  | s + ten + o + **graph** |
 | phonograph | noun |  | phon + o + **graph** |
+| spirograph | noun |  | spiro + **graph** |
 | holography | noun |  | holo + **graph** + y |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
 | thermograph | noun |  | thermo + **graph** |
@@ -51,7 +48,6 @@
 | autographic | adj |  | auto + **graph** + ic |
 | telegrapher | noun |  | tele + **graph** + er |
 | telegraphic | adj |  | tele + **graph** + ic |
-| spectrograph |  |  | spec + tro + **graph** |
 | orthographic | adj |  | orth + o + **graph** + ic |
 | electrograph | noun |  | e + lect + ro + **graph** |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
@@ -61,16 +57,13 @@
 | telegraphically | adv |  | tele + **graph** + ic + ally |
 | photographically | adv |  | photo + **graph** + ic + ally |
 | lipogram | noun |  | lipo + **gram** |
-| kilogram | noun |  | kilo + **gram** |
 | telegraph | n. | 电报 | tele + **graph** |
-| hectogram | noun |  | hecto + **gram** |
 | pentagram | noun |  | penta + **gram** |
 | photograph | verb |  | photo + **graph** |
 | heliograph | noun |  | helio + **graph** |
 | radiograph | noun |  | radio + **graph** |
 | tachograph | noun |  | tacho + **graph** |
 | hectograph | noun |  | hecto + **graph** |
-| spirograph | noun |  | spiro + **graph** |
 | demographic | adj. | 人口统计的 | demo + **graph** + ic |
 | seismograph | noun |  | seismo + **graph** |
 | cryptograph | noun |  | crypto + **graph** |

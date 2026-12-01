@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | newness | noun |  | **new** + ness |
 | newlywed | noun |  | **new** + ly + wed |
 | renewable | adj |  | re + **new** + able |
-| newcomer | noun |  | **new** + comer |
 
 ## 证据原文
 

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| bologram | noun |  | bolo + **gram** |
+| echogram | noun |  | echo + **gram** |
 | cablegram | verb |  | cable + **gram** |
 | electromyogram | noun |  | electro + myo + **gram** |
 | electroencephalogram | noun |  | electro + encephalo + **gram** |

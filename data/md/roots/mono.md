@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（45）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | monogram | noun |  | **mono** + gram |
 | monocarp | noun |  | **mono** + carp |
 | monogamy | noun |  | **mono** + gamy |
-| monotype | noun |  | **mono** + type |
 | monologue | n. | 独白 | **mono** + log + ue |
 | monocracy |  |  | **mono** + crac + y |
 | monomania | noun |  | **mono** + man + ia |
@@ -37,32 +36,18 @@
 | monoblast | noun |  | **mono** + bl + ast |
 | monogenic | adj |  | **mono** + genic |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
-| monophonic | adj |  | **mono** + phon + ic |
 | monogamous | adj |  | **mono** + gamous |
 | monohydrate | noun |  | **mono** + hydr + ate |
 | antimonopoly | adj |  | anti + **mono** + poly |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
-| monoplane | adj |  | **mono** + plane |
 | monoploid | adj |  | **mono** + ploid |
 | monophony | noun |  | **mono** + phony |
-| monotypic |  |  | **mono** + typic |
-| sermonise | verb |  | ser + **mon** + ise |
-| sermonize | verb |  | ser + **mon** + ize |
 | monochrome | noun |  | **mono** + chrome |
 | monotheist | noun |  | **mono** + theist |
 | monovalent | adj |  | **mono** + valent |
 | monoplegia | noun |  | **mono** + plegia |
 | monoclinal | adj |  | **mono** + clinal |
-| monohybrid | noun |  | **mono** + hybrid |
-| monotheism | noun |  | **mono** + theism |
-| monometallic | adj |  | **mono** + metallic |
-| mononucleate | adj |  | **mono** + nucleate |
-| monosyllabic | noun |  | **mono** + syllabic |
-| monosyllable | noun |  | **mono** + syllable |
-| monocotyledon | noun |  | **mono** + cotyledon |
-| monomorphemic | adj |  | **mono** + morphemic |
-| monochromatism | noun |  | **mono** + chromatism |
 
 ## 证据原文
 

@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | knower | noun |  | **know** + er |
 | knowing | adj |  | **know** + ing |
+| foreknow | verb |  | fore + **know** |
 | unknowing | adj |  | un + **know** + ing |
 | knowingness | noun |  | **know** + ing + ness |
-| foreknow | verb |  | fore + **know** |
 
 ## 证据原文
 

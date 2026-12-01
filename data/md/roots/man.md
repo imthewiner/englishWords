@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（131）
+## 相关单词（60）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,14 +25,14 @@
 | manual | adj./n. | 手动的；手册 | **man** + ual |
 | manage | v. | 管理；设法 | **man** + age |
 | cowman | noun |  | co + w + **man** |
+| merman | noun |  | mer + **man** |
 | manful | adj |  | **man** + ful |
 | coalman | noun |  | co + al + **man** |
-| landman | noun |  | land + **man** |
 | manhood | noun |  | **man** + hood |
 | manikin | noun |  | **man** + ikin |
 | manlike |  |  | **man** + like |
-| postman | noun |  | post + **man** |
 | unmanly | adj |  | un + **man** + ly |
+| mankind | name |  | **man** + kind |
 | superman | name |  | super + **man** |
 | manually | adv |  | **man** + ual + ly |
 | mismanage | verb |  | mis + **man** + age |
@@ -41,109 +41,38 @@
 | workmanlike | adj |  | work + **man** + like |
 | unmanageable | adj |  | un + **man** + age + able |
 | mismanagement | noun |  | mis + **man** + age + ment |
-| merman | noun |  | mer + **man** |
-| pigman | noun |  | pig + **man** |
-| airman | noun |  | air + **man** |
-| bagman | noun |  | bag + **man** |
-| busman | noun |  | bus + **man** |
-| cabman | noun |  | cab + **man** |
-| gunman | noun |  | gun + **man** |
-| lawman | noun |  | law + **man** |
-| potman | noun |  | pot + **man** |
-| seaman | noun |  | sea + **man** |
-| bowman | noun |  | bow + **man** |
-| madman | noun |  | mad + **man** |
 | gasman | noun |  | gas + **man** |
-| iceman | noun |  | ice + **man** |
-| matman | noun |  | mat + **man** |
-| oilman | noun |  | oil + **man** |
-| penman | noun |  | pen + **man** |
-| pitman | noun |  | pit + **man** |
-| freeman | noun |  | free + **man** |
-| dustman | noun |  | dust + **man** |
-| sandman | noun |  | sand + **man** |
-| linkman | noun |  | link + **man** |
-| packman | noun |  | pack + **man** |
-| roadman | noun |  | road + **man** |
-| tollman | noun |  | toll + **man** |
-| seedman | noun |  | seed + **man** |
 | bellman | noun |  | bell + **man** |
-| fireman | noun |  | fire + **man** |
 | footman | noun |  | foot + **man** |
-| hangman | noun |  | hang + **man** |
-| lineman | noun |  | line + **man** |
-| maltman | noun |  | malt + **man** |
-| milkman | noun |  | milk + **man** |
-| newsman | noun |  | news + **man** |
 | plowman | noun |  | plow + **man** |
-| showman | noun |  | show + **man** |
-| woodman | noun |  | wood + **man** |
-| workman | noun |  | work + **man** |
-| yardman | noun |  | yard + **man** |
-| kinsman | noun |  | kin + s + **man** |
-| boatman | noun |  | boat + **man** |
-| bushman | noun |  | bush + **man** |
-| crewman | noun |  | crew + **man** |
-| doorman | noun |  | door + **man** |
-| juryman | noun |  | jury + **man** |
-| liftman | noun |  | lift + **man** |
-| wingman | noun |  | wing + **man** |
+| frogman | noun |  | frog + **man** |
 | geomancy | noun |  | geo + **man** + cy |
-| soundman | noun |  | sound + **man** |
-| houseman | noun |  | house + **man** |
-| motorman | noun |  | motor + **man** |
-| trainman | noun |  | train + **man** |
-| woodsman | noun |  | woods + **man** |
-| clansman | noun |  | clan + s + **man** |
-| headsman | noun |  | head + s + **man** |
-| seedsman | noun |  | seed + s + **man** |
 | townsman | noun |  | town + s + **man** |
-| steelman | noun |  | steel + **man** |
-| brakeman | noun |  | brake + **man** |
-| chairman | noun |  | chair + **man** |
-| chessman | noun |  | chess + **man** |
-| coachman | noun |  | coach + **man** |
-| dairyman | noun |  | dairy + **man** |
-| placeman | noun |  | place + **man** |
-| rifleman | noun |  | rifle + **man** |
-| salesman | noun |  | sales + **man** |
+| helmsman | noun |  | helm + s + **man** |
+| marksman | noun |  | mark + s + **man** |
+| nobleman | noun |  | noble + **man** |
 | seamanly | adj |  | sea + **man** + ly |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
-| roundsman | noun |  | rounds + **man** |
-| stableman | noun |  | stable + **man** |
-| cracksman | noun |  | crack + s + **man** |
+| middleman | noun |  | middle + **man** |
 | fieldsman | noun |  | field + s + **man** |
-| plantsman | noun |  | plant + s + **man** |
 | ploughman | noun |  | plough + **man** |
-| schoolman | noun |  | school + **man** |
-| statesman | noun |  | state + s + **man** |
-| washerman | noun |  | washer + **man** |
-| fisherman | noun |  | fisher + **man** |
-| letterman | noun |  | letter + **man** |
-| lumberman | noun |  | lumber + **man** |
-| selectman | noun |  | select + **man** |
-| strongman | noun |  | strong + **man** |
-| switchman | noun |  | switch + **man** |
-| vestryman | noun |  | vestry + **man** |
+| groomsman | noun |  | groom + s + **man** |
+| swordsman | noun |  | sword + s + **man** |
 | manslayer | noun |  | **man** + slay + er |
 | manuscript | n. | 手稿 | **manu** + script |
-| lighterman | noun |  | lighter + **man** |
-| journeyman | noun |  | journey + **man** |
-| lobsterman | noun |  | lobster + **man** |
 | manservant | noun |  | **man** + servant |
-| weatherman | noun |  | weather + **man** |
-| workingman | noun |  | working + **man** |
+| cavalryman | noun |  | cavalry + **man** |
 | seamanlike | adj |  | sea + **man** + like |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
-| businessman | noun |  | business + **man** |
-| outdoorsman | noun |  | outdoors + **man** |
 | showmanship | noun |  | show + **man** + ship |
 | statesmanly | adj |  | state + s + **man** + ly |
+| deliveryman | noun |  | delivery + **man** |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
-| aircraftsman | noun |  | aircraft + s + **man** |
 | chairmanship | noun |  | chair + **man** + ship |
 | salesmanship | noun |  | sales + **man** + ship |
+| frontiersman | noun |  | frontiers + **man** |
+| manslaughter | noun |  | **man** + slaughter |
 | privateersman | noun |  | privateer + s + **man** |
 | draftsmanship | noun |  | draft + s + **man** + ship |
 | statesmanlike | adj |  | state + s + **man** + like |

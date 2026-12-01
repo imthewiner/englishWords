@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | holophyte | noun |  | **holo** + phyte |
 | holograph | noun |  | **holo** + graph |
 | holographic | adj |  | **holo** + graph + ic |
-| holometabolic | adj |  | **holo** + metabolic |
 
 ## 证据原文
 

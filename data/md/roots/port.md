@@ -13,7 +13,7 @@
 3. 拉丁 portāre
 4. 英语 -port
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,9 @@
 | import | v. | 进口；输入 | im + **port** |
 | report | n./v. | 报告；报道 | re + **port** |
 | support | v. | 支持；支撑 | sup + **port** |
+| teleport | noun |  | tele + **port** |
 | portable | adj. | 便携的 | **port** + able |
+| porthole | noun |  | **port** + hole |
 | transport | v./n. | 运输；交通工具 | trans + **port** |
 | exportable | adj |  | ex + **port** + able |
 | reportable | adj |  | re + **port** + able |
@@ -32,7 +34,6 @@
 | unsupportive | adj |  | un + sup + **port** + ive |
 | transportable | adj |  | trans + **port** + able |
 | transportation | noun |  | trans + **port** + ation |
-| teleport | noun |  | tele + **port** |
 | passport | verb |  | pass + **port** |
 | teleportation | noun |  | tele + **port** + ation |
 

@@ -19,10 +19,10 @@
 | outfit | noun |  | out + **fit** |
 | fitful | adj |  | **fit** + ful |
 | fitness | noun |  | **fit** + ness |
+| retrofit | verb |  | retro + **fit** |
 | fitfully | adv |  | **fit** + ful + ly |
 | unfitness | noun |  | un + **fit** + ness |
 | fitfulness | noun |  | **fit** + ful + ness |
-| retrofit | verb |  | retro + **fit** |
 
 ## 证据原文
 

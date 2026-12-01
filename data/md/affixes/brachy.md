@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | brachypterous | adj |  | **brachy** + pterous |
 | brachydactyly | noun |  | **brachy** + dactyly |
 | brachydactylic | adj |  | **brachy** + dactylic |
+| brachycephalic | adj |  | **brachy** + cephalic |
 
 ## 证据原文
 

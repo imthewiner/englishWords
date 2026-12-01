@@ -22,9 +22,9 @@
 | trustful | adj |  | **trust** + ful |
 | trusting | verb |  | **trust** + ing |
 | untrusting | adj |  | un + **trust** + ing |
+| trustworthy | adj |  | **trust** + worthy |
 | distrustfully | adv |  | dis + **trust** + ful + ly |
 | distrustfulness | noun |  | dis + **trust** + ful + ness |
-| trustworthy | adj |  | **trust** + worthy |
 
 ## 证据原文
 

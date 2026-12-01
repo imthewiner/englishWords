@@ -14,12 +14,12 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | genetic | adj |  | **gene** + tic |
+| polygene | noun |  | poly + **gene** |
 | oncogene | noun |  | onco + **gene** |
 | transgene | noun |  | trans + **gene** |
 | allogeneic |  |  | allo + **gene** + ic |
 | biogenetic | adj |  | bio + **gene** + tic |
 | phylogenetically | adv |  | phylo + **gene** + tic + ally |
-| polygene | noun |  | poly + **gene** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（195）
+## 相关单词（184）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,8 @@
 | divert | v. | 转移；使转向 | **di** + vert |
 | dialog | verb |  | **di** + a + log |
 | digram | noun |  | **di** + gram |
-| diatom | noun |  | **di** + atom |
 | disuse | noun |  | **dis** + use |
+| disbud | verb |  | **dis** + bud |
 | disown | verb |  | **dis** + own |
 | digraph | noun |  | **di** + graph |
 | dialect | noun |  | **di** + a + lect |
@@ -32,18 +32,17 @@
 | diamine | noun |  | **di** + amine |
 | diarchy | noun |  | **di** + archy |
 | discard | verb |  | **dis** + card |
+| dislike | noun |  | **dis** + like |
 | diploid | adj |  | **di** + ploid |
 | disband | verb |  | **dis** + band |
 | disease | verb |  | **dis** + ease |
 | disjoin | verb |  | **dis** + join |
-| dilemma | noun |  | **di** + lemma |
 | disgust | verb |  | **dis** + gust |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
 | dismount | verb |  | **dis** + mount |
 | distrust | noun |  | **dis** + trust |
 | distaste | noun |  | **dis** + taste |
-| divalent | adj |  | **di** + valent |
 | dizygous | adj |  | **di** + zygous |
 | disproof | noun |  | **dis** + proof |
 | disabuse | verb |  | **dis** + abuse |
@@ -56,7 +55,6 @@
 | displume | verb |  | **dis** + plume |
 | disquiet | noun |  | **dis** + quiet |
 | diplegia | noun |  | **di** + plegia |
-| diploidy | noun |  | **di** + ploid + y |
 | disburse | verb |  | **dis** + burse |
 | disunite | verb |  | **dis** + unite |
 | diachrony | noun |  | **di** + a + chron + y |
@@ -72,8 +70,8 @@
 | discharge | verb |  | **dis** + charge |
 | discolour | verb |  | **dis** + colour |
 | dislocate | verb |  | **dis** + locate |
+| disregard | noun |  | **dis** + regard |
 | dishonour | noun |  | **dis** + honour |
-| diatomite | noun |  | **di** + atom + ite |
 | disavowal | noun |  | **dis** + avow + al |
 | discalced | adj |  | **dis** + calced |
 | discredit | verb |  | **dis** + credit |
@@ -89,14 +87,12 @@
 | dispossess | verb |  | **dis** + possess |
 | disembroil | verb |  | **dis** + embroil |
 | disinvolve | verb |  | **dis** + involve |
-| dimorphous | adj |  | **di** + morph + ous |
 | disarrange | verb |  | **dis** + arrange |
 | discomfort | noun |  | **dis** + comfort |
 | discompose | verb |  | **dis** + compose |
 | disconnect | verb |  | **dis** + connect |
 | disenchant | verb |  | **dis** + enchant |
 | disinherit | verb |  | **dis** + inherit |
-| disyllabic | adj |  | **di** + syllabic |
 | disservice | noun |  | **dis** + service |
 | discontent | noun |  | **dis** + content |
 | discounter | noun |  | **dis** + count + er |
@@ -116,9 +112,9 @@
 | disbeliever | noun |  | **dis** + believer |
 | displeasing | adj |  | **dis** + pleasing |
 | dissymmetry | noun |  | **dis** + symmetry |
+| disorganize | verb |  | **dis** + organize |
 | disaffected | verb |  | **dis** + affect + ed |
 | disafforest | verb |  | **dis** + afforest |
-| disarmament | noun |  | **dis** + armament |
 | disassemble | verb |  | **dis** + assemble |
 | disassembly | noun |  | **dis** + assembly |
 | discourtesy | noun |  | **dis** + court + esy |
@@ -131,12 +127,7 @@
 | disquietude | noun |  | **dis** + quietude |
 | distraction | noun |  | **dis** + tract + ion |
 | disorientate | verb |  | **dis** + orientate |
-| dichromatism | noun |  | **di** + chromatism |
-| dibranchiate | adj |  | **di** + branchiate |
 | discorporate | verb |  | **dis** + corporate |
-| amphidiploid | adj |  | amphi + **di** + ploid |
-| dicarboxylic | adj |  | **di** + carboxylic |
-| disaccharide | noun |  | **di** + saccharide |
 | disaffection | noun |  | **dis** + affect + ion |
 | disagreement | noun |  | **dis** + agree + ment |
 | disambiguate | verb |  | **dis** + ambiguate |
@@ -158,7 +149,6 @@
 | disengagement | noun |  | **dis** + engage + ment |
 | dissolubility | noun |  | **dis** + solubility |
 | disarticulate | verb |  | **dis** + articulate |
-| dialectically | adv |  | **di** + a + lect + ical + ly |
 | discontinuous | adj |  | **dis** + continuous |
 | discreditable | adj |  | **dis** + credit + able |
 | disharmonious | adj |  | **dis** + harmonious |
@@ -177,6 +167,7 @@
 | disaffirmation | noun |  | **dis** + affirmation |
 | disarrangement | noun |  | **dis** + arrangement |
 | disinfestation | noun |  | **dis** + infestation |
+| disinformation | noun |  | **dis** + information |
 | disambiguation | noun |  | **dis** + ambiguation |
 | disapprobation | noun |  | **dis** + approbation |
 | disassociation | noun |  | **dis** + association |
@@ -192,7 +183,6 @@
 | disorganization | noun |  | **dis** + organization |
 | dissatisfactory | adj |  | **dis** + satisfactory |
 | disproportional | adj |  | **dis** + proportional |
-| dichloromethane | noun |  | **di** + chloro + methane |
 | discontinuation | noun |  | **dis** + continuation |
 | disentanglement | noun |  | **dis** + entanglement |
 | disinterestedly | adv |  | **dis** + interest + ed + ly |
@@ -211,7 +201,6 @@
 | disinterestedness | noun |  | **dis** + interest + ed + ness |
 | dispassionateness | noun |  | **dis** + passion + ate + ness |
 | disproportionately | adv |  | **dis** + proportionate + ly |
-| dihydroxyphenylalanine | noun |  | **di** + hydroxyphenyl + alanine |
 
 ## 证据原文
 

@@ -16,9 +16,9 @@
 | distaste | noun |  | dis + **taste** |
 | foretaste | verb |  | fore + **taste** |
 | tasteless | adj |  | **taste** + less |
+| aftertaste | noun |  | after + **taste** |
 | tastelessly | adv |  | **taste** + less + ly |
 | tastelessness | noun |  | **taste** + less + ness |
-| aftertaste | noun |  | after + **taste** |
 
 ## 证据原文
 

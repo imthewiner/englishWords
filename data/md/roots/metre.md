@@ -17,11 +17,11 @@
 | decametre | noun |  | deca + **metre** |
 | decimetre | noun |  | deci + **metre** |
 | nanometre | noun |  | nano + **metre** |
+| hectometre | noun |  | hecto + **metre** |
 | millimetre | noun |  | milli + **metre** |
 | myriametre | noun |  | myria + **metre** |
 | centimetre | noun |  | centi + **metre** |
 | micromillimetre | noun |  | micro + milli + **metre** |
-| hectometre | noun |  | hecto + **metre** |
 
 ## 证据原文
 

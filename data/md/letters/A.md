@@ -45,6 +45,7 @@
 - [abject](abject.md) — 
 - [able](able.root.md) — 
 - [ablution](ablution.md) — 
+- [ably](ably.md) — 
 - [abnormal](abnormal.md) — 
 - [abolish](abolish.md) — 
 - [abolition](abolition.md) — 
@@ -307,6 +308,7 @@
 - [alchemist](alchemist.md) — 
 - [alcohol](alcohol.md) — 
 - [alcoholic](alcoholic.md) — 
+- [alder](alder.md) — 
 - [alderman](alderman.md) — 
 - [ale](ale.md) — 
 - [alert](alert.md) — 
@@ -353,6 +355,7 @@
 - [along](along.md) — 
 - [aloof](aloof.md) — 
 - [alpen](alpen.md) — 
+- [alpha](alpha.md) — 
 - [alphabet](alphabet.md) — 
 - [alphabetic](alphabetic.md) — 
 - [alphabetical](alphabetical.md) — 
@@ -401,10 +404,12 @@
 - [amide](amide.root.md) — 
 - [amination](amination.md) — 
 - [amine](amine.md) — 
+- [amino](amino.md) — 
 - [amino](amino.root.md) — 
 - [ammeter](ammeter.md) — 
 - [ammon](ammon.md) — 
 - [ammoniac](ammoniac.md) — 
+- [amnio](amnio.md) — 
 - [amoeb](amoeb.md) — 
 - [amoral](amoral.md) — 
 - [amorist](amorist.md) — 
@@ -420,7 +425,7 @@
 - [amygdaloid](amygdaloid.md) — 
 - [amyl](amyl.md) — 
 - [amylo](amylo.md) — 
-- [an](an.root.md) — 
+- [an](an.root2.md) — 
 - [ana](ana.root.md) — 
 - [anachronist](anachronist.md) — 
 - [anachronistic](anachronistic.md) — 
@@ -577,6 +582,7 @@
 - [arbitration](arbitration.md) — 
 - [arbor](arbor.md) — 
 - [arboreal](arboreal.md) — 
+- [arc](arc.md) — 
 - [arch](arch.md) — 开端；统治
 - [archaeo](archaeo.md) — 
 - [archaic](archaic.md) — 

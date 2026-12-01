@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | bullish | adj |  | **bull** + ish |
 | bullock | noun |  | **bull** + ock |
 | bullpen | noun |  | **bull** + pen |
+| bullbat | noun |  | **bull** + bat |
 | bullocky | noun |  | **bull** + ock + y |
 
 ## 证据原文

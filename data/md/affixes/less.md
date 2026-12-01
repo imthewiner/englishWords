@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（335）
+## 相关单词（333）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -110,7 +110,6 @@
 | restless | adj |  | rest + **less** |
 | roadless | adj |  | road + **less** |
 | roofless | adj |  | roof + **less** |
-| rootless | adj |  | root + **less** |
 | ruthless | adj |  | ruth + **less** |
 | seedless | adj |  | seed + **less** |
 | selfless | adj |  | self + **less** |
@@ -310,7 +309,6 @@
 | lawlessness | noun |  | law + **less** + ness |
 | meaningless | adj |  | mean + ing + **less** |
 | measureless | adj |  | measure + **less** |
-| nonetheless | adv |  | none + the + **less** |
 | remorseless | adj |  | remorse + **less** |
 | symptomless | adj |  | symptom + **less** |
 | tensionless | adj |  | tens + ion + **less** |

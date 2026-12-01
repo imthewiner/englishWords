@@ -19,10 +19,10 @@
 | neurosarcoma | noun |  | neuro + **sarcoma** |
 | osteosarcoma | noun |  | osteo + **sarcoma** |
 | rhabdosarcoma | noun |  | rhabdo + **sarcoma** |
-| leiomyosarcoma | noun |  | leio + myo + **sarcoma** |
-| rhabdomyosarcoma | noun |  | rhabdo + myo + **sarcoma** |
 | chondrosarcoma | noun |  | chondro + **sarcoma** |
 | carcinosarcoma | noun |  | carcino + **sarcoma** |
+| leiomyosarcoma | noun |  | leio + myo + **sarcoma** |
+| rhabdomyosarcoma | noun |  | rhabdo + myo + **sarcoma** |
 
 ## 证据原文
 

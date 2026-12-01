@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | speakable | adj |  | **speak** + able |
 | nonspeaking | adj |  | non + **speak** + ing |
 | unspeakable | adj |  | un + **speak** + able |
-| doctorspeak | noun |  | doctor + **speak** |
 
 ## 证据原文
 

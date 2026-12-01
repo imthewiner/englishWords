@@ -16,13 +16,13 @@
 | standee | noun |  | **stand** + ee |
 | standing | verb |  | **stand** + ing |
 | standard | intj |  | **stand** + ard |
+| understand | intj |  | under + **stand** |
 | upstanding | adj |  | up + **stand** + ing |
 | standardise | verb |  | **stand** + ard + ise |
 | standardize | verb |  | **stand** + ard + ize |
 | substandard | adj |  | sub + **stand** + ard |
 | outstandingly | adv |  | out + **stand** + ing + ly |
 | understandingly | adv |  | under + **stand** + ing + ly |
-| understand | intj |  | under + **stand** |
 | misunderstanding | noun |  | mis + under + **stand** + ing |
 
 ## 证据原文

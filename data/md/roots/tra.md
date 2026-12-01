@@ -14,9 +14,9 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | traffic | noun |  | **tra** + f + fic |
+| extravert | noun |  | ex + **tra** + vert |
 | trafficator | noun |  | **tra** + f + fic + ator |
 | ashtray | noun |  | ash + **tra** + y |
-| extravert | noun |  | ex + **tra** + vert |
 | tetragram | noun |  | te + **tra** + gram |
 | autostrada | noun |  | auto + s + **tra** + da |
 

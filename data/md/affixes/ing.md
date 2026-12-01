@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（419）
+## 相关单词（423）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -293,6 +293,7 @@
 | unknowing | adj |  | un + know + **ing** |
 | uplifting | adj |  | up + lift + **ing** |
 | withering | adj |  | wither + **ing** |
+| farseeing | adj |  | farsee + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
@@ -381,6 +382,8 @@
 | hardworking | adj |  | hard + work + **ing** |
 | woodworking | noun |  | wood + work + **ing** |
 | shoplifting | noun |  | shoplift + **ing** |
+| cornhusking | noun |  | cornhusk + **ing** |
+| dishwashing | noun |  | dish + wash + **ing** |
 | forestalling | noun |  | forestall + **ing** |
 | bewitchingly | adv |  | be + witch + **ing** + ly |
 | despairingly | adv |  | despair + **ing** + ly |
@@ -423,6 +426,7 @@
 | mountaineering | noun |  | mountaineer + **ing** |
 | overwhelmingly | adv |  | over + whelm + **ing** + ly |
 | unyieldingness | noun |  | un + yield + **ing** + ness |
+| strikebreaking | verb |  | strikebreak + **ing** |
 | correspondingly | adv |  | correspond + **ing** + ly |
 | disconcertingly | adv |  | disconcert + **ing** + ly |
 | interestingness | noun |  | interest + **ing** + ness |

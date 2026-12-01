@@ -15,10 +15,10 @@
 | --- | --- | --- | --- |
 | poster | verb |  | **post** + er |
 | postal | adj |  | **post** + al |
-| postfix | verb |  | **post** + fix |
-| postwar | adj |  | **post** + war |
+| postman | noun |  | **post** + man |
 | gatepost | noun |  | gate + **post** |
 | milepost | noun |  | mile + **post** |
+| postmaster | noun |  | **post** + master |
 | rudderpost | noun |  | rudder + **post** |
 
 ## 证据原文

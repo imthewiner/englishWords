@@ -12,20 +12,18 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（32）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | auto | noun |  | **auto** |
 | autobus | noun |  | **auto** + bus |
-| autocue | noun |  | **auto** + cue |
 | automate | verb |  | **auto** + m + ate |
 | autonomy | n. | 自治；自主 | **auto** + nom + y |
 | autogamy | noun |  | **auto** + gamy |
 | autosome | noun |  | **auto** + some |
 | autotomy | noun |  | **auto** + tomy |
 | autogeny | noun |  | **auto** + geny |
-| autotype | noun |  | **auto** + type |
 | automatic | adj. | 自动的 | **auto** + mat + ic |
 | autotroph | noun |  | **auto** + tro + ph |
 | autolatry | noun |  | **auto** + latry |
@@ -33,7 +31,6 @@
 | autophyte | noun |  | **auto** + phyte |
 | autostrada | noun |  | **auto** + s + tra + da |
 | automobile | n. | 汽车 | **auto** + mobil + e |
-| autocratic | adj |  | **auto** + crat + ic |
 | autoplasty | noun |  | **auto** + plasty |
 | autoregulation | noun |  | **auto** + reg + u + lat + ion |
 | autocrat | n. | 独裁者 | **auto** + crat |
@@ -41,11 +38,8 @@
 | autolytic | adj |  | **auto** + lytic |
 | automaker | noun |  | **auto** + maker |
 | autogamous | adj |  | **auto** + gamous |
-| autosexing | noun |  | **auto** + sexing |
 | autotrophic | adj |  | **auto** + trophic |
 | autogenesis | noun |  | **auto** + genesis |
-| autogenetic | adj |  | **auto** + genetic |
-| autoantibody | noun |  | **auto** + antibody |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 | semiautobiographical | adj |  | semi + **auto** + biographical |
 

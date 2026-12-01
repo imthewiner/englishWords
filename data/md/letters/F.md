@@ -41,6 +41,7 @@
 - [facetious](facetious.md) — 
 - [facial](facial.md) — 
 - [facient](facient.md) — 
+- [fact](fact.root.md) — 
 - [factor](factor.md) — 
 - [factorial](factorial.md) — 
 - [factual](factual.md) — 
@@ -122,7 +123,7 @@
 - [feather](feather.md) — 
 - [feathered](feathered.md) — 
 - [feature](feature.md) — 
-- [febr](febr.md) — 
+- [febr](febr.root.md) — 
 - [feckless](feckless.md) — 
 - [fecund](fecund.md) — 
 - [fecundation](fecundation.md) — 
@@ -166,7 +167,7 @@
 - [fertilised](fertilised.md) — 
 - [fertility](fertility.md) — 
 - [fertilized](fertilized.md) — 
-- [ferv](ferv.md) — 
+- [ferv](ferv.root.md) — 
 - [fervent](fervent.md) — 
 - [fervid](fervid.md) — 
 - [festoon](festoon.md) — 
@@ -241,6 +242,7 @@
 - [fiscal](fiscal.md) — 
 - [fish](fish.md) — 
 - [fisher](fisher.md) — 
+- [fishing](fishing.md) — 
 - [fissile](fissile.md) — 
 - [fission](fission.md) — 
 - [fist](fist.md) — 
@@ -407,6 +409,7 @@
 - [formulate](formulate.md) — 
 - [forsaken](forsaken.md) — 
 - [fort](fort.md) — 
+- [forth](forth.md) — 
 - [forthcoming](forthcoming.md) — 
 - [forthright](forthright.md) — 
 - [fortnight](fortnight.md) — 
@@ -502,7 +505,7 @@
 - [fuffle](fuffle.md) — 
 - [fugacious](fugacious.md) — 
 - [fugal](fugal.md) — 
-- [fugous](fugous.md) — 
+- [fugous](fugous.root.md) — 
 - [fulfilled](fulfilled.md) — 
 - [full](full.md) — 
 - [fulsome](fulsome.md) — 

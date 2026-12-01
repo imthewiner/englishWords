@@ -25,10 +25,10 @@
 | cirriped | noun |  | cirri + **ped** |
 | quadruped | noun |  | quadru + **ped** |
 | pedestrian | n. | 行人 | **ped** + estr + ian |
+| pediatrics | noun |  | **ped** + iatrics |
 | quadrupedal | adj |  | quadru + **ped** + al |
 | pedometer | noun |  | **ped** + o + meter |
 | orthopedic | adj. | 骨科的 | orth + o + **ped** + ic |
-| pediatrics | noun |  | **ped** + iatrics |
 
 ## 证据原文
 

@@ -64,6 +64,7 @@
 - [paleo](paleo.root.md) — 
 - [paleontology](paleontology.md) — 
 - [pall](pall.md) — 
+- [pallid](pallid.md) — 
 - [pallid](pallid.root.md) — 
 - [pallium](pallium.md) — 
 - [palm](palm.md) — 
@@ -76,10 +77,13 @@
 - [pane](pane.md) — 
 - [panegyric](panegyric.md) — 
 - [panel](panel.md) — 
+- [pant](pant.md) — 
 - [pantaloon](pantaloon.md) — 
 - [pantry](pantry.md) — 
+- [pants](pants.md) — 
 - [panty](panty.md) — 
 - [paper](paper.md) — 
+- [par](par.md) — 
 - [para](para.root.md) — 
 - [paraboloid](paraboloid.md) — 
 - [paradoxical](paradoxical.md) — 
@@ -128,6 +132,7 @@
 - [partnership](partnership.md) — 
 - [partridge](partridge.md) — 
 - [party](party.md) — 
+- [parvo](parvo.md) — 
 - [parvo](parvo.root.md) — 
 - [pass](pass.md) — 
 - [passable](passable.md) — 
@@ -148,6 +153,7 @@
 - [pated](pated.md) — 
 - [patent](patent.md) — 
 - [patented](patented.md) — 
+- [pater](pater.root.md) — 
 - [paternal](paternal.md) — 
 - [path](path.md) — 感受；痛苦
 - [pathetic](pathetic.md) — 
@@ -211,6 +217,7 @@
 - [peep](peep.md) — 
 - [peer](peer.md) — 
 - [peevish](peevish.md) — 
+- [peg](peg.md) — 
 - [pejorative](pejorative.md) — 
 - [pel](pel.md) — 推；驱赶
 - [pellucid](pellucid.md) — 
@@ -324,7 +331,7 @@
 - [petulant](petulant.md) — 
 - [phagia](phagia.md) — 
 - [phagic](phagic.md) — 
-- [phagite](phagite.md) — 
+- [phagite](phagite.root.md) — 
 - [phago](phago.md) — 
 - [phagous](phagous.md) — 
 - [phagy](phagy.md) — 
@@ -443,7 +450,7 @@
 - [piquant](piquant.md) — 
 - [piracy](piracy.md) — 
 - [piratical](piratical.md) — 
-- [pisc](pisc.md) — 
+- [pisc](pisc.root.md) — 
 - [piss](piss.md) — 
 - [pit](pit.md) — 
 - [pitch](pitch.md) — 
@@ -535,6 +542,7 @@
 - [poet](poet.md) — 
 - [poetical](poetical.md) — 
 - [poiesis](poiesis.md) — 
+- [poietic](poietic.md) — 
 - [poignant](poignant.md) — 
 - [poikilo](poikilo.md) — 
 - [point](point.md) — 
@@ -594,6 +602,7 @@
 - [population](population.md) — 
 - [porcelain](porcelain.md) — 
 - [porch](porch.md) — 
+- [pore](pore.md) — 
 - [pork](pork.md) — 
 - [pornographic](pornographic.md) — 
 - [porous](porous.md) — 
@@ -609,6 +618,7 @@
 - [pos](pos.md) — 放置
 - [pose](pose.md) — 
 - [posed](posed.md) — 
+- [posit](posit.root.md) — 
 - [position](position.md) — 
 - [positivist](positivist.md) — 
 - [posse](posse.md) — 
@@ -734,6 +744,7 @@
 - [priest](priest.md) — 
 - [priestly](priestly.md) — 
 - [priggish](priggish.md) — 
+- [prim](prim.md) — 
 - [prim](prim.root.md) — 
 - [primal](primal.md) — 
 - [primate](primate.md) — 
@@ -866,6 +877,7 @@
 - [provoked](provoked.md) — 
 - [provoking](provoking.md) — 
 - [prowl](prowl.md) — 
+- [prox](prox.md) — 
 - [prox](prox.root.md) — 
 - [proximate](proximate.md) — 
 - [prudence](prudence.md) — 

@@ -106,6 +106,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [venom](venom.md) — 
 - [venomous](venomous.md) — 
 - [venous](venous.md) — 
+- [vent](vent.root.md) — 
 - [vented](vented.md) — 
 - [ventilate](ventilate.md) — 
 - [ventilated](ventilated.md) — 
@@ -230,7 +231,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [volution](volution.md) — 
 - [vomit](vomit.md) — 
 - [voracious](voracious.md) — 
-- [vortic](vortic.md) — 
+- [vortic](vortic.root.md) — 
 - [vote](vote.md) — 
 - [vouch](vouch.md) — 
 - [vow](vow.md) — 

@@ -28,9 +28,10 @@ def norm(form: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--db", default=DB)
     args = ap.parse_args()
 
-    con = sqlite3.connect(DB)
+    con = sqlite3.connect(args.db)
     con.row_factory = sqlite3.Row
 
     ent: dict[str, set[str]] = collections.defaultdict(set)

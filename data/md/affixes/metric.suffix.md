@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| bolometric | adj |  | bolo + **metric** |
 | cytophotometric | adj |  | cyto + photo + **metric** |
 | thermogravimetric | adj |  | thermo + gravi + **metric** |
 

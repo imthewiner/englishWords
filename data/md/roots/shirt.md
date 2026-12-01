@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | shirty | adj |  | **shirt** + y |
 | shirting | noun |  | **shirt** + ing |
+| undershirt | noun |  | under + **shirt** |
 | shirtmaker | noun |  | **shirt** + maker |
 | shirtwaister | noun |  | **shirt** + waist + er |
-| undershirt | noun |  | under + **shirt** |
 
 ## 证据原文
 

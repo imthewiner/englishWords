@@ -9,20 +9,35 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| polygene | noun |  | **poly** + gene |
+| polyfoam | noun |  | **poly** + foam |
 | polytonal | adj |  | **poly** + tonal |
+| polyamide | noun |  | **poly** + amide |
+| polysemous | adj |  | **poly** + sem + ous |
+| polyphonic | adj |  | **poly** + phon + ic |
+| polytheist | noun |  | **poly** + theist |
 | polyatomic | adj |  | **poly** + atomic |
+| polyphonous | adj |  | **poly** + phon + ous |
+| polyvalence | noun |  | **poly** + valence |
+| polyvalency | noun |  | **poly** + valency |
+| polydactyly | noun |  | **poly** + dactyly |
 | polychromic | adj |  | **poly** + chromic |
 | polypropene | noun |  | **poly** + propene |
 | polystyrene | noun |  | **poly** + styrene |
+| polyoestrous | adj |  | **poly** + oestrous |
+| polyethylene | noun |  | **poly** + ethylene |
+| polymyositis | noun |  | **poly** + myositis |
+| polysyllable | noun |  | **poly** + syllable |
 | polyneuritis | noun |  | **poly** + neur + itis |
 | polypetalous | adj |  | **poly** + petalous |
 | polytheistic | adj |  | **poly** + theistic |
 | polytonality | noun |  | **poly** + tonality |
 | polyurethane | noun |  | **poly** + urethane |
+| polyarteritis | noun |  | **poly** + arteritis |
 | polydactylous | adj |  | **poly** + dactyl + ous |
 | polypropylene | noun |  | **poly** + propylene |
 | polyphonically | adv |  | **poly** + phon + ic + ally |

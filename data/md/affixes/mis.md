@@ -13,7 +13,7 @@
 3. 中古英语 mis-
 4. 英语 mis-
 
-## 相关单词（98）
+## 相关单词（101）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -61,6 +61,8 @@
 | misadvise | verb |  | **mis** + advise |
 | misdemean | verb |  | **mis** + demean |
 | misdirect | verb |  | **mis** + direct |
+| mishandle | verb |  | **mis** + handle |
+| misshapen | verb |  | **mis** + shapen |
 | misgovern | verb |  | **mis** + govern |
 | miscreate |  |  | **mis** + create |
 | mismanage | verb |  | **mis** + man + age |
@@ -77,6 +79,7 @@
 | miscreation | noun |  | **mis** + creation |
 | misestimate | verb |  | **mis** + estimate |
 | miscarriage | noun |  | **mis** + carriage |
+| misspelling | noun |  | **mis** + spelling |
 | misbegotten | adj |  | **mis** + begotten |
 | misbehavior | noun |  | **mis** + behavior |
 | misdemeanor | noun |  | **mis** + demeanor |

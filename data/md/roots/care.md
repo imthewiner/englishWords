@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | careless | adj |  | **care** + less |
-| carelessly | adv |  | **care** + less + ly |
 | aftercare | noun |  | after + **care** |
+| carelessly | adv |  | **care** + less + ly |
 | caregiver | noun |  | **care** + giver |
 | healthcare | noun |  | health + **care** |
 

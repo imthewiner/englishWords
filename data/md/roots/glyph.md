@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | anaglyph | noun |  | ana + **glyph** |
 | diaglyph | noun |  | dia + **glyph** |
-| petroglyph | noun |  | petro + **glyph** |
 | hieroglyph | noun |  | hiero + **glyph** |
+| petroglyph | noun |  | petro + **glyph** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（71）
+## 相关单词（72）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -83,6 +83,7 @@
 | enthronement | noun |  | **en** + throne + ment |
 | entrancement | noun |  | **en** + trance + ment |
 | entrenchment | noun |  | **en** + trench + ment |
+| parenthetical | adj |  | par + **en** + thetical |
 | enfranchisement | noun |  | **en** + franchise + ment |
 
 ## 证据原文

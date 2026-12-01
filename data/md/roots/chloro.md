@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,14 +18,8 @@
 | chlorophyte | noun |  | **chloro** + phyte |
 | chloroquine | noun |  | **chloro** + quine |
 | chlorothiazide | noun |  | **chloro** + thiazide |
-| trichloroethylene | noun |  | tri + **chloro** + ethylene |
 | hydroxychloroquine | noun |  | hydroxy + **chloro** + quine |
 | hydrochlorothiazide | noun |  | hydro + **chloro** + thiazide |
-| chlorobenzene | noun |  | **chloro** + benzene |
-| dichloromethane | noun |  | di + **chloro** + methane |
-| chloroacetophenone | noun |  | **chloro** + acetophenone |
-| chlorofluorocarbon | noun |  | **chloro** + fluorocarbon |
-| tetrachloroethylene | noun |  | tetra + **chloro** + ethylene |
 
 ## 证据原文
 

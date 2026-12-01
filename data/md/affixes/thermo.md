@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（26）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | thermochemistry | noun |  | **thermo** + chemistry |
 | thermoelectrical | adj |  | **thermo** + electrical |
 | thermogravimeter | noun |  | **thermo** + gravimeter |
+| thermoacidophile | noun |  | **thermo** + acid + o + phile |
 | thermogravimetry | noun |  | **thermo** + gravi + metry |
 | thermohydrometer | noun |  | **thermo** + hydrometer |
 | thermostatically | adv |  | **thermo** + static + ally |

@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | limbed | adj |  | **limb** + ed |
-| limbless | adj |  | **limb** + less |
 | forelimb | noun |  | fore + **limb** |
+| limbless | adj |  | **limb** + less |
 
 ## 证据原文
 

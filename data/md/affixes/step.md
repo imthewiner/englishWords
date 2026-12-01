@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | stepson | noun |  | **step** + son |
-| stepwise | adj |  | **step** + wise |
 | stepfather | noun |  | **step** + father |
 | stepmother | noun |  | **step** + mother |
 | stepsister | noun |  | **step** + sister |

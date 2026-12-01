@@ -35,8 +35,8 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [ulterior](ulterior.md) — 
 - [ultimate](ultimate.md) — 
 - [ultrasonic](ultrasonic.md) — 
-- [ulus](ulus.md) — 
-- [um](um.md) — 
+- [ulus](ulus.root.md) — 
+- [um](um.root.md) — 
 - [umbrage](umbrage.md) — 
 - [umbrella](umbrella.md) — 
 - [ump](ump.md) — 

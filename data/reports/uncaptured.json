@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-02 02:10:34",
+  "generated_at": "2026-12-02 02:44:03",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 18385,
-  "candidates": 49866,
+  "words_published": 18808,
+  "candidates": 49443,
   "categories": {
     "no_etymology": 14704,
     "etymology_junk": 3358,
-    "no_morpheme": 102,
-    "structure_fail": 3956,
+    "no_morpheme": 88,
+    "structure_fail": 3538,
     "dp_only": 27745
   },
-  "coverage_pct": 26.94,
+  "coverage_pct": 27.56,
   "sub": {
     "dp_only": {
-      "dp_residue": 20623,
-      "dp_zero_struct_fail": 5542,
-      "dp_zero_struct_pass": 549,
-      "compound_policy": 527,
-      "dp_zero_no_root": 504
+      "dp_residue": 20596,
+      "dp_zero_struct_fail": 5548,
+      "dp_zero_struct_pass": 547,
+      "dp_zero_no_root": 527,
+      "compound_policy": 527
     },
     "no_etymology": {
       "no_research_row": 14512,
       "empty_etymology": 192
     },
     "etymology_junk": {
-      "dp_no_usable_split": 1897,
-      "dp_all_parts": 1461
+      "dp_no_usable_split": 1896,
+      "dp_all_parts": 1462
     },
     "no_morpheme": {
       "compose": 69,
-      "template": 33
+      "template": 19
     },
     "no_morpheme_missing": {
-      "1": 98,
+      "1": 84,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3693,
-    "无 root": 247,
+    "复合型（政策：不进 words）": 3284,
+    "无 root": 240,
     "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 4,
+    "位置与词素类型冲突（首段是后缀）": 2,
     "锚定门": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3693,
-    "无 root": 247,
+    "复合型（政策：不进 words）": 3284,
+    "无 root": 240,
     "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 4,
+    "位置与词素类型冲突（首段是后缀）": 2,
     "锚定门：词根表面未在原文以词素位置出现": 1
   },
   "no_morpheme_missing_top": [
@@ -135,14 +135,6 @@
       ]
     },
     {
-      "part": "atone",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "atonement"
-      ]
-    },
-    {
       "part": "austen",
       "words": 1,
       "occurrences": 1,
@@ -156,14 +148,6 @@
       "occurrences": 1,
       "examples": [
         "bilharziasis"
-      ]
-    },
-    {
-      "part": "black",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "blackwash"
       ]
     },
     {
@@ -213,15 +197,40 @@
       "examples": [
         "buckminsterfullerene"
       ]
+    },
+    {
+      "part": "carnot",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "carnotite"
+      ]
+    },
+    {
+      "part": "ceratops",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "ceratopsian"
+      ]
     }
   ],
   "publishable_not_published": {
     "template": [],
     "compose": [
-      "benedictine"
+      "aerosol",
+      "benedictine",
+      "colewort",
+      "cytosol",
+      "discography",
+      "eosinophilic",
+      "heterodyne",
+      "levodopa",
+      "maglev",
+      "polypore"
     ],
     "template_count": 0,
-    "compose_count": 1
+    "compose_count": 10
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -235,8 +244,8 @@
       "abactinal",
       "abalone",
       "abash",
-      "abdicable",
-      "abdicate"
+      "abbot",
+      "abdicable"
     ],
     "no_etymology": [
       "abamp",
@@ -255,9 +264,9 @@
     "dp_only/dp_zero_no_root": [
       "abate",
       "abator",
-      "abbot",
       "abet",
-      "able"
+      "able",
+      "ably"
     ],
     "dp_only/dp_zero_struct_pass": [
       "aberrate",
@@ -310,8 +319,6 @@
     ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "asshole",
-      "colewort",
-      "ignescent",
       "linseed"
     ],
     "structure_fail/锚定门": [
@@ -319,9 +326,9 @@
     ]
   },
   "accounting": {
-    "five_categories": 49865,
-    "publishable_not_published": 1,
+    "five_categories": 49433,
+    "publishable_not_published": 10,
     "unaccounted": 0
   },
-  "elapsed_sec": 7.1
+  "elapsed_sec": 6.2
 }

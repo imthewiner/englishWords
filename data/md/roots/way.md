@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,12 @@
 | byway | noun |  | by + **way** |
 | subway | noun |  | sub + **way** |
 | midway | noun |  | mid + **way** |
+| halfway | adv |  | half + **way** |
+| underway | adv |  | under + **way** |
+| wayfarer | noun |  | **way** + far + er |
 | airway | noun |  | air + **way** |
 | runway | noun |  | run + **way** |
-| halfway | adv |  | half + **way** |
+| seaway | noun |  | sea + **way** |
 | headway | noun |  | head + **way** |
 | highway | noun |  | high + **way** |
 | pathway | noun |  | path + **way** |
@@ -28,6 +31,10 @@
 | wayside | noun |  | **way** + side |
 | slipway | noun |  | slip + **way** |
 | driveway | noun |  | drive + **way** |
+| greenway | noun |  | green + **way** |
+| waterway | noun |  | water + **way** |
+| expressway | noun |  | express + **way** |
+| throughway | noun |  | through + **way** |
 | carriageway | noun |  | carriage + **way** |
 
 ## 证据原文

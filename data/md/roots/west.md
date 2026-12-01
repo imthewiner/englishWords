@@ -15,9 +15,9 @@
 | --- | --- | --- | --- |
 | wester | noun |  | **west** + er |
 | westerly | adj |  | **west** + er + ly |
-| northwest | noun |  | north + **west** |
 | westbound | adv |  | **west** + bound |
 | westwards | adv |  | **west** + wards |
+| northwest | noun |  | north + **west** |
 
 ## 证据原文
 

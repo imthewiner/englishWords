@@ -9,17 +9,23 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| autocue | noun |  | **auto** + cue |
+| autotype | noun |  | **auto** + type |
+| autocratic | adj |  | **auto** + crat + ic |
+| autosexing | noun |  | **auto** + sexing |
 | autoloader | noun |  | **auto** + loader |
 | autodidact | noun |  | **auto** + didact |
 | automotive | adj |  | **auto** + motive |
+| autogenetic | adj |  | **auto** + genetic |
 | autoerotism | noun |  | **auto** + erotism |
 | autographed | adj |  | **auto** + graph + ed |
 | autographic | adj |  | **auto** + graph + ic |
 | autoinjector | noun |  | **auto** + injector |
+| autoantibody | noun |  | **auto** + antibody |
 | autodidactic | adj |  | **auto** + didact + ic |
 | autoimmunity | noun |  | **auto** + immunity |
 | autoeroticism | noun |  | **auto** + eroticism |

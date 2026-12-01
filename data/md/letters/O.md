@@ -92,12 +92,12 @@
 - [oct](oct.md) — 
 - [octa](octa.md) — 
 - [octo](octo.md) — 
-- [ocul](ocul.md) — 
+- [ocul](ocul.root.md) — 
 - [ocular](ocular.md) — 
 - [oculo](oculo.md) — 
 - [odd](odd.md) — 
 - [odious](odious.md) — 
-- [odon](odon.md) — 
+- [odon](odon.root.md) — 
 - [odont](odont.md) — 
 - [odontia](odontia.md) — 
 - [odonto](odonto.md) — 
@@ -122,7 +122,7 @@
 - [oft](oft.md) — 
 - [often](often.md) — 
 - [oftentime](oftentime.md) — 
-- [ography](ography.md) — 
+- [ography](ography.root.md) — 
 - [ohm](ohm.md) — 
 - [oil](oil.md) — 
 - [oiled](oiled.md) — 
@@ -285,7 +285,7 @@
 - [ox](ox.md) — 
 - [oxide](oxide.md) — 
 - [oxidize](oxidize.md) — 
-- [oxido](oxido.md) — 
+- [oxido](oxido.root.md) — 
 - [oxy](oxy.root.md) — 
 - [oxygen](oxygen.md) — 
 - [oxygenate](oxygenate.md) — 

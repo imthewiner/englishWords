@@ -9,13 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| airborne | adj |  | air + **borne** |
-| seaborne | adj |  | sea + **borne** |
-| waterborne | adj |  | water + **borne** |
 
 ## 证据原文
 

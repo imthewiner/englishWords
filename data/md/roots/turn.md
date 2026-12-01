@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,9 @@
 | turnery | noun |  | **turn** + ery |
 | turning |  |  | **turn** + ing |
 | overturn | noun |  | over + **turn** |
-| turncoat | noun |  | **turn** + coat |
 | downturn | noun |  | down + **turn** |
+| turncoat | noun |  | **turn** + coat |
+| turnbuckle | noun |  | **turn** + buck + le |
 | turnround | noun |  | **turn** + round |
 
 ## 证据原文

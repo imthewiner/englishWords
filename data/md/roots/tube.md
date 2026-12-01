@@ -13,9 +13,9 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| nanotube | noun |  | nano + **tube** |
 | tubeless | adj |  | **tube** + less |
 | tubelike | adj |  | **tube** + like |
-| nanotube | noun |  | nano + **tube** |
 
 ## 证据原文
 

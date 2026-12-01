@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（694）
+## 相关单词（697）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -494,6 +494,9 @@
 | weakener | noun |  | weak + en + **er** |
 | westerly | adj |  | west + **er** + ly |
 | whitener | noun |  | whiten + **er** |
+| anteater | noun |  | ant + eat + **er** |
+| seafarer | noun |  | sea + far + **er** |
+| wayfarer | noun |  | way + far + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |

@@ -16,9 +16,9 @@
 | lordly | adj |  | **lord** + ly |
 | overlord | noun |  | over + **lord** |
 | lordless | adj |  | **lord** + less |
-| landlord | noun |  | land + **lord** |
 | lordship | noun |  | **lord** + ship |
 | lordolatry | noun |  | **lord** + olatry |
+| landlord | noun |  | land + **lord** |
 
 ## 证据原文
 

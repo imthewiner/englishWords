@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-12-02 02:40:48",
+  "dry_run": false,
+  "round_entries": 6015,
+  "type_changes": 104,
+  "by_direction": {
+    "suffix→root": 33,
+    "prefix→root": 32,
+    "root→prefix": 26,
+    "root→suffix": 13
+  },
+  "changes_sample": [
+    {
+      "id": "ably",
+      "form": "ably",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "alder",
+      "form": "alder",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "alpha",
+      "form": "alpha",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "amino",
+      "form": "amino",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "root": 1
+      }
+    },
+    {
+      "id": "amnio",
+      "form": "amnio",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "an.root",
+      "form": "an",
+      "from": "root",
+      "to": "prefix",
+      "evidence": {
+        "prefix": 18,
+        "suffix": 5
+      }
+    },
+    {
+      "id": "arc",
+      "form": "arc",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "prefix": 2
+      }
+    },
+    {
+      "id": "boo",
+      "form": "boo",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "root": 1
+      }
+    },
+    {
+      "id": "boro",
+      "form": "boro",
+      "from": "root",
+      "to": "prefix",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "bot",
+      "form": "bot",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "burgh",
+      "form": "burgh",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "root": 1
+      }
+    },
+    {
+      "id": "bury",
+      "form": "bury",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "root": 2
+      }
+    },
+    {
+      "id": "capn",
+      "form": "capn",
+      "from": "root",
+      "to": "prefix",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "carn",
+      "form": "carn",
+      "from": "root",
+      "to": "prefix",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "caust",
+      "form": "caust",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "cent",
+      "form": "cent",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "prefix": 3
+      }
+    },
+    {
+      "id": "cle",
+      "form": "cle",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "coel",
+      "form": "coel",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "cole",
+      "form": "cole",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "core",
+      "form": "core",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "coy",
+      "form": "coy",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "root": 2
+      }
+    },
+    {
+      "id": "cran",
+      "form": "cran",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {
+        "prefix": 1
+      }
+    },
+    {
+      "id": "disco",
+      "form": "disco",
+      "from": "prefix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "dopa",
+      "form": "dopa",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "root": 1
+      }
+    },
+    {
+      "id": "dyne",
+      "form": "dyne",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {}
+    },
+    {
+      "id": "eate",
+      "form": "eate",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "ec",
+      "form": "ec",
+      "from": "root",
+      "to": "prefix",
+      "evidence": {
+        "prefix": 2
+      }
+    },
+    {
+      "id": "ectasis",
+      "form": "ectasis",
+      "from": "suffix",
+      "to": "root",
+      "evidence": {
+        "root": 1
+      }
+    },
+    {
+      "id": "ella",
+      "form": "ella",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    },
+    {
+      "id": "eole",
+      "form": "eole",
+      "from": "root",
+      "to": "suffix",
+      "evidence": {
+        "suffix": 1
+      }
+    }
+  ],
+  "skipped_dependency": 0,
+  "skipped_dependency_sample": [],
+  "role_entries_to_create": 423,
+  "role_entries_sample": [
+    {
+      "id": "miss.root",
+      "form": "miss",
+      "type": "root",
+      "why": "free_word_root"
+    },
+    {
+      "id": "spec.root",
+      "form": "spec",
+      "type": "root",
+      "why": "free_word_root"
+    },
+    {
+      "id": "as.prefix",
+      "form": "as",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "sion.suffix",
+      "form": "sion",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "lat.root",
+      "form": "lat",
+      "type": "root",
+      "why": "free_word_root"
+    },
+    {
+      "id": "ac.prefix",
+      "form": "ac",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "lect.suffix",
+      "form": "lect",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "tend.root",
+      "form": "tend",
+      "type": "root",
+      "why": "free_word_root"
+    },
+    {
+      "id": "log.suffix",
+      "form": "log",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "phon.prefix",
+      "form": "phon",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "chron.prefix",
+      "form": "chron",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "path.prefix",
+      "form": "path",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "aster.prefix",
+      "form": "aster",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "vert.suffix",
+      "form": "vert",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "ped.suffix",
+      "form": "ped",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "cor.prefix",
+      "form": "cor",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "ar.prefix",
+      "form": "ar",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "com.prefix",
+      "form": "com",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    },
+    {
+      "id": "valent.suffix",
+      "form": "valent",
+      "type": "suffix",
+      "why": "whitelist_suffix"
+    },
+    {
+      "id": "with.prefix",
+      "form": "with",
+      "type": "prefix",
+      "why": "whitelist_prefix"
+    }
+  ],
+  "words_total": 18808,
+  "words_rebuilt": 2023,
+  "rebuilt_sample": [
+    {
+      "word": "teleport",
+      "parts": [
+        [
+          "tele",
+          "prefix"
+        ],
+        [
+          "port",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "miss",
+      "parts": [
+        [
+          "miss",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "microgram",
+      "parts": [
+        [
+          "micro",
+          "prefix"
+        ],
+        [
+          "gram",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "spectrograph",
+      "parts": [
+        [
+          "spec",
+          "root"
+        ],
+        [
+          "tro",
+          "root"
+        ],
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "alter",
+      "parts": [
+        [
+          "al",
+          "prefix"
+        ],
+        [
+          "ter",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "democratic",
+      "parts": [
+        [
+          "demo",
+          "prefix"
+        ],
+        [
+          "crat",
+          "root"
+        ],
+        [
+          "ic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "sermon",
+      "parts": [
+        [
+          "ser",
+          "root"
+        ],
+        [
+          "mon",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "thermion",
+      "parts": [
+        [
+          "therm",
+          "root"
+        ],
+        [
+          "ion",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "teleportation",
+      "parts": [
+        [
+          "tele",
+          "root"
+        ],
+        [
+          "port",
+          "root"
+        ],
+        [
+          "ation",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "suppression",
+      "parts": [
+        [
+          "sup",
+          "prefix"
+        ],
+        [
+          "pres",
+          "root"
+        ],
+        [
+          "sion",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polysemous",
+      "parts": [
+        [
+          "poly",
+          "prefix"
+        ],
+        [
+          "sem",
+          "root"
+        ],
+        [
+          "ous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monarch",
+      "parts": [
+        [
+          "mon",
+          "root"
+        ],
+        [
+          "arch",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "intensive",
+      "parts": [
+        [
+          "in",
+          "prefix"
+        ],
+        [
+          "tens",
+          "root"
+        ],
+        [
+          "ive",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pretender",
+      "parts": [
+        [
+          "pre",
+          "prefix"
+        ],
+        [
+          "tend",
+          "root"
+        ],
+        [
+          "er",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypertension",
+      "parts": [
+        [
+          "hyper",
+          "prefix"
+        ],
+        [
+          "ten",
+          "root"
+        ],
+        [
+          "sion",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pretension",
+      "parts": [
+        [
+          "pre",
+          "prefix"
+        ],
+        [
+          "ten",
+          "root"
+        ],
+        [
+          "sion",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "introspect",
+      "parts": [
+        [
+          "in",
+          "prefix"
+        ],
+        [
+          "tro",
+          "root"
+        ],
+        [
+          "spect",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "introvert",
+      "parts": [
+        [
+          "in",
+          "prefix"
+        ],
+        [
+          "tro",
+          "root"
+        ],
+        [
+          "vert",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "extrovert",
+      "parts": [
+        [
+          "ex",
+          "prefix"
+        ],
+        [
+          "tro",
+          "root"
+        ],
+        [
+          "vert",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "micrometer",
+      "parts": [
+        [
+          "micro",
+          "root"
+        ],
+        [
+          "meter",
+          "root"
+        ]
+      ]
+    }
+  ],
+  "failed": {
+    "无 root": 1414,
+    "部件缺 id": 81
+  },
+  "part_kind_changes": {
+    "root→prefix": 556,
+    "root→suffix": 338,
+    "suffix→root": 75,
+    "prefix→root": 37,
+    "letter→suffix": 8,
+    "suffix→prefix": 1
+  },
+  "by_age": {
+    "old:root→prefix": 509,
+    "old:root→suffix": 310,
+    "new:root→prefix": 47,
+    "new:suffix→root": 41,
+    "old:suffix→root": 34,
+    "new:root→suffix": 28,
+    "new:prefix→root": 20,
+    "old:prefix→root": 17,
+    "old:letter→suffix": 8,
+    "new:suffix→prefix": 1
+  },
+  "backup": "_work/backups/etymology.db.bak-20261202-024048-pre-retype",
+  "alignment_fixed_rows": 74,
+  "applied_changes": 104,
+  "applied_roles": 461,
+  "applied_rebuilt": 2023
+}

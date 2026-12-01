@@ -20,8 +20,8 @@
 | magnetize | verb |  | **magnet** + ize |
 | paramagnet | noun |  | para + **magnet** |
 | demagnetize | verb |  | de + **magnet** + ize |
-| electromagnetics | noun |  | electro + **magnet** + ics |
 | electromagnet | noun |  | electro + **magnet** |
+| electromagnetics | noun |  | electro + **magnet** + ics |
 
 ## 证据原文
 

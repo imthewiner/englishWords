@@ -17,8 +17,8 @@
 | misdate | noun |  | mis + **date** |
 | dateless | adj |  | **date** + less |
 | dateable | adj |  | **date** + able |
-| dateline | noun |  | **date** + line |
 | foredate | verb |  | fore + **date** |
+| dateline | noun |  | **date** + line |
 
 ## 证据原文
 

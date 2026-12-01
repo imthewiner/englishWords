@@ -17,8 +17,8 @@
 | neutralise | verb |  | **neutral** + ise |
 | neutralist | adj |  | **neutral** + ist |
 | neutralize | verb |  | **neutral** + ize |
-| neutralization | noun |  | **neutral** + ization |
 | electroneutral | adj |  | electro + **neutral** |
+| neutralization | noun |  | **neutral** + ization |
 
 ## 证据原文
 

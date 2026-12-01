@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（80）
+## 相关单词（84）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | besides | prep |  | beside + **s** |
 | betimes | adv |  | betime + **s** |
 | oarsman | noun |  | oar + **s** + man |
+| rounders | noun |  | round + er + **s** |
 | crackers | noun |  | cracker + **s** |
 | unawares | adv |  | unaware + **s** |
 | upstairs | adj |  | up + stair + **s** |
@@ -57,6 +58,7 @@
 | sometimes | adv |  | sometime + **s** |
 | semantics | noun |  | semantic + **s** |
 | dramatics | noun |  | dramatic + **s** |
+| backwards | adv |  | backward + **s** |
 | acoustics |  |  | acoustic + **s** |
 | draftsman | noun |  | draft + **s** + man |
 | forensics | noun |  | forensic + **s** |
@@ -75,6 +77,7 @@
 | aesthetics | noun |  | aesthetic + **s** |
 | bondswoman | noun |  | bond + **s** + woman |
 | oftentimes | adv |  | oftentime + **s** |
+| crossbones | noun |  | cross + bone + **s** |
 | whereabouts | adv |  | whereabout + **s** |
 | thereabouts | adv |  | thereabout + **s** |
 | acupressure |  |  | acu + pres + **s** + ure |
@@ -83,6 +86,7 @@
 | stateswoman | noun |  | state + **s** + woman |
 | yachtswoman | noun |  | yacht + **s** + woman |
 | statesmanly | adj |  | state + **s** + man + ly |
+| tiddlywinks | noun |  | tiddlywink + **s** |
 | orthodontics | noun |  | orthodontic + **s** |
 | hermeneutics | noun |  | hermeneutic + **s** |
 | pharmaceutics | noun |  | pharmaceutic + **s** |

@@ -13,8 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| hyalinization | noun |  | **hyalin** + ization |
 | keratohyalin | noun |  | kerato + **hyalin** |
+| hyalinization | noun |  | **hyalin** + ization |
 
 ## 证据原文
 

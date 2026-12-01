@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | neuropathy | noun |  | **neuro** + pathy |
 | neurogenic | adj |  | **neuro** + genic |
 | neuroblast | noun |  | **neuro** + blast |
-| neurolemma | noun |  | **neuro** + lemma |
 | neuroplasty | noun |  | **neuro** + plasty |
 | neurologist | noun |  | **neuro** + logist |
 

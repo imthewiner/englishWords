@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | forlornly | adv |  | **for** + lorn + ly |
 | forgiveness | noun |  | **for** + give + ness |
 | forswearing | verb |  | **for** + swear + ing |
+| forevermore | adv |  | **for** + ever + more |
 
 ## 证据原文
 

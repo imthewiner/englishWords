@@ -21,8 +21,8 @@
 | downdraft | noun |  | down + **draft** |
 | overdraft | noun |  | over + **draft** |
 | draftsman | noun |  | **draft** + s + man |
-| draftsmanship | noun |  | **draft** + s + man + ship |
 | draftsperson | noun |  | **draft** + s + person |
+| draftsmanship | noun |  | **draft** + s + man + ship |
 
 ## 证据原文
 

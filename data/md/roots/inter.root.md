@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| intersex | noun |  | **inter** + sex |
 | interment | noun |  | **inter** + ment |
-| international | adj |  | **inter** + national |
 | noninterchangeable | adj |  | non + **inter** + change + able |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | midweek | noun |  | mid + **week** |
 | weekday | noun |  | **week** + day |
 | weeklong | adj |  | **week** + long |
+| workweek | noun |  | work + **week** |
 
 ## 证据原文
 

@@ -13,8 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| fatless | adj |  | **fat** + less |
 | nonfat | adj |  | non + **fat** |
+| fatless | adj |  | **fat** + less |
 | butterfat | noun |  | butter + **fat** |
 
 ## 证据原文

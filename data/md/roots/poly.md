@@ -13,7 +13,7 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（45）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,8 +24,6 @@
 | polyglot | n. | 通晓多语者 | **poly** + glot |
 | polyuria | noun |  | **poly** + uria |
 | polygamy | noun |  | **poly** + gamy |
-| polygene | noun |  | **poly** + gene |
-| polyfoam | noun |  | **poly** + foam |
 | polyphone | noun |  | **poly** + phon + e |
 | polyester | noun |  | **poly** + e + ster |
 | polyploid | adj |  | **poly** + pl + oid |
@@ -33,13 +31,9 @@
 | copolymer | noun |  | co + **poly** + m + er |
 | polyphase | adj |  | **poly** + ph + ase |
 | polygenic | adj |  | **poly** + genic |
-| polyamide | noun |  | **poly** + amide |
-| polysemous | adj |  | **poly** + sem + ous |
 | polybutene | noun |  | **poly** + bu + ten + e |
 | polytheism | n. | 多神教；多神论 | **poly** + the + ism |
-| polyphonic | adj |  | **poly** + phon + ic |
 | polyhedron | noun |  | **poly** + hedron |
-| polyphonous | adj |  | **poly** + phon + ous |
 | polysemantic | adj |  | **poly** + se + man + t + ic |
 | monopoly | noun |  | mono + **poly** |
 | polygraph | noun |  | **poly** + graph |
@@ -52,15 +46,6 @@
 | polyvalent | adj |  | **poly** + valent |
 | polydactyl | adj |  | **poly** + dactyl |
 | polynomial | noun |  | **poly** + nomial |
-| polytheist | noun |  | **poly** + theist |
-| polyvalence | noun |  | **poly** + valence |
-| polyvalency | noun |  | **poly** + valency |
-| polydactyly | noun |  | **poly** + dactyly |
-| polyoestrous | adj |  | **poly** + oestrous |
-| polyethylene | noun |  | **poly** + ethylene |
-| polymyositis | noun |  | **poly** + myositis |
-| polysyllable | noun |  | **poly** + syllable |
-| polyarteritis | noun |  | **poly** + arteritis |
 | polyelectrolyte | noun |  | **poly** + electro + lyte |
 
 ## 证据原文

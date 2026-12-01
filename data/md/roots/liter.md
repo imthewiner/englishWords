@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | deciliter | noun |  | deci + **liter** |
 | kiloliter | noun |  | kilo + **liter** |
-| centiliter | noun |  | centi + **liter** |
 | hectoliter | noun |  | hecto + **liter** |
+| centiliter | noun |  | centi + **liter** |
 
 ## 证据原文
 

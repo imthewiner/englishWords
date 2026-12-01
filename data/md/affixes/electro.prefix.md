@@ -9,14 +9,27 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| electrosleep | noun |  | **electro** + sleep |
+| electroplate | verb |  | **electro** + plate |
+| electroshock | noun |  | **electro** + shock |
+| electromagnet | noun |  | **electro** + magnet |
 | electromotive | adj |  | **electro** + motive |
+| electroneutral | adj |  | **electro** + neutral |
+| electrostatics | noun |  | **electro** + statics |
+| electrosurgery | noun |  | **electro** + surgery |
+| electrocautery | noun |  | **electro** + cautery |
+| electrotherapy | noun |  | **electro** + therapy |
 | electromyogram | noun |  | **electro** + myo + gram |
+| electromagnetic | adj |  | **electro** + magnetic |
 | electrochemical | adj |  | **electro** + chemical |
 | electromyograph | noun |  | **electro** + myograph |
+| electrotherapist | noun |  | **electro** + therapist |
+| electrochemistry | noun |  | **electro** + chemistry |
+| electromagnetism | noun |  | **electro** + magnetism |
 | electromagnetics | noun |  | **electro** + magnet + ics |
 | electromyography | noun |  | **electro** + myography |
 | electrodeposition | noun |  | **electro** + deposition |

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | superman | name |  | **super** + man |
+| supertax | noun |  | **super** + tax |
 | superload | noun |  | **super** + load |
 | superstar | noun |  | **super** + star |
 | supergrass | noun |  | **super** + grass |

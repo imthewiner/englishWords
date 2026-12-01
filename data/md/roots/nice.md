@@ -14,8 +14,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nicely | adv |  | **nice** + ly |
-| niceness | noun |  | **nice** + ness |
 | overnice | adj |  | over + **nice** |
+| niceness | noun |  | **nice** + ness |
 
 ## 证据原文
 

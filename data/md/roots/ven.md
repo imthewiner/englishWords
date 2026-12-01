@@ -13,7 +13,7 @@
 3. 拉丁 venīre
 4. 英语 -vent
 
-## 相关单词（17）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,17 +22,8 @@
 | avenue | n. | 大道；途径 | a + **ven** + ue |
 | prevent | v. | 阻止；预防 | pre + **vent** |
 | convene | v. | 召集；开会 | con + **ven** + e |
-| inventor | noun |  | in + **vent** + or |
-| nonevent | noun |  | non + e + **vent** |
-| reinvent | verb |  | re + in + **vent** |
 | intervene | v. | 介入；干预 | inter + **ven** + e |
-| invention | noun |  | in + **vent** + ion |
-| inventive | adj |  | in + **vent** + ive |
 | reconvene | verb |  | re + con + **ven** + e |
-| inventively | adv |  | in + **vent** + ive + ly |
-| preventable | adj |  | pre + **vent** + able |
-| uninventive | adj |  | un + in + **vent** + ive |
-| inventiveness | noun |  | in + **vent** + ive + ness |
 | venogram | noun |  | **ven** + o + gram |
 
 ## 证据原文
