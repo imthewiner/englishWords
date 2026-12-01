@@ -15,12 +15,15 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| human | noun |  | hu + **man** |
 | manual | adj./n. | 手动的；手册 | **man** + ual |
 | manage | v. | 管理；设法 | **man** + age |
+| manure | verb |  | **manu** + re |
+| inhuman | adj |  | in + hu + **man** |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
 | manuscript | n. | 手稿 | **manu** + script |

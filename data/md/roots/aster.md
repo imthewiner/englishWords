@@ -13,7 +13,7 @@
 3. ἄστρον
 4. 英语 -aster / astro-
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | asteroid | n. | 小行星 | **aster** + oid |
 | asterisk | n. | 星号 | **aster** + isk |
 | astronomy | n. | 天文学 | **astro** + nom + y |
+| disastrous | adj |  | dis + **astro** + us |
 
 ## 证据原文
 

@@ -112,6 +112,37 @@ def anchor_for_entry(con, entry_id: str, text: str) -> tuple[bool, str]:
     return True, "锚定"
 
 
+def ancestor_guard(con, entry_id: str, text: str, pieces: list[dict] | None = None) -> tuple[bool, str]:
+    """整词祖先守卫（维护者 2026-12-01 授权）。
+
+    规则：词根表面若在 etymology_en 里**作为独立整词出现、且没有连字符形式**，
+    判为整词祖先，不得作词根（`abandon → a + bandon`，bandon 是法语整词，不是词根）。
+    """
+    if not entry_id or not text:
+        return False, "无词根或无原文"
+    forms = forms_of(con, entry_id)
+    L = "a-z\u00c0-\u024f\u0101-\u017f"
+    low = text.lower()
+    for f in forms:
+        bare = f.strip("-").lower()
+        if len(bare) < 2:
+            continue
+        standalone = re.search("(?<![" + L + "])" + re.escape(bare) + "(?![" + L + "])", low) is not None
+        hyphenated = re.search("(?<![" + L + "])-?" + re.escape(bare) + "-?(?![" + L + "])", low) is not None and re.search(
+            "-" + re.escape(bare) + "|" + re.escape(bare) + "-", low
+        ) is not None
+        if standalone and not hyphenated:
+            # 只有「除词根外只剩单字母连接段」时才算整词祖先：
+            # `a + bandon` 里 a 是介词不是词素，bandon 是法语整词；
+            # `ab- + norma` 里 ab- 是带连字符的词缀，norma 是正常词素分解。
+            if pieces is not None:
+                links = [p for p in pieces if not p.get("id")]
+                if any(len(str(p.get("surface", ""))) > 1 for p in links):
+                    continue
+            return True, "词根表面 %s 以整词形式出现（无连字符），判为整词祖先" % bare
+    return False, "非整词祖先"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--words", default="")

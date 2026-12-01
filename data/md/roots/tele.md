@@ -12,10 +12,11 @@
 2. 希腊 τῆλε
 3. 英语 tele-
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| teleport | noun |  | **tele** + port |
 | telepathy | n. | 心灵感应 | **tele** + path + y |
 | telegraph | n. | 电报 | **tele** + graph |
 | television | n. | 电视 | **tele** + vis + ion |

@@ -13,12 +13,14 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| vocative | adj |  | voc + at + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
+| descriptive | adj |  | de + script + **ive** |
 
 ## 证据原文
 

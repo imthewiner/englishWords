@@ -13,10 +13,11 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| biotic | noun |  | **bio** + t + ic |
 | antibiotic | n. | 抗生素 | anti + **bio** + tic |
 | microbiology | n. | 微生物学 | micro + **bio** + log + y |
 | autobiography | n. | 自传 | auto + **bio** + graph + y |

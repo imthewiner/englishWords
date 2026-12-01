@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（16）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | vocal | adj. | 嗓音的；发声的 | voc + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
+| portal | noun |  | port + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -32,6 +33,7 @@
 | informal | adj. | 非正式的；日常的 | in + form + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
+| individual | noun |  | in + di + vid + u + **al** |
 | antisocial | adj. | 反社会的；不合群的 | anti + soci + **al** |
 
 ## 证据原文

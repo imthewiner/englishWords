@@ -13,13 +13,14 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | polygon | n. | 多边形 | **poly** + gon |
 | polyglot | n. | 通晓多语者 | **poly** + glot |
 | polytheism | n. | 多神教；多神论 | **poly** + the + ism |
+| monopoly | noun |  | mono + **poly** |
 
 ## 证据原文
 

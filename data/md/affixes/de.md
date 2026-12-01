@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（10）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,8 +25,11 @@
 | destruct | v. | 破坏 | **de** + struct |
 | dementia | n. | 痴呆症 | **de** + ment + ia |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
+| decameter | noun |  | **de** + ca + meter |
+| decimeter | noun |  | **de** + ci + meter |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
 | deportation |  |  | **de** + port + ation |
+| descriptive | adj |  | **de** + script + ive |
 
 ## 证据原文
 

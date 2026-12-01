@@ -13,12 +13,14 @@
 3. 希腊 δῆμος
 4. 英语 demo-
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| demo | noun |  | **demo** |
 | epidemic | n. | 流行病 | epi + **dem** + ic |
 | pandemic | adj. | 大流行的；全球流行的 | pan + **dem** + ic |
+| democrat | noun |  | **demo** + crat |
 | democracy | n. | 民主；民主制 | **demo** + crac + y |
 | demographic | adj. | 人口统计的 | **demo** + graph + ic |
 

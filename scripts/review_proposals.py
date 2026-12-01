@@ -329,6 +329,10 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
         if not ok_res:
             reasons["残留过大（%s）" % why_res] = reasons.get("残留过大（%s）" % why_res, 0) + 1
             continue
+        is_anc, why_anc = evidence_gate.ancestor_guard(con, rec["root_id"], rec["etymology_en"] or "", parts)
+        if is_anc:
+            reasons["整词祖先"] = reasons.get("整词祖先", 0) + 1
+            continue
         root_id = max(roots, key=lambda i: max(len(p["surface"]) for p in parts if p.get("id") == i))
         if gate == "anchored":
             # 硬门（维护者 2026-12-01 授权）：anchor_ok=1 才可发布。

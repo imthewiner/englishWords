@@ -13,7 +13,7 @@
 3. 拉丁 vōx / vōcis
 4. 英语 -voc / -vok
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | voice | n. | 声音；嗓音 | **voic** + e |
 | invoke | v. | 调用；援引 | in + **vok** + e |
 | provoke | v. | 激怒；引起 | pro + **vok** + e |
+| vocative | adj |  | **voc** + at + ive |
+| vocation | noun |  | **voc** + ation |
 
 ## 证据原文
 

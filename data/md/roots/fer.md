@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | relate | v. | 使关联；讲述 | re + **lat** + e |
 | transfer | v. | 转移；换乘 | trans + **fer** |
 | translate | v. | 翻译；转化 | trans + **lat** + e |
+| autolatry | noun |  | auto + **lat** + ry |
 
 ## 证据原文
 

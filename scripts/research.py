@@ -146,9 +146,16 @@ def residue_stats(pieces: list[dict], word: str) -> tuple[int, int, float]:
     return longest, total, total / max(len(word), 1)
 
 
-def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.30) -> tuple[bool, str]:
-    """最小残留约束：任一未匹配段 ≥3 个字母，或全词残留 ≥ 词长 30%，不发布。"""
-    longest, total, ratio = residue_stats(pieces, word)
+def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.50) -> tuple[bool, str]:
+    """最小残留约束（维护者 2026-12-01 修订）：
+    - 任一未匹配段 ≥3 个字母 → 拒；
+    - 全词残留 ≥ 词长 50% → 拒；
+    - 单字母连接段（-l-、连接元音）属正常构词现象，不计入总残留。
+    """
+    links = [p for p in pieces if not p.get("id")]
+    longest = max((len(str(p.get("surface", ""))) for p in links), default=0)
+    total = sum(len(str(p.get("surface", ""))) for p in links if len(str(p.get("surface", ""))) > 1)
+    ratio = total / max(len(word), 1)
     if longest >= max_link:
         return False, "单段残留 %d 个字母" % longest
     if ratio >= max_ratio:

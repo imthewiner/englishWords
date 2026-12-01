@@ -13,11 +13,13 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（14）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | logic | n. | 逻辑；逻辑学 | log + **ic** |
+| biotic | noun |  | bio + t + **ic** |
+| formic | adj |  | form + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |

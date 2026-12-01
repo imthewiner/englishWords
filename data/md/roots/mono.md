@@ -14,14 +14,17 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| kimono | noun |  | ki + **mono** |
 | monorail | n. | 单轨铁路 | **mono** + rail |
+| monopoly | noun |  | **mono** + poly |
 | monologue | n. | 独白 | **mono** + log + ue |
 | monocracy |  |  | **mono** + crac + y |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
+| monarch | noun |  | **mon** + arch |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 
 ## 证据原文

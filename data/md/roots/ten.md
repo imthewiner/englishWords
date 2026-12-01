@@ -13,13 +13,14 @@
 3. 拉丁 tenēre
 4. 英语 -tain / -tent
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | retain | v. | 保留；保持 | re + **tain** |
 | tenant | n. | 租户 | **ten** + ant |
 | extend | v. | 延伸；扩展 | ex + **tend** |
+| obtain | verb |  | ob + **tain** |
 | contain | v. | 包含；容纳 | con + **tain** |
 | sustain | v. | 维持；支撑 | sus + **tain** |
 | tension | n. | 紧张；张力 | **tens** + ion |

@@ -13,14 +13,17 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | differ | v. | 不同；相异 | **dif** + fer |
 | divert | v. | 转移；使转向 | **di** + vert |
+| digraph | noun |  | **di** + graph |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
+| division | noun |  | **di** + vis + ion |
+| disastrous | adj |  | **dis** + astro + us |
 
 ## 证据原文
 

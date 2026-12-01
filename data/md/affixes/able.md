@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
+| intractable | adj |  | in + tract + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文
