@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-02 00:06:42",
+  "targets": 1073,
+  "same": 949,
+  "fixable": 123,
+  "pending": [
+    {
+      "word": "orbitual",
+      "cur": [
+        "orbit",
+        "ual"
+      ],
+      "compose": [
+        "orbit",
+        "u",
+        "al"
+      ],
+      "why": "末位为前缀 al"
+    }
+  ],
+  "fixed_sample": [
+    {
+      "word": "acceptability",
+      "cur": "ac|cept|ability",
+      "new": "accept|ability"
+    },
+    {
+      "word": "actinomorphic",
+      "cur": "actino|morph|ic",
+      "new": "actino|morphic"
+    },
+    {
+      "word": "agromania",
+      "cur": "agro|man|ia",
+      "new": "agro|mania"
+    },
+    {
+      "word": "anthropology",
+      "cur": "anthropo|log|y",
+      "new": "anthropo|logy"
+    },
+    {
+      "word": "anthropomorphous",
+      "cur": "anthropo|morph|ous",
+      "new": "anthropo|morphous"
+    },
+    {
+      "word": "archaeology",
+      "cur": "archaeo|log|y",
+      "new": "archaeo|logy"
+    },
+    {
+      "word": "archeology",
+      "cur": "archeo|log|y",
+      "new": "archeo|logy"
+    },
+    {
+      "word": "arteriovenous",
+      "cur": "arterio|ven|ous",
+      "new": "arterio|venous"
+    },
+    {
+      "word": "attainability",
+      "cur": "at|tain|ability",
+      "new": "attain|ability"
+    },
+    {
+      "word": "audiovisual",
+      "cur": "audio|vis|ual",
+      "new": "audio|visual"
+    },
+    {
+      "word": "autoantibody",
+      "cur": "auto|anti|body",
+      "new": "auto|antibody"
+    },
+    {
+      "word": "bacteriological",
+      "cur": "bacterio|log|ical",
+      "new": "bacterio|logical"
+    },
+    {
+      "word": "bacteriologist",
+      "cur": "bacterio|log|ist",
+      "new": "bacterio|logist"
+    },
+    {
+      "word": "binaural",
+      "cur": "bin|aur|al",
+      "new": "bin|aural"
+    },
+    {
+      "word": "bisexual",
+      "cur": "bi|sex|ual",
+      "new": "bi|sexual"
+    },
+    {
+      "word": "breadthways",
+      "cur": "breadth|way|s",
+      "new": "breadth|ways"
+    },
+    {
+      "word": "cardiomegaly",
+      "cur": "cardio|mega|ly",
+      "new": "cardio|megaly"
+    },
+    {
+      "word": "chronological",
+      "cur": "chrono|log|ical",
+      "new": "chrono|logical"
+    },
+    {
+      "word": "churchwarden",
+      "cur": "church|ward|en",
+      "new": "church|warden"
+    },
+    {
+      "word": "cosmographer",
+      "cur": "cosmo|graph|er",
+      "new": "cosmo|grapher"
+    }
+  ],
+  "applied": 123
+}

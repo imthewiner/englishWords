@@ -1,0 +1,3559 @@
+{
+  "generated_at": "2026-12-02 00:04:21",
+  "words_published": 10354,
+  "one_missing_words": 8323,
+  "distinct_missing_parts": 6287,
+  "top100": [
+    {
+      "form": "chemical",
+      "count": 8,
+      "unlock_words": 8,
+      "positions": {
+        "last": 7,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "biochemical",
+        "chemically",
+        "electrochemical",
+        "immunochemical",
+        "neurochemical",
+        "photochemical"
+      ]
+    },
+    {
+      "form": "critical",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "last": 4,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "acritical",
+        "criticality",
+        "criticalness",
+        "hypercritical",
+        "noncritical",
+        "overcritical"
+      ]
+    },
+    {
+      "form": "electricity",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "last": 6
+      },
+      "with_evidence": 0,
+      "examples": [
+        "bioelectricity",
+        "hydroelectricity",
+        "photoelectricity",
+        "piezoelectricity",
+        "pyroelectricity",
+        "thermoelectricity"
+      ]
+    },
+    {
+      "form": "metre",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "last": 6
+      },
+      "with_evidence": 2,
+      "examples": [
+        "decametre",
+        "decimetre",
+        "hectometre",
+        "kilometre",
+        "millimetre",
+        "nanometre"
+      ]
+    },
+    {
+      "form": "frost",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "last": 1,
+        "first": 5
+      },
+      "with_evidence": 2,
+      "examples": [
+        "defrost",
+        "frosted",
+        "frosting",
+        "frostweed",
+        "frostwort",
+        "frosty"
+      ]
+    },
+    {
+      "form": "saccharide",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "last": 6
+      },
+      "with_evidence": 0,
+      "examples": [
+        "disaccharide",
+        "monosaccharide",
+        "oligosaccharide",
+        "polysaccharide",
+        "tetrasaccharide",
+        "trisaccharide"
+      ]
+    },
+    {
+      "form": "individual",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "first": 6
+      },
+      "with_evidence": 0,
+      "examples": [
+        "individualise",
+        "individualist",
+        "individuality",
+        "individualization",
+        "individualize",
+        "individually"
+      ]
+    },
+    {
+      "form": "plural",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "first": 6
+      },
+      "with_evidence": 0,
+      "examples": [
+        "pluralisation",
+        "pluralise",
+        "pluralist",
+        "pluralistic",
+        "pluralization",
+        "pluralize"
+      ]
+    },
+    {
+      "form": "signal",
+      "count": 6,
+      "unlock_words": 6,
+      "positions": {
+        "first": 6
+      },
+      "with_evidence": 0,
+      "examples": [
+        "signalisation",
+        "signalise",
+        "signalization",
+        "signalize",
+        "signally",
+        "signalman"
+      ]
+    },
+    {
+      "form": "fare",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 5
+      },
+      "with_evidence": 4,
+      "examples": [
+        "airfare",
+        "carfare",
+        "fanfare",
+        "fieldfare",
+        "warfare"
+      ]
+    },
+    {
+      "form": "molecular",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "bimolecular",
+        "intermolecular",
+        "intramolecular",
+        "macromolecular",
+        "orthomolecular"
+      ]
+    },
+    {
+      "form": "brutal",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "brutalisation",
+        "brutalise",
+        "brutality",
+        "brutalize",
+        "brutally"
+      ]
+    },
+    {
+      "form": "constitutional",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 4,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "constitutionalise",
+        "constitutionalist",
+        "constitutionalize",
+        "constitutionally",
+        "unconstitutional"
+      ]
+    },
+    {
+      "form": "balance",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "counterbalance",
+        "microbalance",
+        "outbalance",
+        "overbalance",
+        "unbalance"
+      ]
+    },
+    {
+      "form": "sink",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 1,
+        "first": 3,
+        "middle": 1
+      },
+      "with_evidence": 1,
+      "examples": [
+        "countersink",
+        "sinkable",
+        "sinkhole",
+        "sinking",
+        "unsinkable"
+      ]
+    },
+    {
+      "form": "country",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 4,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "countryman",
+        "countryside",
+        "countrywide",
+        "countrywoman",
+        "upcountry"
+      ]
+    },
+    {
+      "form": "size",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "downsize",
+        "outsize",
+        "oversize",
+        "resize",
+        "undersize"
+      ]
+    },
+    {
+      "form": "mechanical",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 4,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "electromechanical",
+        "mechanically",
+        "nonmechanical",
+        "photomechanical",
+        "unmechanical"
+      ]
+    },
+    {
+      "form": "marginal",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "marginalia",
+        "marginalise",
+        "marginality",
+        "marginalization",
+        "marginally"
+      ]
+    },
+    {
+      "form": "moor",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 5
+      },
+      "with_evidence": 5,
+      "examples": [
+        "moorbird",
+        "moorcock",
+        "moorfowl",
+        "moorland",
+        "moorwort"
+      ]
+    },
+    {
+      "form": "professional",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 4,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "nonprofessional",
+        "paraprofessional",
+        "professionalisation",
+        "semiprofessional",
+        "unprofessional"
+      ]
+    },
+    {
+      "form": "share",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 2,
+        "first": 3
+      },
+      "with_evidence": 4,
+      "examples": [
+        "ploughshare",
+        "plowshare",
+        "shareholder",
+        "shareholding",
+        "shareowner"
+      ]
+    },
+    {
+      "form": "rubber",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "first": 5
+      },
+      "with_evidence": 0,
+      "examples": [
+        "rubberise",
+        "rubberize",
+        "rubberlike",
+        "rubberneck",
+        "rubbery"
+      ]
+    },
+    {
+      "form": "waist",
+      "count": 5,
+      "unlock_words": 5,
+      "positions": {
+        "last": 1,
+        "middle": 1,
+        "first": 3
+      },
+      "with_evidence": 4,
+      "examples": [
+        "shirtwaist",
+        "shirtwaister",
+        "waistband",
+        "waistcloth",
+        "waistline"
+      ]
+    },
+    {
+      "form": "acoustic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "acoustical",
+        "acoustically",
+        "acousticophobia",
+        "acoustics"
+      ]
+    },
+    {
+      "form": "axial",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "adaxial",
+        "axially",
+        "biaxial",
+        "coaxial"
+      ]
+    },
+    {
+      "form": "aggressive",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "aggressively",
+        "aggressiveness",
+        "nonaggressive",
+        "unaggressive"
+      ]
+    },
+    {
+      "form": "ambitious",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "ambitiously",
+        "ambitiousness",
+        "overambitious",
+        "unambitious"
+      ]
+    },
+    {
+      "form": "periodic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "aperiodic",
+        "nonperiodic",
+        "periodically",
+        "periodicity"
+      ]
+    },
+    {
+      "form": "apple",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 3,
+      "examples": [
+        "applejack",
+        "applewood",
+        "mayapple",
+        "pineapple"
+      ]
+    },
+    {
+      "form": "assembly",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "assemblyman",
+        "assemblywoman",
+        "disassembly",
+        "reassembly"
+      ]
+    },
+    {
+      "form": "physics",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "astrophysics",
+        "geophysics",
+        "metaphysics",
+        "psychophysics"
+      ]
+    },
+    {
+      "form": "authentic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "authentically",
+        "authenticate",
+        "inauthentic",
+        "unauthentic"
+      ]
+    },
+    {
+      "form": "awn",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "awned",
+        "awning",
+        "awnless",
+        "awny"
+      ]
+    },
+    {
+      "form": "baby",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 1,
+      "examples": [
+        "babyhood",
+        "babyish",
+        "bushbaby",
+        "crybaby"
+      ]
+    },
+    {
+      "form": "bench",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "with_evidence": 3,
+      "examples": [
+        "backbench",
+        "benchmark",
+        "crossbench",
+        "workbench"
+      ]
+    },
+    {
+      "form": "bite",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "with_evidence": 2,
+      "examples": [
+        "backbite",
+        "bitewing",
+        "overbite",
+        "snakebite"
+      ]
+    },
+    {
+      "form": "cress",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 4,
+      "examples": [
+        "bittercress",
+        "pennycress",
+        "rockcress",
+        "watercress"
+      ]
+    },
+    {
+      "form": "tie",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 3,
+      "examples": [
+        "bowtie",
+        "retie",
+        "tiebreaker",
+        "tiepin"
+      ]
+    },
+    {
+      "form": "cabinet",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 1,
+      "examples": [
+        "cabinetmaker",
+        "cabinetmaking",
+        "cabinetry",
+        "cabinetwork"
+      ]
+    },
+    {
+      "form": "character",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "characterise",
+        "characteristic",
+        "characterize",
+        "characterless"
+      ]
+    },
+    {
+      "form": "receptive",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "chemoreceptive",
+        "receptively",
+        "receptiveness",
+        "unreceptive"
+      ]
+    },
+    {
+      "form": "competitive",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "competitively",
+        "competitiveness",
+        "noncompetitive",
+        "uncompetitive"
+      ]
+    },
+    {
+      "form": "congenial",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 3,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "congeniality",
+        "congenially",
+        "congenialness",
+        "uncongenial"
+      ]
+    },
+    {
+      "form": "continuous",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "continuously",
+        "continuousness",
+        "discontinuous",
+        "noncontinuous"
+      ]
+    },
+    {
+      "form": "offensive",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "counteroffensive",
+        "inoffensive",
+        "offensively",
+        "offensiveness"
+      ]
+    },
+    {
+      "form": "valuation",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "devaluation",
+        "overvaluation",
+        "revaluation",
+        "undervaluation"
+      ]
+    },
+    {
+      "form": "bud",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 3,
+      "examples": [
+        "disbud",
+        "redbud",
+        "rosebud",
+        "tastebud"
+      ]
+    },
+    {
+      "form": "function",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "disfunction",
+        "functional",
+        "functionary",
+        "misfunction"
+      ]
+    },
+    {
+      "form": "harmonious",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "disharmonious",
+        "harmoniously",
+        "harmoniousness",
+        "inharmonious"
+      ]
+    },
+    {
+      "form": "duck",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 4,
+      "examples": [
+        "duckbill",
+        "duckling",
+        "duckpin",
+        "duckweed"
+      ]
+    },
+    {
+      "form": "editorial",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "editorialise",
+        "editorialist",
+        "editorialize",
+        "editorially"
+      ]
+    },
+    {
+      "form": "expressive",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "expressively",
+        "expressiveness",
+        "inexpressive",
+        "unexpressive"
+      ]
+    },
+    {
+      "form": "pole",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 3,
+      "examples": [
+        "flagpole",
+        "lodgepole",
+        "maypole",
+        "ridgepole"
+      ]
+    },
+    {
+      "form": "pad",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 4,
+      "examples": [
+        "footpad",
+        "keypad",
+        "notepad",
+        "scratchpad"
+      ]
+    },
+    {
+      "form": "generous",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "generously",
+        "generousness",
+        "overgenerous",
+        "ungenerous"
+      ]
+    },
+    {
+      "form": "chloride",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "hydrochloride",
+        "perchloride",
+        "tetrachloride",
+        "trichloride"
+      ]
+    },
+    {
+      "form": "cutaneous",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "intracutaneous",
+        "mucocutaneous",
+        "percutaneous",
+        "transcutaneous"
+      ]
+    },
+    {
+      "form": "invent",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 3,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "invention",
+        "inventive",
+        "inventor",
+        "reinvent"
+      ]
+    },
+    {
+      "form": "isomer",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "isomerase",
+        "isomerisation",
+        "isomerization",
+        "isomerize"
+      ]
+    },
+    {
+      "form": "span",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "with_evidence": 4,
+      "examples": [
+        "lifespan",
+        "outspan",
+        "spank",
+        "wingspan"
+      ]
+    },
+    {
+      "form": "maneuver",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 3,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "maneuverability",
+        "maneuverable",
+        "maneuverer",
+        "outmaneuver"
+      ]
+    },
+    {
+      "form": "represent",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 1,
+        "first": 3
+      },
+      "with_evidence": 0,
+      "examples": [
+        "misrepresent",
+        "representable",
+        "representation",
+        "representative"
+      ]
+    },
+    {
+      "form": "atomic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "monatomic",
+        "monoatomic",
+        "polyatomic",
+        "subatomic"
+      ]
+    },
+    {
+      "form": "rhythmic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "nonrhythmic",
+        "rhythmical",
+        "rhythmicity",
+        "unrhythmic"
+      ]
+    },
+    {
+      "form": "suspicious",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "oversuspicious",
+        "suspiciously",
+        "suspiciousness",
+        "unsuspicious"
+      ]
+    },
+    {
+      "form": "value",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "overvalue",
+        "revalue",
+        "undervalue",
+        "valueless"
+      ]
+    },
+    {
+      "form": "plastic",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "plastically",
+        "plasticise",
+        "plasticity",
+        "plasticize"
+      ]
+    },
+    {
+      "form": "prompt",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "prompter",
+        "promptitude",
+        "promptly",
+        "promptness"
+      ]
+    },
+    {
+      "form": "rat",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 3,
+      "examples": [
+        "rathole",
+        "ratlike",
+        "rattail",
+        "rattrap"
+      ]
+    },
+    {
+      "form": "rear",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "rearguard",
+        "rearmost",
+        "rearward",
+        "rearwards"
+      ]
+    },
+    {
+      "form": "rudder",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "rudderfish",
+        "rudderless",
+        "rudderpost",
+        "rudderstock"
+      ]
+    },
+    {
+      "form": "scandal",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 1,
+      "examples": [
+        "scandalise",
+        "scandalize",
+        "scandalmonger",
+        "scandalous"
+      ]
+    },
+    {
+      "form": "shad",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 4,
+      "examples": [
+        "shadberry",
+        "shadbush",
+        "shadflower",
+        "shadfly"
+      ]
+    },
+    {
+      "form": "trivial",
+      "count": 4,
+      "unlock_words": 4,
+      "positions": {
+        "first": 4
+      },
+      "with_evidence": 0,
+      "examples": [
+        "trivialise",
+        "triviality",
+        "trivialize",
+        "trivially"
+      ]
+    },
+    {
+      "form": "acute",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "acutely",
+        "acuteness",
+        "subacute"
+      ]
+    },
+    {
+      "form": "franchise",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 3
+      },
+      "with_evidence": 0,
+      "examples": [
+        "affranchise",
+        "disfranchise",
+        "enfranchise"
+      ]
+    },
+    {
+      "form": "alert",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "alertly",
+        "alertness",
+        "unalert"
+      ]
+    },
+    {
+      "form": "align",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "alignment",
+        "misalign",
+        "realign"
+      ]
+    },
+    {
+      "form": "spice",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "with_evidence": 3,
+      "examples": [
+        "allspice",
+        "spiceberry",
+        "spicebush"
+      ]
+    },
+    {
+      "form": "glyph",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 3
+      },
+      "with_evidence": 0,
+      "examples": [
+        "anaglyph",
+        "diaglyph",
+        "hieroglyph"
+      ]
+    },
+    {
+      "form": "cancer",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "with_evidence": 1,
+      "examples": [
+        "anticancer",
+        "cancerous",
+        "cancerweed"
+      ]
+    },
+    {
+      "form": "trade",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "with_evidence": 1,
+      "examples": [
+        "antitrade",
+        "tradecraft",
+        "trademark"
+      ]
+    },
+    {
+      "form": "apparent",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "apparently",
+        "apparentness",
+        "unapparent"
+      ]
+    },
+    {
+      "form": "appealing",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "appealingly",
+        "appealingness",
+        "unappealing"
+      ]
+    },
+    {
+      "form": "appreciative",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "appreciatively",
+        "appreciativeness",
+        "unappreciative"
+      ]
+    },
+    {
+      "form": "approach",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 3
+      },
+      "with_evidence": 0,
+      "examples": [
+        "approachability",
+        "approachable",
+        "approaching"
+      ]
+    },
+    {
+      "form": "assess",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "assessee",
+        "assessment",
+        "reassess"
+      ]
+    },
+    {
+      "form": "attractive",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "attractively",
+        "attractiveness",
+        "unattractive"
+      ]
+    },
+    {
+      "form": "aunt",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "auntie",
+        "aunty",
+        "grandaunt"
+      ]
+    },
+    {
+      "form": "catalytic",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "autocatalytic",
+        "biocatalytic",
+        "catalytically"
+      ]
+    },
+    {
+      "form": "didact",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "with_evidence": 0,
+      "examples": [
+        "autodidact",
+        "didactic",
+        "didactics"
+      ]
+    },
+    {
+      "form": "motive",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "automotive",
+        "electromotive",
+        "motiveless"
+      ]
+    },
+    {
+      "form": "slap",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "with_evidence": 3,
+      "examples": [
+        "backslap",
+        "slaphappy",
+        "slapstick"
+      ]
+    },
+    {
+      "form": "tub",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "with_evidence": 2,
+      "examples": [
+        "bathtub",
+        "tubful",
+        "washtub"
+      ]
+    },
+    {
+      "form": "bay",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 1,
+        "middle": 1,
+        "last": 1
+      },
+      "with_evidence": 2,
+      "examples": [
+        "bayberry",
+        "embayment",
+        "sickbay"
+      ]
+    },
+    {
+      "form": "behavior",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "behavioral",
+        "behaviorist",
+        "misbehavior"
+      ]
+    },
+    {
+      "form": "behaviour",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "behavioural",
+        "behaviourist",
+        "misbehaviour"
+      ]
+    },
+    {
+      "form": "directional",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "bidirectional",
+        "directionality",
+        "unidirectional"
+      ]
+    },
+    {
+      "form": "chip",
+      "count": 3,
+      "unlock_words": 3,
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "with_evidence": 0,
+      "examples": [
+        "biochip",
+        "chipboard",
+        "microchip"
+      ]
+    }
+  ],
+  "plan_count": 99,
+  "plan_by_type": {
+    "root": 97,
+    "prefix": 1,
+    "suffix": 1
+  },
+  "plan_by_provenance": {
+    "etymology_template": 98,
+    "hyphen_form": 1
+  },
+  "plan": [
+    {
+      "id": "metre",
+      "type": "root",
+      "form": "metre",
+      "pos_type": "suffix",
+      "df": 6,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 6
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "decametre",
+        "decimetre",
+        "hectometre",
+        "kilometre",
+        "millimetre",
+        "nanometre"
+      ]
+    },
+    {
+      "id": "frost",
+      "type": "root",
+      "form": "frost",
+      "pos_type": "prefix",
+      "df": 6,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 5
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "defrost",
+        "frosted",
+        "frosting",
+        "frostweed",
+        "frostwort",
+        "frosty"
+      ]
+    },
+    {
+      "id": "fare",
+      "type": "root",
+      "form": "fare",
+      "pos_type": "suffix",
+      "df": 5,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 5
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "airfare",
+        "carfare",
+        "fanfare",
+        "fieldfare",
+        "warfare"
+      ]
+    },
+    {
+      "id": "sink",
+      "type": "root",
+      "form": "sink",
+      "pos_type": "prefix",
+      "df": 5,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 3,
+        "middle": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "countersink",
+        "sinkable",
+        "sinkhole",
+        "sinking",
+        "unsinkable"
+      ]
+    },
+    {
+      "id": "moor",
+      "type": "root",
+      "form": "moor",
+      "pos_type": "prefix",
+      "df": 5,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 5
+      },
+      "evidence_counts": {
+        "etymology_template": 5
+      },
+      "examples": [
+        "moorbird",
+        "moorcock",
+        "moorfowl",
+        "moorland",
+        "moorwort"
+      ]
+    },
+    {
+      "id": "share",
+      "type": "root",
+      "form": "share",
+      "pos_type": "prefix",
+      "df": 5,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "ploughshare",
+        "plowshare",
+        "shareholder",
+        "shareholding",
+        "shareowner"
+      ]
+    },
+    {
+      "id": "waist",
+      "type": "root",
+      "form": "waist",
+      "pos_type": "prefix",
+      "df": 5,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "middle": 1,
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "shirtwaist",
+        "shirtwaister",
+        "waistband",
+        "waistcloth",
+        "waistline"
+      ]
+    },
+    {
+      "id": "apple",
+      "type": "root",
+      "form": "apple",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "applejack",
+        "applewood",
+        "mayapple",
+        "pineapple"
+      ]
+    },
+    {
+      "id": "baby",
+      "type": "root",
+      "form": "baby",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "babyhood",
+        "babyish",
+        "bushbaby",
+        "crybaby"
+      ]
+    },
+    {
+      "id": "bench",
+      "type": "root",
+      "form": "bench",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "backbench",
+        "benchmark",
+        "crossbench",
+        "workbench"
+      ]
+    },
+    {
+      "id": "bite",
+      "type": "root",
+      "form": "bite",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "backbite",
+        "bitewing",
+        "overbite",
+        "snakebite"
+      ]
+    },
+    {
+      "id": "cress",
+      "type": "root",
+      "form": "cress",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "bittercress",
+        "pennycress",
+        "rockcress",
+        "watercress"
+      ]
+    },
+    {
+      "id": "tie",
+      "type": "root",
+      "form": "tie",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "bowtie",
+        "retie",
+        "tiebreaker",
+        "tiepin"
+      ]
+    },
+    {
+      "id": "cabinet",
+      "type": "root",
+      "form": "cabinet",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "cabinetmaker",
+        "cabinetmaking",
+        "cabinetry",
+        "cabinetwork"
+      ]
+    },
+    {
+      "id": "bud",
+      "type": "root",
+      "form": "bud",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "disbud",
+        "redbud",
+        "rosebud",
+        "tastebud"
+      ]
+    },
+    {
+      "id": "duck",
+      "type": "root",
+      "form": "duck",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "duckbill",
+        "duckling",
+        "duckpin",
+        "duckweed"
+      ]
+    },
+    {
+      "id": "pole",
+      "type": "root",
+      "form": "pole",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "flagpole",
+        "lodgepole",
+        "maypole",
+        "ridgepole"
+      ]
+    },
+    {
+      "id": "pad",
+      "type": "root",
+      "form": "pad",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "footpad",
+        "keypad",
+        "notepad",
+        "scratchpad"
+      ]
+    },
+    {
+      "id": "span",
+      "type": "root",
+      "form": "span",
+      "pos_type": "suffix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "lifespan",
+        "outspan",
+        "spank",
+        "wingspan"
+      ]
+    },
+    {
+      "id": "rat",
+      "type": "root",
+      "form": "rat",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "rathole",
+        "ratlike",
+        "rattail",
+        "rattrap"
+      ]
+    },
+    {
+      "id": "scandal",
+      "type": "root",
+      "form": "scandal",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "scandalise",
+        "scandalize",
+        "scandalmonger",
+        "scandalous"
+      ]
+    },
+    {
+      "id": "shad",
+      "type": "root",
+      "form": "shad",
+      "pos_type": "prefix",
+      "df": 4,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 4
+      },
+      "evidence_counts": {
+        "etymology_template": 4
+      },
+      "examples": [
+        "shadberry",
+        "shadbush",
+        "shadflower",
+        "shadfly"
+      ]
+    },
+    {
+      "id": "spice",
+      "type": "root",
+      "form": "spice",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "allspice",
+        "spiceberry",
+        "spicebush"
+      ]
+    },
+    {
+      "id": "cancer",
+      "type": "root",
+      "form": "cancer",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "anticancer",
+        "cancerous",
+        "cancerweed"
+      ]
+    },
+    {
+      "id": "trade",
+      "type": "root",
+      "form": "trade",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "antitrade",
+        "tradecraft",
+        "trademark"
+      ]
+    },
+    {
+      "id": "slap",
+      "type": "root",
+      "form": "slap",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "backslap",
+        "slaphappy",
+        "slapstick"
+      ]
+    },
+    {
+      "id": "tub",
+      "type": "root",
+      "form": "tub",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "bathtub",
+        "tubful",
+        "washtub"
+      ]
+    },
+    {
+      "id": "bay",
+      "type": "root",
+      "form": "bay",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "middle": 1,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "bayberry",
+        "embayment",
+        "sickbay"
+      ]
+    },
+    {
+      "id": "poll",
+      "type": "root",
+      "form": "poll",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "blackpoll",
+        "pollster",
+        "redpoll"
+      ]
+    },
+    {
+      "id": "boil",
+      "type": "root",
+      "form": "boil",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "boiling",
+        "gumboil",
+        "overboil"
+      ]
+    },
+    {
+      "id": "setter",
+      "type": "root",
+      "form": "setter",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "bonesetter",
+        "setterwort",
+        "typesetter"
+      ]
+    },
+    {
+      "id": "breech",
+      "type": "root",
+      "form": "breech",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "breechblock",
+        "breechcloth",
+        "breechloader"
+      ]
+    },
+    {
+      "id": "brittle",
+      "type": "root",
+      "form": "brittle",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "brittlebush",
+        "brittleness",
+        "embrittle"
+      ]
+    },
+    {
+      "id": "broken",
+      "type": "root",
+      "form": "broken",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "brokenhearted",
+        "heartbroken",
+        "housebroken"
+      ]
+    },
+    {
+      "id": "broom",
+      "type": "root",
+      "form": "broom",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "broomcorn",
+        "broomstick",
+        "broomweed"
+      ]
+    },
+    {
+      "id": "bur",
+      "type": "root",
+      "form": "bur",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "burgrass",
+        "butterbur",
+        "sandbur"
+      ]
+    },
+    {
+      "id": "butcher",
+      "type": "root",
+      "form": "butcher",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "butcherbird",
+        "butchering",
+        "butcherly"
+      ]
+    },
+    {
+      "id": "driver",
+      "type": "root",
+      "form": "driver",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "cabdriver",
+        "nondriver",
+        "screwdriver"
+      ]
+    },
+    {
+      "id": "stool",
+      "type": "root",
+      "form": "stool",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "campstool",
+        "footstool",
+        "stoolie"
+      ]
+    },
+    {
+      "id": "canker",
+      "type": "root",
+      "form": "canker",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "cankerous",
+        "cankerweed",
+        "cankerworm"
+      ]
+    },
+    {
+      "id": "cannon",
+      "type": "root",
+      "form": "cannon",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "cannonade",
+        "cannonball",
+        "cannoneer"
+      ]
+    },
+    {
+      "id": "chaff",
+      "type": "root",
+      "form": "chaff",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "chafflike",
+        "chaffweed",
+        "chaffy"
+      ]
+    },
+    {
+      "id": "cheap",
+      "type": "root",
+      "form": "cheap",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "cheapen",
+        "cheapjack",
+        "cheapness"
+      ]
+    },
+    {
+      "id": "chop",
+      "type": "root",
+      "form": "chop",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2,
+        "hyphen_form": 1
+      },
+      "examples": [
+        "chophouse",
+        "chopstick",
+        "lambchop"
+      ]
+    },
+    {
+      "id": "choreo",
+      "type": "prefix",
+      "form": "choreo",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "hyphen_form": 3,
+        "etymology_template": 2
+      },
+      "examples": [
+        "choreograph",
+        "choreographic",
+        "choreography"
+      ]
+    },
+    {
+      "id": "clap",
+      "type": "root",
+      "form": "clap",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "claptrap",
+        "handclap",
+        "thunderclap"
+      ]
+    },
+    {
+      "id": "stove",
+      "type": "root",
+      "form": "stove",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "cookstove",
+        "oilstove",
+        "stovepipe"
+      ]
+    },
+    {
+      "id": "coon",
+      "type": "root",
+      "form": "coon",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "coondog",
+        "coonhound",
+        "coonskin"
+      ]
+    },
+    {
+      "id": "punch",
+      "type": "root",
+      "form": "punch",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "counterpunch",
+        "punchball",
+        "punchboard"
+      ]
+    },
+    {
+      "id": "course",
+      "type": "root",
+      "form": "course",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "coursework",
+        "racecourse",
+        "watercourse"
+      ]
+    },
+    {
+      "id": "pie",
+      "type": "root",
+      "form": "pie",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "cowpie",
+        "pieplant",
+        "potpie"
+      ]
+    },
+    {
+      "id": "pox",
+      "type": "root",
+      "form": "pox",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "cowpox",
+        "poxvirus",
+        "smallpox"
+      ]
+    },
+    {
+      "id": "deer",
+      "type": "root",
+      "form": "deer",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "deerberry",
+        "deerhound",
+        "deerskin"
+      ]
+    },
+    {
+      "id": "wit",
+      "type": "root",
+      "form": "wit",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "dimwit",
+        "outwit",
+        "witness"
+      ]
+    },
+    {
+      "id": "washer",
+      "type": "root",
+      "form": "washer",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "dishwasher",
+        "washerman",
+        "washerwoman"
+      ]
+    },
+    {
+      "id": "ton",
+      "type": "root",
+      "form": "ton",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "hyphen_form",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "hyphen_form": 2
+      },
+      "examples": [
+        "doubleton",
+        "kiloton",
+        "simpleton"
+      ]
+    },
+    {
+      "id": "dragon",
+      "type": "root",
+      "form": "dragon",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "dragonet",
+        "dragonfly",
+        "dragonhead"
+      ]
+    },
+    {
+      "id": "beater",
+      "type": "root",
+      "form": "beater",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "drumbeater",
+        "eggbeater",
+        "goldbeater"
+      ]
+    },
+    {
+      "id": "dye",
+      "type": "root",
+      "form": "dye",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "dyestuff",
+        "dyeweed",
+        "dyewood"
+      ]
+    },
+    {
+      "id": "pout",
+      "type": "root",
+      "form": "pout",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "eelpout",
+        "hornpout",
+        "pouter"
+      ]
+    },
+    {
+      "id": "shade",
+      "type": "root",
+      "form": "shade",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "eyeshade",
+        "lampshade",
+        "nightshade"
+      ]
+    },
+    {
+      "id": "fashion",
+      "type": "root",
+      "form": "fashion",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "fashionable",
+        "fashionmonger",
+        "refashion"
+      ]
+    },
+    {
+      "id": "fiddle",
+      "type": "root",
+      "form": "fiddle",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "fiddlehead",
+        "fiddleneck",
+        "fiddlestick"
+      ]
+    },
+    {
+      "id": "final",
+      "type": "root",
+      "form": "final",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "finally",
+        "quarterfinal",
+        "semifinal"
+      ]
+    },
+    {
+      "id": "staff",
+      "type": "root",
+      "form": "staff",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "flagstaff",
+        "quarterstaff",
+        "staffer"
+      ]
+    },
+    {
+      "id": "flea",
+      "type": "root",
+      "form": "flea",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "fleabag",
+        "fleabane",
+        "fleawort"
+      ]
+    },
+    {
+      "id": "flood",
+      "type": "root",
+      "form": "flood",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "floodgate",
+        "floodlight",
+        "floodplain"
+      ]
+    },
+    {
+      "id": "sake",
+      "type": "root",
+      "form": "sake",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "forsake",
+        "keepsake",
+        "namesake"
+      ]
+    },
+    {
+      "id": "gossip",
+      "type": "root",
+      "form": "gossip",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "gossiper",
+        "gossipmonger",
+        "gossipy"
+      ]
+    },
+    {
+      "id": "hall",
+      "type": "root",
+      "form": "hall",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "hallmark",
+        "hallstand",
+        "hallway"
+      ]
+    },
+    {
+      "id": "hammer",
+      "type": "root",
+      "form": "hammer",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "hammerhead",
+        "hammerlock",
+        "jackhammer"
+      ]
+    },
+    {
+      "id": "stack",
+      "type": "root",
+      "form": "stack",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "haystack",
+        "smokestack",
+        "stacked"
+      ]
+    },
+    {
+      "id": "mistress",
+      "type": "root",
+      "form": "mistress",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "headmistress",
+        "postmistress",
+        "schoolmistress"
+      ]
+    },
+    {
+      "id": "heavy",
+      "type": "root",
+      "form": "heavy",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "heavyhearted",
+        "heavyset",
+        "heavyweight"
+      ]
+    },
+    {
+      "id": "to",
+      "type": "suffix",
+      "form": "to",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 2,
+        "first": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "hereto",
+        "thereto",
+        "today"
+      ]
+    },
+    {
+      "id": "coming",
+      "type": "root",
+      "form": "coming",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "homecoming",
+        "oncoming",
+        "shortcoming"
+      ]
+    },
+    {
+      "id": "job",
+      "type": "root",
+      "form": "job",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "jobcentre",
+        "jobholder",
+        "jobless"
+      ]
+    },
+    {
+      "id": "lease",
+      "type": "root",
+      "form": "lease",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "leasehold",
+        "leaseholder",
+        "sublease"
+      ]
+    },
+    {
+      "id": "liver",
+      "type": "root",
+      "form": "liver",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "liverish",
+        "liverleaf",
+        "liverwort"
+      ]
+    },
+    {
+      "id": "make",
+      "type": "root",
+      "form": "make",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "makeweight",
+        "remake",
+        "unmake"
+      ]
+    },
+    {
+      "id": "struck",
+      "type": "root",
+      "form": "struck",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "moonstruck",
+        "sunstruck",
+        "thunderstruck"
+      ]
+    },
+    {
+      "id": "mouse",
+      "type": "root",
+      "form": "mouse",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 2,
+        "last": 1
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "mouselike",
+        "mousetrap",
+        "shrewmouse"
+      ]
+    },
+    {
+      "id": "mud",
+      "type": "root",
+      "form": "mud",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "mudcat",
+        "mudguard",
+        "mudslide"
+      ]
+    },
+    {
+      "id": "oat",
+      "type": "root",
+      "form": "oat",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "oatcake",
+        "oaten",
+        "oatmeal"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "type": "root",
+      "form": "rabbit",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "rabbitfish",
+        "rabbitweed",
+        "rabbitwood"
+      ]
+    },
+    {
+      "id": "ray",
+      "type": "root",
+      "form": "ray",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 1,
+        "last": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "rayless",
+        "stingray",
+        "sunray"
+      ]
+    },
+    {
+      "id": "shift",
+      "type": "root",
+      "form": "shift",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "redshift",
+        "shiftless",
+        "shifty"
+      ]
+    },
+    {
+      "id": "walker",
+      "type": "root",
+      "form": "walker",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "ropewalker",
+        "sleepwalker",
+        "spacewalker"
+      ]
+    },
+    {
+      "id": "sauce",
+      "type": "root",
+      "form": "sauce",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "sauceboat",
+        "saucepan",
+        "saucepot"
+      ]
+    },
+    {
+      "id": "what",
+      "type": "root",
+      "form": "what",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 1,
+        "first": 2
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "somewhat",
+        "whatever",
+        "whatsoever"
+      ]
+    },
+    {
+      "id": "stout",
+      "type": "root",
+      "form": "stout",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "stouthearted",
+        "stoutly",
+        "stoutness"
+      ]
+    },
+    {
+      "id": "tar",
+      "type": "root",
+      "form": "tar",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "tarmacadam",
+        "tarweed",
+        "tarwood"
+      ]
+    },
+    {
+      "id": "worn",
+      "type": "root",
+      "form": "worn",
+      "pos_type": "suffix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "last": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "timeworn",
+        "waterworn",
+        "weatherworn"
+      ]
+    },
+    {
+      "id": "vinegar",
+      "type": "root",
+      "form": "vinegar",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "vinegarish",
+        "vinegarweed",
+        "vinegary"
+      ]
+    },
+    {
+      "id": "voice",
+      "type": "root",
+      "form": "voice",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "voiceless",
+        "voicemail",
+        "voiceprint"
+      ]
+    },
+    {
+      "id": "whale",
+      "type": "root",
+      "form": "whale",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "whaleboat",
+        "whalebone",
+        "whalesucker"
+      ]
+    },
+    {
+      "id": "whole",
+      "type": "root",
+      "form": "whole",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 3
+      },
+      "examples": [
+        "wholehearted",
+        "wholemeal",
+        "wholeness"
+      ]
+    },
+    {
+      "id": "willow",
+      "type": "root",
+      "form": "willow",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 2
+      },
+      "examples": [
+        "willowherb",
+        "willowware",
+        "willowy"
+      ]
+    },
+    {
+      "id": "wooden",
+      "type": "root",
+      "form": "wooden",
+      "pos_type": "prefix",
+      "df": 3,
+      "provenance": "etymology_template",
+      "positions": {
+        "first": 3
+      },
+      "evidence_counts": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "woodenly",
+        "woodenness",
+        "woodenware"
+      ]
+    }
+  ],
+  "skipped_words": {
+    "无模板/连字符证据": 646,
+    "频次不足": 7349
+  },
+  "backup": "_work/backups/etymology.db.bak-20261202-000421",
+  "entries_added": 99,
+  "entries_after": 5939
+}

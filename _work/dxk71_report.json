@@ -1,0 +1,150 @@
+{
+  "evidence": {
+    "compose_relaxed": 179,
+    "dp_pass": 188,
+    "compose_pass": 159,
+    "dp_relaxed": 547
+  },
+  "samples": [
+    {
+      "word": "aboard",
+      "split": "a + board",
+      "types": "prefix/root",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "From Middle English abord, from a- (“on”) + bord (“board, side of a ship”); equivalent to a- + board."
+    },
+    {
+      "word": "bacteriologist",
+      "split": "bacterio + logist",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "Ancient Greek βακτηρία (baktēría) Proto-Indo-European *-yóm Proto-Hellenic Ancient Greek -ιον (-ion) Ancient Greek βακτήριον (baktḗrion)bor. English -"
+    },
+    {
+      "word": "carboniferous",
+      "split": "carbon + i + ferous",
+      "types": "root/letter/root",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "English -i- Proto-Indo-European *bʰer- Proto-Indo-European *-eti Proto-Indo-European *bʰéreti Proto-Italic *ferō Latin ferō Proto-Indo-European *h₃ed-"
+    },
+    {
+      "word": "despotism",
+      "split": "despot + ism",
+      "types": "root/suffix",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "From French despotisme; equivalent to despot + -ism."
+    },
+    {
+      "word": "electromagnetic",
+      "split": "electro + magnetic",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "From electro- + magnetic or electromagnet + -ic."
+    },
+    {
+      "word": "fanlight",
+      "split": "fan + light",
+      "types": "root/root",
+      "evidence": "dp_relaxed:kaikki_template",
+      "etym_head": "From fan + light (“window; source of illumination”)."
+    },
+    {
+      "word": "gynecologist",
+      "split": "gyneco + logist",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "γυναικός) + -λογία (-logía, “branch of study”), itself the combination form of -λόγος (-lógos, “word, knowledge, reason”). By surface analysis, gyneco"
+    },
+    {
+      "word": "hemostat",
+      "split": "hemo + stat",
+      "types": "root/suffix",
+      "evidence": "compose_pass",
+      "etym_head": "From hemo- + -stat."
+    },
+    {
+      "word": "impersonal",
+      "split": "im + personal",
+      "types": "prefix/root",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "From French impersonnel, from Latin impersōnālis, from im- (“not”) + persōnālis (“personal”), equivalent to im- + personal."
+    },
+    {
+      "word": "jawbone",
+      "split": "jaw + bone",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "From Middle English jawe bone, a partial calque of earlier Middle English chawlbone, chawylbon, chavylbone, chawle boon, chavyl bon (“jaw bone”, liter"
+    },
+    {
+      "word": "kilometre",
+      "split": "kilo + metre",
+      "types": "root/root",
+      "evidence": "dp_relaxed:kaikki_template",
+      "etym_head": "From French kilomètre, from Ancient Greek χίλιοι (khílioi, “thousand”) + μέτρον (métron, “measure”); equivalent to kilo- + metre."
+    },
+    {
+      "word": "lawfully",
+      "split": "lawful + ly",
+      "types": "root/suffix",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "From Middle English lawefully, lawfulliche, lawefulliche; equivalent to lawful + -ly."
+    },
+    {
+      "word": "minicomputer",
+      "split": "mini + computer",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "Latin Minius Latin -um Latin minium Italian minio Proto-Indo-European *-h₂ Proto-Indo-European *-éh₂ Proto-Indo-European *-yéti Proto-Indo-European *-"
+    },
+    {
+      "word": "nanotube",
+      "split": "nano + tube",
+      "types": "root/root",
+      "evidence": "compose_pass",
+      "etym_head": "Ancient Greek νᾶνος (nânos)bor. Latin nānusbor. English nano- Latin tuba Latin tubusder. Middle French tubeder. English tube English nanotube From nan"
+    },
+    {
+      "word": "overstock",
+      "split": "over + stock",
+      "types": "root/suffix",
+      "evidence": "compose_pass",
+      "etym_head": "Proto-Indo-European *úp Proto-Indo-European *-er Proto-Indo-European *upér Proto-Germanic *uber Old English ofer- Middle English over- English over- P"
+    },
+    {
+      "word": "personally",
+      "split": "personal + ly",
+      "types": "root/suffix",
+      "evidence": "compose_relaxed:kaikki_template",
+      "etym_head": "From Middle English personally, personely, personallich, personaliche, equivalent to personal + -ly."
+    },
+    {
+      "word": "quarterback",
+      "split": "quarter + back",
+      "types": "root/root",
+      "evidence": "dp_relaxed:kaikki_template",
+      "etym_head": "From quarter + back, in reference to the position in front of the halfback position."
+    },
+    {
+      "word": "rainwater",
+      "split": "rain + water",
+      "types": "root/root",
+      "evidence": "dp_relaxed:kaikki_template",
+      "etym_head": "From Middle English reinwater, from Old English reġnwæter, equivalent to rain + water. Cognate with West Frisian reinwetter, Dutch regenwater, German "
+    },
+    {
+      "word": "stereophonic",
+      "split": "stereo + phonic",
+      "types": "root/root",
+      "evidence": "dp_pass",
+      "etym_head": "From stereo- + -phonic, by analogy with stereoscopic."
+    },
+    {
+      "word": "teapot",
+      "split": "tea + pot",
+      "types": "root/root",
+      "evidence": "dp_relaxed:kaikki_template",
+      "etym_head": "Endocentric compound of tea + pot."
+    }
+  ]
+}

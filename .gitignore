@@ -7,6 +7,7 @@ venv/
 # 本地运行产物
 _work/*
 !_work/*.json
+_work/kaikki_affix_params.json
 data/db/*.before-rebuild-*.db
 data/db/*.db-journal
 *.log
