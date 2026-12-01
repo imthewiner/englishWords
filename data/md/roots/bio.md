@@ -13,7 +13,7 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,8 @@
 | autobiography | n. | 自传 | auto + **bio** + graph + y |
 | biology | n. | 生物学 | **bio** + log + y |
 | biography | n. | 传记 | **bio** + graph + y |
+| biographer | noun |  | **bio** + graph + er |
+| biographical | adj |  | **bio** + graph + ical |
 
 ## 证据原文
 

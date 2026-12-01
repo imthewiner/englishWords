@@ -1,0 +1,23 @@
+# 词根 abrādō
+
+> Latin abrādō — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（0）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+
+## 证据原文
+
+> From Latin abrādō (“scrape off”), from ab (“from, away from”) + rādō (“scrape”).
+
+来源：en.wiktionary.org / abrade · 社区·非官方 · 抓取于 2026-12-01 · 链接：https://en.wiktionary.org/wiki/abrade
+备注：auto_approve 自动建档
+

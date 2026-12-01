@@ -14,12 +14,16 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | amorphous | adj. | 无定形的；无组织的 | a + **morph** + ous |
+| allomorph | noun |  | all + o + **morph** |
+| polymorph | noun |  | poly + **morph** |
 | morphology | n. | 形态学；词法 | **morph** + o + log + y |
+| dimorphous | adj |  | di + **morph** + ous |
+| allomorphic | adj |  | all + o + **morph** + ic |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
 
 ## 证据原文

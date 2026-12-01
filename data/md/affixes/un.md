@@ -13,11 +13,13 @@
 3. 古英语 un-
 4. 英语 un-
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | universe | name |  | **un** + i + vers + e |
+| unmannerly | adj |  | **un** + man + ner + ly |
+| undemanding | adj |  | **un** + de + man + d + ing |
 | unable | adj. | 不能的；不会的 | **un** + able |
 
 ## 证据原文

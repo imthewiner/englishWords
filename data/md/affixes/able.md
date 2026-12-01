@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（10）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,11 +21,15 @@
 | audible | adj. | 听得见的 | aud + **ible** |
 | capable | adj. | 有能力的 | cap + **able** |
 | legible | adj. | 可读的；清晰的 | leg + **ible** |
+| vocable | adj |  | voc + **able** |
 | portable | adj. | 便携的 | port + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
+| formidable | adj |  | form + id + **able** |
+| sufferable | adj |  | suf + fer + **able** |
 | intractable | adj |  | in + tract + **able** |
+| transportable | adj |  | trans + port + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,11 @@
 | subject | n. | 主题；主语 | **sub** + ject |
 | subtract | v. | 减去 | **sub** + tract |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
+| sufferable | adj |  | **suf** + fer + able |
+| sublingual | adj |  | **sub** + lingu + al |
+| subaquatic | adj |  | **sub** + aqu + at + ic |
+| superscript | noun |  | **sup** + er + script |
+| suppression | noun |  | **sup** + pres + sion |
 
 ## 证据原文
 

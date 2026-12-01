@@ -13,7 +13,7 @@
 3. 拉丁 spectāre（反复体）
 4. 英语 -spect
 
-## 相关单词（5）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,11 @@
 | inspect | v. | 检查；视察 | in + **spect** |
 | respect | v./n. | 尊重；方面 | re + **spect** |
 | suspect | v. | 怀疑 | su + **spect** |
+| prospect | noun |  | pro + **spect** |
+| introspect | verb |  | in + tro + **spect** |
+| retrospect | noun |  | re + tro + **spect** |
 | perspective | n. | 视角；透视 | per + **spect** + ive |
+| spectrograph |  |  | **spec** + tro + graph |
 
 ## 证据原文
 

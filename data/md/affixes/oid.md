@@ -1,0 +1,26 @@
+# 后缀 oid
+
+> English oid — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（3）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| humanoid | adj |  | hu + man + **oid** |
+| polyploid | adj |  | poly + pl + **oid** |
+| monoploid | adj |  | mono + pl + **oid** |
+
+## 证据原文
+
+> From Middle English mitigaten (“to relieve pain, soothe; (swelling) to abate; (hemorrhoids) to relieve; (the mind) to placate, appease; to end, check; to stop, cease”), from mitigat(e) (“mitigated, alleviated, relived”, also used as the past participle of mitigaten) + -en (verb-forming suffix), borrowed from Latin mītigātus, the perfect passive participle of mītigō (“to make soft, ripe; to tame, pacify”), from mītis (“gentle, mild, ripe”) + -igō (“to do, make”), of uncertain origin, but perhaps from Proto-Indo-European *meh₁y- (“mild, soft”).
+
+来源：en.wiktionary.org / mitigate · 社区·非官方 · 抓取于 2026-12-01 · 链接：https://en.wiktionary.org/wiki/mitigate
+备注：auto_approve 自动建档
+

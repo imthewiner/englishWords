@@ -1,0 +1,26 @@
+# 后缀 ster
+
+> English ster — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（3）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| register | noun |  | reg + i + **ster** |
+| polyester | noun |  | poly + e + **ster** |
+| paternoster | noun |  | pater + no + **ster** |
+
+## 证据原文
+
+> The noun is borrowed from Latin corōna (“crown; garland, wreath”), from Ancient Greek κορώνη (korṓnē, “type of crown; curved object (door handle, tip of a bow, stern of a ship, etc.)”), from Proto-Indo-European *(s)ker- (“to turn, bend”).
+
+来源：en.wiktionary.org / corona · 社区·非官方 · 抓取于 2026-12-01 · 链接：https://en.wiktionary.org/wiki/corona
+备注：auto_approve 自动建档
+

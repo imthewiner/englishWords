@@ -13,11 +13,22 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（1）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| peddler | noun |  | ped + dl + **er** |
+| monomer | noun |  | mono + m + **er** |
+| polymer | noun |  | poly + m + **er** |
+| waterer | noun |  | wa + ter + **er** |
+| demander | noun |  | de + man + d + **er** |
+| lecturer | noun |  | lect + ur + **er** |
+| assembler | noun |  | as + sem + bl + **er** |
+| container | noun |  | con + tain + **er** |
+| copolymer | noun |  | co + poly + m + **er** |
+| biographer | noun |  | bio + graph + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
+| transporter | noun |  | trans + port + **er** |
 
 ## 证据原文
 

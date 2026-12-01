@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（8）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,10 +22,18 @@
 | reform | v./n. | 改革 | re + **form** |
 | formal | adj. | 正式的 | **form** + al |
 | formic | adj |  | **form** + ic |
+| biform | adj |  | bi + **form** |
 | formula | n. | 公式；配方 | **form** + ula |
+| aliform | adj |  | al + i + **form** |
 | informal | adj. | 非正式的；日常的 | in + **form** + al |
+| reniform | adj |  | re + ni + **form** |
 | transform | v. | 转变；改造 | trans + **form** |
 | misinform | v. | 误报；提供错误信息 | mis + in + **form** |
+| cordiform | adj |  | cor + di + **form** |
+| disciform | adj |  | dis + ci + **form** |
+| formicate | adj |  | **form** + ic + ate |
+| formidable | adj |  | **form** + id + able |
+| formication | noun |  | **form** + ication |
 
 ## 证据原文
 

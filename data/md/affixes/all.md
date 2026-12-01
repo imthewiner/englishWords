@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | allograph |  |  | **all** + o + graph |
+| allomorph | noun |  | **all** + o + morph |
+| allomorphic | adj |  | **all** + o + morph + ic |
+| alliteration |  |  | **all** + i + ter + ation |
 
 ## 证据原文
 

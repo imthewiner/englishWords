@@ -30,5 +30,10 @@
 
 ## 以该字母开头的词根
 
+- [nem](nem.md) — 
+- [ner](ner.md) — 
+- [nes](nes.md) — 
+- [nesse](nesse.md) — 
 - [nomin](nomin.md) — 名字
+- [norm](norm.md) — 
 - [norma](norma.md) — 

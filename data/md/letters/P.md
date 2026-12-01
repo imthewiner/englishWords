@@ -40,5 +40,6 @@
 - [poly](poly.md) — 多
 - [port](port.md) — 搬运；运送
 - [pos](pos.md) — 放置
+- [pres](pres.md) — 
 - [pseud](pseud.md) — 假的；虚假
 - [psych](psych.md) — 呼吸；灵魂

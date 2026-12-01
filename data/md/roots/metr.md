@@ -12,17 +12,26 @@
 2. 希腊 μέτρον
 3. 英语 -meter / -metr
 
-## 相关单词（7）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | meter | n. | 米；仪表 | **meter** |
+| ametria | noun |  | a + **metr** + ia |
 | symmetry | n. | 对称；匀称 | sym + **metr** + y |
 | diameter | n. | 直径 | dia + **meter** |
+| metrical | adj |  | **metr** + ical |
+| geometer | noun |  | geo + **meter** |
 | decameter | noun |  | de + ca + **meter** |
 | decimeter | noun |  | de + ci + **meter** |
+| manometer | noun |  | man + o + **meter** |
+| pedometer | noun |  | ped + o + **meter** |
+| interferometer | noun |  | inter + fer + o + **meter** |
 | geometry | n. | 几何学 | geo + **metr** + y |
+| telemetry | noun |  | tele + **metr** + y |
+| astrometry | noun |  | astro + **metr** + y |
 | thermometer | n. | 温度计 | therm + o + **meter** |
+| thermohydrometer | noun |  | therm + o + hydr + o + **meter** |
 
 ## 证据原文
 

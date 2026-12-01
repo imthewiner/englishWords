@@ -13,10 +13,11 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| antiserum | noun |  | **anti** + ser + um |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 

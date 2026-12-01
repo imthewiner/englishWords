@@ -13,15 +13,23 @@
 3. 希腊 φωνή
 4. 英语 -phone / -phon
 
-## 相关单词（5）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| phonics | noun |  | **phon** + ics |
 | symphony | n. | 交响乐 | sym + **phon** + y |
 | telephone | n. | 电话 | tele + **phon** + e |
 | phonetics | n. | 语音学 | **phon** + et + ics |
 | megaphone | n. | 扩音器；喇叭筒 | mega + **phon** + e |
 | microphone | n. | 麦克风 | micro + **phon** + e |
+| polyphony | noun |  | poly + **phon** + y |
+| polyphone | noun |  | poly + **phon** + e |
+| monophony | noun |  | mono + **phon** + y |
+| phonograph | noun |  | **phon** + o + graph |
+| polyphonic | adj |  | poly + **phon** + ic |
+| monophonic | adj |  | mono + **phon** + ic |
+| polyphonous | adj |  | poly + **phon** + ous |
 
 ## 证据原文
 

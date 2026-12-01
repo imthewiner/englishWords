@@ -13,14 +13,17 @@
 3. 拉丁 audīre
 4. 英语 -aud / -audit
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | audio | n. | 音频；声音 | **aud** + io |
 | audit | n./v. | 审计；旁听 | **aud** + it |
 | audible | adj. | 听得见的 | **aud** + ible |
+| auditor | noun |  | **audit** + or |
 | audience | n. | 观众；听众 | **aud** + ience |
+| auditory | adj |  | **audit** + ory |
+| audition | verb |  | **aud** + ition |
 
 ## 证据原文
 

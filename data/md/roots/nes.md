@@ -13,17 +13,17 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| maleness |  |  | male + **nes** + s |
-| acridness |  |  | ac + rid + **nes** + s |
-| adeptness |  |  | ad + ept + **nes** + s |
-| abruptness |  |  | abrupt + **nes** + s |
-| absurdness |  |  | abs + urd + **nes** + s |
-| adroitness |  |  | ad + roit + **nes** + s |
-| abstruseness |  |  | abs + truse + **nes** + s |
-| adorableness |  |  | ad + orable + **nes** + s |
-| acidulousness |  |  | ac + idulous + **nes** + s |
-| admirableness |  |  | ad + mirable + **nes** + s |
-| abstemiousness |  |  | abs + temious + **nes** + s |
+| illness | noun |  | il + l + **nes** + s |
+| coyness | noun |  | co + y + **nes** + s |
+| aptness | noun |  | ap + t + **nes** + s |
+| pertness | noun |  | per + t + **nes** + s |
+| coziness | noun |  | co + zi + **nes** + s |
+| aridness | noun |  | ar + id + **nes** + s |
+| deftness | noun |  | de + ft + **nes** + s |
+| dearness | noun |  | de + ar + **nes** + s |
+| realness | noun |  | re + al + **nes** + s |
+| deadness | noun |  | de + ad + **nes** + s |
+| proneness | noun |  | pro + ne + **nes** + s |
 
 ## 证据原文
 

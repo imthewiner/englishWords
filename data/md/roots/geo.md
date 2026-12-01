@@ -15,12 +15,13 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | geometry | n. | 几何学 | **geo** + metr + y |
 | geology | n. | 地质学 | **geo** + log + y |
+| geometer | noun |  | **geo** + meter |
 | geography | n. | 地理学 | **geo** + graph + y |
 
 ## 证据原文

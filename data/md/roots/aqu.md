@@ -13,13 +13,14 @@
 3. 拉丁 aqua
 4. 英语 -aqu-
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aquatic | adj. | 水生的；水中的 | **aqu** + at + ic |
 | aquarium | n. | 水族馆；鱼缸 | **aqu** + ar + ium |
 | aqueduct | n. | 引水渠；高架渠 | **aque** + duct |
+| subaquatic | adj |  | sub + **aqu** + at + ic |
 
 ## 证据原文
 

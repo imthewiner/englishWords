@@ -13,19 +13,24 @@
 3. 拉丁 vidēre
 4. 英语 -vide / -vis
 
-## 相关单词（10）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | visa | noun |  | **vis** + a |
 | vision | n. | 视觉；愿景 | **vis** + ion |
 | visage | noun |  | **vis** + age |
+| visual | adj |  | **vis** + u + al |
 | visible | adj. | 可见的 | **vis** + ible |
 | provide | v. | 提供 | pro + **vid** + e |
+| evident | adj |  | e + **vid** + ent |
 | evidence | n. | 证据 | e + **vid** + ence |
 | division | noun |  | di + **vis** + ion |
 | invisible | adj. | 看不见的 | in + **vis** + ible |
+| provision | noun |  | pro + **vis** + ion |
+| provident | adj |  | pro + **vid** + ent |
 | individual | noun |  | in + di + **vid** + u + al |
+| providential | adj |  | pro + **vid** + ent + ial |
 | television | n. | 电视 | tele + **vis** + ion |
 
 ## 证据原文

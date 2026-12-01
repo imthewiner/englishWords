@@ -34,6 +34,7 @@
 - [matr](matr.md) — 母亲
 - [mega](mega.md) — 大的
 - [ment](ment.md) — 心智；思想
+- [mentom](mentom.md) — 
 - [metr](metr.md) — 尺度；测量
 - [micro](micro.md) — 小的
 - [mit](mit.md) — 送；放

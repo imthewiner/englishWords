@@ -96,45 +96,55 @@ def load_catalog(con: sqlite3.Connection) -> list[tuple[str, str, str]]:
 
 
 def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict], float]:
-    """只在“词首前缀 / 词尾后缀 / 词中词根”的允许位置做最长匹配，避免硬拆。"""
+    """DP 最小残留切分（维护者 2026-12-01 定）。
+
+    目标：未覆盖字母数最少；同分时匹配字母数最多（等价于尽量用长词素）。
+    贪心只看「当前位置最长」，会在 abnormal 里先吃 norma 留下 l；
+    DP 会选 norm + al，因为未覆盖只剩 ab（2 个字母）。
+    位置约束不变：前缀只在词首、后缀只在词尾、词根长度 ≥3。
+    """
     low = word.lower()
-    pieces: list[dict] = []
-    i = 0
-    matched = 0
-    while i < len(low):
-        best = None
+    n = len(low)
+    INF = (10 ** 6, 0)
+    # best[i] = (未覆盖字母数, -已匹配字母数, 片段列表)
+    best: list[tuple[int, int, list[dict]] | None] = [None] * (n + 1)
+    best[0] = (0, 0, [])
+    for i in range(n):
+        cur = best[i]
+        if cur is None:
+            continue
+        uncovered, neg_matched, pieces = cur
+        # 1) 单字母未匹配
+        cand = (uncovered + 1, neg_matched, pieces + [{"surface": low[i], "id": None, "type": "link"}])
+        nxt = best[i + 1]
+        if nxt is None or (cand[0], cand[1]) < (nxt[0], nxt[1]):
+            best[i + 1] = cand
+        # 2) 词素匹配
         for form, mid, typ in catalog:
             if not low.startswith(form, i):
                 continue
             if typ == "prefix" and i != 0:
                 continue
-            if typ == "suffix" and i + len(form) != len(low):
+            if typ == "suffix" and i + len(form) != n:
                 continue
             if typ == "root" and len(form) < 3:
                 continue
-            # 同长度时，优先位置相符的类型（词尾选后缀、词首选前缀），
-            # 避免 root "ment" 抢占 suffix "-ment" 这类同名冲突。
-            fit = 1 if ((typ == "suffix" and i + len(form) == len(low)) or (typ == "prefix" and i == 0)) else 0
-            score = (len(form), fit)
-            if best is None or score > best[0]:
-                best = (score, (form, mid, typ))
-        hit = best[1] if best else None
-        if hit:
-            form, mid, typ = hit
-            pieces.append({"surface": word[i:i + len(form)], "id": mid, "type": typ})
-            i += len(form)
-            matched += len(form)
-        else:
-            pieces.append({"surface": word[i], "id": None, "type": "link"})
-            i += 1
+            j = i + len(form)
+            cand = (uncovered, neg_matched - len(form), pieces + [{"surface": word[i:j], "id": mid, "type": typ}])
+            nxt = best[j]
+            if nxt is None or (cand[0], cand[1]) < (nxt[0], nxt[1]):
+                best[j] = cand
+    if best[n] is None:
+        return [], 0.0
+    uncovered, neg_matched, raw = best[n]
     # 合并连续未匹配字符
     merged: list[dict] = []
-    for p in pieces:
+    for p in raw:
         if p["id"] is None and merged and merged[-1]["id"] is None:
             merged[-1]["surface"] += p["surface"]
         else:
             merged.append(p)
-    coverage = matched / max(len(low), 1)
+    coverage = (-neg_matched) / max(n, 1)
     return merged, coverage
 
 
@@ -146,7 +156,7 @@ def residue_stats(pieces: list[dict], word: str) -> tuple[int, int, float]:
     return longest, total, total / max(len(word), 1)
 
 
-def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.50) -> tuple[bool, str]:
+def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.30) -> tuple[bool, str]:
     """最小残留约束（维护者 2026-12-01 修订）：
     - 任一未匹配段 ≥3 个字母 → 拒；
     - 全词残留 ≥ 词长 50% → 拒；

@@ -30,6 +30,18 @@
 
 ## 以该字母开头的词根
 
+- [abashen](abashen.md) — 
+- [abatre](abatre.md) — 
+- [aberr](aberr.md) — 
+- [aberrō](aberro.md) — 
+- [abeter](abeter.md) — 
+- [abiden](abiden.md) — 
+- [ablebor](ablebor.md) — 
+- [aboleō](aboleo.md) — 
+- [abolir](abolir.md) — 
+- [aboliss](aboliss.md) — 
+- [aborior](aborior.md) — 
+- [abrādō](abrado.md) — 
 - [aqu](aqu.md) — 水
 - [arch](arch.md) — 开端；统治
 - [aster](aster.md) — 星

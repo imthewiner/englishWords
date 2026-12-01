@@ -13,25 +13,39 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（15）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | vision | n. | 视觉；愿景 | vis + **ion** |
 | region | n. | 地区；区域 | reg + **ion** |
+| legion | adj |  | leg + **ion** |
 | mission | n. | 使命；任务 | miss + **ion** |
 | tension | n. | 紧张；张力 | tens + **ion** |
 | version | n. | 版本；说法 | vers + **ion** |
 | mention | v./n. | 提及 | ment + **ion** |
+| clarion | noun |  | clar + **ion** |
 | position | n. | 位置；立场 | posit + **ion** |
 | division | noun |  | di + vis + **ion** |
 | vocation | noun |  | voc + **ation** |
+| thermion | noun |  | therm + **ion** |
+| audition | verb |  | aud + **ition** |
 | adduction |  |  | ad + duct + **ion** |
 | invention | noun |  | in + vent + **ion** |
+| provision | noun |  | pro + vis + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
+| aberration |  |  | aberr + **ation** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | deportation |  |  | de + port + **ation** |
+| deification | noun |  | de + i + fic + **ation** |
+| manumission | noun |  | manu + miss + **ion** |
+| suppression | noun |  | sup + pres + **sion** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
+| alliteration |  |  | all + i + ter + **ation** |
+| remuneration | noun |  | re + mu + ner + **ation** |
+| teleportation | noun |  | tele + port + **ation** |
+| transportation | noun |  | trans + port + **ation** |
+| autoregulation | noun |  | auto + reg + u + lat + **ion** |
 
 ## 证据原文
 

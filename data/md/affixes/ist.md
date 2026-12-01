@@ -13,13 +13,15 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sophist | noun |  | soph + **ist** |
 | linguist | n. | 语言学家 | lingu + **ist** |
 | linguistics | n. | 语言学 | lingu + **ist** + ics |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
+| collectivist | adj |  | col + lect + iv + **ist** |
 
 ## 证据原文
 

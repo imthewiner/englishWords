@@ -13,16 +13,18 @@
 3. 拉丁 pellere
 4. 英语 -pel / -puls
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| pelt | noun |  | **pel** + t |
 | expel | v. | 驱逐；开除 | ex + **pel** |
 | repel | v. | 击退；排斥 | re + **pel** |
 | pulse | n. | 脉搏；脉冲 | **puls** + e |
 | impel | v. | 驱使；推动 | im + **pel** |
 | spell | noun |  | s + **pel** + l |
 | compel | v. | 强迫 | com + **pel** |
+| pulsate | verb |  | **puls** + ate |
 | propeller | n. | 螺旋桨 | pro + **pel** + ler |
 
 ## 证据原文

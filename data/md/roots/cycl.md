@@ -13,13 +13,15 @@
 3. 希腊 κύκλος
 4. 英语 -cycle
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bicycle | n. | 自行车 | bi + **cycl** + e |
 | recycle | v. | 回收利用 | re + **cycl** + e |
 | cyclone | n. | 气旋；旋风 | **cycl** + one |
+| megacycle | noun |  | mega + **cycl** + e |
+| monocycle | noun |  | mono + **cycl** + e |
 
 ## 证据原文
 

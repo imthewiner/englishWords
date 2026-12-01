@@ -9,13 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| absurdness |  |  | **abs** + urd + nes + s |
-| abstruseness |  |  | **abs** + truse + nes + s |
-| abstemiousness |  |  | **abs** + temious + nes + s |
 
 ## 证据原文
 

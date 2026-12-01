@@ -12,13 +12,14 @@
 2. 拉丁 ob-
 3. 英语 ob-
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | offer | v. | 提供；提议 | **of** + fer |
 | object | n./v. | 物体；反对 | **ob** + ject |
 | obtain | verb |  | **ob** + tain |
+| observe | verb |  | **ob** + ser + ve |
 | obstruct | v. | 阻碍 | **ob** + struct |
 
 ## 证据原文

@@ -13,7 +13,7 @@
 3. 拉丁 tenēre
 4. 英语 -tain / -tent
 
-## 相关单词（7）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,11 @@
 | contain | v. | 包含；容纳 | con + **tain** |
 | sustain | v. | 维持；支撑 | sus + **tain** |
 | tension | n. | 紧张；张力 | **tens** + ion |
+| container | noun |  | con + **tain** + er |
+| containment | noun |  | con + **tain** + ment |
+| containerize | verb |  | con + **tain** + er + ize |
+| stenograph | noun |  | s + **ten** + o + graph |
+| polybutene | noun |  | poly + bu + **ten** + e |
 
 ## 证据原文
 

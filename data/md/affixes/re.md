@@ -13,12 +13,13 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（14）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | refer | v. | 提及；参考 | **re** + fer |
 | repel | v. | 击退；排斥 | **re** + pel |
+| retro | adj |  | **re** + tro |
 | relate | v. | 使关联；讲述 | **re** + lat + e |
 | report | n./v. | 报告；报道 | **re** + port |
 | reduce | v. | 减少；降低 | **re** + duc + e |
@@ -31,6 +32,13 @@
 | reverse | v./adj. | 反转；相反的 | **re** + vers + e |
 | regress | v. | 倒退；回归 | **re** + gress |
 | recycle | v. | 回收利用 | **re** + cycl + e |
+| retrain | verb |  | **re** + tra + in |
+| retract | verb |  | **re** + tract |
+| reniform | adj |  | **re** + ni + form |
+| realness | noun |  | **re** + al + nes + s |
+| retrospect | noun |  | **re** + tro + spect |
+| remunerate | verb |  | **re** + mu + ner + ate |
+| remuneration | noun |  | **re** + mu + ner + ation |
 
 ## 证据原文
 

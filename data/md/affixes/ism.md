@@ -13,12 +13,14 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| monism | noun |  | mon + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
+| microseism | noun |  | micro + se + **ism** |
 
 ## 证据原文
 

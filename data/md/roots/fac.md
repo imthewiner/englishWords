@@ -13,7 +13,7 @@
 3. 拉丁 facere
 4. 英语 -fect / -fic
 
-## 相关单词（6）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,10 @@
 | factory | n. | 工厂 | **fact** + ory |
 | perfect | adj. | 完美的 | per + **fect** |
 | manufacture | v./n. | 制造；产品 | manu + **fact** + ure |
+| deification | noun |  | de + i + **fic** + ation |
+| traffic | noun |  | tra + f + **fic** |
+| terrific | adj |  | terr + i + **fic** |
+| manufactory | noun |  | manu + **fact** + ory |
 
 ## 证据原文
 

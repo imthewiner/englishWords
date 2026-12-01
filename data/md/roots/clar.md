@@ -14,13 +14,14 @@
 4. 拉丁 clārus
 5. 英语 -clar-
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | clarify | v. | 澄清；阐明 | **clar** + ify |
 | clarity | n. | 清晰；明确 | **clar** + ity |
 | declare | v. | 宣布；声明 | de + **clar** + e |
+| clarion | noun |  | **clar** + ion |
 
 ## 证据原文
 

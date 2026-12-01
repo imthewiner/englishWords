@@ -13,13 +13,16 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（3）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
+| polysemous | adj |  | poly + sem + **ous** |
+| dimorphous | adj |  | di + morph + **ous** |
+| polyphonous | adj |  | poly + phon + **ous** |
 
 ## 证据原文
 

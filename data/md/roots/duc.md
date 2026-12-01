@@ -13,7 +13,7 @@
 3. 拉丁 dūcere
 4. 英语 -duce / -duct
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | conduct | v. | 进行；指挥 | con + **duct** |
 | educate | v. | 教育 | e + **duc** + ate |
 | adduction |  |  | ad + **duct** + ion |
+| seductive | adj |  | se + **duct** + ive |
 | aqueduct | n. | 引水渠；高架渠 | aque + **duct** |
 
 ## 证据原文

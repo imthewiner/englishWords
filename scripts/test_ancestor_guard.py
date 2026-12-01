@@ -22,9 +22,10 @@ import research  # noqa: E402
 
 DB = os.path.join(ROOT, "data", "db", "etymology.db")
 CASES = {
-    "abandon": False,
-    "abnormally": False,
-    "abnormal": True,
+    "abandon": False,        # 整词祖先 bandon
+    "abnormally": True,      # ab + norm + ally（补 norm 后）
+    "abnormal": True,        # ab + norm + al
+    "abstemiousness": False,  # 残留 10 个字母
     "teleport": True,
     "adduction": True,
 }

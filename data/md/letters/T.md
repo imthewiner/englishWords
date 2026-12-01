@@ -32,6 +32,10 @@
 
 - [tele](tele.md) — 远；远方
 - [ten](ten.md) — 握住；保持
+- [ter](ter.md) — 
 - [terr](terr.md) — 土地；陆地
 - [therm](therm.md) — 温暖的；热
+- [tra](tra.md) — 
 - [tract](tract.md) — 拉；拖
+- [tre](tre.md) — 
+- [tro](tro.md) — 

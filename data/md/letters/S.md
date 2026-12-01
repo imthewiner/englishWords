@@ -31,6 +31,9 @@
 ## 以该字母开头的词根
 
 - [scrib](scrib.md) — 写；刻划
+- [sel](sel.md) — 
+- [sem](sem.md) — 
+- [ser](ser.md) — 
 - [soph](soph.md) — 有智慧的
 - [spect](spect.md) — 看；观察
 - [struct](struct.md) — 堆叠；建造
