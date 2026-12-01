@@ -84,7 +84,7 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
     i = 0
     matched = 0
     while i < len(low):
-        hit = None
+        best = None
         for form, mid, typ in catalog:
             if not low.startswith(form, i):
                 continue
@@ -94,8 +94,13 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
                 continue
             if typ == "root" and len(form) < 3:
                 continue
-            hit = (form, mid, typ)
-            break
+            # 同长度时，优先位置相符的类型（词尾选后缀、词首选前缀），
+            # 避免 root "ment" 抢占 suffix "-ment" 这类同名冲突。
+            fit = 1 if ((typ == "suffix" and i + len(form) == len(low)) or (typ == "prefix" and i == 0)) else 0
+            score = (len(form), fit)
+            if best is None or score > best[0]:
+                best = (score, (form, mid, typ))
+        hit = best[1] if best else None
         if hit:
             form, mid, typ = hit
             pieces.append({"surface": word[i:i + len(form)], "id": mid, "type": typ})
