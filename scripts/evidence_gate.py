@@ -76,21 +76,29 @@ def fold(s: str) -> str:
 
 
 def etymon_present(et: str, text: str) -> bool:
-    """etymon 是否在原文出现：折叠变音后整词命中，或前 4 位以上公共前缀命中。
+    """etymon 是否在原文出现（维护者 2026-12-01 精确规格）。
 
-    允许屈折（abrogō vs abrogare）与变音差异（portāre vs portare），
-    但仍要求字面出现在文本里，不做语义相似。前缀下限 4，避免 manus 靠 man 蒙混。
+    允许去尾最多 2 个字母（abrogō→abrog、portāre→portar），
+    但截断后的词干不得短于 5 个字母，且仍需在原文里作为子串出现。
+
+    这条下限是必须的：放宽到 4 个字母时 `terra`→`terr` 会命中 `terrour`、
+    `manus`→`manu` 会命中 `human`，同形异源全被放行。
     """
     t = fold(text)
+    L = "a-z\u00c0-\u024f\u0101-\u017f"
     cands = {fold(x) for x in re.split(r"[()（）,;/]", et) if x.strip()}
     cands.add(fold(et))
     for c in cands:
         if len(c) < 3:
             continue
-        if c in t:
+        # 必须落在词首（前面不是字母）：避免 manus 命中 humanus 这种词中巧合
+        if re.search("(?<![" + L + "])" + re.escape(c), t):
             return True
-        for n in range(len(c) - 1, 3, -1):
-            if c[:n] in t:
+        for drop in (1, 2):
+            stem = c[:-drop]
+            if len(stem) < 5:
+                continue
+            if re.search("(?<![" + L + "])" + re.escape(stem), t):
                 return True
     return False
 
