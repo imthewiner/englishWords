@@ -53,14 +53,22 @@ def master_words() -> set[str]:
 _AFFIX_FORMS: set[str] | None = None
 
 
-def two_free_word_compound(surfs: list[str], pids: list, known: dict) -> bool:
-    """两部件都是自由词（master 且无 kaikki 词缀标注）且都不是 prefix/suffix → 复合词。"""
+def two_free_word_compound(word: str, surfs: list[str], pids: list, known: dict,
+                           etymology_en: str = "") -> bool:
+    """两部件都是自由词且本词构词式里没有连字符证据 → 复合词。
+
+    自由词 = master.txt 内 + 该部件在本词构词式中没有写成 `X-` / `-X`。
+    kaikki 词缀白名单只用于定类型，不参与判复合——`-work`/`-way`/`-ball` 有后缀词条，
+    但 network/highway/football 里它们是自由词中心语。
+    """
     if len(surfs) != 2:
         return False
     mw = master_words()
-    aff = kaikki_affix_forms()
-    return (all(s in mw and s not in aff for s in surfs)
-            and not any(known.get(i) in ("prefix", "suffix") for i in pids if i))
+    roles = {k: v for k, v in expr_roles(etymology_en or "", word).items()
+             if v in ("prefix", "suffix")}
+    if not all(s in mw and s not in roles for s in surfs):
+        return False
+    return not any(known.get(i) in ("prefix", "suffix") for i in pids if i)
 
 
 def kaikki_affix_forms() -> set[str]:
@@ -81,6 +89,7 @@ def kaikki_affix_forms() -> set[str]:
     return _AFFIX_FORMS
 
 import research  # noqa: E402
+from cleanup_entry_types import expr_roles  # noqa: E402
 import wiki  # noqa: E402
 import language_map  # noqa: E402
 
@@ -375,7 +384,7 @@ def publish_structurally(con, limit: int = 10000, gate: str = "anchored") -> dic
         if len(parts) == 2:
             surfs = [str(p.get("surface", "")).lower() for p in parts]
             pids = [p.get("id") for p in parts]
-            if two_free_word_compound(surfs, pids, known):
+            if two_free_word_compound(word, surfs, pids, known, rec["etymology_en"] or ""):
                 reasons["复合词（两自由词）"] = reasons.get("复合词（两自由词）", 0) + 1
                 continue
         ok_res, why_res = research.residue_ok(parts, word)
