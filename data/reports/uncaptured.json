@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02 03:19:31",
+  "generated_at": "2026-12-02 03:43:42",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 17874,
-  "candidates": 50377,
+  "words_published": 17885,
+  "candidates": 50366,
   "categories": {
     "no_etymology": 14704,
     "etymology_junk": 3359,
@@ -11,7 +11,7 @@
     "structure_fail": 4199,
     "dp_only": 27748
   },
-  "coverage_pct": 26.19,
+  "coverage_pct": 26.2,
   "sub": {
     "dp_only": {
       "dp_residue": 20598,
@@ -223,24 +223,24 @@
       "airfoil",
       "airsickness",
       "airstrip",
-      "alphanumerical",
       "ambrosian",
       "ameban",
       "aminotransferase",
-      "amniocentesis",
       "anglerfish",
-      "arccosecant",
-      "arccotangent",
       "arrowhead",
       "automaker",
       "backbeat",
       "backcross",
       "backdoor",
       "backdrop",
-      "backhand"
+      "backhand",
+      "backrest",
+      "backroom",
+      "backseat",
+      "backtrack"
     ],
     "template_count": 0,
-    "compose_count": 263
+    "compose_count": 252
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -337,8 +337,8 @@
   },
   "accounting": {
     "five_categories": 50114,
-    "publishable_not_published": 263,
+    "publishable_not_published": 252,
     "unaccounted": 0
   },
-  "elapsed_sec": 7.4
+  "elapsed_sec": 7.0
 }

@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-02 03:42:35",
+  "dry_run": false,
+  "targets": 11,
+  "planned": 11,
+  "skipped": {},
+  "detail": [
+    {
+      "word": "retrograde",
+      "parts": [
+        [
+          "retro",
+          "prefix"
+        ],
+        [
+          "grade",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "cranberry",
+      "parts": [
+        [
+          "cran",
+          "root"
+        ],
+        [
+          "berry",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "amniocentesis",
+      "parts": [
+        [
+          "amnio",
+          "root"
+        ],
+        [
+          "centesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "alphanumerical",
+      "parts": [
+        [
+          "alpha",
+          "root"
+        ],
+        [
+          "numerical",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "arccotangent",
+      "parts": [
+        [
+          "arc",
+          "root"
+        ],
+        [
+          "cotangent",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "arccosecant",
+      "parts": [
+        [
+          "arc",
+          "root"
+        ],
+        [
+          "cosecant",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "nymphomaniac",
+      "parts": [
+        [
+          "nympho",
+          "prefix"
+        ],
+        [
+          "maniac",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "hippodrome",
+      "parts": [
+        [
+          "hippo",
+          "root"
+        ],
+        [
+          "drome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "parvovirus",
+      "parts": [
+        [
+          "parvo",
+          "root"
+        ],
+        [
+          "virus",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "servomechanism",
+      "parts": [
+        [
+          "servo",
+          "root"
+        ],
+        [
+          "mechanism",
+          "root"
+        ]
+      ]
+    },
+    {
+      "word": "methyltestosterone",
+      "parts": [
+        [
+          "methyl",
+          "root"
+        ],
+        [
+          "testosterone",
+          "root"
+        ]
+      ]
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261202-034235-pre-restore11",
+  "restored": 11,
+  "words_after": 17885
+}
