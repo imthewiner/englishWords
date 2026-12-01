@@ -17,9 +17,9 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| thermic | adj |  | **therm** + ic |
 | thermal | adj. | 热的；保暖的 | **therm** + al |
 | thermos | n. | 保温瓶 | **therm** + os |
-| thermic | adj |  | **therm** + ic |
 | thermion | noun |  | **therm** + ion |
 | thermometer | n. | 温度计 | **therm** + o + meter |
 | hyperthermia | noun |  | hyper + **therm** + ia |

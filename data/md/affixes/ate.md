@@ -12,30 +12,24 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（20）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hydrate | verb |  | hydr + **ate** |
 | educate | v. | 教育 | e + duc + **ate** |
 | dictate | v. | 口述；命令 | dict + **ate** |
-| hydrate | verb |  | hydr + **ate** |
-| pulsate | verb |  | puls + **ate** |
+| automate | verb |  | auto + m + **ate** |
 | indicate | v. | 指示；表明 | in + dic + **ate** |
 | dedicate | v. | 奉献；致力于 | de + dic + **ate** |
 | regulate | v. | 调节；管理 | reg + ul + **ate** |
 | nominate | v. | 提名；任命 | nomin + **ate** |
-| literate | adj |  | li + ter + **ate** |
-| automate | verb |  | auto + m + **ate** |
+| astrogate | verb |  | astro + g + **ate** |
 | corporate | adj. | 公司的；法人的 | corp + or + **ate** |
 | dehydrate | v. | 脱水；使干燥 | de + hydr + **ate** |
-| formicate | adj |  | form + ic + **ate** |
-| rectorate | noun |  | rect + or + **ate** |
-| astrogate | verb |  | astro + g + **ate** |
 | manipulate | v. | 操纵；操作 | man + ipul + **ate** |
-| illiterate | noun |  | il + li + ter + **ate** |
-| remunerate | verb |  | re + mu + ner + **ate** |
-| incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
 | monohydrate | noun |  | mono + hydr + **ate** |
+| incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
 
 ## 证据原文
 

@@ -13,23 +13,16 @@
 3. 拉丁 legere
 4. 英语 -lect
 
-## 相关单词（15）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | elect | v. | 选举 | e + **lect** |
 | select | v. | 选择；挑选 | se + **lect** |
 | legend | n. | 传说；图例 | **leg** + end |
-| legion | adj |  | **leg** + ion |
 | collect | v. | 收集；收藏 | col + **lect** |
 | lecture | n./v. | 讲座；讲课 | **lect** + ure |
 | legible | adj. | 可读的；清晰的 | **leg** + ible |
-| lecturer | noun |  | **lect** + ur + er |
-| collectivist | adj |  | col + **lect** + iv + ist |
-| collectivize | verb |  | col + **lect** + iv + ize |
-| collectivise | verb |  | col + **lect** + iv + ise |
-| collectivization | noun |  | col + **lect** + iv + ization |
-| monoplegia | noun |  | mono + p + **leg** + ia |
 | electrograph | noun |  | e + **lect** + ro + graph |
 | thermoelectric |  |  | therm + oe + **lect** + r + ic |
 

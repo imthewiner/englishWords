@@ -9,15 +9,10 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| dinner | noun |  | di + n + **ner** |
-| funeral | noun |  | fu + **ner** + al |
-| funerary | adj |  | fu + **ner** + ary |
-| remunerate | verb |  | re + mu + **ner** + ate |
-| remuneration | noun |  | re + mu + **ner** + ation |
 | unmannerly | adj |  | un + man + **ner** + ly |
 
 ## 证据原文

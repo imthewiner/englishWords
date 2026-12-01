@@ -15,18 +15,16 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | attract | v. | 吸引 | at + **tract** |
 | extract | v. | 提取；摘录 | ex + **tract** |
 | tractor | n. | 拖拉机 | **tract** + or |
-| retract | verb |  | re + **tract** |
 | contract | n./v. | 合同；收缩 | con + **tract** |
 | distract | v. | 使分心 | dis + **tract** |
 | subtract | v. | 减去 | sub + **tract** |
-| intractable | adj |  | in + **tract** + able |
 
 ## 证据原文
 

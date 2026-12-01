@@ -9,13 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| humanoid | adj |  | hu + man + **oid** |
-| polyploid | adj |  | poly + pl + **oid** |
-| monoploid | adj |  | mono + pl + **oid** |
 
 ## 证据原文
 

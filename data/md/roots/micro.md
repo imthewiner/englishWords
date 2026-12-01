@@ -19,8 +19,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | micro | adj |  | **micro** |
-| microwave | n. | 微波；微波炉 | **micro** + wave |
 | microgram | noun |  | **micro** + gram |
+| microwave | n. | 微波；微波炉 | **micro** + wave |
 | microseism | noun |  | **micro** + se + ism |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |

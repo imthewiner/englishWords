@@ -17,8 +17,8 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | offer | v. | 提供；提议 | **of** + fer |
-| object | n./v. | 物体；反对 | **ob** + ject |
 | obtain | verb |  | **ob** + tain |
+| object | n./v. | 物体；反对 | **ob** + ject |
 | observe | verb |  | **ob** + ser + ve |
 | obstruct | v. | 阻碍 | **ob** + struct |
 

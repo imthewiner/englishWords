@@ -13,28 +13,21 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（18）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | deduct | v. | 扣除；减去 | **de** + duct |
-| desert | noun |  | **de** + ser + t |
-| deport | verb |  | **de** + port |
 | deposit | n./v. | 存款；放置 | **de** + posit |
 | declare | v. | 宣布；声明 | **de** + clar + e |
+| demander | noun |  | **de** + man + d + er |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |
 | dementia | n. | 痴呆症 | **de** + ment + ia |
-| demander | noun |  | **de** + man + d + er |
-| dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
-| decameter | noun |  | **de** + ca + meter |
-| decimeter | noun |  | **de** + ci + meter |
 | demanding | verb |  | **de** + man + d + ing |
+| dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
-| deportation |  |  | **de** + port + ation |
-| descriptive | adj |  | **de** + script + ive |
-| deification | noun |  | **de** + i + fic + ation |
 
 ## 证据原文
 

@@ -13,35 +13,34 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（27）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| graphic | adj. | 图形的；生动的 | **graph** + ic |
 | digraph | noun |  | di + **graph** |
+| graphic | adj. | 图形的；生动的 | **graph** + ic |
 | agraphia |  |  | a + **graph** + ia |
-| biography | n. | 传记 | bio + **graph** + y |
-| geography | n. | 地理学 | geo + **graph** + y |
-| paragraph | n. | 段落 | para + **graph** |
 | allograph |  |  | all + o + **graph** |
 | autograph | noun |  | auto + **graph** |
 | polygraph | noun |  | poly + **graph** |
 | monograph | noun |  | mono + **graph** |
 | serigraph | noun |  | ser + i + **graph** |
+| biography | n. | 传记 | bio + **graph** + y |
+| geography | n. | 地理学 | geo + **graph** + y |
+| paragraph | n. | 段落 | para + **graph** |
 | stenograph | noun |  | s + ten + o + **graph** |
 | biographer | noun |  | bio + **graph** + er |
 | phonograph | noun |  | phon + o + **graph** |
 | demography | noun |  | demo + **graph** + y |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
-| bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | spectrograph |  |  | spec + tro + **graph** |
 | orthographic | adj |  | orth + o + **graph** + ic |
 | biographical | adj |  | bio + **graph** + ical |
 | electrograph | noun |  | e + lect + ro + **graph** |
-| monogram | noun |  | mono + **gram** |
+| bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | telegram | noun |  | tele + **gram** |
-| telegraph | n. | 电报 | tele + **graph** |
 | microgram | noun |  | micro + **gram** |
+| telegraph | n. | 电报 | tele + **graph** |
 | demographic | adj. | 人口统计的 | demo + **graph** + ic |
 | autobiography | n. | 自传 | auto + bio + **graph** + y |
 

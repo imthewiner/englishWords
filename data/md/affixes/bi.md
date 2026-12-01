@@ -13,12 +13,10 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| biped | noun |  | **bi** + ped |
-| biform | adj |  | **bi** + form |
 | bicycle | n. | 自行车 | **bi** + cycl + e |
 | bilingual | adj. | 双语的 | **bi** + lingu + al |
 

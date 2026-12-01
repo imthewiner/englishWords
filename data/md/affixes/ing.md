@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | demanding | verb |  | de + man + d + **ing** |
 | undemanding | adj |  | un + de + man + d + **ing** |
-| teleselling | noun |  | tele + sel + l + **ing** |
 
 ## 证据原文
 

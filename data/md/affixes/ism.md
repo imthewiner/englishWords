@@ -19,8 +19,8 @@
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
-| polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | microseism | noun |  | micro + se + **ism** |
+| polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 
 ## 证据原文
 

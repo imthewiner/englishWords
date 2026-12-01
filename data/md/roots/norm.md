@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| abnormally |  |  | ab + **norm** + ally |
 | normothermia | noun |  | **norm** + o + therm + ia |
 
 ## 证据原文

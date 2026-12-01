@@ -13,7 +13,7 @@
 3. 拉丁 corpus
 4. 英语 -corpor-
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | corporal | adj. | 身体的；肉体的 | **corp** + or + al |
 | corporate | adj. | 公司的；法人的 | **corp** + or + ate |
 | incorporate | v. | 纳入；合并 | in + **corp** + or + ate |
-| corporality | noun |  | **corpor** + al + ity |
 
 ## 证据原文
 

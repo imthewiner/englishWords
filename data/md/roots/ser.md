@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| desert | noun |  | de + **ser** + t |
 | assert | noun |  | as + **ser** + t |
 | sermon | noun |  | **ser** + mon |
 | insert | noun |  | in + **ser** + t |

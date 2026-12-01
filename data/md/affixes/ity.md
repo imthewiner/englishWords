@@ -13,19 +13,17 @@
 3. 古法语 -ite
 4. 英语 -ity
 
-## 相关单词（9）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | clarity | n. | 清晰；明确 | clar + **ity** |
-| vitality | n. | 活力；生命力 | vit + al + **ity** |
 | serenity | noun |  | ser + en + **ity** |
+| vitality | n. | 活力；生命力 | vit + al + **ity** |
 | paternity | n. | 父权；父系 | pater + n + **ity** |
 | maternity | n. | 母性；产科 | mater + n + **ity** |
 | mentality | n. | 心态；思维方式 | ment + al + **ity** |
 | abnormality |  |  | ab + norma + l + **ity** |
-| importunity | noun |  | im + port + un + **ity** |
-| corporality | noun |  | corpor + al + **ity** |
 
 ## 证据原文
 

@@ -17,8 +17,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| addict | v./n. | 使上瘾；成瘾者 | ad + **dict** |
 | indict | verb |  | in + **dict** |
+| addict | v./n. | 使上瘾；成瘾者 | ad + **dict** |
 | predict | v. | 预测 | pre + **dict** |
 | dictate | v. | 口述；命令 | **dict** + ate |
 | indicate | v. | 指示；表明 | in + **dic** + ate |

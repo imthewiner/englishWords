@@ -9,18 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | trot | noun |  | **tro** + t |
-| retro | adj |  | re + **tro** |
-| introvert | noun |  | in + **tro** + vert |
-| extrovert | adj |  | ex + **tro** + vert |
-| autotroph | noun |  | auto + **tro** + ph |
-| introspect | verb |  | in + **tro** + spect |
-| retrospect | noun |  | re + **tro** + spect |
-| autotrophic | adj |  | auto + **tro** + ph + ic |
 | spectrograph |  |  | spec + **tro** + graph |
 
 ## 证据原文

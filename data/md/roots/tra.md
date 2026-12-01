@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | traffic | noun |  | **tra** + f + fic |
 | retrain | verb |  | re + **tra** + in |
 | traitress | noun |  | **tra** + i + tre + ss |
-| extravert | noun |  | ex + **tra** + vert |
 | autostrada | noun |  | auto + s + **tra** + da |
 
 ## 证据原文

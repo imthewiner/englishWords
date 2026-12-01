@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（17）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,13 +25,8 @@
 | suffer | v. | 遭受；忍受 | suf + **fer** |
 | differ | v. | 不同；相异 | dif + **fer** |
 | relate | v. | 使关联；讲述 | re + **lat** + e |
-| proffer | noun |  | pro + f + **fer** |
 | transfer | v. | 转移；换乘 | trans + **fer** |
 | translate | v. | 翻译；转化 | trans + **lat** + e |
-| sufferable | adj |  | suf + **fer** + able |
-| autolatry | noun |  | auto + **lat** + ry |
-| monolatry | noun |  | mono + **lat** + ry |
-| astrolatry | noun |  | astro + **lat** + ry |
 | interferometer | noun |  | inter + **fer** + o + meter |
 | autoregulation | noun |  | auto + reg + u + **lat** + ion |
 

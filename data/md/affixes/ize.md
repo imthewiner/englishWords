@@ -13,15 +13,12 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（5）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
-| collectivize | verb |  | col + lect + iv + **ize** |
-| containerize | verb |  | con + tain + er + **ize** |
-| collectivise | verb |  | col + lect + iv + **ise** |
 
 ## 证据原文
 

@@ -13,19 +13,17 @@
 3. 拉丁 venīre
 4. 英语 -vent
 
-## 相关单词（9）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | event | n. | 事件 | e + **vent** |
-| venom | noun |  | **ven** + om |
 | invent | v. | 发明 | in + **vent** |
 | avenue | n. | 大道；途径 | a + **ven** + ue |
 | prevent | v. | 阻止；预防 | pre + **vent** |
 | convene | v. | 召集；开会 | con + **ven** + e |
-| intervene | v. | 介入；干预 | inter + **ven** + e |
 | invention | noun |  | in + **vent** + ion |
-| davenport | name |  | da + **ven** + port |
+| intervene | v. | 介入；干预 | inter + **ven** + e |
 
 ## 证据原文
 

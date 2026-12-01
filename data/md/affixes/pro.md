@@ -13,7 +13,7 @@
 3. 拉丁 prō
 4. 英语 pro-
 
-## 相关单词（10）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,11 +22,8 @@
 | project | n./v. | 项目；投射 | **pro** + ject |
 | propose | v. | 提议；求婚 | **pro** + pos + e |
 | provoke | v. | 激怒；引起 | **pro** + vok + e |
-| proffer | noun |  | **pro** + f + fer |
 | progress | n./v. | 进步；前进 | **pro** + gress |
-| prospect | noun |  | **pro** + spect |
 | propeller | n. | 螺旋桨 | **pro** + pel + ler |
-| provision | noun |  | **pro** + vis + ion |
 
 ## 证据原文
 

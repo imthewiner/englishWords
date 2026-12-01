@@ -13,15 +13,12 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（5）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| regiment | noun |  | reg + i + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
-| abandonment |  |  | a + bandon + **ment** |
-| containment | noun |  | con + tain + **ment** |
 
 ## 证据原文
 

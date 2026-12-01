@@ -13,13 +13,12 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（21）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | refer | v. | 提及；参考 | **re** + fer |
 | repel | v. | 击退；排斥 | **re** + pel |
-| retro | adj |  | **re** + tro |
 | relate | v. | 使关联；讲述 | **re** + lat + e |
 | report | n./v. | 报告；报道 | **re** + port |
 | reduce | v. | 减少；降低 | **re** + duc + e |
@@ -27,17 +26,12 @@
 | reject | v. | 拒绝；驳回 | **re** + ject |
 | reform | v./n. | 改革 | **re** + form |
 | revive | v. | 复活；复兴 | **re** + viv + e |
+| retrain | verb |  | **re** + tra + in |
 | respect | v./n. | 尊重；方面 | **re** + spect |
 | receive | v. | 收到；接收 | **re** + ceiv + e |
 | reverse | v./adj. | 反转；相反的 | **re** + vers + e |
 | regress | v. | 倒退；回归 | **re** + gress |
 | recycle | v. | 回收利用 | **re** + cycl + e |
-| retrain | verb |  | **re** + tra + in |
-| retract | verb |  | **re** + tract |
-| reniform | adj |  | **re** + ni + form |
-| retrospect | noun |  | **re** + tro + spect |
-| remunerate | verb |  | **re** + mu + ner + ate |
-| remuneration | noun |  | **re** + mu + ner + ation |
 
 ## 证据原文
 

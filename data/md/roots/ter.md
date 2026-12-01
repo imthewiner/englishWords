@@ -9,17 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | alter | verb |  | al + **ter** |
-| waterer | noun |  | wa + **ter** + er |
 | exoteric | adj |  | ex + o + **ter** + ic |
-| literate | adj |  | li + **ter** + ate |
-| illiterate | noun |  | il + li + **ter** + ate |
-| alliteration |  |  | all + i + **ter** + ation |
-| philter | noun |  | phil + **ter** |
 
 ## 证据原文
 

@@ -15,27 +15,19 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（21）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| human | noun |  | hu + **man** |
-| manul | noun |  | **manu** + l |
 | manual | adj./n. | 手动的；手册 | **man** + ual |
 | manage | v. | 管理；设法 | **man** + age |
-| manure | verb |  | **manu** + re |
-| inhuman | adj |  | in + hu + **man** |
-| manumit | verb |  | **manu** + mit |
-| humanoid | adj |  | hu + **man** + oid |
 | demander | noun |  | de + **man** + d + er |
 | demanding | verb |  | de + **man** + d + ing |
+| unmannerly | adj |  | un + **man** + ner + ly |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
-| unmannerly | adj |  | un + **man** + ner + ly |
 | undemanding | adj |  | un + de + **man** + d + ing |
 | manumission | noun |  | **manu** + miss + ion |
-| manufactory | noun |  | **manu** + fact + ory |
-| monomania | noun |  | mono + **man** + ia |
 | manometer | noun |  | **man** + o + meter |
 | manuscript | n. | 手稿 | **manu** + script |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |

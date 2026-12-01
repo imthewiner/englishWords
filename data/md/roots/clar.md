@@ -18,10 +18,10 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| clarion | noun |  | **clar** + ion |
 | clarify | v. | 澄清；阐明 | **clar** + ify |
 | clarity | n. | 清晰；明确 | **clar** + ity |
 | declare | v. | 宣布；声明 | de + **clar** + e |
-| clarion | noun |  | **clar** + ion |
 
 ## 证据原文
 
