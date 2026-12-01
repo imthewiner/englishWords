@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| abnormal |  |  | ab + **norma** + l |
-| abnormally |  |  | ab + **norma** + lly |
 | abnormality |  |  | ab + **norma** + l + ity |
 
 ## 证据原文

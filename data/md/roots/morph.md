@@ -14,14 +14,13 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | amorphous | adj. | 无定形的；无组织的 | a + **morph** + ous |
 | morphology | n. | 形态学；词法 | **morph** + o + log + y |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
-| actinomorphic |  |  | ac + tino + **morph** + ic |
 
 ## 证据原文
 

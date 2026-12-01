@@ -54,9 +54,25 @@ def normalize(word: str) -> str:
 
 # ---------------- 词素目录 ----------------
 def load_catalog(con: sqlite3.Connection) -> list[tuple[str, str, str]]:
-    """返回 [(form_lower, entry_id, type)]，按长度倒序，供最长匹配。"""
+    """返回 [(form_lower, entry_id, type)]，按长度倒序，供最长匹配。
+
+    类型约束（维护者 2026-12-01）：与任何已有 prefix/suffix 同形的词素，
+    不得作为 root 参与切分（`ment` vs `-ment`、`nes`/`abs` 这类误切源头）。
+    """
+    rows = [dict(r) for r in con.execute("select id,type,form,extra_json from entries")]
+    affix_forms: set[str] = set()
+    for r in rows:
+        if r["type"] not in ("prefix", "suffix"):
+            continue
+        affix_forms.add(str(r["form"]).strip().strip("-").lower())
+        try:
+            for v in json.loads(r["extra_json"] or "{}").get("variants", []) or []:
+                affix_forms.add(str(v).strip().strip("-").lower())
+        except Exception:
+            pass
+
     items: list[tuple[str, str, str]] = []
-    for row in con.execute("select id,type,form,extra_json from entries"):
+    for row in rows:
         forms = [row["form"]]
         try:
             extra = json.loads(row["extra_json"] or "{}")
@@ -67,6 +83,8 @@ def load_catalog(con: sqlite3.Connection) -> list[tuple[str, str, str]]:
             f = str(f).strip().strip("-").lower()
             if len(f) < 2 or " " in f or not f.isalpha():
                 continue
+            if row["type"] == "root" and f in affix_forms:
+                continue  # 类型约束：与词缀同形者不得当 root
             items.append((f, row["id"], row["type"]))
     # 去重，保留最长
     seen: dict[tuple[str, str], str] = {}
@@ -118,6 +136,24 @@ def segment(word: str, catalog: list[tuple[str, str, str]]) -> tuple[list[dict],
             merged.append(p)
     coverage = matched / max(len(low), 1)
     return merged, coverage
+
+
+def residue_stats(pieces: list[dict], word: str) -> tuple[int, int, float]:
+    """未匹配片段（link）的最长长度、总长度、占词长比例。"""
+    links = [p for p in pieces if not p.get("id")]
+    longest = max((len(str(p.get("surface", ""))) for p in links), default=0)
+    total = sum(len(str(p.get("surface", ""))) for p in links)
+    return longest, total, total / max(len(word), 1)
+
+
+def residue_ok(pieces: list[dict], word: str, max_link: int = 3, max_ratio: float = 0.30) -> tuple[bool, str]:
+    """最小残留约束：任一未匹配段 ≥3 个字母，或全词残留 ≥ 词长 30%，不发布。"""
+    longest, total, ratio = residue_stats(pieces, word)
+    if longest >= max_link:
+        return False, "单段残留 %d 个字母" % longest
+    if ratio >= max_ratio:
+        return False, "残留占词长 %.0f%%" % (ratio * 100)
+    return True, "ok"
 
 
 def pick_root(pieces: list[dict]) -> str | None:

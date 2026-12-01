@@ -21,8 +21,8 @@
 | biography | n. | 传记 | bio + **graph** + y |
 | geography | n. | 地理学 | geo + **graph** + y |
 | paragraph | n. | 段落 | para + **graph** |
+| allograph |  |  | all + o + **graph** |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
-| adoxography |  |  | ad + oxo + **graph** + y |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | telegraph | n. | 电报 | tele + **graph** |
 | demographic | adj. | 人口统计的 | demo + **graph** + ic |
