@@ -1,0 +1,13 @@
+{
+  "list_name": "Princeton WordNet",
+  "list_version": "3.0",
+  "license": "WordNet License (Princeton University)",
+  "license_url": "https://wordnet.princeton.edu/license-and-commercial-use",
+  "source_url": "https://wordnetcode.princeton.edu/3.0/WNdb-3.0.tar.gz",
+  "retrieved_at": "2026-12-01",
+  "raw_lemmas": 149229,
+  "total_words": 68251,
+  "filter": "lowercase ASCII only, ^[a-z][a-z'\\-]{0,40}$, no multiword phrases, no proper nouns",
+  "file": "data/wordlists/master.txt",
+  "generated_by": "scripts/build_wordlist.py"
+}
