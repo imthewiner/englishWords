@@ -1,8 +1,8 @@
 {
   "db": "data/db/etymology.db",
-  "words": 18815,
+  "words": 18385,
   "failed": 522,
-  "failed_pct": 2.77,
+  "failed_pct": 2.84,
   "by_gate": {
     "无 root": 251,
     "锚定门": 202,

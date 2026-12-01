@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| cartwright | name |  | cart + **wright** |
 | shipwright | noun |  | ship + **wright** |
 | wagonwright | noun |  | wagon + **wright** |
-| waggonwright | noun |  | waggon + **wright** |
 
 ## 证据原文
 

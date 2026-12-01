@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | thirsty | adj |  | **thirst** + y |
 | thirster | noun |  | **thirst** + er |
-| bloodthirsty | adj |  | blood + **thirst** + y |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,7 +33,6 @@
 | crosshatch | noun |  | **cross** + hatch |
 | crosspiece | noun |  | **cross** + piece |
 | crossbench | noun |  | **cross** + bench |
-| crossbones | noun |  | **cross** + bone + s |
 | crossbencher | noun |  | **cross** + bench + er |
 | crosscurrent | noun |  | **cross** + current |
 

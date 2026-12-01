@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | haired | adj |  | **hair** + ed |
 | hairdo | noun |  | **hair** + do |
-| hairnet | noun |  | **hair** + net |
 | hairless | adj |  | **hair** + less |
 | hairlike | adj |  | **hair** + like |
 | hairlessness | noun |  | **hair** + less + ness |

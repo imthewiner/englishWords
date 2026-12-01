@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（86）
+## 相关单词（84）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,7 +34,6 @@
 | outdraw | verb |  | **out** + draw |
 | outflow | noun |  | **out** + flow |
 | outgrow | verb |  | **out** + grow |
-| outlook | noun |  | **out** + look |
 | outplay | verb |  | **out** + play |
 | outrank | verb |  | **out** + rank |
 | outside | noun |  | **out** + side |
@@ -42,7 +41,6 @@
 | outstay | verb |  | **out** + stay |
 | outvote | verb |  | **out** + vote |
 | outwork | verb |  | **out** + work |
-| outspan | verb |  | **out** + span |
 | outdoor | adj |  | **out** + door |
 | outpace | verb |  | **out** + pace |
 | outrage | noun |  | **out** + rage |

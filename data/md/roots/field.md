@@ -9,17 +9,15 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | fielder | noun |  | **field** + er |
 | infield | verb |  | in + **field** |
 | midfield | noun |  | mid + **field** |
-| minefield | noun |  | mine + **field** |
 | fieldsman | noun |  | **field** + s + man |
 | fieldfare | noun |  | **field** + fare |
-| wheatfield | noun |  | wheat + **field** |
 | grainfield | noun |  | grain + **field** |
 | battlefield | noun |  | battle + **field** |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | forever | adv |  | for + **ever** |
 | evermore | adv |  | **ever** + more |
 | wheresoever | conj |  | where + so + **ever** |
-| forevermore | adv |  | for + **ever** + more |
 | whatever | noun |  | what + **ever** |
 | whatsoever | det |  | what + so + **ever** |
 

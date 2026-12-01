@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | unlash | verb |  | un + **lash** |
 | lashing | noun |  | **lash** + ing |
 | backlash | noun |  | back + **lash** |
-| whiplash | noun |  | whip + **lash** |
 
 ## 证据原文
 

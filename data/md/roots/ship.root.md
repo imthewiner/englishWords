@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | shipwreck | noun |  | **ship** + wreck |
 | shipwright | noun |  | **ship** + wright |
 | partnership | noun |  | partner + **ship** |
-| shipbuilding | noun |  | **ship** + building |
 
 ## 证据原文
 

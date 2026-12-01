@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,6 @@
 | washing | noun |  | **wash** + ing |
 | washtub | noun |  | **wash** + tub |
 | washable | noun |  | **wash** + able |
-| washhouse | noun |  | **wash** + house |
-| dishwashing | noun |  | dish + **wash** + ing |
 
 ## 证据原文
 

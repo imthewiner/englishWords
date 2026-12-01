@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | bipartite | adj |  | bi + **part** + ite |
 | forepart | noun |  | fore + **part** |
 | underpart | verb |  | under + **part** |
-| counterpart | noun |  | counter + **part** |
 
 ## 证据原文
 

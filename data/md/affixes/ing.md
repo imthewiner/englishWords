@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（423）
+## 相关单词（419）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -234,7 +234,6 @@
 | wavering | adj |  | waver + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
-| farseeing | adj |  | farsee + **ing** |
 | belonging | noun |  | belong + **ing** |
 | reckoning | verb |  | reckon + **ing** |
 | listening | adj |  | listen + **ing** |
@@ -347,7 +346,6 @@
 | unaffecting | adj |  | unaffect + **ing** |
 | christening | noun |  | christen + **ing** |
 | forecasting | noun |  | forecast + **ing** |
-| cornhusking | noun |  | cornhusk + **ing** |
 | teetotaling | adj |  | teetotal + **ing** |
 | accordingly |  |  | accord + **ing** + ly |
 | appallingly | adv |  | appall + **ing** + ly |
@@ -380,7 +378,6 @@
 | unappealing | adj |  | un + appeal + **ing** |
 | undemanding | adj |  | un + demand + **ing** |
 | unfaltering | adj |  | un + falter + **ing** |
-| dishwashing | noun |  | dish + wash + **ing** |
 | hardworking | adj |  | hard + work + **ing** |
 | woodworking | noun |  | wood + work + **ing** |
 | shoplifting | noun |  | shoplift + **ing** |
@@ -420,7 +417,6 @@
 | unfalteringly | adv |  | un + falter + **ing** + ly |
 | unquestioning | adj |  | un + question + **ing** |
 | unthreatening | adj |  | un + threat + en + **ing** |
-| strikebreaking | verb |  | strikebreak + **ing** |
 | disgustingness | noun |  | dis + gust + **ing** + ness |
 | embarrassingly | adv |  | embarrass + **ing** + ly |
 | entertainingly | adv |  | entertain + **ing** + ly |

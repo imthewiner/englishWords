@@ -9,16 +9,14 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | carter | noun |  | **cart** + er |
 | carting | verb |  | **cart** + ing |
 | cartload | noun |  | **cart** + load |
-| carthorse | noun |  | **cart** + horse |
 | cartwheel | noun |  | **cart** + wheel |
-| cartwright | name |  | **cart** + wright |
 
 ## 证据原文
 

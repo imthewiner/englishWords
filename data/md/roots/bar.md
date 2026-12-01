@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,11 +18,9 @@
 | barite | noun |  | **bar** + ite |
 | isobar | noun |  | iso + **bar** |
 | minibar | noun |  | mini + **bar** |
-| barkeep | noun |  | **bar** + keep |
 | microbar | noun |  | micro + **bar** |
 | crossbar | noun |  | cross + **bar** |
 | handlebar | noun |  | handle + **bar** |
-| barkeeper | noun |  | **bar** + keeper |
 | bartender | noun |  | **bar** + tender |
 
 ## 证据原文

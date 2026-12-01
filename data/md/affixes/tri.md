@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -46,7 +46,6 @@
 | trinucleated | adj |  | **tri** + nucleated |
 | triglyceride | noun |  | **tri** + glyceride |
 | tripinnatifid |  |  | **tri** + pinnatifid |
-| tricentennial | noun |  | **tri** + centennial |
 | triangularity | noun |  | **tri** + angular + ity |
 | trisaccharide | noun |  | **tri** + saccharide |
 | tribromoethanol | noun |  | **tri** + bromo + ethanol |

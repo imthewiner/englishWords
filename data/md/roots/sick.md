@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sicken | verb |  | **sick** + en |
 | sickly | adj |  | **sick** + ly |
-| seasick | adj |  | sea + **sick** |
 | sickish | adj |  | **sick** + ish |
 | sickness | noun |  | **sick** + ness |
 | sickening | verb |  | **sick** + en + ing |

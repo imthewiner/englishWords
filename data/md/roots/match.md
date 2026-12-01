@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,7 @@
 | rematch | noun |  | re + **match** |
 | mismatch | verb |  | mis + **match** |
 | outmatch | verb |  | out + **match** |
-| matchbook | noun |  | **match** + book |
 | matchless | adj |  | **match** + less |
-| matchmaker | noun |  | **match** + maker |
 | matchmaking | noun |  | **match** + making |
 
 ## 证据原文

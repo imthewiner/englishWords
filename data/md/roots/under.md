@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（67）
+## 相关单词（66）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | undergo | verb |  | **under** + go |
 | underlie | verb |  | **under** + lie |
 | underlay | verb |  | **under** + lay |
-| underway | adv |  | **under** + way |
 | underlip | noun |  | **under** + lip |
 | underbid | verb |  | **under** + bid |
 | undercut | noun |  | **under** + cut |

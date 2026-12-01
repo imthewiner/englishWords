@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | shameful | adj |  | **shame** + ful |
 | shameless | adj |  | **shame** + less |
-| shamefaced | adj |  | **shame** + fac + ed |
 | shamefully | adv |  | **shame** + ful + ly |
 | shamelessly | adv |  | **shame** + less + ly |
 | shamefulness | noun |  | **shame** + ful + ness |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（1485）
+## 相关单词（1484）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -652,7 +652,6 @@
 | wakefulness | noun |  | wake + ful + **ness** |
 | wishfulness | noun |  | wish + ful + **ness** |
 | zestfulness | noun |  | zest + ful + **ness** |
-| seasickness | noun |  | seasick + **ness** |
 | wretchedness | noun |  | wretched + **ness** |
 | cheerfulness | noun |  | cheerful + **ness** |
 | faithfulness | noun |  | faithful + **ness** |

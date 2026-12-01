@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | enroll | verb |  | en + **roll** |
-| payroll | noun |  | pay + **roll** |
 | rolling | adj |  | **roll** + ing |
 | bankroll | noun |  | bank + **roll** |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | lawlessness | noun |  | **law** + less + ness |
 | scofflaw | noun |  | scoff + **law** |
 | lawmaker | noun |  | **law** + maker |
-| lawmaking | noun |  | **law** + making |
 | lawbreaker | noun |  | **law** + breaker |
 
 ## 证据原文

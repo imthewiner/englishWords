@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,6 @@
 | parasail | noun |  | para + **sail** |
 | foresail | noun |  | fore + **sail** |
 | mainsail | noun |  | main + **sail** |
-| sailcloth | noun |  | **sail** + cloth |
-| sailmaker | noun |  | **sail** + maker |
 
 ## 证据原文
 

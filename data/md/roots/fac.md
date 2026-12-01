@@ -13,7 +13,7 @@
 3. 拉丁 facere
 4. 英语 -fect / -fic
 
-## 相关单词（26）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -41,7 +41,6 @@
 | counterfactuality | noun |  | counter + **fact** + ual + ity |
 | traffic | noun |  | tra + f + **fic** |
 | microfiche | noun |  | micro + **fic** + he |
-| shamefaced | adj |  | shame + **fac** + ed |
 | trafficator | noun |  | tra + f + **fic** + ator |
 
 ## 证据原文

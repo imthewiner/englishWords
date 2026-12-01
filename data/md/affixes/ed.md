@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（278）
+## 相关单词（274）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -218,8 +218,6 @@
 | gauntleted | adj |  | gauntlet + **ed** |
 | forehanded | adj |  | forehand + **ed** |
 | abstracted |  |  | abstract + **ed** |
-| backhanded | adj |  | back + hand + **ed** |
-| shamefaced | adj |  | shame + fac + **ed** |
 | accustomed |  |  | accustom + **ed** |
 | dejectedly | adv |  | deject + **ed** + ly |
 | overhanded | verb |  | over + hand + **ed** |
@@ -242,7 +240,6 @@
 | pantalooned | adj |  | pantaloon + **ed** |
 | extraverted | adj |  | extravert + **ed** |
 | extroverted | verb |  | extrovert + **ed** |
-| splayfooted | adj |  | splay + foot + **ed** |
 | autographed | adj |  | auto + graph + **ed** |
 | bewhiskered | adj |  | be + whisker + **ed** |
 | caparisoned | adj |  | caparison + **ed** |
@@ -261,7 +258,6 @@
 | whitewashed | verb |  | whitewash + **ed** |
 | accomplished |  |  | accomplish + **ed** |
 | habilimented | adj |  | habiliment + **ed** |
-| crackbrained | adj |  | crack + brain + **ed** |
 | abstractedly |  |  | abstract + **ed** + ly |
 | battlemented | adj |  | battle + ment + **ed** |
 | dejectedness | noun |  | deject + **ed** + ness |

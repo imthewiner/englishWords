@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（33）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | counterplan | noun |  | **counter** + plan |
 | counterblow | noun |  | **counter** + blow |
 | countermove | noun |  | **counter** + move |
-| counterpart | noun |  | **counter** + part |
 | counterplay | noun |  | **counter** + play |
 | counterfoil | noun |  | **counter** + foil |
 | countersuit | noun |  | **counter** + suit |

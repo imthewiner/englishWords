@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | farming | noun |  | **farm** + ing |
-| farmhand | noun |  | **farm** + hand |
 | farmland | noun |  | **farm** + land |
-| farmstead | noun |  | **farm** + stead |
 
 ## 证据原文
 

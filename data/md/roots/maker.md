@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,12 +17,9 @@
 | bookmaker | noun |  | book + **maker** |
 | kingmaker | noun |  | king + **maker** |
 | ropemaker | noun |  | rope + **maker** |
-| sailmaker | noun |  | sail + **maker** |
 | automaker | noun |  | auto + **maker** |
 | bootmaker | noun |  | boot + **maker** |
 | filmmaker | noun |  | film + **maker** |
-| matchmaker | noun |  | match + **maker** |
-| steelmaker | noun |  | steel + **maker** |
 | shirtmaker | noun |  | shirt + **maker** |
 | cabinetmaker | noun |  | cabinet + **maker** |
 

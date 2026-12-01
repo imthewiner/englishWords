@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,6 @@
 | rooftop | noun |  | roof + **top** |
 | topcoat | noun |  | **top** + coat |
 | topsail | noun |  | **top** + sail |
-| topsoil | noun |  | **top** + soil |
-| treetop | noun |  | tree + **top** |
 | desktop | noun |  | desk + **top** |
 
 ## 证据原文

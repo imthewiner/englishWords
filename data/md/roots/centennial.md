@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bicentennial | adj |  | bi + **centennial** |
 | centennially | adv |  | **centennial** + ly |
-| tricentennial | noun |  | tri + **centennial** |
 | semicentennial | adj |  | semi + **centennial** |
 | sesquicentennial | adj |  | sesqui + **centennial** |
 

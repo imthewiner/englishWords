@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | churchyard | noun |  | **church** + yard |
 | churchgoer | noun |  | **church** + goer |
 | interchurch | adj |  | inter + **church** |
-| churchwarden | noun |  | **church** + warden |
 
 ## 证据原文
 

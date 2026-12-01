@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | wrongful | adj |  | **wrong** + ful |
 | wrongness | noun |  | **wrong** + ness |
 | wrongdoer | noun |  | **wrong** + do + er |
-| wrongdoing | noun |  | **wrong** + doing |
 
 ## 证据原文
 

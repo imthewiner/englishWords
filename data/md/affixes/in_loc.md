@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（399）
+## 相关单词（398）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -108,7 +108,6 @@
 | imperfect | adj |  | **im** + perfect |
 | incertain | adj |  | **in** + certain |
 | indispose | verb |  | **in** + dispose |
-| innersole | noun |  | **in** + ner + sole |
 | illegible | adj |  | **il** + leg + ible |
 | illicitly | adv |  | **il** + licit + ly |
 | illogical | adj |  | **il** + log + ic + al |

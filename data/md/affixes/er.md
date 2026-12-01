@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（697）
+## 相关单词（694）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -446,11 +446,8 @@
 | softener | noun |  | soften + **er** |
 | switcher | noun |  | switch + **er** |
 | waggoner | noun |  | waggon + **er** |
-| seafarer | noun |  | sea + far + **er** |
-| wayfarer | noun |  | way + far + **er** |
 | ambusher | noun |  | ambush + **er** |
 | anointer | noun |  | anoint + **er** |
-| anteater | noun |  | ant + eat + **er** |
 | badgerer | noun |  | badger + **er** |
 | barterer | noun |  | barter + **er** |
 | bellower | noun |  | bellow + **er** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（73）
+## 相关单词（70）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | raftman | noun |  | raft + **man** |
 | jazzman | noun |  | jazz + **man** |
 | oarsman | noun |  | oar + s + **man** |
-| waterman | noun |  | water + **man** |
 | liegeman | noun |  | liege + **man** |
 | linksman | noun |  | links + **man** |
 | hotelman | noun |  | hotel + **man** |
@@ -74,7 +73,6 @@
 | laundryman | noun |  | laundry + **man** |
 | militiaman | noun |  | militia + **man** |
 | hardwareman | noun |  | hardware + **man** |
-| deliveryman | noun |  | delivery + **man** |
 | draughtsman | noun |  | draughts + **man** |
 | assemblyman | noun |  | assembly + **man** |
 | congressman | noun |  | con + gress + **man** |
@@ -82,7 +80,6 @@
 | newspaperman | noun |  | newspaper + **man** |
 | artilleryman | noun |  | artillery + **man** |
 | committeeman | noun |  | committee + **man** |
-| frontiersman | noun |  | frontiers + **man** |
 | warehouseman | noun |  | ware + house + **man** |
 | coastguardsman | noun |  | coastguard + s + **man** |
 | plainclothesman | noun |  | plainclothes + **man** |

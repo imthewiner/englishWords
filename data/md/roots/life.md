@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | lifelessness | noun |  | **life** + less + ness |
 | wildlife | noun |  | wild + **life** |
 | afterlife | noun |  | after + **life** |
-| lifeblood | noun |  | **life** + blood |
 | lifeguard | noun |  | **life** + guard |
 
 ## 证据原文

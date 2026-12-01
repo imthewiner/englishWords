@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | jackass | verb |  | **jack** + ass |
 | blackjack | noun |  | black + **jack** |
-| jackhammer | noun |  | **jack** + hammer |
 
 ## 证据原文
 

@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lamplit | adj |  | **lamp** + lit |
-| lamplight | noun |  | **lamp** + light |
 | lampblack | noun |  | **lamp** + black |
 
 ## 证据原文

@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | penman | noun |  | **pen** + man |
-| pigpen | noun |  | pig + **pen** |
 | bullpen | noun |  | bull + **pen** |
 | penlight | noun |  | **pen** + light |
 | penmanship | noun |  | **pen** + manship |

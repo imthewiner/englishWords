@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（261）
+## 相关单词（260）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,7 +32,6 @@
 | devilment | noun |  | devil + **ment** |
 | amusement | noun |  | amuse + **ment** |
 | amazement | noun |  | amaze + **ment** |
-| atonement | noun |  | atone + **ment** |
 | enjoyment | noun |  | enjoy + **ment** |
 | endowment | noun |  | endow + **ment** |
 | catchment | noun |  | catch + **ment** |

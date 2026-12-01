@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（135）
+## 相关单词（131）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -73,7 +73,6 @@
 | hangman | noun |  | hang + **man** |
 | lineman | noun |  | line + **man** |
 | maltman | noun |  | malt + **man** |
-| mankind | name |  | **man** + kind |
 | milkman | noun |  | milk + **man** |
 | newsman | noun |  | news + **man** |
 | plowman | noun |  | plow + **man** |
@@ -83,7 +82,6 @@
 | yardman | noun |  | yard + **man** |
 | kinsman | noun |  | kin + s + **man** |
 | boatman | noun |  | boat + **man** |
-| frogman | noun |  | frog + **man** |
 | bushman | noun |  | bush + **man** |
 | crewman | noun |  | crew + **man** |
 | doorman | noun |  | door + **man** |
@@ -109,7 +107,6 @@
 | placeman | noun |  | place + **man** |
 | rifleman | noun |  | rifle + **man** |
 | salesman | noun |  | sales + **man** |
-| mandrill | noun |  | **man** + drill |
 | seamanly | adj |  | sea + **man** + ly |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
@@ -145,7 +142,6 @@
 | statesmanly | adj |  | state + s + **man** + ly |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
 | aircraftsman | noun |  | aircraft + s + **man** |
-| manslaughter | noun |  | **man** + slaughter |
 | chairmanship | noun |  | chair + **man** + ship |
 | salesmanship | noun |  | sales + **man** + ship |
 | privateersman | noun |  | privateer + s + **man** |

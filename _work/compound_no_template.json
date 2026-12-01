@@ -1,0 +1,5950 @@
+{
+  "count": 1189,
+  "words": [
+    {
+      "word": "acceptability",
+      "parts": "accept + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "adaptability",
+      "parts": "adapt + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "addend",
+      "parts": "add + end",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterbirth",
+      "parts": "after + birth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftercare",
+      "parts": "after + care",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterdamp",
+      "parts": "after + damp",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterdeck",
+      "parts": "after + deck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftereffect",
+      "parts": "after + effect",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterimage",
+      "parts": "after + image",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterlife",
+      "parts": "after + life",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afternoon",
+      "parts": "after + noon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterpiece",
+      "parts": "after + piece",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftershaft",
+      "parts": "after + shaft",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftertaste",
+      "parts": "after + taste",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterthought",
+      "parts": "after + thought",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agelong",
+      "parts": "age + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agoraphobia",
+      "parts": "agora + phobia",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agoraphobic",
+      "parts": "agora + phobic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agreeability",
+      "parts": "agree + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airbrush",
+      "parts": "air + brush",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aircraftsman",
+      "parts": "aircraft + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "airdrome",
+      "parts": "air + drome",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airfoil",
+      "parts": "air + foil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airman",
+      "parts": "air + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airsickness",
+      "parts": "air + sickness",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airstrip",
+      "parts": "air + strip",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airway",
+      "parts": "air + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "alterability",
+      "parts": "alter + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ambrosian",
+      "parts": "ambrosia + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "ameban",
+      "parts": "ameba + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "anglerfish",
+      "parts": "angler + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "answerability",
+      "parts": "answer + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "apathy",
+      "parts": "a + path + y",
+      "kinds": "link+morpheme+link"
+    },
+    {
+      "word": "aqualung",
+      "parts": "aqua + lung",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aquaphobic",
+      "parts": "aqua + phobic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aquaplane",
+      "parts": "aqua + plane",
+      "kinds": "root+root"
+    },
+    {
+      "word": "archangel",
+      "parts": "arch + angel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "archbishop",
+      "parts": "arch + bishop",
+      "kinds": "root+root"
+    },
+    {
+      "word": "archduke",
+      "parts": "arch + duke",
+      "kinds": "root+root"
+    },
+    {
+      "word": "archpriest",
+      "parts": "arch + priest",
+      "kinds": "root+root"
+    },
+    {
+      "word": "armchair",
+      "parts": "arm + chair",
+      "kinds": "root+root"
+    },
+    {
+      "word": "armpit",
+      "parts": "arm + pit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "artwork",
+      "parts": "art + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "attainability",
+      "parts": "attain + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "attract",
+      "parts": "at + tract",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "audiometric",
+      "parts": "audio + metric",
+      "kinds": "root+root"
+    },
+    {
+      "word": "audiovisual",
+      "parts": "audio + visual",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autoantibody",
+      "parts": "auto + antibody",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autobus",
+      "parts": "auto + bus",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autocue",
+      "parts": "auto + cue",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autogenesis",
+      "parts": "auto + genesis",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autogenetic",
+      "parts": "auto + genetic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "autograph",
+      "parts": "auto + graph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "automaker",
+      "parts": "auto + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "automatic",
+      "parts": "auto + mat + ic",
+      "kinds": "morpheme+link+morpheme"
+    },
+    {
+      "word": "autotrophic",
+      "parts": "auto + trophic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backbeat",
+      "parts": "back + beat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backbite",
+      "parts": "back + bite",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backcross",
+      "parts": "back + cross",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backdoor",
+      "parts": "back + door",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backdrop",
+      "parts": "back + drop",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backhand",
+      "parts": "back + hand",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backlash",
+      "parts": "back + lash",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backrest",
+      "parts": "back + rest",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backroom",
+      "parts": "back + room",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backseat",
+      "parts": "back + seat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backtrack",
+      "parts": "back + track",
+      "kinds": "root+root"
+    },
+    {
+      "word": "backwards",
+      "parts": "backward + s",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "bagman",
+      "parts": "bag + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bakeshop",
+      "parts": "bake + shop",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ballcock",
+      "parts": "ball + cock",
+      "kinds": "root+root"
+    },
+    {
+      "word": "baneberry",
+      "parts": "bane + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bankbook",
+      "parts": "bank + book",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bankroll",
+      "parts": "bank + roll",
+      "kinds": "root+root"
+    },
+    {
+      "word": "barleycorn",
+      "parts": "barley + corn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "barnstorm",
+      "parts": "barn + storm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bartender",
+      "parts": "bar + tender",
+      "kinds": "root+root"
+    },
+    {
+      "word": "baseball",
+      "parts": "base + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "basketball",
+      "parts": "basket + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bathhouse",
+      "parts": "bath + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "battlefield",
+      "parts": "battle + field",
+      "kinds": "root+root"
+    },
+    {
+      "word": "battlefront",
+      "parts": "battle + front",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bayberry",
+      "parts": "bay + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "beachball",
+      "parts": "beach + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "beachfront",
+      "parts": "beach + front",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bearberry",
+      "parts": "bear + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bedbug",
+      "parts": "bed + bug",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bedside",
+      "parts": "bed + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "beefburger",
+      "parts": "beef + burger",
+      "kinds": "root+root"
+    },
+    {
+      "word": "beeswax",
+      "parts": "bee + s + wax",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "bellman",
+      "parts": "bell + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bellyband",
+      "parts": "belly + band",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bellybutton",
+      "parts": "belly + button",
+      "kinds": "root+root"
+    },
+    {
+      "word": "benchmark",
+      "parts": "bench + mark",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bendability",
+      "parts": "bend + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bigwig",
+      "parts": "big + wig",
+      "kinds": "root+root"
+    },
+    {
+      "word": "binaural",
+      "parts": "bin + aural",
+      "kinds": "root+root"
+    },
+    {
+      "word": "birdlime",
+      "parts": "bird + lime",
+      "kinds": "root+root"
+    },
+    {
+      "word": "birthplace",
+      "parts": "birth + place",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackbody",
+      "parts": "black + body",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackcap",
+      "parts": "black + cap",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackfly",
+      "parts": "black + fly",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackhead",
+      "parts": "black + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackjack",
+      "parts": "black + jack",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blacktail",
+      "parts": "black + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blackthorn",
+      "parts": "black + thorn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blameworthy",
+      "parts": "blame + worthy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blindside",
+      "parts": "blind + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blindworm",
+      "parts": "blind + worm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blockhead",
+      "parts": "block + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bloodmobile",
+      "parts": "blood + mobile",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blowfish",
+      "parts": "blow + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "blueberry",
+      "parts": "blue + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "boardroom",
+      "parts": "board + room",
+      "kinds": "root+root"
+    },
+    {
+      "word": "boatload",
+      "parts": "boat + load",
+      "kinds": "root+root"
+    },
+    {
+      "word": "boatman",
+      "parts": "boat + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bodybuilder",
+      "parts": "body + builder",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bodybuilding",
+      "parts": "body + building",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bologram",
+      "parts": "bolo + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bolometric",
+      "parts": "bolo + metric",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bombproof",
+      "parts": "bomb + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bonefish",
+      "parts": "bone + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bookmaker",
+      "parts": "book + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bootmaker",
+      "parts": "boot + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bottleneck",
+      "parts": "bottle + neck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bowman",
+      "parts": "bow + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bowstring",
+      "parts": "bow + string",
+      "kinds": "root+root"
+    },
+    {
+      "word": "boyfriend",
+      "parts": "boy + friend",
+      "kinds": "root+root"
+    },
+    {
+      "word": "brakeman",
+      "parts": "brake + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breadbasket",
+      "parts": "bread + basket",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breadbox",
+      "parts": "bread + box",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breadstick",
+      "parts": "bread + stick",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breakability",
+      "parts": "break + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breakaway",
+      "parts": "break + away",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breastfeed",
+      "parts": "breast + feed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "breastplate",
+      "parts": "breast + plate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "brickwork",
+      "parts": "brick + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bridesmaid",
+      "parts": "bride + s + maid",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "bridgehead",
+      "parts": "bridge + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bridgework",
+      "parts": "bridge + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bristletail",
+      "parts": "bristle + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "broadcast",
+      "parts": "broad + cast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "buckthorn",
+      "parts": "buck + thorn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bulkhead",
+      "parts": "bulk + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bulletproof",
+      "parts": "bullet + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bullpen",
+      "parts": "bull + pen",
+      "kinds": "root+root"
+    },
+    {
+      "word": "bunkmate",
+      "parts": "bunk + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "burglarproof",
+      "parts": "burglar + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "burnability",
+      "parts": "burn + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "burnt",
+      "parts": "burn + t",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "bushman",
+      "parts": "bush + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "businessman",
+      "parts": "business + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "busman",
+      "parts": "bus + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "busybody",
+      "parts": "busy + body",
+      "kinds": "root+root"
+    },
+    {
+      "word": "butterfat",
+      "parts": "butter + fat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "buttermilk",
+      "parts": "butter + milk",
+      "kinds": "root+root"
+    },
+    {
+      "word": "buzzword",
+      "parts": "buzz + word",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cabinetmaker",
+      "parts": "cabinet + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cabinetwork",
+      "parts": "cabinet + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cabman",
+      "parts": "cab + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "campmate",
+      "parts": "camp + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "capable",
+      "parts": "cap + able",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "cardboard",
+      "parts": "card + board",
+      "kinds": "root+root"
+    },
+    {
+      "word": "caregiver",
+      "parts": "care + giver",
+      "kinds": "root+root"
+    },
+    {
+      "word": "carload",
+      "parts": "car + load",
+      "kinds": "root+root"
+    },
+    {
+      "word": "carriageway",
+      "parts": "carriage + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cartload",
+      "parts": "cart + load",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cartwheel",
+      "parts": "cart + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "catcall",
+      "parts": "cat + call",
+      "kinds": "root+root"
+    },
+    {
+      "word": "catchphrase",
+      "parts": "catch + phrase",
+      "kinds": "root+root"
+    },
+    {
+      "word": "catkin",
+      "parts": "cat + kin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "centerpiece",
+      "parts": "center + piece",
+      "kinds": "root+root"
+    },
+    {
+      "word": "chairlift",
+      "parts": "chair + lift",
+      "kinds": "root+root"
+    },
+    {
+      "word": "chairman",
+      "parts": "chair + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "changeability",
+      "parts": "change + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cheeseburger",
+      "parts": "cheese + burger",
+      "kinds": "root+root"
+    },
+    {
+      "word": "chessman",
+      "parts": "chess + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "childbirth",
+      "parts": "child + birth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "childproof",
+      "parts": "child + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "chinaware",
+      "parts": "china + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "chopstick",
+      "parts": "chop + stick",
+      "kinds": "root+root"
+    },
+    {
+      "word": "churchgoer",
+      "parts": "church + goer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "churchyard",
+      "parts": "church + yard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "citywide",
+      "parts": "city + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "clansman",
+      "parts": "clan + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "clanswoman",
+      "parts": "clan + s + woman",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "clayware",
+      "parts": "clay + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "clockwork",
+      "parts": "clock + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coachman",
+      "parts": "coach + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coachwhip",
+      "parts": "coach + whip",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coastguard",
+      "parts": "coast + guard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coastward",
+      "parts": "coast + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coatdress",
+      "parts": "coat + dress",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cockeyed",
+      "parts": "cock + eyed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cocklebur",
+      "parts": "cockle + bur",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cockscomb",
+      "parts": "cock + s + comb",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "cocksfoot",
+      "parts": "cock + s + foot",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "cocksure",
+      "parts": "cock + sure",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coffeehouse",
+      "parts": "coffee + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "coltsfoot",
+      "parts": "colt + s + foot",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "conduct",
+      "parts": "con + duct",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "contract",
+      "parts": "con + tract",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "cookfire",
+      "parts": "cook + fire",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cookware",
+      "parts": "cook + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "copperplate",
+      "parts": "copper + plate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "copperware",
+      "parts": "copper + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "copycat",
+      "parts": "copy + cat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "copyright",
+      "parts": "copy + right",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cordgrass",
+      "parts": "cord + grass",
+      "kinds": "root+root"
+    },
+    {
+      "word": "corkscrew",
+      "parts": "cork + screw",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counteract",
+      "parts": "counter + act",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counteraction",
+      "parts": "counter + action",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterblow",
+      "parts": "counter + blow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterchallenge",
+      "parts": "counter + challenge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countercharge",
+      "parts": "counter + charge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countercheck",
+      "parts": "counter + check",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterclaim",
+      "parts": "counter + claim",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countercurrent",
+      "parts": "counter + current",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterfactual",
+      "parts": "counter + factual",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterfire",
+      "parts": "counter + fire",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterfoil",
+      "parts": "counter + foil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterglow",
+      "parts": "counter + glow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countermarch",
+      "parts": "counter + march",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countermine",
+      "parts": "counter + mine",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countermove",
+      "parts": "counter + move",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counteroffer",
+      "parts": "counter + offer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterplay",
+      "parts": "counter + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterplot",
+      "parts": "counter + plot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterpoint",
+      "parts": "counter + point",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterpoison",
+      "parts": "counter + poison",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterpunch",
+      "parts": "counter + punch",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countershot",
+      "parts": "counter + shot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countersign",
+      "parts": "counter + sign",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countersink",
+      "parts": "counter + sink",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterspy",
+      "parts": "counter + spy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterstain",
+      "parts": "counter + stain",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterstrike",
+      "parts": "counter + strike",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countersuit",
+      "parts": "counter + suit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterterror",
+      "parts": "counter + terror",
+      "kinds": "root+root"
+    },
+    {
+      "word": "counterweight",
+      "parts": "counter + weight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countrywide",
+      "parts": "country + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "countywide",
+      "parts": "county + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cowherd",
+      "parts": "cow + herd",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cowhouse",
+      "parts": "cow + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cracksman",
+      "parts": "crack + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "creaseproof",
+      "parts": "crease + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "creditworthy",
+      "parts": "credit + worthy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crewman",
+      "parts": "crew + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crossbar",
+      "parts": "cross + bar",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crossbench",
+      "parts": "cross + bench",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crossbreed",
+      "parts": "cross + breed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosscurrent",
+      "parts": "cross + current",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosscut",
+      "parts": "cross + cut",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crossfire",
+      "parts": "cross + fire",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosshatch",
+      "parts": "cross + hatch",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosspiece",
+      "parts": "cross + piece",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crossruff",
+      "parts": "cross + ruff",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosstown",
+      "parts": "cross + town",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosswalk",
+      "parts": "cross + walk",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crosswind",
+      "parts": "cross + wind",
+      "kinds": "root+root"
+    },
+    {
+      "word": "crybaby",
+      "parts": "cry + baby",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cryesthesia",
+      "parts": "cry + esthesia",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cufflink",
+      "parts": "cuff + link",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cupboard",
+      "parts": "cup + board",
+      "kinds": "root+root"
+    },
+    {
+      "word": "curbside",
+      "parts": "curb + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "cutthroat",
+      "parts": "cut + throat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dairyman",
+      "parts": "dairy + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dateline",
+      "parts": "date + line",
+      "kinds": "root+root"
+    },
+    {
+      "word": "daylong",
+      "parts": "day + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "deadbolt",
+      "parts": "dead + bolt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "deadlock",
+      "parts": "dead + lock",
+      "kinds": "root+root"
+    },
+    {
+      "word": "deathtrap",
+      "parts": "death + trap",
+      "kinds": "root+root"
+    },
+    {
+      "word": "demographic",
+      "parts": "demo + graph + ic",
+      "kinds": "morpheme+morpheme+morpheme"
+    },
+    {
+      "word": "dependability",
+      "parts": "depend + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "desktop",
+      "parts": "desk + top",
+      "kinds": "root+root"
+    },
+    {
+      "word": "devilfish",
+      "parts": "devil + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dimwit",
+      "parts": "dim + wit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dinnerware",
+      "parts": "dinner + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "discernability",
+      "parts": "discern + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dishcloth",
+      "parts": "dish + cloth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dishware",
+      "parts": "dish + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dishwasher",
+      "parts": "dish + washer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dockside",
+      "parts": "dock + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doctorspeak",
+      "parts": "doctor + speak",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dogfish",
+      "parts": "dog + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doghouse",
+      "parts": "dog + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dogsbody",
+      "parts": "dog + s + body",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "dollarfish",
+      "parts": "dollar + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doomsday",
+      "parts": "doom + s + day",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "doorman",
+      "parts": "door + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doormat",
+      "parts": "door + mat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doornail",
+      "parts": "door + nail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doorstep",
+      "parts": "door + step",
+      "kinds": "root+root"
+    },
+    {
+      "word": "doubleton",
+      "parts": "double + ton",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downcast",
+      "parts": "down + cast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downdraft",
+      "parts": "down + draft",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downfall",
+      "parts": "down + fall",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downgrade",
+      "parts": "down + grade",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downhill",
+      "parts": "down + hill",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downmarket",
+      "parts": "down + market",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downplay",
+      "parts": "down + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downpour",
+      "parts": "down + pour",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downriver",
+      "parts": "down + river",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downscale",
+      "parts": "down + scale",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downsize",
+      "parts": "down + size",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downspin",
+      "parts": "down + spin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downstage",
+      "parts": "down + stage",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downstream",
+      "parts": "down + stream",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downturn",
+      "parts": "down + turn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "downward",
+      "parts": "down + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "draftsperson",
+      "parts": "draft + s + person",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "dragonfly",
+      "parts": "dragon + fly",
+      "kinds": "root+root"
+    },
+    {
+      "word": "drawbridge",
+      "parts": "draw + bridge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "drawn",
+      "parts": "draw + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "dressmaking",
+      "parts": "dress + making",
+      "kinds": "root+root"
+    },
+    {
+      "word": "driftwood",
+      "parts": "drift + wood",
+      "kinds": "root+root"
+    },
+    {
+      "word": "driveway",
+      "parts": "drive + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dropseed",
+      "parts": "drop + seed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "drumhead",
+      "parts": "drum + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "dustman",
+      "parts": "dust + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "earlap",
+      "parts": "ear + lap",
+      "kinds": "root+root"
+    },
+    {
+      "word": "earpiece",
+      "parts": "ear + piece",
+      "kinds": "root+root"
+    },
+    {
+      "word": "earthbound",
+      "parts": "earth + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "earthworm",
+      "parts": "earth + worm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eastbound",
+      "parts": "east + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "echogram",
+      "parts": "echo + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eellike",
+      "parts": "eel + like",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eelworm",
+      "parts": "eel + worm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eightpenny",
+      "parts": "eight + penny",
+      "kinds": "root+root"
+    },
+    {
+      "word": "empathy",
+      "parts": "em + path + y",
+      "kinds": "link+morpheme+link"
+    },
+    {
+      "word": "enamelware",
+      "parts": "enamel + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ergotamine",
+      "parts": "ergot + amine",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ethernet",
+      "parts": "ether + net",
+      "kinds": "root+root"
+    },
+    {
+      "word": "event",
+      "parts": "e + vent",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "expel",
+      "parts": "ex + pel",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "export",
+      "parts": "ex + port",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "extend",
+      "parts": "ex + tend",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "extract",
+      "parts": "ex + tract",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "extracurricular",
+      "parts": "extra + curricular",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extradural",
+      "parts": "extra + dural",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extragalactic",
+      "parts": "extra + galactic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extraordinary",
+      "parts": "extra + ordinary",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extrasensory",
+      "parts": "extra + sensory",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extrasystole",
+      "parts": "extra + systole",
+      "kinds": "root+root"
+    },
+    {
+      "word": "extraterritorial",
+      "parts": "extra + territorial",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eyeball",
+      "parts": "eye + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eyebath",
+      "parts": "eye + bath",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eyeliner",
+      "parts": "eye + liner",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eyeshadow",
+      "parts": "eye + shadow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "eyesore",
+      "parts": "eye + sore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "faceplate",
+      "parts": "face + plate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fanfare",
+      "parts": "fan + fare",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fanlike",
+      "parts": "fan + like",
+      "kinds": "root+root"
+    },
+    {
+      "word": "featherbed",
+      "parts": "feather + bed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "featherweight",
+      "parts": "feather + weight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "feedback",
+      "parts": "feed + back",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fibreglass",
+      "parts": "fibre + glass",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fieldfare",
+      "parts": "field + fare",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fieldsman",
+      "parts": "field + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "filmmaker",
+      "parts": "film + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "firebug",
+      "parts": "fire + bug",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fireman",
+      "parts": "fire + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fireproof",
+      "parts": "fire + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "firestorm",
+      "parts": "fire + storm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "firethorn",
+      "parts": "fire + thorn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fisherman",
+      "parts": "fisher + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fishhook",
+      "parts": "fish + hook",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fishpond",
+      "parts": "fish + pond",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flameproof",
+      "parts": "flame + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flatbread",
+      "parts": "flat + bread",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flatmate",
+      "parts": "flat + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flatware",
+      "parts": "flat + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flatworm",
+      "parts": "flat + worm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "floodlight",
+      "parts": "flood + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flyleaf",
+      "parts": "fly + leaf",
+      "kinds": "root+root"
+    },
+    {
+      "word": "flywheel",
+      "parts": "fly + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fogbound",
+      "parts": "fog + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foodstuff",
+      "parts": "food + stuff",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foolproof",
+      "parts": "fool + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foothill",
+      "parts": "foot + hill",
+      "kinds": "root+root"
+    },
+    {
+      "word": "footman",
+      "parts": "foot + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "footwork",
+      "parts": "foot + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forearm",
+      "parts": "fore + arm",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forebode",
+      "parts": "fore + bode",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forebrain",
+      "parts": "fore + brain",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forecast",
+      "parts": "fore + cast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forecourt",
+      "parts": "fore + court",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foredate",
+      "parts": "fore + date",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foredeck",
+      "parts": "fore + deck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foredoom",
+      "parts": "fore + doom",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forefather",
+      "parts": "fore + father",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forefoot",
+      "parts": "fore + foot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forego",
+      "parts": "fore + go",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreground",
+      "parts": "fore + ground",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forehand",
+      "parts": "fore + hand",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forehead",
+      "parts": "fore + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreknow",
+      "parts": "fore + know",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreknowledge",
+      "parts": "fore + knowledge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreleg",
+      "parts": "fore + leg",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forelimb",
+      "parts": "fore + limb",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forelock",
+      "parts": "fore + lock",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foremast",
+      "parts": "fore + mast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foremilk",
+      "parts": "fore + milk",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foremother",
+      "parts": "fore + mother",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forename",
+      "parts": "fore + name",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forenoon",
+      "parts": "fore + noon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreordain",
+      "parts": "fore + ordain",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreordination",
+      "parts": "fore + ordination",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forepart",
+      "parts": "fore + part",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forepaw",
+      "parts": "fore + paw",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreperson",
+      "parts": "fore + person",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreplay",
+      "parts": "fore + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forequarter",
+      "parts": "fore + quarter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forerunner",
+      "parts": "fore + runner",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foresail",
+      "parts": "fore + sail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foresee",
+      "parts": "fore + see",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreshadow",
+      "parts": "fore + shadow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreshore",
+      "parts": "fore + shore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreshorten",
+      "parts": "fore + shorten",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreshow",
+      "parts": "fore + show",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foresight",
+      "parts": "fore + sight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreskin",
+      "parts": "fore + skin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forestage",
+      "parts": "fore + stage",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forestay",
+      "parts": "fore + stay",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foretaste",
+      "parts": "fore + taste",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foretell",
+      "parts": "fore + tell",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forethought",
+      "parts": "fore + thought",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foretoken",
+      "parts": "fore + token",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foretop",
+      "parts": "fore + top",
+      "kinds": "root+root"
+    },
+    {
+      "word": "forewing",
+      "parts": "fore + wing",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foreword",
+      "parts": "fore + word",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fourpenny",
+      "parts": "four + penny",
+      "kinds": "root+root"
+    },
+    {
+      "word": "foxtail",
+      "parts": "fox + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "freelance",
+      "parts": "free + lance",
+      "kinds": "root+root"
+    },
+    {
+      "word": "freeman",
+      "parts": "free + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "freeware",
+      "parts": "free + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "freewheel",
+      "parts": "free + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "frogmarch",
+      "parts": "frog + march",
+      "kinds": "root+root"
+    },
+    {
+      "word": "frontward",
+      "parts": "front + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "fruitcake",
+      "parts": "fruit + cake",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gainsay",
+      "parts": "gain + say",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gasman",
+      "parts": "gas + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gatepost",
+      "parts": "gate + post",
+      "kinds": "root+root"
+    },
+    {
+      "word": "girlfriend",
+      "parts": "girl + friend",
+      "kinds": "root+root"
+    },
+    {
+      "word": "given",
+      "parts": "give + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "glassware",
+      "parts": "glass + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "globefish",
+      "parts": "globe + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "goatherd",
+      "parts": "goat + herd",
+      "kinds": "root+root"
+    },
+    {
+      "word": "goatsfoot",
+      "parts": "goat + s + foot",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "godmother",
+      "parts": "god + mother",
+      "kinds": "root+root"
+    },
+    {
+      "word": "goldfish",
+      "parts": "gold + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "goofball",
+      "parts": "goof + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "goofproof",
+      "parts": "goof + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grainfield",
+      "parts": "grain + field",
+      "kinds": "root+root"
+    },
+    {
+      "word": "granddaughter",
+      "parts": "grand + daughter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grandfather",
+      "parts": "grand + father",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grandma",
+      "parts": "grand + ma",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grandparent",
+      "parts": "grand + parent",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grandson",
+      "parts": "grand + son",
+      "kinds": "root+root"
+    },
+    {
+      "word": "granduncle",
+      "parts": "grand + uncle",
+      "kinds": "root+root"
+    },
+    {
+      "word": "graniteware",
+      "parts": "granite + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "graphic",
+      "parts": "graph + ic",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "grasshopper",
+      "parts": "grass + hopper",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gravestone",
+      "parts": "grave + stone",
+      "kinds": "root+root"
+    },
+    {
+      "word": "graveyard",
+      "parts": "grave + yard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grayback",
+      "parts": "gray + back",
+      "kinds": "root+root"
+    },
+    {
+      "word": "greaseball",
+      "parts": "grease + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "greaseproof",
+      "parts": "grease + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "greenhorn",
+      "parts": "green + horn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "greenhouse",
+      "parts": "green + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "grown",
+      "parts": "grow + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "guesthouse",
+      "parts": "guest + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gunfight",
+      "parts": "gun + fight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gunfire",
+      "parts": "gun + fire",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gunman",
+      "parts": "gun + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "gunpowder",
+      "parts": "gun + powder",
+      "kinds": "root+root"
+    },
+    {
+      "word": "haircloth",
+      "parts": "hair + cloth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hairdo",
+      "parts": "hair + do",
+      "kinds": "root+root"
+    },
+    {
+      "word": "halftime",
+      "parts": "half + time",
+      "kinds": "root+root"
+    },
+    {
+      "word": "halfway",
+      "parts": "half + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hallmark",
+      "parts": "hall + mark",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handbag",
+      "parts": "hand + bag",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handbell",
+      "parts": "hand + bell",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handbook",
+      "parts": "hand + book",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handlebar",
+      "parts": "handle + bar",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handmaid",
+      "parts": "hand + maid",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handmaiden",
+      "parts": "hand + maiden",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handsaw",
+      "parts": "hand + saw",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handsbreadth",
+      "parts": "hand + s + breadth",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "handwheel",
+      "parts": "hand + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "handwork",
+      "parts": "hand + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hangman",
+      "parts": "hang + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hangover",
+      "parts": "hang + over",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hardbacked",
+      "parts": "hard + backed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hardbound",
+      "parts": "hard + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hatbox",
+      "parts": "hat + box",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hayfork",
+      "parts": "hay + fork",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hayloft",
+      "parts": "hay + loft",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hazelnut",
+      "parts": "hazel + nut",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headache",
+      "parts": "head + ache",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headmistress",
+      "parts": "head + mistress",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headrest",
+      "parts": "head + rest",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headscarf",
+      "parts": "head + scarf",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headshot",
+      "parts": "head + shot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "headsman",
+      "parts": "head + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "headway",
+      "parts": "head + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "healthcare",
+      "parts": "health + care",
+      "kinds": "root+root"
+    },
+    {
+      "word": "heartache",
+      "parts": "heart + ache",
+      "kinds": "root+root"
+    },
+    {
+      "word": "heartbroken",
+      "parts": "heart + broken",
+      "kinds": "root+root"
+    },
+    {
+      "word": "heartsease",
+      "parts": "heart + s + ease",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "heartsick",
+      "parts": "heart + sick",
+      "kinds": "root+root"
+    },
+    {
+      "word": "heavenward",
+      "parts": "heaven + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "heavyweight",
+      "parts": "heavy + weight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "helpmate",
+      "parts": "help + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hemagglutination",
+      "parts": "hem + agglutination",
+      "kinds": "root+root"
+    },
+    {
+      "word": "henbit",
+      "parts": "hen + bit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hereafter",
+      "parts": "here + after",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hewn",
+      "parts": "hew + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "hexangular",
+      "parts": "hex + angular",
+      "kinds": "root+root"
+    },
+    {
+      "word": "highchair",
+      "parts": "high + chair",
+      "kinds": "root+root"
+    },
+    {
+      "word": "highlight",
+      "parts": "high + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hightail",
+      "parts": "high + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "highway",
+      "parts": "high + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hillside",
+      "parts": "hill + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hipline",
+      "parts": "hip + line",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hogshead",
+      "parts": "hog + s + head",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "holey",
+      "parts": "hole + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "homegrown",
+      "parts": "home + grown",
+      "kinds": "root+root"
+    },
+    {
+      "word": "homeowner",
+      "parts": "home + owner",
+      "kinds": "root+root"
+    },
+    {
+      "word": "homesick",
+      "parts": "home + sick",
+      "kinds": "root+root"
+    },
+    {
+      "word": "homestead",
+      "parts": "home + stead",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hometown",
+      "parts": "home + town",
+      "kinds": "root+root"
+    },
+    {
+      "word": "homeward",
+      "parts": "home + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "homophony",
+      "parts": "homo + phony",
+      "kinds": "root+root"
+    },
+    {
+      "word": "honeybee",
+      "parts": "honey + bee",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hornpipe",
+      "parts": "horn + pipe",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horseback",
+      "parts": "horse + back",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horsefly",
+      "parts": "horse + fly",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horsehair",
+      "parts": "horse + hair",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horsemeat",
+      "parts": "horse + meat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horsemint",
+      "parts": "horse + mint",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horseplay",
+      "parts": "horse + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horsepower",
+      "parts": "horse + power",
+      "kinds": "root+root"
+    },
+    {
+      "word": "horseshoe",
+      "parts": "horse + shoe",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hotbed",
+      "parts": "hot + bed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hotshot",
+      "parts": "hot + shot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hourlong",
+      "parts": "hour + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "housebound",
+      "parts": "house + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "housefather",
+      "parts": "house + father",
+      "kinds": "root+root"
+    },
+    {
+      "word": "houseman",
+      "parts": "house + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "housemate",
+      "parts": "house + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "housewife",
+      "parts": "house + wife",
+      "kinds": "root+root"
+    },
+    {
+      "word": "humankind",
+      "parts": "human + kind",
+      "kinds": "root+root"
+    },
+    {
+      "word": "hypothermic",
+      "parts": "hypo + thermic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "iceboat",
+      "parts": "ice + boat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "iceman",
+      "parts": "ice + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "incapable",
+      "parts": "in + cap + able",
+      "kinds": "morpheme+morpheme+morpheme"
+    },
+    {
+      "word": "indictability",
+      "parts": "indict + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "inform",
+      "parts": "in + form",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "infrahuman",
+      "parts": "infra + human",
+      "kinds": "root+root"
+    },
+    {
+      "word": "infrared",
+      "parts": "infra + red",
+      "kinds": "root+root"
+    },
+    {
+      "word": "infrastructure",
+      "parts": "infra + structure",
+      "kinds": "root+root"
+    },
+    {
+      "word": "inkwell",
+      "parts": "ink + well",
+      "kinds": "root+root"
+    },
+    {
+      "word": "inscription",
+      "parts": "in + script + ion",
+      "kinds": "morpheme+morpheme+morpheme"
+    },
+    {
+      "word": "international",
+      "parts": "inter + national",
+      "kinds": "root+root"
+    },
+    {
+      "word": "intersex",
+      "parts": "inter + sex",
+      "kinds": "root+root"
+    },
+    {
+      "word": "invent",
+      "parts": "in + vent",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "ironware",
+      "parts": "iron + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ironwork",
+      "parts": "iron + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "jaywalk",
+      "parts": "jay + walk",
+      "kinds": "root+root"
+    },
+    {
+      "word": "jihadi",
+      "parts": "jihad + i",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "journeyman",
+      "parts": "journey + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "juryman",
+      "parts": "jury + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilocalorie",
+      "parts": "kilo + calorie",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilocycle",
+      "parts": "kilo + cycle",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilogram",
+      "parts": "kilo + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilohertz",
+      "parts": "kilo + hertz",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kiloliter",
+      "parts": "kilo + liter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilolitre",
+      "parts": "kilo + litre",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilometer",
+      "parts": "kilo + meter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilometre",
+      "parts": "kilo + metre",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kiloton",
+      "parts": "kilo + ton",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilovolt",
+      "parts": "kilo + volt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kilowatt",
+      "parts": "kilo + watt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kingfish",
+      "parts": "king + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kingmaker",
+      "parts": "king + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kinship",
+      "parts": "kin + ship",
+      "kinds": "root+root"
+    },
+    {
+      "word": "kinsman",
+      "parts": "kin + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "kinsperson",
+      "parts": "kin + s + person",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "kinswoman",
+      "parts": "kin + s + woman",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "kitchenware",
+      "parts": "kitchen + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "knucklehead",
+      "parts": "knuckle + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lacewing",
+      "parts": "lace + wing",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lacework",
+      "parts": "lace + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lacquerware",
+      "parts": "lacquer + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lakeshore",
+      "parts": "lake + shore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lakeside",
+      "parts": "lake + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lambkin",
+      "parts": "lamb + kin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lampblack",
+      "parts": "lamp + black",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lamplit",
+      "parts": "lamp + lit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lath",
+      "parts": "lat + h",
+      "kinds": "root+link"
+    },
+    {
+      "word": "lawbreaker",
+      "parts": "law + breaker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lawmaker",
+      "parts": "law + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lawman",
+      "parts": "law + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "leafhopper",
+      "parts": "leaf + hopper",
+      "kinds": "root+root"
+    },
+    {
+      "word": "legend",
+      "parts": "leg + end",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "letterman",
+      "parts": "letter + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lifeguard",
+      "parts": "life + guard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lifelong",
+      "parts": "life + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "liftman",
+      "parts": "lift + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lighterman",
+      "parts": "lighter + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lightproof",
+      "parts": "light + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lightwood",
+      "parts": "light + wood",
+      "kinds": "root+root"
+    },
+    {
+      "word": "limekiln",
+      "parts": "lime + kiln",
+      "kinds": "root+root"
+    },
+    {
+      "word": "limestone",
+      "parts": "lime + stone",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lineman",
+      "parts": "line + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "linkman",
+      "parts": "link + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "linocut",
+      "parts": "lino + cut",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lionfish",
+      "parts": "lion + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "litterbug",
+      "parts": "litter + bug",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lobsterman",
+      "parts": "lobster + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "locksmith",
+      "parts": "lock + smith",
+      "kinds": "root+root"
+    },
+    {
+      "word": "logbook",
+      "parts": "log + book",
+      "kinds": "root+root"
+    },
+    {
+      "word": "logic",
+      "parts": "log + ic",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "logogram",
+      "parts": "log + o + gram",
+      "kinds": "root+link+root"
+    },
+    {
+      "word": "loveseat",
+      "parts": "love + seat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lowset",
+      "parts": "low + set",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lumberman",
+      "parts": "lumber + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lunchroom",
+      "parts": "lunch + room",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lusterware",
+      "parts": "luster + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lymphadenoma",
+      "parts": "lymph + adenoma",
+      "kinds": "root+root"
+    },
+    {
+      "word": "lymphangioma",
+      "parts": "lymph + angioma",
+      "kinds": "root+root"
+    },
+    {
+      "word": "madman",
+      "parts": "mad + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "madwoman",
+      "parts": "mad + woman",
+      "kinds": "root+root"
+    },
+    {
+      "word": "magnetograph",
+      "parts": "magneto + graph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "magnetometer",
+      "parts": "magneto + meter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "magnetosphere",
+      "parts": "magneto + sphere",
+      "kinds": "root+root"
+    },
+    {
+      "word": "maidenhead",
+      "parts": "maiden + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "maidservant",
+      "parts": "maid + servant",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mainmast",
+      "parts": "main + mast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mainsail",
+      "parts": "main + sail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mainstay",
+      "parts": "main + stay",
+      "kinds": "root+root"
+    },
+    {
+      "word": "maltman",
+      "parts": "malt + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "manage",
+      "parts": "man + age",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "manageability",
+      "parts": "manage + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "manometer",
+      "parts": "man + o + meter",
+      "kinds": "root+link+root"
+    },
+    {
+      "word": "manservant",
+      "parts": "man + servant",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mastery",
+      "parts": "master + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "matchmaking",
+      "parts": "match + making",
+      "kinds": "root+root"
+    },
+    {
+      "word": "matman",
+      "parts": "mat + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mayapple",
+      "parts": "may + apple",
+      "kinds": "root+root"
+    },
+    {
+      "word": "maypole",
+      "parts": "may + pole",
+      "kinds": "root+root"
+    },
+    {
+      "word": "medicolegal",
+      "parts": "medico + legal",
+      "kinds": "root+root"
+    },
+    {
+      "word": "metalhead",
+      "parts": "metal + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "metalware",
+      "parts": "metal + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "metalwork",
+      "parts": "metal + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microbar",
+      "parts": "micro + bar",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microcircuit",
+      "parts": "micro + circuit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microcopy",
+      "parts": "micro + copy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microeconomic",
+      "parts": "micro + economic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microeconomist",
+      "parts": "micro + economist",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microfilm",
+      "parts": "micro + film",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microfossil",
+      "parts": "micro + fossil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microgauss",
+      "parts": "micro + gauss",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microglia",
+      "parts": "micro + glia",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microgram",
+      "parts": "micro + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "micrometer",
+      "parts": "micro + meter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microphone",
+      "parts": "micro + phon + e",
+      "kinds": "morpheme+morpheme+link"
+    },
+    {
+      "word": "microsecond",
+      "parts": "micro + second",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microsporangium",
+      "parts": "micro + sporangium",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microspore",
+      "parts": "micro + spore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microsporophyll",
+      "parts": "micro + sporophyll",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microsurgery",
+      "parts": "micro + surgery",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microvolt",
+      "parts": "micro + volt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "microwave",
+      "parts": "micro + wave",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "milepost",
+      "parts": "mile + post",
+      "kinds": "root+root"
+    },
+    {
+      "word": "milkman",
+      "parts": "milk + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "milkshake",
+      "parts": "milk + shake",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mindset",
+      "parts": "mind + set",
+      "kinds": "root+root"
+    },
+    {
+      "word": "minibar",
+      "parts": "mini + bar",
+      "kinds": "root+root"
+    },
+    {
+      "word": "minibus",
+      "parts": "mini + bus",
+      "kinds": "root+root"
+    },
+    {
+      "word": "minicab",
+      "parts": "mini + cab",
+      "kinds": "root+root"
+    },
+    {
+      "word": "minicomputer",
+      "parts": "mini + computer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "miniskirt",
+      "parts": "mini + skirt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "minivan",
+      "parts": "mini + van",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mintmark",
+      "parts": "mint + mark",
+      "kinds": "root+root"
+    },
+    {
+      "word": "misery",
+      "parts": "miser + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "mission",
+      "parts": "miss + ion",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "misty",
+      "parts": "mist + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "monkfish",
+      "parts": "monk + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monochromatism",
+      "parts": "mono + chromatism",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monochrome",
+      "parts": "mono + chrome",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monocotyledon",
+      "parts": "mono + cotyledon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monogram",
+      "parts": "mono + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monograph",
+      "parts": "mono + graph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monohybrid",
+      "parts": "mono + hybrid",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monometallic",
+      "parts": "mono + metallic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monomorphemic",
+      "parts": "mono + morphemic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mononucleate",
+      "parts": "mono + nucleate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monophony",
+      "parts": "mono + phony",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monoplane",
+      "parts": "mono + plane",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monorail",
+      "parts": "mono + rail",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "monosyllabic",
+      "parts": "mono + syllabic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monosyllable",
+      "parts": "mono + syllable",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monotheism",
+      "parts": "mono + theism",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monotheist",
+      "parts": "mono + theist",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monotypic",
+      "parts": "mono + typic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monovalent",
+      "parts": "mono + valent",
+      "kinds": "root+root"
+    },
+    {
+      "word": "monthlong",
+      "parts": "month + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "moonlight",
+      "parts": "moon + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "moonseed",
+      "parts": "moon + seed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "morphology",
+      "parts": "morph + o + log + y",
+      "kinds": "morpheme+link+morpheme+link"
+    },
+    {
+      "word": "mothproof",
+      "parts": "moth + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "motorcycle",
+      "parts": "motor + cycle",
+      "kinds": "root+root"
+    },
+    {
+      "word": "motorman",
+      "parts": "motor + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mountainside",
+      "parts": "mountain + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "mown",
+      "parts": "mow + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "mudslide",
+      "parts": "mud + slide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nationwide",
+      "parts": "nation + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "needlework",
+      "parts": "needle + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "newcomer",
+      "parts": "new + comer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "newscast",
+      "parts": "news + cast",
+      "kinds": "root+root"
+    },
+    {
+      "word": "newsman",
+      "parts": "news + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "newsworthy",
+      "parts": "news + worthy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nightclub",
+      "parts": "night + club",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nightlong",
+      "parts": "night + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nonfat",
+      "parts": "non + fat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nonsense",
+      "parts": "non + sense",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "northbound",
+      "parts": "north + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "northward",
+      "parts": "north + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "northwest",
+      "parts": "north + west",
+      "kinds": "root+root"
+    },
+    {
+      "word": "northwestward",
+      "parts": "northwest + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nosewheel",
+      "parts": "nose + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "noteworthy",
+      "parts": "note + worthy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nuthatch",
+      "parts": "nut + hatch",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nymphomania",
+      "parts": "nympho + mania",
+      "kinds": "root+root"
+    },
+    {
+      "word": "nymphomaniac",
+      "parts": "nympho + maniac",
+      "kinds": "root+root"
+    },
+    {
+      "word": "oarswoman",
+      "parts": "oar + s + woman",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "offhanded",
+      "parts": "off + handed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "oilcloth",
+      "parts": "oil + cloth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "oilman",
+      "parts": "oil + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "outdo",
+      "parts": "out + do",
+      "kinds": "root+root"
+    },
+    {
+      "word": "outdoorsman",
+      "parts": "outdoors + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "outstanding",
+      "parts": "out + standing",
+      "kinds": "root+root"
+    },
+    {
+      "word": "outwit",
+      "parts": "out + wit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ovenware",
+      "parts": "oven + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overbite",
+      "parts": "over + bite",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overboil",
+      "parts": "over + boil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overdo",
+      "parts": "over + do",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overfond",
+      "parts": "over + fond",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overnice",
+      "parts": "over + nice",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overpass",
+      "parts": "over + pass",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overrate",
+      "parts": "over + rate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "overripe",
+      "parts": "over + ripe",
+      "kinds": "root+root"
+    },
+    {
+      "word": "oxbow",
+      "parts": "ox + bow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "oxford",
+      "parts": "ox + ford",
+      "kinds": "root+root"
+    },
+    {
+      "word": "packman",
+      "parts": "pack + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "paddlefish",
+      "parts": "paddle + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pancake",
+      "parts": "pan + cake",
+      "kinds": "root+root"
+    },
+    {
+      "word": "panencephalitis",
+      "parts": "pan + encephalitis",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pansexual",
+      "parts": "pan + sexual",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pantheist",
+      "parts": "pan + theist",
+      "kinds": "root+root"
+    },
+    {
+      "word": "paragraph",
+      "parts": "para + graph",
+      "kinds": "link+morpheme"
+    },
+    {
+      "word": "partnership",
+      "parts": "partner + ship",
+      "kinds": "root+root"
+    },
+    {
+      "word": "passport",
+      "parts": "pass + port",
+      "kinds": "root+root"
+    },
+    {
+      "word": "password",
+      "parts": "pass + word",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pathology",
+      "parts": "path + o + log + y",
+      "kinds": "morpheme+link+morpheme+link"
+    },
+    {
+      "word": "pathway",
+      "parts": "path + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "payload",
+      "parts": "pay + load",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pelt",
+      "parts": "pel + t",
+      "kinds": "root+link"
+    },
+    {
+      "word": "pelvimeter",
+      "parts": "pel + vi + meter",
+      "kinds": "root+link+root"
+    },
+    {
+      "word": "penlight",
+      "parts": "pen + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "penman",
+      "parts": "pen + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pentangle",
+      "parts": "pent + angle",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pentangular",
+      "parts": "pent + angular",
+      "kinds": "root+root"
+    },
+    {
+      "word": "perishability",
+      "parts": "perish + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "phonograph",
+      "parts": "phon + o + graph",
+      "kinds": "root+link+root"
+    },
+    {
+      "word": "photocoagulation",
+      "parts": "photo + coagulation",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photocopy",
+      "parts": "photo + copy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photoelectrical",
+      "parts": "photo + electrical",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photoelectron",
+      "parts": "photo + electron",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photograph",
+      "parts": "photo + graph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photographic",
+      "parts": "photo + graphic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photojournalist",
+      "parts": "photo + journalist",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photometric",
+      "parts": "photo + metric",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photosensitive",
+      "parts": "photo + sensitive",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photosensitize",
+      "parts": "photo + sensitize",
+      "kinds": "root+root"
+    },
+    {
+      "word": "photosphere",
+      "parts": "photo + sphere",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pickpocket",
+      "parts": "pick + pocket",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pigman",
+      "parts": "pig + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pigweed",
+      "parts": "pig + weed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pillbox",
+      "parts": "pill + box",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pineapple",
+      "parts": "pine + apple",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pinko",
+      "parts": "pink + o",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "pinwheel",
+      "parts": "pin + wheel",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pitman",
+      "parts": "pit + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "placeman",
+      "parts": "place + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "plainsong",
+      "parts": "plain + song",
+      "kinds": "root+root"
+    },
+    {
+      "word": "planthopper",
+      "parts": "plant + hopper",
+      "kinds": "root+root"
+    },
+    {
+      "word": "plantsman",
+      "parts": "plant + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "playhouse",
+      "parts": "play + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "playoff",
+      "parts": "play + off",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ploughman",
+      "parts": "plough + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "plowman",
+      "parts": "plow + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "poliovirus",
+      "parts": "polio + virus",
+      "kinds": "root+root"
+    },
+    {
+      "word": "popcorn",
+      "parts": "pop + corn",
+      "kinds": "root+root"
+    },
+    {
+      "word": "popover",
+      "parts": "pop + over",
+      "kinds": "root+root"
+    },
+    {
+      "word": "portable",
+      "parts": "port + able",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "position",
+      "parts": "posit + ion",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "postfix",
+      "parts": "post + fix",
+      "kinds": "root+root"
+    },
+    {
+      "word": "postwar",
+      "parts": "post + war",
+      "kinds": "root+root"
+    },
+    {
+      "word": "potman",
+      "parts": "pot + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "predictability",
+      "parts": "predict + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "privateersman",
+      "parts": "privateer + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "pseudo",
+      "parts": "pseud + o",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "pseudobulb",
+      "parts": "pseudo + bulb",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pseudoephedrine",
+      "parts": "pseud + o + ephedrine",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "pseudohallucination",
+      "parts": "pseud + o + hallucination",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "pseudohermaphrodite",
+      "parts": "pseud + o + hermaphrodite",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "pseudohermaphroditism",
+      "parts": "pseud + o + hermaphroditism",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "pseudomonad",
+      "parts": "pseudo + monad",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pseudoscientific",
+      "parts": "pseud + o + scientific",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "psychoactive",
+      "parts": "psycho + active",
+      "kinds": "root+root"
+    },
+    {
+      "word": "psychometric",
+      "parts": "psycho + metric",
+      "kinds": "root+root"
+    },
+    {
+      "word": "pushchair",
+      "parts": "push + chair",
+      "kinds": "root+root"
+    },
+    {
+      "word": "quarterback",
+      "parts": "quarter + back",
+      "kinds": "root+root"
+    },
+    {
+      "word": "quarterdeck",
+      "parts": "quarter + deck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "racecard",
+      "parts": "race + card",
+      "kinds": "root+root"
+    },
+    {
+      "word": "racehorse",
+      "parts": "race + horse",
+      "kinds": "root+root"
+    },
+    {
+      "word": "racerunner",
+      "parts": "race + runner",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radioactivity",
+      "parts": "radio + activity",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiobiology",
+      "parts": "radio + biology",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiocarbon",
+      "parts": "radio + carbon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiocommunication",
+      "parts": "radio + communication",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiogram",
+      "parts": "radio + gram",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiograph",
+      "parts": "radio + graph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiolocation",
+      "parts": "radio + location",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiometer",
+      "parts": "radio + meter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiophone",
+      "parts": "radio + phone",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiophonic",
+      "parts": "radio + phonic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiophotograph",
+      "parts": "radio + photograph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radioprotection",
+      "parts": "radio + protection",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiosensitive",
+      "parts": "radio + sensitive",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiotelegraph",
+      "parts": "radio + telegraph",
+      "kinds": "root+root"
+    },
+    {
+      "word": "radiotherapist",
+      "parts": "radio + therapist",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ragbag",
+      "parts": "rag + bag",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rainbow",
+      "parts": "rain + bow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rainforest",
+      "parts": "rain + forest",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rainproof",
+      "parts": "rain + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rainwater",
+      "parts": "rain + water",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ratlike",
+      "parts": "rat + like",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rattail",
+      "parts": "rat + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rattlesnake",
+      "parts": "rattle + snake",
+      "kinds": "root+root"
+    },
+    {
+      "word": "readability",
+      "parts": "read + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "recovery",
+      "parts": "recover + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "rectosigmoid",
+      "parts": "recto + sigmoid",
+      "kinds": "root+root"
+    },
+    {
+      "word": "redheaded",
+      "parts": "red + headed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "reform",
+      "parts": "re + form",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "relate",
+      "parts": "re + lat + e",
+      "kinds": "morpheme+morpheme+link"
+    },
+    {
+      "word": "repel",
+      "parts": "re + pel",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "report",
+      "parts": "re + port",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "retroactive",
+      "parts": "retro + active",
+      "kinds": "root+root"
+    },
+    {
+      "word": "retrofit",
+      "parts": "retro + fit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "retrograde",
+      "parts": "retro + grade",
+      "kinds": "root+root"
+    },
+    {
+      "word": "retroversion",
+      "parts": "retro + version",
+      "kinds": "root+root"
+    },
+    {
+      "word": "retrovirus",
+      "parts": "retro + virus",
+      "kinds": "root+root"
+    },
+    {
+      "word": "retrovision",
+      "parts": "retro + vision",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rhinostenosis",
+      "parts": "rhino + stenosis",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ricebird",
+      "parts": "rice + bird",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rifleman",
+      "parts": "rifle + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ringside",
+      "parts": "ring + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ringtail",
+      "parts": "ring + tail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "riverbank",
+      "parts": "river + bank",
+      "kinds": "root+root"
+    },
+    {
+      "word": "riverbed",
+      "parts": "river + bed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "riverside",
+      "parts": "river + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "roadblock",
+      "parts": "road + block",
+      "kinds": "root+root"
+    },
+    {
+      "word": "roadman",
+      "parts": "road + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "roadside",
+      "parts": "road + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "roadway",
+      "parts": "road + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rooftop",
+      "parts": "roof + top",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rootbound",
+      "parts": "root + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ropemaker",
+      "parts": "rope + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rudderfish",
+      "parts": "rudder + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rudderpost",
+      "parts": "rudder + post",
+      "kinds": "root+root"
+    },
+    {
+      "word": "runproof",
+      "parts": "run + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "runway",
+      "parts": "run + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "rustproof",
+      "parts": "rust + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sackcloth",
+      "parts": "sack + cloth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "safeguard",
+      "parts": "safe + guard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "safehold",
+      "parts": "safe + hold",
+      "kinds": "root+root"
+    },
+    {
+      "word": "salesman",
+      "parts": "sales + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "salesperson",
+      "parts": "sales + person",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sandman",
+      "parts": "sand + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sandpit",
+      "parts": "sand + pit",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sawhorse",
+      "parts": "saw + horse",
+      "kinds": "root+root"
+    },
+    {
+      "word": "scattershot",
+      "parts": "scatter + shot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolchild",
+      "parts": "school + child",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolgirl",
+      "parts": "school + girl",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolhouse",
+      "parts": "school + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolman",
+      "parts": "school + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolmaster",
+      "parts": "school + master",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolmate",
+      "parts": "school + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schooltime",
+      "parts": "school + time",
+      "kinds": "root+root"
+    },
+    {
+      "word": "schoolwide",
+      "parts": "school + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "scofflaw",
+      "parts": "scoff + law",
+      "kinds": "root+root"
+    },
+    {
+      "word": "scoreboard",
+      "parts": "score + board",
+      "kinds": "root+root"
+    },
+    {
+      "word": "scriptwriter",
+      "parts": "script + writer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seabird",
+      "parts": "sea + bird",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seaboard",
+      "parts": "sea + board",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seafood",
+      "parts": "sea + food",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seagrass",
+      "parts": "sea + grass",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seaman",
+      "parts": "sea + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "searchlight",
+      "parts": "search + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seashell",
+      "parts": "sea + shell",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seatbelt",
+      "parts": "seat + belt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seaward",
+      "parts": "sea + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seaweed",
+      "parts": "sea + weed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seedman",
+      "parts": "seed + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "seedsman",
+      "parts": "seed + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "selectman",
+      "parts": "select + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "serviceability",
+      "parts": "service + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sewn",
+      "parts": "sew + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "sheeprun",
+      "parts": "sheep + run",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sheepshead",
+      "parts": "sheep + s + head",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "shellproof",
+      "parts": "shell + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shipmate",
+      "parts": "ship + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shipowner",
+      "parts": "ship + owner",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shipwreck",
+      "parts": "ship + wreck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shipwright",
+      "parts": "ship + wright",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shipyard",
+      "parts": "ship + yard",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shirtmaker",
+      "parts": "shirt + maker",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shoemaking",
+      "parts": "shoe + making",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shoreward",
+      "parts": "shore + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shortcut",
+      "parts": "short + cut",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shortfall",
+      "parts": "short + fall",
+      "kinds": "root+root"
+    },
+    {
+      "word": "shortstop",
+      "parts": "short + stop",
+      "kinds": "root+root"
+    },
+    {
+      "word": "showboat",
+      "parts": "show + boat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "showerhead",
+      "parts": "shower + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "showman",
+      "parts": "show + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sideshow",
+      "parts": "side + show",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sideward",
+      "parts": "side + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "silverware",
+      "parts": "silver + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "silverwork",
+      "parts": "silver + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "simpleton",
+      "parts": "simple + ton",
+      "kinds": "root+root"
+    },
+    {
+      "word": "singleton",
+      "parts": "single + ton",
+      "kinds": "root+root"
+    },
+    {
+      "word": "skyrocket",
+      "parts": "sky + rocket",
+      "kinds": "root+root"
+    },
+    {
+      "word": "skyward",
+      "parts": "sky + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "slipstream",
+      "parts": "slip + stream",
+      "kinds": "root+root"
+    },
+    {
+      "word": "slipway",
+      "parts": "slip + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "smokescreen",
+      "parts": "smoke + screen",
+      "kinds": "root+root"
+    },
+    {
+      "word": "smokestack",
+      "parts": "smoke + stack",
+      "kinds": "root+root"
+    },
+    {
+      "word": "snakebite",
+      "parts": "snake + bite",
+      "kinds": "root+root"
+    },
+    {
+      "word": "snowboard",
+      "parts": "snow + board",
+      "kinds": "root+root"
+    },
+    {
+      "word": "snowbound",
+      "parts": "snow + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "snowfall",
+      "parts": "snow + fall",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sometime",
+      "parts": "some + time",
+      "kinds": "root+root"
+    },
+    {
+      "word": "songbook",
+      "parts": "song + book",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sophism",
+      "parts": "soph + ism",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "soundman",
+      "parts": "sound + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "soundproof",
+      "parts": "sound + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "southbound",
+      "parts": "south + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "southward",
+      "parts": "south + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "southwesterly",
+      "parts": "south + westerly",
+      "kinds": "root+root"
+    },
+    {
+      "word": "southwestward",
+      "parts": "southwest + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sown",
+      "parts": "sow + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "spaceward",
+      "parts": "space + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "spank",
+      "parts": "span + k",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "spearfish",
+      "parts": "spear + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "spearpoint",
+      "parts": "spear + point",
+      "kinds": "root+root"
+    },
+    {
+      "word": "speedometer",
+      "parts": "speed + o + meter",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "spell",
+      "parts": "s + pel + l",
+      "kinds": "link+root+link"
+    },
+    {
+      "word": "splinterproof",
+      "parts": "splinter + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "spoken",
+      "parts": "spoke + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "stableman",
+      "parts": "stable + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stablemate",
+      "parts": "stable + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stairwell",
+      "parts": "stair + well",
+      "kinds": "root+root"
+    },
+    {
+      "word": "statesman",
+      "parts": "state + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "statewide",
+      "parts": "state + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "steelman",
+      "parts": "steel + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stenograph",
+      "parts": "s + ten + o + graph",
+      "kinds": "link+root+link+root"
+    },
+    {
+      "word": "stereophonic",
+      "parts": "stereo + phonic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stereophony",
+      "parts": "stereo + phony",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stockfish",
+      "parts": "stock + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stomachache",
+      "parts": "stomach + ache",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stonemason",
+      "parts": "stone + mason",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stoneware",
+      "parts": "stone + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stonework",
+      "parts": "stone + work",
+      "kinds": "root+root"
+    },
+    {
+      "word": "storehouse",
+      "parts": "store + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stormbound",
+      "parts": "storm + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stormproof",
+      "parts": "storm + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "straightedge",
+      "parts": "straight + edge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "streamline",
+      "parts": "stream + line",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stretchability",
+      "parts": "stretch + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "stronghold",
+      "parts": "strong + hold",
+      "kinds": "root+root"
+    },
+    {
+      "word": "strongman",
+      "parts": "strong + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "strongroom",
+      "parts": "strong + room",
+      "kinds": "root+root"
+    },
+    {
+      "word": "subtract",
+      "parts": "sub + tract",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "sugarberry",
+      "parts": "sugar + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "suitability",
+      "parts": "suit + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sunblind",
+      "parts": "sun + blind",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sunlight",
+      "parts": "sun + light",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sunrise",
+      "parts": "sun + rise",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sunset",
+      "parts": "sun + set",
+      "kinds": "root+root"
+    },
+    {
+      "word": "sunstroke",
+      "parts": "sun + stroke",
+      "kinds": "root+root"
+    },
+    {
+      "word": "support",
+      "parts": "sup + port",
+      "kinds": "morpheme+morpheme"
+    },
+    {
+      "word": "sweetmeat",
+      "parts": "sweet + meat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "switchman",
+      "parts": "switch + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "swordplay",
+      "parts": "sword + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "synchrocyclotron",
+      "parts": "synchro + cyclotron",
+      "kinds": "root+root"
+    },
+    {
+      "word": "synchroflash",
+      "parts": "synchro + flash",
+      "kinds": "root+root"
+    },
+    {
+      "word": "synchromesh",
+      "parts": "synchro + mesh",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tablemate",
+      "parts": "table + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tablespoon",
+      "parts": "table + spoon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tableware",
+      "parts": "table + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tailgate",
+      "parts": "tail + gate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tallboy",
+      "parts": "tall + boy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "taproot",
+      "parts": "tap + root",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tarweed",
+      "parts": "tar + weed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "taxicab",
+      "parts": "taxi + cab",
+      "kinds": "root+root"
+    },
+    {
+      "word": "taxpayer",
+      "parts": "tax + payer",
+      "kinds": "root+root"
+    },
+    {
+      "word": "teaberry",
+      "parts": "tea + berry",
+      "kinds": "root+root"
+    },
+    {
+      "word": "teammate",
+      "parts": "team + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "technobabble",
+      "parts": "techno + babble",
+      "kinds": "root+root"
+    },
+    {
+      "word": "technophilia",
+      "parts": "techno + philia",
+      "kinds": "root+root"
+    },
+    {
+      "word": "technophobic",
+      "parts": "techno + phobic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "teenaged",
+      "parts": "teen + aged",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tenant",
+      "parts": "ten + ant",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "tenpin",
+      "parts": "ten + pin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetherball",
+      "parts": "tether + ball",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetrameter",
+      "parts": "tetra + meter",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetrametric",
+      "parts": "tetra + metric",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetrasporangium",
+      "parts": "tetra + sporangium",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetraspore",
+      "parts": "tetra + spore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tetravalent",
+      "parts": "tetra + valent",
+      "kinds": "root+root"
+    },
+    {
+      "word": "thereabout",
+      "parts": "there + about",
+      "kinds": "root+root"
+    },
+    {
+      "word": "therefore",
+      "parts": "there + fore",
+      "kinds": "root+root"
+    },
+    {
+      "word": "thermometer",
+      "parts": "therm + o + meter",
+      "kinds": "morpheme+link+morpheme"
+    },
+    {
+      "word": "thermos",
+      "parts": "therm + os",
+      "kinds": "morpheme+link"
+    },
+    {
+      "word": "thistledown",
+      "parts": "thistle + down",
+      "kinds": "root+root"
+    },
+    {
+      "word": "thumbscrew",
+      "parts": "thumb + screw",
+      "kinds": "root+root"
+    },
+    {
+      "word": "thumbstall",
+      "parts": "thumb + stall",
+      "kinds": "root+root"
+    },
+    {
+      "word": "timetable",
+      "parts": "time + table",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tink",
+      "parts": "tin + k",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "tinplate",
+      "parts": "tin + plate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tinsmith",
+      "parts": "tin + smith",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tinware",
+      "parts": "tin + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tollgate",
+      "parts": "toll + gate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tollman",
+      "parts": "toll + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tomcat",
+      "parts": "tom + cat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "toothache",
+      "parts": "tooth + ache",
+      "kinds": "root+root"
+    },
+    {
+      "word": "topcoat",
+      "parts": "top + coat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "topsail",
+      "parts": "top + sail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "touchdown",
+      "parts": "touch + down",
+      "kinds": "root+root"
+    },
+    {
+      "word": "towhead",
+      "parts": "tow + head",
+      "kinds": "root+root"
+    },
+    {
+      "word": "townsman",
+      "parts": "town + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "trainload",
+      "parts": "train + load",
+      "kinds": "root+root"
+    },
+    {
+      "word": "trainman",
+      "parts": "train + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "transferability",
+      "parts": "transfer + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "treehopper",
+      "parts": "tree + hopper",
+      "kinds": "root+root"
+    },
+    {
+      "word": "treenail",
+      "parts": "tree + nail",
+      "kinds": "root+root"
+    },
+    {
+      "word": "triggerfish",
+      "parts": "trigger + fish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "trustworthy",
+      "parts": "trust + worthy",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tumbleweed",
+      "parts": "tumble + weed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "tunaburger",
+      "parts": "tuna + burger",
+      "kinds": "root+root"
+    },
+    {
+      "word": "turncoat",
+      "parts": "turn + coat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "turnround",
+      "parts": "turn + round",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underachieve",
+      "parts": "under + achieve",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underachiever",
+      "parts": "under + achiever",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underbelly",
+      "parts": "under + belly",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underbid",
+      "parts": "under + bid",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underboss",
+      "parts": "under + boss",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underbrush",
+      "parts": "under + brush",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undercarriage",
+      "parts": "under + carriage",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undercharge",
+      "parts": "under + charge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underclass",
+      "parts": "under + class",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undercoat",
+      "parts": "under + coat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undercurrent",
+      "parts": "under + current",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undercut",
+      "parts": "under + cut",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underdevelopment",
+      "parts": "under + development",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underdone",
+      "parts": "under + done",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underestimate",
+      "parts": "under + estimate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underestimation",
+      "parts": "under + estimation",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underexpose",
+      "parts": "under + expose",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underfelt",
+      "parts": "under + felt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underfoot",
+      "parts": "under + foot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underframe",
+      "parts": "under + frame",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undergarment",
+      "parts": "under + garment",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undergo",
+      "parts": "under + go",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undergrow",
+      "parts": "under + grow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underhanded",
+      "parts": "under + handed",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underlay",
+      "parts": "under + lay",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underlie",
+      "parts": "under + lie",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underline",
+      "parts": "under + line",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undernourish",
+      "parts": "under + nourish",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underpart",
+      "parts": "under + part",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underpass",
+      "parts": "under + pass",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underpayment",
+      "parts": "under + payment",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underpin",
+      "parts": "under + pin",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underplay",
+      "parts": "under + play",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underprice",
+      "parts": "under + price",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underquote",
+      "parts": "under + quote",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underrate",
+      "parts": "under + rate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underscore",
+      "parts": "under + score",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undersea",
+      "parts": "under + sea",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undersell",
+      "parts": "under + sell",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undershirt",
+      "parts": "under + shirt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undershoot",
+      "parts": "under + shoot",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undershrub",
+      "parts": "under + shrub",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undersign",
+      "parts": "under + sign",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undersized",
+      "parts": "under + sized",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underskirt",
+      "parts": "under + skirt",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undersoil",
+      "parts": "under + soil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underspend",
+      "parts": "under + spend",
+      "kinds": "root+root"
+    },
+    {
+      "word": "understand",
+      "parts": "under + stand",
+      "kinds": "root+root"
+    },
+    {
+      "word": "understandability",
+      "parts": "understand + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "understate",
+      "parts": "under + state",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undertake",
+      "parts": "under + take",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undertone",
+      "parts": "under + tone",
+      "kinds": "root+root"
+    },
+    {
+      "word": "undertow",
+      "parts": "under + tow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underweight",
+      "parts": "under + weight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underwing",
+      "parts": "under + wing",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underwood",
+      "parts": "under + wood",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underworld",
+      "parts": "under + world",
+      "kinds": "root+root"
+    },
+    {
+      "word": "underwrite",
+      "parts": "under + write",
+      "kinds": "root+root"
+    },
+    {
+      "word": "vestryman",
+      "parts": "vestry + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wagonwright",
+      "parts": "wagon + wright",
+      "kinds": "root+root"
+    },
+    {
+      "word": "waistline",
+      "parts": "waist + line",
+      "kinds": "root+root"
+    },
+    {
+      "word": "walkway",
+      "parts": "walk + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wardrobe",
+      "parts": "ward + robe",
+      "kinds": "root+root"
+    },
+    {
+      "word": "warehouse",
+      "parts": "ware + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wartwort",
+      "parts": "wart + wort",
+      "kinds": "root+root"
+    },
+    {
+      "word": "washerman",
+      "parts": "washer + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "washtub",
+      "parts": "wash + tub",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wastewater",
+      "parts": "waste + water",
+      "kinds": "root+root"
+    },
+    {
+      "word": "watchdog",
+      "parts": "watch + dog",
+      "kinds": "root+root"
+    },
+    {
+      "word": "waterfront",
+      "parts": "water + front",
+      "kinds": "root+root"
+    },
+    {
+      "word": "waterproof",
+      "parts": "water + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "waterside",
+      "parts": "water + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "watertight",
+      "parts": "water + tight",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wayside",
+      "parts": "way + side",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weatherman",
+      "parts": "weather + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weatherproof",
+      "parts": "weather + proof",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weblike",
+      "parts": "web + like",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wedlock",
+      "parts": "wed + lock",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weekday",
+      "parts": "week + day",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weeklong",
+      "parts": "week + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weighbridge",
+      "parts": "weigh + bridge",
+      "kinds": "root+root"
+    },
+    {
+      "word": "weight",
+      "parts": "weigh + t",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "weighty",
+      "parts": "weight + y",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "weirdo",
+      "parts": "weird + o",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "westbound",
+      "parts": "west + bound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wheelbarrow",
+      "parts": "wheel + barrow",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wheelchair",
+      "parts": "wheel + chair",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wheelhouse",
+      "parts": "wheel + house",
+      "kinds": "root+root"
+    },
+    {
+      "word": "whitewater",
+      "parts": "white + water",
+      "kinds": "root+root"
+    },
+    {
+      "word": "whoreson",
+      "parts": "whore + son",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wildcat",
+      "parts": "wild + cat",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wildfire",
+      "parts": "wild + fire",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wildlife",
+      "parts": "wild + life",
+      "kinds": "root+root"
+    },
+    {
+      "word": "willowware",
+      "parts": "willow + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "windbag",
+      "parts": "wind + bag",
+      "kinds": "root+root"
+    },
+    {
+      "word": "windshield",
+      "parts": "wind + shield",
+      "kinds": "root+root"
+    },
+    {
+      "word": "windward",
+      "parts": "wind + ward",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wingman",
+      "parts": "wing + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wintergreen",
+      "parts": "winter + green",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wishbone",
+      "parts": "wish + bone",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wolfhound",
+      "parts": "wolf + hound",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wolfsbane",
+      "parts": "wolf + s + bane",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "woodcock",
+      "parts": "wood + cock",
+      "kinds": "root+root"
+    },
+    {
+      "word": "woodenware",
+      "parts": "wooden + ware",
+      "kinds": "root+root"
+    },
+    {
+      "word": "woodgrain",
+      "parts": "wood + grain",
+      "kinds": "root+root"
+    },
+    {
+      "word": "woodman",
+      "parts": "wood + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "woodsman",
+      "parts": "woods + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "woodwind",
+      "parts": "wood + wind",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workbasket",
+      "parts": "work + basket",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workday",
+      "parts": "work + day",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workforce",
+      "parts": "work + force",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workingman",
+      "parts": "working + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workman",
+      "parts": "work + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workmate",
+      "parts": "work + mate",
+      "kinds": "root+root"
+    },
+    {
+      "word": "workplace",
+      "parts": "work + place",
+      "kinds": "root+root"
+    },
+    {
+      "word": "worksheet",
+      "parts": "work + sheet",
+      "kinds": "root+root"
+    },
+    {
+      "word": "worldwide",
+      "parts": "world + wide",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wormwood",
+      "parts": "worm + wood",
+      "kinds": "root+root"
+    },
+    {
+      "word": "wristband",
+      "parts": "wrist + band",
+      "kinds": "root+root"
+    },
+    {
+      "word": "yardbird",
+      "parts": "yard + bird",
+      "kinds": "root+root"
+    },
+    {
+      "word": "yardman",
+      "parts": "yard + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "yearbook",
+      "parts": "year + book",
+      "kinds": "root+root"
+    },
+    {
+      "word": "yearlong",
+      "parts": "year + long",
+      "kinds": "root+root"
+    }
+  ]
+}

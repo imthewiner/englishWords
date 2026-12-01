@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（100）
+## 相关单词（99）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,7 +37,6 @@
 | subdural | adj |  | **sub** + dural |
 | subhuman | adj |  | **sub** + human |
 | suborder | verb |  | **sub** + order |
-| subspace | noun |  | **sub** + space |
 | subtonic | adj |  | **sub** + tonic |
 | subtotal | noun |  | **sub** + total |
 | suburban | noun |  | **sub** + urban |

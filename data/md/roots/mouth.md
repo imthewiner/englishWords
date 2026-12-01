@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | mouthless | adj |  | **mouth** + less |
 | mouthlike | adj |  | **mouth** + like |
 | mouthwash | noun |  | **mouth** + wash |
-| motormouth | noun |  | motor + **mouth** |
-| cottonmouth | noun |  | cotton + **mouth** |
 
 ## 证据原文
 

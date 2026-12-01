@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | seconder | noun |  | **second** + er |
 | secondly | adv |  | **second** + ly |
 | secondary | adj |  | **second** + ary |
-| secondhand | adj |  | **second** + hand |
 | nanosecond | noun |  | nano + **second** |
 | secondment | noun |  | **second** + ment |
 | attosecond | noun |  | atto + **second** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | placeable | adj |  | **place** + able |
 | placement | noun |  | **place** + ment |
 | workplace | noun |  | work + **place** |
-| everyplace | adv |  | every + **place** |
 | replaceable | adj |  | re + **place** + able |
 | replacement | noun |  | re + **place** + ment |
 | misplacement | noun |  | mis + **place** + ment |

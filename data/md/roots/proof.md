@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,7 +31,6 @@
 | shellproof | adj |  | shell + **proof** |
 | stormproof | adj |  | storm + **proof** |
 | creaseproof | adj |  | crease + **proof** |
-| proofreader | noun |  | **proof** + reader |
 | bulletproof | adj |  | bullet + **proof** |
 | greaseproof | adj |  | grease + **proof** |
 | burglarproof | adj |  | burglar + **proof** |

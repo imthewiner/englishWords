@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,9 +19,7 @@
 | bearberry | noun |  | bear + **berry** |
 | berrylike | adj |  | **berry** + like |
 | blueberry | noun |  | blue + **berry** |
-| shadberry | noun |  | shad + **berry** |
 | cranberry | noun |  | cran + **berry** |
-| elderberry | noun |  | elder + **berry** |
 | sugarberry | noun |  | sugar + **berry** |
 | whortleberry | noun |  | whortle + **berry** |
 

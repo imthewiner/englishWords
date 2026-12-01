@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | boating | noun |  | **boat** + ing |
 | iceboat | noun |  | ice + **boat** |
 | boatload | noun |  | **boat** + load |
-| flatboat | noun |  | flat + **boat** |
 | showboat | noun |  | show + **boat** |
 
 ## 证据原文

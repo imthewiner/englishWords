@@ -2,10 +2,20 @@
 
 ## 结论
 
-- `words` **18,815 / 68,251 = 27.57%**（本轮 11,766 → 18,815，+7,049）
-- `entries` 12,456（697 前缀 / 11,229 根 / 504 后缀 + 26 字母）；`word_parts` 39,931 行
+- `words` **18,385 / 68,251 = 26.94%**（本轮 11,766 → 18,385，+6,619）
+- `entries` 12,456（697 前缀 / 11,229 根 / 504 后缀 + 26 字母）；`word_parts` 39,056 行
 - 缺切分 0、空 `morphemes_json` 0、拼接全等 100%
-- `no_morpheme` **7,380 → 88**；`structure_fail` 3,294 → 3,540
+- `no_morpheme` **7,380 → 102**；`structure_fail` 3,294 → 3,956
+
+
+## 复核回滚：kaikki compound 名单
+
+- 名单：`etymology_templates` name∈{compound,com}，master 内 4,237 词
+- 已发布命中（英语自由词复合）：**430 条 → 退回 draft**，`note=compound_not_root_family`；`words` 18,815 → 18,385
+- 当前切分形态：两自由词直拼 352 条、词缀型 78 条
+- 未撤：拉丁/希腊词源层复合 15 条（`adopt=ad+optō` 这类不是自由词拼接）
+- 无模板但形如自由词直拼：1,189 条，只出清单 `_work/compound_no_template.json`，未自动撤
+- 回滚后未收录复跑：`no_morpheme` 102、`structure_fail` 3,956
 
 ## 任务 1：structure_fail 3,294 逐项定位（入池时，DXK-73 口径）
 
@@ -35,7 +45,7 @@
 口径：从 `etymology_en` 抽「`X + Y`」构词式与连字符词素，逐段与 `entries` 比对；缺的按位置建条，`extra_json.provenance=text_expression`，允许 df=1；专名构件（`Mac- + Adam`）与单字母部件不建条。
 
 - 拟建部件 5,963 条，实际新增 5,962 条（{'root': 5606, 'suffix': 114, 'prefix': 242}）
-- 发布后剩余 88 条，按不可分解打标（不改 status）：
+- 发布后剩余 88 条（复核回滚后复跑 102 条），按不可分解打标（不改 status）：
 
 | 类别 | 词数 | 含义 |
 |---|---:|---|
@@ -76,8 +86,8 @@
 |---|---:|
 | `no_etymology` | 14,704 |
 | `etymology_junk` | 3,358 |
-| `no_morpheme` | 88 |
-| `structure_fail` | 3,540 |
+| `no_morpheme` | 102 |
+| `structure_fail` | 3,956 |
 | `dp_only` | 27,745 |
 | 可发未发 | 1 |
 

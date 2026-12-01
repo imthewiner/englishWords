@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,11 +31,9 @@
 | lakeside | noun |  | lake + **side** |
 | sidewards | adj |  | **side** + wards |
 | blindside | noun |  | blind + **side** |
-| greenside | adj |  | green + **side** |
 | waterside | noun |  | water + **side** |
 | riverside | noun |  | river + **side** |
 | mountainside | noun |  | mountain + **side** |
-| sidesplitting | adj |  | **side** + splitting |
 
 ## 证据原文
 

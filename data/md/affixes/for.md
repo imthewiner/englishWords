@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | forswear | verb |  | **for** + swear |
 | forgather | verb |  | **for** + gather |
 | forlornly | adv |  | **for** + lorn + ly |
-| forevermore | adv |  | **for** + ever + more |
 | forgiveness | noun |  | **for** + give + ness |
 | forswearing | verb |  | **for** + swear + ing |
 

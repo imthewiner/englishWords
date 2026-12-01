@@ -9,17 +9,14 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | streamer | noun |  | **stream** + er |
-| streambed | noun |  | **stream** + bed |
 | streaming | adj |  | **stream** + ing |
 | midstream | noun |  | mid + **stream** |
 | streamlet | noun |  | **stream** + let |
-| headstream | noun |  | head + **stream** |
-| mainstream | noun |  | main + **stream** |
 | downstream | verb |  | down + **stream** |
 | slipstream | noun |  | slip + **stream** |
 | streamline | noun |  | **stream** + line |

@@ -13,7 +13,7 @@
 3. 拉丁 con-
 4. 英语 con-
 
-## 相关单词（118）
+## 相关单词（117）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -89,7 +89,6 @@
 | consequence | noun |  | **con** + sequence |
 | consolidate | verb |  | **con** + solid + ate |
 | cooperative | noun |  | **co** + operative |
-| cornerstone | noun |  | **cor** + ner + stone |
 | codefendant | noun |  | **co** + defendant |
 | coexistence | noun |  | **co** + existence |
 | coinsurance | noun |  | **co** + insurance |

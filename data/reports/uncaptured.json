@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-02 01:49:20",
+  "generated_at": "2026-12-02 02:10:34",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 18815,
-  "candidates": 49436,
+  "words_published": 18385,
+  "candidates": 49866,
   "categories": {
     "no_etymology": 14704,
     "etymology_junk": 3358,
-    "no_morpheme": 88,
-    "structure_fail": 3540,
+    "no_morpheme": 102,
+    "structure_fail": 3956,
     "dp_only": 27745
   },
-  "coverage_pct": 27.57,
+  "coverage_pct": 26.94,
   "sub": {
     "dp_only": {
-      "dp_residue": 20739,
-      "dp_zero_struct_fail": 5570,
-      "dp_zero_struct_pass": 581,
-      "dp_zero_no_root": 505,
-      "compound_policy": 350
+      "dp_residue": 20623,
+      "dp_zero_struct_fail": 5542,
+      "dp_zero_struct_pass": 549,
+      "compound_policy": 527,
+      "dp_zero_no_root": 504
     },
     "no_etymology": {
       "no_research_row": 14512,
@@ -30,25 +30,25 @@
     },
     "no_morpheme": {
       "compose": 69,
-      "template": 19
+      "template": 33
     },
     "no_morpheme_missing": {
-      "1": 84,
+      "1": 98,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3274,
+    "复合型（政策：不进 words）": 3693,
     "无 root": 247,
-    "位置与词素类型冲突（末段是前缀）": 13,
-    "位置与词素类型冲突（首段是后缀）": 5,
+    "位置与词素类型冲突（末段是前缀）": 11,
+    "位置与词素类型冲突（首段是后缀）": 4,
     "锚定门": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3274,
+    "复合型（政策：不进 words）": 3693,
     "无 root": 247,
-    "位置与词素类型冲突（末段是前缀）": 13,
-    "位置与词素类型冲突（首段是后缀）": 5,
+    "位置与词素类型冲突（末段是前缀）": 11,
+    "位置与词素类型冲突（首段是后缀）": 4,
     "锚定门：词根表面未在原文以词素位置出现": 1
   },
   "no_morpheme_missing_top": [
@@ -135,6 +135,14 @@
       ]
     },
     {
+      "part": "atone",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "atonement"
+      ]
+    },
+    {
       "part": "austen",
       "words": 1,
       "occurrences": 1,
@@ -148,6 +156,14 @@
       "occurrences": 1,
       "examples": [
         "bilharziasis"
+      ]
+    },
+    {
+      "part": "black",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "blackwash"
       ]
     },
     {
@@ -196,22 +212,6 @@
       "occurrences": 1,
       "examples": [
         "buckminsterfullerene"
-      ]
-    },
-    {
-      "part": "carnot",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "carnotite"
-      ]
-    },
-    {
-      "part": "ceratops",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "ceratopsian"
       ]
     }
   ],
@@ -262,9 +262,9 @@
     "dp_only/dp_zero_struct_pass": [
       "aberrate",
       "aberration",
-      "about",
       "accessary",
-      "acetone"
+      "acetone",
+      "acropetal"
     ],
     "etymology_junk": [
       "abhorrer",
@@ -274,11 +274,11 @@
       "ablaze"
     ],
     "dp_only/compound": [
+      "about",
       "about-face",
       "add-in",
-      "alee",
-      "alewife",
-      "all-embracing"
+      "aeciospore",
+      "airdrop"
     ],
     "structure_fail/复合型（政策：不进 words）": [
       "aboveground",
@@ -312,15 +312,14 @@
       "asshole",
       "colewort",
       "ignescent",
-      "linseed",
-      "moreover"
+      "linseed"
     ],
     "structure_fail/锚定门": [
       "hemianopia"
     ]
   },
   "accounting": {
-    "five_categories": 49435,
+    "five_categories": 49865,
     "publishable_not_published": 1,
     "unaccounted": 0
   },

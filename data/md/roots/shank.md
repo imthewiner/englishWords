@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| redshank | noun |  | red + **shank** |
 | foreshank | noun |  | fore + **shank** |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（82）
+## 相关单词（80）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -73,11 +73,9 @@
 | ballistics | noun |  | ballistic + **s** |
 | hereabouts | adv |  | hereabout + **s** |
 | aesthetics | noun |  | aesthetic + **s** |
-| crossbones | noun |  | cross + bone + **s** |
 | bondswoman | noun |  | bond + **s** + woman |
 | oftentimes | adv |  | oftentime + **s** |
 | whereabouts | adv |  | whereabout + **s** |
-| tiddlywinks | noun |  | tiddlywink + **s** |
 | thereabouts | adv |  | thereabout + **s** |
 | acupressure |  |  | acu + pres + **s** + ure |
 | aeronautics | noun |  | aero + nautic + **s** |

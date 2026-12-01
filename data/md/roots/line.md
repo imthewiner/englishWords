@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,11 +23,9 @@
 | linesman | noun |  | **line** + s + man |
 | patrilineage | noun |  | patri + **line** + age |
 | dateline | noun |  | date + **line** |
-| shoreline | noun |  | shore + **line** |
 | underline | noun |  | under + **line** |
 | waistline | noun |  | waist + **line** |
 | streamline | noun |  | stream + **line** |
-| clothesline | noun |  | clothes + **line** |
 
 ## 证据原文
 

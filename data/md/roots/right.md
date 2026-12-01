@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,6 @@
 | uprightly | adv |  | up + **right** + ly |
 | forthright | adv |  | forth + **right** |
 | uprightness | noun |  | up + **right** + ness |
-| birthright | noun |  | birth + **right** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | bunkmate | noun |  | bunk + **mate** |
 | flatmate | noun |  | flat + **mate** |
 | helpmate | noun |  | help + **mate** |
-| playmate | noun |  | play + **mate** |
 | shipmate | noun |  | ship + **mate** |
 | workmate | noun |  | work + **mate** |
 | campmate | noun |  | camp + **mate** |

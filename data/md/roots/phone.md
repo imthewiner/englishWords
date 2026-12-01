@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | diaphone | noun |  | dia + **phone** |
 | homophone | noun |  | homo + **phone** |
 | xylophone | noun |  | xylo + **phone** |
-| phonebook | noun |  | **phone** + book |
 | interphone | noun |  | inter + **phone** |
 | radiophone | noun |  | radio + **phone** |
 

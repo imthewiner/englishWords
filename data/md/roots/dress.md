@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | dressing | noun |  | **dress** + ing |
 | coatdress | noun |  | coat + **dress** |
 | overdress | noun |  | over + **dress** |
-| balldress | noun |  | ball + **dress** |
 | hairdresser | noun |  | hair + **dress** + er |
 | overdressed | verb |  | over + **dress** + ed |
 | dressmaking | noun |  | **dress** + making |

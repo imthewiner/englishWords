@@ -107,6 +107,10 @@ def main() -> int:
     tpl_affix = B.load_jsonl_parts(B.TPL_AFFIX)
     tpl_compound = B.load_jsonl_parts(B.TPL_COMPOUND)
     compounds = set(tpl_compound)
+    _comp_path = os.path.join(ROOT, "_work", "compound_words.json")
+    if os.path.exists(_comp_path):
+        _cw = json.load(open(_comp_path, encoding="utf-8")).get("words") or {}
+        compounds |= {w for w, info in _cw.items() if "en" in (info.get("langs") or [])}
     affix = B.load_affix_index()
     forms_all = set(ent.form_cands)
     _wl = {}

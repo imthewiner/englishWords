@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,11 +18,9 @@
 | octopod | noun |  | octo + **pod** |
 | hexapod | noun |  | hexa + **pod** |
 | decapod | adj |  | deca + **pod** |
-| lacepod | noun |  | lace + **pod** |
 | tetrapod | noun |  | tetra + **pod** |
 | pseudopod | noun |  | pseudo + **pod** |
 | arthropod | noun |  | arthro + **pod** |
-| fringepod | noun |  | fringe + **pod** |
 | ornithopod | noun |  | ornitho + **pod** |
 | stomatopod | noun |  | stomato + **pod** |
 

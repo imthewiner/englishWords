@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -48,7 +48,6 @@
 | sprinkle | verb |  | sprink + **le** |
 | bakeapple | noun |  | bake + app + **le** |
 | commingle | verb |  | com + ming + **le** |
-| turnbuckle | noun |  | turn + buck + **le** |
 | honeysuckle | noun |  | honey + suck + **le** |
 | crackleware | noun |  | crack + **le** + ware |
 | intermingle | verb |  | inter + ming + **le** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | downward | adj |  | **down** + ward |
 | downsize | verb |  | **down** + size |
 | downtrodden | adj |  | **down** + trodden |
-| countdown | noun |  | count + **down** |
 | downstage | adv |  | **down** + stage |
 | downwards | adj |  | **down** + wards |
 | downdraft | noun |  | **down** + draft |

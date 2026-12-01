@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | offside | adj |  | **off** + side |
 | offshoot | noun |  | **off** + shoot |
 | offshore | adj |  | **off** + shore |
-| offstage | adj |  | **off** + stage |
 | offsaddle | verb |  | **off** + saddle |
 | offhandedly | adv |  | **off** + hand + ed + ly |
 

@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hearty | noun |  | **heart** + y |
 | hearten | verb |  | **heart** + en |
-| heartburn | noun |  | **heart** + burn |
 | heartless | adj |  | **heart** + less |
 | heartache | noun |  | **heart** + ache |
 | heartsick | adj |  | **heart** + sick |

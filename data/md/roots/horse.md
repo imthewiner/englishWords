@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,10 +22,7 @@
 | horsemeat | noun |  | **horse** + meat |
 | horsemint | noun |  | **horse** + mint |
 | horseplay | noun |  | **horse** + play |
-| horseshit | noun |  | **horse** + shit |
 | horseshoe | noun |  | **horse** + shoe |
-| horsetail | noun |  | **horse** + tail |
-| carthorse | noun |  | cart + **horse** |
 | racehorse | noun |  | race + **horse** |
 | horsewoman | noun |  | **horse** + woman |
 | horsepower | noun |  | **horse** + power |

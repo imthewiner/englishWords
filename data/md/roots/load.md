@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,6 @@
 | overload | verb |  | over + **load** |
 | unloaded | adj |  | un + **load** + ed |
 | superload | noun |  | super + **load** |
-| workload | noun |  | work + **load** |
 | boatload | noun |  | boat + **load** |
 | cartload | noun |  | cart + **load** |
 | trainload | noun |  | train + **load** |

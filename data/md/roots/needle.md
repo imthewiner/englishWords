@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| needlebush | noun |  | **needle** + bush |
-| needlewood | noun |  | **needle** + wood |
 | needlelike | adj |  | **needle** + like |
 | needlework | noun |  | **needle** + work |
 | needlecraft | noun |  | **needle** + craft |

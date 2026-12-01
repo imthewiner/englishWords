@@ -1,0 +1,1069 @@
+{
+  "generated_at": "2026-12-02 02:08:38",
+  "dry_run": false,
+  "compound_list": 4237,
+  "published_before": 18815,
+  "hits_en": 430,
+  "hits_skipped_non_en": 15,
+  "skipped_non_en": [
+    {
+      "word": "adopt",
+      "langs": [
+        "la"
+      ],
+      "parts": [
+        "ad",
+        "optō"
+      ]
+    },
+    {
+      "word": "ankyloglossia",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "ἀγκύλος",
+        "γλῶσσᾰ",
+        "-ῐ́ᾱ"
+      ]
+    },
+    {
+      "word": "attrition",
+      "langs": [
+        "la"
+      ],
+      "parts": [
+        "ad-",
+        "terō"
+      ]
+    },
+    {
+      "word": "catalepsy",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "κατά",
+        "λαμβάνω"
+      ]
+    },
+    {
+      "word": "demonize",
+      "langs": [
+        "la"
+      ],
+      "parts": [
+        "daemon",
+        "-izō"
+      ]
+    },
+    {
+      "word": "equivocal",
+      "langs": [
+        "la"
+      ],
+      "parts": [
+        "aequus",
+        "vocō"
+      ]
+    },
+    {
+      "word": "eutrophic",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "εὖ",
+        "τροφικός"
+      ]
+    },
+    {
+      "word": "goody",
+      "langs": [
+        "ang"
+      ],
+      "parts": [
+        "god",
+        "ġifu"
+      ]
+    },
+    {
+      "word": "hemodialysis",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "αἱμο-",
+        "διάλυσις"
+      ]
+    },
+    {
+      "word": "horoscope",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "ὥρα",
+        "σκοπός"
+      ]
+    },
+    {
+      "word": "incorrigible",
+      "langs": [
+        "la"
+      ],
+      "parts": [
+        "in-",
+        "corrigō",
+        "-ibilis"
+      ]
+    },
+    {
+      "word": "lipogram",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "λείπω",
+        "γράμμα"
+      ]
+    },
+    {
+      "word": "mythology",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "μῦθος",
+        "λέγω"
+      ]
+    },
+    {
+      "word": "onslaught",
+      "langs": [
+        "dum"
+      ],
+      "parts": [
+        "aen",
+        "slag"
+      ]
+    },
+    {
+      "word": "theosophy",
+      "langs": [
+        "grc"
+      ],
+      "parts": [
+        "θεός",
+        "σοφῐ́ᾱ"
+      ]
+    }
+  ],
+  "by_part_kind": {
+    "root+root": 358,
+    "root+suffix": 45,
+    "prefix+root": 12,
+    "root+root+suffix": 9,
+    "prefix+root+suffix": 3,
+    "prefix+root+root": 2,
+    "root+root+root": 1
+  },
+  "split_shape": {
+    "two_free_words": 352,
+    "affix_shaped": 78
+  },
+  "affix_shaped_words": [
+    "allspice",
+    "anteater",
+    "anthill",
+    "atonement",
+    "backhanded",
+    "bitthead",
+    "blackwash",
+    "bloodthirsty",
+    "brainwash",
+    "brickbat",
+    "bullbat",
+    "catnap",
+    "cornerstone",
+    "cornhusking",
+    "cornmeal",
+    "crackbrained",
+    "crossbones",
+    "deliveryman",
+    "dishwashing",
+    "dogsled",
+    "everyday",
+    "everyplace",
+    "fainthearted",
+    "farseeing",
+    "fatherland",
+    "fenland",
+    "forevermore",
+    "fringepod",
+    "frontiersman",
+    "halfhearted",
+    "handful",
+    "highland",
+    "innersole",
+    "kidnap",
+    "lacepod",
+    "landlocked",
+    "lionhearted",
+    "logomania",
+    "lovelorn",
+    "mealworm",
+    "moorland",
+    "motherland",
+    "noontide",
+    "northeastern",
+    "northland",
+    "northwestern",
+    "oatmeal",
+    "offstage",
+    "outdoors",
+    "outlook",
+    "outspan",
+    "powerwash",
+    "schoolmarm",
+    "seafarer",
+    "seasickness",
+    "shamefaced",
+    "sheepfold",
+    "southland",
+    "splayfooted",
+    "stranglehold",
+    "strikebreaking",
+    "subspace",
+    "therefrom",
+    "therein",
+    "thoroughbred",
+    "tiddlywinks",
+    "timberland",
+    "tricentennial",
+    "turnbuckle",
+    "typecast",
+    "wasteland",
+    "waterman",
+    "wayfarer",
+    "wetland",
+    "whiffletree",
+    "wholemeal",
+    "woodland",
+    "wrongdoing"
+  ],
+  "rollback_words": [
+    "airheaded",
+    "allspice",
+    "anteater",
+    "anthill",
+    "atonement",
+    "backbone",
+    "backhanded",
+    "backspin",
+    "balldress",
+    "banknote",
+    "barefoot",
+    "barkeep",
+    "barkeeper",
+    "baseboard",
+    "bathrobe",
+    "beachhead",
+    "bedchamber",
+    "bedclothes",
+    "bedfast",
+    "bedfellow",
+    "bedrest",
+    "bedroom",
+    "bedstead",
+    "bedstraw",
+    "bedtime",
+    "beebread",
+    "billystick",
+    "birthday",
+    "birthrate",
+    "birthright",
+    "bittersweet",
+    "bitthead",
+    "blacklead",
+    "blackmail",
+    "blackseed",
+    "blackwash",
+    "blockhouse",
+    "bloodbath",
+    "bloodthirsty",
+    "blueprint",
+    "bondmaid",
+    "bookmark",
+    "bookworm",
+    "bowleg",
+    "brainwash",
+    "breadroot",
+    "breakwater",
+    "breastwork",
+    "brickbat",
+    "bricklayer",
+    "browbeat",
+    "browntail",
+    "bullbat",
+    "cakewalk",
+    "candlelight",
+    "candlestick",
+    "candlewood",
+    "cankerweed",
+    "cardhouse",
+    "carpetweed",
+    "carthorse",
+    "cartwright",
+    "cathouse",
+    "catnap",
+    "cattail",
+    "chamberpot",
+    "chatroom",
+    "chickweed",
+    "churchwarden",
+    "claptrap",
+    "clocksmith",
+    "clothesline",
+    "clothespin",
+    "cockcrow",
+    "cockspur",
+    "colorfast",
+    "copyhold",
+    "cornerstone",
+    "cornhusking",
+    "cornmeal",
+    "cottonmouth",
+    "countdown",
+    "counterpart",
+    "coursework",
+    "cowlick",
+    "crackbrained",
+    "crackpot",
+    "crossbones",
+    "dairymaid",
+    "daisybush",
+    "daybook",
+    "dayboy",
+    "daydream",
+    "daygirl",
+    "deadbeat",
+    "deadhead",
+    "deliveryman",
+    "dickhead",
+    "dishwashing",
+    "doctorfish",
+    "dogsled",
+    "dreamworld",
+    "duckpin",
+    "duckweed",
+    "dyeweed",
+    "eardrum",
+    "earring",
+    "earshot",
+    "earthball",
+    "earthnut",
+    "earthwork",
+    "earwax",
+    "eggplant",
+    "elderberry",
+    "elkhound",
+    "evenhanded",
+    "everyday",
+    "everyplace",
+    "expressway",
+    "eyedrop",
+    "eyelid",
+    "eyewitness",
+    "fainthearted",
+    "fairlead",
+    "fanlight",
+    "farmhand",
+    "farmstead",
+    "farseeing",
+    "fatherland",
+    "fenland",
+    "fingernail",
+    "firebird",
+    "firefly",
+    "firewood",
+    "firework",
+    "fishtail",
+    "flagpole",
+    "flameflower",
+    "flannelbush",
+    "flashpoint",
+    "flatbed",
+    "flatboat",
+    "floodplain",
+    "football",
+    "footbridge",
+    "footpad",
+    "forevermore",
+    "foxhole",
+    "fretsaw",
+    "fringepod",
+    "frogman",
+    "frontiersman",
+    "fuckhead",
+    "gameboard",
+    "gamekeeper",
+    "gatecrasher",
+    "gatekeeper",
+    "gingerbread",
+    "goldbeater",
+    "goldfinch",
+    "goldsmith",
+    "greenback",
+    "greenside",
+    "greenway",
+    "greenwing",
+    "gridlock",
+    "hackwork",
+    "hailstone",
+    "hairnet",
+    "halfhearted",
+    "handball",
+    "handbarrow",
+    "handbreadth",
+    "handful",
+    "handwriting",
+    "hangout",
+    "hawkmoth",
+    "haycock",
+    "headband",
+    "headcount",
+    "headstream",
+    "headwind",
+    "heartburn",
+    "hedgehog",
+    "hellfire",
+    "highland",
+    "hiplength",
+    "honeymoon",
+    "horseshit",
+    "horsetail",
+    "hotelkeeper",
+    "housebreaking",
+    "housebuilder",
+    "houseclean",
+    "househusband",
+    "housekeeping",
+    "housemother",
+    "houseplant",
+    "icefall",
+    "innersole",
+    "ironshod",
+    "jackhammer",
+    "jawbone",
+    "jawbreaker",
+    "jigsaw",
+    "joystick",
+    "keepsake",
+    "kidnap",
+    "lacepod",
+    "lamplight",
+    "landlocked",
+    "laurelwood",
+    "lawmaking",
+    "leadplant",
+    "leadwort",
+    "leatherfish",
+    "lifeblood",
+    "lionhearted",
+    "loanword",
+    "lockkeeper",
+    "logomania",
+    "loincloth",
+    "longbeard",
+    "lovelorn",
+    "lowbrow",
+    "lumberyard",
+    "madhouse",
+    "mainframe",
+    "mainstream",
+    "mandrill",
+    "mankind",
+    "manslaughter",
+    "markweed",
+    "masterpiece",
+    "matchbook",
+    "matchmaker",
+    "mealtime",
+    "mealworm",
+    "milestone",
+    "millstone",
+    "minefield",
+    "moonlit",
+    "moorhen",
+    "moorland",
+    "mosstone",
+    "motherland",
+    "motorcyclist",
+    "motormouth",
+    "mousetrap",
+    "namesake",
+    "needlebush",
+    "needlewood",
+    "network",
+    "newsletter",
+    "nightjar",
+    "nightshade",
+    "noontide",
+    "northeastern",
+    "northland",
+    "northwestern",
+    "notepad",
+    "nutshell",
+    "oatmeal",
+    "offstage",
+    "outdoors",
+    "outlook",
+    "outspan",
+    "oxtail",
+    "packsaddle",
+    "paperwork",
+    "payroll",
+    "peacock",
+    "phonebook",
+    "pigfish",
+    "pigheaded",
+    "pignut",
+    "pigpen",
+    "pigtail",
+    "playground",
+    "playmate",
+    "ploughshare",
+    "plowshare",
+    "porthole",
+    "potbellied",
+    "powerwash",
+    "proofreader",
+    "puffball",
+    "quartermaster",
+    "redcoat",
+    "redpoll",
+    "redshank",
+    "redstart",
+    "restroom",
+    "ringworm",
+    "ropebark",
+    "roughhouse",
+    "roughneck",
+    "roundhead",
+    "roundhouse",
+    "sailcloth",
+    "sailmaker",
+    "saltbox",
+    "saltwater",
+    "sandstone",
+    "schoolboy",
+    "schoolmarm",
+    "scoutmaster",
+    "seafarer",
+    "seasick",
+    "seasickness",
+    "seasnail",
+    "seaway",
+    "secondhand",
+    "seedtime",
+    "shadberry",
+    "shadowbox",
+    "shamefaced",
+    "sheepdog",
+    "sheepfold",
+    "shipbuilding",
+    "shithead",
+    "shoelace",
+    "shoplift",
+    "shoreline",
+    "shortcoming",
+    "sidesplitting",
+    "silverback",
+    "silversmith",
+    "sinkhole",
+    "skunkbush",
+    "slaphappy",
+    "slingshot",
+    "slipshod",
+    "smoothbark",
+    "smoothbore",
+    "sneezewort",
+    "snowdrift",
+    "snowshoe",
+    "snowstorm",
+    "soapstone",
+    "softball",
+    "soundtrack",
+    "sourdough",
+    "southland",
+    "southpaw",
+    "sowbread",
+    "splayfooted",
+    "spreadhead",
+    "steelmaker",
+    "steelworker",
+    "stillbirth",
+    "stranglehold",
+    "streambed",
+    "strikebreaking",
+    "subspace",
+    "summerhouse",
+    "sunbeam",
+    "sunshine",
+    "surffish",
+    "tarwood",
+    "teacake",
+    "teamwork",
+    "teapot",
+    "tearoom",
+    "teatime",
+    "telltale",
+    "therefrom",
+    "therein",
+    "thickhead",
+    "thoroughbred",
+    "threescore",
+    "throughout",
+    "throughway",
+    "thumbhole",
+    "thumbnail",
+    "tiddlywinks",
+    "timberland",
+    "toadstool",
+    "tomboy",
+    "topsoil",
+    "trademark",
+    "treadmill",
+    "treetop",
+    "tricentennial",
+    "turnbuckle",
+    "typecast",
+    "umbrellawort",
+    "underway",
+    "velvetweed",
+    "viewpoint",
+    "waggonwright",
+    "warfare",
+    "washhouse",
+    "wasteland",
+    "wasteyard",
+    "watercourse",
+    "watercress",
+    "waterfinder",
+    "waterfowl",
+    "waterman",
+    "watershed",
+    "waterway",
+    "wayfarer",
+    "weathercock",
+    "webfoot",
+    "wetland",
+    "wheatear",
+    "wheatfield",
+    "whiffletree",
+    "whiplash",
+    "whirlpool",
+    "whirlwind",
+    "whitecup",
+    "wholemeal",
+    "windbreaker",
+    "windfall",
+    "windpipe",
+    "winemaking",
+    "winepress",
+    "wintertime",
+    "woodland",
+    "woodshed",
+    "wordfinder",
+    "wordplay",
+    "workload",
+    "workspace",
+    "workweek",
+    "wormseed",
+    "worrywart",
+    "wrongdoing"
+  ],
+  "samples": [
+    {
+      "word": "airheaded",
+      "parts": [
+        "air",
+        "headed"
+      ],
+      "tpl_parts": [
+        "air",
+        "headed"
+      ]
+    },
+    {
+      "word": "allspice",
+      "parts": [
+        "all",
+        "spice"
+      ],
+      "tpl_parts": [
+        "all",
+        "spice"
+      ]
+    },
+    {
+      "word": "anteater",
+      "parts": [
+        "ant",
+        "eat",
+        "er"
+      ],
+      "tpl_parts": [
+        "ant",
+        "eater"
+      ]
+    },
+    {
+      "word": "anthill",
+      "parts": [
+        "ant",
+        "hill"
+      ],
+      "tpl_parts": [
+        "ant",
+        "hill"
+      ]
+    },
+    {
+      "word": "atonement",
+      "parts": [
+        "atone",
+        "ment"
+      ],
+      "tpl_parts": [
+        "at",
+        "onement"
+      ]
+    },
+    {
+      "word": "backbone",
+      "parts": [
+        "back",
+        "bone"
+      ],
+      "tpl_parts": [
+        "back",
+        "bone"
+      ]
+    },
+    {
+      "word": "backhanded",
+      "parts": [
+        "back",
+        "hand",
+        "ed"
+      ],
+      "tpl_parts": [
+        "back",
+        "hand"
+      ]
+    },
+    {
+      "word": "backspin",
+      "parts": [
+        "back",
+        "spin"
+      ],
+      "tpl_parts": [
+        "back",
+        "spin"
+      ]
+    },
+    {
+      "word": "balldress",
+      "parts": [
+        "ball",
+        "dress"
+      ],
+      "tpl_parts": [
+        "ball",
+        "dress"
+      ]
+    },
+    {
+      "word": "banknote",
+      "parts": [
+        "bank",
+        "note"
+      ],
+      "tpl_parts": [
+        "bank<id:institution>",
+        "note"
+      ]
+    },
+    {
+      "word": "barefoot",
+      "parts": [
+        "bare",
+        "foot"
+      ],
+      "tpl_parts": [
+        "bare",
+        "foot"
+      ]
+    },
+    {
+      "word": "barkeep",
+      "parts": [
+        "bar",
+        "keep"
+      ],
+      "tpl_parts": [
+        "bar",
+        "keep"
+      ]
+    },
+    {
+      "word": "barkeeper",
+      "parts": [
+        "bar",
+        "keeper"
+      ],
+      "tpl_parts": [
+        "bar",
+        "keeper"
+      ]
+    },
+    {
+      "word": "baseboard",
+      "parts": [
+        "base",
+        "board"
+      ],
+      "tpl_parts": [
+        "base",
+        "board"
+      ]
+    },
+    {
+      "word": "bathrobe",
+      "parts": [
+        "bath",
+        "robe"
+      ],
+      "tpl_parts": [
+        "bath",
+        "robe"
+      ]
+    },
+    {
+      "word": "beachhead",
+      "parts": [
+        "beach",
+        "head"
+      ],
+      "tpl_parts": [
+        "beach",
+        "head"
+      ]
+    },
+    {
+      "word": "bedchamber",
+      "parts": [
+        "bed",
+        "chamber"
+      ],
+      "tpl_parts": [
+        "bed",
+        "chamber"
+      ]
+    },
+    {
+      "word": "bedclothes",
+      "parts": [
+        "bed",
+        "clothes"
+      ],
+      "tpl_parts": [
+        "bed",
+        "clothes"
+      ]
+    },
+    {
+      "word": "bedfast",
+      "parts": [
+        "bed",
+        "fast"
+      ],
+      "tpl_parts": [
+        "bed",
+        "fast"
+      ]
+    },
+    {
+      "word": "bedfellow",
+      "parts": [
+        "bed",
+        "fellow"
+      ],
+      "tpl_parts": [
+        "bed",
+        "fellow"
+      ]
+    }
+  ],
+  "no_template_heuristic": 1189,
+  "no_template_samples": [
+    {
+      "word": "acceptability",
+      "parts": "accept + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "adaptability",
+      "parts": "adapt + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "addend",
+      "parts": "add + end",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterbirth",
+      "parts": "after + birth",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftercare",
+      "parts": "after + care",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterdamp",
+      "parts": "after + damp",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterdeck",
+      "parts": "after + deck",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftereffect",
+      "parts": "after + effect",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterimage",
+      "parts": "after + image",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterlife",
+      "parts": "after + life",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afternoon",
+      "parts": "after + noon",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterpiece",
+      "parts": "after + piece",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftershaft",
+      "parts": "after + shaft",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aftertaste",
+      "parts": "after + taste",
+      "kinds": "root+root"
+    },
+    {
+      "word": "afterthought",
+      "parts": "after + thought",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agelong",
+      "parts": "age + long",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agoraphobia",
+      "parts": "agora + phobia",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agoraphobic",
+      "parts": "agora + phobic",
+      "kinds": "root+root"
+    },
+    {
+      "word": "agreeability",
+      "parts": "agree + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airbrush",
+      "parts": "air + brush",
+      "kinds": "root+root"
+    },
+    {
+      "word": "aircraftsman",
+      "parts": "aircraft + s + man",
+      "kinds": "root+letter+root"
+    },
+    {
+      "word": "airdrome",
+      "parts": "air + drome",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airfoil",
+      "parts": "air + foil",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airman",
+      "parts": "air + man",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airsickness",
+      "parts": "air + sickness",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airstrip",
+      "parts": "air + strip",
+      "kinds": "root+root"
+    },
+    {
+      "word": "airway",
+      "parts": "air + way",
+      "kinds": "root+root"
+    },
+    {
+      "word": "alterability",
+      "parts": "alter + ability",
+      "kinds": "root+root"
+    },
+    {
+      "word": "ambrosian",
+      "parts": "ambrosia + n",
+      "kinds": "root+letter"
+    },
+    {
+      "word": "ameban",
+      "parts": "ameba + n",
+      "kinds": "root+letter"
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261202-020838-pre-compound-rollback",
+  "rolled_back": 430,
+  "published_after": 18385,
+  "compound_share_after": 0.0,
+  "no_template_share_after": 6.47
+}

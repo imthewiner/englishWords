@@ -9,16 +9,14 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | roughen | verb |  | **rough** + en |
 | roughly | adv |  | **rough** + ly |
 | roughish | adj |  | **rough** + ish |
-| roughneck | noun |  | **rough** + neck |
 | roughness | noun |  | **rough** + ness |
-| roughhouse | adj |  | **rough** + house |
 
 ## 证据原文
 

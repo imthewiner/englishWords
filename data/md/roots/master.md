@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,10 +20,7 @@
 | mastership | noun |  | **master** + ship |
 | overmaster | verb |  | over + **master** |
 | postmaster | noun |  | post + **master** |
-| masterpiece | noun |  | **master** + piece |
-| scoutmaster | noun |  | scout + **master** |
 | schoolmaster | noun |  | school + **master** |
-| quartermaster | noun |  | quarter + **master** |
 
 ## 证据原文
 

@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | egomania | noun |  | ego + **mania** |
 | pyromania | noun |  | pyro + **mania** |
-| logomania | noun |  | logo + **mania** |
 | agromania |  |  | agro + **mania** |
 | necromania | noun |  | necro + **mania** |
 | dipsomania | noun |  | dipso + **mania** |

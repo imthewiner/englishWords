@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,9 +20,7 @@
 | roundish | adj |  | **round** + ish |
 | rounders | noun |  | **round** + er + s |
 | roundness | noun |  | **round** + ness |
-| roundhead | adj |  | **round** + head |
 | turnround | noun |  | turn + **round** |
-| roundhouse | noun |  | **round** + house |
 
 ## 证据原文
 

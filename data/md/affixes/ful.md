@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（251）
+## 相关单词（250）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -71,7 +71,6 @@
 | skepful | noun |  | skep + **ful** |
 | shoeful | noun |  | shoe + **ful** |
 | bowlful | noun |  | bowl + **ful** |
-| handful | noun |  | hand + **ful** |
 | needful | adj |  | need + **ful** |
 | roomful | noun |  | room + **ful** |
 | soulful | adj |  | soul + **ful** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,7 +22,6 @@
 | sevenfold | adj |  | seven + **fold** |
 | threefold | adj |  | three + **fold** |
 | eightfold | adj |  | eight + **fold** |
-| sheepfold | noun |  | sheep + **fold** |
 | hundredfold | adj |  | hundred + **fold** |
 | millionfold | adj |  | million + **fold** |
 

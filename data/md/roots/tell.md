@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | teller | noun |  | **tell** + er |
 | retell | verb |  | re + **tell** |
 | telling | noun |  | **tell** + ing |
-| telltale | noun |  | **tell** + tale |
 | tellingly | adv |  | **tell** + ing + ly |
 | foretell | verb |  | fore + **tell** |
 

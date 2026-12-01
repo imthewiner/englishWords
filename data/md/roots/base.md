@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | baseball | noun |  | **base** + ball |
 | abasement |  |  | a + **base** + ment |
 | debasement | noun |  | de + **base** + ment |
-| baseboard | noun |  | **base** + board |
 
 ## 证据原文
 

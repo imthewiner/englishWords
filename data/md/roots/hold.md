@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | holding | noun |  | **hold** + ing |
 | upholder | noun |  | up + **hold** + er |
 | withhold | verb |  | with + **hold** |
-| copyhold | noun |  | copy + **hold** |
 | safehold | noun |  | safe + **hold** |
 | stronghold | noun |  | strong + **hold** |
 | withholder | noun |  | with + **hold** + er |

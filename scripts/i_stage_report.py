@@ -30,6 +30,9 @@ def main() -> int:
                               encoding="utf-8")) if os.path.exists(
         os.path.join(ROOT, "data", "reports", "no_morpheme_residual.json")) else {"counts": {}, "rows": []}
     unc = json.load(open(os.path.join(ROOT, "data", "reports", "uncaptured.json"), encoding="utf-8"))
+    rb = json.load(open(os.path.join(ROOT, "data", "reports", "compound_rollback.json"),
+                        encoding="utf-8")) if os.path.exists(
+        os.path.join(ROOT, "data", "reports", "compound_rollback.json")) else {}
     fill = json.load(open(os.path.join(WORK, "i_fill.json"), encoding="utf-8"))
 
     # 本轮新增（research.note 记 text_expression 的已发布词）跨字母抽 20
@@ -59,8 +62,19 @@ def main() -> int:
         f"- `no_morpheme` **7,380 → {unc['categories']['no_morpheme']:,}**；"
         f"`structure_fail` 3,294 → {unc['categories']['structure_fail']:,}",
         "",
-        "## 任务 1：structure_fail 3,294 逐项定位（入池时，DXK-73 口径）",
         "",
+        "## 复核回滚：kaikki compound 名单",
+        "",
+        f"- 名单：`etymology_templates` name∈{{compound,com}}，master 内 {rb.get('compound_list',0):,} 词",
+        f"- 已发布命中（英语自由词复合）：**{rb.get('rolled_back',0)} 条 → 退回 draft**，"
+        f"`note=compound_not_root_family`；`words` {rb.get('published_before',0):,} → {(rb.get('published_before',0)-rb.get('rolled_back',0)):,}",
+        f"- 当前切分形态：两自由词直拼 {rb.get('split_shape',{}).get('two_free_words',0)} 条、"
+        f"词缀型 {rb.get('split_shape',{}).get('affix_shaped',0)} 条",
+        f"- 未撤：拉丁/希腊词源层复合 {rb.get('hits_skipped_non_en',0)} 条（`adopt=ad+optō` 这类不是自由词拼接）",
+        f"- 无模板但形如自由词直拼：{rb.get('no_template_heuristic',0):,} 条，只出清单 `_work/compound_no_template.json`，未自动撤",
+        f"- 回滚后未收录复跑：`no_morpheme` {unc['categories']['no_morpheme']:,}、`structure_fail` {unc['categories']['structure_fail']:,}",
+        "",
+        "## 任务 1：structure_fail 3,294 逐项定位（入池时，DXK-73 口径）",        "",
         "| 门项 | 词数 | 5 条例子 | 处置 |",
         "|---|---:|---|---|",
         "| 复合型（政策：不进 words） | 2,626 | `acrylamide`, `admass`, `afterworld`, `airbrake`, `airburst` | 不动：自由词复合不进词族 |",
@@ -92,7 +106,7 @@ def main() -> int:
         "",
         f"- 拟建部件 {fill['plan_count']:,} 条，实际新增 {fill.get('entries_added',0):,} 条"
         f"（{fill['by_type']}）",
-        "- 发布后剩余 88 条，按不可分解打标（不改 status）：",
+        "- 发布后剩余 88 条（复核回滚后复跑 102 条），按不可分解打标（不改 status）：",
         "",
         "| 类别 | 词数 | 含义 |",
         "|---|---:|---|",
