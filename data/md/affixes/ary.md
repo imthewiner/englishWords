@@ -9,10 +9,15 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| honorary | adj |  | honor + **ary** |
+| legendary | adj |  | legend + **ary** |
+| legionary | noun |  | legion + **ary** |
+| stationary | adj |  | station + **ary** |
+| pensionary | noun |  | pension + **ary** |
 | petitionary | adj |  | petition + **ary** |
 | provisionary | adj |  | provision + **ary** |
 | revolutionary | adj |  | revolution + **ary** |

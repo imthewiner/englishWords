@@ -27,7 +27,25 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 
 - [jackanape](jackanape.md) — 
 - [jake](jake.md) — 
+- [jar](jar.md) — 
 - [ject](ject.md) — 投；掷
+- [jejune](jejune.md) — 
 - [jejuno](jejuno.md) — 
+- [jest](jest.md) — 
+- [jig](jig.md) — 
+- [jihad](jihad.md) — 
 - [join](join.md) — 
+- [joiner](joiner.md) — 
+- [jointed](jointed.md) — 
+- [joke](joke.md) — 
+- [jolt](jolt.md) — 
+- [journalist](journalist.md) — 
 - [jove](jove.md) — 
+- [jovial](jovial.md) — 
+- [joy](joy.md) — 
+- [jug](jug.md) — 
+- [junction](junction.md) — 
+- [juridic](juridic.md) — 
+- [jurisprudential](jurisprudential.md) — 
+- [just](just.md) — 
+- [justified](justified.md) — 

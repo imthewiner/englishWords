@@ -9,15 +9,23 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | semblance | noun |  | sem + bl + **ance** |
 | utterance | noun |  | utter + **ance** |
+| allowance | verb |  | allow + **ance** |
 | accordance |  |  | accord + **ance** |
+| acceptance |  |  | accept + **ance** |
+| resistance | noun |  | resist + **ance** |
+| conveyance | noun |  | convey + **ance** |
 | conductance | noun |  | conduct + **ance** |
 | deliverance | noun |  | deliver + **ance** |
+| acquaintance |  |  | acquaint + **ance** |
+| reappearance | noun |  | reappear + **ance** |
+| disappearance | noun |  | disappear + **ance** |
+| disinheritance | noun |  | disinherit + **ance** |
 
 ## 证据原文
 

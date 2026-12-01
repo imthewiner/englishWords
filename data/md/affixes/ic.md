@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（54）
+## 相关单词（112）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,8 @@
 | iridic | adj |  | irid + **ic** |
 | echoic | adj |  | echo + **ic** |
 | gothic | name |  | goth + **ic** |
+| photic | adj |  | phot + **ic** |
+| enolic | adj |  | enol + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -39,12 +41,25 @@
 | ergotic | adj |  | ergot + **ic** |
 | acrylic |  |  | acryl + **ic** |
 | voltaic | adj |  | volta + **ic** |
+| angelic | adj |  | angel + **ic** |
+| titanic | adj |  | titan + **ic** |
+| mesonic | adj |  | meson + **ic** |
+| cometic | adj |  | comet + **ic** |
+| auxinic | adj |  | auxin + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | pathetic | adj |  | path + et + **ic** |
 | heraldic | adj |  | herald + **ic** |
 | balsamic | adj |  | balsam + **ic** |
 | myelinic | adj |  | myelin + **ic** |
+| diatomic | adj |  | diatom + **ic** |
+| despotic | adj |  | despot + **ic** |
+| sulfuric | adj |  | sulfur + **ic** |
+| hermitic | adj |  | hermit + **ic** |
+| isogonic | adj |  | isogon + **ic** |
+| tartaric | adj |  | tartar + **ic** |
+| neuronic | adj |  | neuron + **ic** |
+| acetylic |  |  | acetyl + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -53,6 +68,14 @@
 | acronymic |  |  | acronym + **ic** |
 | brahminic | adj |  | brahmin + **ic** |
 | pietistic | adj |  | pietist + **ic** |
+| vitriolic | adj |  | vitriol + **ic** |
+| sophistic | adj |  | sophist + **ic** |
+| choleraic | adj |  | cholera + **ic** |
+| puritanic | adj |  | puritan + **ic** |
+| asphaltic | adj |  | asphalt + **ic** |
+| camphoric | adj |  | camphor + **ic** |
+| vibrionic | adj |  | vibrion + **ic** |
+| amoristic | adj |  | amorist + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | diachronic | adj |  | di + a + chron + **ic** |
@@ -64,13 +87,48 @@
 | catapultic | adj |  | catapult + **ic** |
 | theocratic | adj |  | theocrat + **ic** |
 | totalistic | adj |  | totalist + **ic** |
+| patronymic | adj |  | patronym + **ic** |
+| aphoristic | adj |  | aphorist + **ic** |
+| megalithic | adj |  | megalith + **ic** |
+| monocarpic | adj |  | monocarp + **ic** |
+| anaglyphic | adj |  | anaglyph + **ic** |
+| archaistic | adj |  | archaist + **ic** |
+| glycogenic | adj |  | glycogen + **ic** |
+| sciolistic | adj |  | sciolist + **ic** |
+| ectodermic | adj |  | ectoderm + **ic** |
+| collagenic | adj |  | collagen + **ic** |
+| alkahestic | adj |  | alkahest + **ic** |
+| cannibalic | adj |  | cannibal + **ic** |
 | allomorphic | adj |  | all + o + morph + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
+| catechistic | adj |  | catechist + **ic** |
+| cryptogamic | adj |  | cryptogam + **ic** |
+| barographic | adj |  | barograph + **ic** |
+| cytoplastic | adj |  | cytoplast + **ic** |
+| batholithic | adj |  | batholith + **ic** |
+| pachydermic | adj |  | pachyderm + **ic** |
 | orthographic | adj |  | orth + o + graph + **ic** |
 | polysemantic | adj |  | poly + se + man + t + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
+| journalistic | adj |  | journalist + **ic** |
+| militaristic | adj |  | militarist + **ic** |
+| classicistic | adj |  | classicist + **ic** |
+| pictographic | adj |  | pictograph + **ic** |
+| revivalistic | adj |  | revivalist + **ic** |
+| blastodermic | adj |  | blastoderm + **ic** |
+| blastocoelic | adj |  | blastocoel + **ic** |
+| specialistic | adj |  | specialist + **ic** |
+| centralistic | adj |  | centralist + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
+| pointillistic | adj |  | pointillist + **ic** |
+| megaloblastic | adj |  | megaloblast + **ic** |
+| propagandistic | adj |  | propagandist + **ic** |
+| collectivistic | adj |  | collectivist + **ic** |
+| boustrophedonic | adj |  | boustrophedon + **ic** |
+| sensationalistic | adj |  | sensationalist + **ic** |
+| traditionalistic | adj |  | traditionalist + **ic** |
+| fundamentalistic | adj |  | fundamentalist + **ic** |
 
 ## 证据原文
 

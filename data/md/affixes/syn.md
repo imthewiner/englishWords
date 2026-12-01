@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | syncarpous | adj |  | **syn** + carpous |
 | synchronism | noun |  | **syn** + chron + ism |
 | syndactylism | noun |  | **syn** + dactyl + ism |
+| synaesthesia | noun |  | **syn** + aesthesia |
 
 ## 证据原文
 

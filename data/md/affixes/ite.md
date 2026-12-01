@@ -9,26 +9,39 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| gunite | noun |  | gun + **ite** |
 | cordite | noun |  | cord + **ite** |
 | biotite | noun |  | biot + **ite** |
+| kernite | noun |  | kern + **ite** |
+| bornite | noun |  | born + **ite** |
+| marlite |  |  | marl + **ite** |
 | dendrite | noun |  | dendr + **ite** |
 | wurtzite | noun |  | wurtz + **ite** |
 | ammonite | noun |  | ammon + **ite** |
 | gibbsite | noun |  | gibbs + **ite** |
+| pearlite | noun |  | pearl + **ite** |
+| copalite | noun |  | copal + **ite** |
 | socialite | noun |  | social + **ite** |
 | bentonite | noun |  | benton + **ite** |
 | aragonite | noun |  | aragon + **ite** |
 | kieserite | noun |  | kieser + **ite** |
 | erythrite | noun |  | erythr + **ite** |
+| kaolinite | noun |  | kaolin + **ite** |
+| millerite | noun |  | miller + **ite** |
+| bedlamite | noun |  | bedlam + **ite** |
+| sylvanite | noun |  | sylvan + **ite** |
+| cementite | noun |  | cement + **ite** |
+| hiddenite | noun |  | hidden + **ite** |
 | heulandite | noun |  | heuland + **ite** |
 | garnierite | noun |  | garnier + **ite** |
 | hausmannite | noun |  | hausmann + **ite** |
 | strontianite | noun |  | strontian + **ite** |
 | wollastonite | noun |  | wollaston + **ite** |
+| micrometeorite | noun |  | micro + meteor + **ite** |
 
 ## 证据原文
 

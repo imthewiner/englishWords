@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | brachycranic | adj |  | **brachy** + cranic |
 | brachycephaly | noun |  | **brachy** + cephaly |
 | brachycranial | adj |  | **brachy** + cranial |
+| brachydactylic | adj |  | **brachy** + dactylic |
 
 ## 证据原文
 

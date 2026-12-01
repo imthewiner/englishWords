@@ -13,22 +13,38 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（13）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | antigram | noun |  | **anti** + gram |
 | antinomy | noun |  | **anti** + nomy |
 | antiacid | noun |  | **anti** + acid |
+| antipope | noun |  | **anti** + pope |
 | antiserum | noun |  | **anti** + ser + um |
 | antitypic | adj |  | **anti** + typic |
 | antivenin | noun |  | **anti** + venin |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
 | anticipate | verb |  | **anti** + cip + ate |
 | antivenene | noun |  | **anti** + venene |
+| antimatter | noun |  | **anti** + matter |
+| anticyclone | noun |  | **anti** + cyclone |
+| antithyroid | adj |  | **anti** + thyroid |
+| antitypical | adj |  | **anti** + typical |
 | antimacassar | noun |  | **anti** + macassar |
+| antielectron | noun |  | **anti** + electron |
+| antidiabetic | adj |  | **anti** + diabetic |
+| antimicrobic | adj |  | **anti** + microbic |
+| anticatalyst | noun |  | **anti** + catalyst |
+| antipollution | adj |  | **anti** + pollution |
+| antiflatulent | adj |  | **anti** + flatulent |
+| antifertility | adj |  | **anti** + fertility |
+| antiheretical | adj |  | **anti** + heretical |
+| antiadrenergic | adj |  | **anti** + adrenergic |
+| antisyphilitic | adj |  | **anti** + syphilitic |
 | anticlimactical | adj |  | **anti** + climactical |
 | anticoagulative | adj |  | **anti** + coagulative |
+| antihypertensive | noun |  | **anti** + hypertensive |
 | antisocial | adj. | 反社会的；不合群的 | **anti** + soci + al |
 
 ## 证据原文

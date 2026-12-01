@@ -9,17 +9,22 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ethician | noun |  | ethic + **ian** |
 | vulgarian | noun |  | vulgar + **ian** |
 | gorgonian | adj |  | gorgon + **ian** |
+| clinician | noun |  | clinic + **ian** |
+| stentorian | adj |  | stentor + **ian** |
 | academician |  |  | academic + **ian** |
 | logistician | noun |  | logistic + **ian** |
 | catapultian | adj |  | catapult + **ian** |
 | geometrician | noun |  | geometric + **ian** |
+| dialectician | noun |  | dialectic + **ian** |
 | arithmetician | noun |  | arithmetic + **ian** |
+| callithumpian | adj |  | callithump + **ian** |
 | sesquipedalian | adj |  | sesquipedal + **ian** |
 
 ## 证据原文

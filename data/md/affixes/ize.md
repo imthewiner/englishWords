@@ -13,12 +13,14 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（70）
+## 相关单词（104）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | poetize | verb |  | poet + **ize** |
 | poetise | verb |  | poet + **ise** |
+| unitise | verb |  | unit + **ise** |
+| laicise | verb |  | laic + **ise** |
 | localize | verb |  | local + **ize** |
 | idealize | verb |  | ideal + **ize** |
 | canonise | verb |  | canon + **ise** |
@@ -28,6 +30,10 @@
 | vowelize | verb |  | vowel + **ize** |
 | etherize | verb |  | ether + **ize** |
 | vowelise | verb |  | vowel + **ise** |
+| civilize | verb |  | civil + **ize** |
+| focalize | verb |  | focal + **ize** |
+| cutinize | verb |  | cutin + **ize** |
+| avianize | verb |  | avian + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -44,6 +50,11 @@
 | systemise | verb |  | system + **ise** |
 | sovietise | verb |  | soviet + **ise** |
 | summerize | verb |  | summer + **ize** |
+| customize | verb |  | custom + **ize** |
+| modernize | verb |  | modern + **ize** |
+| carbonize | verb |  | carbon + **ize** |
+| mercerize | verb |  | mercer + **ize** |
+| powderize | verb |  | powder + **ize** |
 | burglarize | verb |  | burglar + **ize** |
 | polymerise | verb |  | polymer + **ise** |
 | polemicize | verb |  | polemic + **ize** |
@@ -61,6 +72,17 @@
 | severalize | verb |  | several + **ize** |
 | bowdlerise | verb |  | bowdler + **ise** |
 | gormandise | verb |  | gormand + **ise** |
+| capitalize | verb |  | capital + **ize** |
+| macadamize | verb |  | macadam + **ize** |
+| initialize | verb |  | initial + **ize** |
+| digitalize | verb |  | digital + **ize** |
+| uniformise | verb |  | uniform + **ise** |
+| illegalise | verb |  | illegal + **ise** |
+| classicize | verb |  | classic + **ize** |
+| palatalise | verb |  | palatal + **ise** |
+| eternalize | verb |  | eternal + **ize** |
+| vitaminise | verb |  | vitamin + **ise** |
+| keratinise | verb |  | keratin + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | immortalise | verb |  | immortal + **ise** |
 | exteriorize | verb |  | exterior + **ize** |
@@ -81,12 +103,24 @@
 | arterialise | verb |  | arterial + **ise** |
 | domesticise | verb |  | domestic + **ise** |
 | telepathize | verb |  | telepath + **ize** |
+| hospitalize | verb |  | hospital + **ize** |
+| interiorize | verb |  | interior + **ize** |
+| officialize | verb |  | official + **ize** |
+| catheterise | verb |  | catheter + **ise** |
 | containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | sectionalise | verb |  | sectional + **ise** |
+| diphthongize | verb |  | diphthong + **ize** |
+| porcelainize | verb |  | porcelain + **ize** |
+| spiritualise | verb |  | spiritual + **ise** |
 | occidentalize | verb |  | occidental + **ize** |
+| antisepticize | verb |  | antiseptic + **ize** |
+| immaterialize | verb |  | immaterial + **ize** |
+| transistorise | verb |  | transistor + **ise** |
+| monumentalise | verb |  | monumental + **ise** |
 | territorialize | verb |  | territorial + **ize** |
 | territorialise | verb |  | territorial + **ise** |
+| unsubstantialize | verb |  | unsubstantial + **ize** |
 
 ## 证据原文
 

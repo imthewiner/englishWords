@@ -9,14 +9,35 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| haptically | adv |  | haptic + **ally** |
 | academically |  |  | academic + **ally** |
 | syllabically | adv |  | syllabic + **ally** |
+| symbolically | adv |  | symbolic + **ally** |
+| taxonomically | adv |  | taxonomic + **ally** |
+| vitriolically | adv |  | vitriolic + **ally** |
+| pyramidically | adv |  | pyramidic + **ally** |
 | philatelically | adv |  | philatelic + **ally** |
 | pathogenically | adv |  | pathogenic + **ally** |
+| democratically | adv |  | democratic + **ally** |
+| diplomatically | adv |  | diplomatic + **ally** |
+| stochastically | adv |  | stochastic + **ally** |
+| volumetrically | adv |  | volumetric + **ally** |
+| undramatically | adv |  | undramatic + **ally** |
+| ideographically | adv |  | ideographic + **ally** |
+| unpatriotically | adv |  | unpatriotic + **ally** |
+| homeostatically | adv |  | homeostatic + **ally** |
+| polysyllabically | adv |  | polysyllabic + **ally** |
+| undiplomatically | adv |  | undiplomatic + **ally** |
+| monosyllabically | adv |  | monosyllabic + **ally** |
+| kinaesthetically | adv |  | kinaesthetic + **ally** |
+| spectrographically | adv |  | spectrographic + **ally** |
+| individualistically | adv |  | individualistic + **ally** |
+| cytophotometrically | adv |  | cytophotometric + **ally** |
+| sociolinguistically | adv |  | sociolinguistic + **ally** |
 
 ## 证据原文
 

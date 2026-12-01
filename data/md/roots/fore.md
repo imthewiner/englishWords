@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | forego | verb |  | **fore** + go |
 | forearm | noun |  | **fore** + arm |
+| foretop | noun |  | **fore** + top |
 | forecast | verb |  | **fore** + cast |
 | forehead | noun |  | **fore** + head |
 | forebode | verb |  | **fore** + bode |
@@ -24,6 +25,11 @@
 | forefoot | noun |  | **fore** + foot |
 | foremilk | noun |  | **fore** + milk |
 | foredate | verb |  | **fore** + date |
+| forestay | verb |  | **fore** + stay |
+| forepart | noun |  | **fore** + part |
+| foreknow | verb |  | **fore** + know |
+| foredoom | noun |  | **fore** + doom |
+| foreshow | verb |  | **fore** + show |
 | foretaste | verb |  | **fore** + taste |
 | forestage | noun |  | **fore** + stage |
 | foretoken | noun |  | **fore** + token |

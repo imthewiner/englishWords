@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,13 +19,22 @@
 | autosome | noun |  | auto + **some** |
 | ribosome | noun |  | ribo + **some** |
 | gruesome | adj |  | grue + **some** |
+| tiresome | adj |  | tire + **some** |
+| gladsome | adj |  | glad + **some** |
 | lightsome | adj |  | light + **some** |
 | microsome | noun |  | micro + **some** |
 | sevensome | noun |  | seven + **some** |
 | sarcosome | noun |  | sarco + **some** |
+| lithesome | adj |  | lithe + **some** |
 | centrosome | noun |  | centro + **some** |
 | dictyosome | noun |  | dictyo + **some** |
+| meddlesome | adj |  | meddle + **some** |
+| nettlesome | adj |  | nettle + **some** |
+| frolicsome | adj |  | frolic + **some** |
+| mettlesome | adj |  | mettle + **some** |
 | flavoursome | adj |  | flavour + **some** |
+| quarrelsome | adj |  | quarrel + **some** |
+| torturesome | adj |  | torture + **some** |
 
 ## 证据原文
 

@@ -13,14 +13,16 @@
 3. 中古英语 -ure
 4. 英语 -ure
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | capture | v. | 俘获；捕捉 | capt + **ure** |
 | lecture | n./v. | 讲座；讲课 | lect + **ure** |
+| wafture | noun |  | waft + **ure** |
 | pressure | noun |  | pres + s + **ure** |
 | structure | n. | 结构 | struct + **ure** |
+| prefecture | noun |  | prefect + **ure** |
 | manufacture | v./n. | 制造；产品 | manu + fact + **ure** |
 | architecture | n. | 建筑；建筑学 | arch + itect + **ure** |
 

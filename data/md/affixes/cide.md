@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | fungicide | noun |  | fungi + **cide** |
+| larvacide | noun |  | larva + **cide** |
 | spermatocide | noun |  | spermato + **cide** |
+| bacteriacide | noun |  | bacteria + **cide** |
 
 ## 证据原文
 

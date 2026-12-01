@@ -9,27 +9,45 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | belie | verb |  | **be** + lie |
 | bedew | verb |  | **be** + dew |
+| besot | verb |  | **be** + sot |
 | behold | verb |  | **be** + hold |
 | bedeck | verb |  | **be** + deck |
 | bewail | verb |  | **be** + wail |
 | bedamn | verb |  | **be** + damn |
 | bemock | verb |  | **be** + mock |
 | begild | verb |  | **be** + gild |
+| become | verb |  | **be** + come |
+| bestow | verb |  | **be** + stow |
+| bemuse | verb |  | **be** + muse |
+| bedaub | verb |  | **be** + daub |
+| bestir | verb |  | **be** + stir |
+| beseem | verb |  | **be** + seem |
+| bedaze | verb |  | **be** + daze |
+| befool | verb |  | **be** + fool |
+| bespot | verb |  | **be** + spot |
 | besmear | verb |  | **be** + smear |
 | benight | verb |  | **be** + night |
 | betoken | verb |  | **be** + token |
 | bedewed | adj |  | **be** + dew + ed |
 | bethink | verb |  | **be** + think |
 | beneath | adv |  | **be** + neath |
+| besiege | verb |  | **be** + siege |
+| beguile | verb |  | **be** + guile |
+| bedizen | verb |  | **be** + dizen |
+| bestrew | verb |  | **be** + strew |
 | belittle | verb |  | **be** + little |
 | bewilder | verb |  | **be** + wilder |
 | besprent | verb |  | **be** + sprent |
+| befriend | verb |  | **be** + friend |
+| bestride | verb |  | **be** + stride |
+| bestubbled | adj |  | **be** + stubbled |
+| besprinkle | verb |  | **be** + sprinkle |
 
 ## 证据原文
 

@@ -31,6 +31,15 @@
 ## 以该字母开头的词根
 
 - [quadra](quadra.md) — 
+- [quadrate](quadrate.md) — 
 - [quadri](quadri.md) — 
+- [quaff](quaff.md) — 
+- [quarrel](quarrel.md) — 
+- [quay](quay.md) — 
+- [queen](queen.md) — 
 - [question](question.md) — 
+- [quick](quick.md) — 
+- [quiet](quiet.md) — 
 - [quinque](quinque.md) — 
+- [quisling](quisling.md) — 
+- [quotable](quotable.md) — 

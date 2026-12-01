@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（34）
+## 相关单词（62）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,7 +26,14 @@
 | thermion | noun |  | therm + **ion** |
 | position | n. | 位置；立场 | posit + **ion** |
 | gnathion | noun |  | gnath + **ion** |
+| abortion |  |  | abort + **ion** |
+| election | noun |  | elect + **ion** |
+| reaction | noun |  | react + **ion** |
 | formation | noun |  | form + **ation** |
+| abruption |  |  | abrupt + **ion** |
+| direction | noun |  | direct + **ion** |
+| addiction |  |  | addict + **ion** |
+| affection | noun |  | affect + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
 | pretension | verb |  | pre + ten + **sion** |
 | expression | noun |  | express + **ion** |
@@ -35,10 +42,25 @@
 | conduction | noun |  | conduct + **ion** |
 | relaxation | noun |  | relax + **ation** |
 | retraction | noun |  | retract + **ion** |
+| connection | noun |  | connect + **ion** |
+| alteration | noun |  | alter + **ation** |
+| emendation | noun |  | emend + **ation** |
+| prediction | noun |  | predict + **ion** |
+| inhibition | noun |  | inhibit + **ion** |
+| adaptation |  |  | adapt + **ation** |
+| spallation | noun |  | spall + **ation** |
 | suppression | noun |  | sup + pres + **sion** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | occultation | noun |  | occult + **ation** |
 | subtraction | noun |  | subtract + **ion** |
+| botheration | intj |  | bother + **ation** |
+| deformation | noun |  | deform + **ation** |
+| designation | noun |  | design + **ation** |
+| fomentation | noun |  | foment + **ation** |
+| instruction | noun |  | instruct + **ion** |
+| impartation | noun |  | impart + **ation** |
+| indirection | noun |  | indirect + **ion** |
+| decantation | noun |  | decant + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | hypertension | noun |  | hyper + ten + **sion** |
 | confirmation | noun |  | confirm + **ation** |
@@ -47,10 +69,16 @@
 | teleportation | noun |  | tele + port + **ation** |
 | impersonation | noun |  | im + person + **ation** |
 | demyelination | noun |  | de + myelin + **ation** |
+| confrontation | noun |  | confront + **ation** |
+| intravasation | noun |  | intra + vas + **ation** |
 | autoregulation | noun |  | auto + reg + u + lat + **ion** |
 | interpretation | noun |  | interpret + **ation** |
 | disembarkation | noun |  | disembark + **ation** |
+| transformation | noun |  | transform + **ation** |
+| deconstruction | noun |  | deconstruct + **ion** |
 | experimentation | noun |  | experiment + **ation** |
+| misrepresentation | noun |  | misrepresent + **ation** |
+| misinterpretation | noun |  | misinterpret + **ation** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,9 +18,14 @@
 | epitaxy | noun |  | **epi** + taxy |
 | epicentre | verb |  | **epi** + centre |
 | epiphysis | noun |  | **epi** + physis |
+| epidermis | noun |  | **epi** + dermis |
 | epigenesis | noun |  | **epi** + genesis |
 | epimorphic | adj |  | **epi** + morphic |
+| epicanthus | noun |  | **epi** + canthus |
+| epicondyle | noun |  | **epi** + condyle |
+| epicranium | noun |  | **epi** + cranium |
 | epicyclical | adj |  | **epi** + cyclical |
+| epiphenomenon | noun |  | **epi** + phenomenon |
 
 ## 证据原文
 

@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reference | noun |  | refer + **ence** |
+| inference | noun |  | infer + **ence** |
+| deference | noun |  | defer + **ence** |
 | preference | noun |  | prefer + **ence** |
+| difference | noun |  | differ + **ence** |
+| insistence | noun |  | insist + **ence** |
 | subsistence | noun |  | subsist + **ence** |
 
 ## 证据原文

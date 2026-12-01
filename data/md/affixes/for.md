@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| forbid | verb |  | **for** + bid |
 | forbear | verb |  | **for** + bear |
 | forlorn | adj |  | **for** + lorn |
+| forfend | verb |  | **for** + fend |
+| forswear | verb |  | **for** + swear |
 | forgather | verb |  | **for** + gather |
 
 ## 证据原文

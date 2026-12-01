@@ -13,27 +13,41 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（17）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | odorous | adj |  | odor + **ous** |
 | bulbous | adj |  | bulb + **ous** |
 | amebous | adj |  | ameb + **ous** |
+| riotous | adj |  | riot + **ous** |
+| cormous | adj |  | corm + **ous** |
 | stannous | adj |  | stann + **ous** |
 | amoebous | adj |  | amoeb + **ous** |
 | mucinous | adj |  | mucin + **ous** |
+| plumbous | adj |  | plumb + **ous** |
+| ichorous | adj |  | ichor + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
 | acanthous |  |  | acanth + **ous** |
+| lecherous | adj |  | lecher + **ous** |
+| murderous | adj |  | murder + **ous** |
+| cavernous | adj |  | cavern + **ous** |
+| clamorous | adj |  | clamor + **ous** |
+| nectarous | adj |  | nectar + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
 | acronymous |  |  | acronym + **ous** |
 | abdominous |  |  | abdomin + **ous** |
+| outrageous | adj |  | outrage + **ous** |
+| rampageous | adj |  | rampage + **ous** |
+| umbrageous | adj |  | umbrage + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
+| advantageous |  |  | advantage + **ous** |
+| monocotyledonous |  |  | mono + cotyledon + **ous** |
 
 ## 证据原文
 

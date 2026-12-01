@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | hypocellularity | noun |  | **hypo** + cellularity |
 | hypoproteinemia | noun |  | **hypo** + proteinemia |
 | hypothalamically | adv |  | **hypo** + thalamically |
+| hypothrombinemia | noun |  | **hypo** + thrombin + emia |
 | hypobetalipoproteinemia | noun |  | **hypo** + betalipoprotein + emia |
 
 ## 证据原文

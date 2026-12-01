@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（13）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,11 +25,19 @@
 | sustain | v. | 维持；支撑 | **sus** + tain |
 | subject | n. | 主题；主语 | **sub** + ject |
 | subhead | noun |  | **sub** + head |
+| subedit | verb |  | **sub** + edit |
 | subtract | v. | 减去 | **sub** + tract |
 | subshrub | noun |  | **sub** + shrub |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
 | subtropic | noun |  | **sub** + tropic |
+| subfigure | noun |  | **sub** + figure |
+| submucosa | noun |  | **sub** + mucosa |
+| submaxilla | noun |  | **sub** + maxilla |
 | suppression | noun |  | **sup** + pres + sion |
+| subsequence | noun |  | **sub** + sequence |
+| sublittoral | adj |  | **sub** + littoral |
+| subtreasury | noun |  | **sub** + treasury |
+| subliterary | adj |  | **sub** + literary |
 
 ## 证据原文
 

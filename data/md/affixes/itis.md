@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,9 +21,12 @@
 | gastritis | noun |  | gastr + **itis** |
 | proctitis | noun |  | proct + **itis** |
 | splenitis | noun |  | splen + **itis** |
+| enteritis | noun |  | enter + **itis** |
 | urethritis | noun |  | urethr + **itis** |
 | alveolitis | noun |  | alveol + **itis** |
 | cephalitis | noun |  | cephal + **itis** |
+| ureteritis | noun |  | ureter + **itis** |
+| tympanitis | noun |  | tympan + **itis** |
 | esophagitis | noun |  | esophag + **itis** |
 | salpingitis | noun |  | salping + **itis** |
 | appendicitis | noun |  | appendic + **itis** |

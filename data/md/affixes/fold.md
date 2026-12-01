@@ -9,13 +9,18 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | tenfold | adj |  | ten + **fold** |
 | sixfold | adj |  | six + **fold** |
+| twofold | adj |  | two + **fold** |
+| fivefold | adj |  | five + **fold** |
+| fourfold | adj |  | four + **fold** |
 | sevenfold | adj |  | seven + **fold** |
+| threefold | adj |  | three + **fold** |
+| eightfold | adj |  | eight + **fold** |
 | hundredfold | adj |  | hundred + **fold** |
 
 ## 证据原文

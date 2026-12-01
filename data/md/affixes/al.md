@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（17）
+## 相关单词（102）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,17 +22,102 @@
 | vocal | adj. | 嗓音的；发声的 | voc + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
+| verbal | noun |  | verb + **al** |
+| agonal | adj |  | agon + **al** |
+| veinal | adj |  | vein + **al** |
+| lienal | adj |  | lien + **al** |
+| thenal | adj |  | then + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
+| abysmal |  |  | abysm + **al** |
+| abyssal |  |  | abyss + **al** |
+| musical | adj |  | music + **al** |
+| logical | adj |  | logic + **al** |
+| orbital | adj |  | orbit + **al** |
+| typical | adj |  | typic + **al** |
+| creedal | adj |  | creed + **al** |
+| plantal | adj |  | plant + **al** |
+| basinal | adj |  | basin + **al** |
+| bathyal | adj |  | bathy + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
 | maternal | adj. | 母亲的；母系的 | mater + n + **al** |
 | informal | adj. | 非正式的；日常的 | in + form + **al** |
+| toroidal | adj |  | toroid + **al** |
+| personal | adj |  | person + **al** |
+| national | adj |  | nation + **al** |
+| doctoral | adj |  | doctor + **al** |
+| ironical | adj |  | ironic + **al** |
+| duodenal | adj |  | duoden + **al** |
+| trigonal | adj |  | trigon + **al** |
+| antheral | adj |  | anther + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
+| fictional | adj |  | fiction + **al** |
+| juridical | adj |  | juridic + **al** |
+| mastoidal | adj |  | mastoid + **al** |
+| monarchal | adj |  | monarch + **al** |
+| bismuthal | adj |  | bismuth + **al** |
+| discoidal | adj |  | discoid + **al** |
+| botulinal | adj |  | botulin + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
+| accidental |  |  | accident + **al** |
+| hysterical | adj |  | hysteric + **al** |
+| ecumenical | adj |  | ecumenic + **al** |
+| elliptical | adj |  | elliptic + **al** |
+| monumental | adj |  | monument + **al** |
+| relational | adj |  | relation + **al** |
+| isothermal | adj |  | isotherm + **al** |
+| despotical | adj |  | despotic + **al** |
+| aneurysmal | adj |  | aneurysm + **al** |
+| aneurismal | adj |  | aneurism + **al** |
+| alkaloidal | adj |  | alkaloid + **al** |
+| fragmental | adj |  | fragment + **al** |
+| centroidal | adj |  | centroid + **al** |
+| hermitical | adj |  | hermitic + **al** |
+| euphonical | adj |  | euphonic + **al** |
+| eremitical | adj |  | eremitic + **al** |
+| vestmental | adj |  | vestment + **al** |
+| patriarchal | adj |  | patriarch + **al** |
+| provisional | adj |  | provision + **al** |
+| migrational | adj |  | migration + **al** |
+| firmamental | adj |  | firmament + **al** |
+| panegyrical | adj |  | panegyric + **al** |
+| summational | adj |  | summation + **al** |
+| ascensional | adj |  | ascension + **al** |
+| implemental | adj |  | implement + **al** |
+| paralytical | adj |  | paralytic + **al** |
+| gradational | adj |  | gradation + **al** |
+| catechismal | adj |  | catechism + **al** |
+| arthropodal | adj |  | arthropod + **al** |
+| continental | noun |  | continent + **al** |
+| chancroidal | adj |  | chancroid + **al** |
+| professional | noun |  | profession + **al** |
+| experimental | adj |  | experiment + **al** |
+| arithmetical | adj |  | arithmetic + **al** |
+| integumental | adj |  | integument + **al** |
+| paraboloidal | adj |  | paraboloid + **al** |
+| maturational | adj |  | maturation + **al** |
+| complemental | adj |  | complement + **al** |
+| vegetational | adj |  | vegetation + **al** |
+| obligational | adj |  | obligation + **al** |
+| catechetical | adj |  | catechetic + **al** |
+| innovational | adj |  | innovation + **al** |
+| orthopedical | adj |  | orthopedic + **al** |
+| precautional | adj |  | precaution + **al** |
+| discretional | adj |  | discretion + **al** |
+| redemptional | adj |  | redemption + **al** |
+| combinational | adj |  | combination + **al** |
+| arbitrational | adj |  | arbitration + **al** |
+| interactional | adj |  | interaction + **al** |
+| suppositional | adj |  | supposition + **al** |
+| connotational | adj |  | connotation + **al** |
+| postulational | adj |  | postulation + **al** |
+| communicational | adj |  | communication + **al** |
+| decompositional | adj |  | decomposition + **al** |
+| interdepartmental | adj |  | inter + department + **al** |
 | antisocial | adj. | 反社会的；不合群的 | anti + soci + **al** |
 
 ## 证据原文

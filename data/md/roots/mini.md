@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | minibus | noun |  | **mini** + bus |
+| minivan | verb |  | **mini** + van |
+| minisub | noun |  | **mini** + sub |
 
 ## 证据原文
 

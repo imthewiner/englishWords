@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（30）
+## 相关单词（63）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | debase | verb |  | **de** + base |
 | derail | noun |  | **de** + rail |
 | detusk | verb |  | **de** + tusk |
+| defile | verb |  | **de** + file |
+| dethaw | verb |  | **de** + thaw |
 | deposit | n./v. | 存款；放置 | **de** + posit |
 | declare | v. | 宣布；声明 | **de** + clar + e |
 | detrain | verb |  | **de** + train |
@@ -33,20 +35,51 @@
 | destress | verb |  | **de** + stress |
 | decolour | verb |  | **de** + colour |
 | detoxify | verb |  | **de** + tox + ify |
+| depilous | adj |  | **de** + pilous |
+| denazify | verb |  | **de** + nazi + fy |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
 | deodorize | verb |  | **de** + odor + ize |
 | deodorise | verb |  | **de** + odor + ise |
+| decompose | verb |  | **de** + compose |
+| demystify | verb |  | **de** + mystify |
+| decalcify | verb |  | **de** + calcify |
+| devitrify | verb |  | **de** + vitrify |
 | decolorize | verb |  | **de** + color + ize |
 | deployment | noun |  | **de** + ployment |
+| defeminize | verb |  | **de** + feminize |
+| depolarise | verb |  | **de** + polarise |
+| decompound | noun |  | **de** + compound |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
 | destalinize | verb |  | **de** + stalin + ize |
 | detribalize | verb |  | **de** + tribalize |
+| desensitize | verb |  | **de** + sensitize |
+| decerebrate | adj |  | **de** + cerebrate |
+| decarburize | verb |  | **de** + carburize |
+| dealignment | noun |  | **de** + alignment |
 | defenestrate | verb |  | **de** + fenestrate |
 | demineralise | verb |  | **de** + mineralise |
+| demineralize | verb |  | **de** + mineralize |
 | demyelination | noun |  | **de** + myelin + ation |
+| demythologize | verb |  | **de** + mythologize |
+| decarboxylase | noun |  | **de** + carboxyl + ase |
+| desynchronize | verb |  | **de** + synchronize |
+| derequisition | verb |  | **de** + requisition |
+| demasculinize | verb |  | **de** + masculinize |
+| desynchronise | verb |  | **de** + synchronise |
+| demasculinise | verb |  | **de** + masculinise |
 | depigmentation | noun |  | **de** + pigmentation |
+| demonetisation | noun |  | **de** + monetisation |
+| deossification | noun |  | **de** + ossification |
 | destalinization | noun |  | **de** + stalin + ization |
+| demagnetization | noun |  | **de** + magnetization |
+| destabilization | noun |  | **de** + stabilization |
+| detribalization | noun |  | **de** + tribalization |
+| detribalisation | noun |  | **de** + tribalisation |
 | demineralisation | noun |  | **de** + mineralisation |
+| decentralisation | noun |  | **de** + centralisation |
+| desynchronization | noun |  | **de** + synchronization |
+| desynchronisation | noun |  | **de** + synchronisation |
+| demythologisation | noun |  | **de** + mythologisation |
 
 ## 证据原文
 

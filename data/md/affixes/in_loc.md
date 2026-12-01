@@ -13,13 +13,14 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（46）
+## 相关单词（99）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | infer | v. | 推断；推论 | **in** + fer |
 | impel | v. | 驱使；推动 | **im** + pel |
 | inset | verb |  | **in** + set |
+| input | noun |  | **in** + put |
 | insert | noun |  | **in** + ser + t |
 | import | v. | 进口；输入 | **im** + port |
 | induce | v. | 诱导；引起 | **in** + duc + e |
@@ -36,6 +37,7 @@
 | inward | adj |  | **in** + ward |
 | inmate | noun |  | **in** + mate |
 | inpour | verb |  | **in** + pour |
+| indent | noun |  | **in** + dent |
 | inspect | v. | 检查；视察 | **in** + spect |
 | intense | adj |  | **in** + tens + e |
 | inweave | verb |  | **in** + weave |
@@ -43,26 +45,77 @@
 | instruct | v. | 指导；指示 | **in** + struct |
 | inaction | noun |  | **in** + action |
 | incurved | adj |  | **in** + curved |
+| insanity | noun |  | **in** + sanity |
+| imprison | verb |  | **im** + prison |
+| informed | adj |  | **in** + formed |
+| inspirit | verb |  | **in** + spirit |
+| inequity | noun |  | **in** + equity |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | intensive | adj |  | **in** + tens + ive |
 | introvert | noun |  | **in** + tro + vert |
 | inflowing | adj |  | **in** + flowing |
 | incorrupt | adj |  | **in** + corrupt |
+| impassive | adj |  | **im** + passive |
+| inelegant | adj |  | **in** + elegant |
+| incommode | verb |  | **in** + commode |
+| inodorous | adj |  | **in** + odorous |
+| inpouring | noun |  | **in** + pouring |
+| indweller | noun |  | **in** + dweller |
+| inerrable | adj |  | **in** + err + able |
 | introspect | verb |  | **in** + tro + spect |
 | incomplete | adj |  | **in** + complete |
 | inharmonic | adj |  | **in** + harmonic |
 | inimitable | adj |  | **in** + imitable |
+| invaluable | adj |  | **in** + valuable |
+| inviolable | adj |  | **in** + violable |
+| inactivity | noun |  | **in** + activity |
+| immaterial | adj |  | **im** + material |
+| inactivate | verb |  | **in** + activate |
+| indwelling | adj |  | **in** + dwelling |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
 | involuntary | adj |  | **in** + voluntary |
 | inscrutable | adj |  | **in** + scrutable |
+| inalienable | adj |  | **in** + alienable |
+| inseparable | adj |  | **in** + separable |
+| irreparable | adj |  | **ir** + reparable |
+| inequitable | adj |  | **in** + equitable |
+| inestimable | adj |  | **in** + estimable |
+| infrequency | noun |  | **in** + frequency |
+| incoherency | noun |  | **in** + coherency |
+| inaesthetic | adj |  | **in** + aesthetic |
 | inexpugnable | adj |  | **in** + expugn + able |
 | inexpungible | adj |  | **in** + expungible |
+| invalidation | noun |  | **in** + validation |
+| insufficient | adj |  | **in** + sufficient |
+| inarticulate | noun |  | **in** + articulate |
+| irresistible | adj |  | **ir** + resistible |
+| inactivation | noun |  | **in** + activation |
+| insufferable | adj |  | **in** + sufferable |
+| illegitimacy | noun |  | **il** + legitimacy |
+| incommodious | adj |  | **in** + commodious |
+| illiberality | noun |  | **il** + liberality |
+| incorruption | noun |  | **in** + corruption |
+| inextirpable | adj |  | **in** + extirpable |
+| incommutable | adj |  | **in** + commutable |
+| incognizable | adj |  | **in** + cognizable |
+| incognizance | noun |  | **in** + cognizance |
 | impersonation | noun |  | **im** + person + ation |
 | incombustible | adj |  | **in** + combust + ible |
 | insubordinate | adj |  | **in** + subordinate |
 | inconvertible | adj |  | **in** + convertible |
 | incontestible | adj |  | **in** + contestible |
+| insignificant | adj |  | **in** + significant |
+| insupportable | adj |  | **in** + supportable |
+| irreligionist | noun |  | **ir** + religion + ist |
+| incognoscible | adj |  | **in** + cognoscible |
+| inculpability | noun |  | **in** + culpability |
+| infelicitously | adv |  | **in** + felicitously |
+| inexterminable | adj |  | **in** + exterminable |
+| insubordination | noun |  | **in** + subordination |
+| irreversibility | noun |  | **ir** + reversibility |
+| incommunicative | adj |  | **in** + communicative |
+| indiscriminating | adj |  | **in** + discriminating |
 
 ## 证据原文
 

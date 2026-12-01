@@ -12,7 +12,7 @@
 2. 拉丁 -ica
 3. 英语 -ics
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | bionics | noun |  | bio + n + **ics** |
 | robotics | noun |  | robot + **ics** |
 | phonetics | n. | 语音学 | phon + et + **ics** |
+| nucleonics | noun |  | nucleon + **ics** |
 | linguistics | n. | 语言学 | lingu + ist + **ics** |
 
 ## 证据原文

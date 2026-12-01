@@ -14,21 +14,24 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（19）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | micro | adj |  | **micro** |
 | microbar | noun |  | **micro** + bar |
+| microbat | noun |  | **micro** + bat |
 | microgram | noun |  | **micro** + gram |
 | microwave | n. | 微波；微波炉 | **micro** + wave |
 | microtome | noun |  | **micro** + tome |
 | microsome | noun |  | **micro** + some |
+| microcopy | noun |  | **micro** + copy |
 | microseism | noun |  | **micro** + se + ism |
 | micrometer | noun |  | **micro** + meter |
 | microfiche | noun |  | **micro** + fic + he |
 | microphage | noun |  | **micro** + ph + age |
 | micrometry | noun |  | **micro** + metry |
+| microgauss | noun |  | **micro** + gauss |
 | microbiologist | noun |  | **micro** + bio + log + ist |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,11 @@
 | melanosis | noun |  | melan + **osis** |
 | varicosis | noun |  | varic + **osis** |
 | onychosis | noun |  | onych + **osis** |
+| fluorosis | noun |  | fluor + **osis** |
 | acanthosis |  |  | acanth + **osis** |
 | anthracosis | noun |  | anthrac + **osis** |
+| hydatidosis | noun |  | hydatid + **osis** |
+| aspergillosis | noun |  | aspergill + **osis** |
 | hemochromatosis | noun |  | hemo + chromat + **osis** |
 
 ## 证据原文

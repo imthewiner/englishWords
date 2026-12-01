@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,12 +18,29 @@
 | darkish | adj |  | dark + **ish** |
 | fairish | adj |  | fair + **ish** |
 | saltish | adj |  | salt + **ish** |
+| selfish | adj |  | self + **ish** |
+| peckish | adj |  | peck + **ish** |
+| lumpish | adj |  | lump + **ish** |
+| sourish | adj |  | sour + **ish** |
+| softish | adj |  | soft + **ish** |
+| huffish | adj |  | huff + **ish** |
+| waspish | adj |  | wasp + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
+| brandish | verb |  | brand + **ish** |
+| blandish | verb |  | bland + **ish** |
+| shrewish | adj |  | shrew + **ish** |
+| blimpish | adj |  | blimp + **ish** |
+| yokelish | adj |  | yokel + **ish** |
+| sissyish | adj |  | sissy + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
+| vapourish | adj |  | vapour + **ish** |
 | introvertish | adj |  | introvert + **ish** |
+| schoolboyish | adj |  | schoolboy + **ish** |
+| scarecrowish | adj |  | scarecrow + **ish** |
+| extrovertish | adj |  | extrovert + **ish** |
 
 ## 证据原文
 

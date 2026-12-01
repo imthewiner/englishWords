@@ -9,12 +9,17 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| amylase | noun |  | amyl + **ase** |
 | polyphase | adj |  | poly + ph + **ase** |
 | fibrinase | noun |  | fibrin + **ase** |
+| oxygenase | noun |  | oxygen + **ase** |
+| decarboxylase | noun |  | de + carboxyl + **ase** |
+| penicillinase | noun |  | penicillin + **ase** |
+| prothrombinase | noun |  | prothrombin + **ase** |
 
 ## 证据原文
 

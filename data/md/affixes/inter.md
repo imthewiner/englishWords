@@ -13,18 +13,28 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（8）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| internet | verb |  | **inter** + net |
 | intercept | v. | 拦截；截获 | **inter** + cept |
 | intervene | v. | 介入；干预 | **inter** + ven + e |
+| intersect | verb |  | **inter** + sect |
+| interlope | verb |  | **inter** + lope |
 | interphone | noun |  | **inter** + phone |
 | interloper | noun |  | **inter** + loper |
 | interchurch | adj |  | **inter** + church |
+| interdepend | verb |  | **inter** + depend |
 | interlobular | adj |  | **inter** + lobular |
+| interlanguage | noun |  | **inter** + language |
+| interoperable | adj |  | **inter** + operable |
+| interstratify | verb |  | **inter** + stratify |
 | interferometer | noun |  | **inter** + fer + o + meter |
+| intercommunion | noun |  | **inter** + communion |
+| interreflection | noun |  | **inter** + reflection |
 | interoperability | noun |  | **inter** + operability |
+| interdepartmental | adj |  | **inter** + department + al |
 
 ## 证据原文
 

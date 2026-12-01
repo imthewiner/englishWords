@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,11 @@
 | hypocalcemia | noun |  | hypo + calc + **emia** |
 | hyponatremia | noun |  | hypo + natr + **emia** |
 | hyperlipoidemia | noun |  | hyper + lipoid + **emia** |
+| afibrinogenemia | noun |  | a + fibrinogen + **emia** |
+| hypothrombinemia | noun |  | hypo + thrombin + **emia** |
 | agammaglobulinemia | noun |  | a + gammaglobulin + **emia** |
+| hypercholesterolemia | noun |  | hyper + cholesterol + **emia** |
+| hyperlipoproteinemia | noun |  | hyper + lipoprotein + **emia** |
 | hypobetalipoproteinemia | noun |  | hypo + betalipoprotein + **emia** |
 | hyperbetalipoproteinemia | noun |  | hyper + betalipoprotein + **emia** |
 

@@ -9,16 +9,24 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | superman | name |  | **super** + man |
+| superload | noun |  | **super** + load |
 | supergrass | noun |  | **super** + grass |
 | supernormal | adj |  | **super** + normal |
 | superfatted | adj |  | **super** + fatted |
+| superstring | noun |  | **super** + string |
+| superinfect | verb |  | **super** + infect |
+| supertwister | noun |  | **super** + twister |
+| supersymmetry | noun |  | **super** + symmetry |
+| supermolecule | noun |  | **super** + molecule |
 | supersensitive | adj |  | **super** + sensitive |
+| superpatriotic | adj |  | **super** + patriotic |
 | superordination | noun |  | **super** + ordination |
+| superpatriotism | noun |  | **super** + patriotism |
 
 ## 证据原文
 

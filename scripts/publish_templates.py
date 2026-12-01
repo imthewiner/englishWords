@@ -184,10 +184,28 @@ def plan(
 
     blocked_forms: collections.Counter = collections.Counter()
     df1_roots = 0
-    for f, t in sorted(gtype.items()):
+
+    # 按位置定类型（维护者口径：首→prefix、末→suffix、中→root）。
+    # 同一词形在不同位置可以同时拥有词缀与词根条目（如 al- 前缀 / -al 后缀），
+    # 逐词解析，不再塌成全局单一类型。
+    desired: dict[str, list[tuple[str, str]]] = {}
+    need: collections.Counter = collections.Counter()
+    for r in rows:
+        dt = [
+            (f, SINGLE_LETTER_AFFIX.get(f, t))
+            for f, t in desired_types([x.lower() for x in r["parts"]], P, S)
+        ]
+        desired[r["word"].lower()] = dt
+        for pair in dt:
+            need[pair] += 1
+
+    new_affix: set[str] = set()
+    for (f, t), _cnt in sorted(need.items(), key=lambda kv: ({"prefix": 0, "suffix": 1, "root": 2}[kv[0][1]], kv[0][0])):
         if (f, t) in entry_of:
+            if t != "root":
+                new_affix.add(f)
             continue
-        if t == "root" and f in (P | S):
+        if t == "root" and f in (P | S | new_affix):
             blocked_forms[f] += 1
             continue
         if not form_ok(f, df[f], t, min_df, root_min_df, standalone, df1_bound_only):
@@ -198,6 +216,8 @@ def plan(
         eid = f if f not in used_ids else "%s.%s" % (f, t)
         used_ids.add(eid)
         entry_of[(f, t)] = eid
+        if t != "root":
+            new_affix.add(f)
         create.append({"id": eid, "type": t, "form": f, "df": df[f]})
 
     # ---- 发布清单 ----
@@ -217,31 +237,19 @@ def plan(
         if any(not p.isalpha() for p in parts):
             stats["部件含非字母"] += 1
             continue
-        miss = [p for p in parts if (p, gtype.get(p, "")) not in entry_of]
+        dt = desired[w]
+        miss = [f for f, t in dt if (f, t) not in entry_of]
         if miss:
             stats["部件未建档"] += 1
-            if all(df[p] < 2 for p in miss):
+            if all(df[f] < 2 for f in miss):
                 blocked_df1_only += 1
-            for p in miss:
-                blocked_part[p] += 1
+            for f in miss:
+                blocked_part[f] += 1
             continue
-        n = len(parts)
-        conflict = False
-        for i, p in enumerate(parts):
-            t = gtype[p]
-            if t == "prefix" and i != 0:
-                conflict = True
-            elif t == "suffix" and i != n - 1:
-                conflict = True
-            elif t == "root" and p in (P | S):
-                conflict = True
-        if conflict:
-            stats["类型与位置冲突"] += 1
-            continue
-        if not any(gtype[p] == "root" for p in parts):
+        if not any(t == "root" for _f, t in dt):
             stats["无 root"] += 1
             continue
-        pieces = [{"surface": p, "id": entry_of[(p, gtype[p])], "type": gtype[p]} for p in parts]
+        pieces = [{"surface": f, "id": entry_of[(f, t)], "type": t} for f, t in dt]
         longest, total, ratio = residue_stats(pieces, w)
         if longest >= 3 or ratio >= 0.30:
             stats["残留过大"] += 1
@@ -291,7 +299,10 @@ def apply(con: sqlite3.Connection, p: dict) -> dict:
                 e["type"],
                 e["form"],
                 e["form"],
-                json.dumps({"source": "template_affix", "df": e["df"]}, ensure_ascii=False),
+                json.dumps(
+                    {"source": "template_affix", "df": e["df"], "provenance": "template"},
+                    ensure_ascii=False,
+                ),
                 ts,
             ),
         )
@@ -381,8 +392,8 @@ def selfcheck(con: sqlite3.Connection, p: dict, n: int = 20) -> list[dict]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", default=SRC)
-    ap.add_argument("--min-df", type=int, default=2, help="prefix/suffix 建档门槛")
-    ap.add_argument("--root-min-df", type=int, default=2, help="root 建档门槛")
+    ap.add_argument("--min-df", type=int, default=1, help="prefix/suffix 建档门槛（模板部件允许 df=1）")
+    ap.add_argument("--root-min-df", type=int, default=1, help="root 建档门槛（模板部件允许 df=1）")
     ap.add_argument(
         "--df1-bound-only",
         action="store_true",

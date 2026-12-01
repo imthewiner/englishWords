@@ -30,7 +30,12 @@
 
 ## 以该字母开头的词根
 
+- [zealous](zealous.md) — 
+- [zest](zest.md) — 
 - [zoite](zoite.md) — 
 - [zonal](zonal.md) — 
+- [zoologist](zoologist.md) — 
+- [zoology](zoology.md) — 
+- [zygote](zygote.md) — 
 - [zygous](zygous.md) — 
 - [zymo](zymo.md) — 

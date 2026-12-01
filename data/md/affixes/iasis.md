@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | acariasis |  |  | acar + **iasis** |
 | amoebiasis | noun |  | amoeb + **iasis** |
 | ascariasis | noun |  | ascar + **iasis** |
+| acaridiasis |  |  | acarid + **iasis** |
+| helminthiasis | noun |  | helminth + **iasis** |
+| enterolithiasis | noun |  | enterolith + **iasis** |
 
 ## 证据原文
 

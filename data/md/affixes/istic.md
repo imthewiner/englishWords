@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,9 @@
 | liberalistic | adj |  | liberal + **istic** |
 | rationalistic | adj |  | rational + **istic** |
 | maternalistic | adj |  | maternal + **istic** |
+| imperialistic | adj |  | imperial + **istic** |
+| universalistic | adj |  | universal + **istic** |
+| isolationistic | adj |  | isolation + **istic** |
 | supernaturalistic | adj |  | supernatural + **istic** |
 
 ## 证据原文

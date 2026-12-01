@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | octane | noun |  | oct + **ane** |
 | heptane | noun |  | hept + **ane** |
+| propane | noun |  | prop + **ane** |
 
 ## 证据原文
 

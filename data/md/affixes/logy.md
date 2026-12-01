@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | ichthyology | noun |  | ichthyo + **logy** |
 | haematology | noun |  | haemato + **logy** |
 | gynaecology | noun |  | gynaeco + **logy** |
+| volcanology | noun |  | volcano + **logy** |
 | ophthalmology | noun |  | ophthalmo + **logy** |
 
 ## 证据原文

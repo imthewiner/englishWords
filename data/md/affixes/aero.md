@@ -9,16 +9,18 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aerogram | noun |  | **aero** + gram |
 | aerophile | noun |  | **aero** + phile |
 | aerophilic | adj |  | **aero** + philic |
+| aerogramme | noun |  | **aero** + gramme |
 | aeromedical | adj |  | **aero** + medical |
 | aerophilous | adj |  | **aero** + philous |
 | aeroembolism | noun |  | **aero** + embolism |
+| aeromedicine | noun |  | **aero** + medicine |
 | aerogenerator | noun |  | **aero** + generator |
 | aerophilatelic | adj |  | **aero** + philatelic |
 

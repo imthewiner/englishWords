@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | perilymph | noun |  | **peri** + lymph |
 | perinasal | adj |  | **peri** + nasal |
 | perigonium | noun |  | **peri** + gonium |
+| perirhinal | adj |  | **peri** + rhinal |
 | perithecium | noun |  | **peri** + thecium |
 | periarteritis | noun |  | **peri** + arteritis |
 

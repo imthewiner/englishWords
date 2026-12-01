@@ -13,7 +13,7 @@
 3. 拉丁 prō
 4. 英语 pro-
 
-## 相关单词（12）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,11 +24,15 @@
 | provoke | v. | 激怒；引起 | **pro** + vok + e |
 | progress | n./v. | 进步；前进 | **pro** + gress |
 | prospect | noun |  | **pro** + spect |
+| prodrome | noun |  | **pro** + drome |
 | propeller | n. | 螺旋桨 | **pro** + pel + ler |
 | prothorax | noun |  | **pro** + thorax |
 | prognathic | adj |  | **pro** + gnathic |
 | prognathous | adj |  | **pro** + gnathous |
+| promycelium | noun |  | **pro** + mycelium |
 | proaccelerin | noun |  | **pro** + accelerin |
+| progymnosperm | noun |  | **pro** + gymnosperm |
+| progestational | adj |  | **pro** + gestational |
 
 ## 证据原文
 

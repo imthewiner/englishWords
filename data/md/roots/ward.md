@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | outward | verb |  | out + **ward** |
 | awkward | adj |  | awk + **ward** |
 | froward | adj |  | fro + **ward** |
+| seaward | adj |  | sea + **ward** |
 | homeward | adv |  | home + **ward** |
 | sideward | adj |  | side + **ward** |
 | coastward | adj |  | coast + **ward** |

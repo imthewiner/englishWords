@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | electrolyte | noun |  | **electro** + lyte |
 | electrolysis | noun |  | **electro** + lysis |
+| electrosleep | noun |  | **electro** + sleep |
 | electroneutral | adj |  | **electro** + neutral |
+| electrostatics | noun |  | **electro** + statics |
+| electrosurgery | noun |  | **electro** + surgery |
 | electrocardiogram | noun |  | **electro** + cardio + gram |
 | electroretinogram | noun |  | **electro** + retino + gram |
 | electrophoresis | noun |  | **electro** + phoresis |

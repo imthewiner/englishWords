@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,11 @@
 | isotope | noun |  | **iso** + tope |
 | isogamete | noun |  | **iso** + gamete |
 | isoclinal | adj |  | **iso** + clinal |
+| isoleucine | noun |  | **iso** + leucine |
+| isothermic | adj |  | **iso** + thermic |
 | isometropia | noun |  | **iso** + metr + opia |
 | isoantibody | noun |  | **iso** + antibody |
+| isobilateral | adj |  | **iso** + bilateral |
 
 ## 证据原文
 

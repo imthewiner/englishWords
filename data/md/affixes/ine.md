@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | saturnine | adj |  | saturn + **ine** |
 | amygdaline | noun |  | amygdal + **ine** |
 | biomedicine | noun |  | bio + me + dic + **ine** |
+| amaranthine | noun |  | amaranth + **ine** |
 | labyrinthine | adj |  | labyrinth + **ine** |
 
 ## 证据原文

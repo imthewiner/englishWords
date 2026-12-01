@@ -9,22 +9,29 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hyperlink | noun |  | **hyper** + link |
 | hyperpnea | noun |  | **hyper** + pnea |
+| hypertext | noun |  | **hyper** + text |
 | hypermedia | noun |  | **hyper** + media |
+| hypermarket | noun |  | **hyper** + market |
 | hyperthermia | noun |  | **hyper** + therm + ia |
 | hypertension | noun |  | **hyper** + ten + sion |
 | hyperthermal | adj |  | **hyper** + thermal |
+| hypercoaster | noun |  | **hyper** + coaster |
+| hyperhidrosis | noun |  | **hyper** + hidrosis |
 | hypersensitive | adj |  | **hyper** + sensitive |
+| hypermenorrhea | noun |  | **hyper** + menorrhea |
 | hyperlipidaemia | noun |  | **hyper** + lipid + aemia |
 | hyperlipoidemia | noun |  | **hyper** + lipoid + emia |
 | hypercellularity | noun |  | **hyper** + cellularity |
 | hyperlipoidaemia | noun |  | **hyper** + lipoid + aemia |
 | hyperpigmentation | noun |  | **hyper** + pigmentation |
+| hypercholesterolemia | noun |  | **hyper** + cholesterol + emia |
+| hyperlipoproteinemia | noun |  | **hyper** + lipoprotein + emia |
 | hyperbetalipoproteinemia | noun |  | **hyper** + betalipoprotein + emia |
 
 ## 证据原文

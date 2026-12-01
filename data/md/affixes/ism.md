@@ -13,14 +13,17 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（53）
+## 相关单词（94）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
 | holism | noun |  | hol + **ism** |
+| obiism | noun |  | obi + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | onanism | noun |  | onan + **ism** |
+| cultism | noun |  | cult + **ism** |
+| locoism | noun |  | loco + **ism** |
 | asterism | noun |  | aster + **ism** |
 | humanism | noun |  | human + **ism** |
 | actinism |  |  | actin + **ism** |
@@ -34,6 +37,10 @@
 | demonism | noun |  | demon + **ism** |
 | cabalism | noun |  | cabal + **ism** |
 | ophidism | noun |  | ophid + **ism** |
+| giantism | noun |  | giant + **ism** |
+| cronyism | noun |  | crony + **ism** |
+| cynicism | name |  | cynic + **ism** |
+| lobbyism | noun |  | lobby + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -42,6 +49,12 @@
 | sovietism | noun |  | soviet + **ism** |
 | rusticism | noun |  | rustic + **ism** |
 | mesmerism | noun |  | mesmer + **ism** |
+| serialism | noun |  | serial + **ism** |
+| defeatism | noun |  | defeat + **ism** |
+| atonalism | noun |  | atonal + **ism** |
+| hoydenism | noun |  | hoyden + **ism** |
+| fetichism | noun |  | fetich + **ism** |
+| hoodooism | noun |  | hoodoo + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
@@ -49,6 +62,11 @@
 | pacificism | noun |  | pacific + **ism** |
 | popularism | noun |  | popular + **ism** |
 | spoonerism | noun |  | spooner + **ism** |
+| skepticism | noun |  | skeptic + **ism** |
+| alcoholism | noun |  | alcohol + **ism** |
+| ruffianism | noun |  | ruffian + **ism** |
+| laconicism | noun |  | laconic + **ism** |
+| archaicism | noun |  | archaic + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -58,17 +76,40 @@
 | communalism | noun |  | communal + **ism** |
 | southernism | noun |  | southern + **ism** |
 | reactionism | noun |  | reaction + **ism** |
+| historicism | noun |  | historic + **ism** |
+| gourmandism | noun |  | gourmand + **ism** |
+| quislingism | noun |  | quisling + **ism** |
+| criminalism | noun |  | criminal + **ism** |
 | syndactylism | noun |  | syn + dactyl + **ism** |
 | deviationism | noun |  | deviation + **ism** |
 | monorchidism | noun |  | monorchid + **ism** |
+| epicureanism | noun |  | epicurean + **ism** |
+| classicalism | noun |  | classical + **ism** |
+| secessionism | noun |  | secession + **ism** |
 | particularism | noun |  | particular + **ism** |
 | ornamentalism | noun |  | ornamental + **ism** |
 | revolutionism | noun |  | revolution + **ism** |
 | occidentalism | noun |  | occidental + **ism** |
 | separationism | noun |  | separation + **ism** |
+| vegetarianism | noun |  | vegetarian + **ism** |
+| provincialism | noun |  | provincial + **ism** |
+| expressionism | noun |  | expression + **ism** |
+| antinomianism | noun |  | antinomian + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
+| segregationism | noun |  | segregation + **ism** |
+| peripateticism | noun |  | peripatetic + **ism** |
 | supernaturalism | noun |  | supernatural + **ism** |
+| totalitarianism |  |  | totalitarian + **ism** |
+| ecclesiasticism | noun |  | ecclesiastic + **ism** |
+| heterosexualism | noun |  | heterosexual + **ism** |
+| insurrectionism | noun |  | insurrection + **ism** |
+| collaborationism | noun |  | collaboration + **ism** |
+| configurationism | noun |  | configuration + **ism** |
+| reincarnationism | noun |  | reincarnation + **ism** |
+| denominationalism | noun |  | denominational + **ism** |
+| deconstructionism | noun |  | deconstruction + **ism** |
+| predestinarianism | noun |  | predestinarian + **ism** |
 | establishmentarianism | noun |  | establishmentarian + **ism** |
 
 ## 证据原文

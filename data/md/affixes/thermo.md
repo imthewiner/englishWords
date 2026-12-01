@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,11 @@
 | thermotropism | noun |  | **thermo** + tropism |
 | thermocautery | noun |  | **thermo** + cautery |
 | thermoreceptor | noun |  | **thermo** + receptor |
+| thermojunction | noun |  | **thermo** + junction |
+| thermoregulator | noun |  | **thermo** + regulator |
 | thermoelectrical | adj |  | **thermo** + electrical |
+| thermogravimeter | noun |  | **thermo** + gravimeter |
+| thermocoagulation | noun |  | **thermo** + coagulation |
 
 ## 证据原文
 

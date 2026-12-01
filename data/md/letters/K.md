@@ -32,14 +32,26 @@
 
 - [kafka](kafka.md) — 
 - [kalm](kalm.md) — 
+- [kaolin](kaolin.md) — 
 - [karyo](karyo.md) — 
 - [karyocyte](karyocyte.md) — 
+- [keen](keen.md) — 
+- [keg](keg.md) — 
+- [kempt](kempt.md) — 
 - [kerat](kerat.md) — 
+- [keratin](keratin.md) — 
 - [kerato](kerato.md) — 
+- [kern](kern.md) — 
 - [ketoacid](ketoacid.md) — 
+- [kettle](kettle.md) — 
+- [kibitz](kibitz.md) — 
 - [kieser](kieser.md) — 
+- [kinaesthetic](kinaesthetic.md) — 
 - [kind](kind.md) — 
 - [kine](kine.md) — 运动
 - [kinesis](kinesis.md) — 
 - [kinetic](kinetic.md) — 
 - [king](king.md) — 
+- [knavish](knavish.md) — 
+- [kneel](kneel.md) — 
+- [knowledge](knowledge.md) — 

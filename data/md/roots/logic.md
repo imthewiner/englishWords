@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| logical | adj |  | **logic** + al |
 | ecologic | adj |  | eco + **logic** |
 | cytologic | adj |  | cyto + **logic** |
 | rheologic | adj |  | rheo + **logic** |

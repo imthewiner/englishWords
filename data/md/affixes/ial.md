@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | motorial | adj |  | motor + **ial** |
 | doctorial | adj |  | doctor + **ial** |
 | auctorial | adj |  | auctor + **ial** |
+| proverbial | adj |  | proverb + **ial** |
+| mediatorial | adj |  | mediator + **ial** |
 
 ## 证据原文
 

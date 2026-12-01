@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（50）
+## 相关单词（96）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,9 @@
 | armlike | adj |  | arm + **like** |
 | leglike | adj |  | leg + **like** |
 | elflike | adj |  | elf + **like** |
+| boylike | adj |  | boy + **like** |
+| saclike | adj |  | sac + **like** |
+| furlike | adj |  | fur + **like** |
 | treelike | adj |  | tree + **like** |
 | hornlike | adj |  | horn + **like** |
 | headlike | adj |  | head + **like** |
@@ -43,6 +46,21 @@
 | bulblike | adj |  | bulb + **like** |
 | bonelike | adj |  | bone + **like** |
 | echolike | adj |  | echo + **like** |
+| ladylike | adj |  | lady + **like** |
+| whiplike | adj |  | whip + **like** |
+| hooklike | adj |  | hook + **like** |
+| ironlike | adj |  | iron + **like** |
+| beadlike | adj |  | bead + **like** |
+| wartlike | adj |  | wart + **like** |
+| twiglike | adj |  | twig + **like** |
+| plumlike | adj |  | plum + **like** |
+| disclike | adj |  | disc + **like** |
+| disklike | adj |  | disk + **like** |
+| wisplike | adj |  | wisp + **like** |
+| wifelike | adj |  | wife + **like** |
+| gibelike | adj |  | gibe + **like** |
+| burrlike | adj |  | burr + **like** |
+| babelike | adj |  | babe + **like** |
 | grasslike | adj |  | grass + **like** |
 | platelike | adj |  | plate + **like** |
 | toothlike | adj |  | tooth + **like** |
@@ -53,6 +71,23 @@
 | shelflike | adj |  | shelf + **like** |
 | loverlike | adj |  | lover + **like** |
 | crustlike | adj |  | crust + **like** |
+| lemonlike | adj |  | lemon + **like** |
+| witchlike | adj |  | witch + **like** |
+| paperlike | adj |  | paper + **like** |
+| spikelike | adj |  | spike + **like** |
+| leechlike | adj |  | leech + **like** |
+| heathlike | adj |  | heath + **like** |
+| metallike | adj |  | metal + **like** |
+| maplelike | adj |  | maple + **like** |
+| queenlike | adj |  | queen + **like** |
+| daisylike | adj |  | daisy + **like** |
+| pastelike | adj |  | paste + **like** |
+| plumelike | adj |  | plume + **like** |
+| lancelike | adj |  | lance + **like** |
+| gooselike | adj |  | goose + **like** |
+| olivelike | adj |  | olive + **like** |
+| pouchlike | adj |  | pouch + **like** |
+| brasslike | adj |  | brass + **like** |
 | fatherlike | adj |  | father + **like** |
 | christlike | adj |  | christ + **like** |
 | priestlike | adj |  | priest + **like** |
@@ -60,9 +95,20 @@
 | bannerlike | adj |  | banner + **like** |
 | motherlike | adj |  | mother + **like** |
 | columnlike | adj |  | column + **like** |
+| cheeselike | adj |  | cheese + **like** |
+| tonguelike | adj |  | tongue + **like** |
+| buttonlike | adj |  | button + **like** |
+| funguslike | adj |  | fungus + **like** |
+| parrotlike | adj |  | parrot + **like** |
 | bladderlike | adj |  | bladder + **like** |
 | leatherlike | adj |  | leather + **like** |
 | soldierlike | adj |  | soldier + **like** |
+| bristlelike | adj |  | bristle + **like** |
+| granitelike | adj |  | granite + **like** |
+| gelatinlike | adj |  | gelatin + **like** |
+| thistlelike | adj |  | thistle + **like** |
+| umbrellalike | adj |  | umbrella + **like** |
+| automatonlike | adj |  | automaton + **like** |
 
 ## 证据原文
 

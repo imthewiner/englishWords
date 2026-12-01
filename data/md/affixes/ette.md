@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | octette | noun |  | oct + **ette** |
+| farmerette | noun |  | farmer + **ette** |
 | leatherette | noun |  | leather + **ette** |
+| launderette | noun |  | launder + **ette** |
+| bachelorette | noun |  | bachelor + **ette** |
 
 ## 证据原文
 

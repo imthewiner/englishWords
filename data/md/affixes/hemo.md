@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | hemothorax | noun |  | **hemo** + thorax |
 | hemopoiesis | noun |  | **hemo** + poiesis |
 | hemophiliac | noun |  | **hemo** + philiac |
+| hemodialyzer | noun |  | **hemo** + dialyzer |
 | hemochromatosis | noun |  | **hemo** + chromat + osis |
 
 ## 证据原文
