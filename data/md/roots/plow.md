@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | plower | noun |  | **plow** + er |
-| plowman | noun |  | **plow** + man |
-| plowshare | noun |  | **plow** + share |
 
 ## 证据原文
 

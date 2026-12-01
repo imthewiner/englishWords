@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | recall | verb |  | re + **call** |
 | miscall | verb |  | mis + **call** |
 | calling | verb |  | **call** + ing |
-| catcall | noun |  | cat + **call** |
 | outcall | noun |  | out + **call** |
 | callable | adj |  | **call** + able |
 | overcall | verb |  | over + **call** |

@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | rocketry | noun |  | **rocket** + ry |
-| skyrocket | noun |  | sky + **rocket** |
 | retrorocket | noun |  | retro + **rocket** |
 
 ## 证据原文

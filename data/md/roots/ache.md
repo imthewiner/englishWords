@@ -9,14 +9,10 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| headache | noun |  | head + **ache** |
-| heartache | noun |  | heart + **ache** |
-| toothache | noun |  | tooth + **ache** |
-| stomachache | noun |  | stomach + **ache** |
 
 ## 证据原文
 

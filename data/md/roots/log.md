@@ -13,7 +13,7 @@
 3. 希腊 λόγος
 4. 英语 -logy
 
-## 相关单词（29）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,7 +32,6 @@
 | homological | adj |  | homo + **log** + ic + al |
 | geologically | adv |  | geo + **log** + ical + ly |
 | physiologically | adv |  | physio + **log** + ic + al + ly |
-| logbook | noun |  | **log** + book |
 | pedology | noun |  | ped + o + **log** + y |
 | logogram | noun |  | **log** + o + gram |
 | astrology | noun |  | astro + **log** + y |

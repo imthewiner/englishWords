@@ -9,13 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| redheaded | adj |  | red + **headed** |
-| airheaded | adj |  | air + **headed** |
-| pigheaded | adj |  | pig + **headed** |
 
 ## 证据原文
 

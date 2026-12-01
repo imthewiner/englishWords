@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（57）
+## 相关单词（56）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | allograph |  |  | all + o + **graph** |
 | autograph | noun |  | auto + **graph** |
 | polygraph | noun |  | poly + **graph** |
-| monograph | noun |  | mono + **graph** |
 | serigraph | noun |  | ser + i + **graph** |
 | biography | n. | 传记 | bio + **graph** + y |
 | geography | n. | 地理学 | geo + **graph** + y |

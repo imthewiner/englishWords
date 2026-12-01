@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | minder | noun |  | **mind** + er |
 | remind | verb |  | re + **mind** |
 | mindful | adj |  | **mind** + ful |
-| mindset | noun |  | **mind** + set |
 | mindless | adj |  | **mind** + less |
 | mindlessly | adv |  | **mind** + less + ly |
 

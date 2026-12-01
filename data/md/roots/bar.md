@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,10 +20,6 @@
 | minibar | noun |  | mini + **bar** |
 | microbar | noun |  | micro + **bar** |
 | crossbar | noun |  | cross + **bar** |
-| barkeep | noun |  | **bar** + keep |
-| handlebar | noun |  | handle + **bar** |
-| bartender | noun |  | **bar** + tender |
-| barkeeper | noun |  | **bar** + keeper |
 
 ## 证据原文
 

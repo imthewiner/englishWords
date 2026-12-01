@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| grown | verb |  | **grow** + n |
 | regrow | verb |  | re + **grow** |
 | outgrow | verb |  | out + **grow** |
 | overgrow | verb |  | over + **grow** |

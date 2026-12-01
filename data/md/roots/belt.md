@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | belted | verb |  | **belt** + ed |
 | beltlike | adj |  | **belt** + like |
 | beltless | adj |  | **belt** + less |
-| seatbelt | noun |  | seat + **belt** |
 
 ## 证据原文
 

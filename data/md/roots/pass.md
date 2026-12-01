@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,6 @@
 | surpass | verb |  | sur + **pass** |
 | overpass | verb |  | over + **pass** |
 | passable | adj |  | **pass** + able |
-| passport | verb |  | **pass** + port |
-| password | noun |  | **pass** + word |
 | underpass | noun |  | under + **pass** |
 | impassable | adj |  | im + **pass** + able |
 | unpassable | adj |  | un + **pass** + able |

@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| drawn | verb |  | **draw** + n |
 | drawer | noun |  | **draw** + er |
 | drawee | noun |  | **draw** + ee |
 | drawing | verb |  | **draw** + ing |
@@ -22,7 +21,6 @@
 | undrawn | adj |  | un + **draw** + n |
 | withdraw | verb |  | with + **draw** |
 | overdraw | verb |  | over + **draw** |
-| drawbridge | noun |  | **draw** + bridge |
 
 ## 证据原文
 

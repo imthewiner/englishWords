@@ -9,16 +9,14 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bellyful | noun |  | **belly** + ful |
 | bellying | verb |  | **belly** + ing |
 | bellyless | adj |  | **belly** + less |
-| bellyband | noun |  | **belly** + band |
 | underbelly | noun |  | under + **belly** |
-| bellybutton | noun |  | **belly** + button |
 
 ## 证据原文
 

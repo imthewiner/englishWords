@@ -9,13 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| racecard | noun |  | **race** + card |
-| racehorse | noun |  | **race** + horse |
-| racerunner | noun |  | **race** + runner |
 
 ## 证据原文
 

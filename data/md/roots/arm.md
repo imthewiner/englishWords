@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,12 +17,10 @@
 | unarm | verb |  | un + **arm** |
 | armlet | noun |  | **arm** + let |
 | armful | noun |  | **arm** + ful |
-| armpit | noun |  | **arm** + pit |
 | armless | adj |  | **arm** + less |
 | forearm | noun |  | fore + **arm** |
 | armlike | adj |  | **arm** + like |
 | overarm | adv |  | over + **arm** |
-| armchair | noun |  | **arm** + chair |
 
 ## 证据原文
 

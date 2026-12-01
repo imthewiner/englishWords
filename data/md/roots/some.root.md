@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| someday | adv |  | **some** + day |
-| sometime | adv |  | **some** + time |
 | tiresomely | adv |  | tire + **some** + ly |
 | tiresomeness | noun |  | tire + **some** + ness |
 

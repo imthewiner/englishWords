@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | newswoman | noun |  | **news** + woman |
 | newsworthy | adj |  | **news** + worthy |
 | newscaster | noun |  | **news** + cast + er |
-| newsletter | noun |  | **news** + letter |
 
 ## 证据原文
 

@@ -9,18 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | highly | adv |  | **high** + ly |
-| highway | noun |  | **high** + way |
 | highness | noun |  | **high** + ness |
-| hightail | verb |  | **high** + tail |
-| highland | noun |  | **high** + land |
 | superhighway | noun |  | super + **high** + way |
-| highlight | noun |  | **high** + light |
-| highchair | noun |  | **high** + chair |
 
 ## 证据原文
 

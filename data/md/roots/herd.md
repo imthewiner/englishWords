@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | herder | noun |  | **herd** + er |
-| cowherd | noun |  | cow + **herd** |
 | herdsman | noun |  | **herd** + s + man |
-| goatherd | noun |  | goat + **herd** |
 
 ## 证据原文
 

@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（15）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,7 +25,6 @@
 | microsome | noun |  | **micro** + some |
 | microcyte | noun |  | **micro** + cyte |
 | microseism | noun |  | **micro** + se + ism |
-| micrometer | noun |  | **micro** + meter |
 | microfiche | noun |  | **micro** + fic + he |
 | microphage | noun |  | **micro** + ph + age |
 | micrometry | noun |  | **micro** + metry |

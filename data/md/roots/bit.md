@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | terabit | noun |  | tera + **bit** |
 | yottabit | noun |  | yotta + **bit** |
 | zettabit | noun |  | zetta + **bit** |
-| henbit | noun |  | hen + **bit** |
 
 ## 证据原文
 

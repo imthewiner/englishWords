@@ -9,16 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | banker | noun |  | **bank** + er |
 | bankable | adj |  | **bank** + able |
-| bankbook | noun |  | **bank** + book |
-| bankroll | noun |  | **bank** + roll |
-| banknote | noun |  | **bank** + note |
-| riverbank | noun |  | river + **bank** |
 
 ## 证据原文
 

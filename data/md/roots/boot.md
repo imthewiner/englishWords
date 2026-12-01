@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | booted | adj |  | **boot** + ed |
 | bootee | noun |  | **boot** + ee |
 | reboot | noun |  | re + **boot** |
-| bootmaker | noun |  | **boot** + maker |
 
 ## 证据原文
 

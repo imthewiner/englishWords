@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | echogram | noun |  | **echo** + gram |
 | echolike | adj |  | **echo** + like |
 | echoless | adj |  | **echo** + less |
-| echocardiography | noun |  | **echo** + cardiography |
 
 ## 证据原文
 

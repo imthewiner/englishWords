@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | meaty | adj |  | **meat** + y |
 | meatless | adj |  | **meat** + less |
-| horsemeat | noun |  | horse + **meat** |
-| sweetmeat | noun |  | sweet + **meat** |
 
 ## 证据原文
 

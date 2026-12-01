@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-02 03:04:29",
+  "generated_at": "2026-12-02 03:19:31",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 18808,
-  "candidates": 49443,
+  "words_published": 17874,
+  "candidates": 50377,
   "categories": {
     "no_etymology": 14704,
-    "etymology_junk": 3358,
-    "no_morpheme": 88,
-    "structure_fail": 3538,
-    "dp_only": 27745
+    "etymology_junk": 3359,
+    "no_morpheme": 104,
+    "structure_fail": 4199,
+    "dp_only": 27748
   },
-  "coverage_pct": 27.56,
+  "coverage_pct": 26.19,
   "sub": {
     "dp_only": {
-      "dp_residue": 20596,
+      "dp_residue": 20598,
       "dp_zero_struct_fail": 5548,
-      "dp_zero_struct_pass": 547,
+      "dp_zero_struct_pass": 548,
       "dp_zero_no_root": 527,
       "compound_policy": 527
     },
@@ -26,27 +26,27 @@
     },
     "etymology_junk": {
       "dp_no_usable_split": 1896,
-      "dp_all_parts": 1462
+      "dp_all_parts": 1463
     },
     "no_morpheme": {
       "compose": 69,
-      "template": 19
+      "template": 35
     },
     "no_morpheme_missing": {
-      "1": 84,
-      "2": 4
+      "1": 97,
+      "2": 7
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3284,
-    "无 root": 240,
+    "复合型（政策：不进 words）": 3940,
+    "无 root": 245,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2,
     "锚定门": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3284,
-    "无 root": 240,
+    "复合型（政策：不进 words）": 3940,
+    "无 root": 245,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2,
     "锚定门：词根表面未在原文以词素位置出现": 1
@@ -143,11 +143,35 @@
       ]
     },
     {
+      "part": "bus",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "autobus"
+      ]
+    },
+    {
+      "part": "belly",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "bellyband"
+      ]
+    },
+    {
       "part": "bilharz",
       "words": 1,
       "occurrences": 1,
       "examples": [
         "bilharziasis"
+      ]
+    },
+    {
+      "part": "block",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "blockhead"
       ]
     },
     {
@@ -189,48 +213,34 @@
       "examples": [
         "buckminsterfullerene"
       ]
-    },
-    {
-      "part": "fuller",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "buckminsterfullerene"
-      ]
-    },
-    {
-      "part": "carnot",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "carnotite"
-      ]
-    },
-    {
-      "part": "ceratops",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "ceratopsian"
-      ]
     }
   ],
   "publishable_not_published": {
     "template": [],
     "compose": [
       "aerosol",
-      "benedictine",
-      "colewort",
-      "cytosol",
-      "discography",
-      "eosinophilic",
-      "heterodyne",
-      "levodopa",
-      "maglev",
-      "polypore"
+      "airbrush",
+      "airfoil",
+      "airsickness",
+      "airstrip",
+      "alphanumerical",
+      "ambrosian",
+      "ameban",
+      "aminotransferase",
+      "amniocentesis",
+      "anglerfish",
+      "arccosecant",
+      "arccotangent",
+      "arrowhead",
+      "automaker",
+      "backbeat",
+      "backcross",
+      "backdoor",
+      "backdrop",
+      "backhand"
     ],
     "template_count": 0,
-    "compose_count": 10
+    "compose_count": 263
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -326,9 +336,9 @@
     ]
   },
   "accounting": {
-    "five_categories": 49433,
-    "publishable_not_published": 10,
+    "five_categories": 50114,
+    "publishable_not_published": 263,
     "unaccounted": 0
   },
-  "elapsed_sec": 6.7
+  "elapsed_sec": 7.4
 }

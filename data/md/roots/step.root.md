@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | misstep | noun |  | mis + **step** |
 | stepwise | adj |  | **step** + wise |
 | overstep | verb |  | over + **step** |
-| sidestep | noun |  | side + **step** |
-| doorstep | noun |  | door + **step** |
 
 ## 证据原文
 

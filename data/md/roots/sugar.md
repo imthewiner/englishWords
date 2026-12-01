@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | sugared | adj |  | **sugar** + ed |
 | sugarless | adj |  | **sugar** + less |
 | unsugared | adj |  | un + **sugar** + ed |
-| sugarberry | noun |  | **sugar** + berry |
 
 ## 证据原文
 

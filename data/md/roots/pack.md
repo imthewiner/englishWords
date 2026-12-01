@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | packer | noun |  | **pack** + er |
 | package | verb |  | **pack** + age |
 | packman | noun |  | **pack** + man |
-| packsaddle | noun |  | **pack** + saddle |
 
 ## 证据原文
 

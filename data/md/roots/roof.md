@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | roofed | adj |  | **roof** + ed |
 | roofer | noun |  | **roof** + er |
 | roofing | noun |  | **roof** + ing |
-| rooftop | noun |  | **roof** + top |
 | roofless | adj |  | **roof** + less |
 | unroofed | adj |  | un + **roof** + ed |
 

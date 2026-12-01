@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | driftage | noun |  | **drift** + age |
-| driftwood | noun |  | **drift** + wood |
-| snowdrift | noun |  | snow + **drift** |
 
 ## 证据原文
 

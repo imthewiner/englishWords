@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | subscript | adj |  | sub + **script** |
 | postscript | noun |  | post + **script** |
 | subscription | noun |  | sub + **script** + ion |
-| scriptwriter | noun |  | **script** + writer |
 
 ## 证据原文
 

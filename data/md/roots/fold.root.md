@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | enfold | verb |  | en + **fold** |
 | folding | adj |  | **fold** + ing |
 | foldable | adj |  | **fold** + able |
-| sheepfold | noun |  | sheep + **fold** |
 
 ## 证据原文
 

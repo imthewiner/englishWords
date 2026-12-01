@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,9 +19,7 @@
 | crossing | noun |  | **cross** + ing |
 | crossbred | adj |  | **cross** + bred |
 | crosswise | adj |  | **cross** + wise |
-| backcross | verb |  | back + **cross** |
 | crossness | noun |  | **cross** + ness |
-| crosswalk | noun |  | **cross** + walk |
 | crossways | adv |  | **cross** + ways |
 | crossbones | noun |  | **cross** + bone + s |
 | crossbencher | noun |  | **cross** + bench + er |

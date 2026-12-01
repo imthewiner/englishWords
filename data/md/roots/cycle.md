@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | hemicycle | noun |  | hemi + **cycle** |
 | kilocycle | noun |  | kilo + **cycle** |
 | heterocycle | noun |  | hetero + **cycle** |
-| motorcycle | verb |  | motor + **cycle** |
 
 ## 证据原文
 

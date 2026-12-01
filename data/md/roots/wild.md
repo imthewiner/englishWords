@@ -9,16 +9,13 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | wildly | adv |  | **wild** + ly |
 | wilding | verb |  | **wild** + ing |
-| wildcat | noun |  | **wild** + cat |
 | wildness | noun |  | **wild** + ness |
-| wildfire | noun |  | **wild** + fire |
-| wildlife | noun |  | **wild** + life |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | hillock | name |  | **hill** + ock |
 | anthill | noun |  | ant + **hill** |
 | downhill | adv |  | down + **hill** |
-| hillside | noun |  | **hill** + side |
-| foothill | noun |  | foot + **hill** |
 
 ## 证据原文
 

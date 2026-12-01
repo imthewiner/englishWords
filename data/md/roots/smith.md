@@ -9,16 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | smithy | noun |  | **smith** + y |
-| tinsmith | noun |  | tin + **smith** |
-| locksmith | noun |  | lock + **smith** |
-| goldsmith | noun |  | gold + **smith** |
-| clocksmith | noun |  | clock + **smith** |
-| silversmith | noun |  | silver + **smith** |
 
 ## 证据原文
 

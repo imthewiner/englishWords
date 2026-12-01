@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,10 +22,6 @@
 | lawlessly | adv |  | **law** + less + ly |
 | unlawfully | adv |  | un + **law** + ful + ly |
 | lawlessness | noun |  | **law** + less + ness |
-| scofflaw | noun |  | scoff + **law** |
-| lawmaker | noun |  | **law** + maker |
-| lawmaking | noun |  | **law** + making |
-| lawbreaker | noun |  | **law** + breaker |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,6 @@
 | personable | adj |  | **person** + able |
 | personhood | noun |  | **person** + hood |
 | impersonate | verb |  | im + **person** + ate |
-| salesperson | noun |  | sales + **person** |
 | impersonally | adv |  | im + **person** + al + ly |
 | impersonation | noun |  | im + **person** + ation |
 | depersonalize | verb |  | de + **person** + al + ize |

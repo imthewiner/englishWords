@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,6 @@
 | payment | name |  | **pay** + ment |
 | repayable | adj |  | re + **pay** + able |
 | prepayment | noun |  | pre + **pay** + ment |
-| payload | noun |  | **pay** + load |
-| payroll | noun |  | **pay** + roll |
 
 ## 证据原文
 

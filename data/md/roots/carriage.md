@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| carriageway | noun |  | **carriage** + way |
 | miscarriage | noun |  | mis + **carriage** |
 | undercarriage | noun |  | under + **carriage** |
 

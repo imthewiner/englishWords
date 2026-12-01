@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | overrate | verb |  | over + **rate** |
 | rateable | adj |  | **rate** + able |
 | underrate | verb |  | under + **rate** |
-| birthrate | noun |  | birth + **rate** |
 
 ## 证据原文
 

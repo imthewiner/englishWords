@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | warder | noun |  | **ward** + er |
 | outward | verb |  | out + **ward** |
 | awkward | adj |  | awk + **ward** |
-| wardrobe | noun |  | **ward** + robe |
 | inwardly | adv |  | in + **ward** + ly |
 | awkwardly | adv |  | awk + **ward** + ly |
 | awkwardness | noun |  | awk + **ward** + ness |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,11 +17,6 @@
 | byword | noun |  | by + **word** |
 | reword | verb |  | re + **word** |
 | foreword | noun |  | fore + **word** |
-| wordplay | noun |  | **word** + play |
-| buzzword | noun |  | buzz + **word** |
-| password | noun |  | pass + **word** |
-| loanword | noun |  | loan + **word** |
-| wordfinder | noun |  | **word** + finder |
 
 ## 证据原文
 

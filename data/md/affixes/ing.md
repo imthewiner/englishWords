@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（423）
+## 相关单词（422）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -383,7 +383,6 @@
 | woodworking | noun |  | wood + work + **ing** |
 | shoplifting | noun |  | shoplift + **ing** |
 | cornhusking | noun |  | cornhusk + **ing** |
-| dishwashing | noun |  | dish + wash + **ing** |
 | forestalling | noun |  | forestall + **ing** |
 | bewitchingly | adv |  | be + witch + **ing** + ly |
 | despairingly | adv |  | despair + **ing** + ly |

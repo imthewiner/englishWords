@@ -9,18 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | outage | noun |  | **out** + age |
 | outing | noun |  | **out** + ing |
 | outdoors | adv |  | **out** + doors |
-| outside | noun |  | **out** + side |
-| hangout | noun |  | hang + **out** |
-| outspan | verb |  | **out** + span |
-| outright | adv |  | **out** + right |
-| throughout | prep |  | through + **out** |
 
 ## 证据原文
 

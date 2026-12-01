@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | bedevil | verb |  | be + **devil** |
 | devilish | adj |  | **devil** + ish |
 | devilment | noun |  | **devil** + ment |
-| devilfish | noun |  | **devil** + fish |
 | devilishly | adv |  | **devil** + ish + ly |
 | bedevilment | noun |  | be + **devil** + ment |
 

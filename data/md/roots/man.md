@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（60）
+## 相关单词（47）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,36 +44,23 @@
 | unmanageable | adj |  | un + **man** + age + able |
 | privateersman | noun |  | privateer + s + **man** |
 | mismanagement | noun |  | mis + **man** + age + ment |
-| gasman | noun |  | gas + **man** |
-| bellman | noun |  | bell + **man** |
-| footman | noun |  | foot + **man** |
-| plowman | noun |  | plow + **man** |
-| frogman | noun |  | frog + **man** |
 | geomancy | noun |  | geo + **man** + cy |
 | helmsman | noun |  | helm + s + **man** |
 | marksman | noun |  | mark + s + **man** |
-| nobleman | noun |  | noble + **man** |
 | seamanly | adj |  | sea + **man** + ly |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
-| middleman | noun |  | middle + **man** |
-| ploughman | noun |  | plough + **man** |
 | groomsman | noun |  | groom + s + **man** |
 | swordsman | noun |  | sword + s + **man** |
 | manslayer | noun |  | **man** + slay + er |
 | manuscript | n. | 手稿 | **manu** + script |
-| manservant | noun |  | **man** + servant |
-| cavalryman | noun |  | cavalry + **man** |
 | seamanlike | adj |  | sea + **man** + like |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | showmanship | noun |  | show + **man** + ship |
 | statesmanly | adj |  | state + s + **man** + ly |
-| deliveryman | noun |  | delivery + **man** |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
 | chairmanship | noun |  | chair + **man** + ship |
 | salesmanship | noun |  | sales + **man** + ship |
-| frontiersman | noun |  | frontiers + **man** |
-| manslaughter | noun |  | **man** + slaughter |
 | draftsmanship | noun |  | draft + s + **man** + ship |
 | statesmanlike | adj |  | state + s + **man** + like |
 | statesmanship | noun |  | state + s + **man** + ship |

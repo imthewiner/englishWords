@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,6 @@
 | enterovirus | noun |  | entero + **virus** |
 | paramyxovirus | noun |  | para + myxo + **virus** |
 | cytomegalovirus | noun |  | cyto + megalo + **virus** |
-| poliovirus | noun |  | polio + **virus** |
-| parvovirus | noun |  | parvo + **virus** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | township | noun |  | **town** + ship |
 | crosstown | adj |  | cross + **town** |
 | townsfolk | noun |  | **town** + s + folk |
-| hometown | noun |  | home + **town** |
 
 ## 证据原文
 

@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cabinetry | noun |  | **cabinet** + ry |
 | cabinetwork | noun |  | **cabinet** + work |
-| cabinetmaker | noun |  | **cabinet** + maker |
 
 ## 证据原文
 

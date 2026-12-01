@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,16 +25,10 @@
 | foreplay | noun |  | fore + **play** |
 | overplay | verb |  | over + **play** |
 | playable | adj |  | **play** + able |
-| playmate | noun |  | **play** + mate |
 | underplay | noun |  | under + **play** |
 | playfully | adv |  | **play** + ful + ly |
 | unplayable | adj |  | un + **play** + able |
 | counterplay | noun |  | counter + **play** |
-| wordplay | noun |  | word + **play** |
-| horseplay | noun |  | horse + **play** |
-| playhouse | noun |  | **play** + house |
-| swordplay | noun |  | sword + **play** |
-| playground | noun |  | **play** + ground |
 
 ## 证据原文
 

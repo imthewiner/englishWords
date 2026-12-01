@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| plowshare | noun |  | plow + **share** |
-| ploughshare | noun |  | plough + **share** |
 
 ## 证据原文
 

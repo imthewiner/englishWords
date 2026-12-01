@@ -9,17 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | upshot | noun |  | up + **shot** |
-| hotshot | adj |  | hot + **shot** |
-| earshot | noun |  | ear + **shot** |
 | countershot | noun |  | counter + **shot** |
-| headshot | noun |  | head + **shot** |
-| slingshot | noun |  | sling + **shot** |
-| scattershot | adj |  | scatter + **shot** |
 
 ## 证据原文
 

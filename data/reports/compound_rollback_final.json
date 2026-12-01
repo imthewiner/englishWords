@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-02 03:18:26",
+  "dry_run": false,
+  "targets": 23,
+  "by_kind": {
+    "strict_two_free_words": 3,
+    "compound_template": 20
+  },
+  "words": [
+    "bloodstained",
+    "bloodsucking",
+    "boilerplate",
+    "anteater",
+    "bitthead",
+    "bloodthirsty",
+    "catnap",
+    "dishwashing",
+    "dogsled",
+    "fenland",
+    "forevermore",
+    "fringepod",
+    "frontiersman",
+    "kidnap",
+    "landlocked",
+    "mealworm",
+    "schoolmarm",
+    "seasickness",
+    "stranglehold",
+    "therefrom",
+    "typecast",
+    "wetland",
+    "whiffletree"
+  ],
+  "skipped": {},
+  "backup": "_work/backups/etymology.db.bak-20261202-031826-pre-final-rollback",
+  "rolled_back": 23,
+  "words_after": 18785,
+  "template_hits_after": 403,
+  "this_round_compound_after": 0,
+  "admin_rows_total": 455,
+  "concurrent_note": "03:18Z 另有 words.compound_revert 911 条历史复合词并发回滚（非本脚本），当前库 words=17874"
+}

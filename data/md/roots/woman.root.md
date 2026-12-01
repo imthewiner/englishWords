@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | unwomanly | adj |  | un + **woman** + ly |
 | clanswoman | noun |  | clan + s + **woman** |
 | bondswoman | noun |  | bond + s + **woman** |
-| needlewoman | noun |  | needle + **woman** |
 | frontierswoman | noun |  | frontier + s + **woman** |
 
 ## 证据原文

@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | babyish | adj |  | **baby** + ish |
-| crybaby | noun |  | cry + **baby** |
 | babyhood | noun |  | **baby** + hood |
 
 ## 证据原文

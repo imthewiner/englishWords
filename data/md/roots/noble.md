@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| nobleman | noun |  | **noble** + man |
 | nobleness | noun |  | **noble** + ness |
 | noblewoman | noun |  | **noble** + woman |
 

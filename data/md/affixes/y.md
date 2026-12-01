@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（475）
+## 相关单词（474）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -482,7 +482,6 @@
 | haberdashery | noun |  | haberdasher + **y** |
 | greengrocery | noun |  | greengrocer + **y** |
 | biogeography | noun |  | bio + geo + graph + **y** |
-| bloodthirsty | adj |  | blood + thirst + **y** |
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
 | cinematography | noun |  | cinematograph + **y** |

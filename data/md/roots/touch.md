@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | toucher | noun |  | **touch** + er |
 | touching | noun |  | **touch** + ing |
 | touchable | adj |  | **touch** + able |
-| touchdown |  |  | **touch** + down |
 | touchingly | adv |  | **touch** + ing + ly |
 | untouchable | adj |  | un + **touch** + able |
 

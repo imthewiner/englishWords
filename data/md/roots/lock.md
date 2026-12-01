@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,10 +18,6 @@
 | locking | noun |  | **lock** + ing |
 | forelock | noun |  | fore + **lock** |
 | interlock | verb |  | inter + **lock** |
-| deadlock | noun |  | dead + **lock** |
-| gridlock | noun |  | grid + **lock** |
-| locksmith | noun |  | **lock** + smith |
-| lockkeeper | noun |  | **lock** + keeper |
 
 ## 证据原文
 

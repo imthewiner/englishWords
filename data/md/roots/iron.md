@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ironlike | adj |  | **iron** + like |
 | ironwork | noun |  | **iron** + work |
 | ironware | noun |  | **iron** + ware |
-| ironshod | adj |  | **iron** + shod |
 
 ## 证据原文
 

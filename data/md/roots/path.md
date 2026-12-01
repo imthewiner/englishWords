@@ -13,14 +13,13 @@
 3. πάθος
 4. 英语 -path / -pathy
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | apathy | n. | 冷漠；无动于衷 | a + **path** + y |
 | bypath | noun |  | by + **path** |
 | empathy | n. | 共情；移情 | em + **path** + y |
-| pathway | noun |  | **path** + way |
 | sympathy | n. | 同情；同感 | sym + **path** + y |
 | pathetic | adj |  | **path** + et + ic |
 | pathless | adj |  | **path** + less |

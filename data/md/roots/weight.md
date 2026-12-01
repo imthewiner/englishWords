@@ -9,16 +9,14 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | weighty | adj |  | **weight** + y |
 | weightless | adj |  | **weight** + less |
-| heavyweight | noun |  | heavy + **weight** |
 | underweight | verb |  | under + **weight** |
 | counterweight | noun |  | counter + **weight** |
-| featherweight | noun |  | feather + **weight** |
 
 ## 证据原文
 

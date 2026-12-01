@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,9 +18,6 @@
 | downward | adj |  | **down** + ward |
 | downwards | adj |  | **down** + wards |
 | downtrodden | adj |  | **down** + trodden |
-| touchdown |  |  | touch + **down** |
-| countdown | noun |  | count + **down** |
-| thistledown | noun |  | thistle + **down** |
 
 ## 证据原文
 

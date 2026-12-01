@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pipeful | noun |  | **pipe** + ful |
-| hornpipe | verb |  | horn + **pipe** |
-| windpipe | noun |  | wind + **pipe** |
 
 ## 证据原文
 

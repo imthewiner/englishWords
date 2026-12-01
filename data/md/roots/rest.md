@@ -9,20 +9,16 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | unrest | noun |  | un + **rest** |
 | rester | noun |  | **rest** + er |
 | restful | adj |  | **rest** + ful |
-| bedrest | noun |  | bed + **rest** |
 | restless | adj |  | **rest** + less |
-| restroom | noun |  | **rest** + room |
 | restlessly | adv |  | **rest** + less + ly |
 | restlessness | noun |  | **rest** + less + ness |
-| backrest | noun |  | back + **rest** |
-| headrest | noun |  | head + **rest** |
 
 ## 证据原文
 

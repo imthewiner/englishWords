@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,9 +22,6 @@
 | effrontery | noun |  | ef + **front** + er + y |
 | frontwards | adj |  | **front** + wards |
 | prefrontal | noun |  | pre + **front** + al |
-| waterfront | noun |  | water + **front** |
-| beachfront | adj |  | beach + **front** |
-| battlefront | noun |  | battle + **front** |
 
 ## 证据原文
 

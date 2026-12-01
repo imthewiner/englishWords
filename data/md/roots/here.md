@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | herein | adv |  | **here** + in |
 | hereness | noun |  | **here** + ness |
 | herewith | adv |  | **here** + with |
-| hereafter | adv |  | **here** + after |
 
 ## 证据原文
 

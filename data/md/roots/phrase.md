@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | rephrase | verb |  | re + **phrase** |
 | paraphrase | noun |  | para + **phrase** |
-| catchphrase | noun |  | catch + **phrase** |
 
 ## 证据原文
 

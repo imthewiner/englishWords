@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | steely | adj |  | **steel** + y |
 | steelman | noun |  | **steel** + man |
-| steelmaker | noun |  | **steel** + maker |
-| steelworker | noun |  | **steel** + worker |
 
 ## 证据原文
 

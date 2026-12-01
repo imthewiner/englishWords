@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | worldwide | adj |  | **world** + wide |
 | unworldly | adj |  | un + **world** + ly |
 | underworld | noun |  | under + **world** |
-| dreamworld | noun |  | dream + **world** |
 
 ## 证据原文
 

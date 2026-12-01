@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | fruitlet | noun |  | **fruit** + let |
 | fruition | noun |  | **fruit** + ion |
 | fruitless | adj |  | **fruit** + less |
-| fruitcake | noun |  | **fruit** + cake |
 | fruitfully | adv |  | **fruit** + ful + ly |
 | fruitlessly | adv |  | **fruit** + less + ly |
 | fruitfulness | noun |  | **fruit** + ful + ness |

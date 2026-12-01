@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,10 +19,6 @@
 | afterlife | noun |  | after + **life** |
 | lifelessly | adv |  | **life** + less + ly |
 | lifelessness | noun |  | **life** + less + ness |
-| wildlife | noun |  | wild + **life** |
-| lifeguard | noun |  | **life** + guard |
-| lifestyle | noun |  | **life** + style |
-| lifeblood | noun |  | **life** + blood |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | surname | noun |  | sur + **name** |
 | nameless | adj |  | **name** + less |
 | forename | verb |  | fore + **name** |
-| namesake | noun |  | **name** + sake |
 | namelessness | noun |  | **name** + less + ness |
 
 ## 证据原文

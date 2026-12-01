@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bullet | verb |  | **bull** + et |
 | bullish | adj |  | **bull** + ish |
 | bullock | noun |  | **bull** + ock |
-| bullpen | noun |  | **bull** + pen |
 | bullbat | noun |  | **bull** + bat |
 | bullocky | noun |  | **bull** + ock + y |
 

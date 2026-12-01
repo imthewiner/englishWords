@@ -9,18 +9,12 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | flyer | adj |  | **fly** + er |
 | flying | adj |  | **fly** + ing |
-| flyleaf | noun |  | **fly** + leaf |
-| firefly | noun |  | fire + **fly** |
-| horsefly | noun |  | horse + **fly** |
-| blackfly | noun |  | black + **fly** |
-| flywheel | noun |  | **fly** + wheel |
-| dragonfly | noun |  | dragon + **fly** |
 
 ## 证据原文
 

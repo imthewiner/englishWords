@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | reforest | verb |  | re + **forest** |
 | forester | noun |  | **forest** + er |
 | disforest | verb |  | dis + **forest** |
-| rainforest | noun |  | rain + **forest** |
 | reforestation | noun |  | re + **forest** + ation |
 
 ## 证据原文

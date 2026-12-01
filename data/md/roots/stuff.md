@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | unstuff | verb |  | un + **stuff** |
 | stuffed | verb |  | **stuff** + ed |
 | stuffing | verb |  | **stuff** + ing |
-| foodstuff | noun |  | food + **stuff** |
 | overstuff | verb |  | over + **stuff** |
 
 ## 证据原文

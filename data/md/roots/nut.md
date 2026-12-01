@@ -9,16 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nutlike | adj |  | **nut** + like |
-| pignut | noun |  | pig + **nut** |
-| hazelnut | noun |  | hazel + **nut** |
-| nuthatch | noun |  | **nut** + hatch |
-| earthnut | noun |  | earth + **nut** |
-| nutshell | noun |  | **nut** + shell |
 
 ## 证据原文
 

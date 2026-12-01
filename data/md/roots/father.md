@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,9 +20,7 @@
 | fatherless | adj |  | **father** + less |
 | fatherlike | adj |  | **father** + like |
 | fatherhood | noun |  | **father** + hood |
-| fatherland | noun |  | **father** + land |
 | grandfather | noun |  | grand + **father** |
-| housefather | noun |  | house + **father** |
 
 ## 证据原文
 

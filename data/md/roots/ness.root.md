@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| buxomness | noun |  | buxom + **ness** |
-| scarceness | noun |  | scarce + **ness** |
 | sorrowfulness | noun |  | sorrow + ful + **ness** |
 
 ## 证据原文

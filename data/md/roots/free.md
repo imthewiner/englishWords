@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,8 +19,6 @@
 | freebie | noun |  | **free** + bie |
 | freeware | noun |  | **free** + ware |
 | freeloader | noun |  | **free** + load + er |
-| freelance | noun |  | **free** + lance |
-| freewheel | noun |  | **free** + wheel |
 | freewheeler | noun |  | **free** + wheel + er |
 | freewheeling | adj |  | **free** + wheel + ing |
 

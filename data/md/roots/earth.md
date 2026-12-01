@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,13 +18,9 @@
 | earthen | verb |  | **earth** + en |
 | unearth | verb |  | un + **earth** |
 | earthing | noun |  | **earth** + ing |
-| earthnut | noun |  | **earth** + nut |
 | earthling | noun |  | **earth** + ling |
 | earthlike | adj |  | **earth** + like |
-| earthworm | noun |  | **earth** + worm |
 | unearthly | adj |  | un + **earth** + ly |
-| earthball | noun |  | **earth** + ball |
-| earthwork | noun |  | **earth** + work |
 | earthbound | adj |  | **earth** + bound |
 | earthenware | noun |  | **earth** + en + ware |
 

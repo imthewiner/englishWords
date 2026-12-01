@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | faceless | adj |  | **face** + less |
 | resurface | verb |  | re + sur + **face** |
 | subsurface | noun |  | sub + sur + **face** |
-| faceplate | noun |  | **face** + plate |
 
 ## 证据原文
 

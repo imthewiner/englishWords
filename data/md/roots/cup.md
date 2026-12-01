@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | cupful | noun |  | **cup** + ful |
 | cupule | noun |  | **cup** + ule |
 | cuplike | adj |  | **cup** + like |
-| cupboard | verb |  | **cup** + board |
-| whitecup | noun |  | white + **cup** |
 
 ## 证据原文
 

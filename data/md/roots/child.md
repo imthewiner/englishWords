@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,10 +18,8 @@
 | childless | adj |  | **child** + less |
 | childhood | noun |  | **child** + hood |
 | childlike | adj |  | **child** + like |
-| childbirth | noun |  | **child** + birth |
 | childproof | adj |  | **child** + proof |
 | childlessness | noun |  | **child** + less + ness |
-| schoolchild | noun |  | school + **child** |
 
 ## 证据原文
 

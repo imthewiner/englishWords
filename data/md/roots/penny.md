@@ -9,12 +9,10 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（0）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| fourpenny | adj |  | four + **penny** |
-| eightpenny | adj |  | eight + **penny** |
 
 ## 证据原文
 

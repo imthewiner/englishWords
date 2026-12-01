@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | helpful | adj |  | **help** + ful |
 | helping | adj |  | **help** + ing |
 | helpless | adj |  | **help** + less |
-| helpmate | noun |  | **help** + mate |
 | unhelpful | adj |  | un + **help** + ful |
 | helpfulness | noun |  | **help** + ful + ness |
 | unhelpfully | adv |  | un + **help** + ful + ly |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | basketeer | noun |  | **basket** + eer |
 | basketful | noun |  | **basket** + ful |
 | workbasket | noun |  | work + **basket** |
-| basketball | verb |  | **basket** + ball |
-| breadbasket | noun |  | bread + **basket** |
 
 ## 证据原文
 

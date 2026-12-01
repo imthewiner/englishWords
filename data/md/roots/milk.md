@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,6 @@
 | milklike | adj |  | **milk** + like |
 | foremilk | noun |  | fore + **milk** |
 | milkless | adj |  | **milk** + less |
-| milkshake | noun |  | **milk** + shake |
-| buttermilk | noun |  | butter + **milk** |
 
 ## 证据原文
 

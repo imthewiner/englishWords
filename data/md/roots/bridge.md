@@ -9,16 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| bridgehead | noun |  | **bridge** + head |
 | bridgeable | adj |  | **bridge** + able |
 | bridgework | noun |  | **bridge** + work |
-| drawbridge | noun |  | draw + **bridge** |
-| footbridge | noun |  | foot + **bridge** |
-| weighbridge | noun |  | weigh + **bridge** |
 | unbridgeable | adj |  | un + **bridge** + able |
 
 ## 证据原文

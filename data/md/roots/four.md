@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | fourteen | noun |  | **four** + teen |
 | fourthly | adv |  | **four** + th + ly |
 | fourteenth | adj |  | **four** + teen + th |
-| fourpenny | adj |  | **four** + penny |
 
 ## 证据原文
 

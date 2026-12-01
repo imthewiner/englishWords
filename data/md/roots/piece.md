@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,6 @@
 | piecemeal | adj |  | **piece** + meal |
 | afterpiece | noun |  | after + **piece** |
 | crosspiece | noun |  | cross + **piece** |
-| centerpiece | noun |  | center + **piece** |
-| masterpiece | noun |  | master + **piece** |
 
 ## 证据原文
 

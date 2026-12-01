@@ -9,11 +9,10 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| weirdo | noun |  | **weird** + o |
 | weirdy | adj |  | **weird** + y |
 | weirdie | noun |  | **weird** + ie |
 | weirdly | adv |  | **weird** + ly |

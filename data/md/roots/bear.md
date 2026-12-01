@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | overbear | verb |  | over + **bear** |
 | bearable | adj |  | **bear** + able |
 | unbearable | adj |  | un + **bear** + able |
-| bearberry | noun |  | **bear** + berry |
 
 ## 证据原文
 
