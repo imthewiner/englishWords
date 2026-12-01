@@ -89,6 +89,7 @@
 - [terr](terr.md) — 土地；陆地
 - [terrestrial](terrestrial.md) — 
 - [territorial](territorial.md) — 
+- [terror](terror.md) — 
 - [terrorism](terrorism.md) — 
 - [testis](testis.md) — 
 - [tetr](tetr.md) — 
@@ -156,6 +157,7 @@
 - [toll](toll.md) — 
 - [tonal](tonal.md) — 
 - [tonality](tonality.md) — 
+- [tone](tone.md) — 
 - [tongue](tongue.md) — 
 - [tonic](tonic.md) — 
 - [tono](tono.md) — 
@@ -163,6 +165,7 @@
 - [tooth](tooth.md) — 
 - [toothed](toothed.md) — 
 - [toothsome](toothsome.md) — 
+- [top](top.md) — 
 - [tope](tope.md) — 
 - [topo](topo.md) — 
 - [topping](topping.md) — 
@@ -256,6 +259,7 @@
 - [tufted](tufted.md) — 
 - [tumid](tumid.md) — 
 - [tumultuous](tumultuous.md) — 
+- [tuna](tuna.md) — 
 - [tune](tune.md) — 
 - [tuneful](tuneful.md) — 
 - [turbid](turbid.md) — 

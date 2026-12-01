@@ -28,6 +28,7 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [jackanape](jackanape.md) — 
 - [jake](jake.md) — 
 - [jar](jar.md) — 
+- [jay](jay.md) — 
 - [ject](ject.md) — 投；掷
 - [jejune](jejune.md) — 
 - [jejuno](jejuno.md) — 

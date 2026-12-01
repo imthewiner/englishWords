@@ -47,6 +47,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unchanging](unchanging.md) — 
 - [uncheerful](uncheerful.md) — 
 - [unchivalrous](unchivalrous.md) — 
+- [uncle](uncle.md) — 
 - [unclean](unclean.md) — 
 - [unclouded](unclouded.md) — 
 - [uncommunicative](uncommunicative.md) — 

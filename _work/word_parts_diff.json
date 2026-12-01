@@ -1,0 +1,498 @@
+{
+ "old": "_work/db_before_retype.db",
+ "new": "D:\\000data\\002amdyData\\000gitData\\englishWords\\data\\db\\etymology.db",
+ "counts": {
+  "old": {
+   "words": 6090,
+   "word_parts": 12533,
+   "entries": 5203
+  },
+  "new": {
+   "words": 6090,
+   "word_parts": 12533,
+   "entries": 5141
+  }
+ },
+ "keys_only_in_old": [],
+ "keys_only_in_new": [],
+ "changed_rows": [
+  [
+   "abdominovesical",
+   1
+  ],
+  [
+   "afterbirth",
+   1
+  ],
+  [
+   "amentaceous",
+   0
+  ],
+  [
+   "antiferromagnetism",
+   1
+  ],
+  [
+   "aqualung",
+   1
+  ],
+  [
+   "arthrospore",
+   1
+  ],
+  [
+   "astrodome",
+   1
+  ],
+  [
+   "autobus",
+   1
+  ],
+  [
+   "bardolatry",
+   0
+  ],
+  [
+   "bellyband",
+   1
+  ],
+  [
+   "brinkmanship",
+   0
+  ],
+  [
+   "burnability",
+   0
+  ],
+  [
+   "buzzword",
+   1
+  ],
+  [
+   "cardiospasm",
+   1
+  ],
+  [
+   "carpospore",
+   1
+  ],
+  [
+   "chalcopyrite",
+   1
+  ],
+  [
+   "chlamydospore",
+   1
+  ],
+  [
+   "cocksure",
+   0
+  ],
+  [
+   "copperplate",
+   1
+  ],
+  [
+   "countercheck",
+   1
+  ],
+  [
+   "counterglow",
+   1
+  ],
+  [
+   "countermine",
+   1
+  ],
+  [
+   "counterplot",
+   1
+  ],
+  [
+   "counterstrike",
+   1
+  ],
+  [
+   "counterterror",
+   1
+  ],
+  [
+   "dihydroxyphenylalanine",
+   2
+  ],
+  [
+   "earpiece",
+   0
+  ],
+  [
+   "electrosleep",
+   1
+  ],
+  [
+   "electrostatics",
+   1
+  ],
+  [
+   "electrosurgery",
+   1
+  ],
+  [
+   "enteroptosis",
+   1
+  ],
+  [
+   "extradural",
+   1
+  ],
+  [
+   "flatworm",
+   1
+  ],
+  [
+   "foredoom",
+   1
+  ],
+  [
+   "forefoot",
+   1
+  ],
+  [
+   "forego",
+   1
+  ],
+  [
+   "foreknow",
+   1
+  ],
+  [
+   "forepart",
+   1
+  ],
+  [
+   "foreshow",
+   1
+  ],
+  [
+   "forestay",
+   1
+  ],
+  [
+   "foretop",
+   1
+  ],
+  [
+   "foreword",
+   1
+  ],
+  [
+   "gainsay",
+   1
+  ],
+  [
+   "gastrogavage",
+   1
+  ],
+  [
+   "glossoptosis",
+   1
+  ],
+  [
+   "goofproof",
+   0
+  ],
+  [
+   "grandma",
+   1
+  ],
+  [
+   "granduncle",
+   1
+  ],
+  [
+   "hazelnut",
+   1
+  ],
+  [
+   "hectoliter",
+   1
+  ],
+  [
+   "hematocyst",
+   1
+  ],
+  [
+   "honeysuckle",
+   0
+  ],
+  [
+   "indictability",
+   0
+  ],
+  [
+   "jaywalk",
+   0
+  ],
+  [
+   "linocut",
+   1
+  ],
+  [
+   "mandibulofacial",
+   1
+  ],
+  [
+   "medicolegal",
+   1
+  ],
+  [
+   "microcopy",
+   1
+  ],
+  [
+   "microgauss",
+   1
+  ],
+  [
+   "millstone",
+   0
+  ],
+  [
+   "minibus",
+   1
+  ],
+  [
+   "minivan",
+   1
+  ],
+  [
+   "nephroptosis",
+   1
+  ],
+  [
+   "nullification",
+   0
+  ],
+  [
+   "pedicab",
+   1
+  ],
+  [
+   "pentatone",
+   1
+  ],
+  [
+   "poliovirus",
+   1
+  ],
+  [
+   "protoheme",
+   1
+  ],
+  [
+   "pseudomonad",
+   1
+  ],
+  [
+   "quadrasonic",
+   1
+  ],
+  [
+   "quadrisonic",
+   1
+  ],
+  [
+   "quinquefoliate",
+   1
+  ],
+  [
+   "retrofit",
+   1
+  ],
+  [
+   "rhabdomyoma",
+   1
+  ],
+  [
+   "rumbustious",
+   0
+  ],
+  [
+   "runproof",
+   0
+  ],
+  [
+   "scofflaw",
+   1
+  ],
+  [
+   "seaward",
+   0
+  ],
+  [
+   "solidification",
+   0
+  ],
+  [
+   "spinmeister",
+   0
+  ],
+  [
+   "streptolysin",
+   1
+  ],
+  [
+   "tetraspore",
+   1
+  ],
+  [
+   "thrombokinase",
+   1
+  ],
+  [
+   "trichloroethylene",
+   2
+  ],
+  [
+   "tunaburger",
+   0
+  ],
+  [
+   "underfelt",
+   1
+  ],
+  [
+   "underframe",
+   1
+  ],
+  [
+   "undergo",
+   1
+  ],
+  [
+   "undergrow",
+   1
+  ],
+  [
+   "underquote",
+   1
+  ],
+  [
+   "underscore",
+   1
+  ],
+  [
+   "undersoil",
+   1
+  ],
+  [
+   "whortleberry",
+   1
+  ],
+  [
+   "xanthomonad",
+   1
+  ]
+ ],
+ "by_column": {
+  "surface": 0,
+  "start_pos": 0,
+  "end_pos": 0,
+  "kind": 94,
+  "morpheme_id": 4
+ },
+ "words_added": [],
+ "words_removed": [],
+ "examples": {
+  "surface": [],
+  "start_pos": [],
+  "end_pos": [],
+  "kind": [
+   {
+    "word": "linocut",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "undergrow",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "countermine",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "foreshow",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "hazelnut",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "poliovirus",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "cardiospasm",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "flatworm",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "buzzword",
+    "seq": 1,
+    "old": "suffix",
+    "new": "root"
+   },
+   {
+    "word": "indictability",
+    "seq": 0,
+    "old": "prefix",
+    "new": "root"
+   }
+  ],
+  "morpheme_id": [
+   {
+    "word": "poliovirus",
+    "seq": 1,
+    "old": "virus.suffix",
+    "new": "virus"
+   },
+   {
+    "word": "medicolegal",
+    "seq": 1,
+    "old": "legal.suffix",
+    "new": "legal"
+   },
+   {
+    "word": "scofflaw",
+    "seq": 1,
+    "old": "law.suffix",
+    "new": "law"
+   },
+   {
+    "word": "copperplate",
+    "seq": 1,
+    "old": "plate.suffix",
+    "new": "plate"
+   }
+  ]
+ }
+}

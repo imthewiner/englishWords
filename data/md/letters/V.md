@@ -41,6 +41,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [valvo](valvo.md) — 
 - [valvulo](valvulo.md) — 
 - [vamp](vamp.md) — 
+- [van](van.md) — 
 - [vanish](vanish.md) — 
 - [vapor](vapor.md) — 
 - [vaporous](vaporous.md) — 
@@ -77,6 +78,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [verse](verse.md) — 
 - [version](version.md) — 
 - [vert](vert.md) — 转；转向
+- [vesical](vesical.md) — 
 - [vesicle](vesicle.md) — 
 - [vestment](vestment.md) — 
 - [vetch](vetch.md) — 

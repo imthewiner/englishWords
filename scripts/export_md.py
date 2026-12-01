@@ -72,7 +72,7 @@ def family(con, entry_id: str):
     return rows
 
 
-def main() -> None:
+def main(prune: bool = False) -> None:
     for sub in ("letters", "roots", "affixes"):
         os.makedirs(os.path.join(MD, sub), exist_ok=True)
     con = db()
@@ -196,8 +196,32 @@ def main() -> None:
         f.write("\n".join(res) + "\n")
 
     con.close()
+
+    if prune:
+        expect = {
+            "letters": {md_name(e["id"]) for e in letters},
+            "roots": {md_name(e["id"]) for e in roots},
+            "affixes": {md_name(e["id"]) for e in affixes},
+        }
+        removed = 0
+        for sub, keep in expect.items():
+            d = os.path.join(MD, sub)
+            for fn in os.listdir(d):
+                if not fn.endswith(".md"):
+                    continue
+                if fn[:-3] not in keep:
+                    os.remove(os.path.join(d, fn))
+                    removed += 1
+        print(f"pruned {removed} stale md files")
+
     print(f"md ok: {len(letters)} letters, {len(roots)} roots, {len(affixes)} affixes, {evidence} sources")
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--prune", action="store_true",
+                    help="删掉 letters/roots/affixes 下已不对应当前条目类型的旧 md（条目改型或合并后留的残骸）")
+    args = ap.parse_args()
+    main(prune=args.prune)

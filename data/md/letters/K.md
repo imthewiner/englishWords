@@ -47,6 +47,7 @@
 - [kibitz](kibitz.md) — 
 - [kieser](kieser.md) — 
 - [kinaesthetic](kinaesthetic.md) — 
+- [kinase](kinase.md) — 
 - [kind](kind.md) — 
 - [kine](kine.md) — 运动
 - [kinesis](kinesis.md) — 
@@ -54,4 +55,5 @@
 - [king](king.md) — 
 - [knavish](knavish.md) — 
 - [kneel](kneel.md) — 
+- [know](know.md) — 
 - [knowledge](knowledge.md) — 

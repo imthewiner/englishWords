@@ -61,6 +61,7 @@
 - [parliament](parliament.md) — 
 - [parous](parous.md) — 
 - [parrot](parrot.md) — 
+- [part](part.md) — 
 - [partheno](partheno.md) — 
 - [partial](partial.md) — 
 - [participation](participation.md) — 
@@ -238,6 +239,7 @@
 - [plex](plex.md) — 
 - [plodding](plodding.md) — 
 - [ploid](ploid.md) — 
+- [plot](plot.md) — 
 - [plow](plow.md) — 
 - [ployment](ployment.md) — 
 - [plum](plum.md) — 
@@ -341,6 +343,7 @@
 - [prior](prior.md) — 
 - [prism](prism.md) — 
 - [prison](prison.md) — 
+- [privateer](privateer.md) — 
 - [processing](processing.md) — 
 - [proconsul](proconsul.md) — 
 - [proct](proct.md) — 
@@ -392,6 +395,7 @@
 - [psychro](psychro.md) — 
 - [pterido](pterido.md) — 
 - [pterous](pterous.md) — 
+- [ptosis](ptosis.md) — 
 - [pubertal](pubertal.md) — 
 - [puberty](puberty.md) — 
 - [public](public.md) — 
@@ -413,3 +417,4 @@
 - [puzzle](puzzle.md) — 
 - [pyr](pyr.md) — 
 - [pyramidic](pyramidic.md) — 
+- [pyrite](pyrite.md) — 

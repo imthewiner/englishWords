@@ -96,6 +96,7 @@
 - [incurable](incurable.md) — 
 - [indecorous](indecorous.md) — 
 - [indeterminate](indeterminate.md) — 
+- [indict](indict.md) — 
 - [indigestible](indigestible.md) — 
 - [indign](indign.md) — 
 - [indirect](indirect.md) — 

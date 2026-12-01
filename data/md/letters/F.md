@@ -34,6 +34,7 @@
 - [fac](fac.md) — 做；造
 - [face](face.md) — 
 - [faceted](faceted.md) — 
+- [facial](facial.md) — 
 - [facient](facient.md) — 
 - [factual](factual.md) — 
 - [faddish](faddish.md) — 
@@ -74,6 +75,7 @@
 - [felicitously](felicitously.md) — 
 - [fell](fell.md) — 
 - [fellow](fellow.md) — 
+- [felt](felt.md) — 
 - [feminine](feminine.md) — 
 - [feminize](feminize.md) — 
 - [fend](fend.md) — 
@@ -116,6 +118,7 @@
 - [first](first.md) — 
 - [fish](fish.md) — 
 - [fissile](fissile.md) — 
+- [fit](fit.md) — 
 - [fitting](fitting.md) — 
 - [five](five.md) — 
 - [fixation](fixation.md) — 
@@ -157,10 +160,12 @@
 - [flurried](flurried.md) — 
 - [focal](focal.md) — 
 - [foeto](foeto.md) — 
+- [foliate](foliate.md) — 
 - [foliolate](foliolate.md) — 
 - [foment](foment.md) — 
 - [food](food.md) — 
 - [fool](fool.md) — 
+- [foot](foot.md) — 
 - [footed](footed.md) — 
 - [forbear](forbear.md) — 
 - [forbearing](forbearing.md) — 
@@ -193,6 +198,7 @@
 - [fracture](fracture.md) — 
 - [fragment](fragment.md) — 
 - [frail](frail.md) — 
+- [frame](frame.md) — 
 - [frangible](frangible.md) — 
 - [frankfurt](frankfurt.md) — 
 - [free](free.md) — 

@@ -1,0 +1,2100 @@
+{
+ "generated_at": "2026-12-01 21:54:09",
+ "whitelist_sizes": {
+  "prefix": 2353,
+  "suffix": 1459,
+  "infix": 53,
+  "interfix": 36,
+  "circumfix": 3,
+  "combining": 326
+ },
+ "master_words": 68251,
+ "affix_entries_before": 822,
+ "kept_whitelist": 648,
+ "kept_bound_no_evidence": 18,
+ "convert": 156,
+ "convert_by_type": {
+  "suffix": 109,
+  "prefix": 47
+ },
+ "retag_in_place": 94,
+ "retag_by_type": {
+  "suffix": 65,
+  "prefix": 29
+ },
+ "merge_into_existing_root": 62,
+ "merge_by_type": {
+  "prefix": 18,
+  "suffix": 44
+ },
+ "word_parts_rows_referencing_converted": 94,
+ "convert_examples": [
+  {
+   "id": "bus",
+   "from": "suffix",
+   "bare": "bus",
+   "standalone": [
+    "bus"
+   ],
+   "family_count": 2,
+   "action": "retag"
+  },
+  {
+   "id": "cock",
+   "from": "prefix",
+   "bare": "cock",
+   "standalone": [
+    "cock"
+   ],
+   "family_count": 1,
+   "action": "retag"
+  },
+  {
+   "id": "doom",
+   "from": "prefix",
+   "bare": "doom",
+   "standalone": [
+    "doom"
+   ],
+   "family_count": 0,
+   "action": "merge->doom.suffix"
+  },
+  {
+   "id": "fit",
+   "from": "suffix",
+   "bare": "fit",
+   "standalone": [
+    "fit"
+   ],
+   "family_count": 1,
+   "action": "retag"
+  },
+  {
+   "id": "foot",
+   "from": "suffix",
+   "bare": "foot",
+   "standalone": [
+    "foot"
+   ],
+   "family_count": 1,
+   "action": "retag"
+  },
+  {
+   "id": "go",
+   "from": "suffix",
+   "bare": "go",
+   "standalone": [
+    "go"
+   ],
+   "family_count": 2,
+   "action": "retag"
+  },
+  {
+   "id": "mob",
+   "from": "prefix",
+   "bare": "mob",
+   "standalone": [
+    "mob"
+   ],
+   "family_count": 0,
+   "action": "retag"
+  },
+  {
+   "id": "monad",
+   "from": "suffix",
+   "bare": "monad",
+   "standalone": [
+    "monad"
+   ],
+   "family_count": 2,
+   "action": "retag"
+  },
+  {
+   "id": "ptosis",
+   "from": "suffix",
+   "bare": "ptosis",
+   "standalone": [
+    "ptosis"
+   ],
+   "family_count": 3,
+   "action": "retag"
+  },
+  {
+   "id": "sonic",
+   "from": "suffix",
+   "bare": "sonic",
+   "standalone": [
+    "sonic"
+   ],
+   "family_count": 2,
+   "action": "retag"
+  }
+ ],
+ "kept_bound_examples": [
+  "ator",
+  "awk",
+  "bred",
+  "calori",
+  "ceps",
+  "cyesis",
+  "cytosis",
+  "fro",
+  "how",
+  "humeral",
+  "hung",
+  "hymeno",
+  "ius",
+  "ke",
+  "plastin"
+ ],
+ "merge_list": [
+  {
+   "id": "doom",
+   "from": "prefix",
+   "target": "doom.suffix",
+   "family_count": 0
+  },
+  {
+   "id": "air.prefix",
+   "from": "prefix",
+   "target": "air",
+   "family_count": 0
+  },
+  {
+   "id": "bend.prefix",
+   "from": "prefix",
+   "target": "bend",
+   "family_count": 0
+  },
+  {
+   "id": "blame.prefix",
+   "from": "prefix",
+   "target": "blame",
+   "family_count": 0
+  },
+  {
+   "id": "blood.prefix",
+   "from": "prefix",
+   "target": "blood",
+   "family_count": 0
+  },
+  {
+   "id": "bolo.prefix",
+   "from": "prefix",
+   "target": "bolo",
+   "family_count": 0
+  },
+  {
+   "id": "class.prefix",
+   "from": "prefix",
+   "target": "class",
+   "family_count": 0
+  },
+  {
+   "id": "damn.prefix",
+   "from": "prefix",
+   "target": "damn",
+   "family_count": 0
+  },
+  {
+   "id": "field.prefix",
+   "from": "prefix",
+   "target": "field",
+   "family_count": 0
+  },
+  {
+   "id": "goat.prefix",
+   "from": "prefix",
+   "target": "goat",
+   "family_count": 0
+  },
+  {
+   "id": "heart.prefix",
+   "from": "prefix",
+   "target": "heart",
+   "family_count": 0
+  },
+  {
+   "id": "object.prefix",
+   "from": "prefix",
+   "target": "object",
+   "family_count": 0
+  },
+  {
+   "id": "opal.prefix",
+   "from": "prefix",
+   "target": "opal",
+   "family_count": 0
+  },
+  {
+   "id": "palm.prefix",
+   "from": "prefix",
+   "target": "palm",
+   "family_count": 0
+  },
+  {
+   "id": "seed.prefix",
+   "from": "prefix",
+   "target": "seed",
+   "family_count": 0
+  },
+  {
+   "id": "sheep.prefix",
+   "from": "prefix",
+   "target": "sheep",
+   "family_count": 0
+  },
+  {
+   "id": "town.prefix",
+   "from": "prefix",
+   "target": "town",
+   "family_count": 0
+  },
+  {
+   "id": "trust.prefix",
+   "from": "prefix",
+   "target": "trust",
+   "family_count": 0
+  },
+  {
+   "id": "arm.suffix",
+   "from": "suffix",
+   "target": "arm",
+   "family_count": 0
+  },
+  {
+   "id": "art.suffix",
+   "from": "suffix",
+   "target": "art",
+   "family_count": 0
+  },
+  {
+   "id": "belly.suffix",
+   "from": "suffix",
+   "target": "belly",
+   "family_count": 0
+  },
+  {
+   "id": "bode.suffix",
+   "from": "suffix",
+   "target": "bode",
+   "family_count": 0
+  },
+  {
+   "id": "body.suffix",
+   "from": "suffix",
+   "target": "body",
+   "family_count": 0
+  },
+  {
+   "id": "boss.suffix",
+   "from": "suffix",
+   "target": "boss",
+   "family_count": 0
+  },
+  {
+   "id": "bronchitis.suffix",
+   "from": "suffix",
+   "target": "bronchitis",
+   "family_count": 0
+  },
+  {
+   "id": "bulb.suffix",
+   "from": "suffix",
+   "target": "bulb",
+   "family_count": 0
+  },
+  {
+   "id": "cone.suffix",
+   "from": "suffix",
+   "target": "cone",
+   "family_count": 0
+  },
+  {
+   "id": "cranial.suffix",
+   "from": "suffix",
+   "target": "cranial",
+   "family_count": 0
+  },
+  {
+   "id": "damp.suffix",
+   "from": "suffix",
+   "target": "damp",
+   "family_count": 0
+  },
+  {
+   "id": "date.suffix",
+   "from": "suffix",
+   "target": "date",
+   "family_count": 0
+  },
+  {
+   "id": "day.suffix",
+   "from": "suffix",
+   "target": "day",
+   "family_count": 0
+  },
+  {
+   "id": "deck.suffix",
+   "from": "suffix",
+   "target": "deck",
+   "family_count": 0
+  },
+  {
+   "id": "draw.suffix",
+   "from": "suffix",
+   "target": "draw",
+   "family_count": 0
+  },
+  {
+   "id": "duke.suffix",
+   "from": "suffix",
+   "target": "duke",
+   "family_count": 0
+  },
+  {
+   "id": "fire.suffix",
+   "from": "suffix",
+   "target": "fire",
+   "family_count": 0
+  },
+  {
+   "id": "flash.suffix",
+   "from": "suffix",
+   "target": "flash",
+   "family_count": 0
+  },
+  {
+   "id": "hold.suffix",
+   "from": "suffix",
+   "target": "hold",
+   "family_count": 0
+  },
+  {
+   "id": "human.suffix",
+   "from": "suffix",
+   "target": "human",
+   "family_count": 0
+  },
+  {
+   "id": "law.suffix",
+   "from": "suffix",
+   "target": "law",
+   "family_count": 1
+  },
+  {
+   "id": "lay.suffix",
+   "from": "suffix",
+   "target": "lay",
+   "family_count": 0
+  },
+  {
+   "id": "legal.suffix",
+   "from": "suffix",
+   "target": "legal",
+   "family_count": 1
+  },
+  {
+   "id": "magnetic.suffix",
+   "from": "suffix",
+   "target": "magnetic",
+   "family_count": 0
+  },
+  {
+   "id": "milk.suffix",
+   "from": "suffix",
+   "target": "milk",
+   "family_count": 0
+  },
+  {
+   "id": "neutral.suffix",
+   "from": "suffix",
+   "target": "neutral",
+   "family_count": 0
+  },
+  {
+   "id": "piece.suffix",
+   "from": "suffix",
+   "target": "piece",
+   "family_count": 0
+  },
+  {
+   "id": "plate.suffix",
+   "from": "suffix",
+   "target": "plate",
+   "family_count": 1
+  },
+  {
+   "id": "point.suffix",
+   "from": "suffix",
+   "target": "point",
+   "family_count": 0
+  },
+  {
+   "id": "poison.suffix",
+   "from": "suffix",
+   "target": "poison",
+   "family_count": 0
+  },
+  {
+   "id": "pour.suffix",
+   "from": "suffix",
+   "target": "pour",
+   "family_count": 0
+  },
+  {
+   "id": "price.suffix",
+   "from": "suffix",
+   "target": "price",
+   "family_count": 0
+  },
+  {
+   "id": "rail.suffix",
+   "from": "suffix",
+   "target": "rail",
+   "family_count": 0
+  },
+  {
+   "id": "sail.suffix",
+   "from": "suffix",
+   "target": "sail",
+   "family_count": 0
+  },
+  {
+   "id": "sarcoma.suffix",
+   "from": "suffix",
+   "target": "sarcoma",
+   "family_count": 0
+  },
+  {
+   "id": "shot.suffix",
+   "from": "suffix",
+   "target": "shot",
+   "family_count": 0
+  },
+  {
+   "id": "shrub.suffix",
+   "from": "suffix",
+   "target": "shrub",
+   "family_count": 0
+  },
+  {
+   "id": "sign.suffix",
+   "from": "suffix",
+   "target": "sign",
+   "family_count": 0
+  },
+  {
+   "id": "take.suffix",
+   "from": "suffix",
+   "target": "take",
+   "family_count": 0
+  },
+  {
+   "id": "toxin.suffix",
+   "from": "suffix",
+   "target": "toxin",
+   "family_count": 0
+  },
+  {
+   "id": "virus.suffix",
+   "from": "suffix",
+   "target": "virus",
+   "family_count": 1
+  },
+  {
+   "id": "wax.suffix",
+   "from": "suffix",
+   "target": "wax",
+   "family_count": 0
+  },
+  {
+   "id": "wood.suffix",
+   "from": "suffix",
+   "target": "wood",
+   "family_count": 0
+  },
+  {
+   "id": "year.suffix",
+   "from": "suffix",
+   "target": "year",
+   "family_count": 0
+  }
+ ],
+ "changes": [
+  {
+   "id": "bus",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "bus"
+   ],
+   "family_count": 2
+  },
+  {
+   "id": "cock",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "cock"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "doom",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->doom.suffix",
+   "standalone": [
+    "doom"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "fit",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "fit"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "foot",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "foot"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "go",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "go"
+   ],
+   "family_count": 2
+  },
+  {
+   "id": "mob",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "mob"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "monad",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "monad"
+   ],
+   "family_count": 2
+  },
+  {
+   "id": "ptosis",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ptosis"
+   ],
+   "family_count": 3
+  },
+  {
+   "id": "sonic",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "sonic"
+   ],
+   "family_count": 2
+  },
+  {
+   "id": "spore",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "spore"
+   ],
+   "family_count": 4
+  },
+  {
+   "id": "tone",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "tone"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "word",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "word"
+   ],
+   "family_count": 2
+  },
+  {
+   "id": "air.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->air",
+   "standalone": [
+    "air"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "aircraft",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "aircraft"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "ament",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ament"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "bard",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "bard"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "bee",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "bee"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "bend.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->bend",
+   "standalone": [
+    "bend"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "blame.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->blame",
+   "standalone": [
+    "blame"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "blood.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->blood",
+   "standalone": [
+    "blood"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "bolo.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->bolo",
+   "standalone": [
+    "bolo"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "brink",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "brink"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "burn",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "burn"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "clan",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "clan"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "class.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->class",
+   "standalone": [
+    "class"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "colt",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "colt"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "crack",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "crack"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "crag",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "crag"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "damn.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->damn",
+   "standalone": [
+    "damn"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "dog",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "dog"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "ear",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ear"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "field.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->field",
+   "standalone": [
+    "field"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "goat.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->goat",
+   "standalone": [
+    "goat"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "goof",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "goof"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "heart.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->heart",
+   "standalone": [
+    "heart"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "hog",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "hog"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "honey",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "honey"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "indict",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "indict"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "jay",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "jay"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "mill",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "mill"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "null",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "null"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "object.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->object",
+   "standalone": [
+    "object"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "opal.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->opal",
+   "standalone": [
+    "opal"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "palm.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->palm",
+   "standalone": [
+    "palm"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "privateer",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "privateer"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "rum",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "rum"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "run",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "run"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "sea",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "sea"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "seed.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->seed",
+   "standalone": [
+    "seed"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "sheep.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->sheep",
+   "standalone": [
+    "sheep"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "solid",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "solid"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "spin",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "spin"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "town.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->town",
+   "standalone": [
+    "town"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "trust.prefix",
+   "from": "prefix",
+   "to": "root",
+   "action": "merge->trust",
+   "standalone": [
+    "trust"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "tuna",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "tuna"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "wolf",
+   "from": "prefix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "wolf"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "alanine",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "alanine"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "arm.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->arm",
+   "standalone": [
+    "arm"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "art.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->art",
+   "standalone": [
+    "art"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "band",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "band"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "bane",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "bane"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "belly.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->belly",
+   "standalone": [
+    "belly"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "berry",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "berry"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "birth",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "birth"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "bode.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->bode",
+   "standalone": [
+    "bode"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "body.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->body",
+   "standalone": [
+    "body"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "boss.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->boss",
+   "standalone": [
+    "boss"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "bronchitis.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->bronchitis",
+   "standalone": [
+    "bronchitis"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "bulb.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->bulb",
+   "standalone": [
+    "bulb"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "cab",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "cab"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "check",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "check"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "comb",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "comb"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "cone.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->cone",
+   "standalone": [
+    "cone"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "copy",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "copy"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "cranial.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->cranial",
+   "standalone": [
+    "cranial"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "cut",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "cut"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "cyst",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "cyst"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "damp.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->damp",
+   "standalone": [
+    "damp"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "date.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->date",
+   "standalone": [
+    "date"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "day.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->day",
+   "standalone": [
+    "day"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "deck.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->deck",
+   "standalone": [
+    "deck"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "dome",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "dome"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "doom.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "doom"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "draw.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->draw",
+   "standalone": [
+    "draw"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "duke.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->duke",
+   "standalone": [
+    "duke"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "dural",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "dural"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "ease",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ease"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "ethylene",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ethylene"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "facial",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "facial"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "felt",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "felt"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "fire.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->fire",
+   "standalone": [
+    "fire"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "flash.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->flash",
+   "standalone": [
+    "flash"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "foliate",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "foliate"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "frame",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "frame"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "gauss",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "gauss"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "gavage",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "gavage"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "glow",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "glow"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "grow",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "grow"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "heme",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "heme"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "hold.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->hold",
+   "standalone": [
+    "hold"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "human.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->human",
+   "standalone": [
+    "human"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "kinase",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "kinase"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "know",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "know"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "law.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->law",
+   "standalone": [
+    "law"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "lay.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->lay",
+   "standalone": [
+    "lay"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "legal.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->legal",
+   "standalone": [
+    "legal"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "liter",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "liter"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "lung",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "lung"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "lysin",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "lysin"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "ma",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "ma"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "magnetic.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->magnetic",
+   "standalone": [
+    "magnetic"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "magnetism",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "magnetism"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "milk.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->milk",
+   "standalone": [
+    "milk"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "mine",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "mine"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "myoma",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "myoma"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "neutral.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->neutral",
+   "standalone": [
+    "neutral"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "nut",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "nut"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "part",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "part"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "piece.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->piece",
+   "standalone": [
+    "piece"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "plate.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->plate",
+   "standalone": [
+    "plate"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "plot",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "plot"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "point.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->point",
+   "standalone": [
+    "point"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "poison.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->poison",
+   "standalone": [
+    "poison"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "pour.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->pour",
+   "standalone": [
+    "pour"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "price.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->price",
+   "standalone": [
+    "price"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "pyrite",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "pyrite"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "quote",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "quote"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "rail.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->rail",
+   "standalone": [
+    "rail"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "sail.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->sail",
+   "standalone": [
+    "sail"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "sarcoma.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->sarcoma",
+   "standalone": [
+    "sarcoma"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "say",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "say"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "score",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "score"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "shot.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->shot",
+   "standalone": [
+    "shot"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "show",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "show"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "shrub.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->shrub",
+   "standalone": [
+    "shrub"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "sign.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->sign",
+   "standalone": [
+    "sign"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "sleep",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "sleep"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "soil",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "soil"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "spasm",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "spasm"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "statics",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "statics"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "stay",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "stay"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "strike",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "strike"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "surgery",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "surgery"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "take.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->take",
+   "standalone": [
+    "take"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "terror",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "terror"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "top",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "top"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "toxin.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->toxin",
+   "standalone": [
+    "toxin"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "uncle",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "uncle"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "van",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "van"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "vesical",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "vesical"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "virus.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->virus",
+   "standalone": [
+    "virus"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "wax.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->wax",
+   "standalone": [
+    "wax"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "wood.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->wood",
+   "standalone": [
+    "wood"
+   ],
+   "family_count": 0
+  },
+  {
+   "id": "worm",
+   "from": "suffix",
+   "to": "root",
+   "action": "retag",
+   "standalone": [
+    "worm"
+   ],
+   "family_count": 1
+  },
+  {
+   "id": "year.suffix",
+   "from": "suffix",
+   "to": "root",
+   "action": "merge->year",
+   "standalone": [
+    "year"
+   ],
+   "family_count": 0
+  }
+ ],
+ "backup": "_work/backups/etymology.db.retype-20261201-215409",
+ "retagged": 94,
+ "merged": 62,
+ "word_parts_kind_only_rows": 90,
+ "word_parts_morpheme_repoint_rows": 4,
+ "entries_after": 5141,
+ "entries_by_type_after": {
+  "letter": 26,
+  "prefix": 365,
+  "root": 4449,
+  "suffix": 301
+ },
+ "words_after": 6090,
+ "word_parts_after": 12533
+}

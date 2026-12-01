@@ -198,13 +198,16 @@
 - [dock](dock.md) — 
 - [doctor](doctor.md) — 
 - [dodeca](dodeca.md) — 
+- [dog](dog.md) — 
 - [dogged](dogged.md) — 
 - [dogmatical](dogmatical.md) — 
 - [dolicho](dolicho.md) — 
 - [doll](doll.md) — 
+- [dome](dome.md) — 
 - [domestic](domestic.md) — 
 - [domineering](domineering.md) — 
 - [done](done.md) — 
+- [doom](doom.suffix.md) — 
 - [double](double.md) — 
 - [doubt](doubt.md) — 
 - [doubtful](doubtful.md) — 
@@ -233,6 +236,7 @@
 - [dunk](dunk.md) — 
 - [duoden](duoden.md) — 
 - [duodenal](duodenal.md) — 
+- [dural](dural.md) — 
 - [dust](dust.md) — 
 - [dustpan](dustpan.md) — 
 - [dwarfish](dwarfish.md) — 

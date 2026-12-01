@@ -60,6 +60,8 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gaud](gaud.md) — 
 - [gauge](gauge.md) — 
 - [gauntlet](gauntlet.md) — 
+- [gauss](gauss.md) — 
+- [gavage](gavage.md) — 
 - [gaw](gaw.md) — 
 - [gay](gay.md) — 
 - [gelatin](gelatin.md) — 
@@ -112,6 +114,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gloom](gloom.md) — 
 - [glorious](glorious.md) — 
 - [glosso](glosso.md) — 
+- [glow](glow.md) — 
 - [glucose](glucose.md) — 
 - [glue](glue.md) — 
 - [gluey](gluey.md) — 
@@ -126,11 +129,13 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gnathic](gnathic.md) — 
 - [gnathous](gnathous.md) — 
 - [gnostic](gnostic.md) — 
+- [go](go.md) — 
 - [goat](goat.md) — 
 - [going](going.md) — 
 - [gold](gold.md) — 
 - [gonadal](gonadal.md) — 
 - [gonium](gonium.md) — 
+- [goof](goof.md) — 
 - [googol](googol.md) — 
 - [goon](goon.md) — 
 - [goose](goose.md) — 
@@ -175,6 +180,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [ground](ground.md) — 
 - [groundless](groundless.md) — 
 - [grounds](grounds.md) — 
+- [grow](grow.md) — 
 - [grue](grue.md) — 
 - [grunt](grunt.md) — 
 - [guanosine](guanosine.md) — 

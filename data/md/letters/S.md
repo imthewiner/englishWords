@@ -67,6 +67,7 @@
 - [savour](savour.md) — 
 - [savourless](savourless.md) — 
 - [saw](saw.md) — 
+- [say](say.md) — 
 - [scalable](scalable.md) — 
 - [scallop](scallop.md) — 
 - [scandalmonger](scandalmonger.md) — 
@@ -90,6 +91,7 @@
 - [scoop](scoop.md) — 
 - [scopic](scopic.md) — 
 - [scorch](scorch.md) — 
+- [score](score.md) — 
 - [scorn](scorn.md) — 
 - [scornful](scornful.md) — 
 - [scout](scout.md) — 
@@ -102,6 +104,7 @@
 - [scrimp](scrimp.md) — 
 - [scrupulous](scrupulous.md) — 
 - [scrutable](scrutable.md) — 
+- [sea](sea.md) — 
 - [seaborg](seaborg.md) — 
 - [seam](seam.md) — 
 - [seaman](seaman.md) — 
@@ -186,6 +189,7 @@
 - [shorten](shorten.md) — 
 - [shot](shot.md) — 
 - [shovel](shovel.md) — 
+- [show](show.md) — 
 - [shrew](shrew.md) — 
 - [shrewish](shrewish.md) — 
 - [shrimp](shrimp.md) — 
@@ -235,6 +239,7 @@
 - [slant](slant.md) — 
 - [slanting](slanting.md) — 
 - [slave](slave.md) — 
+- [sleep](sleep.md) — 
 - [slender](slender.md) — 
 - [slighting](slighting.md) — 
 - [sling](sling.md) — 
@@ -277,6 +282,7 @@
 - [sociolinguistic](sociolinguistic.md) — 
 - [soft](soft.md) — 
 - [softhearted](softhearted.md) — 
+- [soil](soil.md) — 
 - [solar](solar.md) — 
 - [soldier](soldier.md) — 
 - [soldierly](soldierly.md) — 
@@ -284,6 +290,7 @@
 - [solemn](solemn.md) — 
 - [solicitor](solicitor.md) — 
 - [solicitous](solicitous.md) — 
+- [solid](solid.md) — 
 - [solubility](solubility.md) — 
 - [soluble](soluble.md) — 
 - [solve](solve.md) — 
@@ -292,6 +299,7 @@
 - [sometime](sometime.md) — 
 - [son](son.md) — 
 - [song](song.md) — 
+- [sonic](sonic.md) — 
 - [sonnet](sonnet.md) — 
 - [sonorous](sonorous.md) — 
 - [soph](soph.md) — 有智慧的
@@ -321,6 +329,7 @@
 - [spacious](spacious.md) — 
 - [spade](spade.md) — 
 - [spall](spall.md) — 
+- [spasm](spasm.md) — 
 - [spatial](spatial.md) — 
 - [speak](speak.md) — 
 - [special](special.md) — 
@@ -342,6 +351,7 @@
 - [spider](spider.md) — 
 - [spike](spike.md) — 
 - [spill](spill.md) — 
+- [spin](spin.md) — 
 - [spirit](spirit.md) — 
 - [spiritual](spiritual.md) — 
 - [spiro](spiro.md) — 
@@ -356,6 +366,7 @@
 - [spooner](spooner.md) — 
 - [sporangiate](sporangiate.md) — 
 - [sporangium](sporangium.md) — 
+- [spore](spore.md) — 
 - [sporo](sporo.md) — 
 - [sporophyll](sporophyll.md) — 
 - [sporous](sporous.md) — 
@@ -394,8 +405,10 @@
 - [stasis](stasis.md) — 
 - [statesmanlike](statesmanlike.md) — 
 - [static](static.md) — 
+- [statics](statics.md) — 
 - [station](station.md) — 
 - [stationer](stationer.md) — 
+- [stay](stay.md) — 
 - [steam](steam.md) — 
 - [steato](steato.md) — 
 - [steep](steep.md) — 
@@ -445,6 +458,7 @@
 - [striatum](striatum.md) — 
 - [strick](strick.md) — 
 - [stride](stride.md) — 
+- [strike](strike.md) — 
 - [strikebreak](strikebreak.md) — 
 - [striking](striking.md) — 
 - [string](string.md) — 
@@ -509,6 +523,7 @@
 - [suppurative](suppurative.md) — 
 - [sure](sure.md) — 
 - [surfboard](surfboard.md) — 
+- [surgery](surgery.md) — 
 - [surmount](surmount.md) — 
 - [surmountable](surmountable.md) — 
 - [surprising](surprising.md) — 

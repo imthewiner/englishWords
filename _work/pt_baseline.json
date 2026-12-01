@@ -1,0 +1,267 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 1,
+  "root_min_df": 1,
+  "df1_bound_only": false,
+  "master_words": 68251,
+  "entries_new": 0,
+  "entries_new_by_type": {},
+  "entries_new_df1_roots": 0,
+  "words_now": 6090,
+  "publishable": 0,
+  "words_after": 6090,
+  "blocked": {
+    "已在 words": 5712,
+    "部件未建档": 179,
+    "无 root": 24,
+    "部件含非字母": 17
+  },
+  "blocked_df1_only_words": 5,
+  "blocked_forms": 183,
+  "top_blocked_parts": [
+    {
+      "part": "pyro",
+      "blocked_words": 6,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "meso",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "lip",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "out",
+      "blocked_words": 4,
+      "df": 21,
+      "type": "prefix"
+    },
+    {
+      "part": "cryo",
+      "blocked_words": 4,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "aero",
+      "blocked_words": 4,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "neuro",
+      "blocked_words": 4,
+      "df": 11,
+      "type": "prefix"
+    },
+    {
+      "part": "exo",
+      "blocked_words": 4,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "feto",
+      "blocked_words": 4,
+      "df": 4,
+      "type": "prefix"
+    },
+    {
+      "part": "epi",
+      "blocked_words": 4,
+      "df": 18,
+      "type": "prefix"
+    },
+    {
+      "part": "tri",
+      "blocked_words": 3,
+      "df": 24,
+      "type": "prefix"
+    },
+    {
+      "part": "cyto",
+      "blocked_words": 3,
+      "df": 20,
+      "type": "prefix"
+    },
+    {
+      "part": "meno",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "myo",
+      "blocked_words": 3,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "ecto",
+      "blocked_words": 3,
+      "df": 6,
+      "type": "prefix"
+    },
+    {
+      "part": "angio",
+      "blocked_words": 3,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "psycho",
+      "blocked_words": 3,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "allo",
+      "blocked_words": 3,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "hydro",
+      "blocked_words": 3,
+      "df": 10,
+      "type": "prefix"
+    },
+    {
+      "part": "over",
+      "blocked_words": 3,
+      "df": 61,
+      "type": "prefix"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "pyro",
+      "blocked_words": 6,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "meso",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "lip",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "out",
+      "blocked_words": 4,
+      "df": 21,
+      "type": "prefix"
+    },
+    {
+      "part": "cryo",
+      "blocked_words": 4,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "aero",
+      "blocked_words": 4,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "neuro",
+      "blocked_words": 4,
+      "df": 11,
+      "type": "prefix"
+    },
+    {
+      "part": "exo",
+      "blocked_words": 4,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "feto",
+      "blocked_words": 4,
+      "df": 4,
+      "type": "prefix"
+    },
+    {
+      "part": "epi",
+      "blocked_words": 4,
+      "df": 18,
+      "type": "prefix"
+    },
+    {
+      "part": "tri",
+      "blocked_words": 3,
+      "df": 24,
+      "type": "prefix"
+    },
+    {
+      "part": "cyto",
+      "blocked_words": 3,
+      "df": 20,
+      "type": "prefix"
+    },
+    {
+      "part": "meno",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "myo",
+      "blocked_words": 3,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "ecto",
+      "blocked_words": 3,
+      "df": 6,
+      "type": "prefix"
+    },
+    {
+      "part": "angio",
+      "blocked_words": 3,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "psycho",
+      "blocked_words": 3,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "allo",
+      "blocked_words": 3,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "hydro",
+      "blocked_words": 3,
+      "df": 10,
+      "type": "prefix"
+    },
+    {
+      "part": "over",
+      "blocked_words": 3,
+      "df": 61,
+      "type": "prefix"
+    }
+  ],
+  "selfcheck": []
+}

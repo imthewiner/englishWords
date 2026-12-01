@@ -1,0 +1,49 @@
+{
+ "db": "_work/db_before_retype.db",
+ "publishable": 0,
+ "blocked_total": 220,
+ "buckets": {
+  "A": 175,
+  "无 root": 24,
+  "部件含非字母": 17,
+  "C": 4
+ },
+ "examples": {
+  "A": [
+   "decrypt",
+   "beer",
+   "gyroscope",
+   "outage",
+   "womanly",
+   "decagon"
+  ],
+  "无 root": [
+   "beeswax",
+   "kinsman",
+   "kinswoman",
+   "azoic",
+   "hogshead",
+   "dogsbody"
+  ],
+  "部件含非字母": [
+   "half-yearly",
+   "dog-eared",
+   "flat-footed",
+   "good-naturedness",
+   "high-handedly",
+   "half-hourly"
+  ],
+  "C": [
+   "weight",
+   "sewn",
+   "gawk",
+   "jihadi"
+  ]
+ },
+ "stats": {
+  "已在 words": 5712,
+  "部件未建档": 179,
+  "无 root": 24,
+  "部件含非字母": 17
+ }
+}

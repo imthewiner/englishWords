@@ -225,6 +225,8 @@
 - [ruffian](ruffian.md) — 
 - [rugged](rugged.md) — 
 - [rule](rule.md) — 
+- [rum](rum.md) — 
+- [run](run.md) — 
 - [rural](rural.md) — 
 - [rush](rush.md) — 
 - [rust](rust.md) — 

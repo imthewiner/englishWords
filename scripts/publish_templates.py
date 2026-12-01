@@ -225,6 +225,7 @@ def plan(
     blocked_part: collections.Counter = collections.Counter()
     blocked_df1_only = 0
     pub: list[dict] = []
+    detail: list[dict] = []          # 挡下逐词原因（回报用，与 stats 同源）
     for r in rows:
         w = r["word"].lower()
         parts = [p.lower() for p in r["parts"]]
@@ -233,9 +234,11 @@ def plan(
             continue
         if "".join(parts) != w:
             stats["拼接不全等"] += 1
+            detail.append({"word": w, "parts": parts, "reason": "拼接不全等"})
             continue
         if any(not p.isalpha() for p in parts):
             stats["部件含非字母"] += 1
+            detail.append({"word": w, "parts": parts, "reason": "部件含非字母"})
             continue
         dt = desired[w]
         miss = [f for f, t in dt if (f, t) not in entry_of]
@@ -245,14 +248,23 @@ def plan(
                 blocked_df1_only += 1
             for f in miss:
                 blocked_part[f] += 1
+            detail.append({
+                "word": w, "parts": parts, "reason": "部件未建档",
+                "need": [[f, t] for f, t in dt if (f, t) not in entry_of],
+                "has": {f: sorted(existing.get(f, set())) for f, _t in dt},
+            })
             continue
         if not any(t == "root" for _f, t in dt):
             stats["无 root"] += 1
+            detail.append({"word": w, "parts": parts, "reason": "无 root",
+                           "need": [[f, t] for f, t in dt], "has": {}})
             continue
         pieces = [{"surface": f, "id": entry_of[(f, t)], "type": t} for f, t in dt]
         longest, total, ratio = residue_stats(pieces, w)
         if longest >= 3 or ratio >= 0.30:
             stats["残留过大"] += 1
+            detail.append({"word": w, "parts": parts, "reason": "残留过大",
+                           "need": [[f, t] for f, t in dt], "has": {}})
             continue
         root_id = max(
             (p for p in pieces if p["type"] == "root"), key=lambda x: len(x["surface"])
@@ -263,6 +275,7 @@ def plan(
         "create": create,
         "pub": pub,
         "stats": stats,
+        "detail": detail,
         "blocked_part": blocked_part,
         "blocked_df1_only": blocked_df1_only,
         "blocked_forms": blocked_forms,

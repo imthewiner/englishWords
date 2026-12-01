@@ -90,6 +90,7 @@
 - [hemat](hemat.md) — 
 - [hemato](hemato.md) — 
 - [hematoma](hematoma.md) — 
+- [heme](heme.md) — 
 - [hept](hept.md) — 
 - [herald](herald.md) — 
 - [hereabout](hereabout.md) — 
@@ -123,6 +124,7 @@
 - [history](history.md) — 
 - [hoarse](hoarse.md) — 
 - [hobby](hobby.md) — 
+- [hog](hog.md) — 
 - [hoggish](hoggish.md) — 
 - [hoist](hoist.md) — 
 - [hol](hol.md) — 
@@ -133,6 +135,7 @@
 - [homeo](homeo.md) — 
 - [homeostatic](homeostatic.md) — 
 - [homogenised](homogenised.md) — 
+- [honey](honey.md) — 
 - [honor](honor.md) — 
 - [hoodoo](hoodoo.md) — 
 - [hoof](hoof.md) — 

@@ -30,10 +30,12 @@
 
 ## 以该字母开头的词根
 
+- [ma](ma.md) — 
 - [macadam](macadam.md) — 
 - [macassar](macassar.md) — 
 - [magnet](magnet.md) — 
 - [magnetic](magnetic.md) — 
+- [magnetism](magnetism.md) — 
 - [magnetization](magnetization.md) — 
 - [magneto](magneto.md) — 
 - [magniloquent](magniloquent.md) — 
@@ -173,11 +175,13 @@
 - [militarize](militarize.md) — 
 - [military](military.md) — 
 - [milk](milk.md) — 
+- [mill](mill.md) — 
 - [millenary](millenary.md) — 
 - [miller](miller.md) — 
 - [mincing](mincing.md) — 
 - [mind](mind.md) — 
 - [mindful](mindful.md) — 
+- [mine](mine.md) — 
 - [mined](mined.md) — 
 - [mineralisation](mineralisation.md) — 
 - [mineralise](mineralise.md) — 
@@ -198,6 +202,7 @@
 - [mitigable](mitigable.md) — 
 - [mitosis](mitosis.md) — 
 - [mix](mix.md) — 
+- [mob](mob.md) — 
 - [mobile](mobile.md) — 
 - [mock](mock.md) — 
 - [moderator](moderator.md) — 
@@ -209,6 +214,7 @@
 - [molar](molar.md) — 
 - [molecule](molecule.md) — 
 - [mon](mon.root.md) — 
+- [monad](monad.md) — 
 - [monarch](monarch.md) — 
 - [monaural](monaural.md) — 
 - [monetisation](monetisation.md) — 
@@ -274,6 +280,7 @@
 - [myelin](myelin.md) — 
 - [myelo](myelo.md) — 
 - [myoglobin](myoglobin.md) — 
+- [myoma](myoma.md) — 
 - [myosarcoma](myosarcoma.md) — 
 - [myositis](myositis.md) — 
 - [myotonia](myotonia.md) — 

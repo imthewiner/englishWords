@@ -69,6 +69,13 @@ englishWords/
 │  ├─ research.py         # 探源服务：抓原文 → 切分 → 可选 AI 总结 → 写草稿
 │  ├─ etymology_cli.py    # CLI：lookup / expand / batch / roots / sources
 │  ├─ export_md.py        # 从数据库导出 Markdown（含后台修改）
+│  ├─ build_affix_whitelist.py  # 从 kaikki 抽词缀证据 → _work/affix_whitelist.json
+│  ├─ reclassify_affixes.py     # 按白名单纠正误定型词缀（可 dry-run）
+│  ├─ publish_templates.py      # 按词缀型模板补词素并发布
+│  ├─ blocked_breakdown.py      # 模板词挡下原因分桶
+│  ├─ dp_sim.py                 # DP 切分模拟（--db 可指向旧库对比）
+│  ├─ validate_parts.py         # word_parts 与 entries 的角色一致性校验
+│  ├─ diff_word_parts.py        # 两版库逐行比 word_parts / words
 │  ├─ clean_evidence.py   # 清理 Wiktionary 导航碎片
 │  └─ check_db.py         # 统计核查
 ├─ skills/etymology-research/SKILL.md
@@ -284,6 +291,27 @@ python scripts/export_md.py
 ```powershell
 python scripts/check_db.py
 ```
+
+### 词缀证据与误定型纠正
+
+`entries` 的词缀类型原先来自「首部件 → prefix、末部件 → suffix」的位置推断，不是证据。改用 Wiktionary（`_work/kaikki-en.jsonl`）的 POS 标注当依据：
+
+```powershell
+python scripts/build_affix_whitelist.py                    # 扫 kaikki → _work/affix_whitelist.json
+python scripts/reclassify_affixes.py --dry-run             # 先看要改哪些
+python scripts/reclassify_affixes.py --apply               # 落库（自动备份到 _work/backups/）
+python scripts/blocked_breakdown.py                        # 模板词仍挡下的原因分桶
+python scripts/dp_sim.py --n 400 --dump                    # DP 模拟；--db 指向旧库可做前后对比
+python scripts/diff_word_parts.py --old <旧库> --new data/db/etymology.db   # 逐行比切分
+```
+
+判定规则：
+
+- `form`（含 `extra_json.variants`）在 `affix_whitelist.json` 里 → 类型不动。`-phobia`、`-able`、`-gate`、`-way` 这类本身就是独立词，但 Wiktionary 有词缀义项，属真词缀。
+- 不在白名单、且在 `data/wordlists/master.txt` 是独立词 → 改为 `root`；同形已有 `root` 条目则并入那条，不留同形重复。
+- 既不在白名单也不是独立词（`hymeno-`、`viti-` 这类黏着形式）→ 不动。
+
+`word_parts` 的 `surface / start_pos / end_pos` 与键集合不动；只有该行指向的条目类型被纠正时，`kind` 与 `morpheme_id` 跟着同步，否则 `validate_parts.py` 会报角色缺失。白名单与全量改动清单分别落在 `_work/affix_whitelist.json`、`_work/reclassify_affixes.json`，可复跑。
 
 ---
 

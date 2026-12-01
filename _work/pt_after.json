@@ -1,0 +1,352 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 1,
+  "root_min_df": 1,
+  "df1_bound_only": false,
+  "master_words": 68251,
+  "entries_new": 85,
+  "entries_new_by_type": {
+    "prefix": 39,
+    "suffix": 46
+  },
+  "entries_new_df1_roots": 0,
+  "words_now": 6090,
+  "publishable": 9,
+  "words_after": 6099,
+  "blocked": {
+    "已在 words": 5712,
+    "部件未建档": 170,
+    "无 root": 24,
+    "部件含非字母": 17
+  },
+  "blocked_df1_only_words": 5,
+  "blocked_forms": 169,
+  "top_blocked_parts": [
+    {
+      "part": "pyro",
+      "blocked_words": 6,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "meso",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "lip",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "cryo",
+      "blocked_words": 4,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "aero",
+      "blocked_words": 4,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "neuro",
+      "blocked_words": 4,
+      "df": 11,
+      "type": "prefix"
+    },
+    {
+      "part": "exo",
+      "blocked_words": 4,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "feto",
+      "blocked_words": 4,
+      "df": 4,
+      "type": "prefix"
+    },
+    {
+      "part": "epi",
+      "blocked_words": 4,
+      "df": 18,
+      "type": "prefix"
+    },
+    {
+      "part": "tri",
+      "blocked_words": 3,
+      "df": 24,
+      "type": "prefix"
+    },
+    {
+      "part": "cyto",
+      "blocked_words": 3,
+      "df": 20,
+      "type": "prefix"
+    },
+    {
+      "part": "meno",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "myo",
+      "blocked_words": 3,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "ecto",
+      "blocked_words": 3,
+      "df": 6,
+      "type": "prefix"
+    },
+    {
+      "part": "angio",
+      "blocked_words": 3,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "psycho",
+      "blocked_words": 3,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "allo",
+      "blocked_words": 3,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "hydro",
+      "blocked_words": 3,
+      "df": 10,
+      "type": "prefix"
+    },
+    {
+      "part": "uro",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "be",
+      "blocked_words": 2,
+      "df": 37,
+      "type": "prefix"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "pyro",
+      "blocked_words": 6,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "meso",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "lip",
+      "blocked_words": 5,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "cryo",
+      "blocked_words": 4,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "aero",
+      "blocked_words": 4,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "neuro",
+      "blocked_words": 4,
+      "df": 11,
+      "type": "prefix"
+    },
+    {
+      "part": "exo",
+      "blocked_words": 4,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "feto",
+      "blocked_words": 4,
+      "df": 4,
+      "type": "prefix"
+    },
+    {
+      "part": "epi",
+      "blocked_words": 4,
+      "df": 18,
+      "type": "prefix"
+    },
+    {
+      "part": "tri",
+      "blocked_words": 3,
+      "df": 24,
+      "type": "prefix"
+    },
+    {
+      "part": "cyto",
+      "blocked_words": 3,
+      "df": 20,
+      "type": "prefix"
+    },
+    {
+      "part": "meno",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "myo",
+      "blocked_words": 3,
+      "df": 8,
+      "type": "prefix"
+    },
+    {
+      "part": "ecto",
+      "blocked_words": 3,
+      "df": 6,
+      "type": "prefix"
+    },
+    {
+      "part": "angio",
+      "blocked_words": 3,
+      "df": 7,
+      "type": "prefix"
+    },
+    {
+      "part": "psycho",
+      "blocked_words": 3,
+      "df": 13,
+      "type": "prefix"
+    },
+    {
+      "part": "allo",
+      "blocked_words": 3,
+      "df": 14,
+      "type": "prefix"
+    },
+    {
+      "part": "hydro",
+      "blocked_words": 3,
+      "df": 10,
+      "type": "prefix"
+    },
+    {
+      "part": "uro",
+      "blocked_words": 3,
+      "df": 3,
+      "type": "prefix"
+    },
+    {
+      "part": "be",
+      "blocked_words": 2,
+      "df": 37,
+      "type": "prefix"
+    }
+  ],
+  "selfcheck": [
+    {
+      "word": "fitful",
+      "parts": [
+        "fit(root)",
+        "ful(suffix)"
+      ],
+      "root": "fit",
+      "evidence": "template"
+    },
+    {
+      "word": "going",
+      "parts": [
+        "go(root)",
+        "ing(suffix)"
+      ],
+      "root": "go",
+      "evidence": "template"
+    },
+    {
+      "word": "moblike",
+      "parts": [
+        "mob(root)",
+        "like(suffix)"
+      ],
+      "root": "mob",
+      "evidence": "template"
+    },
+    {
+      "word": "oospore",
+      "parts": [
+        "oo(prefix)",
+        "spore(root)"
+      ],
+      "root": "spore",
+      "evidence": "template"
+    },
+    {
+      "word": "supersonic",
+      "parts": [
+        "super(prefix)",
+        "sonic(root)"
+      ],
+      "root": "sonic",
+      "evidence": "template"
+    },
+    {
+      "word": "footing",
+      "parts": [
+        "foot(root)",
+        "ing(suffix)"
+      ],
+      "root": "foot",
+      "evidence": "template"
+    },
+    {
+      "word": "outfit",
+      "parts": [
+        "out(prefix)",
+        "fit(root)"
+      ],
+      "root": "fit",
+      "evidence": "template"
+    },
+    {
+      "word": "outgo",
+      "parts": [
+        "out(prefix)",
+        "go(root)"
+      ],
+      "root": "go",
+      "evidence": "template"
+    },
+    {
+      "word": "overtone",
+      "parts": [
+        "over(prefix)",
+        "tone(root)"
+      ],
+      "root": "tone",
+      "evidence": "template"
+    }
+  ]
+}

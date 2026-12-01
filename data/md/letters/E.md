@@ -31,7 +31,9 @@
 ## 以该字母开头的词根
 
 - [eager](eager.md) — 
+- [ear](ear.md) — 
 - [earth](earth.md) — 
+- [ease](ease.md) — 
 - [east](east.md) — 
 - [easygoing](easygoing.md) — 
 - [eat](eat.md) — 
@@ -151,6 +153,7 @@
 - [ethic](ethic.md) — 
 - [ethnography](ethnography.md) — 
 - [etho](etho.md) — 
+- [ethylene](ethylene.md) — 
 - [euphonic](euphonic.md) — 
 - [even](even.md) — 
 - [eventual](eventual.md) — 

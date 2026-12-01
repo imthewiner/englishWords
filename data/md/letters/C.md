@@ -30,6 +30,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 
 ## 以该字母开头的词根
 
+- [cab](cab.md) — 
 - [cabal](cabal.md) — 
 - [cabin](cabin.md) — 
 - [cable](cable.md) — 
@@ -142,6 +143,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [charge](charge.md) — 
 - [chart](chart.md) — 
 - [chaste](chaste.md) — 
+- [check](check.md) — 
 - [checkable](checkable.md) — 
 - [cheer](cheer.md) — 
 - [cheerful](cheerful.md) — 
@@ -198,6 +200,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [clado](clado.md) — 
 - [claim](claim.md) — 
 - [clamor](clamor.md) — 
+- [clan](clan.md) — 
 - [clar](clar.md) — 明亮；清楚；著名
 - [clasis](clasis.md) — 
 - [clasp](clasp.md) — 
@@ -231,6 +234,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coast](coast.md) — 
 - [coaster](coaster.md) — 
 - [coat](coat.md) — 
+- [cock](cock.md) — 
 - [cod](cod.md) — 
 - [cognizable](cognizable.md) — 
 - [cognizance](cognizance.md) — 
@@ -250,9 +254,11 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [colour](colour.md) — 
 - [coloured](coloured.md) — 
 - [colpo](colpo.md) — 
+- [colt](colt.md) — 
 - [column](column.md) — 
 - [coma](coma.md) — 
 - [comatose](comatose.md) — 
+- [comb](comb.md) — 
 - [combable](combable.md) — 
 - [combination](combination.md) — 
 - [combining](combining.md) — 
@@ -349,6 +355,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [copious](copious.md) — 
 - [copper](copper.md) — 
 - [copro](copro.md) — 
+- [copy](copy.md) — 
 - [cord](cord.md) — 
 - [cordial](cordial.md) — 
 - [cork](cork.md) — 
@@ -386,6 +393,8 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [covetous](covetous.md) — 
 - [coward](coward.md) — 
 - [crabbed](crabbed.md) — 
+- [crack](crack.md) — 
+- [crag](crag.md) — 
 - [cranial](cranial.md) — 
 - [cranic](cranic.md) — 
 - [cranio](cranio.md) — 
@@ -442,6 +451,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cuspidate](cuspidate.md) — 
 - [cussed](cussed.md) — 
 - [custom](custom.md) — 
+- [cut](cut.md) — 
 - [cutin](cutin.md) — 
 - [cyan](cyan.md) — 
 - [cyano](cyano.md) — 
@@ -454,6 +464,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cyclone](cyclone.md) — 
 - [cylindrical](cylindrical.md) — 
 - [cynic](cynic.md) — 
+- [cyst](cyst.md) — 
 - [cysto](cysto.md) — 
 - [cytophotometric](cytophotometric.md) — 
 - [cytoplast](cytoplast.md) — 

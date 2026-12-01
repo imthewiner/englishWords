@@ -121,6 +121,7 @@
 - [lissome](lissome.md) — 
 - [list](list.md) — 
 - [listen](listen.md) — 
+- [liter](liter.md) — 
 - [literal](literal.md) — 
 - [literary](literary.md) — 
 - [literate](literate.md) — 
@@ -180,6 +181,7 @@
 - [luminous](luminous.md) — 
 - [lump](lump.md) — 
 - [lunary](lunary.md) — 
+- [lung](lung.md) — 
 - [lurch](lurch.md) — 
 - [lurk](lurk.md) — 
 - [lust](lust.md) — 
@@ -188,6 +190,7 @@
 - [lustreless](lustreless.md) — 
 - [lymph](lymph.md) — 
 - [lympho](lympho.md) — 
+- [lysin](lysin.md) — 
 - [lyso](lyso.md) — 
 - [lysogenic](lysogenic.md) — 
 - [lytic](lytic.md) — 

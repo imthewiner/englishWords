@@ -43,3 +43,4 @@
 - [quinque](quinque.md) — 
 - [quisling](quisling.md) — 
 - [quotable](quotable.md) — 
+- [quote](quote.md) — 

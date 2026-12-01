@@ -122,7 +122,9 @@
 - [agro](agro.md) — 
 - [ailuro](ailuro.md) — 
 - [air](air.md) — 
+- [aircraft](aircraft.md) — 
 - [airman](airman.md) — 
+- [alanine](alanine.md) — 
 - [alarming](alarming.md) — 
 - [albumin](albumin.md) — 
 - [alcohol](alcohol.md) — 
@@ -153,6 +155,7 @@
 - [ambulate](ambulate.md) — 
 - [ameb](ameb.md) — 
 - [amelo](amelo.md) — 
+- [ament](ament.md) — 
 - [amerce](amerce.md) — 
 - [amiable](amiable.md) — 
 - [amicable](amicable.md) — 

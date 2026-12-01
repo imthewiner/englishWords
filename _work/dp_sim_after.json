@@ -1,0 +1,3313 @@
+{
+  "sample": 400,
+  "seed": 20261201,
+  "db": "data/db/etymology.db",
+  "catalog_entries": 5013,
+  "publishable_before": 160,
+  "publishable_after": 125,
+  "blocked": 35,
+  "blocked_top20": [
+    {
+      "word": "part",
+      "seg": "p|art",
+      "why": "非元音单字母残留（p）"
+    },
+    {
+      "word": "wheatfield",
+      "seg": "w|heat|field",
+      "why": "非元音单字母残留（w）"
+    },
+    {
+      "word": "stripe",
+      "seg": "strip|e",
+      "why": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "environmentally",
+      "seg": "en|v|iron|mental|ly",
+      "why": "非元音单字母残留（v）"
+    },
+    {
+      "word": "challenger",
+      "seg": "challenge|r",
+      "why": "非元音单字母残留（r）"
+    },
+    {
+      "word": "gold-worker",
+      "seg": "gold|-|worker",
+      "why": "非元音单字母残留（-）"
+    },
+    {
+      "word": "spell-bound",
+      "seg": "spell|-|bound",
+      "why": "非元音单字母残留（-）"
+    },
+    {
+      "word": "two-bagger",
+      "seg": "two|-|bag|g|er",
+      "why": "非元音单字母残留（-）"
+    },
+    {
+      "word": "ungenerous",
+      "seg": "un|gene|r|ous",
+      "why": "非元音单字母残留（r）"
+    },
+    {
+      "word": "nervy",
+      "seg": "ner|v|y",
+      "why": "非元音单字母残留（v）"
+    },
+    {
+      "word": "surliness",
+      "seg": "sur|line|s|s",
+      "why": "非元音单字母残留（s）"
+    },
+    {
+      "word": "strawberry",
+      "seg": "s|tra|w|berry",
+      "why": "非元音单字母残留（s）"
+    },
+    {
+      "word": "giver",
+      "seg": "give|r",
+      "why": "非元音单字母残留（r）"
+    },
+    {
+      "word": "sandpile",
+      "seg": "sand|p|ile",
+      "why": "非元音单字母残留（p）"
+    },
+    {
+      "word": "predatory",
+      "seg": "pre|d|atory",
+      "why": "非元音单字母残留（d）"
+    },
+    {
+      "word": "unblended",
+      "seg": "un|b|lend|ed",
+      "why": "非元音单字母残留（b）"
+    },
+    {
+      "word": "newton",
+      "seg": "new|t|on",
+      "why": "非元音单字母残留（t）"
+    },
+    {
+      "word": "clarinettist",
+      "seg": "clar|i|net|t|ist",
+      "why": "非元音单字母残留（t）"
+    },
+    {
+      "word": "absolver",
+      "seg": "ab|solve|r",
+      "why": "非元音单字母残留（r）"
+    },
+    {
+      "word": "sheepshearing",
+      "seg": "sheep|s|hear|ing",
+      "why": "非元音单字母残留（s）"
+    }
+  ],
+  "rows": [
+    {
+      "word": "drained",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "kedgeree",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "eighty-fifth",
+      "seg": "eight|y-fif|th",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "inefficaciously",
+      "seg": "in|efficacious|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "glauconite",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "extra",
+      "seg": "ex|tra",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "calamine",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "circumnavigation",
+      "seg": "circum|navigation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "inability",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "dosser",
+      "seg": "dos|ser",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "overjealous",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "backstage",
+      "seg": "back|stage",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "tatouay",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "fizz",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "conclusion",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "nitrochloromethane",
+      "seg": "nitro|chloro|me|thane",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "expressionistic",
+      "seg": "expression|istic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "part",
+      "seg": "p|art",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（p）"
+    },
+    {
+      "word": "knocker",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sangaree",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "topsy-turvydom",
+      "seg": "top|sy-turvy|dom",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 8 个字母"
+    },
+    {
+      "word": "countenance",
+      "seg": "co|un|ten|ance",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "wheatfield",
+      "seg": "w|heat|field",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（w）"
+    },
+    {
+      "word": "punily",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "stripe",
+      "seg": "strip|e",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "arched",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "logician",
+      "seg": "log|ic|ian",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "obliterable",
+      "seg": "ob|liter|able",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "forwardness",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sol",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "aureole",
+      "seg": "aur|eo|le",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "scoundrel",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "phytoplankton",
+      "seg": "phyto|plankton",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "fluorite",
+      "seg": "fluor|ite",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "noncomprehensive",
+      "seg": "non|comprehensive",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "unmannered",
+      "seg": "un|manner|ed",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "decomposition",
+      "seg": "de|com|pos|ition",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "environmentally",
+      "seg": "en|v|iron|mental|ly",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（v）"
+    },
+    {
+      "word": "vividness",
+      "seg": "vi|vid|ness",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "recreation",
+      "seg": "re|creation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "overuse",
+      "seg": "over|use",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "saxhorn",
+      "seg": "sax|horn",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "forewing",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "heinous",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "wet",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "fictionalization",
+      "seg": "fictional|ization",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "lxxxiii",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sectionalise",
+      "seg": "sectional|ise",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "shopping",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "indistinctness",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "determinedly",
+      "seg": "determined|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "midgrass",
+      "seg": "mid|grass",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "tinny",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "bell",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "illume",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "old-fashioned",
+      "seg": "old|-f|ash|ion|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "cytosol",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "challenger",
+      "seg": "challenge|r",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（r）"
+    },
+    {
+      "word": "oxeye",
+      "seg": "ox|eye",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "go-getter",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "pearlwort",
+      "seg": "pearl|wort",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "copestone",
+      "seg": "co|pe|stone",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "paramecium",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "transduce",
+      "seg": "trans|duc|e",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "cybernetics",
+      "seg": "cyber|net|ics",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "subvocalizer",
+      "seg": "sub|voc|aliz|er",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "itinerary",
+      "seg": "iti|ner|ary",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "lantern",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "tamp",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "hemorrhage",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "synthetism",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "institute",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "laced",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "copula",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "floccose",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "haemoptysis",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "decile",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unimaginatively",
+      "seg": "uni|magi|native|ly",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "antiemetic",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "gold-worker",
+      "seg": "gold|-|worker",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "spell-bound",
+      "seg": "spell|-|bound",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "catgut",
+      "seg": "cat|gut",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "coachwhip",
+      "seg": "co|ach|whip",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "outwardly",
+      "seg": "outward|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "person",
+      "seg": "per|son",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "two-bagger",
+      "seg": "two|-|bag|g|er",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "ungenerous",
+      "seg": "un|gene|r|ous",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（r）"
+    },
+    {
+      "word": "perm",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "domiciliation",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "gage",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "inseminate",
+      "seg": "in|sem|in|ate",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "compositional",
+      "seg": "com|position|al",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "coleus",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "milliammeter",
+      "seg": "mill|iam|meter",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "bushbuck",
+      "seg": "bus|hbuck",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "unplanned",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "nervy",
+      "seg": "ner|v|y",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（v）"
+    },
+    {
+      "word": "ball-shaped",
+      "seg": "ball-s|hap|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 6 个字母"
+    },
+    {
+      "word": "surliness",
+      "seg": "sur|line|s|s",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（s）"
+    },
+    {
+      "word": "strawberry",
+      "seg": "s|tra|w|berry",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（s）"
+    },
+    {
+      "word": "undesigned",
+      "seg": "un|design|ed",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "baccivorous",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "spoonfeeding",
+      "seg": "spoon|feed|ing",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "giver",
+      "seg": "give|r",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（r）"
+    },
+    {
+      "word": "springlike",
+      "seg": "spring|like",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "jook",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "instantaneous",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sandpile",
+      "seg": "sand|p|ile",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（p）"
+    },
+    {
+      "word": "raspberry-red",
+      "seg": "rasp|berry|-r|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "kernicterus",
+      "seg": "kern|icteru|s",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 6 个字母"
+    },
+    {
+      "word": "weakness",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "palatial",
+      "seg": "pa|lat|ial",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "detainment",
+      "seg": "de|tain|ment",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "precipitately",
+      "seg": "pre|cip|itate|ly",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "mother-of-thousands",
+      "seg": "mother|-of-thou|sand|s",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 8 个字母"
+    },
+    {
+      "word": "chelate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "hypocalcemia",
+      "seg": "hypo|calc|emia",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "quantong",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "assaultive",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "lipide",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "anatoxin",
+      "seg": "ana|tox|in",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "mesencephalon",
+      "seg": "mes|encephal|on",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "ngultrum",
+      "seg": "ngult|rum",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "predatory",
+      "seg": "pre|d|atory",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（d）"
+    },
+    {
+      "word": "romish",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "ecclesiastically",
+      "seg": "ecclesiastic|ally",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "lexicalised",
+      "seg": "lexical|is|ed",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "lend",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "valent",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "brittle",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "chef-d'oeuvre",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "greyback",
+      "seg": "grey|back",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "shelve",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "counterblow",
+      "seg": "counter|blow",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "parry",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "patinise",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "lacing",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unblended",
+      "seg": "un|b|lend|ed",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（b）"
+    },
+    {
+      "word": "workmate",
+      "seg": "work|mate",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "resiny",
+      "seg": "re|sin|y",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "megillah",
+      "seg": "me|gill|ah",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "sext",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "swashbuckling",
+      "seg": "sw|ash|buck|ling",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "rhumba",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "tonsured",
+      "seg": "ton|sure|d",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（d）"
+    },
+    {
+      "word": "spang",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "detente",
+      "seg": "de|tent|e",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "caenogenesis",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "alliteration",
+      "seg": "al|liter|ation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "cursed",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "wickerwork",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "agrobiology",
+      "seg": "agro|biology",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "probationer",
+      "seg": "pro|batio|ner",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "uninterested",
+      "seg": "un|interested",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "melodrama",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "cruet-stand",
+      "seg": "cruet-|stand",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "fumewort",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "skidpan",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "topnotch",
+      "seg": "top|notch",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "phagocytosis",
+      "seg": "phago|cytosis",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "repulsive",
+      "seg": "re|puls|ive",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "invaginate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "rarified",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "gabardine",
+      "seg": "ga|bard|ine",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "dosemeter",
+      "seg": "do|sem|et|er",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "残留占词长 44%"
+    },
+    {
+      "word": "criminalism",
+      "seg": "criminal|ism",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "deconcentrate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "conjugally",
+      "seg": "con|jug|ally",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "orthoscope",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "tat",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "repressive",
+      "seg": "re|press|ive",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "undress",
+      "seg": "un|dress",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "valvular",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "viziership",
+      "seg": "vizier|ship",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "glossina",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "noncitizen",
+      "seg": "non|citizen",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "drawn-out",
+      "seg": "draw|n-out",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "outfit",
+      "seg": "out|fit",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "policewoman",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "psychomotor",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "pressman",
+      "seg": "press|man",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "affliction",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "belabor",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "pyrolysis",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "flagon",
+      "seg": "fl|agon",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "ground-floor",
+      "seg": "ground|-flo|or",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "crispen",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "exudation",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "slicked",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "download",
+      "seg": "down|load",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "careful",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "hierarchically",
+      "seg": "hierarchi|call|y",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 9 个字母"
+    },
+    {
+      "word": "obeche",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "newton",
+      "seg": "new|t|on",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（t）"
+    },
+    {
+      "word": "jerkin",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "scriber",
+      "seg": "scrib|er",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "clawhammer",
+      "seg": "c|law|hamm|er",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（c）"
+    },
+    {
+      "word": "facade",
+      "seg": "fac|ade",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "mopping",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "epicanthus",
+      "seg": "epi|canthus",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "swimsuit",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "mycoplasma",
+      "seg": "myco|plasma",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "bow-tie",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "bullet-headed",
+      "seg": "bull|et-head|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 7 个字母"
+    },
+    {
+      "word": "chaulmugra",
+      "seg": "chaul|mug|ra",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "berkelium",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "boundedness",
+      "seg": "bound|ed|ness",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "glamourisation",
+      "seg": "glamour|isation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "paintball",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "effusive",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "disjunct",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "potation",
+      "seg": "pot|ation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "informational",
+      "seg": "in|formation|al",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "maharanee",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "yolk",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "roasting",
+      "seg": "roast|ing",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "arboriform",
+      "seg": "arbor|iform",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "linocut",
+      "seg": "lino|cut",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "massicotite",
+      "seg": "mass|icot|ite",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "flamenco",
+      "seg": "flame|nco",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "deservingness",
+      "seg": "de|ser|ving|ness",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "phloem",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "longshoreman",
+      "seg": "long|shore|man",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "ecumenicism",
+      "seg": "ecumenic|ism",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "hepatica",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "lorikeet",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "distal",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "clarinettist",
+      "seg": "clar|i|net|t|ist",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（t）"
+    },
+    {
+      "word": "gnomon",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "impermanent",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "double-barreled",
+      "seg": "double|-barrel|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 7 个字母"
+    },
+    {
+      "word": "rectangular",
+      "seg": "rect|angular",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "nontoxic",
+      "seg": "non|tox|ic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "liberty",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "absolver",
+      "seg": "ab|solve|r",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（r）"
+    },
+    {
+      "word": "uncomfortable",
+      "seg": "un|comfort|able",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "withy",
+      "seg": "with|y",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "secern",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "overspread",
+      "seg": "over|spread",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "megalosaurus",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sheepshearing",
+      "seg": "sheep|s|hear|ing",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（s）"
+    },
+    {
+      "word": "surmountable",
+      "seg": "sur|mount|able",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "suricate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "water-colour",
+      "seg": "water|-|colour",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "vinegarish",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "broiler",
+      "seg": "b|roil|er",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（b）"
+    },
+    {
+      "word": "stamina",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "segregator",
+      "seg": "seg|reg|at|or",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "rundown",
+      "seg": "run|down",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "thriftlessness",
+      "seg": "thriftless|ness",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "loligo",
+      "seg": "l|oligo",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（l）"
+    },
+    {
+      "word": "easiness",
+      "seg": "ea|sin|ess",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "birthright",
+      "seg": "birth|right",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "untitled",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "disambiguator",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "officiate",
+      "seg": "of|fic|i|ate",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "firedrake",
+      "seg": "fire|dra|ke",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "quick-frozen",
+      "seg": "quick|-froz|en",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "foulard",
+      "seg": "foul|ard",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "viii",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "verticalness",
+      "seg": "vert|ical|ness",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "parvo",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "squirmer",
+      "seg": "squirm|er",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "deaminate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sculpt",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unceremoniously",
+      "seg": "unceremonious|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "flinders",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "defend",
+      "seg": "de|fend",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "grosz",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "amebic",
+      "seg": "ameb|ic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "rapacity",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "phenomenology",
+      "seg": "pheno|m|enol|og|y",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（m）"
+    },
+    {
+      "word": "necrophagy",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "circumferential",
+      "seg": "circum|fer|ent|ial",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "spermatozoon",
+      "seg": "spermato|zoon",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "sue",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "synchrotron",
+      "seg": "synchro|tron",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "viremia",
+      "seg": "v|ire|m|ia",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（v）"
+    },
+    {
+      "word": "historical",
+      "seg": "historic|al",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "dissimulative",
+      "seg": "dis|simu|lat|ive",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "freeze",
+      "seg": "free|ze",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "diaphone",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "detest",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unsanctified",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "merely",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "generousness",
+      "seg": "gene|rous|ness",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "goldbricking",
+      "seg": "gold|bric|king",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "dropkick",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "out-herod",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "cooter",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "jobholder",
+      "seg": "job|hold|er",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "biometry",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "struggle",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "freethinking",
+      "seg": "free|think|ing",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "acetate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "disfranchisement",
+      "seg": "dis|franchi|sem|ent",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 7 个字母"
+    },
+    {
+      "word": "lumbar",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "thickspread",
+      "seg": "thick|spread",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "karat",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "sprinkle",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "locater",
+      "seg": "locate|r",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（r）"
+    },
+    {
+      "word": "utilizer",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "dog-ear",
+      "seg": "dog|-|ear",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "unfeelingness",
+      "seg": "unfeeling|ness",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "exabyte",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "delf",
+      "seg": "d|elf",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（d）"
+    },
+    {
+      "word": "tremendous",
+      "seg": "tre|mend|ous",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "angelic",
+      "seg": "angel|ic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "prophesier",
+      "seg": "prop|hesi|er",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "aficionado",
+      "seg": "a|fic|ionado",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "side",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "ingot",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "dorbeetle",
+      "seg": "dor|bee|t|le",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（t）"
+    },
+    {
+      "word": "proliferation",
+      "seg": "pro|li|fer|ation",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "length",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "inhumanity",
+      "seg": "in|human|ity",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "self-sacrifice",
+      "seg": "self|-|sacrifice",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "copybook",
+      "seg": "copy|book",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "ravishingly",
+      "seg": "ra|vis|hing|ly",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "focalise",
+      "seg": "focal|ise",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "romaic",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "swift",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "closed-captioned",
+      "seg": "close|d-|capt|ion|ed",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "ballast",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "callus",
+      "seg": "call|u|s",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "hell-bent",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "superannuate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "countersubversion",
+      "seg": "counter|subversion",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "ruthenium",
+      "seg": "ru|then|ium",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "patrikin",
+      "seg": "patr|ikin",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "cooperativeness",
+      "seg": "co|operative|ness",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "moulder",
+      "seg": "mould|er",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "diagnosis",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "jarful",
+      "seg": "jar|ful",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "resistive",
+      "seg": "resist|ive",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "bathymetrical",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "inclining",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "nudibranch",
+      "seg": "nudi|branch",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "meprobamate",
+      "seg": "meproba|mate",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "krubi",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "breakneck",
+      "seg": "break|neck",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "cantata",
+      "seg": "can|tata",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "accusive",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "lusty",
+      "seg": "lust|y",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "jewfish",
+      "seg": "jew|fish",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "fitting",
+      "seg": "fit|t|ing",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（t）"
+    },
+    {
+      "word": "subcompact",
+      "seg": "sub|comp|act",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "sexiness",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "rumrunner",
+      "seg": "rum|run|ner",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "puffbird",
+      "seg": "puff|bird",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "anachronistic",
+      "seg": "ana|chron|istic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "saponin",
+      "seg": "sapon|in",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "dependably",
+      "seg": "depend|ab|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "extremely",
+      "seg": "ex|tre|me|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "anneal",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "subjunctive",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "assimilator",
+      "seg": "as|simi|lat|or",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 4 个字母"
+    },
+    {
+      "word": "indocile",
+      "seg": "in|doc|ile",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "yellow-tipped",
+      "seg": "yellow|-|tipped",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（-）"
+    },
+    {
+      "word": "deter",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "joinery",
+      "seg": "join|ery",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "caruncle",
+      "seg": "ca|run|c|le",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（c）"
+    },
+    {
+      "word": "skinful",
+      "seg": "skin|ful",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "scribble",
+      "seg": "scrib|b|le",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（b）"
+    },
+    {
+      "word": "mifepristone",
+      "seg": "mifepri|stone",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "真词素不足（1 < 2）"
+    },
+    {
+      "word": "courgette",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "affine",
+      "seg": "af|fine",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "tweedy",
+      "seg": "t|wee|d|y",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（t）"
+    },
+    {
+      "word": "inharmonic",
+      "seg": "in|harmonic",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "rightly",
+      "seg": "right|ly",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "reconvene",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unscrew",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "unformed",
+      "seg": "un|formed",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "dysplastic",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "dissolubility",
+      "seg": "dis|solubility",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "rollmops",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "deglutition",
+      "seg": "de|glut|ition",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "hesitate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "misbehaviour",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "late-spring-blooming",
+      "seg": "lat|e-|spring|-bloo|ming",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 5 个字母"
+    },
+    {
+      "word": "tracery",
+      "seg": "tra|c|ery",
+      "ok_old": true,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "非元音单字母残留（c）"
+    },
+    {
+      "word": "conspectus",
+      "seg": "con|spec|tu|s",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "tubocurarine",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "tanga",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "wisely",
+      "seg": "wi|sel|y",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "残留占词长 33%"
+    },
+    {
+      "word": "quipu",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "mirthless",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "derogation",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "invigorate",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "tatu",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "advertizer",
+      "seg": "ad|vert|iz|er",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "umber",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "pester",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "flashing",
+      "seg": "flash|ing",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "unadjustable",
+      "seg": "un|adjust|able",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "observably",
+      "seg": "ob|ser|vab|ly",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": true,
+      "why_new": "单段残留 3 个字母"
+    },
+    {
+      "word": "plumaged",
+      "seg": "plum|aged",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "declarative",
+      "seg": "de|clar|ative",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    },
+    {
+      "word": "telephone",
+      "seg": "",
+      "ok_old": false,
+      "ok_new": false,
+      "has_root": false,
+      "why_new": "未切分或无 root"
+    },
+    {
+      "word": "coltan",
+      "seg": "colt|an",
+      "ok_old": true,
+      "ok_new": true,
+      "has_root": true,
+      "why_new": "ok"
+    }
+  ]
+}
