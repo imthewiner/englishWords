@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-12-01 23:32:08",
+  "db": "data/db/etymology.db",
+  "words_published": 9354,
+  "stats": {
+    "tier1_total": 904,
+    "anchor_pass": 899,
+    "ancestor_blocked": 894,
+    "hyphen_evidence": 2,
+    "publishable": 10,
+    "fail_no_text": 0
+  },
+  "fail_reason": {
+    "整词祖先": 894,
+    "词根 etymon": 5
+  },
+  "sample_pass": [
+    {
+      "word": "battleship",
+      "seg": "battle|ship",
+      "root": "battle",
+      "etym_compose": "battle + ship",
+      "hyphen": false,
+      "etym_first": "From battle + ship;"
+    },
+    {
+      "word": "daylight",
+      "seg": "day|light",
+      "root": "light",
+      "etym_compose": "day + light",
+      "hyphen": false,
+      "etym_first": "From Middle English daye-lighte, dey liȝht, dailiȝt, day-liht, dai-liht (also as days lyȝt, daies liht), equivalent to day + light."
+    },
+    {
+      "word": "downbound",
+      "seg": "down|bound",
+      "root": "bound",
+      "etym_compose": "down + bound",
+      "hyphen": true,
+      "etym_first": "From down + -bound."
+    },
+    {
+      "word": "firebrand",
+      "seg": "fire|brand",
+      "root": "brand",
+      "etym_compose": "fire + brand",
+      "hyphen": false,
+      "etym_first": "From Middle English fyr-brand, furbrond, equivalent to fire + brand."
+    },
+    {
+      "word": "firehouse",
+      "seg": "fire|house",
+      "root": "house",
+      "etym_compose": "fire + house",
+      "hyphen": false,
+      "etym_first": "From Middle English firhous, fyrehous, from Old English fȳrhūs (“a fire-house, a room with a fire; furnace”), equivalent to fire + house."
+    },
+    {
+      "word": "grindstone",
+      "seg": "grind|stone",
+      "root": "grind",
+      "etym_compose": "grind + stone",
+      "hyphen": false,
+      "etym_first": "From Middle English grind-ston, grindistan, (also as grindel-ston), equivalent to grind + stone."
+    },
+    {
+      "word": "homebound",
+      "seg": "home|bound",
+      "root": "bound",
+      "etym_compose": "home + bound",
+      "hyphen": true,
+      "etym_first": "From home + bound or home + -bound."
+    },
+    {
+      "word": "paperback",
+      "seg": "paper|back",
+      "root": "paper",
+      "etym_compose": "paper + back",
+      "hyphen": false,
+      "etym_first": "From paper + back, a shortening of the older term paper-backed book."
+    },
+    {
+      "word": "sideway",
+      "seg": "side|way",
+      "root": "side",
+      "etym_compose": "side + way",
+      "hyphen": false,
+      "etym_first": "From Middle English side-way, side-wei, equivalent to side + way."
+    },
+    {
+      "word": "superego",
+      "seg": "super|ego",
+      "root": "ego.root",
+      "etym_compose": "super + ego",
+      "hyphen": false,
+      "etym_first": "From super + ego, from earlier form super-ego, calqued after German Über-Ich, from über- (“super-”) + Ich (“ego”), from the pronoun ich (“I”)."
+    }
+  ],
+  "all_pass_words": [
+    "battleship",
+    "daylight",
+    "downbound",
+    "firebrand",
+    "firehouse",
+    "grindstone",
+    "homebound",
+    "paperback",
+    "sideway",
+    "superego"
+  ],
+  "note": "publishable = Tier1（词源「A + B」构词式与切分部件集合全等、零残留、有 root） 且过 anchor 门且未被整词祖先门挡。hyphen 为现有证据类型命中数（非新增门）。"
+}

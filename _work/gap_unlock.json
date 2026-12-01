@@ -1,0 +1,541 @@
+{
+  "generated_at": "2026-12-01 23:36:39",
+  "db": "data/db/etymology.db",
+  "words_published": 9354,
+  "candidates": 58897,
+  "compose_total": 13067,
+  "missing_dist": {
+    "0": 1773,
+    "1": 10256,
+    "2": 1033,
+    "3+": 5
+  },
+  "zero_missing": 1773,
+  "zero_missing_sample": [
+    "ableism",
+    "abnormal",
+    "abnormality",
+    "abnormally",
+    "aboard",
+    "accentuate",
+    "acceptability",
+    "acceptant",
+    "acceptation",
+    "accepted",
+    "according",
+    "accountancy",
+    "acentric",
+    "acephalism",
+    "acephalous",
+    "acidophilic",
+    "acrocephaly",
+    "acromegaly",
+    "acropolis",
+    "actinomorphic"
+  ],
+  "zero_missing_gate": {
+    "anchor_fail": 16,
+    "ancestor_blocked": 1522,
+    "pass_both": 246
+  },
+  "zero_missing_gate_examples": {
+    "anchor_fail": [
+      "ago",
+      "airport",
+      "amiss",
+      "astronaut",
+      "doable",
+      "doer",
+      "forgo",
+      "goer",
+      "gofer",
+      "landsman"
+    ],
+    "ancestor_blocked": [
+      "ableism",
+      "abnormal",
+      "abnormality",
+      "abnormally",
+      "aboard",
+      "accentuate",
+      "acceptant",
+      "accepted",
+      "according",
+      "accountancy"
+    ]
+  },
+  "one_missing_words": 10256,
+  "one_missing_distinct_parts": 6574,
+  "unlock_curve": {
+    "10": 222,
+    "30": 476,
+    "100": 1001,
+    "300": 1913,
+    "1000": 3705,
+    "3000": 6682
+  },
+  "top_unlock_parts": [
+    {
+      "part": "weed",
+      "words": 28,
+      "examples": [
+        "beggarweed",
+        "bindweed",
+        "bitterweed",
+        "blueweed",
+        "camphorweed",
+        "catchweed"
+      ]
+    },
+    {
+      "part": "bird",
+      "words": 27,
+      "examples": [
+        "antbird",
+        "bellbird",
+        "birdbrain",
+        "birdcall",
+        "birdhouse",
+        "birdie"
+      ]
+    },
+    {
+      "part": "ball",
+      "words": 24,
+      "examples": [
+        "ballcock",
+        "balldress",
+        "ballpoint",
+        "ballroom",
+        "baseball",
+        "basketball"
+      ]
+    },
+    {
+      "part": "wort",
+      "words": 24,
+      "examples": [
+        "barrenwort",
+        "bellwort",
+        "birthwort",
+        "bladderwort",
+        "bloodwort",
+        "glasswort"
+      ]
+    },
+    {
+      "part": "cross",
+      "words": 23,
+      "examples": [
+        "across",
+        "backcross",
+        "crossbar",
+        "crossbeam",
+        "crossbred",
+        "crossbreed"
+      ]
+    },
+    {
+      "part": "sun",
+      "words": 21,
+      "examples": [
+        "sunbeam",
+        "sunberry",
+        "sunblind",
+        "sunblock",
+        "sunburn",
+        "sundew"
+      ]
+    },
+    {
+      "part": "maker",
+      "words": 20,
+      "examples": [
+        "automaker",
+        "basketmaker",
+        "bookmaker",
+        "clockmaker",
+        "dressmaker",
+        "filmmaker"
+      ]
+    },
+    {
+      "part": "fly",
+      "words": 20,
+      "examples": [
+        "blackfly",
+        "catchfly",
+        "dayfly",
+        "firefly",
+        "flyaway",
+        "flyer"
+      ]
+    },
+    {
+      "part": "red",
+      "words": 18,
+      "examples": [
+        "infrared",
+        "redbelly",
+        "redberry",
+        "redbone",
+        "redbreast",
+        "redcoat"
+      ]
+    },
+    {
+      "part": "boat",
+      "words": 17,
+      "examples": [
+        "boater",
+        "boathouse",
+        "boating",
+        "boatload",
+        "boatman",
+        "boatyard"
+      ]
+    },
+    {
+      "part": "school",
+      "words": 17,
+      "examples": [
+        "interschool",
+        "playschool",
+        "preschool",
+        "schoolbag",
+        "schoolbook",
+        "schoolboy"
+      ]
+    },
+    {
+      "part": "pin",
+      "words": 16,
+      "examples": [
+        "breastpin",
+        "clothespin",
+        "hatpin",
+        "headpin",
+        "kingpin",
+        "ninepin"
+      ]
+    },
+    {
+      "part": "mark",
+      "words": 15,
+      "examples": [
+        "birthmark",
+        "bookmark",
+        "brandmark",
+        "datemark",
+        "earmark",
+        "fingermark"
+      ]
+    },
+    {
+      "part": "sick",
+      "words": 14,
+      "examples": [
+        "airsick",
+        "brainsick",
+        "greensick",
+        "heartsick",
+        "homesick",
+        "lovesick"
+      ]
+    },
+    {
+      "part": "door",
+      "words": 14,
+      "examples": [
+        "backdoor",
+        "barndoor",
+        "doorbell",
+        "doorcase",
+        "doorframe",
+        "doorman"
+      ]
+    },
+    {
+      "part": "keeper",
+      "words": 14,
+      "examples": [
+        "barkeeper",
+        "beekeeper",
+        "bookkeeper",
+        "gamekeeper",
+        "gatekeeper",
+        "groundskeeper"
+      ]
+    },
+    {
+      "part": "bill",
+      "words": 14,
+      "examples": [
+        "billboard",
+        "billfish",
+        "billfold",
+        "bluebill",
+        "broadbill",
+        "handbill"
+      ]
+    },
+    {
+      "part": "ware",
+      "words": 13,
+      "examples": [
+        "beware",
+        "clayware",
+        "cookware",
+        "copperware",
+        "flatware",
+        "freeware"
+      ]
+    },
+    {
+      "part": "life",
+      "words": 12,
+      "examples": [
+        "afterlife",
+        "lifeblood",
+        "lifehack",
+        "lifeless",
+        "lifelike",
+        "lifelong"
+      ]
+    },
+    {
+      "part": "brush",
+      "words": 12,
+      "examples": [
+        "airbrush",
+        "bottlebrush",
+        "brushlike",
+        "brushwood",
+        "brushwork",
+        "brushy"
+      ]
+    },
+    {
+      "part": "hole",
+      "words": 12,
+      "examples": [
+        "armhole",
+        "blowhole",
+        "buttonhole",
+        "chuckhole",
+        "eyehole",
+        "foxhole"
+      ]
+    },
+    {
+      "part": "wing",
+      "words": 12,
+      "examples": [
+        "awing",
+        "batwing",
+        "bluewing",
+        "forewing",
+        "greenwing",
+        "underwing"
+      ]
+    },
+    {
+      "part": "place",
+      "words": 12,
+      "examples": [
+        "birthplace",
+        "emplace",
+        "fireplace",
+        "marketplace",
+        "misplace",
+        "placeable"
+      ]
+    },
+    {
+      "part": "snow",
+      "words": 12,
+      "examples": [
+        "snowbank",
+        "snowbell",
+        "snowberry",
+        "snowboard",
+        "snowbound",
+        "snowcap"
+      ]
+    },
+    {
+      "part": "headed",
+      "words": 11,
+      "examples": [
+        "airheaded",
+        "blockheaded",
+        "boneheaded",
+        "bullheaded",
+        "clearheaded",
+        "hardheaded"
+      ]
+    },
+    {
+      "part": "stream",
+      "words": 11,
+      "examples": [
+        "airstream",
+        "bloodstream",
+        "downstream",
+        "headstream",
+        "mainstream",
+        "midstream"
+      ]
+    },
+    {
+      "part": "nose",
+      "words": 11,
+      "examples": [
+        "bottlenose",
+        "bullnose",
+        "conenose",
+        "hooknose",
+        "nosebag",
+        "noseband"
+      ]
+    },
+    {
+      "part": "pass",
+      "words": 11,
+      "examples": [
+        "bypass",
+        "impassable",
+        "overpass",
+        "passable",
+        "passbook",
+        "passee"
+      ]
+    },
+    {
+      "part": "state",
+      "words": 11,
+      "examples": [
+        "interstate",
+        "intrastate",
+        "overstate",
+        "statecraft",
+        "stately",
+        "statement"
+      ]
+    },
+    {
+      "part": "guard",
+      "words": 10,
+      "examples": [
+        "armguard",
+        "blackguard",
+        "bodyguard",
+        "coastguard",
+        "fireguard",
+        "guardhouse"
+      ]
+    }
+  ],
+  "one_missing_sample": [
+    {
+      "word": "abandoned",
+      "compose": "abandon + ed",
+      "missing": "abandon"
+    },
+    {
+      "word": "abandonment",
+      "compose": "abandon + ment",
+      "missing": "abandon"
+    },
+    {
+      "word": "abasement",
+      "compose": "abase + ment",
+      "missing": "abase"
+    },
+    {
+      "word": "abashment",
+      "compose": "abash + ment",
+      "missing": "abash"
+    },
+    {
+      "word": "abatement",
+      "compose": "abate + ment",
+      "missing": "abate"
+    },
+    {
+      "word": "abduction",
+      "compose": "abduct + ion",
+      "missing": "abduct"
+    },
+    {
+      "word": "abductor",
+      "compose": "abduct + or",
+      "missing": "abduct"
+    },
+    {
+      "word": "abjectly",
+      "compose": "abject + ly",
+      "missing": "abject"
+    },
+    {
+      "word": "ablactation",
+      "compose": "ab + lactation",
+      "missing": "lactation"
+    },
+    {
+      "word": "ablutionary",
+      "compose": "ablution + ary",
+      "missing": "ablution"
+    },
+    {
+      "word": "abolishable",
+      "compose": "abolish + able",
+      "missing": "abolish"
+    },
+    {
+      "word": "abolishment",
+      "compose": "abolish + ment",
+      "missing": "abolish"
+    },
+    {
+      "word": "abortionist",
+      "compose": "abortion + ist",
+      "missing": "abortion"
+    },
+    {
+      "word": "abortively",
+      "compose": "abortive + ly",
+      "missing": "abortive"
+    },
+    {
+      "word": "aboveground",
+      "compose": "above + ground",
+      "missing": "above"
+    },
+    {
+      "word": "abrasiveness",
+      "compose": "abrasive + ness",
+      "missing": "abrasive"
+    },
+    {
+      "word": "abridgement",
+      "compose": "abridge + ment",
+      "missing": "abridge"
+    },
+    {
+      "word": "absently",
+      "compose": "absent + ly",
+      "missing": "absent"
+    },
+    {
+      "word": "absentmindedly",
+      "compose": "absentminded + ly",
+      "missing": "absentminded"
+    },
+    {
+      "word": "absolutely",
+      "compose": "absolute + ly",
+      "missing": "absolute"
+    }
+  ]
+}
