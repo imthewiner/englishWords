@@ -9,20 +9,27 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ecologist | noun |  | eco + **logist** |
 | otologist | noun |  | oto + **logist** |
 | enologist | noun |  | eno + **logist** |
+| urologist | noun |  | uro + **logist** |
 | mycologist | noun |  | myco + **logist** |
 | oenologist | noun |  | oeno + **logist** |
+| oncologist | noun |  | onco + **logist** |
 | ethnologist | noun |  | ethno + **logist** |
 | osteologist | noun |  | osteo + **logist** |
 | phytologist | noun |  | phyto + **logist** |
+| neurologist | noun |  | neuro + **logist** |
+| dermatologist | noun |  | dermato + **logist** |
 | cardiologist | noun |  | cardio + **logist** |
 | cryptologist | noun |  | crypto + **logist** |
+| gynecologist | noun |  | gyneco + **logist** |
+| lexicologist | noun |  | lexico + **logist** |
+| bacteriologist | noun |  | bacterio + **logist** |
 
 ## 证据原文
 

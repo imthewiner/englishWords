@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（35）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sixsome | noun |  | six + **some** |
 | twosome | noun |  | two + **some** |
+| awesome | adj |  | awe + **some** |
 | handsome | verb |  | hand + **some** |
 | liposome | noun |  | lipo + **some** |
 | lysosome | noun |  | lyso + **some** |
@@ -26,6 +27,7 @@
 | acrosome |  |  | acro + **some** |
 | fivesome | noun |  | five + **some** |
 | foursome | noun |  | four + **some** |
+| toilsome | adj |  | toil + **some** |
 | lightsome | adj |  | light + **some** |
 | microsome | noun |  | micro + **some** |
 | sevensome | noun |  | seven + **some** |
@@ -34,6 +36,7 @@
 | eightsome | noun |  | eight + **some** |
 | threesome | noun |  | three + **some** |
 | toothsome | adj |  | tooth + **some** |
+| loathsome | adj |  | loath + **some** |
 | centrosome | noun |  | centro + **some** |
 | dictyosome | noun |  | dictyo + **some** |
 | meddlesome | adj |  | meddle + **some** |
@@ -44,6 +47,7 @@
 | burdensome | adj |  | burden + **some** |
 | chromosome | noun |  | chromo + **some** |
 | flavorsome | adj |  | flavor + **some** |
+| blithesome | adj |  | blithe + **some** |
 | flavoursome | adj |  | flavour + **some** |
 | quarrelsome | adj |  | quarrel + **some** |
 | torturesome | adj |  | torture + **some** |

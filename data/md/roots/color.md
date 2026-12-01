@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | colorfast | adj |  | **color** + fast |
 | colorless | adj |  | **color** + less |
 | decolorize | verb |  | de + **color** + ize |
+| multicolor |  |  | multi + **color** |
 | varicolored | adj |  | vari + **color** + ed |
 
 ## 证据原文

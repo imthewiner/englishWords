@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | cytophotometer | noun |  | cyto + **photo** + meter |
 | photosphere | noun |  | **photo** + sphere |
 | photometric | adj |  | **photo** + metric |
+| photography | noun |  | **photo** + graphy |
+| photographic | adj |  | **photo** + graphic |
 | photoelectron | noun |  | **photo** + electron |
 | photosensitive | adj |  | **photo** + sensitive |
 | photosensitize | verb |  | **photo** + sensitize |

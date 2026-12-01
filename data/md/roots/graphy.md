@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | pyrography | noun |  | pyro + **graphy** |
 | ideography | noun |  | ideo + **graphy** |
 | venography | noun |  | veno + **graphy** |
+| cacography | noun |  | caco + **graphy** |
 | hydrography | noun |  | hydro + **graphy** |
 | stenography | noun |  | steno + **graphy** |
 | paleography | noun |  | paleo + **graphy** |
@@ -29,11 +30,17 @@
 | hypsography | noun |  | hypso + **graphy** |
 | planography | noun |  | plano + **graphy** |
 | mammography | noun |  | mammo + **graphy** |
+| cosmography | noun |  | cosmo + **graphy** |
+| lithography | noun |  | litho + **graphy** |
+| photography | noun |  | photo + **graphy** |
+| pornography | noun |  | porno + **graphy** |
 | thermography | noun |  | thermo + **graphy** |
+| choreography | noun |  | choreo + **graphy** |
 | seismography | noun |  | seismo + **graphy** |
 | physiography | noun |  | physio + **graphy** |
 | arthrography | noun |  | arthro + **graphy** |
 | lexicography | noun |  | lexico + **graphy** |
+| cryptography | noun |  | crypto + **graphy** |
 | arteriography | noun |  | arterio + **graphy** |
 | encephalography | noun |  | encephalo + **graphy** |
 | cholangiography | noun |  | cholangio + **graphy** |

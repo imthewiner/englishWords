@@ -12,13 +12,17 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（29）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fixate | verb |  | fix + **ate** |
 | hydrate | verb |  | hydr + **ate** |
 | educate | v. | 教育 | e + duc + **ate** |
 | dictate | v. | 口述；命令 | dict + **ate** |
+| roseate | adj |  | rose + **ate** |
+| barbate | adj |  | barb + **ate** |
+| cuspate | adj |  | cusp + **ate** |
 | automate | verb |  | auto + m + **ate** |
 | indicate | v. | 指示；表明 | in + dic + **ate** |
 | dedicate | v. | 奉献；致力于 | de + dic + **ate** |
@@ -32,10 +36,15 @@
 | metricate | verb |  | metric + **ate** |
 | pastorate | noun |  | pastor + **ate** |
 | rusticate | verb |  | rustic + **ate** |
+| consulate | noun |  | consul + **ate** |
+| orientate | verb |  | orient + **ate** |
 | manipulate | v. | 操纵；操作 | man + ipul + **ate** |
 | anticipate | verb |  | anti + cip + **ate** |
 | detoxicate | verb |  | de + toxic + **ate** |
 | intoxicate | verb |  | in + toxic + **ate** |
+| accentuate |  |  | accent + u + **ate** |
+| potentiate | verb |  | potent + i + **ate** |
+| passionate | adj |  | passion + **ate** |
 | monohydrate | noun |  | mono + hydr + **ate** |
 | incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
 | cardinalate | noun |  | cardinal + **ate** |
@@ -44,7 +53,12 @@
 | demyelinate | verb |  | de + myelin + **ate** |
 | domesticate | verb |  | domestic + **ate** |
 | impersonate | verb |  | im + person + **ate** |
+| directorate | noun |  | director + **ate** |
 | inspectorate | noun |  | inspector + **ate** |
+| extortionate | adj |  | extortion + **ate** |
+| matriarchate | noun |  | matriarch + **ate** |
+| affectionate | verb |  | affection + **ate** |
+| companionate | adj |  | companion + **ate** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（365）
+## 相关单词（448）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,10 @@
 | rower | noun |  | row + **er** |
 | vower | noun |  | vow + **er** |
 | pawer | noun |  | paw + **er** |
+| dryer | adj |  | dry + **er** |
+| flyer | adj |  | fly + **er** |
+| oiler | noun |  | oil + **er** |
+| sower | noun |  | sow + **er** |
 | flower | noun |  | flow + **er** |
 | drawer | noun |  | draw + **er** |
 | damper | adj |  | damp + **er** |
@@ -134,6 +138,36 @@
 | warder | noun |  | ward + **er** |
 | wearer | noun |  | wear + **er** |
 | worker | noun |  | work + **er** |
+| rester | noun |  | rest + **er** |
+| boater | noun |  | boat + **er** |
+| carter | noun |  | cart + **er** |
+| herder | noun |  | herd + **er** |
+| rocker | noun |  | rock + **er** |
+| seller | noun |  | sell + **er** |
+| weeder | noun |  | weed + **er** |
+| wester | noun |  | west + **er** |
+| fucker | noun |  | fuck + **er** |
+| gaoler | noun |  | gaol + **er** |
+| gulper | noun |  | gulp + **er** |
+| hauler | noun |  | haul + **er** |
+| jailer | noun |  | jail + **er** |
+| keeper | noun |  | keep + **er** |
+| killer | noun |  | kill + **er** |
+| kisser | noun |  | kiss + **er** |
+| leaner | adj |  | lean + **er** |
+| loaner | noun |  | loan + **er** |
+| meeter | noun |  | meet + **er** |
+| nester | noun |  | nest + **er** |
+| nigher | adj |  | nigh + **er** |
+| pester | verb |  | pest + **er** |
+| pisser | noun |  | piss + **er** |
+| pooler | noun |  | pool + **er** |
+| pouter | noun |  | pout + **er** |
+| racker | noun |  | rack + **er** |
+| tinter | noun |  | tint + **er** |
+| toiler | noun |  | toil + **er** |
+| waiter | verb |  | wait + **er** |
+| yeller | noun |  | yell + **er** |
 | monomer | noun |  | mono + m + **er** |
 | polymer | noun |  | poly + m + **er** |
 | trucker | noun |  | truck + **er** |
@@ -238,6 +272,24 @@
 | waterer | noun |  | water + **er** |
 | widower | noun |  | widow + **er** |
 | yielder | noun |  | yield + **er** |
+| burster | noun |  | burst + **er** |
+| creeper | noun |  | creep + **er** |
+| dreamer | noun |  | dream + **er** |
+| dweller | noun |  | dwell + **er** |
+| moneyer | noun |  | money + **er** |
+| toucher | noun |  | touch + **er** |
+| watcher | noun |  | watch + **er** |
+| cheater | noun |  | cheat + **er** |
+| drafter | noun |  | draft + **er** |
+| greeter | noun |  | greet + **er** |
+| hoarder | noun |  | hoard + **er** |
+| jeweler | noun |  | jewel + **er** |
+| modeler | noun |  | model + **er** |
+| pleader | noun |  | plead + **er** |
+| spouter | noun |  | spout + **er** |
+| staffer | noun |  | staff + **er** |
+| stealer | noun |  | steal + **er** |
+| sweeper | noun |  | sweep + **er** |
 | deserter | noun |  | desert + **er** |
 | engineer | verb |  | engine + **er** |
 | poisoner | noun |  | poison + **er** |
@@ -299,6 +351,25 @@
 | sprawler | noun |  | sprawl + **er** |
 | strainer | noun |  | strain + **er** |
 | totterer | noun |  | totter + **er** |
+| forester | noun |  | forest + **er** |
+| rounders | noun |  | round + **er** + s |
+| attender | noun |  | attend + **er** |
+| effecter | noun |  | effect + **er** |
+| employer | noun |  | employ + **er** |
+| seconder | noun |  | second + **er** |
+| streamer | noun |  | stream + **er** |
+| wanderer | noun |  | wander + **er** |
+| wonderer | noun |  | wonder + **er** |
+| borderer | noun |  | border + **er** |
+| gossiper | noun |  | gossip + **er** |
+| letterer | noun |  | letter + **er** |
+| litterer | noun |  | litter + **er** |
+| redeemer | noun |  | redeem + **er** |
+| softener | noun |  | soften + **er** |
+| switcher | noun |  | switch + **er** |
+| waggoner | noun |  | waggon + **er** |
+| seafarer | noun |  | sea + far + **er** |
+| wayfarer | noun |  | way + far + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |
@@ -341,6 +412,14 @@
 | recruiter | noun |  | recruit + **er** |
 | stationer | noun |  | station + **er** |
 | thunderer | noun |  | thunder + **er** |
+| journeyer | noun |  | journey + **er** |
+| slumberer | noun |  | slumber + **er** |
+| trumpeter | noun |  | trumpet + **er** |
+| westerner | noun |  | western + **er** |
+| assaulter | noun |  | assault + **er** |
+| chatterer | noun |  | chatter + **er** |
+| warranter | noun |  | warrant + **er** |
+| misleader | noun |  | mislead + **er** |
 | questioner | noun |  | question + **er** |
 | petitioner | noun |  | petition + **er** |
 | subtracter | noun |  | subtract + **er** |
@@ -374,10 +453,14 @@
 | hairdresser | noun |  | hair + dress + **er** |
 | northwester | noun |  | northwest + **er** |
 | southwester | noun |  | southwest + **er** |
+| extortioner | noun |  | extortion + **er** |
+| slaughterer | noun |  | slaughter + **er** |
 | rubbernecker | noun |  | rubberneck + **er** |
 | backgrounder | noun |  | background + **er** |
 | transplanter | noun |  | transplant + **er** |
 | experimenter | noun |  | experiment + **er** |
+| photographer | noun |  | photograph + **er** |
+| shirtwaister | noun |  | shirt + waist + **er** |
 | supermarketer | noun |  | supermarket + **er** |
 | centerfielder | noun |  | centerfield + **er** |
 | cinematographer | noun |  | cinematograph + **er** |

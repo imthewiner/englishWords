@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | misname | noun |  | mis + **name** |
 | surname | noun |  | sur + **name** |
 | nameless | adj |  | **name** + less |
+| namesake | noun |  | **name** + sake |
 | forename | verb |  | fore + **name** |
 
 ## 证据原文

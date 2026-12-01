@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | frontmost | adj |  | **front** + most |
 | frontward | adj |  | **front** + ward |
 | waterfront | noun |  | water + **front** |
+| beachfront | adj |  | beach + **front** |
 | battlefront | noun |  | battle + **front** |
 
 ## 证据原文

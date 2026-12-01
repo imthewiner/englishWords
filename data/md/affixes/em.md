@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,8 +20,11 @@
 | embrace | verb |  | **em** + brace |
 | embrown | verb |  | **em** + brown |
 | emplane | verb |  | **em** + plane |
+| emplace | verb |  | **em** + place |
 | embitter | verb |  | **em** + bitter |
 | empurple | verb |  | **em** + purple |
+| embayment | noun |  | **em** + bay + ment |
+| embrittle | verb |  | **em** + brittle |
 
 ## 证据原文
 

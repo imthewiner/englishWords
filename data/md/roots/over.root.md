@@ -9,12 +9,23 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| overdo | verb |  | **over** + do |
 | overtax | verb |  | **over** + tax |
 | overlip | noun |  | **over** + lip |
+| overfed | adj |  | **over** + fed |
+| popover | noun |  | pop + **over** |
+| overfond | adj |  | **over** + fond |
+| overnice | adj |  | **over** + nice |
+| overpass | verb |  | **over** + pass |
+| overrate | verb |  | **over** + rate |
+| overripe | adj |  | **over** + ripe |
+| overbite | noun |  | **over** + bite |
+| overboil | verb |  | **over** + boil |
+| overstock | verb |  | **over** + stock |
 | hangover | noun |  | hang + **over** |
 
 ## 证据原文

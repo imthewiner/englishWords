@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | entrain | noun |  | en + **train** |
 | trained | verb |  | **train** + ed |
 | trainee | noun |  | **train** + ee |
+| retrain | verb |  | re + **train** |
 | trainman | noun |  | **train** + man |
 | trainload | noun |  | **train** + load |
 

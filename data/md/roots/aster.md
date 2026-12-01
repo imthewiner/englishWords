@@ -13,7 +13,7 @@
 3. ἄστρον
 4. 英语 -aster / astro-
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | astronomy | n. | 天文学 | **astro** + nom + y |
 | astrocyte | noun |  | **astro** + cyte |
 | astrodome | noun |  | **astro** + dome |
+| astronaut | noun |  | **astro** + naut |
 | astrometry | noun |  | **astro** + metr + y |
 | astrolatry | noun |  | **astro** + latry |
 

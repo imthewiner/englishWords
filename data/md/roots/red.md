@@ -1,0 +1,27 @@
+# 词根 red
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（7）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| redly | adv |  | **red** + ly |
+| redness | noun |  | **red** + ness |
+| redcoat | noun |  | **red** + coat |
+| redpoll | noun |  | **red** + poll |
+| infrared | noun |  | infra + **red** |
+| redshank | noun |  | **red** + shank |
+| redstart | noun |  | **red** + start |
+
+## 证据原文
+
+> （未抓取到）
+

@@ -13,7 +13,7 @@
 3. 古法语 -ite
 4. 英语 -ity
 
-## 相关单词（135）
+## 相关单词（144）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | duality | noun |  | dual + **ity** |
 | acidity |  |  | acid + **ity** |
 | nullity | noun |  | null + **ity** |
+| aridity | noun |  | arid + **ity** |
 | vitality | n. | 活力；生命力 | vit + al + **ity** |
 | molarity | noun |  | molar + **ity** |
 | natality | noun |  | natal + **ity** |
@@ -78,6 +79,7 @@
 | torpidity | noun |  | torpid + **ity** |
 | turbidity | noun |  | turbid + **ity** |
 | viscidity | noun |  | viscid + **ity** |
+| carnality | noun |  | carnal + **ity** |
 | popularity | noun |  | popular + **ity** |
 | neutrality | noun |  | neutral + **ity** |
 | liberality | noun |  | liberal + **ity** |
@@ -96,6 +98,9 @@
 | factuality | noun |  | factual + **ity** |
 | musicality | noun |  | musical + **ity** |
 | typicality | noun |  | typical + **ity** |
+| asexuality | noun |  | asexual + **ity** |
+| generality | noun |  | general + **ity** |
+| lyricality | noun |  | lyrical + **ity** |
 | immortality | noun |  | immortal + **ity** |
 | temporality | noun |  | temporal + **ity** |
 | familiarity | noun |  | familiar + **ity** |
@@ -120,6 +125,9 @@
 | singularity | noun |  | singular + **ity** |
 | syllabicity | noun |  | syllabic + **ity** |
 | vascularity | noun |  | vascular + **ity** |
+| verticality | noun |  | vertical + **ity** |
+| circularity | noun |  | circular + **ity** |
+| originality | noun |  | original + **ity** |
 | chromaticity | noun |  | chromatic + **ity** |
 | municipality | noun |  | municipal + **ity** |
 | whimsicality | noun |  | whimsical + **ity** |
@@ -141,6 +149,7 @@
 | conceptuality | noun |  | conceptual + **ity** |
 | functionality | noun |  | functional + **ity** |
 | stochasticity | noun |  | stochastic + **ity** |
+| theatricality | noun |  | theatrical + **ity** |
 | substantiality | noun |  | substantial + **ity** |
 | cylindricality | noun |  | cylindrical + **ity** |
 | traditionality | noun |  | traditional + **ity** |

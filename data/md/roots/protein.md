@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | glycoprotein | noun |  | glyco + **protein** |
 | scleroprotein | noun |  | sclero + **protein** |
 | proteinaceous | adj |  | **protein** + aceous |
+| nucleoprotein | noun |  | nucleo + **protein** |
 
 ## 证据原文
 

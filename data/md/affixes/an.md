@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | anestrous | adj |  | **an** + estrous |
 | anesthetic | adj |  | **an** + esthetic |
 | analphabet | noun |  | **an** + alphabet |
+| anesthesia | noun |  | **an** + esthesia |
 | anisometric | adj |  | **an** + isometric |
 | anovulation | noun |  | **an** + ovulation |
 | anaesthesia | noun |  | **an** + aesthesia |

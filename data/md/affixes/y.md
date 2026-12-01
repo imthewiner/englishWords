@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（212）
+## 相关单词（293）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | ashy | adj |  | ash + **y** |
 | boxy | adj |  | box + **y** |
 | dewy | adj |  | dew + **y** |
+| oily | adj |  | oil + **y** |
+| inky | adj |  | ink + **y** |
 | salty | adj |  | salt + **y** |
 | fishy | adj |  | fish + **y** |
 | heady | adj |  | head + **y** |
@@ -97,6 +99,32 @@
 | wordy | adj |  | word + **y** |
 | wormy | adj |  | worm + **y** |
 | zesty | adj |  | zest + **y** |
+| dicky | adj |  | dick + **y** |
+| foamy | adj |  | foam + **y** |
+| goody | adj |  | good + **y** |
+| lucky | adj |  | luck + **y** |
+| mossy | adj |  | moss + **y** |
+| rainy | adj |  | rain + **y** |
+| rocky | adj |  | rock + **y** |
+| soapy | adj |  | soap + **y** |
+| baldy | adj |  | bald + **y** |
+| bulky | adj |  | bulk + **y** |
+| bushy | adj |  | bush + **y** |
+| cagey | adj |  | cage + **y** |
+| chewy | adj |  | chew + **y** |
+| dumpy | adj |  | dump + **y** |
+| fussy | adj |  | fuss + **y** |
+| itchy | adj |  | itch + **y** |
+| jumpy | adj |  | jump + **y** |
+| lefty | adj |  | left + **y** |
+| moldy | adj |  | mold + **y** |
+| mucky | adj |  | muck + **y** |
+| musky | adj |  | musk + **y** |
+| nosey | adj |  | nose + **y** |
+| parky | adj |  | park + **y** |
+| pulpy | adj |  | pulp + **y** |
+| snowy | adj |  | snow + **y** |
+| weedy | adj |  | weed + **y** |
 | brainy | adj |  | brain + **y** |
 | classy | adj |  | class + **y** |
 | crusty | adj |  | crust + **y** |
@@ -157,6 +185,42 @@
 | trusty | adj |  | trust + **y** |
 | twisty | adj |  | twist + **y** |
 | watery | adj |  | water + **y** |
+| bunchy | adj |  | bunch + **y** |
+| cloudy | adj |  | cloud + **y** |
+| creepy | adj |  | creep + **y** |
+| crispy | adj |  | crisp + **y** |
+| drafty | adj |  | draft + **y** |
+| dreamy | adj |  | dream + **y** |
+| grainy | adj |  | grain + **y** |
+| grapey | adj |  | grape + **y** |
+| guilty | adj |  | guilt + **y** |
+| pitchy | adj |  | pitch + **y** |
+| screwy | adj |  | screw + **y** |
+| shirty | adj |  | shirt + **y** |
+| speedy | adj |  | speed + **y** |
+| steady | verb |  | stead + **y** |
+| stinky | adj |  | stink + **y** |
+| touchy | adj |  | touch + **y** |
+| brushy | adj |  | brush + **y** |
+| chaffy | adj |  | chaff + **y** |
+| chalky | adj |  | chalk + **y** |
+| chilly | adj |  | chill + **y** |
+| chokey | adj |  | choke + **y** |
+| doughy | adj |  | dough + **y** |
+| flinty | adj |  | flint + **y** |
+| frizzy | adj |  | frizz + **y** |
+| frosty | adj |  | frost + **y** |
+| mighty | noun |  | might + **y** |
+| patchy | adj |  | patch + **y** |
+| peachy | adj |  | peach + **y** |
+| satiny | adj |  | satin + **y** |
+| shifty | adj |  | shift + **y** |
+| sniffy | adj |  | sniff + **y** |
+| steely | adj |  | steel + **y** |
+| sticky | adj |  | stick + **y** |
+| sugary | adj |  | sugar + **y** |
+| swampy | adj |  | swamp + **y** |
+| weirdy | adj |  | weird + **y** |
 | summery | adj |  | summer + **y** |
 | silvery | adj |  | silver + **y** |
 | spidery | adj |  | spider + **y** |
@@ -193,6 +257,16 @@
 | stringy | adj |  | string + **y** |
 | thirsty | adj |  | thirst + **y** |
 | velvety | adj |  | velvet + **y** |
+| thready | adj |  | thread + **y** |
+| gossipy | adj |  | gossip + **y** |
+| grocery | verb |  | grocer + **y** |
+| jittery | adj |  | jitter + **y** |
+| lengthy | adj |  | length + **y** |
+| peppery | adj |  | pepper + **y** |
+| streaky | adj |  | streak + **y** |
+| throaty | adj |  | throat + **y** |
+| willowy | adj |  | willow + **y** |
+| ashtray | noun |  | ash + tra + **y** |
 | thundery | adj |  | thunder + **y** |
 | bladdery | adj |  | bladder + **y** |
 | adactyly |  |  | a + dactyl + **y** |
@@ -211,6 +285,10 @@
 | soldiery | noun |  | soldier + **y** |
 | stretchy | adj |  | stretch + **y** |
 | whiskery | adj |  | whisker + **y** |
+| bastardy | noun |  | bastard + **y** |
+| slumbery | adj |  | slumber + **y** |
+| almighty | adj |  | al + might + **y** |
+| vinegary | adj |  | vinegar + **y** |
 | diathermy | noun |  | dia + therm + **y** |
 | viscounty | noun |  | viscount + **y** |
 | crotchety | adj |  | crotchet + **y** |
@@ -218,10 +296,13 @@
 | immodesty | noun |  | immodest + **y** |
 | contrasty | adj |  | contrast + **y** |
 | outdoorsy | adj |  | outdoors + **y** |
+| taxidermy | noun |  | taxi + derm + **y** |
 | stationery | noun |  | stationer + **y** |
 | polyploidy | noun |  | polyploid + **y** |
 | sandpapery | adj |  | sandpaper + **y** |
+| difficulty | noun |  | difficult + **y** |
 | absolvitory |  |  | absolvitor + **y** |
+| autochthony | noun |  | autochthon + **y** |
 | haberdashery | noun |  | haberdasher + **y** |
 | greengrocery | noun |  | greengrocer + **y** |
 | cinematography | noun |  | cinematograph + **y** |

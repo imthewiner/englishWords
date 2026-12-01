@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | lymphadenitis | noun |  | **lymph** + aden + itis |
 | karyolymph | noun |  | karyo + **lymph** |
 | lymphadenoma | noun |  | **lymph** + adenoma |
+| lymphangioma | noun |  | **lymph** + angioma |
 
 ## 证据原文
 

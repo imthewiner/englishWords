@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（102）
+## 相关单词（112）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | onanism | noun |  | onan + **ism** |
 | cultism | noun |  | cult + **ism** |
 | locoism | noun |  | loco + **ism** |
+| heroism | noun |  | hero + **ism** |
 | asterism | noun |  | aster + **ism** |
 | humanism | noun |  | human + **ism** |
 | actinism |  |  | actin + **ism** |
@@ -42,6 +43,7 @@
 | cronyism | noun |  | crony + **ism** |
 | cynicism | name |  | cynic + **ism** |
 | lobbyism | noun |  | lobby + **ism** |
+| organism | noun |  | organ + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -58,6 +60,7 @@
 | hoodooism | noun |  | hoodoo + **ism** |
 | symbolism | noun |  | symbol + **ism** |
 | terrorism | noun |  | terror + **ism** |
+| despotism | noun |  | despot + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
@@ -73,6 +76,10 @@
 | capitalism | noun |  | capital + **ism** |
 | geneticism | noun |  | genetic + **ism** |
 | liberalism | noun |  | liberal + **ism** |
+| acephalism |  |  | a + cephal + **ism** |
+| adactylism |  |  | a + dactyl + **ism** |
+| scepticism | noun |  | sceptic + **ism** |
+| heathenism | noun |  | heathen + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -107,6 +114,7 @@
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |
 | peripateticism | noun |  | peripatetic + **ism** |
+| existentialism | noun |  | existential + **ism** |
 | supernaturalism | noun |  | supernatural + **ism** |
 | totalitarianism |  |  | totalitarian + **ism** |
 | ecclesiasticism | noun |  | ecclesiastic + **ism** |
@@ -115,10 +123,12 @@
 | collaborationism | noun |  | collaboration + **ism** |
 | configurationism | noun |  | configuration + **ism** |
 | reincarnationism | noun |  | reincarnation + **ism** |
+| establishmentism | noun |  | establishment + **ism** |
 | denominationalism | noun |  | denominational + **ism** |
 | deconstructionism | noun |  | deconstruction + **ism** |
 | predestinarianism | noun |  | predestinarian + **ism** |
 | establishmentarianism | noun |  | establishmentarian + **ism** |
+| antiestablishmentarianism | noun |  | anti + establishment + arian + **ism** |
 
 ## 证据原文
 

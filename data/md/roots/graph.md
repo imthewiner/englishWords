@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（48）
+## 相关单词（52）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,16 +37,20 @@
 | tomograph | noun |  | tomo + **graph** |
 | barograph | noun |  | baro + **graph** |
 | kymograph | noun |  | kymo + **graph** |
+| milligram | noun |  | milli + **gram** |
+| myriagram | noun |  | myria + **gram** |
 | stenograph | noun |  | s + ten + o + **graph** |
 | phonograph | noun |  | phon + o + **graph** |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
 | thermograph | noun |  | thermo + **graph** |
 | holographic | adj |  | holo + **graph** + ic |
+| choreograph | verb |  | choreo + **graph** |
 | spectrograph |  |  | spec + tro + **graph** |
 | orthographic | adj |  | orth + o + **graph** + ic |
 | electrograph | noun |  | e + lect + ro + **graph** |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | lipogram | noun |  | lipo + **gram** |
+| kilogram | noun |  | kilo + **gram** |
 | telegraph | n. | 电报 | tele + **graph** |
 | hectogram | noun |  | hecto + **gram** |
 | pentagram | noun |  | penta + **gram** |

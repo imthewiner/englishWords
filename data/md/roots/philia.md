@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | mysophilia | noun |  | myso + **philia** |
 | hemophilia | noun |  | hemo + **philia** |
 | algophilia | noun |  | algo + **philia** |
+| basophilia | noun |  | baso + **philia** |
 | haemophilia | noun |  | haemo + **philia** |
 | technophilia | noun |  | techno + **philia** |
 

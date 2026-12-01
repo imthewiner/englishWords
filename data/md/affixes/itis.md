@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（31）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,12 +20,14 @@
 | angiitis | noun |  | angi + **itis** |
 | aortitis | noun |  | aort + **itis** |
 | metritis | noun |  | metr + **itis** |
+| mastitis | noun |  | mast + **itis** |
 | gastritis | noun |  | gastr + **itis** |
 | proctitis | noun |  | proct + **itis** |
 | splenitis | noun |  | splen + **itis** |
 | enteritis | noun |  | enter + **itis** |
 | arthritis | noun |  | arthr + **itis** |
 | nephritis | noun |  | nephr + **itis** |
+| sinusitis | noun |  | sinus + **itis** |
 | urethritis | noun |  | urethr + **itis** |
 | alveolitis | noun |  | alveol + **itis** |
 | cephalitis | noun |  | cephal + **itis** |

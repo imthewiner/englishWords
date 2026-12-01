@@ -13,11 +13,14 @@
 3. 中古英语 non-
 4. 英语 non-
 
-## 相关单词（142）
+## 相关单词（149）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nonaged | adj |  | **non** + aged |
+| nonskid | adj |  | **non** + skid |
+| nonslip | adj |  | **non** + slip |
+| nonstop | adv |  | **non** + stop |
 | nonlegal | adj |  | **non** + legal |
 | nonbeing | noun |  | **non** + being |
 | nonsweet | adj |  | **non** + sweet |
@@ -26,6 +29,8 @@
 | nonhuman | adj |  | **non** + human |
 | nonmetal | noun |  | **non** + metal |
 | nonunion | adj |  | **non** + union |
+| nonrigid | adj |  | **non** + rigid |
+| nonstick | adj |  | **non** + stick |
 | nonvisual | adj |  | **non** + visual |
 | nonleaded | adj |  | **non** + leaded |
 | nonviscid | adj |  | **non** + viscid |
@@ -39,6 +44,8 @@
 | nonmodern | noun |  | **non** + modern |
 | nonperson | noun |  | **non** + person |
 | nonracial | adj |  | **non** + racial |
+| nondriver | noun |  | **non** + driver |
+| nonrandom | adj |  | **non** + random |
 | nonliteral | adj |  | **non** + literal |
 | nonnatural | adj |  | **non** + natural |
 | nonspatial | adj |  | **non** + spatial |

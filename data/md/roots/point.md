@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | outpoint | verb |  | out + **point** |
 | viewpoint | noun |  | view + **point** |
 | flashpoint | noun |  | flash + **point** |
+| spearpoint | noun |  | spear + **point** |
 | counterpoint | noun |  | counter + **point** |
 
 ## 证据原文

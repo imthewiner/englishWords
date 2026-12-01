@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | downcast | adj |  | down + **cast** |
 | newscast | noun |  | news + **cast** |
 | broadcast | adj |  | broad + **cast** |
+| sportscast | noun |  | sports + **cast** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（136）
+## 相关单词（160）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | inset | verb |  | **in** + set |
 | input | noun |  | **in** + put |
 | inlay | verb |  | **in** + lay |
+| inapt | adj |  | **in** + apt |
 | insert | noun |  | **in** + ser + t |
 | import | v. | 进口；输入 | **im** + port |
 | induce | v. | 诱导；引起 | **in** + duc + e |
@@ -41,6 +42,8 @@
 | indent | noun |  | **in** + dent |
 | inrush | noun |  | **in** + rush |
 | instar | verb |  | **in** + star |
+| indoor | adj |  | **in** + door |
+| indeed | adv |  | **in** + deed |
 | inspect | v. | 检查；视察 | **in** + spect |
 | intense | adj |  | **in** + tens + e |
 | inweave | verb |  | **in** + weave |
@@ -50,6 +53,11 @@
 | inmarry | verb |  | **in** + marry |
 | insight | noun |  | **in** + sight |
 | intrust | verb |  | **in** + trust |
+| illogic | adj |  | **il** + logic |
+| inwards | noun |  | **in** + wards |
+| ingrown | adj |  | **in** + grown |
+| impound | verb |  | **im** + pound |
+| indwell | verb |  | **in** + dwell |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
 | inaction | noun |  | **in** + action |
@@ -62,6 +70,10 @@
 | immodest | adj |  | **im** + modest |
 | immortal | noun |  | **im** + mortal |
 | inhumane | adj |  | **in** + humane |
+| immobile | adj |  | **im** + mobile |
+| immingle | verb |  | **im** + mingle |
+| indecent | adj |  | **in** + decent |
+| ingrowth | noun |  | **in** + growth |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | intensive | adj |  | **in** + tens + ive |
 | introvert | noun |  | **in** + tro + vert |
@@ -79,6 +91,12 @@
 | inanimate | adj |  | **in** + animate |
 | incorrect | noun |  | **in** + correct |
 | insoluble | adj |  | **in** + soluble |
+| impartial | adj |  | **im** + partial |
+| immovable | adj |  | **im** + movable |
+| imperfect | adj |  | **im** + perfect |
+| incertain | adj |  | **in** + certain |
+| indispose | verb |  | **in** + dispose |
+| innersole | noun |  | **in** + ner + sole |
 | introspect | verb |  | **in** + tro + spect |
 | incomplete | adj |  | **in** + complete |
 | inharmonic | adj |  | **in** + harmonic |
@@ -95,6 +113,9 @@
 | insatiable | adj |  | **in** + satiable |
 | intoxicate | verb |  | **in** + toxic + ate |
 | irreligion | noun |  | **ir** + religion |
+| impersonal | adj |  | **im** + personal |
+| impassable | adj |  | **im** + pass + able |
+| incredible | adj |  | **in** + credible |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
 | involuntary | adj |  | **in** + voluntary |
@@ -112,6 +133,9 @@
 | ineffectual | adj |  | **in** + effectual |
 | inoperative | adj |  | **in** + operative |
 | insensitive | adj |  | **in** + sensitive |
+| inelaborate | adj |  | **in** + elaborate |
+| incongruous | adj |  | **in** + congruous |
+| instability | noun |  | **in** + stability |
 | inexpugnable | adj |  | **in** + expugn + able |
 | inexpungible | adj |  | **in** + expungible |
 | invalidation | noun |  | **in** + validation |

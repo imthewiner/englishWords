@@ -9,16 +9,18 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hydrofoil | noun |  | **hydro** + foil |
 | hydrophobia | noun |  | **hydro** + phobia |
 | hydrosphere | noun |  | **hydro** + sphere |
 | hydrography | noun |  | **hydro** + graphy |
 | hydrothorax | noun |  | **hydro** + thorax |
 | hydrometric | adj |  | **hydro** + metric |
 | hydronephrosis | noun |  | **hydro** + nephrosis |
+| hydrochlorothiazide | noun |  | **hydro** + chloro + thiazide |
 | hydrochlorofluorocarbon | noun |  | **hydro** + chlorofluorocarbon |
 
 ## 证据原文

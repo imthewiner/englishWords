@@ -13,7 +13,7 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（35）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,10 +27,13 @@
 | antitypic | adj |  | **anti** + typic |
 | antivenin | noun |  | **anti** + venin |
 | antiblack | adj |  | **anti** + black |
+| antiknock | adj |  | **anti** + knock |
+| antitrade | noun |  | **anti** + trade |
 | antibiotic | n. | 抗生素 | **anti** + bio + tic |
 | anticipate | verb |  | **anti** + cip + ate |
 | antivenene | noun |  | **anti** + venene |
 | antimatter | noun |  | **anti** + matter |
+| anticancer | adj |  | **anti** + cancer |
 | anticyclone | noun |  | **anti** + cyclone |
 | antithyroid | adj |  | **anti** + thyroid |
 | antitypical | adj |  | **anti** + typical |

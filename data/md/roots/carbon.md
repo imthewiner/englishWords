@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | radiocarbon | noun |  | radio + **carbon** |
 | carbonaceous | adj |  | **carbon** + aceous |
 | carbonization | noun |  | **carbon** + ization |
+| carboniferous | adj |  | **carbon** + i + ferous |
 
 ## 证据原文
 

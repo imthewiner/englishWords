@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | activeness |  |  | **active** + ness |
 | activewear |  |  | **active** + wear |
 | radioactive | adj |  | radio + **active** |
+| retroactive | adj |  | retro + **active** |
+| psychoactive | adj |  | psycho + **active** |
 
 ## 证据原文
 

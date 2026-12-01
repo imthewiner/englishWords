@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,15 +17,19 @@
 | utterance | noun |  | utter + **ance** |
 | allowance | verb |  | allow + **ance** |
 | clearance | noun |  | clear + **ance** |
+| avoidance | noun |  | avoid + **ance** |
+| severance | noun |  | sever + **ance** |
 | accordance |  |  | accord + **ance** |
 | acceptance |  |  | accept + **ance** |
 | resistance | noun |  | resist + **ance** |
 | conveyance | noun |  | convey + **ance** |
 | dependance | noun |  | depend + **ance** |
+| governance | noun |  | govern + **ance** |
 | conductance | noun |  | conduct + **ance** |
 | deliverance | noun |  | deliver + **ance** |
 | furtherance | noun |  | further + **ance** |
 | inheritance | noun |  | inherit + **ance** |
+| reflectance | noun |  | reflect + **ance** |
 | acquaintance |  |  | acquaint + **ance** |
 | reappearance | noun |  | reappear + **ance** |
 | disappearance | noun |  | disappear + **ance** |

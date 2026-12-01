@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（221）
+## 相关单词（248）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | unitise | verb |  | unit + **ise** |
 | laicise | verb |  | laic + **ise** |
 | agonize |  |  | agon + **ize** |
+| realise | verb |  | real + **ise** |
 | localize | verb |  | local + **ize** |
 | idealize | verb |  | ideal + **ize** |
 | canonise | verb |  | canon + **ise** |
@@ -39,6 +40,10 @@
 | legalise | verb |  | legal + **ise** |
 | moralise | verb |  | moral + **ise** |
 | moralize | verb |  | moral + **ize** |
+| polarise | verb |  | polar + **ise** |
+| polarize | verb |  | polar + **ize** |
+| organise | verb |  | organ + **ise** |
+| organize | verb |  | organ + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -105,6 +110,10 @@
 | weaponize | verb |  | weapon + **ize** |
 | winterise | verb |  | winter + **ise** |
 | winterize | verb |  | winter + **ize** |
+| globalise | verb |  | global + **ise** |
+| carnalize | verb |  | carnal + **ize** |
+| globalize | verb |  | global + **ize** |
+| randomize | verb |  | random + **ize** |
 | burglarize | verb |  | burglar + **ize** |
 | polymerise | verb |  | polymer + **ise** |
 | polemicize | verb |  | polemic + **ize** |
@@ -162,6 +171,16 @@
 | slenderize | verb |  | slender + **ize** |
 | specialise | verb |  | special + **ise** |
 | vitaminize | verb |  | vitamin + **ize** |
+| evangelise | verb |  | evangel + **ise** |
+| evangelize | verb |  | evangel + **ize** |
+| bastardise | verb |  | bastard + **ise** |
+| bastardize | verb |  | bastard + **ize** |
+| centralize | verb |  | central + **ize** |
+| generalise | verb |  | general + **ise** |
+| scandalise | verb |  | scandal + **ise** |
+| scandalize | verb |  | scandal + **ize** |
+| westernise | verb |  | western + **ise** |
+| westernize | verb |  | western + **ize** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | immortalise | verb |  | immortal + **ise** |
 | exteriorize | verb |  | exterior + **ize** |
@@ -211,6 +230,10 @@
 | rationalize | verb |  | rational + **ize** |
 | vascularise | verb |  | vascular + **ise** |
 | vascularize | verb |  | vascular + **ize** |
+| circularise | verb |  | circular + **ise** |
+| diagonalize | verb |  | diagonal + **ize** |
+| romanticise | verb |  | romantic + **ise** |
+| romanticize | verb |  | romantic + **ize** |
 | containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | sectionalise | verb |  | sectional + **ise** |
@@ -230,6 +253,10 @@
 | monumentalize | verb |  | monumental + **ize** |
 | particularize | verb |  | particular + **ize** |
 | transistorize | verb |  | transistor + **ize** |
+| revolutionize | verb |  | revolution + **ize** |
+| commercialise | verb |  | commercial + **ise** |
+| commercialize | verb |  | commercial + **ize** |
+| industrialise | verb |  | industrial + **ise** |
 | territorialize | verb |  | territorial + **ize** |
 | territorialise | verb |  | territorial + **ise** |
 | sentimentalize | verb |  | sentimental + **ize** |

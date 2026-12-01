@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | poetess | noun |  | poet + **ess** |
+| lioness | noun |  | lion + **ess** |
 | countess | noun |  | count + **ess** |
 | baroness | noun |  | baron + **ess** |
 | giantess | noun |  | giant + **ess** |
@@ -21,8 +22,11 @@
 | murderess | noun |  | murder + **ess** |
 | patroness | noun |  | patron + **ess** |
 | priestess | noun |  | priest + **ess** |
+| authoress | noun |  | author + **ess** |
+| deaconess | noun |  | deacon + **ess** |
 | manageress | noun |  | manager + **ess** |
 | stewardess | noun |  | steward + **ess** |
+| prophetess | noun |  | prophet + **ess** |
 | viscountess | noun |  | viscount + **ess** |
 
 ## 证据原文

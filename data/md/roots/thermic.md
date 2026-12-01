@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | isothermic | adj |  | iso + **thermic** |
+| exothermic | noun |  | exo + **thermic** |
+| endothermic | adj |  | endo + **thermic** |
+| hypothermic | adj |  | hypo + **thermic** |
+| homeothermic | adj |  | homeo + **thermic** |
 
 ## 证据原文
 

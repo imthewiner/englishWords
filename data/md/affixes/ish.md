@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（56）
+## 相关单词（71）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | elfish | adj |  | elf + **ish** |
 | oldish | adj |  | old + **ish** |
 | owlish | adj |  | owl + **ish** |
+| offish | adj |  | off + **ish** |
 | puckish | adj |  | puck + **ish** |
 | darkish | adj |  | dark + **ish** |
 | fairish | adj |  | fair + **ish** |
@@ -40,6 +41,14 @@
 | longish | adj |  | long + **ish** |
 | pinkish | adj |  | pink + **ish** |
 | wolfish | adj |  | wolf + **ish** |
+| babyish | adj |  | baby + **ish** |
+| girlish | adj |  | girl + **ish** |
+| goodish | adj |  | good + **ish** |
+| hawkish | adj |  | hawk + **ish** |
+| hellish | adj |  | hell + **ish** |
+| leftish | adj |  | left + **ish** |
+| sickish | adj |  | sick + **ish** |
+| tallish | adj |  | tall + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
@@ -59,12 +68,18 @@
 | sweetish | adj |  | sweet + **ish** |
 | tokenish | adj |  | token + **ish** |
 | womanish | adj |  | woman + **ish** |
+| feverish | adj |  | fever + **ish** |
+| liverish | adj |  | liver + **ish** |
+| roughish | adj |  | rough + **ish** |
+| shortish | adj |  | short + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |
 | hoydenish | adj |  | hoyden + **ish** |
 | yellowish | adj |  | yellow + **ish** |
 | outlandish | adj |  | outland + **ish** |
+| vinegarish | adj |  | vinegar + **ish** |
+| heathenish | adj |  | heathen + **ish** |
 | introvertish | adj |  | introvert + **ish** |
 | schoolboyish | adj |  | schoolboy + **ish** |
 | scarecrowish | adj |  | scarecrow + **ish** |

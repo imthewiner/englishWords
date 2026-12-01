@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | actinometry |  |  | actino + **metry** |
 | psychometry | noun |  | psycho + **metry** |
 | thermometry | noun |  | thermo + **metry** |
+| craniometry | noun |  | cranio + **metry** |
 | spectrometry | noun |  | spectro + **metry** |
 | anthropometry | noun |  | anthropo + **metry** |
 

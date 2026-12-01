@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | softly | adv |  | **soft** + ly |
 | softish | adj |  | **soft** + ish |
 | semisoft | adj |  | semi + **soft** |
+| softball | noun |  | **soft** + ball |
 
 ## 证据原文
 

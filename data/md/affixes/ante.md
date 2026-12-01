@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | antenatal | adj |  | **ante** + natal |
 | antepenult | noun |  | **ante** + penult |
 | antecubital | adj |  | **ante** + cubital |
+| antechamber | noun |  | **ante** + chamber |
 | antediluvian | adj |  | **ante** + diluvian |
 | antediluvial | adj |  | **ante** + diluvial |
 | antepenultimate | adj |  | **ante** + penultimate |

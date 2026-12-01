@@ -13,7 +13,7 @@
 3. 拉丁 trans-
 4. 英语 trans-
 
-## 相关单词（13）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,11 +24,14 @@
 | transform | v. | 转变；改造 | **trans** + form |
 | transgene | noun |  | **trans** + gene |
 | transplant | verb |  | **trans** + plant |
+| transpolar | adj |  | **trans** + polar |
 | transalpine | adj |  | **trans** + alpine |
 | translunary | adj |  | **trans** + lunary |
 | translocate | verb |  | **trans** + locate |
+| transsexual | noun |  | **trans** + sexual |
 | transmundane | adj |  | **trans** + mundane |
 | translocation | noun |  | **trans** + location |
+| transcultural | adj |  | **trans** + cultural |
 | transplacental | adj |  | **trans** + placental |
 
 ## 证据原文

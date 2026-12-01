@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | paraphysis | noun |  | **para** + physis |
 | parapraxis | noun |  | **para** + praxis |
 | paramagnet | noun |  | **para** + magnet |
+| paraphrase | noun |  | **para** + phrase |
 | paraphrenia | noun |  | **para** + phrenia |
 | paraparesis | noun |  | **para** + paresis |
 | paramagnetic | adj |  | **para** + magnetic |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | metalanguage | noun |  | **meta** + language |
 | metaphysical | adj |  | **meta** + physical |
 | metaknowledge | noun |  | **meta** + knowledge |
+| metastability | noun |  | **meta** + stability |
 
 ## 证据原文
 

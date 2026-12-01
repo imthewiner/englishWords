@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | turning |  |  | **turn** + ing |
 | overturn | noun |  | over + **turn** |
 | turncoat | noun |  | **turn** + coat |
+| turnbuckle | noun |  | **turn** + buck + le |
 | downturn | noun |  | down + **turn** |
 | turnround | noun |  | **turn** + round |
 

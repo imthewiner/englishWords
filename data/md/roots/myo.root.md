@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | myology | noun |  | **myo** + logy |
 | myopathy | noun |  | **myo** + pathy |
+| myotonia | noun |  | **myo** + tonia |
 | amyotrophy | noun |  | a + **myo** + trophy |
+| myopathic | adj |  | **myo** + pathic |
+| leiomyosarcoma | noun |  | leio + **myo** + sarcoma |
 | rhabdomyosarcoma | noun |  | rhabdo + **myo** + sarcoma |
 
 ## 证据原文

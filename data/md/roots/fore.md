@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（54）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | foretop | noun |  | **fore** + top |
 | foreleg | noun |  | **fore** + leg |
 | forepaw | noun |  | **fore** + paw |
+| foresee | verb |  | **fore** + see |
 | forecast | verb |  | **fore** + cast |
 | forehead | noun |  | **fore** + head |
 | forebode | verb |  | **fore** + bode |
@@ -42,6 +43,8 @@
 | foreplay | noun |  | **fore** + play |
 | foreskin | noun |  | **fore** + skin |
 | foretell | verb |  | **fore** + tell |
+| forenoon | noun |  | **fore** + noon |
+| forewing | noun |  | **fore** + wing |
 | forewoman | noun |  | **fore** + woman |
 | foretaste | verb |  | **fore** + taste |
 | forestage | noun |  | **fore** + stage |
@@ -50,15 +53,18 @@
 | forecourt | noun |  | **fore** + court |
 | foreshore | noun |  | **fore** + shore |
 | foresight | noun |  | **fore** + sight |
+| therefore | adv |  | there + **fore** |
 | forefather | noun |  | **fore** + father |
 | foreshadow | verb |  | **fore** + shadow |
 | foreordain | verb |  | **fore** + ordain |
 | foremother | noun |  | **fore** + mother |
 | foreground | noun |  | **fore** + ground |
 | foreperson | noun |  | **fore** + person |
+| forerunner | noun |  | **fore** + runner |
 | forethought | noun |  | **fore** + thought |
 | foresighted | adj |  | **fore** + sight + ed |
 | foreshorten | verb |  | **fore** + shorten |
+| forequarter | noun |  | **fore** + quarter |
 | foreknowledge | noun |  | **fore** + knowledge |
 | foreordination | noun |  | **fore** + ordination |
 

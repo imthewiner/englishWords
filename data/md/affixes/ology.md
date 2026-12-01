@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | mixology | noun |  | mix + **ology** |
+| mythology | noun |  | myth + **ology** |
 | hematology | noun |  | hemat + **ology** |
 | proctology | noun |  | proct + **ology** |
 | reflexology | noun |  | reflex + **ology** |

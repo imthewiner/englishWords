@@ -2,7 +2,10 @@
 
 > 给任何接手本项目的 AI 的唯一操作规范。先完整读完本文，再执行查词、补词源、扩充词根词缀或批量入库。
 >
-> 版本：1.1 · 更新：2026-12-01 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+> 版本：1.2 · 更新：2026-12-02 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+>
+> v1.2 变更：DXK-73 收口，写入覆盖率上限与未收录原因口径（第 7.5 节），并把「完成标准」改为
+> 「每词有归属、可发布量到顶」，不再把草稿视为待清库存。
 >
 > v1.1 变更依据：维护者 2026-12-01 授权「全自动，不设人工审核」。原「新词根/词缀提案交维护者审核」条款作废，
 > 改为机器按六条硬条件自动建档（见第 9.2 节）；第 8 节发布门改为证据锚定（见第 8 节）。
@@ -217,14 +220,48 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 
 - `master.txt` 中每个词都处于以下状态之一：
   - 已进入 `words`（正式收录）；
+  - `research` 有记录但未过门（`draft`，作为探源展示保留，附原文与切分）；
   - `research.status = no_source`（明确无来源缺口）；
-  - `research.status = rejected`（人工判定不收录）；
+  - `research.status = rejected`（判定不收录）；
 - 没有 `running` 的 `research_jobs`；
-- 没有未处理的 `draft`（要么发布，要么退回并写原因）；
+- `draft` 不是待清库存：草稿是**正常保留态**，过了第 8 节硬门才发布；**禁止为清零而强推**；
 - `export_md.py` 已成功执行；
 - 统计数字与 `data/db/etymology.db` 一致。
 
 注意：`published: true, added: false` 只表示“作为网络探源公开展示”，**不算正式收录**。只有 `words` 表里有的词，才算进入词族。
+
+判断「处理完」前必须先查有没有从未抓取的词（`research` 无记录）。口径与现状见 7.5。
+
+### 7.5 收录上限与未收录原因（v1.2 定稿）
+
+**结论：英语单词不可能全部做词根切分。** 当前 WordNet 3.0 词表 68,251 词，能靠证据进入 `words` 的是
+**11,766 词（17.2%）**，其余约八成只能作词源探源展示。这不是进度问题，是英语构词事实；
+把非词根词缀结构的词硬切进词族，会污染词根高亮与词族关系，属数据造假。
+
+三条可发布口径（必须全过，详见第 8 节）：
+
+1. **词缀型模板**：`_work/tpl_affix.jsonl` 的部件拼接全等，部件全在 `entries`；
+2. **词源构词式全等**：`etymology_en` 原文写出的 `A + B` 拼接全等，且与 DP 切分逐段一致；
+3. **原文连字符写法 + 结构门**：词根以 `-rog-`/`rog-` 形式出现在原文，过拼接、root、残留、锚定、整词祖先门。
+
+当前未收录 56,485 词的原因分布：
+
+| 原因 | 词数 | 含义 |
+|---|---:|---|
+| `no_etymology` | 14,704 | 无原文（14,512 词从未抓取、192 词原文为空） |
+| `etymology_junk` | 3,358 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
+| `no_morpheme` | 7,380 | 有模板/构词式，但部件在 `entries` 里没有（7,137 词只缺 1 个） |
+| `structure_fail` | 3,294 | 切分成立但过不了门（2,626 复合型政策、481 整词祖先、160 无 root、19 其它） |
+| `dp_only` | 27,745 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
+| 可发未发 | 4 | 全过门但未写库 |
+
+操作约束：
+
+- **不再放开 DP-only**：零残留池 40 条抽检错切 25%，整批不发布；`dp_only` 只作探源展示。
+- **不追求把 `words` 数字做大**：可发布量已到顶，继续扩量只能靠补词素（边际收益极低）或降低证据标准（禁止）。
+- 报告与复跑：`python scripts/uncaptured_report.py`（→ `data/reports/uncaptured.json` + `.md`）、
+  `python scripts/verify_export.py`（全量导出 + 计数核对 + 20 条切分抽检）。
+- 面向用户的表述必须写「当前词表覆盖率 17.2%」，不得写「已收录所有英语单词」。
 
 ---
 
@@ -431,6 +468,8 @@ D:\000data\002amdyData\000gitData\englishWords\docs\AI-词源扩充标准.md，
 - [ ] 所有来源都有 `site / page / url / retrieved_at / tier / status`；
 - [ ] 非官方来源在前台显示「非官方」徽章，链接可点；
 - [ ] `python scripts/export_md.py` 成功，Markdown 与数据库一致；
+- [ ] `python scripts/verify_export.py` 全过（索引/草稿/信息源计数一致 + 抽 20 条切分拼接与 root 正确）；
+- [ ] `python scripts/uncaptured_report.py` 已生成未收录原因报告，五类计数 + 可发未发 = 未收录总数；
 - [ ] 没有并发写入、没有残留 `running` 任务；
 - [ ] 汇报中写明目标词表名称、版本、总词数、已处理数、正式收录数、缺口数。
 

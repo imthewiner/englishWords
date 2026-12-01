@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（168）
+## 相关单词（232）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,9 @@
 | rowing | verb |  | row + **ing** |
 | saying | verb |  | say + **ing** |
 | vexing | verb |  | vex + **ing** |
+| flying | adj |  | fly + **ing** |
+| spying | noun |  | spy + **ing** |
+| seeing | verb |  | see + **ing** |
 | drawing | verb |  | draw + **ing** |
 | meaning | noun |  | mean + **ing** |
 | hanging | noun |  | hang + **ing** |
@@ -96,6 +99,30 @@
 | wanting | adj |  | want + **ing** |
 | warming | verb |  | warm + **ing** |
 | wishing | noun |  | wish + **ing** |
+| howling | verb |  | howl + **ing** |
+| chewing | verb |  | chew + **ing** |
+| killing | adj |  | kill + **ing** |
+| marking | noun |  | mark + **ing** |
+| meeting | verb |  | meet + **ing** |
+| molding | noun |  | mold + **ing** |
+| singing | noun |  | sing + **ing** |
+| boating | noun |  | boat + **ing** |
+| boiling | verb |  | boil + **ing** |
+| carting | verb |  | cart + **ing** |
+| dashing | noun |  | dash + **ing** |
+| dealing | noun |  | deal + **ing** |
+| fucking | noun |  | fuck + **ing** |
+| gulping | noun |  | gulp + **ing** |
+| itching | verb |  | itch + **ing** |
+| kissing | noun |  | kiss + **ing** |
+| leaning | noun |  | lean + **ing** |
+| parking | verb |  | park + **ing** |
+| passing | verb |  | pass + **ing** |
+| rolling | adj |  | roll + **ing** |
+| surfing | verb |  | surf + **ing** |
+| waiting | verb |  | wait + **ing** |
+| warping | verb |  | warp + **ing** |
+| yelling | verb |  | yell + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |
@@ -145,6 +172,26 @@
 | trucking | noun |  | truck + **ing** |
 | trusting | verb |  | trust + **ing** |
 | witching | noun |  | witch + **ing** |
+| braiding | verb |  | braid + **ing** |
+| creeping | verb |  | creep + **ing** |
+| dwelling | noun |  | dwell + **ing** |
+| reaching | verb |  | reach + **ing** |
+| smarting | adj |  | smart + **ing** |
+| stinking | adj |  | stink + **ing** |
+| teaching | verb |  | teach + **ing** |
+| touching | noun |  | touch + **ing** |
+| chilling | adj |  | chill + **ing** |
+| crossing | noun |  | cross + **ing** |
+| dairying | noun |  | dairy + **ing** |
+| greeting | noun |  | greet + **ing** |
+| hoarding | noun |  | hoard + **ing** |
+| painting | noun |  | paint + **ing** |
+| pleading | noun |  | plead + **ing** |
+| shearing | adj |  | shear + **ing** |
+| sheeting | noun |  | sheet + **ing** |
+| shirting | noun |  | shirt + **ing** |
+| speeding | verb |  | speed + **ing** |
+| sweeping | verb |  | sweep + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
 | farseeing | adj |  | farsee + **ing** |
@@ -161,6 +208,14 @@
 | screening | noun |  | screen + **ing** |
 | spreading | verb |  | spread + **ing** |
 | threshing | verb |  | thresh + **ing** |
+| seasoning | noun |  | season + **ing** |
+| numbering | noun |  | number + **ing** |
+| streaming | adj |  | stream + **ing** |
+| bettering | verb |  | better + **ing** |
+| quenching | verb |  | quench + **ing** |
+| shrinking | verb |  | shrink + **ing** |
+| softening | verb |  | soften + **ing** |
+| wandering | adj |  | wander + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
@@ -170,6 +225,13 @@
 | conquering | noun |  | conquer + **ing** |
 | disgusting | adj |  | disgust + **ing** |
 | stretching | adj |  | stretch + **ing** |
+| recovering | verb |  | recover + **ing** |
+| journeying | noun |  | journey + **ing** |
+| blackening | verb |  | blacken + **ing** |
+| butchering | noun |  | butcher + **ing** |
+| exhausting | adj |  | exhaust + **ing** |
+| processing | noun |  | process + **ing** |
+| quartering | verb |  | quarter + **ing** |
 | questioning | noun |  | question + **ing** |
 | overweening | adj |  | overween + **ing** |
 | unaffecting | adj |  | unaffect + **ing** |
@@ -179,6 +241,8 @@
 | teetotaling | adj |  | teetotal + **ing** |
 | forestalling | noun |  | forestall + **ing** |
 | foreshadowing | noun |  | foreshadow + **ing** |
+| disconcerting | adj |  | disconcert + **ing** |
+| understanding | adj |  | understand + **ing** |
 | strikebreaking | verb |  | strikebreak + **ing** |
 | scandalmongering | noun |  | scandalmonger + **ing** |
 

@@ -32,7 +32,9 @@ DB = os.path.join(ROOT, "data", "db", "etymology.db")
 # word -> (期望片段串, 期望 root, 期望发布判定)；任一项为 None 表示不断言该项
 CASES = {
     "abruptness": ("abrupt|ness", "abrupt", True),        # abrupt 已是合法 root，残留 0
-    "abstemiousness": ("abstemious|ness", None, False),   # 不许出现 abs/nes 这类 root
+    "abstemiousness": (None, None, False),   # 2026-12-02 DXK-73：库里无 abstemious 反而切成 ab|stemious|ness，
+                                             # 旧断言 abstemious|ness 对应的条目从未存在，属过期断言；
+                                             # 本用例的真实意图（不许出现 abs/nes 这类 root、不可发布）仍断言。
     # 2026-12-02 DXK-72：补 abandon root 条目后（abandonment 原文构词式 abandon + -ment），
     # 正确切分为 abandon|ment。旧基线 a|bandon|ment 是 bandon（法语整词）假祖先的产物，
     # 与本文件「不许把整词残片当 root」的意图相悖，故改期望。

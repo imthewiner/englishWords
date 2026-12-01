@@ -13,7 +13,7 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（143）
+## 相关单词（173）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | rerun | noun |  | **re** + run |
 | resew | verb |  | **re** + sew |
 | reuse | noun |  | **re** + use |
+| retie | verb |  | **re** + tie |
 | relate | v. | 使关联；讲述 | **re** + lat + e |
 | report | n./v. | 报告；报道 | **re** + port |
 | reduce | v. | 减少；降低 | **re** + duc + e |
@@ -72,6 +73,13 @@
 | rewire | verb |  | **re** + wire |
 | reword | verb |  | **re** + word |
 | rework | noun |  | **re** + work |
+| reboot | noun |  | **re** + boot |
+| relace | verb |  | **re** + lace |
+| remake | verb |  | **re** + make |
+| remold | verb |  | **re** + mold |
+| reread | verb |  | **re** + read |
+| resell | verb |  | **re** + sell |
+| retool | verb |  | **re** + tool |
 | respect | v./n. | 尊重；方面 | **re** + spect |
 | receive | v. | 收到；接收 | **re** + ceiv + e |
 | reverse | v./adj. | 反转；相反的 | **re** + vers + e |
@@ -102,6 +110,15 @@
 | restart | noun |  | **re** + start |
 | rethink | verb |  | **re** + think |
 | reunion | noun |  | **re** + union |
+| retrain | verb |  | **re** + train |
+| reallot | verb |  | **re** + allot |
+| redraft | verb |  | **re** + draft |
+| regroup | noun |  | **re** + group |
+| repaint | verb |  | **re** + paint |
+| replace | verb |  | **re** + place |
+| reshape | verb |  | **re** + shape |
+| revisit | verb |  | **re** + visit |
+| rewrite | noun |  | **re** + write |
 | retronym | noun |  | **re** + tr + onym |
 | reniform | adj |  | **re** + ni + form |
 | revivify | verb |  | **re** + vivify |
@@ -119,6 +136,11 @@
 | remember | verb |  | **re** + member |
 | republic | noun |  | **re** + public |
 | research | noun |  | **re** + search |
+| reassign | verb |  | **re** + assign |
+| reimpose | verb |  | **re** + impose |
+| reorient | verb |  | **re** + orient |
+| rephrase | verb |  | **re** + phrase |
+| resource | verb |  | **re** + source |
 | reanimate | verb |  | **re** + animate |
 | reimburse | verb |  | **re** + imburse |
 | refurbish | verb |  | **re** + furbish |
@@ -133,6 +155,9 @@
 | reenforce | verb |  | **re** + enforce |
 | reinstall | verb |  | **re** + install |
 | repossess | verb |  | **re** + possess |
+| redispose | verb |  | **re** + dispose |
+| refashion | verb |  | **re** + fashion |
+| reprocess | verb |  | **re** + process |
 | retrospect | noun |  | **re** + tro + spect |
 | rearmament | noun |  | **re** + armament |
 | refracture | verb |  | **re** + fracture |
@@ -141,6 +166,8 @@
 | repetition | verb |  | **re** + petition |
 | revitalise | verb |  | **re** + vital + ise |
 | revitalize | verb |  | **re** + vital + ize |
+| recommence | verb |  | **re** + commence |
+| regenerate | adj |  | **re** + generate |
 | reapportion | verb |  | **re** + apportion |
 | reorientate | verb |  | **re** + orientate |
 | reformation | noun |  | **re** + formation |
@@ -151,8 +178,11 @@
 | retranslate | verb |  | **re** + translate |
 | reappraisal | noun |  | **re** + appraisal |
 | reinterpret | verb |  | **re** + interpret |
+| redetermine | verb |  | **re** + determine |
 | remilitarize | verb |  | **re** + militarize |
 | remilitarise | verb |  | **re** + militarise |
+| reproductive | adj |  | **re** + productive |
+| regeneration | noun |  | **re** + generation |
 | refabrication | noun |  | **re** + fabrication |
 | reaffiliation | noun |  | **re** + affiliation |
 | redisposition | noun |  | **re** + disposition |

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | streptolysin | noun |  | **strepto** + lysin |
+| streptomycin | noun |  | **strepto** + mycin |
+| streptococcus | noun |  | **strepto** + coccus |
 | streptobacillus | noun |  | **strepto** + bacillus |
 
 ## 证据原文

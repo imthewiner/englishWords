@@ -13,7 +13,7 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（50）
+## 相关单词（52）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 | binomial | adj |  | **bi** + nomial |
 | biracial | adj |  | **bi** + racial |
 | biweekly | adj |  | **bi** + weekly |
+| bisexual | adj |  | **bi** + sexual |
 | bilingual | adj. | 双语的 | **bi** + lingu + al |
 | bilobated | adj |  | **bi** + lobated |
 | bifurcate | verb |  | **bi** + furcate |
@@ -62,6 +63,7 @@
 | bimillenary | adj |  | **bi** + millenary |
 | bimorphemic | adj |  | **bi** + morphemic |
 | binucleated | adj |  | **bi** + nucleated |
+| bicephalous | adj |  | **bi** + cephalous |
 | biflagellate | adj |  | **bi** + flagellate |
 | bipinnatifid | adj |  | **bi** + pinnatifid |
 | bilaterality | noun |  | **bi** + laterality |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,13 @@
 | homeward | adv |  | **home** + ward |
 | homelike | adj |  | **home** + like |
 | hometown | noun |  | **home** + town |
+| homesick | adj |  | **home** + sick |
+| homespun | adj |  | **home** + spun |
+| homesickness | noun |  | **home** + sick + ness |
 | homewards | adj |  | **home** + wards |
 | homeowner | noun |  | **home** + owner |
+| homegrown | adj |  | **home** + grown |
+| homestead | noun |  | **home** + stead |
 
 ## 证据原文
 

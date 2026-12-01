@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,10 +28,17 @@
 | techie | noun |  | tech + **ie** |
 | townie | noun |  | town + **ie** |
 | yardie | noun |  | yard + **ie** |
+| birdie | noun |  | bird + **ie** |
+| dearie | noun |  | dear + **ie** |
+| dickie | name |  | dick + **ie** |
 | sharpie | noun |  | sharp + **ie** |
 | brassie | noun |  | brass + **ie** |
 | nightie | phrase |  | night + **ie** |
 | quickie | noun |  | quick + **ie** |
+| groupie | noun |  | group + **ie** |
+| weirdie | noun |  | weird + **ie** |
+| stoolie | noun |  | stool + **ie** |
+| toughie | noun |  | tough + **ie** |
 | smoothie | noun |  | smooth + **ie** |
 
 ## 证据原文

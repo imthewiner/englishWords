@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（143）
+## 相关单词（154）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,8 @@
 | cupful | noun |  | cup + **ful** |
 | earful | noun |  | ear + **ful** |
 | joyful | adj |  | joy + **ful** |
+| carful | noun |  | car + **ful** |
+| tubful | noun |  | tub + **ful** |
 | mindful | adj |  | mind + **ful** |
 | helpful | adj |  | help + **ful** |
 | playful | adj |  | play + **ful** |
@@ -73,6 +75,7 @@
 | roomful | noun |  | room + **ful** |
 | soulful | adj |  | soul + **ful** |
 | tearful | adj |  | tear + **ful** |
+| dishful | noun |  | dish + **ful** |
 | colorful | adj |  | color + **ful** |
 | scornful | adj |  | scorn + **ful** |
 | faithful | adj |  | faith + **ful** |
@@ -105,6 +108,10 @@
 | shameful | adj |  | shame + **ful** |
 | trustful | adj |  | trust + **ful** |
 | wrongful | adj |  | wrong + **ful** |
+| spoonful | noun |  | spoon + **ful** |
+| watchful | adj |  | watch + **ful** |
+| mirthful | adj |  | mirth + **ful** |
+| powerful | adv |  | power + **ful** |
 | stressful | adj |  | stress + **ful** |
 | sorrowful | adj |  | sorrow + **ful** |
 | flavorful | adj |  | flavor + **ful** |
@@ -131,6 +138,10 @@
 | colourful | adj |  | colour + **ful** |
 | masterful | adj |  | master + **ful** |
 | resentful | adj |  | resent + **ful** |
+| barrelful | noun |  | barrel + **ful** |
+| pocketful | noun |  | pocket + **ful** |
+| wonderful | adj |  | wonder + **ful** |
+| healthful | adj |  | health + **ful** |
 | purposeful | adj |  | purpose + **ful** |
 | neglectful | adj |  | neglect + **ful** |
 | successful | adj |  | success + **ful** |

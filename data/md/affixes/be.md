@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（43）
+## 相关单词（53）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | belie | verb |  | **be** + lie |
 | bedew | verb |  | **be** + dew |
 | besot | verb |  | **be** + sot |
+| bedim | verb |  | **be** + dim |
+| befog | verb |  | **be** + fog |
+| beget | verb |  | **be** + get |
 | behold | verb |  | **be** + hold |
 | bedeck | verb |  | **be** + deck |
 | bewail | verb |  | **be** + wail |
@@ -35,6 +38,10 @@
 | befoul | verb |  | **be** + foul |
 | behalf | noun |  | **be** + half |
 | behind | prep |  | **be** + hind |
+| belike | verb |  | **be** + like |
+| beware | verb |  | **be** + ware |
+| benumb | verb |  | **be** + numb |
+| berate | verb |  | **be** + rate |
 | besmear | verb |  | **be** + smear |
 | benight | verb |  | **be** + night |
 | betoken | verb |  | **be** + token |
@@ -49,11 +56,14 @@
 | beshrew | verb |  | **be** + shrew |
 | bespeak | verb |  | **be** + speak |
 | bewitch | verb |  | **be** + witch |
+| becloud | verb |  | **be** + cloud |
 | belittle | verb |  | **be** + little |
 | bewilder | verb |  | **be** + wilder |
 | besprent | verb |  | **be** + sprent |
 | befriend | verb |  | **be** + friend |
 | bestride | verb |  | **be** + stride |
+| beplaster | verb |  | **be** + plaster |
+| bespatter | verb |  | **be** + spatter |
 | bestubbled | adj |  | **be** + stubbled |
 | besprinkle | verb |  | **be** + sprinkle |
 

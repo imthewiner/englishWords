@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（55）
+## 相关单词（63）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| misally | verb |  | mis + **ally** |
 | haptically | adv |  | haptic + **ally** |
 | ironically | adv |  | ironic + **ally** |
 | publically | adv |  | public + **ally** |
@@ -21,6 +22,9 @@
 | genetically | adv |  | genetic + **ally** |
 | laconically | adv |  | laconic + **ally** |
 | pacifically | adv |  | pacific + **ally** |
+| dynamically | adv |  | dynamic + **ally** |
+| graphically | adv |  | graphic + **ally** |
+| sceptically | adv |  | sceptic + **ally** |
 | academically |  |  | academic + **ally** |
 | syllabically | adv |  | syllabic + **ally** |
 | symbolically | adv |  | symbolic + **ally** |
@@ -32,6 +36,8 @@
 | magnetically | adv |  | magnetic + **ally** |
 | neurotically | adv |  | neurotic + **ally** |
 | thematically | adv |  | thematic + **ally** |
+| dramatically | adv |  | dramatic + **ally** |
+| romantically | adv |  | romantic + **ally** |
 | taxonomically | adv |  | taxonomic + **ally** |
 | vitriolically | adv |  | vitriolic + **ally** |
 | pyramidically | adv |  | pyramidic + **ally** |
@@ -45,6 +51,7 @@
 | sarcastically | adv |  | sarcastic + **ally** |
 | symbiotically | adv |  | symbiotic + **ally** |
 | synthetically | adv |  | synthetic + **ally** |
+| pragmatically | adv |  | pragmatic + **ally** |
 | philatelically | adv |  | philatelic + **ally** |
 | pathogenically | adv |  | pathogenic + **ally** |
 | democratically | adv |  | democratic + **ally** |
@@ -54,6 +61,7 @@
 | undramatically | adv |  | undramatic + **ally** |
 | linguistically | adv |  | linguistic + **ally** |
 | systematically | adv |  | systematic + **ally** |
+| geographically | adv |  | geographic + **ally** |
 | ideographically | adv |  | ideographic + **ally** |
 | unpatriotically | adv |  | unpatriotic + **ally** |
 | homeostatically | adv |  | homeostatic + **ally** |

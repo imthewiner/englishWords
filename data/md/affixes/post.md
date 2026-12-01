@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | postdiluvian | adj |  | **post** + diluvian |
 | postbiblical | adj |  | **post** + biblical |
 | postoperative | adj |  | **post** + operative |
+| postindustrial | adj |  | **post** + industrial |
 | postoperatively | adv |  | **post** + operative + ly |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | mainsail | noun |  | **main** + sail |
 | mainstay | noun |  | **main** + stay |
 | mainframe | noun |  | **main** + frame |
+| mainstream | noun |  | **main** + stream |
 
 ## 证据原文
 

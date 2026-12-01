@@ -32,6 +32,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [valence](valence.md) — 
 - [valency](valency.md) — 
 - [valent](valent.md) — 
+- [valiant](valiant.md) — 
 - [valid](valid.md) — 
 - [validation](validation.md) — 
 - [valorous](valorous.md) — 
@@ -59,6 +60,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vaunting](vaunting.md) — 
 - [vegetarian](vegetarian.md) — 
 - [vegetation](vegetation.md) — 
+- [veil](veil.md) — 
 - [vein](vein.md) — 
 - [velvet](velvet.md) — 
 - [ven](ven.md) — 来
@@ -79,9 +81,11 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [verse](verse.md) — 
 - [version](version.md) — 
 - [vert](vert.md) — 转；转向
+- [vertical](vertical.md) — 
 - [vesical](vesical.md) — 
 - [vesicle](vesicle.md) — 
 - [vestment](vestment.md) — 
+- [vestry](vestry.md) — 
 - [vetch](vetch.md) — 
 - [vex](vex.md) — 
 - [vibrion](vibrion.md) — 
@@ -94,8 +98,10 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vie](vie.md) — 
 - [view](view.md) — 
 - [vigilant](vigilant.md) — 
+- [vile](vile.md) — 
 - [villainous](villainous.md) — 
 - [vindictive](vindictive.md) — 
+- [vinegar](vinegar.md) — 
 - [vinegarish](vinegarish.md) — 
 - [violable](violable.md) — 
 - [virid](virid.md) — 
@@ -108,6 +114,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [viscous](viscous.md) — 
 - [visible](visible.md) — 
 - [vision](vision.md) — 
+- [visit](visit.md) — 
 - [visor](visor.md) — 
 - [visual](visual.md) — 
 - [vital](vital.md) — 
@@ -120,6 +127,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vivify](vivify.md) — 
 - [vizier](vizier.md) — 
 - [voc](voc.md) — 声音；呼唤
+- [voice](voice.md) — 
 - [void](void.md) — 
 - [volaemic](volaemic.md) — 
 - [volatilizable](volatilizable.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（113）
+## 相关单词（129）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,8 @@
 | overrun | verb |  | **over** + run |
 | oversea | adj |  | **over** + sea |
 | overtop | verb |  | **over** + top |
+| oversee | verb |  | **over** + see |
+| overdue | adj |  | **over** + due |
 | overcast | noun |  | **over** + cast |
 | overhang | verb |  | **over** + hang |
 | overturn | noun |  | **over** + turn |
@@ -59,6 +61,8 @@
 | overtire | verb |  | **over** + tire |
 | overview | noun |  | **over** + view |
 | overwork | verb |  | **over** + work |
+| override | verb |  | **over** + ride |
+| overhaul | noun |  | **over** + haul |
 | oversight | noun |  | **over** + sight |
 | overeager | adj |  | **over** + eager |
 | overwhelm | noun |  | **over** + whelm |
@@ -81,6 +85,14 @@
 | overspill | noun |  | **over** + spill |
 | overstuff | verb |  | **over** + stuff |
 | overthrow | verb |  | **over** + throw |
+| overreach | verb |  | **over** + reach |
+| overcloud | verb |  | **over** + cloud |
+| overdraft | noun |  | **over** + draft |
+| overdrive | verb |  | **over** + drive |
+| overgrown | adj |  | **over** + grown |
+| overpower | verb |  | **over** + power |
+| overstate | verb |  | **over** + state |
+| overwrite | verb |  | **over** + write |
 | overstress | verb |  | **over** + stress |
 | overstrain | verb |  | **over** + strain |
 | overclothe | verb |  | **over** + clothe |
@@ -93,6 +105,7 @@
 | overpraise | verb |  | **over** + praise |
 | overshadow | verb |  | **over** + shadow |
 | overspread | verb |  | **over** + spread |
+| overmantel | noun |  | **over** + mantel |
 | overstretch | verb |  | **over** + stretch |
 | overexploit | verb |  | **over** + exploit |
 | overachieve | verb |  | **over** + achieve |
@@ -105,6 +118,9 @@
 | overserious | adj |  | **over** + serious |
 | overcareful | adj |  | **over** + careful |
 | overgarment | noun |  | **over** + garment |
+| overjealous | adj |  | **over** + jealous |
+| overprotect | verb |  | **over** + protect |
+| overvaliant | adj |  | **over** + valiant |
 | overabundant | adj |  | **over** + abundant |
 | overdelicate | adj |  | **over** + delicate |
 | overachiever | noun |  | **over** + achiever |

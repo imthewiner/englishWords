@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,11 +20,14 @@
 | supersonic | adj |  | **super** + sonic |
 | superhuman | adj |  | **super** + human |
 | supertonic | noun |  | **super** + tonic |
+| supermodel | noun |  | **super** + model |
 | supernormal | adj |  | **super** + normal |
 | superfatted | adj |  | **super** + fatted |
 | superstring | noun |  | **super** + string |
 | superinfect | verb |  | **super** + infect |
 | supercharge | verb |  | **super** + charge |
+| superimpose | verb |  | **super** + impose |
+| superscribe | verb |  | **super** + scribe |
 | supertwister | noun |  | **super** + twister |
 | supernatural | adj |  | **super** + natural |
 | supersymmetry | noun |  | **super** + symmetry |

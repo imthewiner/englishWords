@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,8 +22,10 @@
 | panorama | n. | 全景；全貌 | **pan** + o + rama |
 | pantheon | n. | 万神殿；众神 | **pan** + the + on |
 | pantropical | adj |  | **pan** + tro + p + ical |
+| pancake | verb |  | **pan** + cake |
 | pandemic | adj. | 大流行的；全球流行的 | **pan** + dem + ic |
 | pantheist | noun |  | **pan** + theist |
+| pansexual | adj |  | **pan** + sexual |
 | pancytopenia | noun |  | **pan** + cyto + penia |
 | panencephalitis | noun |  | **pan** + encephalitis |
 

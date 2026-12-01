@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,7 +29,10 @@
 | electroretinogram | noun |  | **electro** + retino + gram |
 | electrocardiograph | noun |  | **electro** + cardio + graph |
 | electrophoresis | noun |  | **electro** + phoresis |
+| electromagnetic | adj |  | **electro** + magnetic |
 | electrotherapist | noun |  | **electro** + therapist |
+| electrochemistry | noun |  | **electro** + chemistry |
+| electromagnetism | noun |  | **electro** + magnetism |
 
 ## 证据原文
 

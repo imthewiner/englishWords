@@ -13,7 +13,7 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（28）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,17 +27,21 @@
 | interloper | noun |  | **inter** + loper |
 | interbreed | verb |  | **inter** + breed |
 | interfaith | adj |  | **inter** + faith |
+| interstate | adj |  | **inter** + state |
 | interchurch | adj |  | **inter** + church |
 | interdepend | verb |  | **inter** + depend |
 | interchange | verb |  | **inter** + change |
 | intertribal | adj |  | **inter** + tribal |
+| interschool | adj |  | **inter** + school |
 | interlobular | adj |  | **inter** + lobular |
 | interconnect | verb |  | **inter** + connect |
+| intermixture | noun |  | **inter** + mixture |
 | interlanguage | noun |  | **inter** + language |
 | interoperable | adj |  | **inter** + operable |
 | interstratify | verb |  | **inter** + stratify |
 | intercellular | adj |  | **inter** + cellular |
 | interrelation | noun |  | **inter** + relation |
+| interrogation | noun |  | **inter** + rogation |
 | interferometer | noun |  | **inter** + fer + o + meter |
 | intercommunion | noun |  | **inter** + communion |
 | interreflection | noun |  | **inter** + reflection |

@@ -9,15 +9,17 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| holistic | adj |  | hol + **istic** |
 | idealistic | adj |  | ideal + **istic** |
 | cabalistic | adj |  | cabal + **istic** |
 | pugilistic | adj |  | pugil + **istic** |
 | annalistic | adj |  | annal + **istic** |
 | liberalistic | adj |  | liberal + **istic** |
+| naturalistic | adj |  | natural + **istic** |
 | rationalistic | adj |  | rational + **istic** |
 | maternalistic | adj |  | maternal + **istic** |
 | imperialistic | adj |  | imperial + **istic** |

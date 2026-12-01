@@ -13,7 +13,7 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（26）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | depictive | adj |  | depict + **ive** |
 | adjustive |  |  | adjust + **ive** |
 | assertive | adj |  | assert + **ive** |
+| effective | adj |  | effect + **ive** |
+| detective | adj |  | detect + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -33,11 +35,19 @@
 | exploitive | adj |  | exploit + **ive** |
 | possessive | adj |  | possess + **ive** |
 | suggestive | adj |  | suggest + **ive** |
+| corrective | adj |  | correct + **ive** |
+| predictive | noun |  | predict + **ive** |
+| dismissive | adj |  | dismiss + **ive** |
+| assaultive | adj |  | assault + **ive** |
+| exhaustive | adj |  | exhaust + **ive** |
+| protective | adj |  | protect + **ive** |
+| reflective | adj |  | reflect + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | coextensive | adj |  | co + ex + tens + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
 | contrastive | adj |  | contrast + **ive** |
+| prohibitive | adj |  | prohibit + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |

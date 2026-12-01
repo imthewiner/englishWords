@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（84）
+## 相关单词（96）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,10 @@
 | catchment | noun |  | catch + **ment** |
 | remitment | noun |  | remit + **ment** |
 | agreement |  |  | agree + **ment** |
+| embayment | noun |  | em + bay + **ment** |
+| amendment | noun |  | amend + **ment** |
+| placement | noun |  | place + **ment** |
+| statement | noun |  | state + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -59,6 +63,11 @@
 | battlement | noun |  | battle + **ment** |
 | detachment | noun |  | detach + **ment** |
 | internment | noun |  | intern + **ment** |
+| maturement | noun |  | mature + **ment** |
+| betterment | noun |  | better + **ment** |
+| punishment | noun |  | punish + **ment** |
+| secondment | noun |  | second + **ment** |
+| wonderment | noun |  | wonder + **ment** |
 | containment | noun |  | con + tain + **ment** |
 | achievement |  |  | achieve + **ment** |
 | discernment | noun |  | discern + **ment** |
@@ -79,6 +88,8 @@
 | embroilment | noun |  | embroil + **ment** |
 | involvement | noun |  | involve + **ment** |
 | nourishment | noun |  | nourish + **ment** |
+| abandonment |  |  | abandon + **ment** |
+| abolishment |  |  | abolish + **ment** |
 | imprisonment | noun |  | imprison + **ment** |
 | displacement | noun |  | displace + **ment** |
 | bewilderment | noun |  | bewilder + **ment** |
@@ -86,6 +97,7 @@
 | befuddlement | noun |  | befuddle + **ment** |
 | retrenchment | noun |  | retrench + **ment** |
 | underlayment | noun |  | underlay + **ment** |
+| commencement | noun |  | commence + **ment** |
 | disengagement | noun |  | dis + engage + **ment** |
 | disembarkment | noun |  | disembark + **ment** |
 | advertisement |  |  | advertise + **ment** |

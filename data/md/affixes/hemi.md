@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hemicycle | noun |  | **hemi** + cycle |
 | hemiplegic | adj |  | **hemi** + plegic |
+| hemiplegia | noun |  | **hemi** + plegia |
 | hemiepiphyte | noun |  | **hemi** + epiphyte |
 | hemiparasite | noun |  | **hemi** + parasite |
 | hemimetabolic | adj |  | **hemi** + metabolic |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | sheeprun | noun |  | **sheep** + run |
 | sheepfold | noun |  | **sheep** + fold |
 | sheeplike | adj |  | **sheep** + like |
+| sheepshead | noun |  | **sheep** + s + head |
 
 ## 证据原文
 

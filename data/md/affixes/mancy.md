@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | lithomancy | noun |  | litho + **mancy** |
 | chiromancy | noun |  | chiro + **mancy** |
 | hydromancy | noun |  | hydro + **mancy** |
+| necromancy | noun |  | necro + **mancy** |
 | oneiromancy | noun |  | oneiro + **mancy** |
 | rhabdomancy | noun |  | rhabdo + **mancy** |
 

@@ -13,13 +13,14 @@
 3. 拉丁 prae-
 4. 英语 pre-
 
-## 相关单词（39）
+## 相关单词（44）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | prefer | v. | 更喜欢；宁可 | **pre** + fer |
 | premix | noun |  | **pre** + mix |
 | preset | adj |  | **pre** + set |
+| prefix | noun |  | **pre** + fix |
 | predict | v. | 预测 | **pre** + dict |
 | prevent | v. | 阻止；预防 | **pre** + vent |
 | prebend | verb |  | **pre** + bend |
@@ -37,6 +38,8 @@
 | predigest | verb |  | **pre** + digest |
 | preordain | verb |  | **pre** + ordain |
 | prevalent | adj |  | **pre** + valent |
+| premature | adj |  | **pre** + mature |
+| preschool | adj |  | **pre** + school |
 | pretension | verb |  | **pre** + ten + sion |
 | prepossess | verb |  | **pre** + possess |
 | prepuberty | adj |  | **pre** + puberty |
@@ -47,10 +50,12 @@
 | prefixation | noun |  | **pre** + fixation |
 | preexistent | adj |  | **pre** + existent |
 | preconceive | verb |  | **pre** + conceive |
+| preposition | noun |  | **pre** + position |
 | prescription | n. | 处方；规定 | **pre** + script + ion |
 | presentiment | noun |  | **pre** + sentiment |
 | preoperative | adj |  | **pre** + operative |
 | prerequisite | adj |  | **pre** + requisite |
+| predetermine | verb |  | **pre** + determine |
 | preordination | noun |  | **pre** + ordination |
 | predetermined | verb |  | **pre** + determined |
 | prefabrication | noun |  | **pre** + fabrication |

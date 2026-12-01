@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| otoplasty | noun |  | oto + **plasty** |
 | autoplasty | noun |  | auto + **plasty** |
 | angioplasty | noun |  | angio + **plasty** |
 | neuroplasty | noun |  | neuro + **plasty** |

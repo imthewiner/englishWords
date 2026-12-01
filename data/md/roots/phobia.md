@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,9 @@
 | cyberphobia | noun |  | cyber + **phobia** |
 | phonophobia | noun |  | phono + **phobia** |
 | hypnophobia | noun |  | hypno + **phobia** |
+| agoraphobia |  |  | agora + **phobia** |
 | ailurophobia | noun |  | ailuro + **phobia** |
+| entomophobia | noun |  | entomo + **phobia** |
 
 ## 证据原文
 

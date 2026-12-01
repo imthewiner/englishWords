@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（43）
+## 相关单词（52）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,9 @@
 | plumbous | adj |  | plumb + **ous** |
 | ichorous | adj |  | ichor + **ous** |
 | venomous | adj |  | venom + **ous** |
+| humorous | adj |  | humor + **ous** |
+| spermous | adj |  | sperm + **ous** |
+| feverous | adj |  | fever + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -42,6 +45,8 @@
 | poisonous | adj |  | poison + **ous** |
 | spiritous | adj |  | spirit + **ous** |
 | sulfurous | adj |  | sulfur + **ous** |
+| cancerous | adj |  | cancer + **ous** |
+| cankerous | adj |  | canker + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -55,10 +60,14 @@
 | dimorphous | adj |  | di + morph + **ous** |
 | thunderous | adj |  | thunder + **ous** |
 | treasonous | adj |  | treason + **ous** |
+| scandalous | adj |  | scandal + **ous** |
+| slumberous | adj |  | slumber + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 | collagenous | adj |  | collagen + **ous** |
+| mountainous | adj |  | mountain + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
+| slaughterous | adj |  | slaughter + **ous** |
 | monocotyledonous |  |  | mono + cotyledon + **ous** |
 
 ## 证据原文

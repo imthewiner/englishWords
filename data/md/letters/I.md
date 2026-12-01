@@ -33,6 +33,7 @@
 - [iatrics](iatrics.md) — 
 - [iatro](iatro.md) — 
 - [iatry](iatry.md) — 
+- [ice](ice.md) — 
 - [ichor](ichor.md) — 
 - [ichthyo](ichthyo.md) — 
 - [icono](icono.md) — 
@@ -51,12 +52,14 @@
 - [illegal](illegal.md) — 
 - [illion](illion.md) — 
 - [illusion](illusion.md) — 
+- [image](image.md) — 
 - [imburse](imburse.md) — 
 - [imide](imide.md) — 
 - [imitable](imitable.md) — 
 - [imitative](imitative.md) — 
 - [immaterial](immaterial.md) — 
 - [immature](immature.md) — 
+- [immediate](immediate.md) — 
 - [imminent](imminent.md) — 
 - [immoderate](immoderate.md) — 
 - [immodest](immodest.md) — 
@@ -70,6 +73,7 @@
 - [impeach](impeach.md) — 
 - [impenetrable](impenetrable.md) — 
 - [impenitent](impenitent.md) — 
+- [imperative](imperative.md) — 
 - [imperial](imperial.md) — 
 - [impermeable](impermeable.md) — 
 - [imperturbable](imperturbable.md) — 
@@ -77,8 +81,10 @@
 - [implausible](implausible.md) — 
 - [implement](implement.md) — 
 - [import](import.md) — 
+- [impose](impose.md) — 
 - [impossible](impossible.md) — 
 - [impregnated](impregnated.md) — 
+- [impress](impress.md) — 
 - [imprison](imprison.md) — 
 - [improbable](improbable.md) — 
 - [improper](improper.md) — 
@@ -106,6 +112,7 @@
 - [individualistic](individualistic.md) — 
 - [indulgence](indulgence.md) — 
 - [indulgent](indulgent.md) — 
+- [industrial](industrial.md) — 
 - [industrialised](industrialised.md) — 
 - [industrialized](industrialized.md) — 
 - [inebriated](inebriated.md) — 
@@ -116,11 +123,13 @@
 - [inexpedient](inexpedient.md) — 
 - [inexplicit](inexplicit.md) — 
 - [inexpressive](inexpressive.md) — 
+- [infant](infant.md) — 
 - [infect](infect.md) — 
 - [infection](infection.md) — 
 - [infer](infer.md) — 
 - [infestation](infestation.md) — 
 - [inform](inform.md) — 
+- [information](information.md) — 
 - [infra](infra.md) — 
 - [inhabit](inhabit.md) — 
 - [inharmonious](inharmonious.md) — 
@@ -134,6 +143,8 @@
 - [injector](injector.md) — 
 - [injudicious](injudicious.md) — 
 - [injurious](injurious.md) — 
+- [ink](ink.md) — 
+- [inner](inner.md) — 
 - [innovation](innovation.md) — 
 - [innumerable](innumerable.md) — 
 - [inopportune](inopportune.md) — 
@@ -169,6 +180,7 @@
 - [integument](integument.md) — 
 - [intellectual](intellectual.md) — 
 - [intemperate](intemperate.md) — 
+- [intent](intent.md) — 
 - [inter](inter.root.md) — 
 - [interaction](interaction.md) — 
 - [interchangeable](interchangeable.md) — 
@@ -209,4 +221,5 @@
 - [isometric](isometric.md) — 
 - [isotherm](isotherm.md) — 
 - [ist](ist.root.md) — 
+- [itch](itch.md) — 
 - [iteration](iteration.md) — 

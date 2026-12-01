@@ -30,7 +30,9 @@
 
 ## 以该字母开头的词根
 
+- [oar](oar.md) — 
 - [oarsman](oarsman.md) — 
+- [oat](oat.md) — 
 - [obi](obi.md) — 
 - [object](object.md) — 
 - [objectionable](objectionable.md) — 
@@ -39,6 +41,7 @@
 - [obligation](obligation.md) — 
 - [obliging](obliging.md) — 
 - [oblong](oblong.md) — 
+- [obsequious](obsequious.md) — 
 - [observing](observing.md) — 
 - [obsessional](obsessional.md) — 
 - [obsolete](obsolete.md) — 
@@ -47,6 +50,7 @@
 - [occult](occult.md) — 
 - [occupied](occupied.md) — 
 - [occupy](occupy.md) — 
+- [ocean](ocean.md) — 
 - [ochlo](ochlo.md) — 
 - [oct](oct.md) — 
 - [octa](octa.md) — 
@@ -70,6 +74,7 @@
 - [official](official.md) — 
 - [often](often.md) — 
 - [ohm](ohm.md) — 
+- [oil](oil.md) — 
 - [ol](ol.md) — 
 - [olatry](olatry.md) — 
 - [old](old.md) — 
@@ -79,6 +84,7 @@
 - [olive](olive.md) — 
 - [omphalo](omphalo.md) — 
 - [onan](onan.md) — 
+- [one](one.md) — 
 - [oneir](oneir.md) — 
 - [oneiro](oneiro.md) — 
 - [onomato](onomato.md) — 
@@ -111,10 +117,14 @@
 - [ordain](ordain.md) — 
 - [order](order.md) — 
 - [ordination](ordination.md) — 
+- [organ](organ.md) — 
 - [organization](organization.md) — 
+- [organize](organize.md) — 
+- [orient](orient.md) — 
 - [oriental](oriental.md) — 
 - [orientate](orientate.md) — 
 - [orientation](orientation.md) — 
+- [original](original.md) — 
 - [ornamental](ornamental.md) — 
 - [ornate](ornate.md) — 
 - [ornitho](ornitho.md) — 
@@ -132,10 +142,13 @@
 - [oto](oto.root.md) — 
 - [out](out.root.md) — 
 - [outdoors](outdoors.md) — 
+- [outer](outer.md) — 
 - [outgo](outgo.md) — 
 - [outland](outland.md) — 
 - [outrage](outrage.md) — 
+- [outrageous](outrageous.md) — 
 - [outward](outward.md) — 
+- [oven](oven.md) — 
 - [over](over.root.md) — 
 - [overbearing](overbearing.md) — 
 - [overlord](overlord.md) — 
@@ -148,6 +161,7 @@
 - [ovulation](ovulation.md) — 
 - [owl](owl.md) — 
 - [owner](owner.md) — 
+- [ox](ox.md) — 
 - [oxy](oxy.root.md) — 
 - [oxygen](oxygen.md) — 
 - [oxygenated](oxygenated.md) — 

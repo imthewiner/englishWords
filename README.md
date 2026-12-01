@@ -3,7 +3,8 @@
 一个可交互的英语词源知识库：**从 26 个字母，到词根，再到单词**。
 每条词源都附有抓取留存的外文原文、来源站点与可核对链接；中文叙述只转述这些原文，不自行编造。
 
-- 规模：26 个字母 · 67 个词根 · 20 个前缀 · 16 个后缀 · 285 个单词 · 152 条原文依据
+- 规模：26 个字母 · 5,570 个词根 · 455 个前缀 · 390 个后缀 · 11,766 个单词 · 53,455 条探源记录 · 210 条原文依据
+- 覆盖：WordNet 3.0 词表 68,251 词中 **11,766 词可分解入词族（17.2%）**，其余作词源探源展示（未收录原因见 [data/reports/uncaptured.md](data/reports/uncaptured.md)）
 - 数据：SQLite 数据库 + Markdown 文档（同一份数据的两套交付）
 - 前端：原生 HTML/CSS/JS，无构建步骤，桌面与手机自适应
 - 后端：FastAPI，前台只读、后台可写，前后端通过 JSON API 完全分离
@@ -75,6 +76,8 @@ englishWords/
 │  ├─ publish_templates.py      # 按词缀型模板补词素并发布
 │  ├─ publish_etym_compose.py   # 按「词源构词式全等」发布（原文 A + B 与切分逐段一致）
 │  ├─ blocked_breakdown.py      # 模板词挡下原因分桶
+│  ├─ uncaptured_report.py      # 未收录原因五类分类报告（→ data/reports/）
+│  ├─ verify_export.py          # 全量导出 + 计数核对 + 20 条切分抽检
 │  ├─ dp_sim.py                 # DP 切分模拟（--db 可指向旧库对比）
 │  ├─ validate_parts.py         # word_parts 与 entries 的角色一致性校验
 │  ├─ diff_word_parts.py        # 两版库逐行比 word_parts / words
@@ -114,7 +117,7 @@ englishWords/
    所有单词的「前缀 / 词根 / 后缀 / 连接成分」拼接必须与拼写完全一致，否则构建退出。
    这是词根金色高亮、逐段点击展开的前提。
 
-> 数据边界：只收可查证的拉丁/希腊词源词汇，不处理民间词源；不追求覆盖全部英语单词。
+> 数据边界：只收有原文可查证的词源，不处理民间词源。**「收录所有单词」指每个词都有归属，不等于每个词都能分解**：68,251 词里约八成不是词根词缀结构，只能作词源探源展示，不进词族（详见 [data/reports/uncaptured.md](data/reports/uncaptured.md)）。
 
 ---
 
@@ -348,6 +351,44 @@ python scripts/publish_etym_compose.py --apply       # 备份 → 写库 → 导
 - 缺部件按位置补条目，`extra_json.provenance=etymology_expression`，允许 `df=1`。
 - 每条发布写 `admin_log(action='words.publish_etym_compose')`，并记 `research.note = evidence:etym_compose | quote: <词源首句>`，可逐条回溯。
 
+### 收录上限与未收录原因（DXK-73 收口）
+
+当前口径与覆盖率：
+
+| 项 | 值 |
+|---|---:|
+| 目标词表 `data/wordlists/master.txt` | 68,251 |
+| 已进 `words` | **11,766（17.2%）** |
+| 切分缺失 / 空 `morphemes_json` | 0 / 0 |
+| `entries` | 6,441（455 前缀 / 5,570 根 / 390 后缀 + 26 字母） |
+| `word_parts` | 24,035 行 |
+
+三条可发布口径（缺一不发）：
+
+1. **词缀型模板**（`_work/tpl_affix.jsonl`）：模板部件拼接全等，部件全在 `entries`；
+2. **词源构词式全等**：`etymology_en` 原文写出的 `A + B` 拼接全等，且与 DP 切分逐段一致；
+3. **原文连字符写法 + 结构门**：词根以 `-rog-`/`rog-` 形式出现在原文，过拼接、root、残留、锚定、整词祖先门。
+
+未收录 56,485 词的原因分布（`python scripts/uncaptured_report.py` 生成）：
+
+| 原因 | 词数 | 说明 |
+|---|---:|---|
+| `no_etymology` | 14,704 | 无原文：14,512 词从未抓取、192 词原文为空 |
+| `etymology_junk` | 3,358 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
+| `no_morpheme` | 7,380 | 有模板/构词式，但部件在 `entries` 里没有；7,137 词只缺 1 个部件 |
+| `structure_fail` | 3,294 | 切分成立但过不了门（2,626 复合型政策、481 整词祖先、160 无 root、19 其它） |
+| `dp_only` | 27,745 | 无模板/构词式证据，只能 DP 猜；其中 411 词零残留且结构门全过 |
+| 可发未发 | 4 | 证据门全过但未写入 `words`（`abnormal`、`adduction`、`anteater`、`tintometer`） |
+
+**为什么封顶在 17.2%**：`dp_only` 的零残留池 40 条抽检错切率 **25%**（DXK-72），再往下扩只能靠猜；`no_etymology` 的 1.45 万词连原文都没有。硬把剩余词塞进词族会污染词根高亮与词族关系。**结论：约八成英语单词只能作词源探源展示，不进词族。**这不是未完成，是英语构词事实。
+
+导出与校验：
+
+```powershell
+python scripts/uncaptured_report.py   # 未收录原因报告 → data/reports/uncaptured.json + .md
+python scripts/verify_export.py       # 全量导出 + 索引/草稿/信息源计数核对 + 20 条切分抽检
+```
+
 ---
 
 ## 十一、前端与后端分开部署
@@ -374,6 +415,7 @@ python scripts/publish_etym_compose.py --apply       # 备份 → 写库 → 导
 
 - Etymonline 直连被 Cloudflare 403，一手来源统一用 Wiktionary，字母史辅以 Wikipedia；
 - 无 OED / Merriam-Webster 授权数据，因此现状是「社区来源 + 显式非官方标注」，不是官方词典；
-- 词源覆盖 67 个核心词根，不是全部印欧词根；
+- 词素库 6,441 条（5,570 词根 + 455 前缀 + 390 后缀 + 26 字母），不是全部印欧词根；
+- 单词覆盖率 17.2%（11,766 / 68,251）：剩余词约八成不是词根词缀结构，只能作探源展示，不进词族；
 - 网络探源依赖 Wiktionary 页面质量，机器切分只表示匹配程度，需后台审核后进入词族；
 - 未配置 AI 时中文摘要为空，这是刻意的「不编造」默认。

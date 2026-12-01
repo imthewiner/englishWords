@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（83）
+## 相关单词（100）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,12 +32,18 @@
 | reaction | noun |  | react + **ion** |
 | fruition | noun |  | fruit + **ion** |
 | vexation | noun |  | vex + **ation** |
+| adoption |  |  | adopt + **ion** |
+| fixation | noun |  | fix + **ation** |
 | formation | noun |  | form + **ation** |
 | abruption |  |  | abrupt + **ion** |
 | direction | noun |  | direct + **ion** |
 | addiction |  |  | addict + **ion** |
 | affection | noun |  | affect + **ion** |
 | depiction | noun |  | depict + **ion** |
+| infection | noun |  | infect + **ion** |
+| objection | noun |  | object + **ion** |
+| intention | noun |  | intent + **ion** |
+| selection | noun |  | select + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
 | pretension | verb |  | pre + ten + **sion** |
 | expression | noun |  | express + **ion** |
@@ -57,6 +63,14 @@
 | corruption | noun |  | corrupt + **ion** |
 | possession | noun |  | possess + **ion** |
 | suggestion | noun |  | suggest + **ion** |
+| projection | noun |  | project + **ion** |
+| collection | noun |  | collect + **ion** |
+| depression | noun |  | depress + **ion** |
+| exhaustion | noun |  | exhaust + **ion** |
+| impression | noun |  | impress + **ion** |
+| protection | noun |  | protect + **ion** |
+| reflection | noun |  | reflect + **ion** |
+| visitation | noun |  | visit + **ation** |
 | suppression | noun |  | sup + pres + **sion** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | occultation | noun |  | occult + **ation** |
@@ -76,6 +90,8 @@
 | lamentation | noun |  | lament + **ation** |
 | oxygenation | noun |  | oxygen + **ation** |
 | publication | noun |  | public + **ation** |
+| information | noun |  | inform + **ation** |
+| deportation |  |  | deport + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | hypertension | noun |  | hyper + ten + **sion** |
 | confirmation | noun |  | confirm + **ation** |
@@ -98,6 +114,7 @@
 | deconstruction | noun |  | deconstruct + **ion** |
 | implementation | noun |  | implement + **ation** |
 | experimentation | noun |  | experiment + **ation** |
+| supplementation | noun |  | supplement + **ation** |
 | misrepresentation | noun |  | misrepresent + **ation** |
 | misinterpretation | noun |  | misinterpret + **ation** |
 

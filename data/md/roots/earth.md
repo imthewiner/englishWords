@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | earthlike | adj |  | **earth** + like |
 | earthwork | noun |  | **earth** + work |
 | earthworm | noun |  | **earth** + worm |
+| earthball | noun |  | **earth** + ball |
 | earthbound | adj |  | **earth** + bound |
 
 ## 证据原文

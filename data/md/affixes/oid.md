@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | dendroid | adj |  | dendr + **oid** |
 | mucinoid | adj |  | mucin + **oid** |
 | ammonoid | noun |  | ammon + **oid** |
+| sinusoid | noun |  | sinus + **oid** |
 | polyploid | adj |  | poly + pl + **oid** |
 
 ## 证据原文

@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（32）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@
 | microbiologist | noun |  | **micro** + bio + log + ist |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microfossil | noun |  | **micro** + fossil |
+| microsecond | noun |  | **micro** + second |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |
 | microcephaly | noun |  | **micro** + cephaly |
 | microcircuit | noun |  | **micro** + circuit |

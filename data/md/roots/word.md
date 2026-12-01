@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,9 @@
 | wordplay | noun |  | **word** + play |
 | buzzword | noun |  | buzz + **word** |
 | foreword | noun |  | fore + **word** |
+| password | noun |  | pass + **word** |
+| loanword | noun |  | loan + **word** |
+| wordfinder | noun |  | **word** + finder |
 
 ## 证据原文
 

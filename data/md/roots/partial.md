@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | partially | adv |  | **partial** + ly |
+| impartial | adj |  | im + **partial** |
 | partialness | noun |  | **partial** + ness |
 
 ## 证据原文

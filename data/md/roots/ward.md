@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | seaward | adj |  | sea + **ward** |
 | skyward | adv |  | sky + **ward** |
 | landward | adj |  | land + **ward** |
+| wardrobe | noun |  | **ward** + robe |
 | homeward | adv |  | home + **ward** |
 | sideward | adj |  | side + **ward** |
 | downward | adj |  | down + **ward** |

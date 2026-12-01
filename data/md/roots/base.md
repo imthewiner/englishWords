@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | baseless | adj |  | **base** + less |
 | basement | noun |  | **base** + ment |
 | baseness | noun |  | **base** + ness |
+| baseball | noun |  | **base** + ball |
 | baseboard | noun |  | **base** + board |
 
 ## 证据原文

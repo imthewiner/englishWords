@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（112）
+## 相关单词（143）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | mixed | verb |  | mix + **ed** |
 | vexed | adj |  | vex + **ed** |
 | eared | adj |  | ear + **ed** |
+| jawed | adj |  | jaw + **ed** |
 | tusked | adj |  | tusk + **ed** |
 | haired | adj |  | hair + **ed** |
 | flawed | adj |  | flaw + **ed** |
@@ -48,6 +49,13 @@
 | tailed | verb |  | tail + **ed** |
 | wanted | verb |  | want + **ed** |
 | wooded | adj |  | wood + **ed** |
+| combed | adj |  | comb + **ed** |
+| booted | adj |  | boot + **ed** |
+| cusped | adj |  | cusp + **ed** |
+| lifted | verb |  | lift + **ed** |
+| pissed | verb |  | piss + **ed** |
+| stewed | adj |  | stew + **ed** |
+| suited | adj |  | suit + **ed** |
 | relaxed | adj |  | relax + **ed** |
 | planted | verb |  | plant + **ed** |
 | crowned | adj |  | crown + **ed** |
@@ -75,6 +83,13 @@
 | toothed | adj |  | tooth + **ed** |
 | trained | verb |  | train + **ed** |
 | watered | adj |  | water + **ed** |
+| clouded | adj |  | cloud + **ed** |
+| stacked | adj |  | stack + **ed** |
+| bearded | noun |  | beard + **ed** |
+| drained | adj |  | drain + **ed** |
+| fevered | adj |  | fever + **ed** |
+| frosted | adj |  | frost + **ed** |
+| sugared | adj |  | sugar + **ed** |
 | mannered | adj |  | manner + **ed** |
 | weaponed | adj |  | weapon + **ed** |
 | wretched | adj |  | wretch + **ed** |
@@ -93,6 +108,12 @@
 | forested | adj |  | forest + **ed** |
 | membered | adj |  | member + **ed** |
 | timbered | adj |  | timber + **ed** |
+| battered | verb |  | batter + **ed** |
+| bottomed | adj |  | bottom + **ed** |
+| jiggered | adj |  | jigger + **ed** |
+| laureled | verb |  | laurel + **ed** |
+| throated | adj |  | throat + **ed** |
+| unveiled | verb |  | un + veil + **ed** |
 | garmented | adj |  | garment + **ed** |
 | ungrasped | adj |  | ungrasp + **ed** |
 | benighted | adj |  | benight + **ed** |
@@ -105,12 +126,18 @@
 | connected | verb |  | connect + **ed** |
 | unuttered | adj |  | un + utter + **ed** |
 | whiskered | adj |  | whisker + **ed** |
+| abandoned |  |  | abandon + **ed** |
+| blackened | verb |  | blacken + **ed** |
+| checkered | adj |  | checker + **ed** |
+| processed | verb |  | process + **ed** |
+| slippered | adj |  | slipper + **ed** |
 | vestmented | adj |  | vestment + **ed** |
 | accredited |  |  | accredit + **ed** |
 | gauntleted | adj |  | gauntlet + **ed** |
 | forehanded | adj |  | forehand + **ed** |
 | abstracted |  |  | abstract + **ed** |
 | backhanded | adj |  | back + hand + **ed** |
+| shamefaced | adj |  | shame + fac + **ed** |
 | introverted | adj |  | introvert + **ed** |
 | varicolored | adj |  | vari + color + **ed** |
 | foresighted | adj |  | fore + sight + **ed** |
@@ -121,8 +148,12 @@
 | petticoated | adj |  | petticoat + **ed** |
 | alligatored |  |  | alligator + **ed** |
 | pantalooned | adj |  | pantaloon + **ed** |
+| extraverted | adj |  | extravert + **ed** |
+| extroverted | verb |  | extrovert + **ed** |
+| splayfooted | adj |  | splay + foot + **ed** |
 | accomplished |  |  | accomplish + **ed** |
 | habilimented | adj |  | habiliment + **ed** |
+| crackbrained | adj |  | crack + brain + **ed** |
 | disinterested | adj |  | disinterest + **ed** |
 | unprecedented | adj |  | un + precedent + **ed** |
 

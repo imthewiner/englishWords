@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | anglophile | adj |  | anglo + **phile** |
 | technophile | noun |  | techno + **phile** |
 | myrmecophile | noun |  | myrmeco + **phile** |
+| thermoacidophile | noun |  | thermo + acid + o + **phile** |
 
 ## 证据原文
 

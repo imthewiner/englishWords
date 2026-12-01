@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（116）
+## 相关单词（158）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | capable | adj. | 有能力的 | cap + **able** |
 | legible | adj. | 可读的；清晰的 | leg + **ible** |
 | eatable | noun |  | eat + **able** |
+| taxable | adj |  | tax + **able** |
 | portable | adj. | 便携的 | port + **able** |
 | flexible | adj |  | flex + **ible** |
 | bearable | adj |  | bear + **able** |
@@ -47,6 +48,15 @@
 | undoable | adj |  | undo + **able** |
 | viewable | adj |  | view + **able** |
 | voidable | adj |  | void + **able** |
+| passable | adj |  | pass + **able** |
+| cashable | adj |  | cash + **able** |
+| chewable |  |  | chew + **able** |
+| killable | adj |  | kill + **able** |
+| meltable | adj |  | melt + **able** |
+| rateable | adj |  | rate + **able** |
+| sellable | adj |  | sell + **able** |
+| singable | adj |  | sing + **able** |
+| sinkable | adj |  | sink + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -72,6 +82,17 @@
 | miserable | adj |  | miser + **able** |
 | thinkable | noun |  | think + **able** |
 | utterable | adj |  | utter + **able** |
+| allowable | adj |  | allow + **able** |
+| heritable | adj |  | herit + **able** |
+| teachable | adj |  | teach + **able** |
+| touchable | adj |  | touch + **able** |
+| adoptable |  |  | adopt + **able** |
+| amendable | adj |  | amend + **able** |
+| avoidable | noun |  | avoid + **able** |
+| placeable | adj |  | place + **able** |
+| reachable | noun |  | reach + **able** |
+| severable | adj |  | sever + **able** |
+| stainable | adj |  | stain + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -91,6 +112,19 @@
 | lamentable | adj |  | lament + **able** |
 | marketable | adj |  | market + **able** |
 | reasonable | adj |  | reason + **able** |
+| preferable | adj |  | prefer + **able** |
+| manageable | adj |  | manage + **able** |
+| bridgeable | adj |  | bridge + **able** |
+| employable | noun |  | employ + **able** |
+| governable | adj |  | govern + **able** |
+| honourable | adj |  | honour + **able** |
+| impassable | adj |  | im + pass + **able** |
+| perishable | adj |  | perish + **able** |
+| pocketable | adj |  | pocket + **able** |
+| punishable | adj |  | punish + **able** |
+| redeemable | noun |  | redeem + **able** |
+| shrinkable | adj |  | shrink + **able** |
+| unsinkable | adj |  | un + sink + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -113,6 +147,10 @@
 | treasonable | adj |  | treason + **able** |
 | unbreakable | noun |  | un + break + **able** |
 | unthinkable | adj |  | un + think + **able** |
+| abolishable |  |  | abolish + **able** |
+| fashionable | noun |  | fashion + **able** |
+| serviceable | adj |  | service + **able** |
+| unreachable | adj |  | un + reach + **able** |
 | transferable | adj |  | transfer + **able** |
 | compressible | adj |  | compress + **ible** |
 | positionable | adj |  | position + **able** |
@@ -122,6 +160,8 @@
 | protractible | adj |  | protract + **ible** |
 | unattainable | adj |  | un + attain + **able** |
 | unsufferable | adj |  | un + suffer + **able** |
+| unattackable | adj |  | un + attack + **able** |
+| unbridgeable | adj |  | un + bridge + **able** |
 | incombustible | adj |  | in + combust + **ible** |
 | interpretable | adj |  | interpret + **able** |
 | challengeable | adj |  | challenge + **able** |
@@ -129,9 +169,11 @@
 | sacrificeable | adj |  | sacrifice + **able** |
 | indiscernible | adj |  | in + discern + **ible** |
 | knowledgeable | noun |  | knowledge + **able** |
+| companionable | adj |  | companion + **able** |
 | comprehendible | adj |  | comprehend + **ible** |
 | accomplishable |  |  | accomplish + **able** |
 | unquestionable | adj |  | un + question + **able** |
+| understandable | adj |  | understand + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

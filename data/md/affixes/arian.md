@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sectarian | noun |  | sect + **arian** |
 | parliamentarian | noun |  | parliament + **arian** |
+| antiestablishmentarianism | noun |  | anti + establishment + **arian** + ism |
 
 ## 证据原文
 

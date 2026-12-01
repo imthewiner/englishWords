@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | geophyte | noun |  | geo + **phyte** |
 | zoophyte | noun |  | zoo + **phyte** |
 | epiphyte | noun |  | epi + **phyte** |
+| neophyte | noun |  | neo + **phyte** |
 | autophyte | noun |  | auto + **phyte** |
 | holophyte | noun |  | holo + **phyte** |
 | xerophyte | noun |  | xero + **phyte** |

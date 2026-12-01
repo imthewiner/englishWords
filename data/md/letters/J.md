@@ -25,28 +25,46 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 
 ## 以该字母开头的词根
 
+- [jack](jack.md) — 
 - [jackanape](jackanape.md) — 
+- [jacket](jacket.md) — 
+- [jade](jade.md) — 
+- [jail](jail.md) — 
 - [jake](jake.md) — 
+- [jam](jam.md) — 
 - [jar](jar.md) — 
+- [jaw](jaw.md) — 
 - [jay](jay.md) — 
+- [jealous](jealous.md) — 
 - [ject](ject.md) — 投；掷
 - [jejune](jejune.md) — 
 - [jejuno](jejuno.md) — 
 - [jest](jest.md) — 
+- [jet](jet.md) — 
+- [jewel](jewel.md) — 
 - [jig](jig.md) — 
+- [jigger](jigger.md) — 
 - [jihad](jihad.md) — 
+- [jitter](jitter.md) — 
+- [job](job.md) — 
 - [join](join.md) — 
 - [joiner](joiner.md) — 
+- [joint](joint.md) — 
 - [jointed](jointed.md) — 
 - [joke](joke.md) — 
 - [jolt](jolt.md) — 
 - [journalist](journalist.md) — 
+- [journey](journey.md) — 
 - [jove](jove.md) — 
 - [jovial](jovial.md) — 
 - [joy](joy.md) — 
+- [joyful](joyful.md) — 
+- [joyous](joyous.md) — 
 - [jug](jug.md) — 
+- [jump](jump.md) — 
 - [junction](junction.md) — 
 - [juridic](juridic.md) — 
 - [jurisprudential](jurisprudential.md) — 
+- [jury](jury.md) — 
 - [just](just.md) — 
 - [justified](justified.md) — 

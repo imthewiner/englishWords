@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | geotropism | noun |  | geo + **tro** + p + ism |
 | pantropical | adj |  | pan + **tro** + p + ical |
 | spectrograph |  |  | spec + **tro** + graph |
+| somatotropin | noun |  | somato + **tro** + pin |
 
 ## 证据原文
 

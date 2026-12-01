@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | transferor | noun |  | **transfer** + or |
 | transferable | adj |  | **transfer** + able |
+| transferability | noun |  | **transfer** + ability |
 
 ## 证据原文
 

@@ -1,0 +1,24 @@
+# 词根 trap
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（4）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| entrap | verb |  | en + **trap** |
+| claptrap | noun |  | clap + **trap** |
+| mousetrap | noun |  | mouse + **trap** |
+| deathtrap | noun |  | death + **trap** |
+
+## 证据原文
+
+> （未抓取到）
+

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,8 +20,11 @@
 | nobelium | noun |  | nobel + **ium** |
 | seaborgium | noun |  | seaborg + **ium** |
 | meitnerium | noun |  | meitner + **ium** |
+| ununhexium | noun |  | un + un + hex + **ium** |
+| epithelium | noun |  | epi + thel + **ium** |
 | einsteinium | noun |  | einstein + **ium** |
 | roentgenium | noun |  | roentgen + **ium** |
+| ununpentium | noun |  | un + un + pent + **ium** |
 | rutherfordium | noun |  | rutherford + **ium** |
 
 ## 证据原文

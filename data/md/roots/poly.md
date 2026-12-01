@@ -13,7 +13,7 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（42）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | polyuria | noun |  | **poly** + uria |
 | polygamy | noun |  | **poly** + gamy |
 | polygene | noun |  | **poly** + gene |
+| polyfoam | noun |  | **poly** + foam |
 | polyphone | noun |  | **poly** + phon + e |
 | polyester | noun |  | **poly** + e + ster |
 | polyploid | adj |  | **poly** + pl + oid |
@@ -32,6 +33,7 @@
 | copolymer | noun |  | co + **poly** + m + er |
 | polyphase | adj |  | **poly** + ph + ase |
 | polygenic | adj |  | **poly** + genic |
+| polyamide | noun |  | **poly** + amide |
 | polysemous | adj |  | **poly** + sem + ous |
 | polybutene | noun |  | **poly** + bu + ten + e |
 | polytheism | n. | 多神教；多神论 | **poly** + the + ism |
@@ -53,6 +55,7 @@
 | polytheist | noun |  | **poly** + theist |
 | polyvalence | noun |  | **poly** + valence |
 | polyvalency | noun |  | **poly** + valency |
+| polydactyly | noun |  | **poly** + dactyly |
 | polyoestrous | adj |  | **poly** + oestrous |
 | polyethylene | noun |  | **poly** + ethylene |
 | polymyositis | noun |  | **poly** + myositis |

@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | however | adv |  | how + **ever** |
 | forever | adv |  | for + **ever** |
 | evermore | adv |  | **ever** + more |
+| wheresoever | conj |  | where + so + **ever** |
+| whatever | noun |  | what + **ever** |
 
 ## 证据原文
 

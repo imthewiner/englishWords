@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | multiform | adj |  | **multi** + form |
+| multiplex | adj |  | **multi** + plex |
 | multimedia | noun |  | **multi** + media |
 | multistage | adj |  | **multi** + stage |
+| multicolor |  |  | **multi** + color |
+| multistory | adj |  | **multi** + story |
 | multinomial | adj |  | **multi** + nomial |
 | multicolour | adj |  | **multi** + colour |
 | multiracial | adj |  | **multi** + racial |
@@ -27,6 +30,7 @@
 | multivitamin | adj |  | **multi** + vitamin |
 | multicellular | noun |  | **multi** + cellular |
 | multinucleate | adj |  | **multi** + nucleate |
+| multicultural | adj |  | **multi** + cultural |
 | multiprocessing | noun |  | **multi** + processing |
 | multiprogramming | noun |  | **multi** + programming |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | neurosarcoma | noun |  | **neuro** + sarcoma |
 | neurohormone | noun |  | **neuro** + hormone |
 | neurosurgery | noun |  | **neuro** + surgery |
+| neurosurgeon | noun |  | **neuro** + surgeon |
 | neurolinguist | noun |  | **neuro** + linguist |
 | neuropsychological | adj |  | **neuro** + psychological |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | fourfold | adj |  | **four** + fold |
 | foursome | noun |  | **four** + some |
 | fourteen | noun |  | **four** + teen |
+| fourpenny | adj |  | **four** + penny |
 
 ## 证据原文
 

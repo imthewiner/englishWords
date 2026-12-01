@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | genetically | adv |  | **genetic** + ally |
 | androgenetic | adj |  | andro + **genetic** |
 | phylogenetic | adj |  | phylo + **genetic** |
+| cyanogenetic | adj |  | cyano + **genetic** |
 | psychogenetic | adj |  | psycho + **genetic** |
 | blastogenetic | adj |  | blasto + **genetic** |
 

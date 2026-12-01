@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | paying | verb |  | **pay** + ing |
 | payment | name |  | **pay** + ment |
 | payload | noun |  | **pay** + load |
+| payroll | noun |  | **pay** + roll |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | hipster | noun |  | hip + **ster** |
 | mobster | noun |  | mob + **ster** |
 | oldster | noun |  | old + **ster** |
+| shyster | noun |  | shy + **ster** |
 | roadster | noun |  | road + **ster** |
 | songster | noun |  | song + **ster** |
 | seamster | noun |  | seam + **ster** |
@@ -25,6 +26,8 @@
 | maltster | noun |  | malt + **ster** |
 | gangster | verb |  | gang + **ster** |
 | spinster | noun |  | spin + **ster** |
+| pollster | noun |  | poll + **ster** |
+| teamster | noun |  | team + **ster** |
 | polyester | noun |  | poly + e + **ster** |
 | throwster | noun |  | throw + **ster** |
 | trickster | noun |  | trick + **ster** |

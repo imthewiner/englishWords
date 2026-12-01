@@ -13,10 +13,11 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（78）
+## 相关单词（85）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| deice | verb |  | **de** + ice |
 | deduct | v. | 扣除；减去 | **de** + duct |
 | demean | verb |  | **de** + mean |
 | debase | verb |  | **de** + base |
@@ -26,6 +27,7 @@
 | dethaw | verb |  | **de** + thaw |
 | debark | verb |  | **de** + bark |
 | debone | verb |  | **de** + bone |
+| detick | verb |  | **de** + tick |
 | deposit | n./v. | 存款；放置 | **de** + posit |
 | declare | v. | 宣布；声明 | **de** + clar + e |
 | detrain | verb |  | **de** + train |
@@ -33,6 +35,9 @@
 | decrypt | verb |  | **de** + crypt |
 | degauss | verb |  | **de** + gauss |
 | demerit | verb |  | **de** + merit |
+| defrock | verb |  | **de** + frock |
+| defrost | verb |  | **de** + frost |
+| delouse | verb |  | **de** + louse |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |
@@ -43,6 +48,8 @@
 | depilous | adj |  | **de** + pilous |
 | denazify | verb |  | **de** + nazi + fy |
 | decouple | verb |  | **de** + couple |
+| degrease | verb |  | **de** + grease |
+| dethrone | verb |  | **de** + throne |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
 | deodorize | verb |  | **de** + odor + ize |
 | deodorise | verb |  | **de** + odor + ise |

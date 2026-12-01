@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | oxycephaly | noun |  | oxy + **cephaly** |
 | megacephaly | noun |  | mega + **cephaly** |
 | nanocephaly | noun |  | nano + **cephaly** |
+| acrocephaly |  |  | acro + **cephaly** |
 | macrocephaly | noun |  | macro + **cephaly** |
 | microcephaly | noun |  | micro + **cephaly** |
 | plagiocephaly | noun |  | plagio + **cephaly** |

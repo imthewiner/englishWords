@@ -13,7 +13,7 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（79）
+## 相关单词（88）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | hobbyist | noun |  | hobby + **ist** |
 | quietist | noun |  | quiet + **ist** |
 | annalist | noun |  | annal + **ist** |
+| organist | noun |  | organ + **ist** |
 | preterist | noun |  | preter + **ist** |
 | racialist | noun |  | racial + **ist** |
 | ritualist | noun |  | ritual + **ist** |
@@ -46,6 +47,7 @@
 | modernist | adj |  | modern + **ist** |
 | publicist | noun |  | public + **ist** |
 | terrorist | adj |  | terror + **ist** |
+| guitarist | noun |  | guitar + **ist** |
 | naturalist | noun |  | natural + **ist** |
 | pacificist | noun |  | pacific + **ist** |
 | treasonist | noun |  | treason + **ist** |
@@ -58,6 +60,8 @@
 | polemicist | noun |  | polemic + **ist** |
 | presentist | adj |  | present + **ist** |
 | sensualist | noun |  | sensual + **ist** |
+| evangelist | noun |  | evangel + **ist** |
+| balloonist | noun |  | balloon + **ist** |
 | linguistics | n. | 语言学 | lingu + **ist** + ics |
 | reactionist | adj |  | reaction + **ist** |
 | eclecticist | adj |  | eclectic + **ist** |
@@ -67,6 +71,8 @@
 | materialist | noun |  | material + **ist** |
 | orientalist | adj |  | oriental + **ist** |
 | religionist | noun |  | religion + **ist** |
+| romanticist | noun |  | romantic + **ist** |
+| semanticist | noun |  | semantic + **ist** |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
 | deviationist | noun |  | deviation + **ist** |
 | abolitionist |  |  | abolition + **ist** |
@@ -78,6 +84,7 @@
 | secessionist | noun |  | secession + **ist** |
 | spiritualist | noun |  | spiritual + **ist** |
 | universalist | noun |  | universal + **ist** |
+| extortionist | noun |  | extortion + **ist** |
 | ornamentalist | noun |  | ornamental + **ist** |
 | separationist | noun |  | separation + **ist** |
 | distortionist | noun |  | distortion + **ist** |
@@ -85,12 +92,14 @@
 | expressionist | adj |  | expression + **ist** |
 | functionalist | noun |  | functional + **ist** |
 | protectionist | noun |  | protection + **ist** |
+| industrialist | noun |  | industrial + **ist** |
 | microbiologist | noun |  | micro + bio + log + **ist** |
 | fundamentalist | noun |  | fundamental + **ist** |
 | operationalist | noun |  | operational + **ist** |
 | segregationist | noun |  | segregation + **ist** |
 | sentimentalist | noun |  | sentimental + **ist** |
 | traditionalist | adj |  | traditional + **ist** |
+| existentialist | noun |  | existential + **ist** |
 | conversationist | noun |  | conversation + **ist** |
 | insurrectionist | noun |  | insurrection + **ist** |
 | collaborationist | noun |  | collaboration + **ist** |

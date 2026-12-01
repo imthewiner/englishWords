@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | difference | noun |  | differ + **ence** |
 | insistence | noun |  | insist + **ence** |
 | subsistence | noun |  | subsist + **ence** |
+| persistence | noun |  | persist + **ence** |
 
 ## 证据原文
 

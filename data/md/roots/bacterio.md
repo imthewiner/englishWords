@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | bacteriolysis | noun |  | **bacterio** + lysis |
 | bacteriostasis | noun |  | **bacterio** + stasis |
 | bacteriostatic | adj |  | **bacterio** + static |
+| bacteriologist | noun |  | **bacterio** + logist |
+| bacteriological | adj |  | **bacterio** + logical |
 
 ## 证据原文
 

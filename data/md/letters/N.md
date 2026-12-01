@@ -31,8 +31,10 @@
 ## 以该字母开头的词根
 
 - [nail](nail.md) — 
+- [naked](naked.md) — 
 - [name](name.md) — 
 - [nano](nano.root.md) — 
+- [narrow](narrow.md) — 
 - [nasal](nasal.md) — 
 - [natal](natal.md) — 
 - [nation](nation.md) — 
@@ -48,13 +50,16 @@
 - [navigation](navigation.md) — 
 - [naysay](naysay.md) — 
 - [nazi](nazi.md) — 
+- [near](near.md) — 
 - [neath](neath.md) — 
 - [neck](neck.md) — 
 - [necro](necro.md) — 
 - [necrosis](necrosis.md) — 
 - [nectar](nectar.md) — 
 - [need](need.md) — 
+- [needle](needle.md) — 
 - [neglect](neglect.md) — 
+- [neighbor](neighbor.md) — 
 - [neighborly](neighborly.md) — 
 - [neighbourly](neighbourly.md) — 
 - [nem](nem.md) — 
@@ -66,6 +71,7 @@
 - [nephrosis](nephrosis.md) — 
 - [ner](ner.md) — 
 - [nesse](nesse.md) — 
+- [nest](nest.md) — 
 - [net](net.md) — 
 - [nether](nether.md) — 
 - [nettle](nettle.md) — 
@@ -78,10 +84,13 @@
 - [new](new.md) — 
 - [news](news.md) — 
 - [newspaper](newspaper.md) — 
+- [nice](nice.md) — 
 - [nickel](nickel.md) — 
 - [niggard](niggard.md) — 
+- [nigh](nigh.md) — 
 - [night](night.md) — 
 - [nine](nine.md) — 
+- [no](no.md) — 
 - [nobel](nobel.md) — 
 - [noisome](noisome.md) — 
 - [nomadic](nomadic.md) — 
@@ -93,6 +102,7 @@
 - [non](non.root.md) — 
 - [nona](nona.md) — 
 - [noncompetitive](noncompetitive.md) — 
+- [noon](noon.md) — 
 - [norm](norm.md) — 
 - [norma](norma.md) — 
 - [normal](normal.md) — 
@@ -104,8 +114,10 @@
 - [northern](northern.md) — 
 - [northwest](northwest.md) — 
 - [northwestward](northwestward.md) — 
+- [nose](nose.md) — 
 - [nosh](nosh.md) — 
 - [notched](notched.md) — 
+- [note](note.md) — 
 - [noticeable](noticeable.md) — 
 - [nourish](nourish.md) — 
 - [nourished](nourished.md) — 
@@ -113,7 +125,10 @@
 - [nucleate](nucleate.md) — 
 - [nucleated](nucleated.md) — 
 - [nucleon](nucleon.md) — 
+- [nude](nude.md) — 
 - [null](null.md) — 
+- [numb](numb.md) — 
+- [number](number.md) — 
 - [numberable](numberable.md) — 
 - [numerable](numerable.md) — 
 - [numero](numero.md) — 

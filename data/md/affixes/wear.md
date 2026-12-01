@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,12 @@
 | handwear | noun |  | hand + **wear** |
 | footwear | noun |  | foot + **wear** |
 | neckwear | noun |  | neck + **wear** |
+| knitwear | noun |  | knit + **wear** |
+| swimwear | noun |  | swim + **wear** |
 | nightwear | noun |  | night + **wear** |
 | sleepwear | noun |  | sleep + **wear** |
+| beachwear | noun |  | beach + **wear** |
+| outerwear | noun |  | outer + **wear** |
 | activewear |  |  | active + **wear** |
 | formalwear | noun |  | formal + **wear** |
 

@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（131）
+## 相关单词（142）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | thenal | adj |  | then + **al** |
 | postal | adj |  | post + **al** |
 | normal | adj |  | norm + **al** |
+| herbal | adj |  | herb + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -45,6 +46,8 @@
 | bathyal | adj |  | bathy + **al** |
 | cynical | adj |  | cynic + **al** |
 | frontal | adj |  | front + **al** |
+| humoral | adj |  | humor + **al** |
+| poundal | noun |  | pound + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
@@ -77,6 +80,7 @@
 | polemical | adj |  | polemic + **al** |
 | skeptical | adj |  | skeptic + **al** |
 | stomachal | adj |  | stomach + **al** |
+| sceptical | adj |  | sceptic + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -98,6 +102,9 @@
 | economical | adj |  | economic + **al** |
 | illusional | adj |  | illusion + **al** |
 | positional | adj |  | position + **al** |
+| mechanical | adj |  | mechanic + **al** |
+| rhetorical | adj |  | rhetoric + **al** |
+| sublingual | adj |  | sub + lingu + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -115,6 +122,8 @@
 | pachydermal | adj |  | pachy + derm + **al** |
 | sensational | adj |  | sensation + **al** |
 | synthetical | adj |  | synthetic + **al** |
+| affectional | adj |  | affection + **al** |
+| pragmatical | adj |  | pragmatic + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |
@@ -131,6 +140,8 @@
 | discretional | adj |  | discretion + **al** |
 | redemptional | adj |  | redemption + **al** |
 | navigational | adj |  | navigation + **al** |
+| autochthonal | adj |  | autochthon + **al** |
+| supplemental | adj |  | supplement + **al** |
 | combinational | adj |  | combination + **al** |
 | arbitrational | adj |  | arbitration + **al** |
 | interactional | adj |  | interaction + **al** |

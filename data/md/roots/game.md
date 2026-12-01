@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | gamely | adj |  | **game** + ly |
 | gameness | noun |  | **game** + ness |
 | gameboard | noun |  | **game** + board |
+| gamekeeper | noun |  | **game** + keeper |
 
 ## 证据原文
 

@@ -40,6 +40,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unassertive](unassertive.md) — 
 - [unassuming](unassuming.md) — 
 - [unattainable](unattainable.md) — 
+- [unaware](unaware.md) — 
 - [unbelieving](unbelieving.md) — 
 - [unbounded](unbounded.md) — 
 - [unceremonious](unceremonious.md) — 
@@ -68,6 +69,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unequivocal](unequivocal.md) — 
 - [uneven](uneven.md) — 
 - [unexciting](unexciting.md) — 
+- [unexpected](unexpected.md) — 
 - [unfasten](unfasten.md) — 
 - [unfavorable](unfavorable.md) — 
 - [unfavourable](unfavourable.md) — 
@@ -77,6 +79,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [ungraceful](ungraceful.md) — 
 - [ungracious](ungracious.md) — 
 - [ungrasp](ungrasp.md) — 
+- [ungrateful](ungrateful.md) — 
 - [ungrudging](ungrudging.md) — 
 - [unharmonious](unharmonious.md) — 
 - [unhealthful](unhealthful.md) — 
@@ -85,11 +88,13 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [uniform](uniform.md) — 
 - [uninformative](uninformative.md) — 
 - [uninstructive](uninstructive.md) — 
+- [uninteresting](uninteresting.md) — 
 - [uninvited](uninvited.md) — 
 - [union](union.md) — 
 - [unionised](unionised.md) — 
 - [unit](unit.md) — 
 - [universal](universal.md) — 
+- [unjust](unjust.md) — 
 - [unkempt](unkempt.md) — 
 - [unkind](unkind.md) — 
 - [unknowing](unknowing.md) — 
@@ -98,7 +103,9 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unmerciful](unmerciful.md) — 
 - [unmindful](unmindful.md) — 
 - [unmusical](unmusical.md) — 
+- [unnatural](unnatural.md) — 
 - [unnoticeable](unnoticeable.md) — 
+- [unobtrusive](unobtrusive.md) — 
 - [unoriginal](unoriginal.md) — 
 - [unpalatable](unpalatable.md) — 
 - [unpatriotic](unpatriotic.md) — 

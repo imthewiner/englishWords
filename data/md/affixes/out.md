@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（53）
+## 相关单词（65）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,12 @@
 | outstay | verb |  | **out** + stay |
 | outvote | verb |  | **out** + vote |
 | outwork | verb |  | **out** + work |
+| outspan | verb |  | **out** + span |
+| outdoor | adj |  | **out** + door |
+| outpace | verb |  | **out** + pace |
+| outrage | noun |  | **out** + rage |
+| outride | noun |  | **out** + ride |
+| outsell | verb |  | **out** + sell |
 | outbreak | verb |  | **out** + break |
 | outrange | verb |  | **out** + range |
 | outhouse | noun |  | **out** + house |
@@ -60,12 +66,18 @@
 | outscore | verb |  | **out** + score |
 | outskirt | noun |  | **out** + skirt |
 | outweigh | verb |  | **out** + weigh |
+| outburst | verb |  | **out** + burst |
+| outreach | noun |  | **out** + reach |
+| outshine | verb |  | **out** + shine |
+| outsmart | verb |  | **out** + smart |
 | outspread | verb |  | **out** + spread |
 | outspoken | adj |  | **out** + spoken |
 | outstroke | noun |  | **out** + stroke |
 | outthrust | noun |  | **out** + thrust |
+| outsource | verb |  | **out** + source |
 | outflowing | adj |  | **out** + flowing |
 | outstation | noun |  | **out** + station |
+| outgeneral | verb |  | **out** + general |
 
 ## 证据原文
 

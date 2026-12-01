@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（36）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,16 +34,23 @@
 | rampage | noun |  | ramp + **age** |
 | rootage | noun |  | root + **age** |
 | tillage | noun |  | till + **age** |
+| herbage | noun |  | herb + **age** |
 | truckage | noun |  | truck + **age** |
 | driftage | noun |  | drift + **age** |
 | baronage | noun |  | baron + **age** |
 | coverage | noun |  | cover + **age** |
+| heritage | noun |  | herit + **age** |
 | patronage | noun |  | patron + **age** |
 | orphanage | noun |  | orphan + **age** |
 | cellarage | noun |  | cellar + **age** |
 | porterage | noun |  | porter + **age** |
 | clientage | noun |  | client + **age** |
 | hermitage | noun |  | hermit + **age** |
+| anchorage | noun |  | anchor + **age** |
+| appendage | noun |  | append + **age** |
+| brokerage | noun |  | broker + **age** |
+| fosterage | noun |  | foster + **age** |
+| shrinkage | noun |  | shrink + **age** |
 | microphage | noun |  | micro + ph + **age** |
 | expressage | noun |  | express + **age** |
 | freightage | noun |  | freight + **age** |

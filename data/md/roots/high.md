@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | highland | noun |  | **high** + land |
 | hightail | verb |  | **high** + tail |
 | highlight | noun |  | **high** + light |
+| highchair | noun |  | **high** + chair |
 
 ## 证据原文
 

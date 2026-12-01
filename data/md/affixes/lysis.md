@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| dialysis | noun |  | dia + **lysis** |
 | zymolysis | noun |  | zymo + **lysis** |
 | hemolysis | noun |  | hemo + **lysis** |
+| catalysis | noun |  | cata + **lysis** |
+| paralysis | noun |  | para + **lysis** |
 | glycolysis | noun |  | glyco + **lysis** |
 | radiolysis | noun |  | radio + **lysis** |
 | necrolysis | noun |  | necro + **lysis** |
@@ -23,6 +26,7 @@
 | amylolysis | noun |  | amylo + **lysis** |
 | hematolysis | noun |  | hemato + **lysis** |
 | onycholysis | noun |  | onycho + **lysis** |
+| spasmolysis | noun |  | spasm + o + **lysis** |
 | electrolysis | noun |  | electro + **lysis** |
 | thrombolysis |  |  | thrombo + **lysis** |
 | haematolysis | noun |  | haemato + **lysis** |

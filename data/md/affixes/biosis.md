@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | anabiosis | noun |  | ana + **biosis** |
+| antibiosis | noun |  | anti + **biosis** |
 | necrobiosis | noun |  | necro + **biosis** |
 | cryptobiosis | noun |  | crypto + **biosis** |
 | trophobiosis | noun |  | tropho + **biosis** |

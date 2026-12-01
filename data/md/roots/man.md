@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（64）
+## 相关单词（116）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -45,6 +45,14 @@
 | lawman | noun |  | law + **man** |
 | potman | noun |  | pot + **man** |
 | seaman | noun |  | sea + **man** |
+| bowman | noun |  | bow + **man** |
+| madman | noun |  | mad + **man** |
+| gasman | noun |  | gas + **man** |
+| iceman | noun |  | ice + **man** |
+| matman | noun |  | mat + **man** |
+| oilman | noun |  | oil + **man** |
+| penman | noun |  | pen + **man** |
+| pitman | noun |  | pit + **man** |
 | freeman | noun |  | free + **man** |
 | dustman | noun |  | dust + **man** |
 | sandman | noun |  | sand + **man** |
@@ -67,22 +75,66 @@
 | woodman | noun |  | wood + **man** |
 | workman | noun |  | work + **man** |
 | yardman | noun |  | yard + **man** |
+| kinsman | noun |  | kin + s + **man** |
+| boatman | noun |  | boat + **man** |
+| frogman | noun |  | frog + **man** |
+| bushman | noun |  | bush + **man** |
+| crewman | noun |  | crew + **man** |
+| doorman | noun |  | door + **man** |
+| juryman | noun |  | jury + **man** |
+| liftman | noun |  | lift + **man** |
+| wingman | noun |  | wing + **man** |
 | geomancy | noun |  | geo + **man** + cy |
 | soundman | noun |  | sound + **man** |
 | houseman | noun |  | house + **man** |
 | motorman | noun |  | motor + **man** |
 | trainman | noun |  | train + **man** |
 | woodsman | noun |  | woods + **man** |
+| clansman | noun |  | clan + s + **man** |
+| headsman | noun |  | head + s + **man** |
+| seedsman | noun |  | seed + s + **man** |
+| townsman | noun |  | town + s + **man** |
+| steelman | noun |  | steel + **man** |
+| brakeman | noun |  | brake + **man** |
+| chairman | noun |  | chair + **man** |
+| chessman | noun |  | chess + **man** |
+| coachman | noun |  | coach + **man** |
+| dairyman | noun |  | dairy + **man** |
+| placeman | noun |  | place + **man** |
+| rifleman | noun |  | rifle + **man** |
+| salesman | noun |  | sales + **man** |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
 | roundsman | noun |  | rounds + **man** |
 | stableman | noun |  | stable + **man** |
+| cracksman | noun |  | crack + s + **man** |
+| fieldsman | noun |  | field + s + **man** |
+| plantsman | noun |  | plant + s + **man** |
+| ploughman | noun |  | plough + **man** |
+| schoolman | noun |  | school + **man** |
+| statesman | noun |  | state + s + **man** |
+| washerman | noun |  | washer + **man** |
+| fisherman | noun |  | fisher + **man** |
+| letterman | noun |  | letter + **man** |
+| lumberman | noun |  | lumber + **man** |
+| selectman | noun |  | select + **man** |
+| strongman | noun |  | strong + **man** |
+| switchman | noun |  | switch + **man** |
+| vestryman | noun |  | vestry + **man** |
 | manuscript | n. | 手稿 | **manu** + script |
 | lighterman | noun |  | lighter + **man** |
+| journeyman | noun |  | journey + **man** |
+| lobsterman | noun |  | lobster + **man** |
+| manservant | noun |  | **man** + servant |
+| weatherman | noun |  | weather + **man** |
+| workingman | noun |  | working + **man** |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | businessman | noun |  | business + **man** |
 | outdoorsman | noun |  | outdoors + **man** |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
+| aircraftsman | noun |  | aircraft + s + **man** |
+| manslaughter | noun |  | **man** + slaughter |
+| privateersman | noun |  | privateer + s + **man** |
 
 ## 证据原文
 

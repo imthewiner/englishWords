@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| bedclothes | noun |  | bed + **clothes** |
+| clothespin | noun |  | **clothes** + pin |
 | clothesless | adj |  | **clothes** + less |
 | overclothes | noun |  | over + **clothes** |
 | clothesline | noun |  | **clothes** + line |

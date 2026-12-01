@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | uproot | verb |  | **up** + root |
 | upbeat | noun |  | **up** + beat |
 | uptake | noun |  | **up** + take |
+| uplift | verb |  | **up** + lift |
 | upright | adj |  | **up** + right |
 | upstage | noun |  | **up** + stage |
 | upbound | adj |  | **up** + bound |
@@ -31,9 +32,15 @@
 | upheave | verb |  | **up** + heave |
 | upchuck | noun |  | **up** + chuck |
 | upstart | noun |  | **up** + start |
+| upbraid | verb |  | **up** + braid |
+| upscale | adj |  | **up** + scale |
+| updraft | noun |  | **up** + draft |
+| upgrade | noun |  | **up** + grade |
+| upriver | adv |  | **up** + river |
 | upcurved | adj |  | **up** + curved |
 | upmarket | adj |  | **up** + market |
 | upthrust | noun |  | **up** + thrust |
+| upstairs | adj |  | **up** + stair + s |
 
 ## 证据原文
 

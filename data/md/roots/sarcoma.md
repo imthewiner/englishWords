@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | neurosarcoma | noun |  | neuro + **sarcoma** |
 | osteosarcoma | noun |  | osteo + **sarcoma** |
 | rhabdosarcoma | noun |  | rhabdo + **sarcoma** |
+| leiomyosarcoma | noun |  | leio + myo + **sarcoma** |
 | rhabdomyosarcoma | noun |  | rhabdo + myo + **sarcoma** |
 | chondrosarcoma | noun |  | chondro + **sarcoma** |
 | carcinosarcoma | noun |  | carcino + **sarcoma** |

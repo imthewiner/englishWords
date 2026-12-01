@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | theocracy | noun |  | theo + **cracy** |
+| mobocracy | noun |  | mob + o + **cracy** |
 | hierocracy | noun |  | hiero + **cracy** |
 | ochlocracy | noun |  | ochlo + **cracy** |
 | technocracy | noun |  | techno + **cracy** |

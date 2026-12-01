@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | byplay | noun |  | **by** + play |
 | byroad | noun |  | **by** + road |
 | byword | noun |  | **by** + word |
+| bypass | noun |  | **by** + pass |
 | bycatch | noun |  | **by** + catch |
 | bystander | noun |  | **by** + stander |
 

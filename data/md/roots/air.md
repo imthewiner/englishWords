@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,9 +21,13 @@
 | airlike | adj |  | **air** + like |
 | aircraft | noun |  | **air** + craft |
 | airwoman | noun |  | **air** + woman |
+| airfoil | noun |  | **air** + foil |
 | airborne | adj |  | **air** + borne |
 | airdrome | noun |  | **air** + drome |
 | airstrip | noun |  | **air** + strip |
+| airbrush | noun |  | **air** + brush |
+| airheaded | adj |  | **air** + headed |
+| airsickness | noun |  | **air** + sickness |
 
 ## 证据原文
 

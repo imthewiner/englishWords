@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | hypnogenesis | noun |  | hypno + **genesis** |
 | amelogenesis | noun |  | amelo + **genesis** |
 | phylogenesis | noun |  | phylo + **genesis** |
+| palingenesis | noun |  | palin + **genesis** |
 | morphogenesis | noun |  | morpho + **genesis** |
 | teratogenesis | noun |  | terato + **genesis** |
 | hematogenesis | noun |  | hemato + **genesis** |

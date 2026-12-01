@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| zymase | noun |  | zym + **ase** |
 | amylase | noun |  | amyl + **ase** |
 | polyphase | adj |  | poly + ph + **ase** |
 | fibrinase | noun |  | fibrin + **ase** |

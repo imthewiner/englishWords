@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cryogen | noun |  | **cryo** + gen |
+| cryonic | adj |  | **cryo** + n + ic |
 | cryolite | noun |  | **cryo** + lite |
+| cryonics | noun |  | **cryo** + n + ics |
+| cryostat | noun |  | **cryo** + stat |
 | cryogenic | adj |  | **cryo** + genic |
 | cryopathy | noun |  | **cryo** + pathy |
 

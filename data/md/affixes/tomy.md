@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| anatomy | noun |  | ana + **tomy** |
 | autotomy | noun |  | auto + **tomy** |
 | vasotomy | noun |  | vaso + **tomy** |
 | rhizotomy | noun |  | rhizo + **tomy** |

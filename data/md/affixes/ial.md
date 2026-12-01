@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,10 +18,12 @@
 | doctorial | adj |  | doctor + **ial** |
 | auctorial | adj |  | auctor + **ial** |
 | potential | adj |  | potent + **ial** |
+| authorial | adj |  | author + **ial** |
 | proverbial | adj |  | proverb + **ial** |
 | managerial | adj |  | manager + **ial** |
 | mediatorial | adj |  | mediator + **ial** |
 | presidential | adj |  | president + **ial** |
+| differential | adj |  | different + **ial** |
 
 ## 证据原文
 

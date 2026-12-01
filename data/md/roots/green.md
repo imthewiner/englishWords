@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | greenhorn | noun |  | **green** + horn |
 | greenness | noun |  | **green** + ness |
 | greenside | adj |  | **green** + side |
+| greenwing | noun |  | **green** + wing |
 | greenhouse | noun |  | **green** + house |
 | wintergreen | noun |  | winter + **green** |
 

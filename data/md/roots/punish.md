@@ -1,0 +1,22 @@
+# 词根 punish
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（2）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| punishable | adj |  | **punish** + able |
+| punishment | noun |  | **punish** + ment |
+
+## 证据原文
+
+> （未抓取到）
+

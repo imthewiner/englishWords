@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（141）
+## 相关单词（164）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -84,6 +84,13 @@
 | wavelike | adj |  | wave + **like** |
 | wolflike | adj |  | wolf + **like** |
 | wormlike | adj |  | worm + **like** |
+| clawlike | adj |  | claw + **like** |
+| lacelike | adj |  | lace + **like** |
+| lamblike | adj |  | lamb + **like** |
+| lifelike | adj |  | life + **like** |
+| rocklike | adj |  | rock + **like** |
+| tubelike | adj |  | tube + **like** |
+| winglike | adj |  | wing + **like** |
 | grasslike | adj |  | grass + **like** |
 | platelike | adj |  | plate + **like** |
 | toothlike | adj |  | tooth + **like** |
@@ -125,6 +132,20 @@
 | straplike | adj |  | strap + **like** |
 | vowellike | adj |  | vowel + **like** |
 | womanlike | adj |  | woman + **like** |
+| bladelike | adj |  | blade + **like** |
+| brushlike | adj |  | brush + **like** |
+| chafflike | adj |  | chaff + **like** |
+| childlike | adj |  | child + **like** |
+| cloudlike | adj |  | cloud + **like** |
+| dreamlike | adj |  | dream + **like** |
+| grapelike | adj |  | grape + **like** |
+| knifelike | adj |  | knife + **like** |
+| mouselike | adj |  | mouse + **like** |
+| scalelike | adj |  | scale + **like** |
+| sedgelike | adj |  | sedge + **like** |
+| sheetlike | adj |  | sheet + **like** |
+| snakelike | adj |  | snake + **like** |
+| swordlike | adj |  | sword + **like** |
 | fatherlike | adj |  | father + **like** |
 | christlike | adj |  | christ + **like** |
 | priestlike | adj |  | priest + **like** |
@@ -143,6 +164,8 @@
 | spiderlike | adj |  | spider + **like** |
 | springlike | adj |  | spring + **like** |
 | trancelike | adj |  | trance + **like** |
+| needlelike | adj |  | needle + **like** |
+| threadlike | adj |  | thread + **like** |
 | bladderlike | adj |  | bladder + **like** |
 | leatherlike | adj |  | leather + **like** |
 | soldierlike | adj |  | soldier + **like** |

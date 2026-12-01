@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | hardness | noun |  | **hard** + ness |
 | semihard | adj |  | semi + **hard** |
 | hardbound | adj |  | **hard** + bound |
+| hardbacked | adj |  | **hard** + backed |
 
 ## 证据原文
 

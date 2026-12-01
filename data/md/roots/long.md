@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,7 +22,12 @@
 | longness | noun |  | **long** + ness |
 | longwise | adv |  | **long** + wise |
 | yearlong | adj |  | year + **long** |
+| hourlong | adj |  | hour + **long** |
+| lifelong | adj |  | life + **long** |
+| weeklong | adj |  | week + **long** |
 | nightlong | adj |  | night + **long** |
+| longbeard | noun |  | **long** + beard |
+| monthlong | adj |  | month + **long** |
 
 ## 证据原文
 

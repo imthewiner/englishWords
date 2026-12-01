@@ -13,13 +13,19 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（22）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | admit | v. | 承认；准许进入 | **ad** + mit |
 | adman |  |  | **ad** + man |
 | admix |  |  | **ad** + mix |
+| ahead |  |  | **a** + head |
+| aside | adv |  | **a** + side |
+| acold |  |  | **a** + cold |
+| atone | verb |  | **at** + one |
+| affix | noun |  | **af** + fix |
+| allot | verb |  | **al** + lot |
 | addict | v./n. | 使上瘾；成瘾者 | **ad** + dict |
 | aspect | n. | 方面；外观 | **a** + spect |
 | accept | v. | 接受 | **ac** + cept |
@@ -27,18 +33,33 @@
 | adjust |  |  | **ad** + just |
 | adverb |  |  | **ad** + verb |
 | affirm | intj |  | **af** + firm |
+| aboard |  |  | **a** + board |
+| aweigh | adj |  | **a** + weigh |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
 | acronym |  |  | **ac** + r + onym |
 | affront | verb |  | **af** + front |
 | attempt | verb |  | **at** + tempt |
+| agamete | noun |  | **a** + gamete |
+| aphasia | noun |  | **a** + phasia |
+| ascribe | verb |  | **a** + scribe |
 | allocate |  |  | **al** + locate |
+| apterous | adj |  | **a** + pterous |
+| almighty | adj |  | **al** + might + y |
 | assembler | noun |  | **as** + sem + bl + er |
 | advertise | v. | 做广告 | **ad** + vert + ise |
+| asymmetry | noun |  | **a** + symmetry |
+| admixture |  |  | **ad** + mixture |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
 | amenorrhea | noun |  | **a** + meno + rrhea |
 | amyotrophy | noun |  | **a** + myo + trophy |
+| acephalism |  |  | **a** + cephal + ism |
+| acephalous |  |  | **a** + cephalous |
+| adactylism |  |  | **a** + dactyl + ism |
+| apolitical | adj |  | **a** + political |
 | arteriogram | noun |  | **ar** + ter + io + gram |
+| ahistorical |  |  | **a** + historical |
+| asymmetrical | adj |  | **a** + symmetrical |
 
 ## 证据原文
 

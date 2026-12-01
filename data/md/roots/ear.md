@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,9 @@
 | earless | adj |  | **ear** + less |
 | earring | noun |  | **ear** + ring |
 | earshot | noun |  | **ear** + shot |
+| eardrum | noun |  | **ear** + drum |
 | earpiece | noun |  | **ear** + piece |
+| wheatear | noun |  | wheat + **ear** |
 
 ## 证据原文
 

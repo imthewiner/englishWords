@@ -32,11 +32,13 @@
 
 - [eager](eager.md) — 
 - [ear](ear.md) — 
+- [earnest](earnest.md) — 
 - [earth](earth.md) — 
 - [ease](ease.md) — 
 - [east](east.md) — 
 - [easygoing](easygoing.md) — 
 - [eat](eat.md) — 
+- [eater](eater.md) — 
 - [eave](eave.md) — 
 - [ecclesiast](ecclesiast.md) — 
 - [ecclesiastic](ecclesiastic.md) — 
@@ -52,16 +54,22 @@
 - [ecto](ecto.root.md) — 
 - [ectoderm](ectoderm.md) — 
 - [ecumenic](ecumenic.md) — 
+- [edge](edge.md) — 
 - [edit](edit.md) — 
+- [eel](eel.md) — 
+- [effect](effect.md) — 
 - [effectual](effectual.md) — 
 - [effeminate](effeminate.md) — 
 - [efferent](efferent.md) — 
 - [effervescent](effervescent.md) — 
 - [efficacious](efficacious.md) — 
 - [effort](effort.md) — 
+- [egg](egg.md) — 
 - [ego](ego.root.md) — 
 - [eight](eight.md) — 
 - [einstein](einstein.md) — 
+- [elaborate](elaborate.md) — 
+- [elder](elder.md) — 
 - [elect](elect.md) — 
 - [elected](elected.md) — 
 - [elective](elective.md) — 
@@ -71,6 +79,7 @@
 - [electron](electron.md) — 
 - [elegant](elegant.md) — 
 - [elf](elf.md) — 
+- [elk](elk.md) — 
 - [elliptic](elliptic.md) — 
 - [eloquent](eloquent.md) — 
 - [embalm](embalm.md) — 
@@ -81,6 +90,7 @@
 - [emend](emend.md) — 
 - [emotional](emotional.md) — 
 - [empirical](empirical.md) — 
+- [employ](employ.md) — 
 - [emulsification](emulsification.md) — 
 - [enable](enable.md) — 
 - [enact](enact.md) — 
@@ -117,8 +127,12 @@
 - [enter](enter.md) — 
 - [entero](entero.md) — 
 - [enterolith](enterolith.md) — 
+- [enterprising](enterprising.md) — 
+- [entertain](entertain.md) — 
+- [entire](entire.md) — 
 - [ento](ento.md) — 
 - [entomo](entomo.root.md) — 
+- [entrance](entrance.md) — 
 - [epi](epi.root.md) — 
 - [epicurean](epicurean.md) — 
 - [epigraph](epigraph.md) — 
@@ -149,7 +163,9 @@
 - [esophago](esophago.md) — 
 - [essential](essential.md) — 
 - [established](established.md) — 
+- [establishment](establishment.md) — 
 - [establishmentarian](establishmentarian.md) — 
+- [esthesia](esthesia.md) — 
 - [esthetic](esthetic.md) — 
 - [estimable](estimable.md) — 
 - [estimate](estimate.md) — 
@@ -163,6 +179,7 @@
 - [etho](etho.md) — 
 - [ethylene](ethylene.md) — 
 - [euphonic](euphonic.md) — 
+- [evangel](evangel.md) — 
 - [even](even.md) — 
 - [eventual](eventual.md) — 
 - [ever](ever.md) — 
@@ -173,11 +190,14 @@
 - [exacting](exacting.md) — 
 - [exchange](exchange.md) — 
 - [exchangeable](exchangeable.md) — 
+- [exclusive](exclusive.md) — 
 - [exert](exert.md) — 
+- [exhaust](exhaust.md) — 
 - [exhausted](exhausted.md) — 
 - [exilic](exilic.md) — 
 - [exist](exist.md) — 
 - [existent](existent.md) — 
+- [existential](existential.md) — 
 - [exo](exo.root.md) — 
 - [expansive](expansive.md) — 
 - [expect](expect.md) — 
@@ -204,6 +224,7 @@
 - [external](external.md) — 
 - [extirp](extirp.md) — 
 - [extirpable](extirpable.md) — 
+- [extortion](extortion.md) — 
 - [extra](extra.md) — 
 - [extract](extract.md) — 
 - [extravert](extravert.md) — 

@@ -9,14 +9,16 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | tailed | verb |  | **tail** + ed |
+| oxtail | noun |  | ox + **tail** |
 | cattail | noun |  | cat + **tail** |
 | foxtail | noun |  | fox + **tail** |
 | pigtail | noun |  | pig + **tail** |
+| rattail | noun |  | rat + **tail** |
 | tailgate | name |  | **tail** + gate |
 | taillike | adj |  | **tail** + like |
 | tailless | adj |  | **tail** + less |

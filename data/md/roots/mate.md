@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,12 @@
 | playmate | noun |  | play + **mate** |
 | shipmate | noun |  | ship + **mate** |
 | workmate | noun |  | work + **mate** |
+| campmate | noun |  | camp + **mate** |
+| teammate | noun |  | team + **mate** |
 | housemate | noun |  | house + **mate** |
+| tablemate | noun |  | table + **mate** |
 | stablemate | noun |  | stable + **mate** |
+| schoolmate | noun |  | school + **mate** |
 
 ## 证据原文
 

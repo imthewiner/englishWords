@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（49）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | focalization | noun |  | focal + **ization** |
 | vaporization | noun |  | vapor + **ization** |
 | vitalization | noun |  | vital + **ization** |
+| polarization | noun |  | polar + **ization** |
 | symbolization | noun |  | symbol + **ization** |
 | socialization | noun |  | social + **ization** |
 | myelinization | noun |  | myelin + **ization** |
@@ -36,6 +37,7 @@
 | normalization | noun |  | normal + **ization** |
 | solemnization | noun |  | solemn + **ization** |
 | vulgarization | noun |  | vulgar + **ization** |
+| randomization | noun |  | random + **ization** |
 | liberalization | noun |  | liberal + **ization** |
 | glamourization | noun |  | glamour + **ization** |
 | channelization | noun |  | channel + **ization** |
@@ -46,6 +48,9 @@
 | neutralization | noun |  | neutral + **ization** |
 | popularization | noun |  | popular + **ization** |
 | regularization | noun |  | regular + **ization** |
+| centralization | noun |  | central + **ization** |
+| bastardization | noun |  | bastard + **ization** |
+| generalization | noun |  | general + **ization** |
 | destalinization | noun |  | de + stalin + **ization** |
 | familiarization | noun |  | familiar + **ization** |
 | exteriorization | noun |  | exterior + **ization** |
@@ -55,10 +60,13 @@
 | nationalization | noun |  | national + **ization** |
 | rationalization | noun |  | rational + **ization** |
 | vascularization | noun |  | vascular + **ization** |
+| romanticization | noun |  | romantic + **ization** |
 | sectionalization | noun |  | sectional + **ization** |
 | spiritualization | noun |  | spiritual + **ization** |
 | conceptualization | noun |  | conceptual + **ization** |
 | particularization | noun |  | particular + **ization** |
+| commercialization | noun |  | commercial + **ization** |
+| industrialization | noun |  | industrial + **ization** |
 | sentimentalization | noun |  | sentimental + **ization** |
 | intellectualization | noun |  | intellectual + **ization** |
 | conventionalization | noun |  | conventional + **ization** |

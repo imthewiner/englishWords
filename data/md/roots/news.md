@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | newsless | adj |  | **news** + less |
 | newscast | noun |  | **news** + cast |
 | newswoman | noun |  | **news** + woman |
+| newsworthy | adj |  | **news** + worthy |
+| newsletter | noun |  | **news** + letter |
 
 ## 证据原文
 

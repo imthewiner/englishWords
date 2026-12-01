@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（42）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -40,6 +40,9 @@
 | subtonic | adj |  | **sub** + tonic |
 | subtotal | noun |  | **sub** + total |
 | suburban | noun |  | **sub** + urban |
+| subgroup | noun |  | **sub** + group |
+| subocean | adj |  | **sub** + ocean |
+| sublease | noun |  | **sub** + lease |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
 | subtropic | noun |  | **sub** + tropic |
 | subfigure | noun |  | **sub** + figure |
@@ -49,8 +52,10 @@
 | subscript | adj |  | **sub** + script |
 | substring | noun |  | **sub** + string |
 | subsystem | noun |  | **sub** + system |
+| subdeacon | noun |  | **sub** + deacon |
 | submaxilla | noun |  | **sub** + maxilla |
 | substation | noun |  | **sub** + station |
+| sublingual | adj |  | **sub** + lingu + al |
 | suppression | noun |  | **sup** + pres + sion |
 | subsequence | noun |  | **sub** + sequence |
 | sublittoral | adj |  | **sub** + littoral |
@@ -58,6 +63,7 @@
 | subliterary | adj |  | **sub** + literary |
 | subcontract | verb |  | **sub** + contract |
 | subcortical | adj |  | **sub** + cortical |
+| subrogation | noun |  | **sub** + rogation |
 | subscription | noun |  | **sub** + script + ion |
 
 ## 证据原文

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | poetical | adj |  | poet + **ical** |
+| heroical | adj |  | hero + **ical** |
+| mythical | adj |  | myth + **ical** |
 | satyrical | adj |  | satyr + **ical** |
 | angelical | adj |  | angel + **ical** |
 | canonical | noun |  | canon + **ical** |
@@ -24,6 +26,7 @@
 | monarchical | adj |  | monarch + **ical** |
 | brahminical | adj |  | brahmin + **ical** |
 | algebraical | adj |  | algebra + **ical** |
+| sophistical | adj |  | sophist + **ical** |
 | alphabetical | adj |  | alphabet + **ical** |
 | archangelical | adj |  | archangel + **ical** |
 | ecclesiastical | adj |  | ecclesiast + **ical** |

@@ -12,12 +12,13 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（28）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | auto | noun |  | **auto** |
 | autobus | noun |  | **auto** + bus |
+| autocue | noun |  | **auto** + cue |
 | automate | verb |  | **auto** + m + ate |
 | autonomy | n. | 自治；自主 | **auto** + nom + y |
 | autogamy | noun |  | **auto** + gamy |
@@ -38,11 +39,13 @@
 | autocrat | n. | 独裁者 | **auto** + crat |
 | autograph | noun |  | **auto** + graph |
 | autolytic | adj |  | **auto** + lytic |
+| automaker | noun |  | **auto** + maker |
 | autogamous | adj |  | **auto** + gamous |
 | autosexing | noun |  | **auto** + sexing |
 | autotrophic | adj |  | **auto** + trophic |
 | autogenesis | noun |  | **auto** + genesis |
 | autogenetic | adj |  | **auto** + genetic |
+| autoantibody | noun |  | **auto** + antibody |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 
 ## 证据原文

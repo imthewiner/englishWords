@@ -32,6 +32,7 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 - [yard](yard.md) — 
 - [year](year.md) — 
 - [yearn](yearn.md) — 
+- [yell](yell.md) — 
 - [yellow](yellow.md) — 
 - [yeoman](yeoman.md) — 
 - [yester](yester.md) — 

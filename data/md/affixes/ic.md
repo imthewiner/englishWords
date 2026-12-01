@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（132）
+## 相关单词（140）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,6 +32,8 @@
 | acidic |  |  | acid + **ic** |
 | amebic | adj |  | ameb + **ic** |
 | aortic | adj |  | aort + **ic** |
+| mythic | adj |  | myth + **ic** |
+| heroic | noun |  | hero + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -53,6 +55,9 @@
 | classic | adj |  | class + **ic** |
 | gastric | adj |  | gastr + **ic** |
 | splenic | adj |  | splen + **ic** |
+| cryonic | adj |  | cryo + n + **ic** |
+| demonic | adj |  | demon + **ic** |
+| oceanic | adj |  | ocean + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | pathetic | adj |  | path + et + **ic** |
@@ -85,6 +90,8 @@
 | vibrionic | adj |  | vibrion + **ic** |
 | amoristic | adj |  | amorist + **ic** |
 | epilithic | adj |  | epi + lith + **ic** |
+| patriotic | noun |  | patriot + **ic** |
+| prophetic | adj |  | prophet + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | diachronic | adj |  | di + a + chron + **ic** |
@@ -126,6 +133,7 @@
 | batholithic | adj |  | batholith + **ic** |
 | pachydermic | adj |  | pachyderm + **ic** |
 | holographic | adj |  | holo + graph + **ic** |
+| matriarchic | adj |  | matriarch + **ic** |
 | orthographic | adj |  | orth + o + graph + **ic** |
 | polysemantic | adj |  | poly + se + man + t + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |

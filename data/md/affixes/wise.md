@@ -9,18 +9,22 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | longwise | adv |  | long + **wise** |
 | likewise | adv |  | like + **wise** |
 | sidewise | adv |  | side + **wise** |
+| edgewise | adv |  | edge + **wise** |
+| crabwise | adj |  | crab + **wise** |
 | broadwise | adv |  | broad + **wise** |
 | otherwise | adv |  | other + **wise** |
 | coastwise | adj |  | coast + **wise** |
 | slantwise | adj |  | slant + **wise** |
+| crosswise | adj |  | cross + **wise** |
 | thwartwise | adj |  | thwart + **wise** |
+| lengthwise | adj |  | length + **wise** |
 | breadthwise | adj |  | breadth + **wise** |
 | counterclockwise | adv |  | counter + clock + **wise** |
 

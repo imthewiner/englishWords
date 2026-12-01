@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | attainable | adj |  | **attain** + able |
+| attainment | noun |  | **attain** + ment |
 | unattainable | adj |  | un + **attain** + able |
+| attainability | noun |  | **attain** + ability |
 
 ## 证据原文
 

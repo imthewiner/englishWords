@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | hypocalcemia | noun |  | **hypo** + calc + emia |
 | hyponatremia | noun |  | **hypo** + natr + emia |
 | hypovolaemic | adj |  | **hypo** + volaemic |
+| hypoesthesia | noun |  | **hypo** + esthesia |
 | hypoadrenalism | noun |  | **hypo** + adrenal + ism |
 | hypocellularity | noun |  | **hypo** + cellularity |
 | hypoproteinemia | noun |  | **hypo** + proteinemia |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（38）
+## 相关单词（40）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | kernite | noun |  | kern + **ite** |
 | bornite | noun |  | born + **ite** |
 | marlite |  |  | marl + **ite** |
+| jadeite | noun |  | jade + **ite** |
 | dendrite | noun |  | dendr + **ite** |
 | wurtzite | noun |  | wurtz + **ite** |
 | ammonite | noun |  | ammon + **ite** |
@@ -44,6 +45,7 @@
 | chondrite | noun |  | chondr + **ite** |
 | magnetite | noun |  | magnet + **ite** |
 | meteorite | noun |  | meteor + **ite** |
+| quartzite | noun |  | quartz + **ite** |
 | heulandite | noun |  | heuland + **ite** |
 | garnierite | noun |  | garnier + **ite** |
 | anthracite | noun |  | anthrac + **ite** |

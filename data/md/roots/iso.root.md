@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | isogon | noun |  | **iso** + gon |
+| isopod | noun |  | **iso** + pod |
+| isogamy | noun |  | **iso** + gamy |
 | isometry | noun |  | **iso** + metry |
+| isomorphous | adj |  | **iso** + morphous |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | tricolor | adj |  | **tri** + color |
 | trilobed | adj |  | **tri** + lobed |
 | tricycle | noun |  | **tri** + cycle |
+| triangle | noun |  | **tri** + angle |
 | trivalent | adj |  | **tri** + valent |
 | tricolour | noun |  | **tri** + colour |
 | trilobate | adj |  | **tri** + lobate |

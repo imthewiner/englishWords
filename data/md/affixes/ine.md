@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | saltine | noun |  | salt + **ine** |
 | acarine |  |  | acar + **ine** |
 | adenine |  |  | aden + **ine** |
+| heroine | noun |  | hero + **ine** |
 | sepaline | adj |  | sepal + **ine** |
 | hydrazine | noun |  | hydr + az + **ine** |
 | monoamine | noun |  | mono + am + **ine** |

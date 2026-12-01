@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | horseplay | noun |  | horse + **play** |
 | playhouse | noun |  | **play** + house |
 | underplay | noun |  | under + **play** |
+| swordplay | noun |  | sword + **play** |
 | playground | noun |  | **play** + ground |
 | counterplay | noun |  | counter + **play** |
 

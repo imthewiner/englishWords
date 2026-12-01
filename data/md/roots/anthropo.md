@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | anthropogeny | noun |  | **anthropo** + geny |
+| anthropology | noun |  | **anthropo** + logy |
 | anthroposophy | noun |  | **anthropo** + sophy |
 | anthropogenic | adj |  | **anthropo** + genic |
 | anthropometry | noun |  | **anthropo** + metry |
@@ -23,6 +24,8 @@
 | anthropocentrism | noun |  | **anthropo** + centrism |
 | anthropomorphise | verb |  | **anthropo** + morph + ise |
 | anthropomorphize | verb |  | **anthropo** + morph + ize |
+| anthropomorphous | adj |  | **anthropo** + morphous |
+| palaeoanthropology | noun |  | palaeo + **anthropo** + logy |
 
 ## 证据原文
 

@@ -30,17 +30,21 @@
 
 ## 以该字母开头的词根
 
+- [abandon](abandon.md) — 
 - [abaxial](abaxial.md) — 
 - [abdomin](abdomin.md) — 
 - [abdomino](abdomino.md) — 
 - [ability](ability.md) — 
 - [abio](abio.root.md) — 
 - [abnormal](abnormal.md) — 
+- [abolish](abolish.md) — 
 - [abolition](abolition.md) — 
 - [abort](abort.md) — 
+- [about](about.md) — 
 - [abrasion](abrasion.md) — 
 - [abrupt](abrupt.md) — 
 - [abscond](abscond.md) — 
+- [absolute](absolute.md) — 
 - [absolvitor](absolvitor.md) — 
 - [abstract](abstract.md) — 
 - [absurd](absurd.md) — 
@@ -59,6 +63,7 @@
 - [accelerin](accelerin.md) — 
 - [accent](accent.md) — 
 - [accept](accept.md) — 
+- [acceptable](acceptable.md) — 
 - [accident](accident.md) — 
 - [accomplish](accomplish.md) — 
 - [accomplishment](accomplishment.md) — 
@@ -67,6 +72,7 @@
 - [accredit](accredit.md) — 
 - [aceous](aceous.md) — 
 - [acetyl](acetyl.md) — 
+- [ache](ache.md) — 
 - [achieve](achieve.md) — 
 - [achiever](achiever.md) — 
 - [acid](acid.md) — 
@@ -101,8 +107,10 @@
 - [adjourn](adjourn.md) — 
 - [adjust](adjust.md) — 
 - [admiral](admiral.md) — 
+- [adopt](adopt.md) — 
 - [adrenal](adrenal.md) — 
 - [adrenergic](adrenergic.md) — 
+- [adroit](adroit.md) — 
 - [advance](advance.md) — 
 - [advantage](advantage.md) — 
 - [adventure](adventure.md) — 
@@ -114,6 +122,8 @@
 - [aesthesia](aesthesia.md) — 
 - [aesthetic](aesthetic.md) — 
 - [affect](affect.md) — 
+- [affection](affection.md) — 
+- [affectionate](affectionate.md) — 
 - [affiliation](affiliation.md) — 
 - [affirm](affirm.md) — 
 - [affirmation](affirmation.md) — 
@@ -125,6 +135,7 @@
 - [aggrandize](aggrandize.md) — 
 - [aggress](aggress.md) — 
 - [agon](agon.md) — 
+- [agora](agora.md) — 
 - [agree](agree.md) — 
 - [agro](agro.md) — 
 - [ailuro](ailuro.md) — 
@@ -151,8 +162,10 @@
 - [alliance](alliance.md) — 
 - [alligator](alligator.md) — 
 - [allo](allo.root.md) — 
+- [allot](allot.md) — 
 - [allow](allow.md) — 
 - [alone](alone.md) — 
+- [along](along.md) — 
 - [alpen](alpen.md) — 
 - [alphabet](alphabet.md) — 
 - [alpine](alpine.md) — 
@@ -165,6 +178,7 @@
 - [ambulate](ambulate.md) — 
 - [ameb](ameb.md) — 
 - [amelo](amelo.md) — 
+- [amend](amend.md) — 
 - [ament](ament.md) — 
 - [amerce](amerce.md) — 
 - [amiable](amiable.md) — 
@@ -189,6 +203,7 @@
 - [analyst](analyst.md) — 
 - [analytic](analytic.md) — 
 - [analytics](analytics.md) — 
+- [anchor](anchor.md) — 
 - [ancient](ancient.md) — 
 - [andro](andro.root.md) — 
 - [andry](andry.md) — 
@@ -201,6 +216,7 @@
 - [angio](angio.root.md) — 
 - [angioma](angioma.md) — 
 - [angiosclerosis](angiosclerosis.md) — 
+- [angle](angle.md) — 
 - [anglo](anglo.md) — 
 - [angular](angular.md) — 
 - [animal](animal.md) — 
@@ -224,6 +240,7 @@
 - [antinomian](antinomian.md) — 
 - [antiseptic](antiseptic.md) — 
 - [anxiety](anxiety.md) — 
+- [any](any.md) — 
 - [aort](aort.md) — 
 - [apex](apex.md) — 
 - [aphorist](aphorist.md) — 
@@ -231,16 +248,22 @@
 - [app](app.md) — 
 - [appareled](appareled.md) — 
 - [appearance](appearance.md) — 
+- [append](append.md) — 
 - [appendaged](appendaged.md) — 
 - [appendic](appendic.md) — 
+- [appetising](appetising.md) — 
+- [appetizing](appetizing.md) — 
+- [apple](apple.md) — 
 - [apportion](apportion.md) — 
 - [appositive](appositive.md) — 
 - [appraisal](appraisal.md) — 
 - [apprehensive](apprehensive.md) — 
 - [approachability](approachability.md) — 
 - [appropriate](appropriate.md) — 
+- [apt](apt.md) — 
 - [aqu](aqu.md) — 水
 - [aqua](aqua.md) — 
+- [aquatic](aquatic.md) — 
 - [aragon](aragon.md) — 
 - [arbitrable](arbitrable.md) — 
 - [arbitrary](arbitrary.md) — 
@@ -259,11 +282,13 @@
 - [architectonics](architectonics.md) — 
 - [architectural](architectural.md) — 
 - [archy](archy.md) — 
+- [arid](arid.md) — 
 - [arithmetic](arithmetic.md) — 
 - [arm](arm.md) — 
 - [armament](armament.md) — 
 - [arrange](arrange.md) — 
 - [arrangement](arrangement.md) — 
+- [arrow](arrow.md) — 
 - [arson](arson.md) — 
 - [art](art.md) — 
 - [arterial](arterial.md) — 
@@ -278,14 +303,17 @@
 - [ascend](ascend.md) — 
 - [ascension](ascension.md) — 
 - [ascribable](ascribable.md) — 
+- [asexual](asexual.md) — 
 - [ash](ash.md) — 
 - [aspergill](aspergill.md) — 
 - [asphalt](asphalt.md) — 
 - [assail](assail.md) — 
+- [assault](assault.md) — 
 - [assay](assay.md) — 
 - [assent](assent.md) — 
 - [assert](assert.md) — 
 - [assertive](assertive.md) — 
+- [assign](assign.md) — 
 - [assignable](assignable.md) — 
 - [assigned](assigned.md) — 
 - [assisted](assisted.md) — 
@@ -301,8 +329,10 @@
 - [atone](atone.md) — 
 - [atonic](atonic.md) — 
 - [atory](atory.md) — 
+- [attack](attack.md) — 
 - [attain](attain.md) — 
 - [attempt](attempt.md) — 
+- [attend](attend.md) — 
 - [attender](attender.md) — 
 - [attentive](attentive.md) — 
 - [attest](attest.md) — 
@@ -319,15 +349,20 @@
 - [aural](aural.md) — 
 - [auri](auri.md) — 
 - [auricular](auricular.md) — 
+- [author](author.md) — 
 - [auto](auto.md) — 自己；自身
+- [autochthon](autochthon.md) — 
 - [automaton](automaton.md) — 
 - [auxin](auxin.md) — 
 - [avert](avert.md) — 
 - [avian](avian.md) — 
 - [avid](avid.md) — 
+- [avoid](avoid.md) — 
 - [avow](avow.md) — 
 - [avowed](avowed.md) — 
 - [awakened](awakened.md) — 
 - [away](away.md) — 
+- [awe](awe.md) — 
+- [awful](awful.md) — 
 - [awk](awk.root.md) — 
 - [axal](axal.md) — 

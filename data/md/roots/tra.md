@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | traffic | noun |  | **tra** + f + fic |
+| ashtray | noun |  | ash + **tra** + y |
 | extravert | noun |  | ex + **tra** + vert |
 | tetragram | noun |  | te + **tra** + gram |
 | autostrada | noun |  | auto + s + **tra** + da |

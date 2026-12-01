@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,11 +21,14 @@
 | customary | adj |  | custom + **ary** |
 | planetary | adj |  | planet + **ary** |
 | visionary | adj |  | vision + **ary** |
+| secondary | adj |  | second + **ary** |
+| momentary | adj |  | moment + **ary** |
 | stationary | adj |  | station + **ary** |
 | pensionary | noun |  | pension + **ary** |
 | petitionary | adj |  | petition + **ary** |
 | fragmentary | adj |  | fragment + **ary** |
 | illusionary | adj |  | illusion + **ary** |
+| reactionary | adj |  | reaction + **ary** |
 | provisionary | adj |  | provision + **ary** |
 | abolitionary |  |  | abolition + **ary** |
 | revolutionary | adj |  | revolution + **ary** |
@@ -34,6 +37,7 @@
 | parliamentary | noun |  | parliament + **ary** |
 | integumentary | adj |  | integument + **ary** |
 | precautionary | adj |  | precaution + **ary** |
+| supplementary | adj |  | supplement + **ary** |
 | insurrectionary | adj |  | insurrection + **ary** |
 
 ## 证据原文

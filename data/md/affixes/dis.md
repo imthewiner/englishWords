@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（86）
+## 相关单词（91）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | disband | verb |  | **dis** + band |
 | disease | verb |  | **dis** + ease |
 | disjoin | verb |  | **dis** + join |
+| dilemma | noun |  | **di** + lemma |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
 | dismount | verb |  | **dis** + mount |
@@ -52,6 +53,7 @@
 | disorder | noun |  | **dis** + order |
 | displume | verb |  | **dis** + plume |
 | disquiet | noun |  | **dis** + quiet |
+| diplegia | noun |  | **di** + plegia |
 | diachrony | noun |  | **di** + a + chron + y |
 | disciform | adj |  | **dis** + ci + form |
 | disengage | verb |  | **dis** + engage |
@@ -65,6 +67,7 @@
 | discharge | verb |  | **dis** + charge |
 | discolour | verb |  | **dis** + colour |
 | dislocate | verb |  | **dis** + locate |
+| dishonour | noun |  | **dis** + honour |
 | diachronic | adj |  | **di** + a + chron + ic |
 | dimorphism | noun |  | **di** + morphism |
 | dispossess | verb |  | **dis** + possess |
@@ -78,6 +81,7 @@
 | disenchant | verb |  | **dis** + enchant |
 | disinherit | verb |  | **dis** + inherit |
 | disyllabic | adj |  | **di** + syllabic |
+| disservice | noun |  | **dis** + service |
 | disillusion | verb |  | **dis** + illusion |
 | disbeliever | noun |  | **dis** + believer |
 | displeasing | adj |  | **dis** + pleasing |
@@ -102,6 +106,7 @@
 | dissatisfactory | adj |  | **dis** + satisfactory |
 | disproportional | adj |  | **dis** + proportional |
 | disproportionate | adj |  | **dis** + proportionate |
+| disestablishment | noun |  | **dis** + establishment |
 | dihydroxyphenylalanine | noun |  | **di** + hydroxyphenyl + alanine |
 
 ## 证据原文

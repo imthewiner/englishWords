@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | academician |  |  | academic + **ian** |
 | logistician | noun |  | logistic + **ian** |
 | catapultian | adj |  | catapult + **ian** |
+| rhetorician | noun |  | rhetoric + **ian** |
 | geometrician | noun |  | geometric + **ian** |
 | dialectician | noun |  | dialectic + **ian** |
 | arithmetician | noun |  | arithmetic + **ian** |

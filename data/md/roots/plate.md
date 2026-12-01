@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | plateful | noun |  | **plate** + ful |
+| tinplate | noun |  | tin + **plate** |
 | platelike | adj |  | **plate** + like |
 | faceplate | noun |  | face + **plate** |
 | copperplate | noun |  | copper + **plate** |

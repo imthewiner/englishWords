@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,11 @@
 | aerogramme | noun |  | **aero** + gramme |
 | aeromedical | adj |  | **aero** + medical |
 | aerophilous | adj |  | **aero** + philous |
+| aerodynamic | adj |  | **aero** + dynamic |
 | aeroembolism | noun |  | **aero** + embolism |
 | aeromedicine | noun |  | **aero** + medicine |
+| aerodynamics | noun |  | **aero** + dynamics |
+| aeromechanic | noun |  | **aero** + mechanic |
 | aerogenerator | noun |  | **aero** + generator |
 | aerophilatelic | adj |  | **aero** + philatelic |
 

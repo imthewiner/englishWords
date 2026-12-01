@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| isomorphous | adj |  | iso + **morphous** |
 | zygomorphous | adj |  | zygo + **morphous** |
+| metamorphous | adj |  | meta + **morphous** |
 | actinomorphous |  |  | actino + **morphous** |
+| anthropomorphous | adj |  | anthropo + **morphous** |
 
 ## 证据原文
 
