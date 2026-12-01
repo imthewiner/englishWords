@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,7 +30,9 @@
 | electrolysis | noun |  | electro + **lysis** |
 | thrombolysis |  |  | thrombo + **lysis** |
 | haematolysis | noun |  | haemato + **lysis** |
+| hemodialysis | noun |  | hemo + dia + **lysis** |
 | bacteriolysis | noun |  | bacterio + **lysis** |
+| autocatalysis | noun |  | auto + cata + **lysis** |
 
 ## 证据原文
 

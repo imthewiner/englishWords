@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | downmarket | adj |  | down + **market** |
 | marketable | adj |  | **market** + able |
 | hypermarket | noun |  | hyper + **market** |
+| unmarketable | adj |  | un + **market** + able |
 
 ## 证据原文
 

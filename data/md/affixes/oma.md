@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | blastoma | noun |  | blast + **oma** |
 | acanthoma |  |  | acanth + **oma** |
 | chondroma | noun |  | chondr + **oma** |
+| glioblastoma | noun |  | glio + blast + **oma** |
+| neuroblastoma | noun |  | neuro + blast + **oma** |
 
 ## 证据原文
 

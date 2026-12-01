@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（112）
+## 相关单词（131）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,11 +21,13 @@
 | holism | noun |  | hol + **ism** |
 | obiism | noun |  | obi + **ism** |
 | ageism | noun |  | age + **ism** |
+| egoism | noun |  | ego + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | onanism | noun |  | onan + **ism** |
 | cultism | noun |  | cult + **ism** |
 | locoism | noun |  | loco + **ism** |
 | heroism | noun |  | hero + **ism** |
+| ableism |  |  | able + **ism** |
 | asterism | noun |  | aster + **ism** |
 | humanism | noun |  | human + **ism** |
 | actinism |  |  | actin + **ism** |
@@ -44,6 +46,8 @@
 | cynicism | name |  | cynic + **ism** |
 | lobbyism | noun |  | lobby + **ism** |
 | organism | noun |  | organ + **ism** |
+| paganism | noun |  | pagan + **ism** |
+| stoicism | noun |  | stoic + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -61,6 +65,7 @@
 | symbolism | noun |  | symbol + **ism** |
 | terrorism | noun |  | terror + **ism** |
 | despotism | noun |  | despot + **ism** |
+| vandalism | noun |  | vandal + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
@@ -80,6 +85,11 @@
 | adactylism |  |  | a + dactyl + **ism** |
 | scepticism | noun |  | sceptic + **ism** |
 | heathenism | noun |  | heathen + **ism** |
+| asterismal | adj |  | aster + **ism** + al |
+| journalism | noun |  | journal + **ism** |
+| organismal | adj |  | organ + **ism** + al |
+| organismic | adj |  | organ + **ism** + ic |
+| surrealism | noun |  | sur + real + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -99,6 +109,8 @@
 | epicureanism | noun |  | epicurean + **ism** |
 | classicalism | noun |  | classical + **ism** |
 | secessionism | noun |  | secession + **ism** |
+| bioterrorism | noun |  | bio + terror + **ism** |
+| ecoterrorism | noun |  | eco + terror + **ism** |
 | particularism | noun |  | particular + **ism** |
 | ornamentalism | noun |  | ornamental + **ism** |
 | revolutionism | noun |  | revolution + **ism** |
@@ -110,11 +122,15 @@
 | antinomianism | noun |  | antinomian + **ism** |
 | hypersplenism | noun |  | hyper + splen + **ism** |
 | protectionism | noun |  | protection + **ism** |
+| microorganism | noun |  | micro + organ + **ism** |
+| neoliberalism | noun |  | neo + liberal + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |
 | peripateticism | noun |  | peripatetic + **ism** |
 | existentialism | noun |  | existential + **ism** |
+| cryptorchidism | noun |  | cryptorchid + **ism** |
+| millenarianism | noun |  | millenarian + **ism** |
 | supernaturalism | noun |  | supernatural + **ism** |
 | totalitarianism |  |  | totalitarian + **ism** |
 | ecclesiasticism | noun |  | ecclesiastic + **ism** |
@@ -127,6 +143,9 @@
 | denominationalism | noun |  | denominational + **ism** |
 | deconstructionism | noun |  | deconstruction + **ism** |
 | predestinarianism | noun |  | predestinarian + **ism** |
+| hypoparathyroidism | noun |  | hypo + parathyroid + **ism** |
+| hyperparathyroidism | noun |  | hyper + parathyroid + **ism** |
+| antiestablishmentism | noun |  | antiestablishment + **ism** |
 | establishmentarianism | noun |  | establishmentarian + **ism** |
 | antiestablishmentarianism | noun |  | anti + establishment + arian + **ism** |
 

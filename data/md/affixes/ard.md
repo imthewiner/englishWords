@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | dullard | noun |  | dull + **ard** |
 | standard | intj |  | stand + **ard** |
+| standardise | verb |  | stand + **ard** + ise |
+| standardize | verb |  | stand + **ard** + ize |
+| substandard | adj |  | sub + stand + **ard** |
 
 ## 证据原文
 

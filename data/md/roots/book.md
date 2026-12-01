@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | bookable | adj |  | **book** + able |
 | bookworm | noun |  | **book** + worm |
 | bookmark | noun |  | **book** + mark |
+| bookishness | noun |  | **book** + ish + ness |
 | bankbook | noun |  | bank + **book** |
 | handbook | noun |  | hand + **book** |
 | songbook | noun |  | song + **book** |

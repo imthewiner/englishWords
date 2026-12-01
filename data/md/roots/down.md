@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | downspin | noun |  | **down** + spin |
 | downturn | noun |  | **down** + turn |
 | downward | adj |  | **down** + ward |
+| downsize | verb |  | **down** + size |
 | downtrodden | adj |  | **down** + trodden |
 | countdown | noun |  | count + **down** |
 | downstage | adv |  | **down** + stage |

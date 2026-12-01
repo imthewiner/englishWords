@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | unarticulate | adj |  | un + **articulate** |
 | disarticulate | verb |  | dis + **articulate** |
 | articulateness | noun |  | **articulate** + ness |
+| inarticulately | adv |  | in + **articulate** + ly |
 
 ## 证据原文
 

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（57）
+## 相关单词（69）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | atomization | noun |  | atom + **ization** |
+| itemization | noun |  | item + **ization** |
 | humanization | noun |  | human + **ization** |
 | moralization | noun |  | moral + **ization** |
 | civilization | name |  | civil + **ization** |
@@ -21,6 +22,9 @@
 | vaporization | noun |  | vapor + **ization** |
 | vitalization | noun |  | vital + **ization** |
 | polarization | noun |  | polar + **ization** |
+| demonization | noun |  | demon + **ization** |
+| novelization | noun |  | novel + **ization** |
+| penalization | noun |  | penal + **ization** |
 | symbolization | noun |  | symbol + **ization** |
 | socialization | noun |  | social + **ization** |
 | myelinization | noun |  | myelin + **ization** |
@@ -38,6 +42,10 @@
 | solemnization | noun |  | solemn + **ization** |
 | vulgarization | noun |  | vulgar + **ization** |
 | randomization | noun |  | random + **ization** |
+| glamorization | noun |  | glamor + **ization** |
+| isomerization | noun |  | iso + mer + **ization** |
+| pluralization | noun |  | plural + **ization** |
+| signalization | noun |  | signal + **ization** |
 | liberalization | noun |  | liberal + **ization** |
 | glamourization | noun |  | glamour + **ization** |
 | channelization | noun |  | channel + **ization** |
@@ -61,15 +69,19 @@
 | rationalization | noun |  | rational + **ization** |
 | vascularization | noun |  | vascular + **ization** |
 | romanticization | noun |  | romantic + **ization** |
+| marginalization | noun |  | margin + al + **ization** |
 | sectionalization | noun |  | sectional + **ization** |
 | spiritualization | noun |  | spiritual + **ization** |
 | conceptualization | noun |  | conceptual + **ization** |
 | particularization | noun |  | particular + **ization** |
 | commercialization | noun |  | commercial + **ization** |
 | industrialization | noun |  | industrial + **ization** |
+| denationalization | noun |  | de + nation + al + **ization** |
+| individualization | noun |  | individual + **ization** |
 | sentimentalization | noun |  | sentimental + **ization** |
 | intellectualization | noun |  | intellectual + **ization** |
 | conventionalization | noun |  | conventional + **ization** |
+| internationalization | noun |  | inter + nation + al + **ization** |
 
 ## 证据原文
 

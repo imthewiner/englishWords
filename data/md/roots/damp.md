@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | damply | adv |  | **damp** + ly |
 | dampish | adj |  | **damp** + ish |
 | dampness | noun |  | **damp** + ness |
+| dampener | noun |  | **damp** + en + er |
 | afterdamp | noun |  | after + **damp** |
 
 ## 证据原文

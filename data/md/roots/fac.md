@@ -13,7 +13,7 @@
 3. 拉丁 facere
 4. 英语 -fect / -fic
 
-## 相关单词（11）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,10 +24,25 @@
 | perfect | adj. | 完美的 | per + **fect** |
 | factual | adj |  | **fact** + ual |
 | factoid | noun |  | **fact** + oid |
+| effector | noun |  | ef + **fect** + or |
+| perfecter | adj |  | per + **fect** + er |
+| perfectly | adv |  | per + **fect** + ly |
+| perfection | noun |  | per + **fect** + ion |
+| perfective | adj |  | per + **fect** + ive |
 | manufacture | v./n. | 制造；产品 | manu + **fact** + ure |
+| effectively | adv |  | ef + **fect** + ive + ly |
+| perfectible | adj |  | per + **fect** + ible |
+| disinfection | noun |  | dis + in + **fect** + ion |
+| effectiveness | noun |  | ef + **fect** + ive + ness |
+| imperfectness | noun |  | im + per + **fect** + ness |
+| perfectionist | noun |  | per + **fect** + ion + ist |
+| perfectibility | noun |  | per + **fect** + ibility |
+| superinfection | noun |  | super + in + **fect** + ion |
+| counterfactuality | noun |  | counter + **fact** + ual + ity |
 | traffic | noun |  | tra + f + **fic** |
 | microfiche | noun |  | micro + **fic** + he |
 | shamefaced | adj |  | shame + **fac** + ed |
+| trafficator | noun |  | tra + f + **fic** + ator |
 
 ## 证据原文
 

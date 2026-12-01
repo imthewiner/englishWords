@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | meanie | noun |  | **mean** + ie |
 | meanly | adv |  | **mean** + ly |
 | meaning | noun |  | **mean** + ing |
+| meaningless | adj |  | **mean** + ing + less |
+| meaninglessness | noun |  | **mean** + ing + less + ness |
 
 ## 证据原文
 

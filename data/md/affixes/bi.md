@@ -13,7 +13,7 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（52）
+## 相关单词（64）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | biprism | noun |  | **bi** + prism |
 | bizonal | adj |  | **bi** + zonal |
 | bifocal | adj |  | **bi** + focal |
+| biaxial | adj |  | **bi** + axial |
 | bivalent | adj |  | **bi** + valent |
 | bigamous | adj |  | **bi** + gamous |
 | biparous | adj |  | **bi** + parous |
@@ -57,6 +58,7 @@
 | bicapsular | adj |  | **bi** + capsular |
 | bitartrate | noun |  | **bi** + tartrate |
 | bicoloured | adj |  | **bi** + coloured |
+| biloculate | adj |  | **bi** + loculate |
 | bisectional | adj |  | **bi** + sectional |
 | bicuspidate | adj |  | **bi** + cuspidate |
 | biauricular | adj |  | **bi** + auricular |
@@ -64,11 +66,21 @@
 | bimorphemic | adj |  | **bi** + morphemic |
 | binucleated | adj |  | **bi** + nucleated |
 | bicephalous | adj |  | **bi** + cephalous |
+| bicarbonate | noun |  | **bi** + carbon + ate |
+| bilaterally | adv |  | **bi** + lateral + ly |
+| bilingually | adv |  | **bi** + lingu + al + ly |
+| bimetallism | noun |  | **bi** + metallism |
+| bimolecular | adj |  | **bi** + molecular |
+| bisexuality | noun |  | **bi** + sexual + ity |
 | biflagellate | adj |  | **bi** + flagellate |
 | bipinnatifid | adj |  | **bi** + pinnatifid |
 | bilaterality | noun |  | **bi** + laterality |
 | bicentennial | adj |  | **bi** + centennial |
+| bimillennium | noun |  | **bi** + millennium |
+| birefringent | adj |  | **bi** + refringent |
 | bicylindrical | adj |  | **bi** + cylindrical |
+| bidirectional | noun |  | **bi** + directional |
+| birefringence | noun |  | **bi** + refringence |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | touching | noun |  | **touch** + ing |
 | touchable | adj |  | **touch** + able |
 | touchdown |  |  | **touch** + down |
+| touchingly | adv |  | **touch** + ing + ly |
+| untouchable | adj |  | un + **touch** + able |
 
 ## 证据原文
 

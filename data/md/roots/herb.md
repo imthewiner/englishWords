@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | herbal | adj |  | **herb** + al |
 | herbage | noun |  | **herb** + age |
 | herbicide | noun |  | **herb** + icide |
+| herbalist | noun |  | **herb** + al + ist |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | mindful | adj |  | **mind** + ful |
 | mindset | noun |  | **mind** + set |
 | mindless | adj |  | **mind** + less |
+| mindlessly | adv |  | **mind** + less + ly |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | triplex | adj |  | tri + **plex** |
 | multiplex | adj |  | multi + **plex** |
 | quadruplex | adj |  | quadru + **plex** |
+| multiplexer | noun |  | multi + **plex** + er |
 
 ## 证据原文
 

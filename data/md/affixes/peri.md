@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | perigonium | noun |  | **peri** + gonium |
 | perirhinal | adj |  | **peri** + rhinal |
 | perithecium | noun |  | **peri** + thecium |
+| pericardial | adj |  | **peri** + cardial |
 | periarteritis | noun |  | **peri** + arteritis |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,11 @@
 | insistence | noun |  | insist + **ence** |
 | subsistence | noun |  | subsist + **ence** |
 | persistence | noun |  | persist + **ence** |
+| consistence | noun |  | consist + **ence** |
+| despondence | noun |  | despond + **ence** |
+| independence | noun |  | in + de + pend + **ence** |
+| indifference | noun |  | in + dif + fer + **ence** |
+| correspondence | noun |  | correspond + **ence** |
 
 ## 证据原文
 

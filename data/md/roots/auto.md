@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（31）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -47,6 +47,7 @@
 | autogenetic | adj |  | **auto** + genetic |
 | autoantibody | noun |  | **auto** + antibody |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
+| semiautobiographical | adj |  | semi + **auto** + biographical |
 
 ## 证据原文
 

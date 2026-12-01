@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | metaknowledge | noun |  | meta + **knowledge** |
 | foreknowledge | noun |  | fore + **knowledge** |
 | knowledgeable | noun |  | **knowledge** + able |
+| unknowledgeable | adj |  | un + **knowledge** + able |
+| knowledgeableness | noun |  | **knowledge** + able + ness |
 
 ## 证据原文
 

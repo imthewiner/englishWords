@@ -13,7 +13,7 @@
 3. 拉丁 legere
 4. 英语 -lect
 
-## 相关单词（13）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,16 @@
 | dialect | noun |  | di + a + **lect** |
 | legless | adj |  | **leg** + less |
 | leglike | adj |  | **leg** + like |
+| collected | adj |  | col + **lect** + ed |
+| illegible | adj |  | il + **leg** + ible |
+| collecting | noun |  | col + **lect** + ing |
+| reelection | noun |  | re + e + **lect** + ion |
+| collectable | adj |  | col + **lect** + able |
+| collectedly | adv |  | col + **lect** + ed + ly |
+| collectible | adj |  | col + **lect** + ible |
+| lectureship | noun |  | **lect** + ure + ship |
+| uncollected | adj |  | un + col + **lect** + ed |
+| dialectically | adv |  | di + a + **lect** + ical + ly |
 | bowleg | noun |  | bow + **leg** |
 | foreleg | noun |  | fore + **leg** |
 | electrograph | noun |  | e + **lect** + ro + graph |

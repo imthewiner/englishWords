@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | proctology | noun |  | proct + **ology** |
 | reflexology | noun |  | reflex + **ology** |
 | fossilology | noun |  | fossil + **ology** |
+| methodology | noun |  | met + hod + **ology** |
 
 ## 证据原文
 

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| across |  |  | a + **cross** |
 | crossly | adv |  | **cross** + ly |
 | uncross | verb |  | un + **cross** |
 | crossbar | noun |  | **cross** + bar |
@@ -26,11 +27,14 @@
 | backcross | verb |  | back + **cross** |
 | crossness | noun |  | **cross** + ness |
 | crosswalk | noun |  | **cross** + walk |
+| crossways | adv |  | **cross** + ways |
+| crossruff | noun |  | **cross** + ruff |
 | crossbreed | verb |  | **cross** + breed |
 | crosshatch | noun |  | **cross** + hatch |
 | crosspiece | noun |  | **cross** + piece |
 | crossbench | noun |  | **cross** + bench |
 | crossbones | noun |  | **cross** + bone + s |
+| crossbencher | noun |  | **cross** + bench + er |
 | crosscurrent | noun |  | **cross** + current |
 
 ## 证据原文

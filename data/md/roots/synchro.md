@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | synchromesh | noun |  | **synchro** + mesh |
 | synchroscope | noun |  | **synchro** + scope |
 | synchroflash | noun |  | **synchro** + flash |
+| synchrocyclotron | noun |  | **synchro** + cyclotron |
 
 ## 证据原文
 

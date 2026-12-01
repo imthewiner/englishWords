@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | protection | noun |  | **protect** + ion |
 | protective | adj |  | **protect** + ive |
 | overprotect | verb |  | over + **protect** |
+| protectorate | noun |  | **protect** + or + ate |
+| protectorship | noun |  | **protect** + or + ship |
 
 ## 证据原文
 

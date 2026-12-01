@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,16 +23,28 @@
 | hypertension | noun |  | **hyper** + ten + sion |
 | hyperthermal | adj |  | **hyper** + thermal |
 | hypercoaster | noun |  | **hyper** + coaster |
+| hyperacidity | noun |  | **hyper** + acid + ity |
+| hyperpyrexia | noun |  | **hyper** + pyrexia |
 | hyperhidrosis | noun |  | **hyper** + hidrosis |
 | hypersplenism | noun |  | **hyper** + splen + ism |
+| hypercritical | adj |  | **hyper** + critical |
+| hypermotility | noun |  | **hyper** + motility |
+| hypervelocity | adj |  | **hyper** + velocity |
 | hypersensitive | adj |  | **hyper** + sensitive |
 | hypermenorrhea | noun |  | **hyper** + menorrhea |
 | hyperextension | noun |  | **hyper** + extension |
+| hypercalcaemia | noun |  | **hyper** + calcaemia |
+| hypersecretion | noun |  | **hyper** + secretion |
+| hyperventilate | verb |  | **hyper** + ventilate |
 | hyperlipidaemia | noun |  | **hyper** + lipid + aemia |
 | hyperlipoidemia | noun |  | **hyper** + lipoid + emia |
+| hyperadrenalism | noun |  | **hyper** + adrenalism |
 | hypercellularity | noun |  | **hyper** + cellularity |
 | hyperlipoidaemia | noun |  | **hyper** + lipoid + aemia |
+| hypersensitivity | noun |  | **hyper** + sensitivity |
 | hyperpigmentation | noun |  | **hyper** + pigmentation |
+| hyperalimentation | noun |  | **hyper** + alimentation |
+| hyperparathyroidism | noun |  | **hyper** + parathyroid + ism |
 | hypercholesterolemia | noun |  | **hyper** + cholesterol + emia |
 | hyperlipoproteinemia | noun |  | **hyper** + lipoprotein + emia |
 | hyperbetalipoproteinemia | noun |  | **hyper** + betalipoprotein + emia |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | discolour | verb |  | dis + **colour** |
 | colourless | adj |  | **colour** + less |
 | multicolour | adj |  | multi + **colour** |
+| colourlessness | noun |  | **colour** + less + ness |
+| discolouration | noun |  | dis + **colour** + ation |
 
 ## 证据原文
 

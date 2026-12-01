@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（16）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,15 +21,30 @@
 | refer | v. | 提及；参考 | re + **fer** |
 | infer | v. | 推断；推论 | in + **fer** |
 | offer | v. | 提供；提议 | of + **fer** |
+| gofer | noun |  | go + **fer** |
 | prefer | v. | 更喜欢；宁可 | pre + **fer** |
 | confer | v. | 授予；商议 | con + **fer** |
 | suffer | v. | 遭受；忍受 | suf + **fer** |
 | differ | v. | 不同；相异 | dif + **fer** |
 | relate | v. | 使关联；讲述 | re + **lat** + e |
 | conifer | noun |  | con + i + **fer** |
+| offerer | noun |  | of + **fer** + er |
 | transfer | v. | 转移；换乘 | trans + **fer** |
 | efferent | noun |  | ef + **fer** + ent |
+| conferee | noun |  | con + **fer** + ee |
+| referent | noun |  | re + **fer** + ent |
+| sufferer | noun |  | suf + **fer** + er |
 | translate | v. | 翻译；转化 | trans + **lat** + e |
+| correlate | verb |  | cor + re + **lat** + e |
+| suffering | adj |  | suf + **fer** + ing |
+| conferment | noun |  | con + **fer** + ment |
+| coniferous | adj |  | con + i + **fer** + ous |
+| sufferance | noun |  | suf + **fer** + ance |
+| transferee | noun |  | trans + **fer** + ee |
+| interrelate | verb |  | inter + re + **lat** + e |
+| transferase | noun |  | trans + **fer** + ase |
+| indifference | noun |  | in + dif + **fer** + ence |
+| nontransferable | adj |  | non + trans + **fer** + able |
 | monolatry | noun |  | mono + **lat** + ry |
 | interferometer | noun |  | inter + **fer** + o + meter |
 | autoregulation | noun |  | auto + reg + u + **lat** + ion |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | overplay | verb |  | over + **play** |
 | playable | adj |  | **play** + able |
 | playmate | noun |  | **play** + mate |
+| playfully | adv |  | **play** + ful + ly |
+| unplayable | adj |  | un + **play** + able |
 | downplay | verb |  | down + **play** |
 | foreplay | noun |  | fore + **play** |
 | wordplay | noun |  | word + **play** |

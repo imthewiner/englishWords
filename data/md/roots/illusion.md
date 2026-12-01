@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | disillusion | verb |  | dis + **illusion** |
 | illusionary | adj |  | **illusion** + ary |
 | illusionist | noun |  | **illusion** + ist |
+| disillusioned | verb |  | dis + **illusion** + ed |
 | disillusionment | noun |  | dis + **illusion** + ment |
 
 ## 证据原文

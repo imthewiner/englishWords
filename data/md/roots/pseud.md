@@ -12,13 +12,18 @@
 2. ψευδής
 3. 英语 pseudo-
 
-## 相关单词（3）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pseudo | adj. | 假的；伪的 | **pseud** + o |
 | pseudoscience | n. | 伪科学 | **pseud** + o + sci + ence |
 | pseudonym | n. | 笔名；假名 | **pseud** + onym |
+| pseudoephedrine | noun |  | **pseud** + o + ephedrine |
+| pseudoscientific | adj |  | **pseud** + o + scientific |
+| pseudohallucination | noun |  | **pseud** + o + hallucination |
+| pseudohermaphrodite | noun |  | **pseud** + o + hermaphrodite |
+| pseudohermaphroditism | noun |  | **pseud** + o + hermaphroditism |
 
 ## 证据原文
 

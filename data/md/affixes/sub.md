@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（48）
+## 相关单词（100）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | subpart | noun |  | **sub** + part |
 | subsoil | noun |  | **sub** + soil |
 | subunit | noun |  | **sub** + unit |
+| submenu | noun |  | **sub** + menu |
 | subtract | v. | 减去 | **sub** + tract |
 | subshrub | noun |  | **sub** + shrub |
 | subdural | adj |  | **sub** + dural |
@@ -43,6 +44,13 @@
 | subgroup | noun |  | **sub** + group |
 | subocean | adj |  | **sub** + ocean |
 | sublease | noun |  | **sub** + lease |
+| subacute | adj |  | **sub** + acute |
+| sublunar | adj |  | **sub** + lunar |
+| submerge | verb |  | **sub** + merge |
+| subserve | verb |  | **sub** + serve |
+| subsonic | adj |  | **sub** + sonic |
+| subtitle | noun |  | **sub** + title |
+| sufferer | noun |  | **suf** + fer + er |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
 | subtropic | noun |  | **sub** + tropic |
 | subfigure | noun |  | **sub** + figure |
@@ -53,9 +61,36 @@
 | substring | noun |  | **sub** + string |
 | subsystem | noun |  | **sub** + system |
 | subdeacon | noun |  | **sub** + deacon |
+| subatomic | adj |  | **sub** + atomic |
+| subdivide | verb |  | **sub** + divide |
+| subfamily | noun |  | **sub** + family |
+| subluxate | verb |  | **sub** + luxate |
+| submarine | adj |  | **sub** + marine |
+| subocular | adj |  | **sub** + ocul + ar |
+| subphylum | noun |  | **sub** + phylum |
+| subwoofer | noun |  | **sub** + woofer |
+| suffering | adj |  | **suf** + fer + ing |
 | submaxilla | noun |  | **sub** + maxilla |
 | substation | noun |  | **sub** + station |
 | sublingual | adj |  | **sub** + lingu + al |
+| subaquatic | adj |  | **sub** + aqu + at + ic |
+| subaqueous | adj |  | **sub** + aqueous |
+| subcompact | noun |  | **sub** + compact |
+| subheading | noun |  | **sub** + head + ing |
+| subjection | noun |  | **sub** + ject + ion |
+| subkingdom | noun |  | **sub** + king + dom |
+| submediant | noun |  | **sub** + mediant |
+| suboceanic | adj |  | **sub** + ocean + ic |
+| suborbital | adj |  | **sub** + orbit + al |
+| subprogram | noun |  | **sub** + program |
+| subroutine | noun |  | **sub** + routine |
+| subsection | noun |  | **sub** + section |
+| subspecies | noun |  | **sub** + species |
+| substratum | noun |  | **sub** + stratum |
+| subsurface | noun |  | **sub** + sur + face |
+| subversion | noun |  | **sub** + vers + ion |
+| sufferance | noun |  | **suf** + fer + ance |
+| supportive | adj |  | **sup** + port + ive |
 | suppression | noun |  | **sup** + pres + sion |
 | subsequence | noun |  | **sub** + sequence |
 | sublittoral | adj |  | **sub** + littoral |
@@ -64,7 +99,24 @@
 | subcontract | verb |  | **sub** + contract |
 | subcortical | adj |  | **sub** + cortical |
 | subrogation | noun |  | **sub** + rogation |
+| subclinical | adj |  | **sub** + clinical |
+| subdivision | noun |  | **sub** + division |
+| subdominant | adj |  | **sub** + dominant |
+| substandard | adj |  | **sub** + stand + ard |
+| subthalamus | noun |  | **sub** + thalamus |
+| subtractive | adj |  | **sub** + tract + ive |
+| subtropical | adj |  | **sub** + tropical |
+| suburbanite | noun |  | **sub** + urban + ite |
+| subvocalize | verb |  | **sub** + vocalize |
+| sustainable | adj |  | **sus** + tain + able |
+| sustainment | noun |  | **sus** + tain + ment |
 | subscription | noun |  | **sub** + script + ion |
+| subcommittee | noun |  | **sub** + committee |
+| subdirectory | noun |  | **sub** + direct + ory |
+| substructure | noun |  | **sub** + struct + ure |
+| unsupportive | adj |  | un + **sup** + port + ive |
+| subcontractor | noun |  | **sub** + contractor |
+| subpopulation | noun |  | **sub** + population |
 
 ## 证据原文
 

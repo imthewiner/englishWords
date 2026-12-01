@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（248）
+## 相关单词（329）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,6 +44,8 @@
 | polarize | verb |  | polar + **ize** |
 | organise | verb |  | organ + **ise** |
 | organize | verb |  | organ + **ize** |
+| demonize | verb |  | demon + **ize** |
+| opsonize | verb |  | opson + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -114,6 +116,31 @@
 | carnalize | verb |  | carnal + **ize** |
 | globalize | verb |  | global + **ize** |
 | randomize | verb |  | random + **ize** |
+| brutalise | verb |  | brutal + **ise** |
+| brutalize | verb |  | brutal + **ize** |
+| criticise | verb |  | critic + **ise** |
+| criticize | verb |  | critic + **ize** |
+| eroticize | verb |  | erotic + **ize** |
+| factorize | verb |  | factor + **ize** |
+| fetishize | verb |  | fetish + **ize** |
+| ghettoize | verb |  | ghetto + **ize** |
+| glamorize | verb |  | glamor + **ize** |
+| isomerize | verb |  | iso + mer + **ize** |
+| italicise | verb |  | italic + **ise** |
+| italicize | verb |  | italic + **ize** |
+| mythicize | verb |  | myth + ic + **ize** |
+| pauperize | verb |  | pauper + **ize** |
+| pluralise | verb |  | plural + **ise** |
+| pluralize | verb |  | plural + **ize** |
+| rasterize | verb |  | raster + **ize** |
+| rubberise | verb |  | rubber + **ise** |
+| rubberize | verb |  | rubber + **ize** |
+| sermonise | verb |  | ser + mon + **ise** |
+| sermonize | verb |  | ser + mon + **ize** |
+| signalise | verb |  | signal + **ise** |
+| signalize | verb |  | signal + **ize** |
+| vandalise | verb |  | vandal + **ise** |
+| vandalize | verb |  | vandal + **ize** |
 | burglarize | verb |  | burglar + **ize** |
 | polymerise | verb |  | polymer + **ise** |
 | polemicize | verb |  | polemic + **ize** |
@@ -181,6 +208,23 @@
 | scandalize | verb |  | scandal + **ize** |
 | westernise | verb |  | western + **ise** |
 | westernize | verb |  | western + **ize** |
+| aerosolise | verb |  | aerosol + **ise** |
+| aerosolize | verb |  | aerosol + **ize** |
+| caramelize | verb |  | caramel + **ize** |
+| deodourise | verb |  | de + odour + **ise** |
+| mongrelise | verb |  | mong + rel + **ise** |
+| mongrelize | verb |  | mong + rel + **ize** |
+| plasticise | verb |  | plastic + **ise** |
+| plasticize | verb |  | plastic + **ize** |
+| polymerize | verb |  | polymer + **ize** |
+| radicalize | verb |  | radical + **ize** |
+| reorganize | verb |  | re + organ + **ize** |
+| secularize | verb |  | secular + **ize** |
+| tabularize | verb |  | tabular + **ize** |
+| topicalize | verb |  | topical + **ize** |
+| trivialise | verb |  | trivial + **ise** |
+| trivialize | verb |  | trivial + **ize** |
+| uniformize | verb |  | uniform + **ize** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | immortalise | verb |  | immortal + **ise** |
 | exteriorize | verb |  | exterior + **ize** |
@@ -234,6 +278,20 @@
 | diagonalize | verb |  | diagonal + **ize** |
 | romanticise | verb |  | romantic + **ise** |
 | romanticize | verb |  | romantic + **ize** |
+| decarbonise | verb |  | de + carbon + **ise** |
+| decarbonize | verb |  | de + carbon + **ize** |
+| demagnetize | verb |  | de + magnet + **ize** |
+| democratise | verb |  | demo + crat + **ise** |
+| desexualize | verb |  | de + sexual + **ize** |
+| etherealize | verb |  | ethereal + **ize** |
+| formularise | verb |  | formular + **ise** |
+| immortalize | verb |  | im + mortal + **ize** |
+| marginalise | verb |  | margin + al + **ise** |
+| nitrogenize | verb |  | nitrogen + **ize** |
+| renormalise | verb |  | re + norm + al + **ise** |
+| renormalize | verb |  | re + norm + al + **ize** |
+| standardise | verb |  | stand + ard + **ise** |
+| standardize | verb |  | stand + ard + **ize** |
 | containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | sectionalise | verb |  | sectional + **ise** |
@@ -244,6 +302,12 @@
 | spiritualize | verb |  | spiritual + **ize** |
 | universalise | verb |  | universal + **ise** |
 | universalize | verb |  | universal + **ize** |
+| characterise | verb |  | character + **ise** |
+| characterize | verb |  | character + **ize** |
+| denaturalise | verb |  | de + natural + **ise** |
+| editorialise | verb |  | editor + ial + **ise** |
+| editorialize | verb |  | editor + ial + **ize** |
+| reflectorize | verb |  | reflector + **ize** |
 | occidentalize | verb |  | occidental + **ize** |
 | antisepticize | verb |  | antiseptic + **ize** |
 | immaterialize | verb |  | immaterial + **ize** |
@@ -257,14 +321,31 @@
 | commercialise | verb |  | commercial + **ise** |
 | commercialize | verb |  | commercial + **ize** |
 | industrialise | verb |  | industrial + **ise** |
+| collateralize | verb |  | col + lateral + **ize** |
+| decriminalize | verb |  | de + criminal + **ize** |
+| dematerialise | verb |  | de + material + **ise** |
+| dematerialize | verb |  | de + material + **ize** |
+| denationalize | verb |  | de + nation + al + **ize** |
+| depersonalize | verb |  | de + person + al + **ize** |
+| individualise | verb |  | individual + **ise** |
+| individualize | verb |  | individual + **ize** |
+| revolutionise | verb |  | revolution + **ise** |
 | territorialize | verb |  | territorial + **ize** |
 | territorialise | verb |  | territorial + **ise** |
 | sentimentalize | verb |  | sentimental + **ize** |
+| overspecialise | verb |  | over + special + **ise** |
 | conventionalise | verb |  | conventional + **ise** |
 | conventionalize | verb |  | conventional + **ize** |
 | unsubstantialize | verb |  | unsubstantial + **ize** |
 | anthropomorphise | verb |  | anthropo + morph + **ise** |
 | anthropomorphize | verb |  | anthropo + morph + **ize** |
+| compartmentalise | verb |  | compartment + al + **ise** |
+| compartmentalize | verb |  | compartment + al + **ize** |
+| institutionalize | verb |  | institution + al + **ize** |
+| internationalise | verb |  | inter + nation + al + **ise** |
+| internationalize | verb |  | inter + nation + al + **ize** |
+| constitutionalise | verb |  | constitution + al + **ise** |
+| constitutionalize | verb |  | constitution + al + **ize** |
 
 ## 证据原文
 

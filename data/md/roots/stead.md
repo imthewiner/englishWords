@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | bedstead | noun |  | bed + **stead** |
 | farmstead | noun |  | farm + **stead** |
 | homestead | noun |  | home + **stead** |
+| homesteader | noun |  | home + **stead** + er |
 
 ## 证据原文
 

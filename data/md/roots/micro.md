@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（33）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | microscope | noun |  | **micro** + scope |
 | microspore | noun |  | **micro** + spore |
 | microbiologist | noun |  | **micro** + bio + log + ist |
+| radiomicrometer | noun |  | radio + **micro** + meter |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microfossil | noun |  | **micro** + fossil |
 | microsecond | noun |  | **micro** + second |

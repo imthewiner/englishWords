@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | pansexual | adj |  | pan + **sexual** |
 | homosexual | noun |  | homo + **sexual** |
 | transsexual | noun |  | trans + **sexual** |
+| bisexuality | noun |  | bi + **sexual** + ity |
+| desexualize | verb |  | de + **sexual** + ize |
 
 ## 证据原文
 

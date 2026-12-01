@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | derestrict | verb |  | de + **restrict** |
 | restrictive | adj |  | **restrict** + ive |
+| nonrestrictive | adj |  | non + **restrict** + ive |
 
 ## 证据原文
 

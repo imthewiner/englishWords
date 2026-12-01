@@ -1,0 +1,36 @@
+{
+  "rounds": [
+    {
+      "file": "_work/i_publish.json",
+      "words_added": 6869,
+      "blocked": {
+        "复合型（政策：不进 words）": 3443,
+        "无 root": 232,
+        "位置与词素类型冲突（末段是前缀）": 16,
+        "位置与词素类型冲突（首段是后缀）": 7
+      }
+    },
+    {
+      "file": "_work/i_publish2.json",
+      "words_added": 168,
+      "blocked": {
+        "复合型（政策：不进 words）": 3278,
+        "无 root": 232,
+        "位置与词素类型冲突（末段是前缀）": 14,
+        "位置与词素类型冲突（首段是后缀）": 6
+      }
+    },
+    {
+      "file": "_work/i_publish4.json",
+      "words_added": 12,
+      "blocked": {
+        "复合型（政策：不进 words）": 3266,
+        "无 root": 232,
+        "位置与词素类型冲突（末段是前缀）": 14,
+        "位置与词素类型冲突（首段是后缀）": 6
+      }
+    }
+  ],
+  "words_added_total": 7049,
+  "words_after": 18815
+}

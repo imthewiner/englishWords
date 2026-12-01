@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | xenophobic | adj |  | **xeno** + phobic |
 | xenogenesis | noun |  | **xeno** + genesis |
 | xenotransplant | noun |  | **xeno** + transplant |
+| xenotransplantation | noun |  | **xeno** + transplantation |
 
 ## 证据原文
 

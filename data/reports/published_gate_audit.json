@@ -1,0 +1,4437 @@
+{
+  "db": "data/db/etymology.db",
+  "words": 18815,
+  "failed": 522,
+  "failed_pct": 2.77,
+  "by_gate": {
+    "无 root": 251,
+    "锚定门": 202,
+    "部件未建档": 65,
+    "残留门": 4
+  },
+  "examples": {
+    "无 root": [
+      "transfer",
+      "refer",
+      "prefer",
+      "confer",
+      "infer",
+      "offer",
+      "suffer",
+      "differ"
+    ],
+    "部件未建档": [
+      "audio",
+      "audience",
+      "audit",
+      "formula",
+      "avenue",
+      "regular",
+      "regulate",
+      "propeller"
+    ],
+    "残留门": [
+      "miss",
+      "micro",
+      "auto",
+      "demo"
+    ],
+    "锚定门": [
+      "acronym",
+      "spell",
+      "monarch",
+      "intensive",
+      "anticipate",
+      "lath",
+      "bionic",
+      "intense"
+    ]
+  },
+  "rows": [
+    {
+      "word": "transfer",
+      "gate": "无 root",
+      "parts": [
+        "trans",
+        "fer"
+      ]
+    },
+    {
+      "word": "refer",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "fer"
+      ]
+    },
+    {
+      "word": "prefer",
+      "gate": "无 root",
+      "parts": [
+        "pre",
+        "fer"
+      ]
+    },
+    {
+      "word": "confer",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "fer"
+      ]
+    },
+    {
+      "word": "infer",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "fer"
+      ]
+    },
+    {
+      "word": "offer",
+      "gate": "无 root",
+      "parts": [
+        "of",
+        "fer"
+      ]
+    },
+    {
+      "word": "suffer",
+      "gate": "无 root",
+      "parts": [
+        "suf",
+        "fer"
+      ]
+    },
+    {
+      "word": "differ",
+      "gate": "无 root",
+      "parts": [
+        "dif",
+        "fer"
+      ]
+    },
+    {
+      "word": "translate",
+      "gate": "无 root",
+      "parts": [
+        "trans",
+        "lat",
+        "e"
+      ]
+    },
+    {
+      "word": "relate",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "lat",
+        "e"
+      ]
+    },
+    {
+      "word": "transport",
+      "gate": "无 root",
+      "parts": [
+        "trans",
+        "port"
+      ]
+    },
+    {
+      "word": "export",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "port"
+      ]
+    },
+    {
+      "word": "import",
+      "gate": "无 root",
+      "parts": [
+        "im",
+        "port"
+      ]
+    },
+    {
+      "word": "support",
+      "gate": "无 root",
+      "parts": [
+        "sup",
+        "port"
+      ]
+    },
+    {
+      "word": "report",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "port"
+      ]
+    },
+    {
+      "word": "portable",
+      "gate": "无 root",
+      "parts": [
+        "port",
+        "able"
+      ]
+    },
+    {
+      "word": "produce",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "duc",
+        "e"
+      ]
+    },
+    {
+      "word": "reduce",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "duc",
+        "e"
+      ]
+    },
+    {
+      "word": "conduct",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "duct"
+      ]
+    },
+    {
+      "word": "educate",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "duc",
+        "ate"
+      ]
+    },
+    {
+      "word": "deduct",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "duct"
+      ]
+    },
+    {
+      "word": "induce",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "duc",
+        "e"
+      ]
+    },
+    {
+      "word": "predict",
+      "gate": "无 root",
+      "parts": [
+        "pre",
+        "dict"
+      ]
+    },
+    {
+      "word": "dictate",
+      "gate": "无 root",
+      "parts": [
+        "dict",
+        "ate"
+      ]
+    },
+    {
+      "word": "indicate",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "dic",
+        "ate"
+      ]
+    },
+    {
+      "word": "dedicate",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "dic",
+        "ate"
+      ]
+    },
+    {
+      "word": "addict",
+      "gate": "无 root",
+      "parts": [
+        "ad",
+        "dict"
+      ]
+    },
+    {
+      "word": "describe",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "scrib",
+        "e"
+      ]
+    },
+    {
+      "word": "subscribe",
+      "gate": "无 root",
+      "parts": [
+        "sub",
+        "scrib",
+        "e"
+      ]
+    },
+    {
+      "word": "prescription",
+      "gate": "无 root",
+      "parts": [
+        "pre",
+        "script",
+        "ion"
+      ]
+    },
+    {
+      "word": "manuscript",
+      "gate": "无 root",
+      "parts": [
+        "manu",
+        "script"
+      ]
+    },
+    {
+      "word": "inscription",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "script",
+        "ion"
+      ]
+    },
+    {
+      "word": "inspect",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "spect"
+      ]
+    },
+    {
+      "word": "respect",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "spect"
+      ]
+    },
+    {
+      "word": "suspect",
+      "gate": "无 root",
+      "parts": [
+        "su",
+        "spect"
+      ]
+    },
+    {
+      "word": "aspect",
+      "gate": "无 root",
+      "parts": [
+        "a",
+        "spect"
+      ]
+    },
+    {
+      "word": "perspective",
+      "gate": "无 root",
+      "parts": [
+        "per",
+        "spect",
+        "ive"
+      ]
+    },
+    {
+      "word": "visible",
+      "gate": "无 root",
+      "parts": [
+        "vis",
+        "ible"
+      ]
+    },
+    {
+      "word": "vision",
+      "gate": "无 root",
+      "parts": [
+        "vis",
+        "ion"
+      ]
+    },
+    {
+      "word": "provide",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "vid",
+        "e"
+      ]
+    },
+    {
+      "word": "evidence",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "vid",
+        "ence"
+      ]
+    },
+    {
+      "word": "audio",
+      "gate": "部件未建档",
+      "parts": [
+        "aud",
+        "io"
+      ]
+    },
+    {
+      "word": "audience",
+      "gate": "部件未建档",
+      "parts": [
+        "aud",
+        "ience"
+      ]
+    },
+    {
+      "word": "audible",
+      "gate": "无 root",
+      "parts": [
+        "aud",
+        "ible"
+      ]
+    },
+    {
+      "word": "audit",
+      "gate": "部件未建档",
+      "parts": [
+        "aud",
+        "it"
+      ]
+    },
+    {
+      "word": "submit",
+      "gate": "无 root",
+      "parts": [
+        "sub",
+        "mit"
+      ]
+    },
+    {
+      "word": "transmit",
+      "gate": "无 root",
+      "parts": [
+        "trans",
+        "mit"
+      ]
+    },
+    {
+      "word": "admit",
+      "gate": "无 root",
+      "parts": [
+        "ad",
+        "mit"
+      ]
+    },
+    {
+      "word": "permit",
+      "gate": "无 root",
+      "parts": [
+        "per",
+        "mit"
+      ]
+    },
+    {
+      "word": "mission",
+      "gate": "无 root",
+      "parts": [
+        "miss",
+        "ion"
+      ]
+    },
+    {
+      "word": "emit",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "mit"
+      ]
+    },
+    {
+      "word": "capture",
+      "gate": "无 root",
+      "parts": [
+        "capt",
+        "ure"
+      ]
+    },
+    {
+      "word": "accept",
+      "gate": "无 root",
+      "parts": [
+        "ac",
+        "cept"
+      ]
+    },
+    {
+      "word": "concept",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "cept"
+      ]
+    },
+    {
+      "word": "receive",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "ceiv",
+        "e"
+      ]
+    },
+    {
+      "word": "intercept",
+      "gate": "无 root",
+      "parts": [
+        "inter",
+        "cept"
+      ]
+    },
+    {
+      "word": "capable",
+      "gate": "无 root",
+      "parts": [
+        "cap",
+        "able"
+      ]
+    },
+    {
+      "word": "contain",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "tain"
+      ]
+    },
+    {
+      "word": "retain",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "tain"
+      ]
+    },
+    {
+      "word": "sustain",
+      "gate": "无 root",
+      "parts": [
+        "sus",
+        "tain"
+      ]
+    },
+    {
+      "word": "tenant",
+      "gate": "无 root",
+      "parts": [
+        "ten",
+        "ant"
+      ]
+    },
+    {
+      "word": "tension",
+      "gate": "无 root",
+      "parts": [
+        "tens",
+        "ion"
+      ]
+    },
+    {
+      "word": "extend",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "tend"
+      ]
+    },
+    {
+      "word": "attract",
+      "gate": "无 root",
+      "parts": [
+        "at",
+        "tract"
+      ]
+    },
+    {
+      "word": "extract",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "tract"
+      ]
+    },
+    {
+      "word": "contract",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "tract"
+      ]
+    },
+    {
+      "word": "distract",
+      "gate": "无 root",
+      "parts": [
+        "dis",
+        "tract"
+      ]
+    },
+    {
+      "word": "subtract",
+      "gate": "无 root",
+      "parts": [
+        "sub",
+        "tract"
+      ]
+    },
+    {
+      "word": "tractor",
+      "gate": "无 root",
+      "parts": [
+        "tract",
+        "or"
+      ]
+    },
+    {
+      "word": "reject",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "ject"
+      ]
+    },
+    {
+      "word": "inject",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "ject"
+      ]
+    },
+    {
+      "word": "project",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "ject"
+      ]
+    },
+    {
+      "word": "subject",
+      "gate": "无 root",
+      "parts": [
+        "sub",
+        "ject"
+      ]
+    },
+    {
+      "word": "object",
+      "gate": "无 root",
+      "parts": [
+        "ob",
+        "ject"
+      ]
+    },
+    {
+      "word": "eject",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "ject"
+      ]
+    },
+    {
+      "word": "convert",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "vert"
+      ]
+    },
+    {
+      "word": "reverse",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "vers",
+        "e"
+      ]
+    },
+    {
+      "word": "divert",
+      "gate": "无 root",
+      "parts": [
+        "di",
+        "vert"
+      ]
+    },
+    {
+      "word": "advertise",
+      "gate": "无 root",
+      "parts": [
+        "ad",
+        "vert",
+        "ise"
+      ]
+    },
+    {
+      "word": "version",
+      "gate": "无 root",
+      "parts": [
+        "vers",
+        "ion"
+      ]
+    },
+    {
+      "word": "construct",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "struct"
+      ]
+    },
+    {
+      "word": "instruct",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "struct"
+      ]
+    },
+    {
+      "word": "structure",
+      "gate": "无 root",
+      "parts": [
+        "struct",
+        "ure"
+      ]
+    },
+    {
+      "word": "obstruct",
+      "gate": "无 root",
+      "parts": [
+        "ob",
+        "struct"
+      ]
+    },
+    {
+      "word": "destruct",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "struct"
+      ]
+    },
+    {
+      "word": "inform",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "form"
+      ]
+    },
+    {
+      "word": "reform",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "form"
+      ]
+    },
+    {
+      "word": "transform",
+      "gate": "无 root",
+      "parts": [
+        "trans",
+        "form"
+      ]
+    },
+    {
+      "word": "formula",
+      "gate": "部件未建档",
+      "parts": [
+        "form",
+        "ula"
+      ]
+    },
+    {
+      "word": "formal",
+      "gate": "无 root",
+      "parts": [
+        "form",
+        "al"
+      ]
+    },
+    {
+      "word": "compose",
+      "gate": "无 root",
+      "parts": [
+        "com",
+        "pos",
+        "e"
+      ]
+    },
+    {
+      "word": "expose",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "pos",
+        "e"
+      ]
+    },
+    {
+      "word": "impose",
+      "gate": "无 root",
+      "parts": [
+        "im",
+        "pos",
+        "e"
+      ]
+    },
+    {
+      "word": "propose",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "pos",
+        "e"
+      ]
+    },
+    {
+      "word": "deposit",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "posit"
+      ]
+    },
+    {
+      "word": "position",
+      "gate": "无 root",
+      "parts": [
+        "posit",
+        "ion"
+      ]
+    },
+    {
+      "word": "progress",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "gress"
+      ]
+    },
+    {
+      "word": "regress",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "gress"
+      ]
+    },
+    {
+      "word": "congress",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "gress"
+      ]
+    },
+    {
+      "word": "aggressive",
+      "gate": "无 root",
+      "parts": [
+        "ag",
+        "gress",
+        "ive"
+      ]
+    },
+    {
+      "word": "egress",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "gress"
+      ]
+    },
+    {
+      "word": "prevent",
+      "gate": "无 root",
+      "parts": [
+        "pre",
+        "vent"
+      ]
+    },
+    {
+      "word": "invent",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "vent"
+      ]
+    },
+    {
+      "word": "convene",
+      "gate": "无 root",
+      "parts": [
+        "con",
+        "ven",
+        "e"
+      ]
+    },
+    {
+      "word": "event",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "vent"
+      ]
+    },
+    {
+      "word": "avenue",
+      "gate": "部件未建档",
+      "parts": [
+        "a",
+        "ven",
+        "ue"
+      ]
+    },
+    {
+      "word": "intervene",
+      "gate": "无 root",
+      "parts": [
+        "inter",
+        "ven",
+        "e"
+      ]
+    },
+    {
+      "word": "regular",
+      "gate": "部件未建档",
+      "parts": [
+        "reg",
+        "ul",
+        "ar"
+      ]
+    },
+    {
+      "word": "regulate",
+      "gate": "部件未建档",
+      "parts": [
+        "reg",
+        "ul",
+        "ate"
+      ]
+    },
+    {
+      "word": "regime",
+      "gate": "无 root",
+      "parts": [
+        "reg",
+        "ime"
+      ]
+    },
+    {
+      "word": "region",
+      "gate": "无 root",
+      "parts": [
+        "reg",
+        "ion"
+      ]
+    },
+    {
+      "word": "correct",
+      "gate": "无 root",
+      "parts": [
+        "cor",
+        "rect"
+      ]
+    },
+    {
+      "word": "expel",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "pel"
+      ]
+    },
+    {
+      "word": "repel",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "pel"
+      ]
+    },
+    {
+      "word": "compel",
+      "gate": "无 root",
+      "parts": [
+        "com",
+        "pel"
+      ]
+    },
+    {
+      "word": "pulse",
+      "gate": "无 root",
+      "parts": [
+        "puls",
+        "e"
+      ]
+    },
+    {
+      "word": "propeller",
+      "gate": "部件未建档",
+      "parts": [
+        "pro",
+        "pel",
+        "ler"
+      ]
+    },
+    {
+      "word": "impel",
+      "gate": "无 root",
+      "parts": [
+        "im",
+        "pel"
+      ]
+    },
+    {
+      "word": "revive",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "viv",
+        "e"
+      ]
+    },
+    {
+      "word": "vivid",
+      "gate": "无 root",
+      "parts": [
+        "viv",
+        "id"
+      ]
+    },
+    {
+      "word": "vital",
+      "gate": "无 root",
+      "parts": [
+        "vit",
+        "al"
+      ]
+    },
+    {
+      "word": "vitality",
+      "gate": "无 root",
+      "parts": [
+        "vit",
+        "al",
+        "ity"
+      ]
+    },
+    {
+      "word": "factory",
+      "gate": "无 root",
+      "parts": [
+        "fact",
+        "ory"
+      ]
+    },
+    {
+      "word": "perfect",
+      "gate": "无 root",
+      "parts": [
+        "per",
+        "fect"
+      ]
+    },
+    {
+      "word": "effect",
+      "gate": "无 root",
+      "parts": [
+        "ef",
+        "fect"
+      ]
+    },
+    {
+      "word": "infect",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "fect"
+      ]
+    },
+    {
+      "word": "manufacture",
+      "gate": "无 root",
+      "parts": [
+        "manu",
+        "fact",
+        "ure"
+      ]
+    },
+    {
+      "word": "facile",
+      "gate": "无 root",
+      "parts": [
+        "fac",
+        "ile"
+      ]
+    },
+    {
+      "word": "lingual",
+      "gate": "无 root",
+      "parts": [
+        "lingu",
+        "al"
+      ]
+    },
+    {
+      "word": "bilingual",
+      "gate": "无 root",
+      "parts": [
+        "bi",
+        "lingu",
+        "al"
+      ]
+    },
+    {
+      "word": "linguist",
+      "gate": "无 root",
+      "parts": [
+        "lingu",
+        "ist"
+      ]
+    },
+    {
+      "word": "linguistics",
+      "gate": "无 root",
+      "parts": [
+        "lingu",
+        "ist",
+        "ics"
+      ]
+    },
+    {
+      "word": "corporal",
+      "gate": "无 root",
+      "parts": [
+        "corp",
+        "or",
+        "al"
+      ]
+    },
+    {
+      "word": "incorporate",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "corp",
+        "or",
+        "ate"
+      ]
+    },
+    {
+      "word": "corporate",
+      "gate": "无 root",
+      "parts": [
+        "corp",
+        "or",
+        "ate"
+      ]
+    },
+    {
+      "word": "corpse",
+      "gate": "部件未建档",
+      "parts": [
+        "corp",
+        "se"
+      ]
+    },
+    {
+      "word": "pedal",
+      "gate": "无 root",
+      "parts": [
+        "ped",
+        "al"
+      ]
+    },
+    {
+      "word": "pedestrian",
+      "gate": "无 root",
+      "parts": [
+        "ped",
+        "estr",
+        "ian"
+      ]
+    },
+    {
+      "word": "expedite",
+      "gate": "无 root",
+      "parts": [
+        "ex",
+        "ped",
+        "ite"
+      ]
+    },
+    {
+      "word": "impede",
+      "gate": "无 root",
+      "parts": [
+        "im",
+        "ped",
+        "e"
+      ]
+    },
+    {
+      "word": "manual",
+      "gate": "无 root",
+      "parts": [
+        "man",
+        "ual"
+      ]
+    },
+    {
+      "word": "manage",
+      "gate": "无 root",
+      "parts": [
+        "man",
+        "age"
+      ]
+    },
+    {
+      "word": "management",
+      "gate": "无 root",
+      "parts": [
+        "man",
+        "age",
+        "ment"
+      ]
+    },
+    {
+      "word": "manipulate",
+      "gate": "部件未建档",
+      "parts": [
+        "man",
+        "ipul",
+        "ate"
+      ]
+    },
+    {
+      "word": "territory",
+      "gate": "部件未建档",
+      "parts": [
+        "terr",
+        "it",
+        "ory"
+      ]
+    },
+    {
+      "word": "terrain",
+      "gate": "部件未建档",
+      "parts": [
+        "terr",
+        "ain"
+      ]
+    },
+    {
+      "word": "terrace",
+      "gate": "部件未建档",
+      "parts": [
+        "terr",
+        "ace"
+      ]
+    },
+    {
+      "word": "terrestrial",
+      "gate": "无 root",
+      "parts": [
+        "terr",
+        "estr",
+        "ial"
+      ]
+    },
+    {
+      "word": "aquarium",
+      "gate": "无 root",
+      "parts": [
+        "aqu",
+        "ar",
+        "ium"
+      ]
+    },
+    {
+      "word": "aquatic",
+      "gate": "无 root",
+      "parts": [
+        "aqu",
+        "at",
+        "ic"
+      ]
+    },
+    {
+      "word": "aqueduct",
+      "gate": "无 root",
+      "parts": [
+        "aque",
+        "duct"
+      ]
+    },
+    {
+      "word": "collect",
+      "gate": "无 root",
+      "parts": [
+        "col",
+        "lect"
+      ]
+    },
+    {
+      "word": "select",
+      "gate": "部件未建档",
+      "parts": [
+        "se",
+        "lect"
+      ]
+    },
+    {
+      "word": "elect",
+      "gate": "无 root",
+      "parts": [
+        "e",
+        "lect"
+      ]
+    },
+    {
+      "word": "lecture",
+      "gate": "无 root",
+      "parts": [
+        "lect",
+        "ure"
+      ]
+    },
+    {
+      "word": "legend",
+      "gate": "无 root",
+      "parts": [
+        "leg",
+        "end"
+      ]
+    },
+    {
+      "word": "legible",
+      "gate": "无 root",
+      "parts": [
+        "leg",
+        "ible"
+      ]
+    },
+    {
+      "word": "vocal",
+      "gate": "无 root",
+      "parts": [
+        "voc",
+        "al"
+      ]
+    },
+    {
+      "word": "voice",
+      "gate": "无 root",
+      "parts": [
+        "voic",
+        "e"
+      ]
+    },
+    {
+      "word": "invoke",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "vok",
+        "e"
+      ]
+    },
+    {
+      "word": "provoke",
+      "gate": "无 root",
+      "parts": [
+        "pro",
+        "vok",
+        "e"
+      ]
+    },
+    {
+      "word": "nominate",
+      "gate": "无 root",
+      "parts": [
+        "nomin",
+        "ate"
+      ]
+    },
+    {
+      "word": "nominal",
+      "gate": "无 root",
+      "parts": [
+        "nomin",
+        "al"
+      ]
+    },
+    {
+      "word": "denominator",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "nomin",
+        "ator"
+      ]
+    },
+    {
+      "word": "paternal",
+      "gate": "无 root",
+      "parts": [
+        "pater",
+        "n",
+        "al"
+      ]
+    },
+    {
+      "word": "patron",
+      "gate": "无 root",
+      "parts": [
+        "patr",
+        "on"
+      ]
+    },
+    {
+      "word": "patriot",
+      "gate": "部件未建档",
+      "parts": [
+        "patr",
+        "iot"
+      ]
+    },
+    {
+      "word": "paternity",
+      "gate": "无 root",
+      "parts": [
+        "pater",
+        "n",
+        "ity"
+      ]
+    },
+    {
+      "word": "maternal",
+      "gate": "无 root",
+      "parts": [
+        "mater",
+        "n",
+        "al"
+      ]
+    },
+    {
+      "word": "maternity",
+      "gate": "无 root",
+      "parts": [
+        "mater",
+        "n",
+        "ity"
+      ]
+    },
+    {
+      "word": "matron",
+      "gate": "无 root",
+      "parts": [
+        "matr",
+        "on"
+      ]
+    },
+    {
+      "word": "matrix",
+      "gate": "部件未建档",
+      "parts": [
+        "matr",
+        "ix"
+      ]
+    },
+    {
+      "word": "mental",
+      "gate": "无 root",
+      "parts": [
+        "ment",
+        "al"
+      ]
+    },
+    {
+      "word": "mention",
+      "gate": "无 root",
+      "parts": [
+        "ment",
+        "ion"
+      ]
+    },
+    {
+      "word": "comment",
+      "gate": "无 root",
+      "parts": [
+        "com",
+        "ment"
+      ]
+    },
+    {
+      "word": "mentality",
+      "gate": "无 root",
+      "parts": [
+        "ment",
+        "al",
+        "ity"
+      ]
+    },
+    {
+      "word": "dementia",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "ment",
+        "ia"
+      ]
+    },
+    {
+      "word": "clarify",
+      "gate": "无 root",
+      "parts": [
+        "clar",
+        "ify"
+      ]
+    },
+    {
+      "word": "clarity",
+      "gate": "无 root",
+      "parts": [
+        "clar",
+        "ity"
+      ]
+    },
+    {
+      "word": "declare",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "clar",
+        "e"
+      ]
+    },
+    {
+      "word": "invisible",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "vis",
+        "ible"
+      ]
+    },
+    {
+      "word": "incapable",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "cap",
+        "able"
+      ]
+    },
+    {
+      "word": "informal",
+      "gate": "无 root",
+      "parts": [
+        "in",
+        "form",
+        "al"
+      ]
+    },
+    {
+      "word": "impossible",
+      "gate": "无 root",
+      "parts": [
+        "im",
+        "pos",
+        "s",
+        "ible"
+      ]
+    },
+    {
+      "word": "misinform",
+      "gate": "无 root",
+      "parts": [
+        "mis",
+        "in",
+        "form"
+      ]
+    },
+    {
+      "word": "unable",
+      "gate": "无 root",
+      "parts": [
+        "un",
+        "able"
+      ]
+    },
+    {
+      "word": "misuse",
+      "gate": "无 root",
+      "parts": [
+        "mis",
+        "use"
+      ]
+    },
+    {
+      "word": "nonsense",
+      "gate": "部件未建档",
+      "parts": [
+        "non",
+        "sense"
+      ]
+    },
+    {
+      "word": "antisocial",
+      "gate": "部件未建档",
+      "parts": [
+        "anti",
+        "soci",
+        "al"
+      ]
+    },
+    {
+      "word": "commitment",
+      "gate": "无 root",
+      "parts": [
+        "com",
+        "mit",
+        "ment"
+      ]
+    },
+    {
+      "word": "graphic",
+      "gate": "无 root",
+      "parts": [
+        "graph",
+        "ic"
+      ]
+    },
+    {
+      "word": "biography",
+      "gate": "无 root",
+      "parts": [
+        "bio",
+        "graph",
+        "y"
+      ]
+    },
+    {
+      "word": "geography",
+      "gate": "无 root",
+      "parts": [
+        "geo",
+        "graph",
+        "y"
+      ]
+    },
+    {
+      "word": "paragraph",
+      "gate": "无 root",
+      "parts": [
+        "para",
+        "graph"
+      ]
+    },
+    {
+      "word": "bibliography",
+      "gate": "部件未建档",
+      "parts": [
+        "bibl",
+        "io",
+        "graph",
+        "y"
+      ]
+    },
+    {
+      "word": "orthography",
+      "gate": "无 root",
+      "parts": [
+        "orth",
+        "o",
+        "graph",
+        "y"
+      ]
+    },
+    {
+      "word": "logic",
+      "gate": "无 root",
+      "parts": [
+        "log",
+        "ic"
+      ]
+    },
+    {
+      "word": "biology",
+      "gate": "无 root",
+      "parts": [
+        "bio",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "geology",
+      "gate": "无 root",
+      "parts": [
+        "geo",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "dialogue",
+      "gate": "部件未建档",
+      "parts": [
+        "dia",
+        "log",
+        "ue"
+      ]
+    },
+    {
+      "word": "apology",
+      "gate": "无 root",
+      "parts": [
+        "apo",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "psychology",
+      "gate": "无 root",
+      "parts": [
+        "psych",
+        "o",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "chronology",
+      "gate": "无 root",
+      "parts": [
+        "chron",
+        "o",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "telephone",
+      "gate": "无 root",
+      "parts": [
+        "tele",
+        "phon",
+        "e"
+      ]
+    },
+    {
+      "word": "microphone",
+      "gate": "无 root",
+      "parts": [
+        "micro",
+        "phon",
+        "e"
+      ]
+    },
+    {
+      "word": "phonetics",
+      "gate": "无 root",
+      "parts": [
+        "phon",
+        "et",
+        "ics"
+      ]
+    },
+    {
+      "word": "symphony",
+      "gate": "无 root",
+      "parts": [
+        "sym",
+        "phon",
+        "y"
+      ]
+    },
+    {
+      "word": "megaphone",
+      "gate": "无 root",
+      "parts": [
+        "mega",
+        "phon",
+        "e"
+      ]
+    },
+    {
+      "word": "philosophy",
+      "gate": "无 root",
+      "parts": [
+        "phil",
+        "o",
+        "soph",
+        "y"
+      ]
+    },
+    {
+      "word": "philosopher",
+      "gate": "无 root",
+      "parts": [
+        "phil",
+        "o",
+        "soph",
+        "er"
+      ]
+    },
+    {
+      "word": "sophism",
+      "gate": "无 root",
+      "parts": [
+        "soph",
+        "ism"
+      ]
+    },
+    {
+      "word": "bibliophile",
+      "gate": "部件未建档",
+      "parts": [
+        "bibl",
+        "io",
+        "phil",
+        "e"
+      ]
+    },
+    {
+      "word": "philanthropy",
+      "gate": "无 root",
+      "parts": [
+        "phil",
+        "anthrop",
+        "y"
+      ]
+    },
+    {
+      "word": "philharmonic",
+      "gate": "部件未建档",
+      "parts": [
+        "phil",
+        "harmon",
+        "ic"
+      ]
+    },
+    {
+      "word": "psychic",
+      "gate": "无 root",
+      "parts": [
+        "psych",
+        "ic"
+      ]
+    },
+    {
+      "word": "psychiatrist",
+      "gate": "部件未建档",
+      "parts": [
+        "psych",
+        "iatr",
+        "ist"
+      ]
+    },
+    {
+      "word": "antibiotic",
+      "gate": "无 root",
+      "parts": [
+        "anti",
+        "bio",
+        "tic"
+      ]
+    },
+    {
+      "word": "autobiography",
+      "gate": "无 root",
+      "parts": [
+        "auto",
+        "bio",
+        "graph",
+        "y"
+      ]
+    },
+    {
+      "word": "microbiology",
+      "gate": "无 root",
+      "parts": [
+        "micro",
+        "bio",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "geometry",
+      "gate": "无 root",
+      "parts": [
+        "geo",
+        "metr",
+        "y"
+      ]
+    },
+    {
+      "word": "thermometer",
+      "gate": "无 root",
+      "parts": [
+        "therm",
+        "o",
+        "meter"
+      ]
+    },
+    {
+      "word": "thermal",
+      "gate": "无 root",
+      "parts": [
+        "therm",
+        "al"
+      ]
+    },
+    {
+      "word": "thermos",
+      "gate": "部件未建档",
+      "parts": [
+        "therm",
+        "os"
+      ]
+    },
+    {
+      "word": "hydrogen",
+      "gate": "无 root",
+      "parts": [
+        "hydr",
+        "o",
+        "gen"
+      ]
+    },
+    {
+      "word": "dehydrate",
+      "gate": "无 root",
+      "parts": [
+        "de",
+        "hydr",
+        "ate"
+      ]
+    },
+    {
+      "word": "hydraulic",
+      "gate": "部件未建档",
+      "parts": [
+        "hydr",
+        "aul",
+        "ic"
+      ]
+    },
+    {
+      "word": "chronic",
+      "gate": "无 root",
+      "parts": [
+        "chron",
+        "ic"
+      ]
+    },
+    {
+      "word": "synchronize",
+      "gate": "无 root",
+      "parts": [
+        "syn",
+        "chron",
+        "ize"
+      ]
+    },
+    {
+      "word": "chronicle",
+      "gate": "部件未建档",
+      "parts": [
+        "chron",
+        "icle"
+      ]
+    },
+    {
+      "word": "meter",
+      "gate": "无 root",
+      "parts": [
+        "meter"
+      ]
+    },
+    {
+      "word": "symmetry",
+      "gate": "无 root",
+      "parts": [
+        "sym",
+        "metr",
+        "y"
+      ]
+    },
+    {
+      "word": "diameter",
+      "gate": "无 root",
+      "parts": [
+        "dia",
+        "meter"
+      ]
+    },
+    {
+      "word": "morphology",
+      "gate": "无 root",
+      "parts": [
+        "morph",
+        "o",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "metamorphosis",
+      "gate": "无 root",
+      "parts": [
+        "meta",
+        "morph",
+        "osis"
+      ]
+    },
+    {
+      "word": "amorphous",
+      "gate": "无 root",
+      "parts": [
+        "a",
+        "morph",
+        "ous"
+      ]
+    },
+    {
+      "word": "sympathy",
+      "gate": "无 root",
+      "parts": [
+        "sym",
+        "path",
+        "y"
+      ]
+    },
+    {
+      "word": "empathy",
+      "gate": "无 root",
+      "parts": [
+        "em",
+        "path",
+        "y"
+      ]
+    },
+    {
+      "word": "pathology",
+      "gate": "无 root",
+      "parts": [
+        "path",
+        "o",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "apathy",
+      "gate": "无 root",
+      "parts": [
+        "a",
+        "path",
+        "y"
+      ]
+    },
+    {
+      "word": "television",
+      "gate": "无 root",
+      "parts": [
+        "tele",
+        "vis",
+        "ion"
+      ]
+    },
+    {
+      "word": "telepathy",
+      "gate": "无 root",
+      "parts": [
+        "tele",
+        "path",
+        "y"
+      ]
+    },
+    {
+      "word": "telegraph",
+      "gate": "无 root",
+      "parts": [
+        "tele",
+        "graph"
+      ]
+    },
+    {
+      "word": "microwave",
+      "gate": "无 root",
+      "parts": [
+        "micro",
+        "wave"
+      ]
+    },
+    {
+      "word": "megabyte",
+      "gate": "无 root",
+      "parts": [
+        "mega",
+        "byte"
+      ]
+    },
+    {
+      "word": "polygon",
+      "gate": "无 root",
+      "parts": [
+        "poly",
+        "gon"
+      ]
+    },
+    {
+      "word": "polyglot",
+      "gate": "无 root",
+      "parts": [
+        "poly",
+        "glot"
+      ]
+    },
+    {
+      "word": "polytheism",
+      "gate": "无 root",
+      "parts": [
+        "poly",
+        "the",
+        "ism"
+      ]
+    },
+    {
+      "word": "monologue",
+      "gate": "部件未建档",
+      "parts": [
+        "mono",
+        "log",
+        "ue"
+      ]
+    },
+    {
+      "word": "monotonous",
+      "gate": "无 root",
+      "parts": [
+        "mono",
+        "ton",
+        "ous"
+      ]
+    },
+    {
+      "word": "monorail",
+      "gate": "无 root",
+      "parts": [
+        "mono",
+        "rail"
+      ]
+    },
+    {
+      "word": "automatic",
+      "gate": "无 root",
+      "parts": [
+        "auto",
+        "mat",
+        "ic"
+      ]
+    },
+    {
+      "word": "automobile",
+      "gate": "部件未建档",
+      "parts": [
+        "auto",
+        "mobil",
+        "e"
+      ]
+    },
+    {
+      "word": "autonomy",
+      "gate": "无 root",
+      "parts": [
+        "auto",
+        "nom",
+        "y"
+      ]
+    },
+    {
+      "word": "democracy",
+      "gate": "无 root",
+      "parts": [
+        "demo",
+        "crac",
+        "y"
+      ]
+    },
+    {
+      "word": "demographic",
+      "gate": "无 root",
+      "parts": [
+        "demo",
+        "graph",
+        "ic"
+      ]
+    },
+    {
+      "word": "epidemic",
+      "gate": "无 root",
+      "parts": [
+        "epi",
+        "dem",
+        "ic"
+      ]
+    },
+    {
+      "word": "pandemic",
+      "gate": "无 root",
+      "parts": [
+        "pan",
+        "dem",
+        "ic"
+      ]
+    },
+    {
+      "word": "aristocracy",
+      "gate": "无 root",
+      "parts": [
+        "aristo",
+        "crac",
+        "y"
+      ]
+    },
+    {
+      "word": "bureaucracy",
+      "gate": "无 root",
+      "parts": [
+        "bureau",
+        "crac",
+        "y"
+      ]
+    },
+    {
+      "word": "autocrat",
+      "gate": "无 root",
+      "parts": [
+        "auto",
+        "crat"
+      ]
+    },
+    {
+      "word": "monarchy",
+      "gate": "无 root",
+      "parts": [
+        "mon",
+        "arch",
+        "y"
+      ]
+    },
+    {
+      "word": "anarchy",
+      "gate": "无 root",
+      "parts": [
+        "an",
+        "arch",
+        "y"
+      ]
+    },
+    {
+      "word": "hierarchy",
+      "gate": "部件未建档",
+      "parts": [
+        "hier",
+        "arch",
+        "y"
+      ]
+    },
+    {
+      "word": "architecture",
+      "gate": "部件未建档",
+      "parts": [
+        "arch",
+        "itect",
+        "ure"
+      ]
+    },
+    {
+      "word": "bicycle",
+      "gate": "无 root",
+      "parts": [
+        "bi",
+        "cycl",
+        "e"
+      ]
+    },
+    {
+      "word": "recycle",
+      "gate": "无 root",
+      "parts": [
+        "re",
+        "cycl",
+        "e"
+      ]
+    },
+    {
+      "word": "cyclone",
+      "gate": "无 root",
+      "parts": [
+        "cycl",
+        "one"
+      ]
+    },
+    {
+      "word": "disaster",
+      "gate": "无 root",
+      "parts": [
+        "dis",
+        "aster"
+      ]
+    },
+    {
+      "word": "asteroid",
+      "gate": "无 root",
+      "parts": [
+        "aster",
+        "oid"
+      ]
+    },
+    {
+      "word": "asterisk",
+      "gate": "部件未建档",
+      "parts": [
+        "aster",
+        "isk"
+      ]
+    },
+    {
+      "word": "astronomy",
+      "gate": "无 root",
+      "parts": [
+        "astro",
+        "nom",
+        "y"
+      ]
+    },
+    {
+      "word": "kinetic",
+      "gate": "无 root",
+      "parts": [
+        "kinet",
+        "ic"
+      ]
+    },
+    {
+      "word": "cinema",
+      "gate": "无 root",
+      "parts": [
+        "cine",
+        "ma"
+      ]
+    },
+    {
+      "word": "telekinesis",
+      "gate": "无 root",
+      "parts": [
+        "tele",
+        "kine",
+        "sis"
+      ]
+    },
+    {
+      "word": "bible",
+      "gate": "无 root",
+      "parts": [
+        "bibl",
+        "e"
+      ]
+    },
+    {
+      "word": "synonym",
+      "gate": "无 root",
+      "parts": [
+        "syn",
+        "onym"
+      ]
+    },
+    {
+      "word": "pseudonym",
+      "gate": "无 root",
+      "parts": [
+        "pseud",
+        "onym"
+      ]
+    },
+    {
+      "word": "anonymous",
+      "gate": "无 root",
+      "parts": [
+        "an",
+        "onym",
+        "ous"
+      ]
+    },
+    {
+      "word": "pseudoscience",
+      "gate": "部件未建档",
+      "parts": [
+        "pseud",
+        "o",
+        "sci",
+        "ence"
+      ]
+    },
+    {
+      "word": "pseudo",
+      "gate": "无 root",
+      "parts": [
+        "pseud",
+        "o"
+      ]
+    },
+    {
+      "word": "orthodox",
+      "gate": "部件未建档",
+      "parts": [
+        "orth",
+        "o",
+        "dox"
+      ]
+    },
+    {
+      "word": "orthopedic",
+      "gate": "无 root",
+      "parts": [
+        "orth",
+        "o",
+        "ped",
+        "ic"
+      ]
+    },
+    {
+      "word": "panorama",
+      "gate": "无 root",
+      "parts": [
+        "pan",
+        "o",
+        "rama"
+      ]
+    },
+    {
+      "word": "pantheon",
+      "gate": "无 root",
+      "parts": [
+        "pan",
+        "the",
+        "on"
+      ]
+    },
+    {
+      "word": "miss",
+      "gate": "残留门：真词素不足（1 < 2）",
+      "parts": [
+        "miss"
+      ]
+    },
+    {
+      "word": "micro",
+      "gate": "残留门：真词素不足（1 < 2）",
+      "parts": [
+        "micro"
+      ]
+    },
+    {
+      "word": "auto",
+      "gate": "残留门：真词素不足（1 < 2）",
+      "parts": [
+        "auto"
+      ]
+    },
+    {
+      "word": "observe",
+      "gate": "部件未建档",
+      "parts": [
+        "ob",
+        "ser",
+        "ve"
+      ]
+    },
+    {
+      "word": "assembler",
+      "gate": "部件未建档",
+      "parts": [
+        "as",
+        "sem",
+        "bl",
+        "er"
+      ]
+    },
+    {
+      "word": "semblance",
+      "gate": "部件未建档",
+      "parts": [
+        "sem",
+        "bl",
+        "ance"
+      ]
+    },
+    {
+      "word": "polysemantic",
+      "gate": "部件未建档",
+      "parts": [
+        "poly",
+        "se",
+        "man",
+        "t",
+        "ic"
+      ]
+    },
+    {
+      "word": "autostrada",
+      "gate": "部件未建档",
+      "parts": [
+        "auto",
+        "s",
+        "tra",
+        "da"
+      ]
+    },
+    {
+      "word": "polybutene",
+      "gate": "部件未建档",
+      "parts": [
+        "poly",
+        "bu",
+        "ten",
+        "e"
+      ]
+    },
+    {
+      "word": "microseism",
+      "gate": "部件未建档",
+      "parts": [
+        "micro",
+        "se",
+        "ism"
+      ]
+    },
+    {
+      "word": "electrograph",
+      "gate": "部件未建档",
+      "parts": [
+        "e",
+        "lect",
+        "ro",
+        "graph"
+      ]
+    },
+    {
+      "word": "acronym",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "ac",
+        "r",
+        "onym"
+      ]
+    },
+    {
+      "word": "spell",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "s",
+        "pel",
+        "l"
+      ]
+    },
+    {
+      "word": "altimeter",
+      "gate": "部件未建档",
+      "parts": [
+        "al",
+        "ti",
+        "meter"
+      ]
+    },
+    {
+      "word": "monarch",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "mon",
+        "arch"
+      ]
+    },
+    {
+      "word": "demo",
+      "gate": "残留门：真词素不足（1 < 2）",
+      "parts": [
+        "demo"
+      ]
+    },
+    {
+      "word": "intensive",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "in",
+        "tens",
+        "ive"
+      ]
+    },
+    {
+      "word": "anticipate",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "anti",
+        "cip",
+        "ate"
+      ]
+    },
+    {
+      "word": "lath",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "lat",
+        "h"
+      ]
+    },
+    {
+      "word": "bionic",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "bio",
+        "n",
+        "ic"
+      ]
+    },
+    {
+      "word": "intense",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "in",
+        "tens",
+        "e"
+      ]
+    },
+    {
+      "word": "pedology",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "ped",
+        "o",
+        "log",
+        "y"
+      ]
+    },
+    {
+      "word": "pretender",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "pre",
+        "tend",
+        "er"
+      ]
+    },
+    {
+      "word": "polyester",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "poly",
+        "e",
+        "ster"
+      ]
+    },
+    {
+      "word": "hypertension",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "hyper",
+        "ten",
+        "sion"
+      ]
+    },
+    {
+      "word": "heteronym",
+      "gate": "部件未建档",
+      "parts": [
+        "he",
+        "ter",
+        "onym"
+      ]
+    },
+    {
+      "word": "retronym",
+      "gate": "部件未建档",
+      "parts": [
+        "re",
+        "tr",
+        "onym"
+      ]
+    },
+    {
+      "word": "pretension",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "pre",
+        "ten",
+        "sion"
+      ]
+    },
+    {
+      "word": "monotreme",
+      "gate": "部件未建档",
+      "parts": [
+        "mono",
+        "tre",
+        "me"
+      ]
+    },
+    {
+      "word": "conifer",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "con",
+        "i",
+        "fer"
+      ]
+    },
+    {
+      "word": "bionics",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "bio",
+        "n",
+        "ics"
+      ]
+    },
+    {
+      "word": "introvert",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "in",
+        "tro",
+        "vert"
+      ]
+    },
+    {
+      "word": "micrometer",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "micro",
+        "meter"
+      ]
+    },
+    {
+      "word": "synchrony",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "syn",
+        "chron",
+        "y"
+      ]
+    },
+    {
+      "word": "polyploid",
+      "gate": "部件未建档",
+      "parts": [
+        "poly",
+        "pl",
+        "oid"
+      ]
+    },
+    {
+      "word": "diachrony",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "di",
+        "a",
+        "chron",
+        "y"
+      ]
+    },
+    {
+      "word": "hydrazine",
+      "gate": "部件未建档",
+      "parts": [
+        "hydr",
+        "az",
+        "ine"
+      ]
+    },
+    {
+      "word": "monoamine",
+      "gate": "部件未建档",
+      "parts": [
+        "mono",
+        "am",
+        "ine"
+      ]
+    },
+    {
+      "word": "reniform",
+      "gate": "部件未建档",
+      "parts": [
+        "re",
+        "ni",
+        "form"
+      ]
+    },
+    {
+      "word": "monocline",
+      "gate": "部件未建档",
+      "parts": [
+        "mono",
+        "cl",
+        "ine"
+      ]
+    },
+    {
+      "word": "copolymer",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "co",
+        "poly",
+        "m",
+        "er"
+      ]
+    },
+    {
+      "word": "troponym",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "tro",
+        "p",
+        "onym"
+      ]
+    },
+    {
+      "word": "microfiche",
+      "gate": "部件未建档",
+      "parts": [
+        "micro",
+        "fic",
+        "he"
+      ]
+    },
+    {
+      "word": "autotroph",
+      "gate": "部件未建档",
+      "parts": [
+        "auto",
+        "tro",
+        "ph"
+      ]
+    },
+    {
+      "word": "geoduck",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "geo",
+        "duc",
+        "k"
+      ]
+    },
+    {
+      "word": "audiometer",
+      "gate": "部件未建档",
+      "parts": [
+        "aud",
+        "io",
+        "meter"
+      ]
+    },
+    {
+      "word": "electrometer",
+      "gate": "部件未建档",
+      "parts": [
+        "e",
+        "lect",
+        "ro",
+        "meter"
+      ]
+    },
+    {
+      "word": "biomedical",
+      "gate": "部件未建档",
+      "parts": [
+        "bio",
+        "me",
+        "dic",
+        "al"
+      ]
+    },
+    {
+      "word": "biomedicine",
+      "gate": "部件未建档",
+      "parts": [
+        "bio",
+        "me",
+        "dic",
+        "ine"
+      ]
+    },
+    {
+      "word": "archness",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "arch",
+        "ness"
+      ]
+    },
+    {
+      "word": "geotropism",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "geo",
+        "tro",
+        "p",
+        "ism"
+      ]
+    },
+    {
+      "word": "polyphase",
+      "gate": "部件未建档",
+      "parts": [
+        "poly",
+        "ph",
+        "ase"
+      ]
+    },
+    {
+      "word": "cordiform",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "cor",
+        "di",
+        "form"
+      ]
+    },
+    {
+      "word": "disciform",
+      "gate": "部件未建档",
+      "parts": [
+        "dis",
+        "ci",
+        "form"
+      ]
+    },
+    {
+      "word": "aliform",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "al",
+        "i",
+        "form"
+      ]
+    },
+    {
+      "word": "archduchy",
+      "gate": "部件未建档",
+      "parts": [
+        "arch",
+        "duc",
+        "hy"
+      ]
+    },
+    {
+      "word": "audiogram",
+      "gate": "部件未建档",
+      "parts": [
+        "aud",
+        "io",
+        "gram"
+      ]
+    },
+    {
+      "word": "arteriogram",
+      "gate": "部件未建档",
+      "parts": [
+        "ar",
+        "ter",
+        "io",
+        "gram"
+      ]
+    },
+    {
+      "word": "microphage",
+      "gate": "部件未建档",
+      "parts": [
+        "micro",
+        "ph",
+        "age"
+      ]
+    },
+    {
+      "word": "tetragram",
+      "gate": "部件未建档",
+      "parts": [
+        "te",
+        "tra",
+        "gram"
+      ]
+    },
+    {
+      "word": "pelvimeter",
+      "gate": "部件未建档",
+      "parts": [
+        "pel",
+        "vi",
+        "meter"
+      ]
+    },
+    {
+      "word": "monoblast",
+      "gate": "部件未建档",
+      "parts": [
+        "mono",
+        "bl",
+        "ast"
+      ]
+    },
+    {
+      "word": "abode",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "a",
+        "bode"
+      ]
+    },
+    {
+      "word": "seventeen",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "seven",
+        "teen"
+      ]
+    },
+    {
+      "word": "expression",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "express",
+        "ion"
+      ]
+    },
+    {
+      "word": "flower",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "flow",
+        "er"
+      ]
+    },
+    {
+      "word": "payment",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pay",
+        "ment"
+      ]
+    },
+    {
+      "word": "accordance",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "accord",
+        "ance"
+      ]
+    },
+    {
+      "word": "reset",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "re",
+        "set"
+      ]
+    },
+    {
+      "word": "actinium",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "actin",
+        "ium"
+      ]
+    },
+    {
+      "word": "piglet",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pig",
+        "let"
+      ]
+    },
+    {
+      "word": "telescope",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "tele",
+        "scope"
+      ]
+    },
+    {
+      "word": "agate",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "a",
+        "gate"
+      ]
+    },
+    {
+      "word": "phytoplankton",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "phyto",
+        "plankton"
+      ]
+    },
+    {
+      "word": "dismount",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "dis",
+        "mount"
+      ]
+    },
+    {
+      "word": "confirmation",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "confirm",
+        "ation"
+      ]
+    },
+    {
+      "word": "autobus",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "auto",
+        "bus"
+      ]
+    },
+    {
+      "word": "anagram",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "ana",
+        "gram"
+      ]
+    },
+    {
+      "word": "dateless",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "date",
+        "less"
+      ]
+    },
+    {
+      "word": "gilder",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "gild",
+        "er"
+      ]
+    },
+    {
+      "word": "newel",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "new",
+        "el"
+      ]
+    },
+    {
+      "word": "pith",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pi",
+        "th"
+      ]
+    },
+    {
+      "word": "disavow",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "dis",
+        "avow"
+      ]
+    },
+    {
+      "word": "kindly",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "kind",
+        "ly"
+      ]
+    },
+    {
+      "word": "remove",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "re",
+        "move"
+      ]
+    },
+    {
+      "word": "sewer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "sew",
+        "er"
+      ]
+    },
+    {
+      "word": "formality",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "formal",
+        "ity"
+      ]
+    },
+    {
+      "word": "lower",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "low",
+        "er"
+      ]
+    },
+    {
+      "word": "dysthymia",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "dys",
+        "thymia"
+      ]
+    },
+    {
+      "word": "northern",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "north",
+        "ern"
+      ]
+    },
+    {
+      "word": "dresser",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "dress",
+        "er"
+      ]
+    },
+    {
+      "word": "faithful",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "faith",
+        "ful"
+      ]
+    },
+    {
+      "word": "dialectic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "dialect",
+        "ic"
+      ]
+    },
+    {
+      "word": "cheerful",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cheer",
+        "ful"
+      ]
+    },
+    {
+      "word": "pickle",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pick",
+        "le"
+      ]
+    },
+    {
+      "word": "megalith",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "mega",
+        "lith"
+      ]
+    },
+    {
+      "word": "monogram",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "mono",
+        "gram"
+      ]
+    },
+    {
+      "word": "belittle",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "be",
+        "little"
+      ]
+    },
+    {
+      "word": "kindness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "kind",
+        "ness"
+      ]
+    },
+    {
+      "word": "revolutionary",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "revolution",
+        "ary"
+      ]
+    },
+    {
+      "word": "joiner",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "join",
+        "er"
+      ]
+    },
+    {
+      "word": "utterance",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "utter",
+        "ance"
+      ]
+    },
+    {
+      "word": "homeopathy",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "homeo",
+        "pathy"
+      ]
+    },
+    {
+      "word": "castor",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cast",
+        "or"
+      ]
+    },
+    {
+      "word": "recap",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "re",
+        "cap"
+      ]
+    },
+    {
+      "word": "flawed",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "flaw",
+        "ed"
+      ]
+    },
+    {
+      "word": "downpour",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "down",
+        "pour"
+      ]
+    },
+    {
+      "word": "pathogenesis",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "patho",
+        "genesis"
+      ]
+    },
+    {
+      "word": "hardness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "hard",
+        "ness"
+      ]
+    },
+    {
+      "word": "straighten",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "straight",
+        "en"
+      ]
+    },
+    {
+      "word": "introverted",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "introvert",
+        "ed"
+      ]
+    },
+    {
+      "word": "holozoic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "holo",
+        "zoic"
+      ]
+    },
+    {
+      "word": "cytologic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cyto",
+        "logic"
+      ]
+    },
+    {
+      "word": "faithfulness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "faithful",
+        "ness"
+      ]
+    },
+    {
+      "word": "geophyte",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "geo",
+        "phyte"
+      ]
+    },
+    {
+      "word": "idealism",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "ideal",
+        "ism"
+      ]
+    },
+    {
+      "word": "idealistic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "ideal",
+        "istic"
+      ]
+    },
+    {
+      "word": "monogenic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "mono",
+        "genic"
+      ]
+    },
+    {
+      "word": "pucker",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "puck",
+        "er"
+      ]
+    },
+    {
+      "word": "unman",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "un",
+        "man"
+      ]
+    },
+    {
+      "word": "sounder",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "sound",
+        "er"
+      ]
+    },
+    {
+      "word": "kinescope",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "kine",
+        "scope"
+      ]
+    },
+    {
+      "word": "polyoma",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "poly",
+        "oma"
+      ]
+    },
+    {
+      "word": "polyuria",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "poly",
+        "uria"
+      ]
+    },
+    {
+      "word": "bounder",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "bound",
+        "er"
+      ]
+    },
+    {
+      "word": "isometropia",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "iso",
+        "metr",
+        "opia"
+      ]
+    },
+    {
+      "word": "overachieve",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "over",
+        "achieve"
+      ]
+    },
+    {
+      "word": "autophyte",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "auto",
+        "phyte"
+      ]
+    },
+    {
+      "word": "acrophony",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "acro",
+        "phony"
+      ]
+    },
+    {
+      "word": "radiophonic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "radio",
+        "phonic"
+      ]
+    },
+    {
+      "word": "orthopnea",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "ortho",
+        "pnea"
+      ]
+    },
+    {
+      "word": "cybernation",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cyber",
+        "nation"
+      ]
+    },
+    {
+      "word": "ergotism",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "ergot",
+        "ism"
+      ]
+    },
+    {
+      "word": "panic",
+      "gate": "锚定门：etymon 未在原文出现",
+      "parts": [
+        "pan",
+        "ic"
+      ]
+    },
+    {
+      "word": "loverly",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "lover",
+        "ly"
+      ]
+    },
+    {
+      "word": "anatoxin",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "ana",
+        "toxin"
+      ]
+    },
+    {
+      "word": "benignancy",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "benign",
+        "ancy"
+      ]
+    },
+    {
+      "word": "anthropogeny",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "anthropo",
+        "geny"
+      ]
+    },
+    {
+      "word": "ungregarious",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "gregarious"
+      ]
+    },
+    {
+      "word": "wakeless",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "wake",
+        "less"
+      ]
+    },
+    {
+      "word": "sixer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "six",
+        "er"
+      ]
+    },
+    {
+      "word": "hackee",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "hack",
+        "ee"
+      ]
+    },
+    {
+      "word": "logicalness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "logical",
+        "ness"
+      ]
+    },
+    {
+      "word": "coaction",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "co",
+        "action"
+      ]
+    },
+    {
+      "word": "louden",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "loud",
+        "en"
+      ]
+    },
+    {
+      "word": "necker",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "neck",
+        "er"
+      ]
+    },
+    {
+      "word": "flasher",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "flash",
+        "er"
+      ]
+    },
+    {
+      "word": "schizothymia",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "schizo",
+        "thymia"
+      ]
+    },
+    {
+      "word": "pyrene",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pyr",
+        "ene"
+      ]
+    },
+    {
+      "word": "awkward",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "awk",
+        "ward"
+      ]
+    },
+    {
+      "word": "agrology",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "agro",
+        "logy"
+      ]
+    },
+    {
+      "word": "malacology",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "malaco",
+        "logy"
+      ]
+    },
+    {
+      "word": "batting",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "batt",
+        "ing"
+      ]
+    },
+    {
+      "word": "eaves",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "eave",
+        "s"
+      ]
+    },
+    {
+      "word": "finis",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "fini",
+        "s"
+      ]
+    },
+    {
+      "word": "gerontocracy",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "geronto",
+        "cracy"
+      ]
+    },
+    {
+      "word": "caesarean",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "caesar",
+        "ean"
+      ]
+    },
+    {
+      "word": "unhinged",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "hinged"
+      ]
+    },
+    {
+      "word": "jackanapes",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "jackanape",
+        "s"
+      ]
+    },
+    {
+      "word": "digger",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "digg",
+        "er"
+      ]
+    },
+    {
+      "word": "erythrite",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "erythr",
+        "ite"
+      ]
+    },
+    {
+      "word": "diplotene",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "diplo",
+        "tene"
+      ]
+    },
+    {
+      "word": "unshapen",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "shapen"
+      ]
+    },
+    {
+      "word": "cholangiography",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cholangio",
+        "graphy"
+      ]
+    },
+    {
+      "word": "sunniness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "sunni",
+        "ness"
+      ]
+    },
+    {
+      "word": "homoecious",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "hom",
+        "oecious"
+      ]
+    },
+    {
+      "word": "abortion",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "abort",
+        "ion"
+      ]
+    },
+    {
+      "word": "skillful",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "skill",
+        "ful"
+      ]
+    },
+    {
+      "word": "nineteen",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "nine",
+        "teen"
+      ]
+    },
+    {
+      "word": "blower",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "blow",
+        "er"
+      ]
+    },
+    {
+      "word": "masher",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "mash",
+        "er"
+      ]
+    },
+    {
+      "word": "bullet",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "bull",
+        "et"
+      ]
+    },
+    {
+      "word": "covey",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cove",
+        "y"
+      ]
+    },
+    {
+      "word": "toroidal",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "toroid",
+        "al"
+      ]
+    },
+    {
+      "word": "fewer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "few",
+        "er"
+      ]
+    },
+    {
+      "word": "chromatic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "chroma",
+        "tic"
+      ]
+    },
+    {
+      "word": "aggrandizement",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "aggrandize",
+        "ment"
+      ]
+    },
+    {
+      "word": "tacky",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "tack",
+        "y"
+      ]
+    },
+    {
+      "word": "logical",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "logic",
+        "al"
+      ]
+    },
+    {
+      "word": "butyl",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "but",
+        "yl"
+      ]
+    },
+    {
+      "word": "diatom",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "di",
+        "atom"
+      ]
+    },
+    {
+      "word": "banker",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "bank",
+        "er"
+      ]
+    },
+    {
+      "word": "complexity",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "complex",
+        "ity"
+      ]
+    },
+    {
+      "word": "insanity",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "in",
+        "sanity"
+      ]
+    },
+    {
+      "word": "react",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "re",
+        "act"
+      ]
+    },
+    {
+      "word": "successful",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "success",
+        "ful"
+      ]
+    },
+    {
+      "word": "twofold",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "two",
+        "fold"
+      ]
+    },
+    {
+      "word": "evening",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "even",
+        "ing"
+      ]
+    },
+    {
+      "word": "stationary",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "station",
+        "ary"
+      ]
+    },
+    {
+      "word": "enjoyment",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "enjoy",
+        "ment"
+      ]
+    },
+    {
+      "word": "selfish",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "self",
+        "ish"
+      ]
+    },
+    {
+      "word": "bowler",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "bowl",
+        "er"
+      ]
+    },
+    {
+      "word": "tucker",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "tuck",
+        "er"
+      ]
+    },
+    {
+      "word": "prayer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pray",
+        "er"
+      ]
+    },
+    {
+      "word": "arrangement",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "arrange",
+        "ment"
+      ]
+    },
+    {
+      "word": "porker",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pork",
+        "er"
+      ]
+    },
+    {
+      "word": "cabinet",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cabin",
+        "et"
+      ]
+    },
+    {
+      "word": "secretive",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "secret",
+        "ive"
+      ]
+    },
+    {
+      "word": "wizened",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "wizen",
+        "ed"
+      ]
+    },
+    {
+      "word": "impeachment",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "impeach",
+        "ment"
+      ]
+    },
+    {
+      "word": "intersect",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "inter",
+        "sect"
+      ]
+    },
+    {
+      "word": "insufficient",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "in",
+        "sufficient"
+      ]
+    },
+    {
+      "word": "insignificant",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "in",
+        "significant"
+      ]
+    },
+    {
+      "word": "remarkable",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "remark",
+        "able"
+      ]
+    },
+    {
+      "word": "anhydride",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "an",
+        "hydride"
+      ]
+    },
+    {
+      "word": "sincerely",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "sincere",
+        "ly"
+      ]
+    },
+    {
+      "word": "tamper",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "tamp",
+        "er"
+      ]
+    },
+    {
+      "word": "tiller",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "till",
+        "er"
+      ]
+    },
+    {
+      "word": "chintzy",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "chintz",
+        "y"
+      ]
+    },
+    {
+      "word": "inarticulate",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "in",
+        "articulate"
+      ]
+    },
+    {
+      "word": "inhibition",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "inhibit",
+        "ion"
+      ]
+    },
+    {
+      "word": "provincialism",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "provincial",
+        "ism"
+      ]
+    },
+    {
+      "word": "codling",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "cod",
+        "ling"
+      ]
+    },
+    {
+      "word": "thoughtfulness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "thoughtful",
+        "ness"
+      ]
+    },
+    {
+      "word": "crawler",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "crawl",
+        "er"
+      ]
+    },
+    {
+      "word": "puffer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "puff",
+        "er"
+      ]
+    },
+    {
+      "word": "lumpish",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "lump",
+        "ish"
+      ]
+    },
+    {
+      "word": "installment",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "install",
+        "ment"
+      ]
+    },
+    {
+      "word": "sawyer",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "saw",
+        "yer"
+      ]
+    },
+    {
+      "word": "amain",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "a",
+        "main"
+      ]
+    },
+    {
+      "word": "predetermined",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "pre",
+        "determined"
+      ]
+    },
+    {
+      "word": "hillock",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "hill",
+        "ock"
+      ]
+    },
+    {
+      "word": "hireling",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "hire",
+        "ling"
+      ]
+    },
+    {
+      "word": "peaty",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "peat",
+        "y"
+      ]
+    },
+    {
+      "word": "suspenseful",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "suspense",
+        "ful"
+      ]
+    },
+    {
+      "word": "soberness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "sober",
+        "ness"
+      ]
+    },
+    {
+      "word": "conceivableness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "conceivable",
+        "ness"
+      ]
+    },
+    {
+      "word": "unfledged",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "fledged"
+      ]
+    },
+    {
+      "word": "bowery",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "bower",
+        "y"
+      ]
+    },
+    {
+      "word": "unintrusive",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "intrusive"
+      ]
+    },
+    {
+      "word": "untaped",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "taped"
+      ]
+    },
+    {
+      "word": "unshelled",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "shelled"
+      ]
+    },
+    {
+      "word": "undertide",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "under",
+        "tide"
+      ]
+    },
+    {
+      "word": "unfrosted",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "un",
+        "frosted"
+      ]
+    },
+    {
+      "word": "stoutheartedness",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "stouthearted",
+        "ness"
+      ]
+    },
+    {
+      "word": "oleophilic",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "oleo",
+        "philic"
+      ]
+    },
+    {
+      "word": "scratcher",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "scratch",
+        "er"
+      ]
+    },
+    {
+      "word": "wearable",
+      "gate": "锚定门：词根表面未在原文以词素位置出现",
+      "parts": [
+        "wear",
+        "able"
+      ]
+    }
+  ],
+  "compound_published": 0
+}

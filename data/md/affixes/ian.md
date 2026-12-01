@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | clinician | noun |  | clinic + **ian** |
 | caesarian | adj |  | caesar + **ian** |
 | christian | name |  | christ + **ian** |
+| physician | noun |  | physic + **ian** |
+| tactician | noun |  | tactic + **ian** |
 | stentorian | adj |  | stentor + **ian** |
 | academician |  |  | academic + **ian** |
 | logistician | noun |  | logistic + **ian** |
@@ -30,7 +32,10 @@
 | dialectician | noun |  | dialectic + **ian** |
 | arithmetician | noun |  | arithmetic + **ian** |
 | callithumpian | adj |  | callithump + **ian** |
+| mathematician | noun |  | mathematic + **ian** |
+| unchristianly | adv |  | un + christ + **ian** + ly |
 | sesquipedalian | adj |  | sesquipedal + **ian** |
+| academicianship |  |  | academic + **ian** + ship |
 
 ## 证据原文
 

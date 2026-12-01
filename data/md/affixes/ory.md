@@ -9,11 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| directory | noun |  | direct + **ory** |
+| consistory | noun |  | consist + **ory** |
 | prohibitory | adj |  | prohibit + **ory** |
+| valedictory | adj |  | valedict + **ory** |
+| subdirectory | noun |  | sub + direct + **ory** |
 
 ## 证据原文
 

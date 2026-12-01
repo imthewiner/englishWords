@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,9 @@
 | eggplant | noun |  | egg + **plant** |
 | leadplant | noun |  | lead + **plant** |
 | plantsman | noun |  | **plant** + s + man |
+| unplanted | adj |  | un + **plant** + ed |
 | transplant | verb |  | trans + **plant** |
+| transplantable | adj |  | trans + **plant** + able |
 | houseplant | noun |  | house + **plant** |
 | planthopper | noun |  | **plant** + hopper |
 

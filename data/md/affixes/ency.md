@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | dependency | noun |  | depend + **ency** |
 | persistency | noun |  | persist + **ency** |
 | transcendency | noun |  | transcend + **ency** |
+| interdependency | noun |  | inter + depend + **ency** |
 
 ## 证据原文
 

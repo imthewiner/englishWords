@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | moonless | adj |  | **moon** + less |
 | moonlike | adj |  | **moon** + like |
 | moonseed | noun |  | **moon** + seed |
+| honeymooner | noun |  | honey + **moon** + er |
 | honeymoon | verb |  | honey + **moon** |
 | moonlight | noun |  | **moon** + light |
 

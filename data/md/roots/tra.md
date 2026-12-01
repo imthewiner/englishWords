@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | traffic | noun |  | **tra** + f + fic |
+| trafficator | noun |  | **tra** + f + fic + ator |
 | ashtray | noun |  | ash + **tra** + y |
 | extravert | noun |  | ex + **tra** + vert |
 | tetragram | noun |  | te + **tra** + gram |

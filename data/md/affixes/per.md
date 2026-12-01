@@ -13,7 +13,7 @@
 3. 拉丁 per-
 4. 英语 per-
 
-## 相关单词（8）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,10 +21,27 @@
 | peruse | verb |  | **per** + use |
 | perfect | adj. | 完美的 | **per** + fect |
 | perform | verb |  | **per** + form |
+| periodic | adj |  | **per** + iodic |
+| perorate | verb |  | **per** + orate |
+| perfecter | adj |  | **per** + fect + er |
+| perfectly | adv |  | **per** + fect + ly |
+| perfervid | adj |  | **per** + fervid |
+| perfection | noun |  | **per** + fect + ion |
+| perfective | adj |  | **per** + fect + ive |
+| performing | verb |  | **per** + form + ing |
+| pernickety | adj |  | **per** + nick + ety |
 | perspective | n. | 视角；透视 | **per** + spect + ive |
 | perambulate | verb |  | **per** + ambulate |
+| perchloride | noun |  | **per** + chloride |
+| perfectible | adj |  | **per** + fect + ible |
+| periodicity | noun |  | **per** + iodic + ity |
 | permanganate | noun |  | **per** + manganate |
 | peradventure | adv |  | **per** + adventure |
+| percutaneous | adj |  | **per** + cutaneous |
+| periodically | adv |  | **per** + iodic + ally |
+| imperfectness | noun |  | im + **per** + fect + ness |
+| perfectionist | noun |  | **per** + fect + ion + ist |
+| perfectibility | noun |  | **per** + fect + ibility |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | synchronic | adj |  | **syn** + chron + ic |
 | synoecious | adj |  | **syn** + oecious |
 | syncarpous | adj |  | **syn** + carpous |
+| synonymist | noun |  | **syn** + onym + ist |
 | synchronism | noun |  | **syn** + chron + ism |
 | synesthesia | noun |  | **syn** + esthesia |
 | syndactylism | noun |  | **syn** + dactyl + ism |

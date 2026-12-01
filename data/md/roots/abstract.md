@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,9 @@
 | abstraction |  |  | **abstract** + ion |
 | abstractness |  |  | **abstract** + ness |
 | semiabstract | adj |  | semi + **abstract** |
+| abstractedly |  |  | **abstract** + ed + ly |
+| abstractedness |  |  | **abstract** + ed + ness |
+| abstractionist |  |  | **abstract** + ion + ist |
 
 ## 证据原文
 

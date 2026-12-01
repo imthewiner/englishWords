@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pressure | noun |  | **pres** + s + ure |
 | suppression | noun |  | sup + **pres** + sion |
+| acupressure |  |  | acu + **pres** + s + ure |
 
 ## 证据原文
 

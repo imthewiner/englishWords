@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | resource | verb |  | re + **source** |
 | outsource | verb |  | out + **source** |
+| resourcefully | adv |  | re + **source** + ful + ly |
+| resourcefulness | noun |  | re + **source** + ful + ness |
 
 ## 证据原文
 

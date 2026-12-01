@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | deserter | noun |  | **desert** + er |
+| desertion | noun |  | **desert** + ion |
 | semidesert | noun |  | semi + **desert** |
 
 ## 证据原文

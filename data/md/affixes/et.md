@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,9 @@
 | toucanet | noun |  | toucan + **et** |
 | floweret | noun |  | flower + **et** |
 | dragonet | noun |  | dragon + **et** |
+| helmeted | adj |  | helm + **et** + ed |
+| swimmeret | noun |  | swimmer + **et** |
+| pathetically | adv |  | path + **et** + ic + ally |
 
 ## 证据原文
 

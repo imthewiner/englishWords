@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | lifelike | adj |  | **life** + like |
 | lifelong | adj |  | **life** + long |
 | lifestyle | noun |  | **life** + style |
+| lifelessly | adv |  | **life** + less + ly |
+| lifelessness | noun |  | **life** + less + ness |
 | wildlife | noun |  | wild + **life** |
 | afterlife | noun |  | after + **life** |
 | lifeblood | noun |  | **life** + blood |

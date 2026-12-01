@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | countdown | noun |  | **count** + down |
 | countless | det |  | **count** + less |
 | headcount | noun |  | head + **count** |
+| discounter | noun |  | dis + **count** + er |
+| countlessness | noun |  | **count** + less + ness |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | neocortical | adj |  | neo + **cortical** |
 | subcortical | adj |  | sub + **cortical** |
 | paleocortical | adj |  | paleo + **cortical** |
+| adrenocortical |  |  | adreno + **cortical** |
+| thalamocortical | adj |  | thalamo + **cortical** |
 
 ## 证据原文
 

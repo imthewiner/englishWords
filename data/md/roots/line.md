@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | lineman | noun |  | **line** + man |
 | midline | noun |  | mid + **line** |
 | linelike | adj |  | **line** + like |
+| linesman | noun |  | **line** + s + man |
+| patrilineage | noun |  | patri + **line** + age |
 | dateline | noun |  | date + **line** |
 | shoreline | noun |  | shore + **line** |
 | underline | noun |  | under + **line** |

@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（42）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -40,12 +40,15 @@
 | monophonic | adj |  | **mono** + phon + ic |
 | monogamous | adj |  | **mono** + gamous |
 | monohydrate | noun |  | **mono** + hydr + ate |
+| antimonopoly | adj |  | anti + **mono** + poly |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
 | monoplane | adj |  | **mono** + plane |
 | monoploid | adj |  | **mono** + ploid |
 | monophony | noun |  | **mono** + phony |
 | monotypic |  |  | **mono** + typic |
+| sermonise | verb |  | ser + **mon** + ise |
+| sermonize | verb |  | ser + **mon** + ize |
 | monochrome | noun |  | **mono** + chrome |
 | monotheist | noun |  | **mono** + theist |
 | monovalent | adj |  | **mono** + valent |

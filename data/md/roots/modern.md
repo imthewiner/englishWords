@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | modernness | noun |  | **modern** + ness |
 | postmodern | adj |  | post + **modern** |
 | ultramodern | adj |  | ultra + **modern** |
+| modernistic | adj |  | **modern** + istic |
+| postmodernist | adj |  | post + **modern** + ist |
 
 ## 证据原文
 

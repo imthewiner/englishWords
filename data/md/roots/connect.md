@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,12 @@
 | connecter | noun |  | **connect** + er |
 | connection | noun |  | **connect** + ion |
 | disconnect | verb |  | dis + **connect** |
+| unconnected | adj |  | un + **connect** + ed |
 | interconnect | verb |  | inter + **connect** |
+| connectedness | noun |  | **connect** + ed + ness |
+| interconnected | adj |  | inter + **connect** + ed |
+| unconnectedness | noun |  | un + **connect** + ed + ness |
+| interconnectedness | noun |  | inter + **connect** + ed + ness |
 
 ## 证据原文
 

@@ -1,305 +1,227 @@
 {
-  "generated_at": "2026-12-02 01:05:16",
+  "generated_at": "2026-12-02 01:49:20",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 11766,
-  "candidates": 56485,
+  "words_published": 18815,
+  "candidates": 49436,
   "categories": {
     "no_etymology": 14704,
     "etymology_junk": 3358,
-    "no_morpheme": 7380,
-    "structure_fail": 3294,
+    "no_morpheme": 88,
+    "structure_fail": 3540,
     "dp_only": 27745
   },
-  "coverage_pct": 17.24,
+  "coverage_pct": 27.57,
   "sub": {
     "dp_only": {
-      "dp_residue": 22703,
-      "dp_zero_struct_fail": 3955,
-      "dp_zero_struct_pass": 411,
-      "compound_policy": 350,
-      "dp_zero_no_root": 326
+      "dp_residue": 20739,
+      "dp_zero_struct_fail": 5570,
+      "dp_zero_struct_pass": 581,
+      "dp_zero_no_root": 505,
+      "compound_policy": 350
     },
     "no_etymology": {
       "no_research_row": 14512,
       "empty_etymology": 192
     },
+    "etymology_junk": {
+      "dp_no_usable_split": 1897,
+      "dp_all_parts": 1461
+    },
     "no_morpheme": {
-      "compose": 7360,
-      "template": 20
+      "compose": 69,
+      "template": 19
     },
     "no_morpheme_missing": {
-      "1": 7137,
-      "2": 240,
-      "3+": 3
-    },
-    "etymology_junk": {
-      "dp_no_usable_split": 2283,
-      "dp_all_parts": 1075
+      "1": 84,
+      "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 2626,
-    "整词祖先门": 481,
-    "无 root": 160,
-    "锚定门": 12,
-    "位置与词素类型冲突（首段是后缀）": 8,
-    "位置与词素类型冲突（末段是前缀）": 7
+    "复合型（政策：不进 words）": 3274,
+    "无 root": 247,
+    "位置与词素类型冲突（末段是前缀）": 13,
+    "位置与词素类型冲突（首段是后缀）": 5,
+    "锚定门": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 2626,
-    "无 root": 160,
-    "锚定门：词根表面未在原文以词素位置出现": 10,
-    "位置与词素类型冲突（首段是后缀）": 8,
-    "位置与词素类型冲突（末段是前缀）": 7,
-    "整词祖先门：词根表面 chemistry 以整词形式出现（无连字符），判为整词祖先": 6,
-    "整词祖先门：词根表面 perfect 以整词形式出现（无连字符），判为整词祖先": 6,
-    "整词祖先门：词根表面 dynamics 以整词形式出现（无连字符），判为整词祖先": 5,
-    "整词祖先门：词根表面 international 以整词形式出现（无连字符），判为整词祖先": 5,
-    "整词祖先门：词根表面 collect 以整词形式出现（无连字符），判为整词祖先": 4,
-    "整词祖先门：词根表面 national 以整词形式出现（无连字符），判为整词祖先": 4,
-    "整词祖先门：词根表面 uniform 以整词形式出现（无连字符），判为整词祖先": 4,
-    "整词祖先门：词根表面 accept 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 attend 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 classical 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 revolution 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 direct 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 dismiss 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 keeper 以整词形式出现（无连字符），判为整词祖先": 3,
-    "整词祖先门：词根表面 spherical 以整词形式出现（无连字符），判为整词祖先": 3
+    "复合型（政策：不进 words）": 3274,
+    "无 root": 247,
+    "位置与词素类型冲突（末段是前缀）": 13,
+    "位置与词素类型冲突（首段是后缀）": 5,
+    "锚定门：词根表面未在原文以词素位置出现": 1
   },
   "no_morpheme_missing_top": [
     {
-      "part": "byte",
-      "words": 14,
-      "occurrences": 14,
+      "part": "high-handed",
+      "words": 2,
+      "occurrences": 2,
       "examples": [
-        "exabyte",
-        "exbibyte",
-        "gibibyte",
-        "gigabyte"
+        "high-handedly",
+        "high-handedness"
       ]
     },
     {
-      "part": "chemical",
-      "words": 10,
-      "occurrences": 10,
+      "part": "latin",
+      "words": 2,
+      "occurrences": 2,
       "examples": [
-        "biochemical",
-        "chemically",
-        "electrochemical",
-        "immunochemical"
+        "latinate",
+        "latinize"
       ]
     },
     {
-      "part": "id",
-      "words": 7,
-      "occurrences": 7,
+      "part": "actinozoa",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "arachnid",
-        "botryoid",
-        "botryoidal",
-        "eurypterid"
+        "actinozoan"
       ]
     },
     {
-      "part": "critical",
-      "words": 6,
-      "occurrences": 6,
+      "part": "afghan",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "acritical",
-        "criticality",
-        "criticalness",
-        "hypercritical"
+        "afghani"
       ]
     },
     {
-      "part": "electricity",
-      "words": 6,
-      "occurrences": 6,
+      "part": "andes",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "bioelectricity",
-        "hydroelectricity",
-        "photoelectricity",
-        "piezoelectricity"
+        "andesite"
       ]
     },
     {
-      "part": "saccharide",
-      "words": 6,
-      "occurrences": 6,
+      "part": "anthozoa",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "disaccharide",
-        "monosaccharide",
-        "oligosaccharide",
-        "polysaccharide"
+        "anthozoan"
       ]
     },
     {
-      "part": "individual",
-      "words": 6,
-      "occurrences": 6,
+      "part": "aplacophora",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "individualise",
-        "individualist",
-        "individuality",
-        "individualization"
+        "aplacophoran"
       ]
     },
     {
-      "part": "plural",
-      "words": 6,
-      "occurrences": 6,
+      "part": "arab",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "pluralisation",
-        "pluralise",
-        "pluralist",
-        "pluralistic"
+        "arabesque"
       ]
     },
     {
-      "part": "signal",
-      "words": 6,
-      "occurrences": 6,
+      "part": "archosauria",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "signalisation",
-        "signalise",
-        "signalization",
-        "signalize"
+        "archosaurian"
       ]
     },
     {
-      "part": "arc",
-      "words": 5,
-      "occurrences": 5,
+      "part": "argo",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "arccosecant",
-        "arccotangent",
-        "arcdegree",
-        "arcminute"
+        "argonaut"
       ]
     },
     {
-      "part": "molecular",
-      "words": 5,
-      "occurrences": 5,
+      "part": "austen",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "bimolecular",
-        "intermolecular",
-        "intramolecular",
-        "macromolecular"
+        "austenite"
       ]
     },
     {
-      "part": "brutal",
-      "words": 5,
-      "occurrences": 5,
+      "part": "bilharz",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "brutalisation",
-        "brutalise",
-        "brutality",
-        "brutalize"
+        "bilharziasis"
       ]
     },
     {
-      "part": "constitutional",
-      "words": 5,
-      "occurrences": 5,
+      "part": "boskop",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "constitutionalise",
-        "constitutionalist",
-        "constitutionalize",
-        "constitutionally"
+        "boskopoid"
       ]
     },
     {
-      "part": "balance",
-      "words": 5,
-      "occurrences": 5,
+      "part": "bougainville",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "counterbalance",
-        "microbalance",
-        "outbalance",
-        "overbalance"
+        "bougainvillea"
       ]
     },
     {
-      "part": "country",
-      "words": 5,
-      "occurrences": 5,
+      "part": "boysen",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "countryman",
-        "countryside",
-        "countrywide",
-        "countrywoman"
+        "boysenberry"
       ]
     },
     {
-      "part": "size",
-      "words": 5,
-      "occurrences": 5,
+      "part": "brazil",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "downsize",
-        "outsize",
-        "oversize",
-        "resize"
+        "brazilwood"
       ]
     },
     {
-      "part": "value",
-      "words": 5,
-      "occurrences": 5,
+      "part": "buckminster",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "eigenvalue",
-        "overvalue",
-        "revalue",
-        "undervalue"
+        "buckminsterfullerene"
       ]
     },
     {
-      "part": "mechanical",
-      "words": 5,
-      "occurrences": 5,
+      "part": "fuller",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "electromechanical",
-        "mechanically",
-        "nonmechanical",
-        "photomechanical"
+        "buckminsterfullerene"
       ]
     },
     {
-      "part": "marginal",
-      "words": 5,
-      "occurrences": 5,
+      "part": "carnot",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "marginalia",
-        "marginalise",
-        "marginality",
-        "marginalization"
+        "carnotite"
       ]
     },
     {
-      "part": "professional",
-      "words": 5,
-      "occurrences": 5,
+      "part": "ceratops",
+      "words": 1,
+      "occurrences": 1,
       "examples": [
-        "nonprofessional",
-        "paraprofessional",
-        "professionalisation",
-        "semiprofessional"
+        "ceratopsian"
       ]
     }
   ],
   "publishable_not_published": {
     "template": [],
     "compose": [
-      "abnormal",
-      "adduction",
-      "anteater",
-      "tintometer"
+      "benedictine"
     ],
     "template_count": 0,
-    "compose_count": 4
+    "compose_count": 1
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -323,32 +245,25 @@
       "abbreviated",
       "abdominousness"
     ],
-    "no_morpheme": [
-      "abasement",
-      "abashment",
-      "abatement",
-      "abduction",
-      "abductor"
+    "dp_only/dp_zero_struct_fail_整词祖先门": [
+      "abampere",
+      "abaxial",
+      "aberrant",
+      "abolitionism",
+      "aboral"
     ],
     "dp_only/dp_zero_no_root": [
       "abate",
+      "abator",
+      "abbot",
       "abet",
-      "able",
-      "ably",
-      "aby"
-    ],
-    "dp_only/dp_zero_struct_fail_整词祖先门": [
-      "aberrant",
-      "abolitionism",
-      "abstractor",
-      "accustom",
-      "acknowledge"
+      "able"
     ],
     "dp_only/dp_zero_struct_pass": [
       "aberrate",
       "aberration",
       "about",
-      "acanthoid",
+      "accessary",
       "acetone"
     ],
     "etymology_junk": [
@@ -358,20 +273,6 @@
       "abjurer",
       "ablaze"
     ],
-    "structure_fail/无 root": [
-      "ableism",
-      "acetate",
-      "acetic",
-      "afoot",
-      "akinesia"
-    ],
-    "structure_fail/整词祖先门": [
-      "abnormality",
-      "abnormally",
-      "acceptant",
-      "acceptation",
-      "accepted"
-    ],
     "dp_only/compound": [
       "about-face",
       "add-in",
@@ -380,38 +281,48 @@
       "all-embracing"
     ],
     "structure_fail/复合型（政策：不进 words）": [
+      "aboveground",
       "acrylamide",
-      "admass",
-      "afterworld",
-      "airbrake",
-      "airburst"
+      "addlebrained",
+      "addlehead",
+      "addlepated"
     ],
-    "structure_fail/锚定门": [
-      "ago",
-      "amiss",
-      "doable",
-      "doer",
-      "forgo"
+    "structure_fail/无 root": [
+      "acapnotic",
+      "acetate",
+      "acetic",
+      "acromicria",
+      "adipose"
+    ],
+    "structure_fail/位置与词素类型冲突（末段是前缀）": [
+      "acetaminophen",
+      "coeliac",
+      "elsewhere",
+      "hereof",
+      "holdall"
+    ],
+    "no_morpheme": [
+      "actinozoan",
+      "afghani",
+      "andesite",
+      "anthozoan",
+      "aplacophoran"
     ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "asshole",
-      "mealtime",
-      "moreover",
-      "sometime",
-      "stockfish"
+      "colewort",
+      "ignescent",
+      "linseed",
+      "moreover"
     ],
-    "structure_fail/位置与词素类型冲突（末段是前缀）": [
-      "doorstep",
-      "hereof",
-      "holdall",
-      "nearby",
-      "nowhere"
+    "structure_fail/锚定门": [
+      "hemianopia"
     ]
   },
   "accounting": {
-    "five_categories": 56481,
-    "publishable_not_published": 4,
+    "five_categories": 49435,
+    "publishable_not_published": 1,
     "unaccounted": 0
   },
-  "elapsed_sec": 6.5
+  "elapsed_sec": 7.1
 }

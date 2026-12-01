@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | algophilia | noun |  | algo + **philia** |
 | basophilia | noun |  | baso + **philia** |
 | haemophilia | noun |  | haemo + **philia** |
+| paedophilia | noun |  | paedo + **philia** |
 | technophilia | noun |  | techno + **philia** |
 
 ## 证据原文

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hepatotoxin | noun |  | **hepato** + toxin |
+| hepatoflavin | noun |  | **hepato** + flavin |
 | hepatocarcinoma | noun |  | **hepato** + carcinoma |
 
 ## 证据原文

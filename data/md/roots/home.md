@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| homey | adj |  | **home** + y |
 | homely | adj |  | **home** + ly |
 | homeless | noun |  | **home** + less |
 | homeward | adv |  | **home** + ward |

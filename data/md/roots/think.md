@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,9 @@
 | thinker | noun |  | **think** + er |
 | thinking | verb |  | **think** + ing |
 | thinkable | noun |  | **think** + able |
+| unthinking | adj |  | un + **think** + ing |
 | unthinkable | adj |  | un + **think** + able |
+| unthinkingly | adv |  | un + **think** + ing + ly |
 
 ## 证据原文
 

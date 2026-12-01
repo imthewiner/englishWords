@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（85）
+## 相关单词（170）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -38,6 +38,7 @@
 | defrock | verb |  | **de** + frock |
 | defrost | verb |  | **de** + frost |
 | delouse | verb |  | **de** + louse |
+| delayer | verb |  | **de** + lay + er |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |
@@ -50,6 +51,10 @@
 | decouple | verb |  | **de** + couple |
 | degrease | verb |  | **de** + grease |
 | dethrone | verb |  | **de** + throne |
+| decipher | verb |  | **de** + cipher |
+| deflower | verb |  | **de** + flow + er |
+| deionize | verb |  | **de** + ionize |
+| denature | verb |  | **de** + nature |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
 | deodorize | verb |  | **de** + odor + ize |
 | deodorise | verb |  | **de** + odor + ise |
@@ -58,6 +63,10 @@
 | decalcify | verb |  | **de** + calcify |
 | devitrify | verb |  | **de** + vitrify |
 | deodorant | noun |  | **de** + odor + ant |
+| deduction | noun |  | **de** + duct + ion |
+| defroster | noun |  | **de** + frost + er |
+| deoxidize | verb |  | **de** + oxidize |
+| desiccate | verb |  | **de** + siccate |
 | decolorize | verb |  | **de** + color + ize |
 | deployment | noun |  | **de** + ployment |
 | defeminize | verb |  | **de** + feminize |
@@ -65,6 +74,16 @@
 | decompound | noun |  | **de** + compound |
 | derestrict | verb |  | **de** + restrict |
 | detoxicate | verb |  | **de** + toxic + ate |
+| debasement | noun |  | **de** + base + ment |
+| decipherer | noun |  | **de** + cipher + er |
+| deductible | noun |  | **de** + duct + ible |
+| defilement | noun |  | **de** + file + ment |
+| degenerate | verb |  | **de** + generate |
+| dehumanise | verb |  | **de** + humanise |
+| denominate | verb |  | **de** + nomin + ate |
+| deodourise | verb |  | **de** + odour + ise |
+| depopulate | verb |  | **de** + populate |
+| rededicate | verb |  | re + **de** + dic + ate |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
 | destalinize | verb |  | **de** + stalin + ize |
 | detribalize | verb |  | **de** + tribalize |
@@ -74,12 +93,43 @@
 | dealignment | noun |  | **de** + alignment |
 | defibrinate | verb |  | **de** + fibrin + ate |
 | demyelinate | verb |  | **de** + myelin + ate |
+| deaccession | verb |  | **de** + accession |
+| deamination | noun |  | **de** + amination |
+| decarbonate | verb |  | **de** + carbon + ate |
+| decarbonise | verb |  | **de** + carbon + ise |
+| decarbonize | verb |  | **de** + carbon + ize |
+| dehydration | noun |  | **de** + hydration |
+| demagnetize | verb |  | **de** + magnet + ize |
+| deoxygenate | verb |  | **de** + oxygenate |
+| derecognise | verb |  | **de** + recognise |
+| derecognize | verb |  | **de** + recognize |
+| desegregate | verb |  | **de** + segregate |
+| desensitise | verb |  | **de** + sensitise |
+| desexualise | verb |  | **de** + sexualise |
+| desexualize | verb |  | **de** + sexual + ize |
+| destabilise | verb |  | **de** + stabilise |
+| destabilize | verb |  | **de** + stabilize |
+| desulfurize | verb |  | **de** + sulfurize |
+| devaluation | noun |  | **de** + valuation |
 | defenestrate | verb |  | **de** + fenestrate |
 | demineralise | verb |  | **de** + mineralise |
 | demineralize | verb |  | **de** + mineralize |
 | deactivation | noun |  | **de** + activation |
 | demilitarise | verb |  | **de** + militarise |
 | demilitarize | verb |  | **de** + militarize |
+| decalescence | noun |  | **de** + calescence |
+| decipherment | noun |  | **de** + cipher + ment |
+| defibrillate | verb |  | **de** + fibrillate |
+| demodulation | noun |  | **de** + modulation |
+| denaturalise | verb |  | **de** + natural + ise |
+| depressurise | verb |  | **de** + pressurise |
+| deregulation | noun |  | **de** + regulation |
+| desalination | noun |  | **de** + salination |
+| desulphurize | verb |  | **de** + sulphurize |
+| dethronement | noun |  | **de** + throne + ment |
+| detumescence | noun |  | **de** + tumescence |
+| independence | noun |  | in + **de** + pend + ence |
+| redeployment | noun |  | re + **de** + ployment |
 | demyelination | noun |  | **de** + myelin + ation |
 | demythologize | verb |  | **de** + mythologize |
 | decarboxylase | noun |  | **de** + carboxyl + ase |
@@ -89,19 +139,54 @@
 | desynchronise | verb |  | **de** + synchronise |
 | demasculinise | verb |  | **de** + masculinise |
 | desegregation | noun |  | **de** + segregation |
+| decarboxylate | verb |  | **de** + carboxylate |
+| decomposition | noun |  | **de** + composition |
+| decompression | noun |  | **de** + compression |
+| deconcentrate | verb |  | **de** + concentrate |
+| decontaminate | verb |  | **de** + contaminate |
+| decriminalize | verb |  | **de** + criminal + ize |
+| dehydrogenate | verb |  | **de** + hydrogenate |
+| dematerialise | verb |  | **de** + material + ise |
+| dematerialize | verb |  | **de** + material + ize |
+| demythologise | verb |  | **de** + mythologise |
+| denationalise | verb |  | **de** + nationalise |
+| denationalize | verb |  | **de** + nation + al + ize |
+| depersonalize | verb |  | **de** + person + al + ize |
 | depigmentation | noun |  | **de** + pigmentation |
 | demonetisation | noun |  | **de** + monetisation |
 | deossification | noun |  | **de** + ossification |
+| decolonisation | noun |  | **de** + colonisation |
+| decolonization | noun |  | **de** + colonization |
+| defibrillation | noun |  | **de** + fibrillation |
+| dehumanisation | noun |  | **de** + human + isation |
+| dehydroretinol | noun |  | **de** + hydro + retinol |
+| demobilisation | noun |  | **de** + mobilisation |
+| desalinisation | noun |  | **de** + salinisation |
+| detoxification | noun |  | **de** + toxification |
 | destalinization | noun |  | **de** + stalin + ization |
 | demagnetization | noun |  | **de** + magnetization |
 | destabilization | noun |  | **de** + stabilization |
 | detribalization | noun |  | **de** + tribalization |
 | detribalisation | noun |  | **de** + tribalisation |
+| decalcification | noun |  | **de** + calcification |
+| decarboxylation | noun |  | **de** + carboxylation |
+| decontamination | noun |  | **de** + contamination |
+| dedifferentiate | verb |  | **de** + differentiate |
+| desensitization | noun |  | **de** + sensitization |
 | demineralisation | noun |  | **de** + mineralisation |
 | decentralisation | noun |  | **de** + centralisation |
+| declassification | noun |  | **de** + classification |
+| demineralization | noun |  | **de** + mineralization |
 | desynchronization | noun |  | **de** + synchronization |
 | desynchronisation | noun |  | **de** + synchronisation |
 | demythologisation | noun |  | **de** + mythologisation |
+| decriminalisation | noun |  | **de** + criminal + isation |
+| dedifferentiation | noun |  | **de** + differentiation |
+| demythologization | noun |  | **de** + mythologization |
+| denationalisation | noun |  | **de** + nationalisation |
+| denationalization | noun |  | **de** + nation + al + ization |
+| depersonalisation | noun |  | **de** + personalisation |
+| depersonalization | noun |  | **de** + personalization |
 
 ## 证据原文
 

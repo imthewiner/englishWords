@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | acrocentric |  |  | **acro** + centric |
 | acrocarpous |  |  | **acro** + carpous |
 | acromyotonia |  |  | **acro** + myotonia |
+| acrocyanosis |  |  | **acro** + cyanosis |
 | acroanaesthesia |  |  | **acro** + anaesthesia |
 
 ## 证据原文

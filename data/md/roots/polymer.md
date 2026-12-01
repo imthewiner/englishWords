@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | polymeric | adj |  | **polymer** + ic |
 | polymerise | verb |  | **polymer** + ise |
+| polymerase | noun |  | **polymer** + ase |
+| polymerize | verb |  | **polymer** + ize |
 
 ## 证据原文
 

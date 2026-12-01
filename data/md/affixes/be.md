@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（53）
+## 相关单词（79）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,10 @@
 | beware | verb |  | **be** + ware |
 | benumb | verb |  | **be** + numb |
 | berate | verb |  | **be** + rate |
+| becalm | verb |  | **be** + calm |
+| behave | verb |  | **be** + have |
+| betide | verb |  | **be** + tide |
+| betray | verb |  | **be** + tray |
 | besmear | verb |  | **be** + smear |
 | benight | verb |  | **be** + night |
 | betoken | verb |  | **be** + token |
@@ -57,15 +61,37 @@
 | bespeak | verb |  | **be** + speak |
 | bewitch | verb |  | **be** + witch |
 | becloud | verb |  | **be** + cloud |
+| bedight | verb |  | **be** + dight |
+| bereave | verb |  | **be** + reave |
+| beseech | verb |  | **be** + seech |
+| betroth | verb |  | **be** + troth |
 | belittle | verb |  | **be** + little |
 | bewilder | verb |  | **be** + wilder |
 | besprent | verb |  | **be** + sprent |
 | befriend | verb |  | **be** + friend |
 | bestride | verb |  | **be** + stride |
+| bedazzle | verb |  | **be** + dazzle |
+| befuddle | verb |  | **be** + fuddle |
+| besmirch | verb |  | **be** + smirch |
+| bestower | noun |  | **be** + stow + er |
+| betrayer | noun |  | **be** + tray + er |
 | beplaster | verb |  | **be** + plaster |
 | bespatter | verb |  | **be** + spatter |
+| bedraggle | verb |  | **be** + draggle |
+| bespangle | verb |  | **be** + spangle |
+| bespeckle | verb |  | **be** + speckle |
+| betrothed | verb |  | **be** + troth + ed |
 | bestubbled | adj |  | **be** + stubbled |
 | besprinkle | verb |  | **be** + sprinkle |
+| bemusement | noun |  | **be** + muse + ment |
+| bestowment | noun |  | **be** + stow + ment |
+| bewitching | noun |  | **be** + witch + ing |
+| bedevilment | noun |  | **be** + devil + ment |
+| beguilement | noun |  | **be** + guile + ment |
+| bereavement | noun |  | **be** + reave + ment |
+| bewhiskered | adj |  | **be** + whisker + ed |
+| bewitchment | noun |  | **be** + witch + ment |
+| bewitchingly | adv |  | **be** + witch + ing + ly |
 
 ## 证据原文
 

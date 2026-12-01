@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | finally | adv |  | **final** + ly |
 | semifinal | noun |  | semi + **final** |
+| semifinalist | noun |  | semi + **final** + ist |
 
 ## 证据原文
 

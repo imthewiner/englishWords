@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | greenside | adj |  | **green** + side |
 | greenwing | noun |  | **green** + wing |
 | greenhouse | noun |  | **green** + house |
+| greenishness | noun |  | **green** + ish + ness |
 | wintergreen | noun |  | winter + **green** |
 
 ## 证据原文

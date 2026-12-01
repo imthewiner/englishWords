@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,10 @@
 | skyward | adv |  | sky + **ward** |
 | landward | adj |  | land + **ward** |
 | wardrobe | noun |  | **ward** + robe |
+| inwardly | adv |  | in + **ward** + ly |
+| awkwardly | adv |  | awk + **ward** + ly |
+| awkwardness | noun |  | awk + **ward** + ness |
+| outwardness | noun |  | out + **ward** + ness |
 | homeward | adv |  | home + **ward** |
 | sideward | adj |  | side + **ward** |
 | downward | adj |  | down + **ward** |

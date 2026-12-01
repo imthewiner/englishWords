@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | assignee | noun |  | **assign** + ee |
 | reassign | verb |  | re + **assign** |
+| assignment | noun |  | **assign** + ment |
+| reassignment | noun |  | re + **assign** + ment |
 
 ## 证据原文
 

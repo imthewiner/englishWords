@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -36,8 +36,11 @@
 | psychometry | noun |  | psycho + **metry** |
 | thermometry | noun |  | thermo + **metry** |
 | craniometry | noun |  | cranio + **metry** |
+| alkalimetry | noun |  | alkali + **metry** |
 | spectrometry | noun |  | spectro + **metry** |
+| trigonometry | noun |  | trigono + **metry** |
 | anthropometry | noun |  | anthropo + **metry** |
+| thermogravimetry | noun |  | thermo + gravi + **metry** |
 
 ## 证据原文
 

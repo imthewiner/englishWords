@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | premature | adj |  | pre + **mature** |
 | maturement | noun |  | **mature** + ment |
 | matureness | noun |  | **mature** + ness |
+| prematurely | adv |  | pre + **mature** + ly |
+| prematureness | noun |  | pre + **mature** + ness |
 
 ## 证据原文
 

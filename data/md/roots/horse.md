@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ahorse |  |  | a + **horse** |
 | unhorse | verb |  | un + **horse** |
 | sawhorse | noun |  | saw + **horse** |
 | horsefly | noun |  | **horse** + fly |
@@ -28,6 +29,7 @@
 | racehorse | noun |  | race + **horse** |
 | horsewoman | noun |  | **horse** + woman |
 | horsepower | noun |  | **horse** + power |
+| ahorseback |  |  | a + **horse** + back |
 
 ## 证据原文
 

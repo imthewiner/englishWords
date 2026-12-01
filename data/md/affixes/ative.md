@@ -9,15 +9,22 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | formative | adj |  | form + **ative** |
+| exhortative | adj |  | exhort + **ative** |
+| informative | adj |  | in + form + **ative** |
 | preventative | adj |  | prevent + **ative** |
 | exploitative | adj |  | exploit + **ative** |
 | confirmative | adj |  | confirm + **ative** |
 | consultative | adj |  | consult + **ative** |
+| alimentative | adj |  | aliment + **ative** |
+| augmentative | adj |  | augment + **ative** |
+| informatively | adv |  | in + form + **ative** + ly |
+| uninformative | adj |  | un + in + form + **ative** |
+| representative | adj |  | re + present + **ative** |
 
 ## 证据原文
 

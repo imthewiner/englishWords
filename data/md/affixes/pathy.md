@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,9 @@
 | psychopathy | noun |  | psycho + **pathy** |
 | nephropathy | noun |  | nephro + **pathy** |
 | encephalopathy | noun |  | encephalo + **pathy** |
+| cardiomyopathy | noun |  | cardio + myo + **pathy** |
+| lymphadenopathy | noun |  | lymph + adeno + **pathy** |
+| hemoglobinopathy | noun |  | hemoglobin + o + **pathy** |
 | haemoglobinopathy | noun |  | haemoglobin + o + **pathy** |
 
 ## 证据原文

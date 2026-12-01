@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | justly | adv |  | **just** + ly |
 | justify | verb |  | **just** + ify |
 | justness | noun |  | **just** + ness |
+| adjustable |  |  | ad + **just** + able |
+| unadjustable | adj |  | un + ad + **just** + able |
 
 ## 证据原文
 

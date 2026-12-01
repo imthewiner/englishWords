@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | demonic | adj |  | **demon** + ic |
 | demonism | noun |  | **demon** + ism |
+| demonize | verb |  | **demon** + ize |
 | demonisation | noun |  | **demon** + isation |
+| demonization | noun |  | **demon** + ization |
 
 ## 证据原文
 

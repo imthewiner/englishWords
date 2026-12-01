@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | offshore | adj |  | **off** + shore |
 | offstage | adj |  | **off** + stage |
 | offsaddle | verb |  | **off** + saddle |
+| offhandedly | adv |  | **off** + hand + ed + ly |
 
 ## 证据原文
 

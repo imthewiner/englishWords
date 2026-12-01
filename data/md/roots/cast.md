@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,11 +21,13 @@
 | outcast | noun |  | out + **cast** |
 | overcast | noun |  | over + **cast** |
 | castling | noun |  | **cast** + ling |
+| forecaster | noun |  | fore + **cast** + er |
 | forecast | verb |  | fore + **cast** |
 | downcast | adj |  | down + **cast** |
 | newscast | noun |  | news + **cast** |
 | broadcast | adj |  | broad + **cast** |
 | sportscast | noun |  | sports + **cast** |
+| newscaster | noun |  | news + **cast** + er |
 
 ## 证据原文
 

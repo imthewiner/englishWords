@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（24）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | aliform | adj |  | al + i + **form** |
 | perform | verb |  | per + **form** |
 | preform | noun |  | pre + **form** |
+| oviform | adj |  | ovi + **form** |
 | informal | adj. | 非正式的；日常的 | in + **form** + al |
 | reniform | adj |  | re + ni + **form** |
 | formless | adj |  | **form** + less |
@@ -37,6 +38,19 @@
 | formation | noun |  | **form** + ation |
 | formative | adj |  | **form** + ative |
 | multiform | adj |  | multi + **form** |
+| informant | noun |  | in + **form** + ant |
+| formlessly | adv |  | **form** + less + ly |
+| informally | adv |  | in + **form** + al + ly |
+| performing | verb |  | per + **form** + ing |
+| informative | adj |  | in + **form** + ative |
+| transformer | noun |  | trans + **form** + er |
+| malformation | noun |  | mal + **form** + ation |
+| preformation | noun |  | pre + **form** + ation |
+| informational | adj |  | in + **form** + ation + al |
+| informatively | adv |  | in + **form** + ative + ly |
+| transformable | adj |  | trans + **form** + able |
+| uninformative | adj |  | un + in + **form** + ative |
+| misinformation | noun |  | mis + in + **form** + ation |
 | variform | adj |  | vari + **form** |
 | iodoform | noun |  | iodo + **form** |
 | bromoform | noun |  | bromo + **form** |

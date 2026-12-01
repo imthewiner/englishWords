@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（29）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | trilobed | adj |  | **tri** + lobed |
 | tricycle | noun |  | **tri** + cycle |
 | triangle | noun |  | **tri** + angle |
+| triolein | noun |  | **tri** + olein |
 | trivalent | adj |  | **tri** + valent |
 | tricolour | noun |  | **tri** + colour |
 | trilobate | adj |  | **tri** + lobate |
@@ -32,15 +33,24 @@
 | tripinnate | adj |  | **tri** + pinnate |
 | triangular | adj |  | **tri** + angular |
 | trilateral | adj |  | **tri** + lateral |
+| triacetate | noun |  | **tri** + acetate |
+| trigeminal | adj |  | **tri** + geminal |
+| trihydroxy | noun |  | **tri** + hydroxy |
 | trinucleate | adj |  | **tri** + nucleate |
 | trisyllable | noun |  | **tri** + syllable |
+| trichloride | noun |  | **tri** + chloride |
 | tricuspidate | adj |  | **tri** + cuspidate |
 | trichromatic |  |  | **tri** + chromatic |
 | tricentenary | noun |  | **tri** + centenary |
 | trifoliolate | adj |  | **tri** + foliolate |
 | trinucleated | adj |  | **tri** + nucleated |
+| triglyceride | noun |  | **tri** + glyceride |
 | tripinnatifid |  |  | **tri** + pinnatifid |
 | tricentennial | noun |  | **tri** + centennial |
+| triangularity | noun |  | **tri** + angular + ity |
+| trisaccharide | noun |  | **tri** + saccharide |
+| tribromoethanol | noun |  | **tri** + bromo + ethanol |
+| triiodothyronine | noun |  | **tri** + iodo + thyronine |
 | trichloroethylene | noun |  | **tri** + chloro + ethylene |
 
 ## 证据原文

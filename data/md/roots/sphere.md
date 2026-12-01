@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | biosphere | noun |  | bio + **sphere** |
 | mesosphere | noun |  | meso + **sphere** |
 | ionosphere | noun |  | iono + **sphere** |
+| atmosphere | noun |  | atmo + **sphere** |
 | lithosphere | noun |  | litho + **sphere** |
 | hydrosphere | noun |  | hydro + **sphere** |
 | photosphere | noun |  | photo + **sphere** |

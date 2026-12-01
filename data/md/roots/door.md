@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | doormat | noun |  | **door** + mat |
 | outdoor | adj |  | out + **door** |
 | doornail | noun |  | **door** + nail |
+| doorstep | noun |  | **door** + step |
 | backdoor | noun |  | back + **door** |
 
 ## 证据原文

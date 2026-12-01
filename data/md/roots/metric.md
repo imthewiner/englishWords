@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,7 +26,11 @@
 | audiometric | adj |  | audio + **metric** |
 | tetrametric | adj |  | tetra + **metric** |
 | econometric | adj |  | econo + **metric** |
+| geometrical | adj |  | geo + **metric** + al |
+| metrication | noun |  | **metric** + ation |
 | thermometric | adj |  | thermo + **metric** |
+| geometrically | adv |  | geo + **metric** + ally |
+| photometrically | adv |  | photo + **metric** + ally |
 | craniometric | adj |  | cranio + **metric** |
 | psychometric | adj |  | psycho + **metric** |
 

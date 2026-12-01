@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（46）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sixsome | noun |  | six + **some** |
 | twosome | noun |  | two + **some** |
 | awesome | adj |  | awe + **some** |
+| irksome | adj |  | irk + **some** |
 | handsome | verb |  | hand + **some** |
 | liposome | noun |  | lipo + **some** |
 | lysosome | noun |  | lyso + **some** |
@@ -48,10 +49,16 @@
 | chromosome | noun |  | chromo + **some** |
 | flavorsome | adj |  | flavor + **some** |
 | blithesome | adj |  | blithe + **some** |
+| bunglesome | adj |  | bungle + **some** |
+| cuddlesome | adj |  | cuddle + **some** |
+| gruesomely | adv |  | grue + **some** + ly |
 | flavoursome | adj |  | flavour + **some** |
 | quarrelsome | adj |  | quarrel + **some** |
 | torturesome | adj |  | torture + **some** |
+| gruesomeness | noun |  | grue + **some** + ness |
 | adventuresome |  |  | adventure + **some** |
+| burdensomeness | noun |  | burden + **some** + ness |
+| quarrelsomeness | noun |  | quarrel + **some** + ness |
 
 ## 证据原文
 

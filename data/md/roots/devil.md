@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | devilish | adj |  | **devil** + ish |
 | devilment | noun |  | **devil** + ment |
 | devilfish | noun |  | **devil** + fish |
+| devilishly | adv |  | **devil** + ish + ly |
+| bedevilment | noun |  | be + **devil** + ment |
 
 ## 证据原文
 

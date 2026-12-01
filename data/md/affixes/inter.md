@@ -13,7 +13,7 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（32）
+## 相关单词（66）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,27 +28,61 @@
 | interbreed | verb |  | **inter** + breed |
 | interfaith | adj |  | **inter** + faith |
 | interstate | adj |  | **inter** + state |
+| intermural | adj |  | **inter** + mural |
 | interchurch | adj |  | **inter** + church |
 | interdepend | verb |  | **inter** + depend |
 | interchange | verb |  | **inter** + change |
 | intertribal | adj |  | **inter** + tribal |
 | interschool | adj |  | **inter** + school |
+| interactive | adj |  | **inter** + act + ive |
+| intercostal | adj |  | **inter** + costal |
+| intermingle | verb |  | **inter** + ming + le |
+| internuncio | noun |  | **inter** + nuncio |
+| interrelate | verb |  | **inter** + re + lat + e |
 | interlobular | adj |  | **inter** + lobular |
 | interconnect | verb |  | **inter** + connect |
 | intermixture | noun |  | **inter** + mixture |
+| interrelated | adj |  | **inter** + related |
+| intersection | noun |  | **inter** + sect + ion |
+| interspecies | adj |  | **inter** + species |
 | interlanguage | noun |  | **inter** + language |
 | interoperable | adj |  | **inter** + operable |
 | interstratify | verb |  | **inter** + stratify |
 | intercellular | adj |  | **inter** + cellular |
 | interrelation | noun |  | **inter** + relation |
 | interrogation | noun |  | **inter** + rogation |
+| intergalactic | adj |  | **inter** + galactic |
+| interpersonal | adj |  | **inter** + person + al |
+| interrogatory | noun |  | **inter** + rogatory |
 | interferometer | noun |  | **inter** + fer + o + meter |
 | intercommunion | noun |  | **inter** + communion |
+| interconnected | adj |  | **inter** + connect + ed |
+| interdependent | adj |  | **inter** + dependent |
+| intermolecular | adj |  | **inter** + molecular |
+| interpenetrate | verb |  | **inter** + penetrate |
+| interplanetary | adj |  | **inter** + planet + ary |
+| intervertebral | adj |  | **inter** + vertebral |
 | interreflection | noun |  | **inter** + reflection |
+| interchangeable | adj |  | **inter** + change + able |
+| intercollegiate | adj |  | **inter** + collegiate |
+| interdependence | noun |  | **inter** + dependence |
+| interdependency | noun |  | **inter** + depend + ency |
+| internationally | adv |  | **inter** + nation + al + ly |
+| interscholastic | adj |  | **inter** + scholastic |
 | interoperability | noun |  | **inter** + operability |
+| intercommunicate | verb |  | **inter** + communicate |
+| intercontinental | adj |  | **inter** + continent + al |
+| internationalise | verb |  | **inter** + nation + al + ise |
+| internationalist | adj |  | **inter** + nation + al + ist |
+| internationalize | verb |  | **inter** + nation + al + ize |
+| interpenetration | noun |  | **inter** + penetration |
 | interdepartmental | adj |  | **inter** + department + al |
+| interdisciplinary | adj |  | **inter** + disciplinary |
+| interrelationship | adj |  | **inter** + relation + ship |
 | intercommunication | noun |  | **inter** + communication |
+| interconnectedness | noun |  | **inter** + connect + ed + ness |
 | interdenominational | adj |  | **inter** + denominational |
+| internationalization | noun |  | **inter** + nation + al + ization |
 
 ## 证据原文
 

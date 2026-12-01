@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（41）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | headsman | noun |  | **head** + s + man |
 | hogshead | noun |  | hog + s + **head** |
 | headache | noun |  | **head** + ache |
+| subheading | noun |  | sub + **head** + ing |
 | forehead | noun |  | fore + **head** |
 | deadhead | noun |  | dead + **head** |
 | shithead | noun |  | shit + **head** |

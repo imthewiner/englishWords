@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | daunting | adj |  | **daunt** + ing |
 | dauntless | adj |  | **daunt** + less |
+| dauntingly | adv |  | **daunt** + ing + ly |
+| dauntlessly | adv |  | **daunt** + less + ly |
+| dauntlessness | noun |  | **daunt** + less + ness |
 
 ## 证据原文
 

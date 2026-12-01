@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | flowing | verb |  | **flow** + ing |
 | outflow | noun |  | out + **flow** |
 | overflow | noun |  | over + **flow** |
+| deflower | verb |  | de + **flow** + er |
+| overflowing | noun |  | over + **flow** + ing |
 
 ## 证据原文
 

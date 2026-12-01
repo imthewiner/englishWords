@@ -30,15 +30,26 @@
 
 ## 以该字母开头的词根
 
+- [zeal](zeal.md) — 
+- [zealot](zealot.md) — 
 - [zealous](zealous.md) — 
+- [zebra](zebra.md) — 
+- [zero](zero.md) — 
 - [zest](zest.md) — 
+- [zestful](zestful.md) — 
+- [zing](zing.md) — 
+- [zodiac](zodiac.md) — 
 - [zoite](zoite.md) — 
 - [zonal](zonal.md) — 
 - [zoo](zoo.root.md) — 
+- [zoological](zoological.md) — 
 - [zoologist](zoologist.md) — 
 - [zoology](zoology.md) — 
 - [zygo](zygo.root.md) — 
+- [zygoma](zygoma.md) — 
 - [zygote](zygote.md) — 
+- [zygotic](zygotic.md) — 
 - [zygous](zygous.md) — 
 - [zym](zym.root.md) — 
+- [zyme](zyme.md) — 
 - [zymo](zymo.md) — 

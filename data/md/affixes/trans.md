@@ -13,7 +13,7 @@
 3. 拉丁 trans-
 4. 英语 trans-
 
-## 相关单词（16）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,16 +23,38 @@
 | transport | v./n. | 运输；交通工具 | **trans** + port |
 | transform | v. | 转变；改造 | **trans** + form |
 | transgene | noun |  | **trans** + gene |
+| transfuse | verb |  | **trans** + fuse |
 | transplant | verb |  | **trans** + plant |
 | transpolar | adj |  | **trans** + polar |
+| retransmit | verb |  | re + **trans** + mit |
+| transferee | noun |  | **trans** + fer + ee |
 | transalpine | adj |  | **trans** + alpine |
 | translunary | adj |  | **trans** + lunary |
 | translocate | verb |  | **trans** + locate |
 | transsexual | noun |  | **trans** + sexual |
+| transaction | noun |  | **trans** + act + ion |
+| transdermal | adj |  | **trans** + dermal |
+| transferase | noun |  | **trans** + fer + ase |
+| transformer | noun |  | **trans** + form + er |
+| transporter | noun |  | **trans** + port + er |
+| transuranic | adj |  | **trans** + uranic |
 | transmundane | adj |  | **trans** + mundane |
+| transmigrate | verb |  | **trans** + migrate |
 | translocation | noun |  | **trans** + location |
 | transcultural | adj |  | **trans** + cultural |
+| transactinide | adj |  | **trans** + actin + ide |
+| transformable | adj |  | **trans** + form + able |
+| transgendered | adj |  | **trans** + gendered |
+| transnational | adj |  | **trans** + nation + al |
+| transportable | adj |  | **trans** + port + able |
+| transshipment | noun |  | **trans** + ship + ment |
 | transplacental | adj |  | **trans** + placental |
+| transcutaneous | adj |  | **trans** + cutaneous |
+| transplantable | adj |  | **trans** + plant + able |
+| transportation | noun |  | **trans** + port + ation |
+| nontransferable | adj |  | non + **trans** + fer + able |
+| transliteration | noun |  | **trans** + literation |
+| transcontinental | adj |  | **trans** + continent + al |
 
 ## 证据原文
 

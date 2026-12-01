@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,8 @@
 | midsummer | noun |  | **mid** + summer |
 | midwinter | adj |  | **mid** + winter |
 | midstream | noun |  | **mid** + stream |
+| midsection | noun |  | **mid** + section |
+| midafternoon | noun |  | **mid** + after + noon |
 
 ## 证据原文
 

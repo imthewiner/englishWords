@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| apogamy | noun |  | **apo** + gamy |
+| apomixis | noun |  | **apo** + mixis |
 | apophysis | noun |  | **apo** + physis |
 | apocarpous | adj |  | **apo** + carpous |
+| apotheosis | noun |  | **apo** + theo + sis |
 
 ## 证据原文
 

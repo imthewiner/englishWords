@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（71）
+## 相关单词（133）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | oldish | adj |  | old + **ish** |
 | owlish | adj |  | owl + **ish** |
 | offish | adj |  | off + **ish** |
+| impish | adj |  | imp + **ish** |
+| oafish | adj |  | oaf + **ish** |
 | puckish | adj |  | puck + **ish** |
 | darkish | adj |  | dark + **ish** |
 | fairish | adj |  | fair + **ish** |
@@ -49,6 +51,13 @@
 | leftish | adj |  | left + **ish** |
 | sickish | adj |  | sick + **ish** |
 | tallish | adj |  | tall + **ish** |
+| boorish | adj |  | boor + **ish** |
+| doltish | adj |  | dolt + **ish** |
+| fogyish | adj |  | fogy + **ish** |
+| loutish | adj |  | lout + **ish** |
+| mawkish | adj |  | mawk + **ish** |
+| monkish | adj |  | monk + **ish** |
+| wimpish | adj |  | wimp + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
@@ -72,18 +81,71 @@
 | liverish | adj |  | liver + **ish** |
 | roughish | adj |  | rough + **ish** |
 | shortish | adj |  | short + **ish** |
+| boyishly | adv |  | boy + **ish** + ly |
+| churlish | adj |  | churl + **ish** |
+| clownish | adj |  | clown + **ish** |
+| dandyish | adj |  | dandy + **ish** |
+| dwarfish | adj |  | dwarf + **ish** |
+| earlyish | adj |  | early + **ish** |
+| fiendish | adj |  | fiend + **ish** |
+| freakish | adj |  | freak + **ish** |
+| frumpish | adj |  | frump + **ish** |
+| ghoulish | adj |  | ghoul + **ish** |
+| impishly | adv |  | imp + **ish** + ly |
+| owlishly | adv |  | owl + **ish** + ly |
+| prankish | adj |  | prank + **ish** |
+| puppyish | adj |  | puppy + **ish** |
+| tigerish | adj |  | tiger + **ish** |
+| toadyish | adj |  | toady + **ish** |
+| vixenish | adj |  | vixen + **ish** |
+| youngish | adj |  | young + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |
 | hoydenish | adj |  | hoyden + **ish** |
 | yellowish | adj |  | yellow + **ish** |
+| baboonish | adj |  | baboon + **ish** |
+| boorishly | adv |  | boor + **ish** + ly |
+| doltishly | adv |  | dolt + **ish** + ly |
+| girlishly | adv |  | girl + **ish** + ly |
+| hellishly | adv |  | hell + **ish** + ly |
+| kittenish | adj |  | kitten + **ish** |
+| mawkishly | adv |  | mawk + **ish** + ly |
+| puckishly | adv |  | puck + **ish** + ly |
+| tomboyish | adj |  | tomboy + **ish** |
 | outlandish | adj |  | outland + **ish** |
 | vinegarish | adj |  | vinegar + **ish** |
 | heathenish | adj |  | heathen + **ish** |
+| amateurish | adj |  | amateur + **ish** |
+| bounderish | adj |  | bound + er + **ish** |
+| boyishness | noun |  | boy + **ish** + ness |
+| buffoonish | adj |  | buffoon + **ish** |
+| churlishly | adv |  | churl + **ish** + ly |
+| devilishly | adv |  | devil + **ish** + ly |
+| feverishly | adv |  | fever + **ish** + ly |
+| fiendishly | adv |  | fiend + **ish** + ly |
+| freakishly | adv |  | freak + **ish** + ly |
+| impishness | noun |  | imp + **ish** + ness |
+| bookishness | noun |  | book + **ish** + ness |
+| boorishness | noun |  | boor + **ish** + ness |
+| girlishness | noun |  | girl + **ish** + ness |
+| hawkishness | noun |  | hawk + **ish** + ness |
+| mawkishness | noun |  | mawk + **ish** + ness |
+| puckishness | noun |  | puck + **ish** + ness |
+| selfishness | noun |  | self + **ish** + ness |
+| unselfishly | adv |  | un + self + **ish** + ly |
 | introvertish | adj |  | introvert + **ish** |
 | schoolboyish | adj |  | schoolboy + **ish** |
 | scarecrowish | adj |  | scarecrow + **ish** |
 | extrovertish | adj |  | extrovert + **ish** |
+| amateurishly | adv |  | amateur + **ish** + ly |
+| feverishness | noun |  | fever + **ish** + ness |
+| freakishness | noun |  | freak + **ish** + ness |
+| greenishness | noun |  | green + **ish** + ness |
+| outlandishly | adv |  | outland + **ish** + ly |
+| schoolgirlish | adj |  | schoolgirl + **ish** |
+| amateurishness | noun |  | amateur + **ish** + ness |
+| outlandishness | noun |  | outland + **ish** + ness |
 
 ## 证据原文
 

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | gloriously | adv |  | **glorious** + ly |
 | inglorious | adj |  | in + **glorious** |
+| ingloriously | adv |  | in + **glorious** + ly |
 
 ## 证据原文
 

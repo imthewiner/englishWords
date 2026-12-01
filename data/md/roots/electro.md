@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | electrotherapist | noun |  | **electro** + therapist |
 | electrochemistry | noun |  | **electro** + chemistry |
 | electromagnetism | noun |  | **electro** + magnetism |
+| immunoelectrophoresis | noun |  | immuno + **electro** + phoresis |
 
 ## 证据原文
 

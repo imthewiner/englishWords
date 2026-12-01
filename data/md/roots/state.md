@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,13 @@
 | statewide | adj |  | **state** + wide |
 | interstate | adj |  | inter + **state** |
 | statecraft |  |  | **state** + craft |
+| intrastate | adj |  | intra + **state** |
+| restatement | noun |  | re + **state** + ment |
+| stateswoman | noun |  | **state** + s + woman |
+| statesmanly | adj |  | **state** + s + man + ly |
+| misstatement | noun |  | mis + **state** + ment |
+| statesmanlike | adj |  | **state** + s + man + like |
+| statesmanship | noun |  | **state** + s + man + ship |
 | understate | verb |  | under + **state** |
 
 ## 证据原文

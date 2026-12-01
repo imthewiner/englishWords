@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,9 @@
 | needer | noun |  | **need** + er |
 | needful | adj |  | **need** + ful |
 | needless | adj |  | **need** + less |
+| unneeded | adj |  | un + **need** + ed |
+| needfully | adv |  | **need** + ful + ly |
+| needlessly | adv |  | **need** + less + ly |
 
 ## 证据原文
 

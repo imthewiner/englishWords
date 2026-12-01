@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,10 @@
 | empurple | verb |  | **em** + purple |
 | embayment | noun |  | **em** + bay + ment |
 | embrittle | verb |  | **em** + brittle |
+| embrangle | verb |  | **em** + brangle |
+| embossment | noun |  | **em** + boss + ment |
+| embracement | noun |  | **em** + brace + ment |
+| embitterment | noun |  | **em** + bitter + ment |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,11 +22,14 @@
 | aeromedical | adj |  | **aero** + medical |
 | aerophilous | adj |  | **aero** + philous |
 | aerodynamic | adj |  | **aero** + dynamic |
+| aeronautics | noun |  | **aero** + nautic + s |
 | aeroembolism | noun |  | **aero** + embolism |
 | aeromedicine | noun |  | **aero** + medicine |
 | aerodynamics | noun |  | **aero** + dynamics |
 | aeromechanic | noun |  | **aero** + mechanic |
+| aeronautical | adj |  | **aero** + nautical |
 | aerogenerator | noun |  | **aero** + generator |
+| aerophilately | noun |  | **aero** + philately |
 | aerophilatelic | adj |  | **aero** + philatelic |
 
 ## 证据原文

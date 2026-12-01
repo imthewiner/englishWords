@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | payola | noun |  | **pay** + ola |
 | paying | verb |  | **pay** + ing |
 | payment | name |  | **pay** + ment |
+| repayable | adj |  | re + **pay** + able |
+| prepayment | noun |  | pre + **pay** + ment |
 | payload | noun |  | **pay** + load |
 | payroll | noun |  | **pay** + roll |
 

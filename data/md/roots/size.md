@@ -1,0 +1,25 @@
+# 词根 size
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（5）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| resize | verb |  | re + **size** |
+| outsize | noun |  | out + **size** |
+| oversize | adj |  | over + **size** |
+| undersize | adj |  | under + **size** |
+| downsize | verb |  | down + **size** |
+
+## 证据原文
+
+> （未抓取到）
+

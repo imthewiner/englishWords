@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | oxyacid | noun |  | oxy + **acid** |
 | antiacid | noun |  | anti + **acid** |
 | acidemia |  |  | **acid** + emia |
+| hyperacidity | noun |  | hyper + **acid** + ity |
 | acidophilic |  |  | **acid** + o + philic |
 | acidification |  |  | **acid** + ification |
 | thermoacidophile | noun |  | thermo + **acid** + o + phile |

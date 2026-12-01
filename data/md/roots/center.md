@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | epicenter | verb |  | epi + **center** |
+| barycenter | noun |  | bary + **center** |
 | centerpiece | noun |  | **center** + piece |
 
 ## 证据原文

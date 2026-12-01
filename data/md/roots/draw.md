@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | drawee | noun |  | **draw** + ee |
 | drawing | verb |  | **draw** + ing |
 | outdraw | verb |  | out + **draw** |
+| indrawn | adj |  | in + **draw** + n |
+| undrawn | adj |  | un + **draw** + n |
 | overdraw | verb |  | over + **draw** |
 | withdraw | verb |  | with + **draw** |
 | drawbridge | noun |  | **draw** + bridge |

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | neomycin | noun |  | neo + **mycin** |
 | streptomycin | noun |  | strepto + **mycin** |
+| dihydrostreptomycin | noun |  | dihydro + strepto + **mycin** |
 
 ## 证据原文
 

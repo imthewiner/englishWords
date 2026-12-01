@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,13 @@
 | trilateral | adj |  | tri + **lateral** |
 | unilateral | adj |  | uni + **lateral** |
 | equilateral | adj |  | equi + **lateral** |
+| bilaterally | adv |  | bi + **lateral** + ly |
 | multilateral | adj |  | multi + **lateral** |
+| unilaterally | adv |  | uni + **lateral** + ly |
+| collateralize | verb |  | col + **lateral** + ize |
+| contralateral | noun |  | contra + **lateral** |
+| unilateralist | adj |  | uni + **lateral** + ist |
+| multilaterally | adv |  | multi + **lateral** + ly |
 
 ## 证据原文
 

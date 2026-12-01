@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | flexure | noun |  | **flex** + ure |
 | flexible | adj |  | **flex** + ible |
 | flexibility | noun |  | **flex** + ibility |
+| inflexibility | noun |  | in + **flex** + ibility |
 
 ## 证据原文
 

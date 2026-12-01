@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,21 +19,34 @@
 | clearance | noun |  | clear + **ance** |
 | avoidance | noun |  | avoid + **ance** |
 | severance | noun |  | sever + **ance** |
+| annoyance | noun |  | annoy + **ance** |
+| reactance | noun |  | re + act + **ance** |
 | accordance |  |  | accord + **ance** |
 | acceptance |  |  | accept + **ance** |
 | resistance | noun |  | resist + **ance** |
 | conveyance | noun |  | convey + **ance** |
 | dependance | noun |  | depend + **ance** |
 | governance | noun |  | govern + **ance** |
+| absorbance |  |  | absorb + **ance** |
+| assistance | noun |  | assist + **ance** |
+| exceedance | noun |  | exceed + **ance** |
+| inductance | noun |  | induct + **ance** |
+| reluctance | noun |  | reluct + **ance** |
+| repentance | noun |  | repent + **ance** |
+| sufferance | noun |  | suf + fer + **ance** |
 | conductance | noun |  | conduct + **ance** |
 | deliverance | noun |  | deliver + **ance** |
 | furtherance | noun |  | further + **ance** |
 | inheritance | noun |  | inherit + **ance** |
 | reflectance | noun |  | reflect + **ance** |
+| discordance | noun |  | discord + **ance** |
 | acquaintance |  |  | acquaint + **ance** |
 | reappearance | noun |  | reappear + **ance** |
 | disappearance | noun |  | disappear + **ance** |
+| nonacceptance | noun |  | non + ac + cept + **ance** |
+| nonresistance | noun |  | non + resist + **ance** |
 | disinheritance | noun |  | disinherit + **ance** |
+| acquaintanceship |  |  | acquaint + **ance** + ship |
 
 ## 证据原文
 

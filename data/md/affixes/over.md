@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（129）
+## 相关单词（182）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -63,6 +63,9 @@
 | overwork | verb |  | **over** + work |
 | override | verb |  | **over** + ride |
 | overhaul | noun |  | **over** + haul |
+| overseas | adj |  | **over** + sea + s |
+| oversize | adj |  | **over** + size |
+| overstep | verb |  | **over** + step |
 | oversight | noun |  | **over** + sight |
 | overeager | adj |  | **over** + eager |
 | overwhelm | noun |  | **over** + whelm |
@@ -93,6 +96,12 @@
 | overpower | verb |  | **over** + power |
 | overstate | verb |  | **over** + state |
 | overwrite | verb |  | **over** + write |
+| overcrowd | verb |  | **over** + crowd |
+| overhasty | adj |  | **over** + hasty |
+| overladen | adj |  | **over** + laden |
+| overlying | adj |  | **over** + lying |
+| oversexed | adj |  | **over** + sexed |
+| overvalue | verb |  | **over** + value |
 | overstress | verb |  | **over** + stress |
 | overstrain | verb |  | **over** + strain |
 | overclothe | verb |  | **over** + clothe |
@@ -106,6 +115,13 @@
 | overshadow | verb |  | **over** + shadow |
 | overspread | verb |  | **over** + spread |
 | overmantel | noun |  | **over** + mantel |
+| overgreedy | adj |  | **over** + greedy |
+| overhanded | verb |  | **over** + hand + ed |
+| overlooked | adj |  | **over** + looked |
+| overmaster | verb |  | **over** + master |
+| overrefine | verb |  | **over** + re + fine |
+| overstrung | adj |  | **over** + strung |
+| oversupply | verb |  | **over** + supply |
 | overstretch | verb |  | **over** + stretch |
 | overexploit | verb |  | **over** + exploit |
 | overachieve | verb |  | **over** + achieve |
@@ -121,10 +137,27 @@
 | overjealous | adj |  | **over** + jealous |
 | overprotect | verb |  | **over** + protect |
 | overvaliant | adj |  | **over** + valiant |
+| overbalance | verb |  | **over** + balance |
+| overdressed | verb |  | **over** + dress + ed |
+| overflowing | noun |  | **over** + flow + ing |
+| overindulge | verb |  | **over** + indulge |
+| overproduce | verb |  | **over** + pro + duc + e |
+| overwrought | verb |  | **over** + wrought |
 | overabundant | adj |  | **over** + abundant |
 | overdelicate | adj |  | **over** + delicate |
 | overachiever | noun |  | **over** + achiever |
 | overfamiliar | adj |  | **over** + familiar |
+| overcautious | adj |  | **over** + cautious |
+| overcritical | adj |  | **over** + critical |
+| overemphasis | noun |  | **over** + emphasis |
+| overexertion | noun |  | **over** + exertion |
+| overexposure | noun |  | **over** + exposure |
+| overgenerous | adj |  | **over** + generous |
+| overpopulate | verb |  | **over** + populate |
+| overreaching | adj |  | **over** + reach + ing |
+| overreaction | noun |  | **over** + re + act + ion |
+| oversimplify | verb |  | **over** + simplify |
+| overwhelming | verb |  | **over** + whelm + ing |
 | overemotional | adj |  | **over** + emotional |
 | overabundance | noun |  | **over** + abundance |
 | overcredulous | adj |  | **over** + credulous |
@@ -133,6 +166,13 @@
 | overcultivate | verb |  | **over** + cultivate |
 | overindulgent | adj |  | **over** + indulgent |
 | oversensitive | adj |  | **over** + sensitive |
+| overambitious | adj |  | **over** + ambitious |
+| overconfident | adj |  | **over** + confident |
+| overdramatise | verb |  | **over** + dramatise |
+| overdramatize | verb |  | **over** + dramatize |
+| overemphasise | verb |  | **over** + emphasise |
+| overemphasize | verb |  | **over** + emphasize |
+| overvaluation | noun |  | **over** + valuation |
 | overgeneralize | verb |  | **over** + generalize |
 | overprotection | noun |  | **over** + protection |
 | overrefinement | noun |  | **over** + refinement |
@@ -140,8 +180,21 @@
 | overgeneralise | verb |  | **over** + generalise |
 | overestimation | noun |  | **over** + estimation |
 | overindulgence | noun |  | **over** + indulgence |
+| overcompensate | verb |  | **over** + compensate |
+| overconfidence | noun |  | **over** + confidence |
+| overproduction | noun |  | **over** + production |
+| overspecialise | verb |  | **over** + special + ise |
+| overspecialize | verb |  | **over** + specialize |
+| oversuspicious | adj |  | **over** + suspicious |
+| overwhelmingly | adv |  | **over** + whelm + ing + ly |
 | overutilization | noun |  | **over** + utilization |
 | overutilisation | noun |  | **over** + utilisation |
+| overcompensation | noun |  | **over** + compensation |
+| overenthusiastic | adj |  | **over** + enthusiastic |
+| overexploitation | noun |  | **over** + exploit + ation |
+| oversensitiveness | noun |  | **over** + sensitive + ness |
+| overcapitalization | noun |  | **over** + capitalization |
+| oversimplification | noun |  | **over** + simplification |
 
 ## 证据原文
 

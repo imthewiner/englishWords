@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（232）
+## 相关单词（423）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,11 @@
 | flying | adj |  | fly + **ing** |
 | spying | noun |  | spy + **ing** |
 | seeing | verb |  | see + **ing** |
+| asking | verb |  | ask + **ing** |
+| awning | noun |  | awn + **ing** |
+| buying | verb |  | buy + **ing** |
+| ending | verb |  | end + **ing** |
+| trying | adj |  | try + **ing** |
 | drawing | verb |  | draw + **ing** |
 | meaning | noun |  | mean + **ing** |
 | hanging | noun |  | hang + **ing** |
@@ -123,6 +128,20 @@
 | waiting | verb |  | wait + **ing** |
 | warping | verb |  | warp + **ing** |
 | yelling | verb |  | yell + **ing** |
+| burying | verb |  | bury + **ing** |
+| cloying | verb |  | cloy + **ing** |
+| farming | noun |  | farm + **ing** |
+| farting | noun |  | fart + **ing** |
+| landing | noun |  | land + **ing** |
+| morning | noun |  | morn + **ing** |
+| renting | verb |  | rent + **ing** |
+| sinking | noun |  | sink + **ing** |
+| soaking | verb |  | soak + **ing** |
+| washing | noun |  | wash + **ing** |
+| welding | noun |  | weld + **ing** |
+| willing | adj |  | will + **ing** |
+| wilting | verb |  | wilt + **ing** |
+| yelping | verb |  | yelp + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |
@@ -192,6 +211,27 @@
 | shirting | noun |  | shirt + **ing** |
 | speeding | verb |  | speed + **ing** |
 | sweeping | verb |  | sweep + **ing** |
+| awninged | adj |  | awn + **ing** + ed |
+| bleeding | verb |  | bleed + **ing** |
+| blending | noun |  | blend + **ing** |
+| blessing | verb |  | bless + **ing** |
+| blooming | verb |  | bloom + **ing** |
+| bullying | noun |  | bully + **ing** |
+| drooping | verb |  | droop + **ing** |
+| fleeting | adj |  | fleet + **ing** |
+| frosting | noun |  | frost + **ing** |
+| lynching | noun |  | lynch + **ing** |
+| planking | noun |  | plank + **ing** |
+| scolding | noun |  | scold + **ing** |
+| slashing | verb |  | slash + **ing** |
+| smocking | noun |  | smock + **ing** |
+| sporting | verb |  | sport + **ing** |
+| spraying | verb |  | spray + **ing** |
+| stocking | verb |  | stock + **ing** |
+| taunting | verb |  | taunt + **ing** |
+| unending | adj |  | un + end + **ing** |
+| unseeing | adj |  | un + see + **ing** |
+| wavering | adj |  | waver + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
 | farseeing | adj |  | farsee + **ing** |
@@ -216,6 +256,44 @@
 | shrinking | verb |  | shrink + **ing** |
 | softening | verb |  | soften + **ing** |
 | wandering | adj |  | wander + **ing** |
+| according |  |  | accord + **ing** |
+| appalling | verb |  | appall + **ing** |
+| appealing | verb |  | appeal + **ing** |
+| attending | adj |  | attend + **ing** |
+| awakening | adj |  | awaken + **ing** |
+| beheading | verb |  | behead + **ing** |
+| borrowing | verb |  | borrow + **ing** |
+| cloyingly | adv |  | cloy + **ing** + ly |
+| dashingly | adv |  | dash + **ing** + ly |
+| demanding | verb |  | demand + **ing** |
+| endearing | adj |  | en + dear + **ing** |
+| exceeding | verb |  | exceed + **ing** |
+| faltering | adj |  | falter + **ing** |
+| fastening | verb |  | fast + en + **ing** |
+| feelingly | adv |  | feel + **ing** + ly |
+| gardening | noun |  | garden + **ing** |
+| happening | verb |  | happen + **ing** |
+| harrowing | verb |  | harrow + **ing** |
+| hijacking | verb |  | hijack + **ing** |
+| impending | adj |  | impend + **ing** |
+| killingly | adv |  | kill + **ing** + ly |
+| lingering | noun |  | linger + **ing** |
+| longingly | adv |  | long + **ing** + ly |
+| recording | verb |  | record + **ing** |
+| remaining | verb |  | remain + **ing** |
+| revealing | adj |  | reveal + **ing** |
+| scurrying | verb |  | scurry + **ing** |
+| shrieking | verb |  | shriek + **ing** |
+| sickening | verb |  | sick + en + **ing** |
+| suffering | adj |  | suf + fer + **ing** |
+| summoning | verb |  | summon + **ing** |
+| surveying | noun |  | survey + **ing** |
+| tellingly | adv |  | tell + **ing** + ly |
+| traveling | verb |  | travel + **ing** |
+| unhearing | adj |  | un + hear + **ing** |
+| unknowing | adj |  | un + know + **ing** |
+| uplifting | adj |  | up + lift + **ing** |
+| withering | adj |  | wither + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
@@ -232,6 +310,38 @@
 | exhausting | adj |  | exhaust + **ing** |
 | processing | noun |  | process + **ing** |
 | quartering | verb |  | quarter + **ing** |
+| bewitching | noun |  | be + witch + **ing** |
+| collecting | noun |  | col + lect + **ing** |
+| concealing | noun |  | conceal + **ing** |
+| crushingly | adv |  | crush + **ing** + ly |
+| dauntingly | adv |  | daunt + **ing** + ly |
+| misleading | adj |  | mis + lead + **ing** |
+| monitoring | verb |  | monitor + **ing** |
+| performing | verb |  | per + form + **ing** |
+| pleadingly | adv |  | plead + **ing** + ly |
+| prevailing | adj |  | prevail + **ing** |
+| proceeding | verb |  | proceed + **ing** |
+| pyramiding | noun |  | pyramid + **ing** |
+| refreshing | adj |  | re + fresh + **ing** |
+| resounding | adj |  | re + sound + **ing** |
+| satisfying | verb |  | satisfy + **ing** |
+| shockingly | adv |  | shock + **ing** + ly |
+| sportingly | adv |  | sport + **ing** + ly |
+| stockinged | verb |  | stock + **ing** + ed |
+| subheading | noun |  | sub + head + **ing** |
+| sweltering | adj |  | swelt + er + **ing** |
+| tauntingly | adv |  | taunt + **ing** + ly |
+| thickening | noun |  | thick + en + **ing** |
+| touchingly | adv |  | touch + **ing** + ly |
+| unendingly | adv |  | un + end + **ing** + ly |
+| unsporting | adj |  | un + sport + **ing** |
+| unthinking | adj |  | un + think + **ing** |
+| untrusting | adj |  | un + trust + **ing** |
+| unyielding | adj |  | un + yield + **ing** |
+| upbringing | noun |  | upbring + **ing** |
+| upstanding | adj |  | up + stand + **ing** |
+| worryingly | adv |  | worry + **ing** + ly |
+| yieldingly | adv |  | yield + **ing** + ly |
 | questioning | noun |  | question + **ing** |
 | overweening | adj |  | overween + **ing** |
 | unaffecting | adj |  | unaffect + **ing** |
@@ -239,12 +349,93 @@
 | forecasting | noun |  | forecast + **ing** |
 | cornhusking | noun |  | cornhusk + **ing** |
 | teetotaling | adj |  | teetotal + **ing** |
+| accordingly |  |  | accord + **ing** + ly |
+| appallingly | adv |  | appall + **ing** + ly |
+| appealingly | adv |  | appeal + **ing** + ly |
+| approaching | adj |  | approach + **ing** |
+| backpacking | verb |  | backpack + **ing** |
+| campaigning | noun |  | campaign + **ing** |
+| confounding | verb |  | confound + **ing** |
+| contrasting | verb |  | contrast + **ing** |
+| demandingly | adv |  | demand + **ing** + ly |
+| disquieting | adj |  | dis + quiet + **ing** |
+| endearingly | adv |  | en + dear + **ing** + ly |
+| engineering | verb |  | engine + er + **ing** |
+| eveningwear | noun |  | even + **ing** + wear |
+| exceedingly | adv |  | exceed + **ing** + ly |
+| falteringly | adv |  | falter + **ing** + ly |
+| forewarning | noun |  | fore + warn + **ing** |
+| forswearing | verb |  | for + swear + **ing** |
+| frightening | adj |  | fright + en + **ing** |
+| interesting |  |  | interest + **ing** |
+| knowingness | noun |  | know + **ing** + ness |
+| lengthening | noun |  | lengthen + **ing** |
+| lingeringly | adv |  | linger + **ing** + ly |
+| meaningless | adj |  | mean + **ing** + less |
+| nonspeaking | adj |  | non + speak + **ing** |
+| overflowing | noun |  | over + flow + **ing** |
+| scaffolding | noun |  | scaffold + **ing** |
+| smouldering | adj |  | smoulder + **ing** |
+| threatening | noun |  | threat + en + **ing** |
+| unappealing | adj |  | un + appeal + **ing** |
+| undemanding | adj |  | un + demand + **ing** |
+| unfaltering | adj |  | un + falter + **ing** |
+| dishwashing | noun |  | dish + wash + **ing** |
+| hardworking | adj |  | hard + work + **ing** |
+| woodworking | noun |  | wood + work + **ing** |
+| shoplifting | noun |  | shoplift + **ing** |
 | forestalling | noun |  | forestall + **ing** |
+| bewitchingly | adv |  | be + witch + **ing** + ly |
+| despairingly | adv |  | despair + **ing** + ly |
+| disgustingly | adv |  | dis + gust + **ing** + ly |
+| embarrassing | verb |  | embarrass + **ing** |
+| entertaining | adj |  | entertain + **ing** |
+| fleetingness | noun |  | fleet + **ing** + ness |
+| misleadingly | adv |  | mis + lead + **ing** + ly |
+| misreckoning | verb |  | misreckon + **ing** |
+| overreaching | adj |  | over + reach + **ing** |
+| overwhelming | verb |  | over + whelm + **ing** |
+| refreshingly | adv |  | re + fresh + **ing** + ly |
+| resoundingly | adv |  | re + sound + **ing** + ly |
+| satisfyingly | adv |  | satisfy + **ing** + ly |
+| unflattering | adj |  | un + flatter + **ing** |
+| unthinkingly | adv |  | un + think + **ing** + ly |
+| freewheeling | adj |  | free + wheel + **ing** |
+| woodgraining | verb |  | woodgrain + **ing** |
 | foreshadowing | noun |  | foreshadow + **ing** |
 | disconcerting | adj |  | disconcert + **ing** |
 | understanding | adj |  | understand + **ing** |
+| appealingness | noun |  | appeal + **ing** + ness |
+| brainstorming | noun |  | brainstorm + **ing** |
+| contrastingly | adv |  | contrast + **ing** + ly |
+| corresponding | verb |  | correspond + **ing** |
+| disquietingly | adv |  | dis + quiet + **ing** + ly |
+| frighteningly | adv |  | fright + en + **ing** + ly |
+| interestingly | adv |  | interest + **ing** + ly |
+| outstandingly | adv |  | out + stand + **ing** + ly |
+| prepossessing | adj |  | pre + possess + **ing** |
+| questioningly | adv |  | question + **ing** + ly |
+| threateningly | adv |  | threat + en + **ing** + ly |
+| unappealingly | adv |  | un + appeal + **ing** + ly |
+| unfalteringly | adv |  | un + falter + **ing** + ly |
+| unquestioning | adj |  | un + question + **ing** |
+| unthreatening | adj |  | un + threat + en + **ing** |
 | strikebreaking | verb |  | strikebreak + **ing** |
+| disgustingness | noun |  | dis + gust + **ing** + ness |
+| embarrassingly | adv |  | embarrass + **ing** + ly |
+| entertainingly | adv |  | entertain + **ing** + ly |
+| mountaineering | noun |  | mountaineer + **ing** |
+| overwhelmingly | adv |  | over + whelm + **ing** + ly |
+| unyieldingness | noun |  | un + yield + **ing** + ness |
+| correspondingly | adv |  | correspond + **ing** + ly |
+| disconcertingly | adv |  | disconcert + **ing** + ly |
+| interestingness | noun |  | interest + **ing** + ness |
+| understandingly | adv |  | under + stand + **ing** + ly |
+| unprepossessing | adj |  | un + pre + possess + **ing** |
+| unquestioningly | adv |  | un + question + **ing** + ly |
+| meaninglessness | noun |  | mean + **ing** + less + ness |
 | scandalmongering | noun |  | scandalmonger + **ing** |
+| misunderstanding | noun |  | mis + under + stand + **ing** |
 
 ## 证据原文
 

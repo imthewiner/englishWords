@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | territorialise | verb |  | **territorial** + ise |
 | nonterritorial | adj |  | non + **territorial** |
 | territoriality | noun |  | **territorial** + ity |
+| extraterritorial | adj |  | extra + **territorial** |
 | territorialisation | noun |  | **territorial** + isation |
 
 ## 证据原文

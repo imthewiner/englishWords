@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | adrenalectomy |  |  | adrenal + **ectomy** |
 | appendicectomy | noun |  | appendic + **ectomy** |
 | pancreatectomy | noun |  | pancreat + **ectomy** |
+| oophorosalpingectomy | noun |  | oophoro + salping + **ectomy** |
 
 ## 证据原文
 

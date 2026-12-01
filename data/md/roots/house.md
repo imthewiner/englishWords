@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（34）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,10 +27,12 @@
 | playhouse | noun |  | play + **house** |
 | bathhouse | noun |  | bath + **house** |
 | warehouse | noun |  | ware + **house** |
+| washhouse | noun |  | wash + **house** |
 | housebound | adj |  | **house** + bound |
 | houseclean | verb |  | **house** + clean |
 | housecraft | noun |  | **house** + craft |
 | houseplant | noun |  | **house** + plant |
+| warehouseman | noun |  | ware + **house** + man |
 | blockhouse | noun |  | block + **house** |
 | greenhouse | noun |  | green + **house** |
 | roundhouse | noun |  | round + **house** |

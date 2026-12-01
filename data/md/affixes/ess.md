@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,7 +27,11 @@
 | manageress | noun |  | manager + **ess** |
 | stewardess | noun |  | steward + **ess** |
 | prophetess | noun |  | prophet + **ess** |
+| leopardess | noun |  | leopard + **ess** |
+| villainess | noun |  | villain + **ess** |
 | viscountess | noun |  | viscount + **ess** |
+| shepherdess | noun |  | shepherd + **ess** |
+| embroideress | noun |  | embroid + er + **ess** |
 
 ## 证据原文
 

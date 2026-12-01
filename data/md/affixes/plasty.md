@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | phalloplasty | noun |  | phallo + **plasty** |
 | tympanoplasty | noun |  | tympano + **plasty** |
 | myringoplasty | noun |  | myringo + **plasty** |
+| rhytidoplasty | noun |  | rhytid + o + **plasty** |
 | abdominoplasty |  |  | abdomino + **plasty** |
 
 ## 证据原文

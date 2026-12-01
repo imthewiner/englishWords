@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | retrain | verb |  | re + **train** |
 | trainman | noun |  | **train** + man |
 | trainload | noun |  | **train** + load |
+| untrained | adj |  | un + **train** + ed |
+| traineeship | noun |  | **train** + ee + ship |
 
 ## 证据原文
 

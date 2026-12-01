@@ -37,7 +37,14 @@ FUNC_CASES = [
     ("portāre", "Borrowed from Latin portare, present active infinitive of portō.", True),
     ("manus", "From Middle English man + hunt.", False),
 ]
-DB_CASES = {"abandonment": False, "manhunt": False, "monument": False, "abnormal": True}
+DB_CASES = {
+    # 2026-12-02 DXK-74：abandon 已有 root 且原文写 abandon + -ment，按 compose 证据可发布。
+    # 旧断言「无根」前提（bandon 整词祖先）已过期；manhunt / monument 仍必须拒。
+    "abandonment": True,
+    "manhunt": False,
+    "monument": False,
+    "abnormal": True,
+}
 
 
 def main() -> int:

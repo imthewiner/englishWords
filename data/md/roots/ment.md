@@ -13,7 +13,7 @@
 3. 拉丁 mēns / mentis
 4. 英语 -ment-（心智）
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,8 +22,11 @@
 | comment | n./v. | 评论；注释 | com + **ment** |
 | dementia | n. | 痴呆症 | de + **ment** + ia |
 | mentality | n. | 心态；思维方式 | **ment** + al + ity |
+| commentate | verb |  | com + **ment** + ate |
+| commentator | noun |  | com + **ment** + ator |
 | attainment | noun |  | attain + **ment** |
 | impairment | noun |  | impair + **ment** |
+| battlemented | adj |  | battle + **ment** + ed |
 | entertainment | noun |  | entertain + **ment** |
 
 ## 证据原文

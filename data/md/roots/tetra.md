@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | tetralogy | noun |  | **tetra** + logy |
 | tetraspore | noun |  | **tetra** + spore |
 | tetrameter | noun |  | **tetra** + meter |
+| tetracaine | noun |  | **tetra** + caine |
 | tetrahedron | noun |  | **tetra** + hedron |
 | tetravalent | adj |  | **tetra** + valent |
 | tetramerous | adj |  | **tetra** + merous |
@@ -26,6 +27,7 @@
 | tetraiodothyronine | noun |  | **tetra** + iodo + thyronine |
 | tetrachloroethylene | noun |  | **tetra** + chloro + ethylene |
 | tetrafluoroethylene | noun |  | **tetra** + fluoro + ethylene |
+| polytetrafluoroethylene | noun |  | poly + **tetra** + fluoro + ethylene |
 
 ## 证据原文
 

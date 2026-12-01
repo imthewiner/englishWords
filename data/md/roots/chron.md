@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | synchronic | adj |  | syn + **chron** + ic |
 | synchronize | v. | 同步；使同时 | syn + **chron** + ize |
 | synchronism | noun |  | syn + **chron** + ism |
+| glottochronology | noun |  | glotto + **chron** + o + log + y |
 | chronology | n. | 年表；年代学 | **chron** + o + log + y |
 
 ## 证据原文

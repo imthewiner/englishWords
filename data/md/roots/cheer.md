@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | cheerer | noun |  | **cheer** + er |
 | cheerful | adj |  | **cheer** + ful |
 | cheerless | adj |  | **cheer** + less |
+| cheerlessly | adv |  | **cheer** + less + ly |
+| cheerlessness | noun |  | **cheer** + less + ness |
 
 ## 证据原文
 

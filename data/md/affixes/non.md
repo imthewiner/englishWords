@@ -13,7 +13,7 @@
 3. 中古英语 non-
 4. 英语 non-
 
-## 相关单词（149）
+## 相关单词（273）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,9 @@
 | nonunion | adj |  | **non** + union |
 | nonrigid | adj |  | **non** + rigid |
 | nonstick | adj |  | **non** + stick |
+| nonevent | noun |  | **non** + e + vent |
+| nonionic | adj |  | **non** + ionic |
+| nonwoody | adj |  | **non** + wood + y |
 | nonvisual | adj |  | **non** + visual |
 | nonleaded | adj |  | **non** + leaded |
 | nonviscid | adj |  | **non** + viscid |
@@ -46,6 +49,13 @@
 | nonracial | adj |  | **non** + racial |
 | nondriver | noun |  | **non** + driver |
 | nonrandom | adj |  | **non** + random |
+| nonexempt | adj |  | **non** + exempt |
+| nonlethal | adj |  | **non** + lethal |
+| nonmoving | adj |  | **non** + moving |
+| nonporous | adj |  | **non** + porous |
+| nonprofit | adj |  | **non** + profit |
+| nonverbal | adj |  | **non** + verb + al |
+| nonviable | adj |  | **non** + viable |
 | nonliteral | adj |  | **non** + literal |
 | nonnatural | adj |  | **non** + natural |
 | nonspatial | adj |  | **non** + spatial |
@@ -60,6 +70,14 @@
 | nonionised | adj |  | **non** + ionised |
 | nonopening | adj |  | **non** + opening |
 | noncitizen | noun |  | **non** + citizen |
+| nonaligned | adj |  | **non** + aligned |
+| noncaloric | adj |  | **non** + caloric |
+| nondrinker | noun |  | **non** + drinker |
+| nonfiction | noun |  | **non** + fiction |
+| nonmusical | adj |  | **non** + music + al |
+| nonstarter | noun |  | **non** + starter |
+| nontaxable | adj |  | **non** + tax + able |
+| nonthermal | adj |  | **non** + therm + al |
 | nonsyllabic | adj |  | **non** + syllabic |
 | noncellular | adj |  | **non** + cellular |
 | noncyclical | adj |  | **non** + cyclical |
@@ -82,6 +100,29 @@
 | nonparallel | adj |  | **non** + parallel |
 | nonphysical | adj |  | **non** + physical |
 | nonrational | adj |  | **non** + rational |
+| nonadaptive | adj |  | **non** + adaptive |
+| nonadhesive | adj |  | **non** + adhesive |
+| nonadjacent | adj |  | **non** + adjacent |
+| noncritical | adj |  | **non** + critical |
+| nonfeasance | noun |  | **non** + feasance |
+| nongranular | adj |  | **non** + granular |
+| noninvasive | adj |  | **non** + invasive |
+| nonliterary | adj |  | **non** + literary |
+| nonliterate | adj |  | **non** + literate |
+| nonmagnetic | adj |  | **non** + magnetic |
+| nonmaterial | adj |  | **non** + material |
+| nonpartisan | adj |  | **non** + partisan |
+| nonperiodic | adj |  | **non** + periodic |
+| nonresident | adj |  | **non** + resident |
+| nonresonant | adj |  | **non** + resonant |
+| nonrhythmic | adj |  | **non** + rhythmic |
+| nonruminant | adj |  | **non** + ruminant |
+| nonspeaking | adj |  | **non** + speak + ing |
+| nonspecific | adj |  | **non** + specific |
+| nonvenomous | adj |  | **non** + venom + ous |
+| nonverbally | adv |  | **non** + verbally |
+| nonviolence | noun |  | **non** + violence |
+| nonvolatile | adj |  | **non** + volatile |
 | nonvoluntary | adj |  | **non** + voluntary |
 | nonmedicinal | adj |  | **non** + medicinal |
 | nonsovereign | adj |  | **non** + sovereign |
@@ -109,6 +150,33 @@
 | nonparasitic | adj |  | **non** + parasitic |
 | nonrenewable | adj |  | **non** + renewable |
 | nonsensitive | adj |  | **non** + sensitive |
+| nonabsorbent | adj |  | **non** + absorbent |
+| nonalcoholic | adj |  | **non** + alcoholic |
+| nonalignment | noun |  | **non** + align + ment |
+| noncandidate | noun |  | **non** + candid + ate |
+| nonclassical | adj |  | **non** + class + ical |
+| noncombatant | noun |  | **non** + combat + ant |
+| noncompliant | adj |  | **non** + compliant |
+| nonconductor | noun |  | **non** + conductor |
+| nonconscious | adj |  | **non** + conscious |
+| nonenzymatic | adj |  | **non** + enzymatic |
+| nonexplosive | adj |  | **non** + explosive |
+| nonfictional | adj |  | **non** + fiction + al |
+| nonfinancial | adj |  | **non** + financial |
+| nonflammable | adj |  | **non** + flammable |
+| nonflowering | adj |  | **non** + flowering |
+| nonheritable | adj |  | **non** + herit + able |
+| nonmandatory | adj |  | **non** + mandatory |
+| nonmigratory | adj |  | **non** + migratory |
+| nonobjective | noun |  | **non** + objective |
+| nonobservant | adj |  | **non** + observant |
+| nonresistant | adj |  | **non** + resist + ant |
+| nonsectarian | adj |  | **non** + sect + arian |
+| nonspherical | adj |  | **non** + spherical |
+| nonsteroidal | adj |  | **non** + steroidal |
+| nontechnical | adj |  | **non** + technical |
+| nonunionized | adj |  | **non** + unionized |
+| nonviolently | adv |  | **non** + violently |
 | nonlinguistic | adj |  | **non** + linguistic |
 | nongregarious | adj |  | **non** + gregarious |
 | nondigestible | adj |  | **non** + digestible |
@@ -132,6 +200,31 @@
 | nonreticulate | adj |  | **non** + reticulate |
 | nonconformist | noun |  | **non** + conformist |
 | nonfunctional | adj |  | **non** + functional |
+| nonabsorptive | adj |  | **non** + absorptive |
+| nonacceptance | noun |  | **non** + ac + cept + ance |
+| nonaggressive | adj |  | **non** + ag + gress + ive |
+| nonattendance | noun |  | **non** + attendance |
+| nonautonomous | adj |  | **non** + autonomous |
+| noncompliance | noun |  | **non** + compliance |
+| nonconducting | adj |  | **non** + conducting |
+| nonconforming | adj |  | **non** + conforming |
+| nonconformity | noun |  | **non** + conformity |
+| noncontagious | adj |  | **non** + contagious |
+| noncontinuous | adj |  | **non** + continuous |
+| nonequivalent | adj |  | **non** + equi + valent |
+| noninfectious | adj |  | **non** + infectious |
+| nonjudgmental | adj |  | **non** + judgment + al |
+| nonmechanical | adj |  | **non** + mechanic + al |
+| nonobligatory | adj |  | **non** + obligatory |
+| nonoccurrence | noun |  | **non** + occurrence |
+| nonparametric | adj |  | **non** + parametric |
+| nonresistance | noun |  | **non** + resist + ance |
+| nonreturnable | adj |  | **non** + returnable |
+| nonreversible | adj |  | **non** + reversible |
+| nonsegregated | adj |  | **non** + segregated |
+| nonstructural | adj |  | **non** + structural |
+| nontelescopic | adj |  | **non** + tele + scopic |
+| nonuniformity | noun |  | **non** + uniformity |
 | nonsynchronous | adj |  | **non** + synchronous |
 | nonexploratory | adj |  | **non** + exploratory |
 | nonterritorial | adj |  | **non** + territorial |
@@ -152,17 +245,48 @@
 | nonoperational | adj |  | **non** + operational |
 | nonsignificant | adj |  | **non** + significant |
 | nontraditional | adj |  | **non** + traditional |
+| nonassociative | adj |  | **non** + associative |
+| nonbelligerent | adj |  | **non** + belligerent |
+| noncombustible | adj |  | **non** + combustible |
+| noncompetitive | adj |  | **non** + competitive |
+| noncontentious | adj |  | **non** + contentious |
+| noncrystalline | adj |  | **non** + crystalline |
+| nondisjunction | noun |  | **non** + disjunction |
+| nonmechanistic | adj |  | **non** + mechanistic |
+| nonoscillatory | adj |  | **non** + oscillatory |
+| nonparticipant | adj |  | **non** + participant |
+| nonperformance | noun |  | **non** + performance |
+| nonproprietary | adj |  | **non** + proprietary |
+| nonresidential | adj |  | **non** + residential |
+| nonrestrictive | adj |  | **non** + restrict + ive |
+| nonradioactive | adj |  | **non** + radio + act + ive |
 | nonrecreational | adj |  | **non** + recreational |
 | nonpsychoactive | adj |  | **non** + psychoactive |
 | noneffervescent | adj |  | **non** + effervescent |
+| noncommissioned | adj |  | **non** + commissioned |
+| noncommunicable | adj |  | **non** + communicable |
+| nonhierarchical | adj |  | **non** + hierarchical |
+| noninflammatory | adj |  | **non** + inflammatory |
+| nonintersecting | adj |  | **non** + intersecting |
+| nonintervention | noun |  | **non** + intervention |
+| nonpartisanship | noun |  | **non** + partisan + ship |
+| nonprofessional | adj |  | **non** + profession + al |
+| nonspecifically | adv |  | **non** + specifically |
+| nontransferable | adj |  | **non** + trans + fer + able |
 | nonparticipation | noun |  | **non** + participation |
 | nontransmissible | adj |  | **non** + transmissible |
 | noncomprehensive | adj |  | **non** + comprehensive |
 | nontranslational | adj |  | **non** + translational |
 | nonvolatilizable | adj |  | **non** + volatilizable |
+| noninstitutional | adj |  | **non** + institution + al |
+| nonproliferation | noun |  | **non** + proliferation |
+| nonreciprocating | adj |  | **non** + reciprocating |
 | nonaccomplishment | noun |  | **non** + accomplishment |
 | nonrepresentative | adj |  | **non** + representative |
 | nondenominational | adj |  | **non** + denominational |
+| nonphotosynthetic | adj |  | **non** + photosynthetic |
+| noninterchangeable | adj |  | **non** + inter + change + able |
+| nonrepresentational | adj |  | **non** + representational |
 | noninstitutionalized | adj |  | **non** + institutionalized |
 | noninstitutionalised | adj |  | **non** + institutionalised |
 | nonsense | n. | 胡说；无意义 | **non** + sense |

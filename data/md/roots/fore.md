@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（54）
+## 相关单词（55）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@
 | forenoon | noun |  | **fore** + noon |
 | forewing | noun |  | **fore** + wing |
 | forewoman | noun |  | **fore** + woman |
+| unforeseeable | adj |  | un + **fore** + see + able |
 | foretaste | verb |  | **fore** + taste |
 | forestage | noun |  | **fore** + stage |
 | foretoken | noun |  | **fore** + token |

@@ -12,7 +12,7 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（43）
+## 相关单词（82）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,11 +23,15 @@
 | roseate | adj |  | rose + **ate** |
 | barbate | adj |  | barb + **ate** |
 | cuspate | adj |  | cusp + **ate** |
+| emirate | noun |  | emir + **ate** |
+| khanate | noun |  | khan + **ate** |
 | automate | verb |  | auto + m + **ate** |
 | indicate | v. | 指示；表明 | in + dic + **ate** |
 | dedicate | v. | 奉献；致力于 | de + dic + **ate** |
 | regulate | v. | 调节；管理 | reg + ul + **ate** |
 | nominate | v. | 提名；任命 | nomin + **ate** |
+| alienate | adj |  | alien + **ate** |
+| resinate | verb |  | resin + **ate** |
 | astrogate | verb |  | astro + g + **ate** |
 | corporate | adj. | 公司的；法人的 | corp + or + **ate** |
 | dehydrate | v. | 脱水；使干燥 | de + hydr + **ate** |
@@ -38,6 +42,15 @@
 | rusticate | verb |  | rustic + **ate** |
 | consulate | noun |  | consul + **ate** |
 | orientate | verb |  | orient + **ate** |
+| caliphate | noun |  | caliph + **ate** |
+| candidate | noun |  | candid + **ate** |
+| exarchate | noun |  | exarch + **ate** |
+| hyphenate | verb |  | hyphen + **ate** |
+| originate | adj |  | origin + **ate** |
+| pectinate | noun |  | pectin + **ate** |
+| shogunate | noun |  | shogun + **ate** |
+| sultanate | noun |  | sultan + **ate** |
+| syndicate | noun |  | syndic + **ate** |
 | manipulate | v. | 操纵；操作 | man + ipul + **ate** |
 | anticipate | verb |  | anti + cip + **ate** |
 | detoxicate | verb |  | de + toxic + **ate** |
@@ -45,6 +58,11 @@
 | accentuate |  |  | accent + u + **ate** |
 | potentiate | verb |  | potent + i + **ate** |
 | passionate | adj |  | passion + **ate** |
+| commentate | verb |  | com + ment + **ate** |
+| denominate | verb |  | de + nomin + **ate** |
+| distillate | noun |  | distill + **ate** |
+| invigorate | verb |  | in + vigor + **ate** |
+| rededicate | verb |  | re + de + dic + **ate** |
 | monohydrate | noun |  | mono + hydr + **ate** |
 | incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
 | cardinalate | noun |  | cardinal + **ate** |
@@ -54,11 +72,32 @@
 | domesticate | verb |  | domestic + **ate** |
 | impersonate | verb |  | im + person + **ate** |
 | directorate | noun |  | director + **ate** |
+| assassinate | noun |  | assassin + **ate** |
+| bicarbonate | noun |  | bi + carbon + **ate** |
+| decarbonate | verb |  | de + carbon + **ate** |
+| fractionate | verb |  | fraction + **ate** |
+| hydrogenate | verb |  | hydr + o + gen + **ate** |
+| triumvirate | noun |  | triumvir + **ate** |
 | inspectorate | noun |  | inspector + **ate** |
 | extortionate | adj |  | extortion + **ate** |
 | matriarchate | noun |  | matriarch + **ate** |
 | affectionate | verb |  | affection + **ate** |
 | companionate | adj |  | companion + **ate** |
+| authenticate | adj |  | authentic + **ate** |
+| noncandidate | noun |  | non + candid + **ate** |
+| patriarchate | noun |  | patriarch + **ate** |
+| protectorate | noun |  | protect + or + **ate** |
+| reinvigorate | verb |  | re + in + vigor + **ate** |
+| compassionate | adj |  | com + passion + **ate** |
+| dispassionate | verb |  | dis + passion + **ate** |
+| proportionate | adj |  | pro + portion + **ate** |
+| contraindicate | verb |  | contra + in + dic + **ate** |
+| extortionately | adv |  | extort + ion + **ate** + ly |
+| compassionately | adv |  | com + passion + **ate** + ly |
+| dispassionately | adv |  | dis + passion + **ate** + ly |
+| uncompassionate | adj |  | un + com + passion + **ate** |
+| compassionateness | noun |  | com + passion + **ate** + ness |
+| dispassionateness | noun |  | dis + passion + **ate** + ness |
 
 ## 证据原文
 

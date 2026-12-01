@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | unfirm | adj |  | un + **firm** |
 | affirm | intj |  | af + **firm** |
 | firmness | noun |  | **firm** + ness |
+| affirmable | adj |  | af + **firm** + able |
+| reaffirmation | noun |  | re + af + **firm** + ation |
 
 ## 证据原文
 

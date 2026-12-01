@@ -13,15 +13,20 @@
 3. 拉丁 lingua
 4. 英语 -lingu-
 
-## 相关单词（5）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lingual | adj. | 语言的；舌的 | **lingu** + al |
 | linguist | n. | 语言学家 | **lingu** + ist |
 | bilingual | adj. | 双语的 | bi + **lingu** + al |
+| lingually | adv |  | **lingu** + al + ly |
 | sublingual | adj |  | sub + **lingu** + al |
 | linguistics | n. | 语言学 | **lingu** + ist + ics |
+| bilingually | adv |  | bi + **lingu** + al + ly |
+| neurolinguistics | noun |  | neuro + **lingu** + ist + ics |
+| sociolinguistics | noun |  | socio + **lingu** + ist + ics |
+| psycholinguistics | noun |  | psycho + **lingu** + ist + ics |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,9 @@
 | freshly | adv |  | **fresh** + ly |
 | refresh | verb |  | re + **fresh** |
 | freshness | noun |  | **fresh** + ness |
+| refresher | noun |  | re + **fresh** + er |
+| refreshing | adj |  | re + **fresh** + ing |
+| refreshingly | adv |  | re + **fresh** + ing + ly |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | highness | noun |  | **high** + ness |
 | highland | noun |  | **high** + land |
 | hightail | verb |  | **high** + tail |
+| superhighway | noun |  | super + **high** + way |
 | highlight | noun |  | **high** + light |
 | highchair | noun |  | **high** + chair |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（33）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | ureteritis | noun |  | ureter + **itis** |
 | tympanitis | noun |  | tympan + **itis** |
 | laryngitis | noun |  | laryng + **itis** |
+| tendonitis | noun |  | tendon + **itis** |
 | esophagitis | noun |  | esophag + **itis** |
 | salpingitis | noun |  | salping + **itis** |
 | mastoiditis | noun |  | mastoid + **itis** |
@@ -41,11 +42,16 @@
 | appendicitis | noun |  | appendic + **itis** |
 | encephalitis | noun |  | encephal + **itis** |
 | oesophagitis | noun |  | oesophag + **itis** |
+| polyneuritis | noun |  | poly + neur + **itis** |
 | lymphadenitis | noun |  | lymph + aden + **itis** |
 | iridocyclitis | noun |  | irido + cycl + **itis** |
 | labyrinthitis | noun |  | labyrinth + **itis** |
 | jejunoileitis | noun |  | jejuno + ile + **itis** |
+| cholecystitis | noun |  | cholecyst + **itis** |
+| osteoarthritis | noun |  | osteo + arthr + **itis** |
+| gastroenteritis | noun |  | gastro + enter + **itis** |
 | spondylarthritis | noun |  | spondyl + arthr + **itis** |
+| glomerulonephritis | noun |  | glomerulo + nephr + **itis** |
 
 ## 证据原文
 

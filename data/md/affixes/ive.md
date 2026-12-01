@@ -13,12 +13,13 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（36）
+## 相关单词（100）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | active |  |  | act + **ive** |
 | abortive |  |  | abort + **ive** |
+| eruptive | adj |  | erupt + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
@@ -27,6 +28,10 @@
 | assertive | adj |  | assert + **ive** |
 | effective | adj |  | effect + **ive** |
 | detective | adj |  | detect + **ive** |
+| affective | adj |  | affect + **ive** |
+| excessive | adj |  | excess + **ive** |
+| inventive | adj |  | in + vent + **ive** |
+| objective | noun |  | ob + ject + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -42,17 +47,76 @@
 | exhaustive | adj |  | exhaust + **ive** |
 | protective | adj |  | protect + **ive** |
 | reflective | adj |  | reflect + **ive** |
+| abortively |  |  | abort + **ive** + ly |
+| adjunctive |  |  | adjunct + **ive** |
+| afflictive | adj |  | afflict + **ive** |
+| appointive | adj |  | appoint + **ive** |
+| congestive | adj |  | congest + **ive** |
+| deflective | adj |  | deflect + **ive** |
+| depressive | adj |  | depress + **ive** |
+| digressive | adj |  | digress + **ive** |
+| oppressive | adj |  | oppress + **ive** |
+| percussive | adj |  | percuss + **ive** |
+| perfective | adj |  | per + fect + **ive** |
+| preemptive | adj |  | preempt + **ive** |
+| refractive | adj |  | refract + **ive** |
+| repressive | adj |  | repress + **ive** |
+| supportive | adj |  | sup + port + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | coextensive | adj |  | co + ex + tens + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
 | contrastive | adj |  | contrast + **ive** |
 | prohibitive | adj |  | prohibit + **ive** |
+| benedictive | adj |  | benedict + **ive** |
+| effectively | adv |  | ef + fect + **ive** + ly |
+| excessively | adv |  | excess + **ive** + ly |
+| instinctive | adj |  | instinct + **ive** |
+| instructive | adj |  | in + struct + **ive** |
+| intensively | adv |  | in + tens + **ive** + ly |
+| interactive | adj |  | inter + act + **ive** |
+| inventively | adv |  | in + vent + **ive** + ly |
+| obstructive | adj |  | ob + struct + **ive** |
+| progressive | noun |  | pro + gress + **ive** |
+| secretively | adv |  | secret + **ive** + ly |
+| subtractive | adj |  | sub + tract + **ive** |
+| suppressive | adj |  | suppress + **ive** |
+| unassertive | adj |  | un + assert + **ive** |
+| uninventive | adj |  | un + in + vent + **ive** |
+| unobjective | adj |  | un + ob + ject + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |
+| aggressively | adv |  | ag + gress + **ive** + ly |
+| constrictive | adj |  | constrict + **ive** |
+| exhaustively | adv |  | exhaust + **ive** + ly |
+| oppressively | adv |  | oppress + **ive** + ly |
+| possessively | adv |  | possess + **ive** + ly |
+| suggestively | adv |  | suggest + **ive** + ly |
+| unaggressive | adj |  | un + ag + gress + **ive** |
+| unsupportive | adj |  | un + sup + port + **ive** |
 | extrospective | adj |  | extrospect + **ive** |
 | retrospective | noun |  | retrospect + **ive** |
+| effectiveness | noun |  | ef + fect + **ive** + ness |
+| excessiveness | noun |  | excess + **ive** + ness |
+| instinctively | adv |  | instinct + **ive** + ly |
+| intensiveness | noun |  | in + tens + **ive** + ness |
+| inventiveness | noun |  | in + vent + **ive** + ness |
+| nonaggressive | adj |  | non + ag + gress + **ive** |
+| obstructively | adv |  | ob + struct + **ive** + ly |
+| prohibitively | adv |  | prohibit + **ive** + ly |
+| radioactively | adv |  | radio + act + **ive** + ly |
+| retroactively | adv |  | retro + act + **ive** + ly |
+| secretiveness | noun |  | secret + **ive** + ness |
+| unassertively | adv |  | un + assert + **ive** + ly |
+| aggressiveness | noun |  | ag + gress + **ive** + ness |
+| nonrestrictive | adj |  | non + restrict + **ive** |
+| oppressiveness | noun |  | oppress + **ive** + ness |
+| possessiveness | noun |  | possess + **ive** + ness |
+| reconstructive | adj |  | reconstruct + **ive** |
+| nonradioactive | adj |  | non + radio + act + **ive** |
+| retrospectively | adv |  | re + tro + spect + **ive** + ly |
+| vasoconstrictive | adj |  | vaso + constrict + **ive** |
 
 ## 证据原文
 

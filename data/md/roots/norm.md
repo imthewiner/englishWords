@@ -9,11 +9,17 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | normal | adj |  | **norm** + al |
+| abnormal |  |  | ab + **norm** + al |
+| normally | adv |  | **norm** + al + ly |
+| abnormally |  |  | ab + **norm** + al + ly |
+| abnormality |  |  | ab + **norm** + al + ity |
+| renormalise | verb |  | re + **norm** + al + ise |
+| renormalize | verb |  | re + **norm** + al + ize |
 | normothermia | noun |  | **norm** + o + therm + ia |
 
 ## 证据原文

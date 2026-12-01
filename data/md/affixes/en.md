@@ -9,14 +9,16 @@
 ## 演变链
 
 
-## 相关单词（52）
+## 相关单词（79）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| oxen | noun |  | ox + **en** |
 | waxen | adj |  | wax + **en** |
 | olden | adj |  | old + **en** |
 | ashen | verb |  | ash + **en** |
 | oaten | adj |  | oat + **en** |
+| oaken | adj |  | oak + **en** |
 | wooden | adj |  | wood + **en** |
 | silken | adj |  | silk + **en** |
 | harden | verb |  | hard + **en** |
@@ -39,6 +41,9 @@
 | deepen | verb |  | deep + **en** |
 | flaxen | adj |  | flax + **en** |
 | weaken | verb |  | weak + **en** |
+| hempen | adj |  | hemp + **en** |
+| linden | adj |  | lind + **en** |
+| neaten | verb |  | neat + **en** |
 | harshen | verb |  | harsh + **en** |
 | quicken | verb |  | quick + **en** |
 | steepen | verb |  | steep + **en** |
@@ -60,11 +65,33 @@
 | moisten | verb |  | moist + **en** |
 | roughen | verb |  | rough + **en** |
 | toughen | verb |  | tough + **en** |
+| earthen | verb |  | earth + **en** |
+| hearten | verb |  | heart + **en** |
 | christen | verb |  | christ + **en** |
 | frighten | verb |  | fright + **en** |
 | smoothen | verb |  | smooth + **en** |
 | brighten | verb |  | bright + **en** |
+| boughten | adj |  | bought + **en** |
+| dampener | noun |  | damp + **en** + er |
+| threaten | verb |  | threat + **en** |
+| unbeaten | adj |  | un + beat + **en** |
+| weakener | noun |  | weak + **en** + er |
+| fastening | verb |  | fast + **en** + ing |
+| moistener | noun |  | moist + **en** + er |
+| quickener | noun |  | quick + **en** + er |
+| sickening | verb |  | sick + **en** + ing |
 | straighten | verb |  | straight + **en** |
+| thickening | noun |  | thick + **en** + ing |
+| disentangle | verb |  | dis + **en** + tangle |
+| frightening | adj |  | fright + **en** + ing |
+| threatening | noun |  | threat + **en** + ing |
+| earthenware | noun |  | earth + **en** + ware |
+| straightener | noun |  | straight + **en** + er |
+| frighteningly | adv |  | fright + **en** + ing + ly |
+| parenthetical | adj |  | par + **en** + thetical |
+| threateningly | adv |  | threat + **en** + ing + ly |
+| unthreatening | adj |  | un + threat + **en** + ing |
+| parenthetically | adv |  | par + **en** + thetical + ly |
 
 ## 证据原文
 

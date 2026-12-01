@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | heterozygous | adj |  | **hetero** + zygous |
 | heterosporous | adj |  | **hetero** + sporous |
 | heterometabolic | adj |  | **hetero** + metabolic |
+| heterometabolism | noun |  | **hetero** + metabolism |
 
 ## 证据原文
 

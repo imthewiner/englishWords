@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,12 +29,17 @@
 | victimisation | noun |  | victim + **isation** |
 | globalisation | noun |  | global + **isation** |
 | randomisation | noun |  | random + **isation** |
+| brutalisation | noun |  | brutal + **isation** |
+| isomerisation | noun |  | iso + mer + **isation** |
+| pluralisation | noun |  | plural + **isation** |
+| signalisation | noun |  | signal + **isation** |
 | regularisation | noun |  | regular + **isation** |
 | channelisation | noun |  | channel + **isation** |
 | federalisation | noun |  | federal + **isation** |
 | keratinisation | noun |  | keratin + **isation** |
 | liberalisation | noun |  | liberal + **isation** |
 | popularisation | noun |  | popular + **isation** |
+| dehumanisation | noun |  | de + human + **isation** |
 | exteriorisation | noun |  | exterior + **isation** |
 | vascularisation | noun |  | vascular + **isation** |
 | memorialisation | noun |  | memorial + **isation** |
@@ -44,15 +49,18 @@
 | rationalisation | noun |  | rational + **isation** |
 | romanticisation | noun |  | romantic + **isation** |
 | diagonalisation | noun |  | diagonal + **isation** |
+| democratisation | noun |  | demo + crat + **isation** |
 | fictionalisation | noun |  | fictional + **isation** |
 | spiritualisation | noun |  | spiritual + **isation** |
 | conceptualisation | noun |  | conceptual + **isation** |
 | particularisation | noun |  | particular + **isation** |
 | industrialisation | noun |  | industrial + **isation** |
+| decriminalisation | noun |  | de + criminal + **isation** |
 | sentimentalisation | noun |  | sentimental + **isation** |
 | territorialisation | noun |  | territorial + **isation** |
 | intellectualisation | noun |  | intellectual + **isation** |
 | conventionalisation | noun |  | conventional + **isation** |
+| professionalisation | noun |  | profess + ion + al + **isation** |
 
 ## 证据原文
 

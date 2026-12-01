@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | hypesthesia | noun |  | hyp + **esthesia** |
 | hypoesthesia | noun |  | hypo + **esthesia** |
 | chromesthesia | noun |  | chrom + **esthesia** |
+| cryoanesthesia | noun |  | cryo + an + **esthesia** |
 
 ## 证据原文
 

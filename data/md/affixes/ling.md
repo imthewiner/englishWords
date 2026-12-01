@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（29）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | fingerling | noun |  | finger + **ling** |
 | fosterling | noun |  | foster + **ling** |
 | princeling | noun |  | prince + **ling** |
+| starveling | noun |  | starve + **ling** |
 
 ## 证据原文
 

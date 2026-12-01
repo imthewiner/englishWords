@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | ecologist | noun |  | **eco** + logist |
 | ecosystem | noun |  | **eco** + system |
 | ecobabble | noun |  | **eco** + babble |
+| ecoterrorism | noun |  | **eco** + terror + ism |
 
 ## 证据原文
 

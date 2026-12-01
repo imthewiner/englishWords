@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cytophotometric | adj |  | cyto + photo + **metric** |
+| thermogravimetric | adj |  | thermo + gravi + **metric** |
 
 ## 证据原文
 

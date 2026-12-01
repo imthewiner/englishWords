@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,17 @@
 | actor |  |  | **act** + or |
 | acting |  |  | **act** + ing |
 | active |  |  | **act** + ive |
+| action |  |  | **act** + ion |
+| actual |  |  | **act** + u + al |
+| reactant | noun |  | re + **act** + ant |
+| reactance | noun |  | re + **act** + ance |
+| interactive | adj |  | inter + **act** + ive |
+| transaction | noun |  | trans + **act** + ion |
+| overreaction | noun |  | over + re + **act** + ion |
+| radioactively | adv |  | radio + **act** + ive + ly |
+| retroactively | adv |  | retro + **act** + ive + ly |
 | counteract | noun |  | counter + **act** |
+| nonradioactive | adj |  | non + radio + **act** + ive |
 
 ## 证据原文
 

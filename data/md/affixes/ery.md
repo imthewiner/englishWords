@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,10 +25,17 @@
 | creamery | noun |  | cream + **ery** |
 | trickery | noun |  | trick + **ery** |
 | smeltery | noun |  | smelt + **ery** |
+| drollery | noun |  | droll + **ery** |
 | stitchery | noun |  | stitch + **ery** |
 | debauchery | noun |  | debauch + **ery** |
 | festoonery | noun |  | festoon + **ery** |
 | bewitchery | noun |  | bewitch + **ery** |
+| buffoonery | noun |  | buffoon + **ery** |
+| distillery | noun |  | distill + **ery** |
+| gimcrackery | noun |  | gimcrack + **ery** |
+| poltroonery | noun |  | poltroon + **ery** |
+| microbrewery | noun |  | micro + brew + **ery** |
+| knickknackery | noun |  | knickknack + **ery** |
 
 ## 证据原文
 

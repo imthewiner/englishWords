@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | arthrogram | noun |  | **arthro** + gram |
 | arthropathy | noun |  | **arthro** + pathy |
 | arthrospore | noun |  | **arthro** + spore |
+| arthrodesis | noun |  | **arthro** + desis |
 | arthroplasty | noun |  | **arthro** + plasty |
 | arthrography | noun |  | **arthro** + graphy |
 

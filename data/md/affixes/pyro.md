@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,9 +20,15 @@
 | pyromaniac | noun |  | **pyro** + maniac |
 | pyrography | noun |  | **pyro** + graphy |
 | pyrolignic | adj |  | **pyro** + lign + ic |
+| pyrogallic | adj |  | **pyro** + gallic |
 | pyrogenetic | adj |  | **pyro** + genetic |
 | pyrotechnic | adj |  | **pyro** + technic |
+| pyrochemical | adj |  | **pyro** + chemical |
+| pyroligneous | adj |  | **pyro** + lign + eous |
+| pyrocellulose | noun |  | **pyro** + cellulose |
+| pyrotechnical | adj |  | **pyro** + technical |
 | pyroelectrical | adj |  | **pyro** + electrical |
+| pyroelectricity | noun |  | **pyro** + electricity |
 
 ## 证据原文
 

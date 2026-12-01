@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | acaridiasis |  |  | acarid + **iasis** |
 | helminthiasis | noun |  | helminth + **iasis** |
 | enterolithiasis | noun |  | enterolith + **iasis** |
+| nephrolithiasis | noun |  | nephro + lith + **iasis** |
 
 ## 证据原文
 

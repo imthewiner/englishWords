@@ -13,7 +13,7 @@
 3. 拉丁 struere
 4. 英语 -struct
 
-## 相关单词（5）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,15 @@
 | destruct | v. | 破坏 | de + **struct** |
 | construct | v. | 建造；构造 | con + **struct** |
 | structure | n. | 结构 | **struct** + ure |
+| obstructer | noun |  | ob + **struct** + er |
+| constructor | noun |  | con + **struct** + or |
+| instructive | adj |  | in + **struct** + ive |
+| obstructive | adj |  | ob + **struct** + ive |
+| restructure | verb |  | re + **struct** + ure |
+| substructure | noun |  | sub + **struct** + ure |
+| instructional | adj |  | in + **struct** + ion + al |
+| obstructively | adv |  | ob + **struct** + ive + ly |
+| superstructure | noun |  | super + **struct** + ure |
 
 ## 证据原文
 

@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（116）
+## 相关单词（135）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,9 +32,15 @@
 | manikin | noun |  | **man** + ikin |
 | manlike |  |  | **man** + like |
 | postman | noun |  | post + **man** |
+| unmanly | adj |  | un + **man** + ly |
 | superman | name |  | super + **man** |
+| manually | adv |  | **man** + ual + ly |
+| mismanage | verb |  | mis + **man** + age |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
+| workmanlike | adj |  | work + **man** + like |
+| unmanageable | adj |  | un + **man** + age + able |
+| mismanagement | noun |  | mis + **man** + age + ment |
 | merman | noun |  | mer + **man** |
 | pigman | noun |  | pig + **man** |
 | airman | noun |  | air + **man** |
@@ -103,6 +109,8 @@
 | placeman | noun |  | place + **man** |
 | rifleman | noun |  | rifle + **man** |
 | salesman | noun |  | sales + **man** |
+| mandrill | noun |  | **man** + drill |
+| seamanly | adj |  | sea + **man** + ly |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
 | roundsman | noun |  | rounds + **man** |
@@ -121,6 +129,7 @@
 | strongman | noun |  | strong + **man** |
 | switchman | noun |  | switch + **man** |
 | vestryman | noun |  | vestry + **man** |
+| manslayer | noun |  | **man** + slay + er |
 | manuscript | n. | 手稿 | **manu** + script |
 | lighterman | noun |  | lighter + **man** |
 | journeyman | noun |  | journey + **man** |
@@ -128,13 +137,23 @@
 | manservant | noun |  | **man** + servant |
 | weatherman | noun |  | weather + **man** |
 | workingman | noun |  | working + **man** |
+| seamanlike | adj |  | sea + **man** + like |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | businessman | noun |  | business + **man** |
 | outdoorsman | noun |  | outdoors + **man** |
+| showmanship | noun |  | show + **man** + ship |
+| statesmanly | adj |  | state + s + **man** + ly |
 | polysemantic | adj |  | poly + se + **man** + t + ic |
 | aircraftsman | noun |  | aircraft + s + **man** |
 | manslaughter | noun |  | **man** + slaughter |
+| chairmanship | noun |  | chair + **man** + ship |
+| salesmanship | noun |  | sales + **man** + ship |
 | privateersman | noun |  | privateer + s + **man** |
+| draftsmanship | noun |  | draft + s + **man** + ship |
+| statesmanlike | adj |  | state + s + **man** + like |
+| statesmanship | noun |  | state + s + **man** + ship |
+| swordsmanship | noun |  | sword + s + **man** + ship |
+| manageableness | noun |  | **man** + age + able + ness |
 
 ## 证据原文
 

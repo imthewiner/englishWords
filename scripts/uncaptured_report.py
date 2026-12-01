@@ -109,6 +109,11 @@ def main() -> int:
     compounds = set(tpl_compound)
     affix = B.load_affix_index()
     forms_all = set(ent.form_cands)
+    _wl = {}
+    _wlp = os.path.join(ROOT, "_work", "affix_whitelist.json")
+    if os.path.exists(_wlp):
+        _wl = json.load(open(_wlp, encoding="utf-8")).get("counts") or {}
+    _PURE_AFFIX = set(_wl.get("prefix") or {}) | set(_wl.get("suffix") or {})
 
     def tpl_params_of(w: str) -> set[str]:
         out: set[str] = set()
@@ -176,7 +181,13 @@ def main() -> int:
             if compound:
                 fail(w, "复合型（政策：不进 words）")
                 continue
-            gate = B.gate_split(ent, w, pieces, txt, tpl_params_of(w), compound)
+            # 与 publish_text_parts 同口径：≥2 个 master 整词 root（非纯词缀）→ 自由词复合，不进词族
+            if sum(1 for p in pieces if p.get("type") == "root"
+                   and str(p.get("surface", "")) in master
+                   and str(p.get("surface", "")) not in _PURE_AFFIX) >= 2:
+                fail(w, "复合型（政策：不进 words）")
+                continue
+            gate = B.gate_split(ent, w, pieces, txt, tpl_params_of(w), compound, compose_evidence=not tpl)
             if gate is None:
                 publishable["template" if tpl else "compose"].append(w)
             else:

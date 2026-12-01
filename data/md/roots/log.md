@@ -13,7 +13,7 @@
 3. 希腊 λόγος
 4. 英语 -logy
 
-## 相关单词（19）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,8 +24,13 @@
 | apology | n. | 道歉 | apo + **log** + y |
 | antilog | noun |  | anti + **log** |
 | dialogue | n. | 对话 | dia + **log** + ue |
+| illogical | adj |  | il + **log** + ic + al |
+| unlogical | adj |  | un + **log** + ic + al |
 | psychology | n. | 心理学 | psych + o + **log** + y |
 | chronology | n. | 年表；年代学 | chron + o + **log** + y |
+| homological | adj |  | homo + **log** + ic + al |
+| geologically | adv |  | geo + **log** + ical + ly |
+| physiologically | adv |  | physio + **log** + ic + al + ly |
 | logbook | noun |  | **log** + book |
 | pedology | noun |  | ped + o + **log** + y |
 | logogram | noun |  | **log** + o + gram |
@@ -35,7 +40,12 @@
 | morphology | n. | 形态学；词法 | morph + o + **log** + y |
 | geological | adj |  | geo + **log** + ical |
 | microbiology | n. | 微生物学 | micro + bio + **log** + y |
+| geomorphology | noun |  | geo + morph + o + **log** + y |
 | microbiologist | noun |  | micro + bio + **log** + ist |
+| chronologically | adv |  | chrono + **log** + ic + al + ly |
+| neuropsychology | noun |  | neuro + psych + o + **log** + y |
+| glottochronology | noun |  | glotto + chron + o + **log** + y |
+| neurophysiological | adj |  | neuro + physio + **log** + ic + al |
 
 ## 证据原文
 

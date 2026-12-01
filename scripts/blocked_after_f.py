@@ -227,8 +227,14 @@ def gate_split(
     txt: str,
     tpl_params: set[str],
     compound: bool,
+    compose_evidence: bool = False,
 ) -> str | None:
-    """返回第一条不过的门；全过返回 None。顺序与发布脚本一致。"""
+    """返回第一条不过的门；全过返回 None。顺序与发布脚本一致。
+
+    compose_evidence=True：切分来自 etymology_en 里「A + B + …」且拼接全等的显式构词式。
+    此时锚定门与整词祖先门不再适用——构词式本身即文本证据，词根以整词形式出现在
+    同一构词式里是「构件」，不是「整词祖先」（DXK-69 结论，见 memory 21015d3a）。
+    """
     if not pieces:
         return "无可用切分"
     if "".join(str(p["surface"]) for p in pieces) != word:
@@ -247,6 +253,9 @@ def gate_split(
     ok, why = research.residue_ok(pieces, word)
     if not ok:
         return "残留门：" + why
+    if compose_evidence:
+        # 显式构词式（拼接全等）即证据：跳过锚定与整词祖先两道散文匹配门
+        return "复合型（政策：不进 words）" if compound else None
     root = research.pick_root(pieces)
     a_ok, a_why = anchor_check(ent, root, txt)
     if not a_ok:

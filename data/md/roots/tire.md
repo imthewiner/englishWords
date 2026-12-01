@@ -9,13 +9,17 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | tiresome | adj |  | **tire** + some |
 | overtire | verb |  | over + **tire** |
 | tireless | adj |  | **tire** + less |
+| tirelessly | adv |  | **tire** + less + ly |
+| tiresomely | adv |  | **tire** + some + ly |
+| tirelessness | noun |  | **tire** + less + ness |
+| tiresomeness | noun |  | **tire** + some + ness |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | clearing | verb |  | **clear** + ing |
 | clearness | noun |  | **clear** + ness |
 | clearance | noun |  | **clear** + ance |
+| unclearly | adv |  | un + **clear** + ly |
+| unclearness | noun |  | un + **clear** + ness |
 
 ## 证据原文
 

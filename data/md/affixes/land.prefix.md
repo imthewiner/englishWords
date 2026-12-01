@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | landward | adj |  | **land** + ward |
 | landowner | noun |  | **land** + owner |
 | landslide | noun |  | **land** + slide |
+| landlocked | adj |  | **land** + locked |
 
 ## 证据原文
 

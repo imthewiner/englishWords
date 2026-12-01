@@ -13,7 +13,7 @@
 3. 中古英语 -ure
 4. 英语 -ure
 
-## 相关单词（10）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,12 +21,20 @@
 | lecture | n./v. | 讲座；讲课 | lect + **ure** |
 | wafture | noun |  | waft + **ure** |
 | flexure | noun |  | flex + **ure** |
+| gesture | noun |  | gest + **ure** |
 | pressure | noun |  | pres + s + **ure** |
 | structure | n. | 结构 | struct + **ure** |
 | scripture | noun |  | script + **ure** |
+| adventure |  |  | advent + **ure** |
+| recapture | noun |  | re + capt + **ure** |
 | prefecture | noun |  | prefect + **ure** |
 | manufacture | v./n. | 制造；产品 | manu + fact + **ure** |
+| acupressure |  |  | acu + pres + s + **ure** |
+| lectureship | noun |  | lect + **ure** + ship |
+| restructure | verb |  | re + struct + **ure** |
 | architecture | n. | 建筑；建筑学 | arch + itect + **ure** |
+| substructure | noun |  | sub + struct + **ure** |
+| superstructure | noun |  | super + struct + **ure** |
 
 ## 证据原文
 

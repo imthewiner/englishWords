@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,9 @@
 | southpaw | noun |  | **south** + paw |
 | southland | name |  | **south** + land |
 | southward | noun |  | **south** + ward |
+| southerly | noun |  | **south** + er + ly |
 | southbound | adv |  | **south** + bound |
+| southwards | adv |  | **south** + wards |
 | southwesterly | adj |  | **south** + westerly |
 
 ## 证据原文

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | shocking | adj |  | **shock** + ing |
 | shockable | adj |  | **shock** + able |
+| shockingly | adv |  | **shock** + ing + ly |
 | electroshock | noun |  | electro + **shock** |
 
 ## 证据原文

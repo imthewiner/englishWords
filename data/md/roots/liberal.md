@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,9 @@
 | liberalist | noun |  | **liberal** + ist |
 | liberalize | verb |  | **liberal** + ize |
 | liberalness | noun |  | **liberal** + ness |
+| illiberally | adv |  | il + **liberal** + ly |
 | liberalistic | adj |  | **liberal** + istic |
+| neoliberalism | noun |  | neo + **liberal** + ism |
 | liberalization | noun |  | **liberal** + ization |
 | liberalisation | noun |  | **liberal** + isation |
 

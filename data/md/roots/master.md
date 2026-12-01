@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | masterful | adj |  | **master** + ful |
 | masterless | adj |  | **master** + less |
 | mastership | noun |  | **master** + ship |
+| overmaster | verb |  | over + **master** |
+| postmaster | noun |  | post + **master** |
 | masterpiece | noun |  | **master** + piece |
 | scoutmaster | noun |  | scout + **master** |
 | schoolmaster | noun |  | school + **master** |

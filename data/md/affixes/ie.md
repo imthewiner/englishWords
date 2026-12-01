@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,9 @@
 | birdie | noun |  | bird + **ie** |
 | dearie | noun |  | dear + **ie** |
 | dickie | name |  | dick + **ie** |
+| auntie | verb |  | aunt + **ie** |
+| dormie | noun |  | dorm + **ie** |
+| lassie | noun |  | lass + **ie** |
 | sharpie | noun |  | sharp + **ie** |
 | brassie | noun |  | brass + **ie** |
 | nightie | phrase |  | night + **ie** |

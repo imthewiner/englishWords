@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,12 +24,21 @@
 | thermotropism | noun |  | **thermo** + tropism |
 | thermocautery | noun |  | **thermo** + cautery |
 | thermotherapy | noun |  | **thermo** + therapy |
+| thermonuclear |  |  | **thermo** + nuclear |
+| thermosetting | adj |  | **thermo** + setting |
 | thermoreceptor | noun |  | **thermo** + receptor |
 | thermojunction | noun |  | **thermo** + junction |
+| thermodynamics | noun |  | **thermo** + dynamics |
 | thermoregulator | noun |  | **thermo** + regulator |
+| thermochemistry | noun |  | **thermo** + chemistry |
 | thermoelectrical | adj |  | **thermo** + electrical |
 | thermogravimeter | noun |  | **thermo** + gravimeter |
+| thermogravimetry | noun |  | **thermo** + gravi + metry |
+| thermohydrometer | noun |  | **thermo** + hydrometer |
+| thermostatically | adv |  | **thermo** + static + ally |
 | thermocoagulation | noun |  | **thermo** + coagulation |
+| thermoelectricity | noun |  | **thermo** + electricity |
+| thermogravimetric | adj |  | **thermo** + gravi + metric |
 
 ## 证据原文
 

@@ -12,7 +12,7 @@
 2. 希腊 μέτρον
 3. 英语 -meter / -metr
 
-## 相关单词（25）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | symmetry | n. | 对称；匀称 | sym + **metr** + y |
 | diameter | n. | 直径 | dia + **meter** |
 | metritis | noun |  | **metr** + itis |
+| odometer | noun |  | odo + **meter** |
 | barometer | noun |  | baro + **meter** |
 | nanometer | noun |  | nano + **meter** |
 | octameter | noun |  | octa + **meter** |

@@ -1,0 +1,1200 @@
+{
+  "generated_at": "2026-12-02 01:44:56",
+  "words_published": 18815,
+  "no_morpheme_total": 88,
+  "by_src": {
+    "compose": 69,
+    "template": 19
+  },
+  "proper_name_rows": 69,
+  "missing_count_dist": {
+    "1": 84,
+    "2": 4
+  },
+  "distinct_missing_parts": 19,
+  "plan_count": 1,
+  "plan_by_type": {
+    "root": 1
+  },
+  "plan_by_rule": {
+    "position_root": 1
+  },
+  "plan_by_provenance": {
+    "etymology_template": 1
+  },
+  "plan_by_df": {
+    "1": 1
+  },
+  "skipped": {
+    "长度/字符不合": 18
+  },
+  "skipped_samples": {
+    "长度/字符不合": [
+      "high-handed",
+      "dog-ear",
+      "fair-minded",
+      "flat-foot",
+      "k",
+      "good-natured",
+      "half-hour",
+      "half-year",
+      "kind-hearted",
+      "light-handed"
+    ]
+  },
+  "plan": [
+    {
+      "form": "gaw",
+      "type": "root",
+      "type_rule": "position_root",
+      "df": 1,
+      "positions": {
+        "first": 1
+      },
+      "provenance": "etymology_template",
+      "evidence": {
+        "etymology_template": 1
+      },
+      "examples": [
+        "gawk"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "word": "actinozoan",
+      "src": "compose",
+      "parts": [
+        "actinozoa",
+        "n"
+      ],
+      "missing": [
+        "actinozoa"
+      ],
+      "cover": "actinozoa + n",
+      "proper": true
+    },
+    {
+      "word": "afghani",
+      "src": "compose",
+      "parts": [
+        "afghan",
+        "i"
+      ],
+      "missing": [
+        "afghan"
+      ],
+      "cover": "afghan + i",
+      "proper": true
+    },
+    {
+      "word": "andesite",
+      "src": "compose",
+      "parts": [
+        "andes",
+        "ite"
+      ],
+      "missing": [
+        "andes"
+      ],
+      "cover": "andes + ite",
+      "proper": true
+    },
+    {
+      "word": "anthozoan",
+      "src": "compose",
+      "parts": [
+        "anthozoa",
+        "n"
+      ],
+      "missing": [
+        "anthozoa"
+      ],
+      "cover": "anthozoa + n",
+      "proper": true
+    },
+    {
+      "word": "aplacophoran",
+      "src": "compose",
+      "parts": [
+        "aplacophora",
+        "n"
+      ],
+      "missing": [
+        "aplacophora"
+      ],
+      "cover": "aplacophora + n",
+      "proper": true
+    },
+    {
+      "word": "arabesque",
+      "src": "compose",
+      "parts": [
+        "arab",
+        "esque"
+      ],
+      "missing": [
+        "arab"
+      ],
+      "cover": "arab + esque",
+      "proper": true
+    },
+    {
+      "word": "archosaurian",
+      "src": "compose",
+      "parts": [
+        "archosauria",
+        "n"
+      ],
+      "missing": [
+        "archosauria"
+      ],
+      "cover": "archosauria + n",
+      "proper": true
+    },
+    {
+      "word": "argonaut",
+      "src": "compose",
+      "parts": [
+        "argo",
+        "naut"
+      ],
+      "missing": [
+        "argo"
+      ],
+      "cover": "argo + naut",
+      "proper": true
+    },
+    {
+      "word": "austenite",
+      "src": "compose",
+      "parts": [
+        "austen",
+        "ite"
+      ],
+      "missing": [
+        "austen"
+      ],
+      "cover": "austen + ite",
+      "proper": true
+    },
+    {
+      "word": "bilharziasis",
+      "src": "compose",
+      "parts": [
+        "bilharz",
+        "iasis"
+      ],
+      "missing": [
+        "bilharz"
+      ],
+      "cover": "bilharz + iasis",
+      "proper": true
+    },
+    {
+      "word": "boskopoid",
+      "src": "compose",
+      "parts": [
+        "boskop",
+        "oid"
+      ],
+      "missing": [
+        "boskop"
+      ],
+      "cover": "boskop + oid",
+      "proper": true
+    },
+    {
+      "word": "bougainvillea",
+      "src": "compose",
+      "parts": [
+        "bougainville",
+        "a"
+      ],
+      "missing": [
+        "bougainville"
+      ],
+      "cover": "bougainville + a",
+      "proper": true
+    },
+    {
+      "word": "boysenberry",
+      "src": "compose",
+      "parts": [
+        "boysen",
+        "berry"
+      ],
+      "missing": [
+        "boysen"
+      ],
+      "cover": "boysen + berry",
+      "proper": true
+    },
+    {
+      "word": "brazilwood",
+      "src": "compose",
+      "parts": [
+        "brazil",
+        "wood"
+      ],
+      "missing": [
+        "brazil"
+      ],
+      "cover": "brazil + wood",
+      "proper": true
+    },
+    {
+      "word": "buckminsterfullerene",
+      "src": "compose",
+      "parts": [
+        "buckminster",
+        "fuller",
+        "ene"
+      ],
+      "missing": [
+        "buckminster",
+        "fuller"
+      ],
+      "cover": "buckminster + fuller + ene",
+      "proper": true
+    },
+    {
+      "word": "carnotite",
+      "src": "compose",
+      "parts": [
+        "carnot",
+        "ite"
+      ],
+      "missing": [
+        "carnot"
+      ],
+      "cover": "carnot + ite",
+      "proper": true
+    },
+    {
+      "word": "ceratopsian",
+      "src": "compose",
+      "parts": [
+        "ceratops",
+        "ian"
+      ],
+      "missing": [
+        "ceratops"
+      ],
+      "cover": "ceratops + ian",
+      "proper": true
+    },
+    {
+      "word": "clementine",
+      "src": "compose",
+      "parts": [
+        "clement",
+        "ine"
+      ],
+      "missing": [
+        "clement"
+      ],
+      "cover": "clement + ine",
+      "proper": true
+    },
+    {
+      "word": "corinthian",
+      "src": "compose",
+      "parts": [
+        "corinth",
+        "ian"
+      ],
+      "missing": [
+        "corinth"
+      ],
+      "cover": "corinth + ian",
+      "proper": true
+    },
+    {
+      "word": "coxsackievirus",
+      "src": "compose",
+      "parts": [
+        "coxsackie",
+        "virus"
+      ],
+      "missing": [
+        "coxsackie"
+      ],
+      "cover": "coxsackie + virus",
+      "proper": true
+    },
+    {
+      "word": "damourite",
+      "src": "compose",
+      "parts": [
+        "damour",
+        "ite"
+      ],
+      "missing": [
+        "damour"
+      ],
+      "cover": "damour + ite",
+      "proper": true
+    },
+    {
+      "word": "danewort",
+      "src": "compose",
+      "parts": [
+        "dane",
+        "wort"
+      ],
+      "missing": [
+        "dane"
+      ],
+      "cover": "dane + wort",
+      "proper": true
+    },
+    {
+      "word": "denazification",
+      "src": "compose",
+      "parts": [
+        "de",
+        "nazification"
+      ],
+      "missing": [
+        "nazification"
+      ],
+      "cover": "de + nazification",
+      "proper": true
+    },
+    {
+      "word": "dobsonfly",
+      "src": "compose",
+      "parts": [
+        "dobson",
+        "fly"
+      ],
+      "missing": [
+        "dobson"
+      ],
+      "cover": "dobson + fly",
+      "proper": true
+    },
+    {
+      "word": "dog-eared",
+      "src": "template",
+      "parts": [
+        "dog-ear",
+        "ed"
+      ],
+      "missing": [
+        "dog-ear"
+      ],
+      "cover": "dog-ear + ed"
+    },
+    {
+      "word": "fair-mindedness",
+      "src": "template",
+      "parts": [
+        "fair-minded",
+        "ness"
+      ],
+      "missing": [
+        "fair-minded"
+      ],
+      "cover": "fair-minded + ness"
+    },
+    {
+      "word": "fergusonite",
+      "src": "compose",
+      "parts": [
+        "ferguson",
+        "ite"
+      ],
+      "missing": [
+        "ferguson"
+      ],
+      "cover": "ferguson + ite",
+      "proper": true
+    },
+    {
+      "word": "flat-footed",
+      "src": "template",
+      "parts": [
+        "flat-foot",
+        "ed"
+      ],
+      "missing": [
+        "flat-foot"
+      ],
+      "cover": "flat-foot + ed"
+    },
+    {
+      "word": "gawk",
+      "src": "template",
+      "parts": [
+        "gaw",
+        "k"
+      ],
+      "missing": [
+        "gaw",
+        "k"
+      ],
+      "cover": "gaw + k"
+    },
+    {
+      "word": "gegenschein",
+      "src": "compose",
+      "parts": [
+        "gegen",
+        "schein"
+      ],
+      "missing": [
+        "gegen",
+        "schein"
+      ],
+      "cover": "gegen + schein",
+      "proper": true
+    },
+    {
+      "word": "good-naturedness",
+      "src": "template",
+      "parts": [
+        "good-natured",
+        "ness"
+      ],
+      "missing": [
+        "good-natured"
+      ],
+      "cover": "good-natured + ness"
+    },
+    {
+      "word": "hahnium",
+      "src": "compose",
+      "parts": [
+        "hahn",
+        "ium"
+      ],
+      "missing": [
+        "hahn"
+      ],
+      "cover": "hahn + ium",
+      "proper": true
+    },
+    {
+      "word": "half-hourly",
+      "src": "template",
+      "parts": [
+        "half-hour",
+        "ly"
+      ],
+      "missing": [
+        "half-hour"
+      ],
+      "cover": "half-hour + ly"
+    },
+    {
+      "word": "half-yearly",
+      "src": "template",
+      "parts": [
+        "half-year",
+        "ly"
+      ],
+      "missing": [
+        "half-year"
+      ],
+      "cover": "half-year + ly"
+    },
+    {
+      "word": "hamburger",
+      "src": "compose",
+      "parts": [
+        "hamburg",
+        "er"
+      ],
+      "missing": [
+        "hamburg"
+      ],
+      "cover": "hamburg + er",
+      "proper": true
+    },
+    {
+      "word": "high-handedly",
+      "src": "template",
+      "parts": [
+        "high-handed",
+        "ly"
+      ],
+      "missing": [
+        "high-handed"
+      ],
+      "cover": "high-handed + ly"
+    },
+    {
+      "word": "high-handedness",
+      "src": "template",
+      "parts": [
+        "high-handed",
+        "ness"
+      ],
+      "missing": [
+        "high-handed"
+      ],
+      "cover": "high-handed + ness"
+    },
+    {
+      "word": "ilium",
+      "src": "compose",
+      "parts": [
+        "ili",
+        "um"
+      ],
+      "missing": [
+        "ili"
+      ],
+      "cover": "ili + um",
+      "proper": true
+    },
+    {
+      "word": "jimsonweed",
+      "src": "compose",
+      "parts": [
+        "jimson",
+        "weed"
+      ],
+      "missing": [
+        "jimson"
+      ],
+      "cover": "jimson + weed",
+      "proper": true
+    },
+    {
+      "word": "juneberry",
+      "src": "compose",
+      "parts": [
+        "june",
+        "berry"
+      ],
+      "missing": [
+        "june"
+      ],
+      "cover": "june + berry",
+      "proper": true
+    },
+    {
+      "word": "kind-heartedness",
+      "src": "template",
+      "parts": [
+        "kind-hearted",
+        "ness"
+      ],
+      "missing": [
+        "kind-hearted"
+      ],
+      "cover": "kind-hearted + ness"
+    },
+    {
+      "word": "knickerbockers",
+      "src": "compose",
+      "parts": [
+        "knickerbocker",
+        "s"
+      ],
+      "missing": [
+        "knickerbocker"
+      ],
+      "cover": "knickerbocker + s",
+      "proper": true
+    },
+    {
+      "word": "kunzite",
+      "src": "compose",
+      "parts": [
+        "kunz",
+        "ite"
+      ],
+      "missing": [
+        "kunz"
+      ],
+      "cover": "kunz + ite",
+      "proper": true
+    },
+    {
+      "word": "langbeinite",
+      "src": "compose",
+      "parts": [
+        "langbein",
+        "ite"
+      ],
+      "missing": [
+        "langbein"
+      ],
+      "cover": "langbein + ite",
+      "proper": true
+    },
+    {
+      "word": "latinate",
+      "src": "compose",
+      "parts": [
+        "latin",
+        "ate"
+      ],
+      "missing": [
+        "latin"
+      ],
+      "cover": "latin + ate",
+      "proper": true
+    },
+    {
+      "word": "latinize",
+      "src": "compose",
+      "parts": [
+        "latin",
+        "ize"
+      ],
+      "missing": [
+        "latin"
+      ],
+      "cover": "latin + ize",
+      "proper": true
+    },
+    {
+      "word": "lenten",
+      "src": "compose",
+      "parts": [
+        "lent",
+        "en"
+      ],
+      "missing": [
+        "lent"
+      ],
+      "cover": "lent + en",
+      "proper": true
+    },
+    {
+      "word": "light-handedly",
+      "src": "template",
+      "parts": [
+        "light-handed",
+        "ly"
+      ],
+      "missing": [
+        "light-handed"
+      ],
+      "cover": "light-handed + ly"
+    },
+    {
+      "word": "light-headedly",
+      "src": "template",
+      "parts": [
+        "light-headed",
+        "ly"
+      ],
+      "missing": [
+        "light-headed"
+      ],
+      "cover": "light-headed + ly"
+    },
+    {
+      "word": "light-heartedly",
+      "src": "template",
+      "parts": [
+        "light-hearted",
+        "ly"
+      ],
+      "missing": [
+        "light-hearted"
+      ],
+      "cover": "light-hearted + ly"
+    },
+    {
+      "word": "loganberry",
+      "src": "compose",
+      "parts": [
+        "logan",
+        "berry"
+      ],
+      "missing": [
+        "logan"
+      ],
+      "cover": "logan + berry",
+      "proper": true
+    },
+    {
+      "word": "macadamia",
+      "src": "compose",
+      "parts": [
+        "mac",
+        "adam",
+        "ia"
+      ],
+      "missing": [
+        "mac",
+        "adam"
+      ],
+      "cover": "mac + adam + ia",
+      "proper": true
+    },
+    {
+      "word": "machmeter",
+      "src": "compose",
+      "parts": [
+        "mach",
+        "meter"
+      ],
+      "missing": [
+        "mach"
+      ],
+      "cover": "mach + meter",
+      "proper": true
+    },
+    {
+      "word": "mongolianism",
+      "src": "compose",
+      "parts": [
+        "mongolian",
+        "ism"
+      ],
+      "missing": [
+        "mongolian"
+      ],
+      "cover": "mongolian + ism",
+      "proper": true
+    },
+    {
+      "word": "mongolism",
+      "src": "compose",
+      "parts": [
+        "mongol",
+        "ism"
+      ],
+      "missing": [
+        "mongol"
+      ],
+      "cover": "mongol + ism",
+      "proper": true
+    },
+    {
+      "word": "morganite",
+      "src": "compose",
+      "parts": [
+        "morgan",
+        "ite"
+      ],
+      "missing": [
+        "morgan"
+      ],
+      "cover": "morgan + ite",
+      "proper": true
+    },
+    {
+      "word": "mouse-eared",
+      "src": "template",
+      "parts": [
+        "mouse-ear",
+        "ed"
+      ],
+      "missing": [
+        "mouse-ear"
+      ],
+      "cover": "mouse-ear + ed"
+    },
+    {
+      "word": "nicotine",
+      "src": "compose",
+      "parts": [
+        "nicot",
+        "ine"
+      ],
+      "missing": [
+        "nicot"
+      ],
+      "cover": "nicot + ine",
+      "proper": true
+    },
+    {
+      "word": "nomogram",
+      "src": "template",
+      "parts": [
+        "nom",
+        "o",
+        "gram"
+      ],
+      "missing": [
+        "o"
+      ],
+      "cover": "nom + o + gram"
+    },
+    {
+      "word": "old-fashionedness",
+      "src": "template",
+      "parts": [
+        "old-fashioned",
+        "ness"
+      ],
+      "missing": [
+        "old-fashioned"
+      ],
+      "cover": "old-fashioned + ness"
+    },
+    {
+      "word": "pentecostal",
+      "src": "compose",
+      "parts": [
+        "pentecost",
+        "al"
+      ],
+      "missing": [
+        "pentecost"
+      ],
+      "cover": "pentecost + al",
+      "proper": true
+    },
+    {
+      "word": "pentlandite",
+      "src": "compose",
+      "parts": [
+        "pentland",
+        "ite"
+      ],
+      "missing": [
+        "pentland"
+      ],
+      "cover": "pentland + ite",
+      "proper": true
+    },
+    {
+      "word": "philhellenic",
+      "src": "compose",
+      "parts": [
+        "phil",
+        "hellenic"
+      ],
+      "missing": [
+        "hellenic"
+      ],
+      "cover": "phil + hellenic",
+      "proper": true
+    },
+    {
+      "word": "picornavirus",
+      "src": "compose",
+      "parts": [
+        "pico",
+        "rna",
+        "virus"
+      ],
+      "missing": [
+        "rna"
+      ],
+      "cover": "pico + rna + virus",
+      "proper": true
+    },
+    {
+      "word": "pollyannaish",
+      "src": "compose",
+      "parts": [
+        "pollyanna",
+        "ish"
+      ],
+      "missing": [
+        "pollyanna"
+      ],
+      "cover": "pollyanna + ish",
+      "proper": true
+    },
+    {
+      "word": "premie",
+      "src": "compose",
+      "parts": [
+        "prem",
+        "ie"
+      ],
+      "missing": [
+        "prem"
+      ],
+      "cover": "prem + ie",
+      "proper": true
+    },
+    {
+      "word": "presocratic",
+      "src": "compose",
+      "parts": [
+        "pre",
+        "socratic"
+      ],
+      "missing": [
+        "socratic"
+      ],
+      "cover": "pre + socratic",
+      "proper": true
+    },
+    {
+      "word": "rhinestone",
+      "src": "compose",
+      "parts": [
+        "rhine",
+        "stone"
+      ],
+      "missing": [
+        "rhine"
+      ],
+      "cover": "rhine + stone",
+      "proper": true
+    },
+    {
+      "word": "rosemary",
+      "src": "compose",
+      "parts": [
+        "rose",
+        "mary"
+      ],
+      "missing": [
+        "mary"
+      ],
+      "cover": "rose + mary",
+      "proper": true
+    },
+    {
+      "word": "satanophobia",
+      "src": "compose",
+      "parts": [
+        "satan",
+        "o",
+        "phobia"
+      ],
+      "missing": [
+        "satan"
+      ],
+      "cover": "satan + o + phobia",
+      "proper": true
+    },
+    {
+      "word": "saxophone",
+      "src": "compose",
+      "parts": [
+        "sax",
+        "o",
+        "phone"
+      ],
+      "missing": [
+        "sax"
+      ],
+      "cover": "sax + o + phone",
+      "proper": true
+    },
+    {
+      "word": "self-indulgently",
+      "src": "template",
+      "parts": [
+        "self-indulgent",
+        "ly"
+      ],
+      "missing": [
+        "self-indulgent"
+      ],
+      "cover": "self-indulgent + ly"
+    },
+    {
+      "word": "small-mindedly",
+      "src": "template",
+      "parts": [
+        "small-minded",
+        "ly"
+      ],
+      "missing": [
+        "small-minded"
+      ],
+      "cover": "small-minded + ly"
+    },
+    {
+      "word": "sodomite",
+      "src": "compose",
+      "parts": [
+        "sodom",
+        "ite"
+      ],
+      "missing": [
+        "sodom"
+      ],
+      "cover": "sodom + ite",
+      "proper": true
+    },
+    {
+      "word": "sousaphone",
+      "src": "compose",
+      "parts": [
+        "sousa",
+        "phone"
+      ],
+      "missing": [
+        "sousa"
+      ],
+      "cover": "sousa + phone",
+      "proper": true
+    },
+    {
+      "word": "spongillafly",
+      "src": "compose",
+      "parts": [
+        "spongilla",
+        "fly"
+      ],
+      "missing": [
+        "spongilla"
+      ],
+      "cover": "spongilla + fly",
+      "proper": true
+    },
+    {
+      "word": "subarctic",
+      "src": "compose",
+      "parts": [
+        "sub",
+        "arctic"
+      ],
+      "missing": [
+        "arctic"
+      ],
+      "cover": "sub + arctic",
+      "proper": true
+    },
+    {
+      "word": "tenonitis",
+      "src": "compose",
+      "parts": [
+        "tenon",
+        "itis"
+      ],
+      "missing": [
+        "tenon"
+      ],
+      "cover": "tenon + itis",
+      "proper": true
+    },
+    {
+      "word": "thortveitite",
+      "src": "compose",
+      "parts": [
+        "thortveit",
+        "ite"
+      ],
+      "missing": [
+        "thortveit"
+      ],
+      "cover": "thortveit + ite",
+      "proper": true
+    },
+    {
+      "word": "transatlantic",
+      "src": "compose",
+      "parts": [
+        "trans",
+        "atlantic"
+      ],
+      "missing": [
+        "atlantic"
+      ],
+      "cover": "trans + atlantic",
+      "proper": true
+    },
+    {
+      "word": "turkey",
+      "src": "compose",
+      "parts": [
+        "turke",
+        "y"
+      ],
+      "missing": [
+        "turke"
+      ],
+      "cover": "turke + y",
+      "proper": true
+    },
+    {
+      "word": "up-to-dateness",
+      "src": "template",
+      "parts": [
+        "up-to-date",
+        "ness"
+      ],
+      "missing": [
+        "up-to-date"
+      ],
+      "cover": "up-to-date + ness"
+    },
+    {
+      "word": "vesuvianite",
+      "src": "compose",
+      "parts": [
+        "vesuvian",
+        "ite"
+      ],
+      "missing": [
+        "vesuvian"
+      ],
+      "cover": "vesuvian + ite",
+      "proper": true
+    },
+    {
+      "word": "vulcanize",
+      "src": "compose",
+      "parts": [
+        "vulcan",
+        "ize"
+      ],
+      "missing": [
+        "vulcan"
+      ],
+      "cover": "vulcan + ize",
+      "proper": true
+    },
+    {
+      "word": "webcam",
+      "src": "compose",
+      "parts": [
+        "web",
+        "cam"
+      ],
+      "missing": [
+        "cam"
+      ],
+      "cover": "web + cam",
+      "proper": true
+    },
+    {
+      "word": "wellerism",
+      "src": "compose",
+      "parts": [
+        "weller",
+        "ism"
+      ],
+      "missing": [
+        "weller"
+      ],
+      "cover": "weller + ism",
+      "proper": true
+    },
+    {
+      "word": "wulfenite",
+      "src": "compose",
+      "parts": [
+        "wulfen",
+        "ite"
+      ],
+      "missing": [
+        "wulfen"
+      ],
+      "cover": "wulfen + ite",
+      "proper": true
+    },
+    {
+      "word": "zinnwaldite",
+      "src": "compose",
+      "parts": [
+        "zinnwald",
+        "ite"
+      ],
+      "missing": [
+        "zinnwald"
+      ],
+      "cover": "zinnwald + ite",
+      "proper": true
+    }
+  ]
+}

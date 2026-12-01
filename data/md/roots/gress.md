@@ -13,7 +13,7 @@
 3. 过去分词 gressus
 4. 英语 -gress
 
-## 相关单词（5）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,13 @@
 | progress | n./v. | 进步；前进 | pro + **gress** |
 | congress | n. | 国会；代表大会 | con + **gress** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + **gress** + ive |
+| congressman | noun |  | con + **gress** + man |
+| progressive | noun |  | pro + **gress** + ive |
+| aggressively | adv |  | ag + **gress** + ive + ly |
+| unaggressive | adj |  | un + ag + **gress** + ive |
+| congresswoman | noun |  | con + **gress** + woman |
+| nonaggressive | adj |  | non + ag + **gress** + ive |
+| aggressiveness | noun |  | ag + **gress** + ive + ness |
 
 ## 证据原文
 

@@ -13,16 +13,18 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（158）
+## 相关单词（281）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| doable | adj |  | do + **able** |
 | visible | adj. | 可见的 | vis + **ible** |
 | audible | adj. | 听得见的 | aud + **ible** |
 | capable | adj. | 有能力的 | cap + **able** |
 | legible | adj. | 可读的；清晰的 | leg + **ible** |
 | eatable | noun |  | eat + **able** |
 | taxable | adj |  | tax + **able** |
+| addible |  |  | add + **ible** |
 | portable | adj. | 便携的 | port + **able** |
 | flexible | adj |  | flex + **ible** |
 | bearable | adj |  | bear + **able** |
@@ -57,6 +59,10 @@
 | sellable | adj |  | sell + **able** |
 | singable | adj |  | sing + **able** |
 | sinkable | adj |  | sink + **able** |
+| bailable | adj |  | bail + **able** |
+| rentable | adj |  | rent + **able** |
+| tameable | adj |  | tame + **able** |
+| washable | noun |  | wash + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -93,6 +99,12 @@
 | reachable | noun |  | reach + **able** |
 | severable | adj |  | sever + **able** |
 | stainable | adj |  | stain + **able** |
+| danceable | adj |  | dance + **able** |
+| enjoyable | adj |  | en + joy + **able** |
+| favorable | adj |  | favor + **able** |
+| illegible | adj |  | il + leg + **ible** |
+| renewable | adj |  | re + new + **able** |
+| repayable | adj |  | re + pay + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -125,6 +137,39 @@
 | redeemable | noun |  | redeem + **able** |
 | shrinkable | adj |  | shrink + **able** |
 | unsinkable | adj |  | un + sink + **able** |
+| absorbable |  |  | absorb + **able** |
+| accessible |  |  | access + **ible** |
+| adjustable |  |  | ad + just + **able** |
+| adsorbable |  |  | adsorb + **able** |
+| affirmable | adj |  | af + firm + **able** |
+| appealable | adj |  | appeal + **able** |
+| assailable | adj |  | assail + **able** |
+| attachable | adj |  | attach + **able** |
+| creditable | adj |  | credit + **able** |
+| deductible | noun |  | de + duct + **ible** |
+| delectable | adj |  | delect + **able** |
+| detestable | adj |  | detest + **able** |
+| expandable | adj |  | expand + **able** |
+| exportable | adj |  | ex + port + **able** |
+| extendable | adj |  | ex + tend + **able** |
+| extendible | adj |  | ex + tend + **ible** |
+| favourable | adj |  | favour + **able** |
+| fleeceable | adj |  | fleece + **able** |
+| indictable | adj |  | indict + **able** |
+| injectable | adj |  | in + ject + **able** |
+| invertible | adj |  | invert + **ible** |
+| nontaxable | adj |  | non + tax + **able** |
+| noticeable | adj |  | notice + **able** |
+| personable | adj |  | person + **able** |
+| ponderable | adj |  | ponder + **able** |
+| reportable | adj |  | re + port + **able** |
+| unbearable | adj |  | un + bear + **able** |
+| unlikeable | adj |  | un + like + **able** |
+| unpassable | adj |  | un + pass + **able** |
+| unplayable | adj |  | un + play + **able** |
+| unrentable | adj |  | un + rent + **able** |
+| unsaleable | adj |  | un + sale + **able** |
+| unwearable | noun |  | un + wear + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -151,6 +196,33 @@
 | fashionable | noun |  | fashion + **able** |
 | serviceable | adj |  | service + **able** |
 | unreachable | adj |  | un + reach + **able** |
+| addressable |  |  | address + **able** |
+| applaudable | adj |  | applaud + **able** |
+| attractable | adj |  | at + tract + **able** |
+| audibleness | noun |  | aud + **ible** + ness |
+| collectable | adj |  | col + lect + **able** |
+| collectible | adj |  | col + lect + **ible** |
+| condemnable | adj |  | condemn + **able** |
+| confirmable | adj |  | confirm + **able** |
+| dismissible | adj |  | dismiss + **ible** |
+| extractable | adj |  | ex + tract + **able** |
+| fissionable | noun |  | fission + **able** |
+| impressible | adj |  | impress + **ible** |
+| perfectible | adj |  | per + fect + **ible** |
+| predictable | noun |  | pre + dict + **able** |
+| preventable | adj |  | pre + vent + **able** |
+| publishable | adj |  | publish + **able** |
+| reclaimable | adj |  | re + claim + **able** |
+| replaceable | adj |  | re + place + **able** |
+| respectable | noun |  | re + spect + **able** |
+| retractable | adj |  | retract + **able** |
+| salvageable | adj |  | salvage + **able** |
+| sustainable | adj |  | sus + tain + **able** |
+| unadoptable | adj |  | un + ad + opt + **able** |
+| unavoidable | noun |  | un + avoid + **able** |
+| undrinkable | adj |  | un + drink + **able** |
+| unspeakable | adj |  | un + speak + **able** |
+| untouchable | adj |  | un + touch + **able** |
 | transferable | adj |  | transfer + **able** |
 | compressible | adj |  | compress + **ible** |
 | positionable | adj |  | position + **able** |
@@ -162,6 +234,27 @@
 | unsufferable | adj |  | un + suffer + **able** |
 | unattackable | adj |  | un + attack + **able** |
 | unbridgeable | adj |  | un + bridge + **able** |
+| approachable | adj |  | approach + **able** |
+| considerable | noun |  | consider + **able** |
+| discoverable | adj |  | discover + **able** |
+| exchangeable | adj |  | exchange + **able** |
+| imperishable | adj |  | im + perish + **able** |
+| irredeemable | adj |  | ir + redeem + **able** |
+| maintainable | adj |  | maintain + **able** |
+| maneuverable | adj |  | maneuver + **able** |
+| marriageable | adj |  | marriage + **able** |
+| nonheritable | adj |  | non + herit + **able** |
+| rechargeable | adj |  | recharge + **able** |
+| unaccessible | adj |  | un + access + **ible** |
+| unadjustable | adj |  | un + ad + just + **able** |
+| unappealable | adj |  | un + appeal + **able** |
+| unassailable | adj |  | un + assail + **able** |
+| unemployable | adj |  | un + employ + **able** |
+| ungovernable | adj |  | un + govern + **able** |
+| unmarketable | adj |  | un + market + **able** |
+| unredeemable | adj |  | un + redeem + **able** |
+| unremarkable | noun |  | un + remark + **able** |
+| unmanageable | adj |  | un + man + age + **able** |
 | incombustible | adj |  | in + combust + **ible** |
 | interpretable | adj |  | interpret + **able** |
 | challengeable | adj |  | challenge + **able** |
@@ -170,10 +263,40 @@
 | indiscernible | adj |  | in + discern + **ible** |
 | knowledgeable | noun |  | knowledge + **able** |
 | companionable | adj |  | companion + **able** |
+| ascertainable | adj |  | ascertain + **able** |
+| discreditable | adj |  | dis + credit + **able** |
+| exceptionable | adj |  | exception + **able** |
+| incontestable | adj |  | in + contest + **able** |
+| invisibleness | noun |  | in + vis + **ible** + ness |
+| irrecoverable | adj |  | ir + re + cover + **able** |
+| pronounceable | adj |  | pronounce + **able** |
+| representable | adj |  | re + present + **able** |
+| transformable | adj |  | trans + form + **able** |
+| transportable | adj |  | trans + port + **able** |
+| unaccountable | adj |  | un + account + **able** |
+| unfashionable | adj |  | un + fashion + **able** |
+| unpredictable | adj |  | un + pre + dict + **able** |
+| unpublishable | adj |  | un + publish + **able** |
+| unforeseeable | adj |  | un + fore + see + **able** |
 | comprehendible | adj |  | comprehend + **ible** |
 | accomplishable |  |  | accomplish + **able** |
 | unquestionable | adj |  | un + question + **able** |
 | understandable | adj |  | understand + **able** |
+| impressionable | adj |  | impress + ion + **able** |
+| incompressible | adj |  | in + compress + **ible** |
+| inconsiderable | adj |  | in + consider + **able** |
+| transplantable | adj |  | trans + plant + **able** |
+| unapproachable | adj |  | un + approach + **able** |
+| undiscoverable | adj |  | un + discover + **able** |
+| acknowledgeable |  |  | acknowledge + **able** |
+| interchangeable | adj |  | inter + change + **able** |
+| nontransferable | adj |  | non + trans + fer + **able** |
+| unchallengeable | adj |  | un + challenge + **able** |
+| unexceptionable | adj |  | un + exception + **able** |
+| unknowledgeable | adj |  | un + knowledge + **able** |
+| unpronounceable | adj |  | un + pronounce + **able** |
+| unimpressionable | adj |  | un + impress + ion + **able** |
+| noninterchangeable | adj |  | non + inter + change + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

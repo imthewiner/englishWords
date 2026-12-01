@@ -9,13 +9,22 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | redirect | verb |  | re + **direct** |
+| directly | conj |  | **direct** + ly |
 | direction | noun |  | **direct** + ion |
 | misdirect | verb |  | mis + **direct** |
+| directory | noun |  | **direct** + ory |
+| directness | noun |  | **direct** + ness |
+| directional | noun |  | **direct** + ion + al |
+| misdirection | noun |  | mis + **direct** + ion |
+| subdirectory | noun |  | sub + **direct** + ory |
+| directionless | adj |  | **direct** + ion + less |
+| directionality | noun |  | **direct** + ion + al + ity |
+| unidirectional | adj |  | uni + **direct** + ion + al |
 
 ## 证据原文
 

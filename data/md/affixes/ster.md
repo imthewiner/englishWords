@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | mobster | noun |  | mob + **ster** |
 | oldster | noun |  | old + **ster** |
 | shyster | noun |  | shy + **ster** |
+| punster | noun |  | pun + **ster** |
 | roadster | noun |  | road + **ster** |
 | songster | noun |  | song + **ster** |
 | seamster | noun |  | seam + **ster** |
@@ -31,6 +32,9 @@
 | polyester | noun |  | poly + e + **ster** |
 | throwster | noun |  | throw + **ster** |
 | trickster | noun |  | trick + **ster** |
+| prankster | noun |  | prank + **ster** |
+| rhymester | noun |  | rhyme + **ster** |
+| spinsterhood | noun |  | spin + **ster** + hood |
 
 ## 证据原文
 

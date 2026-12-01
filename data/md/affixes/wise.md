@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | coastwise | adj |  | coast + **wise** |
 | slantwise | adj |  | slant + **wise** |
 | crosswise | adj |  | cross + **wise** |
+| leastwise | adv |  | least + **wise** |
 | thwartwise | adj |  | thwart + **wise** |
 | lengthwise | adj |  | length + **wise** |
 | breadthwise | adj |  | breadth + **wise** |

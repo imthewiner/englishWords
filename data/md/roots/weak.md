@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | weaken | verb |  | **weak** + en |
 | weakness | noun |  | **weak** + ness |
 | weakling | adj |  | **weak** + ling |
+| weakener | noun |  | **weak** + en + er |
 
 ## 证据原文
 

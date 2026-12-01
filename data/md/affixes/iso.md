@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,13 +19,22 @@
 | isogram | noun |  | **iso** + gram |
 | isotherm | noun |  | **iso** + therm |
 | isotonic | adj |  | **iso** + tonic |
+| isotopic | adj |  | **iso** + topic |
 | isogamete | noun |  | **iso** + gamete |
 | isoclinal | adj |  | **iso** + clinal |
+| isocyclic | adj |  | **iso** + cyclic |
+| isomerase | noun |  | **iso** + mer + ase |
+| isomerize | verb |  | **iso** + mer + ize |
 | isoleucine | noun |  | **iso** + leucine |
 | isothermic | adj |  | **iso** + thermic |
 | isometropia | noun |  | **iso** + metr + opia |
 | isoantibody | noun |  | **iso** + antibody |
+| isobutylene | noun |  | **iso** + butylene |
+| isopropanol | noun |  | **iso** + propanol |
 | isobilateral | adj |  | **iso** + bilateral |
+| isoagglutinin | noun |  | **iso** + agglutinin |
+| isomerisation | noun |  | **iso** + mer + isation |
+| isomerization | noun |  | **iso** + mer + ization |
 
 ## 证据原文
 

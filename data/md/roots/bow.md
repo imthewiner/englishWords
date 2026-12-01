@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| oxbow | noun |  | ox + **bow** |
 | bowleg | noun |  | **bow** + leg |
 | bowman | noun |  | **bow** + man |
 | rainbow | adj |  | rain + **bow** |

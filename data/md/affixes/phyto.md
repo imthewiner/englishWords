@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | phytohormone | noun |  | **phyto** + hormone |
 | phytotherapy | noun |  | **phyto** + therapy |
 | phytoplankton | noun |  | **phyto** + plankton |
+| phytochemical | adj |  | **phyto** + chemical |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | speciality | noun |  | **special** + ity |
 | specialise | verb |  | **special** + ise |
 | specialness | noun |  | **special** + ness |
+| overspecialise | verb |  | over + **special** + ise |
 
 ## 证据原文
 

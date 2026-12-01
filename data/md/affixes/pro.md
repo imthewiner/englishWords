@@ -13,7 +13,7 @@
 3. 拉丁 prō
 4. 英语 pro-
 
-## 相关单词（18）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,12 +29,24 @@
 | provirus | noun |  | **pro** + virus |
 | propeller | n. | 螺旋桨 | **pro** + pel + ler |
 | prothorax | noun |  | **pro** + thorax |
+| procreate | verb |  | **pro** + create |
+| reproduce | verb |  | re + **pro** + duc + e |
 | prognathic | adj |  | **pro** + gnathic |
+| pronominal | adj |  | **pro** + nomin + al |
+| pronucleus | noun |  | **pro** + nucleus |
+| proportion | noun |  | **pro** + portion |
 | prognathous | adj |  | **pro** + gnathous |
 | promycelium | noun |  | **pro** + mycelium |
+| overproduce | verb |  | over + **pro** + duc + e |
+| progressive | noun |  | **pro** + gress + ive |
+| prothrombin | noun |  | **pro** + thromb + in |
 | proaccelerin | noun |  | **pro** + accelerin |
+| underproduce | verb |  | under + **pro** + duc + e |
 | progymnosperm | noun |  | **pro** + gymnosperm |
+| projectionist | noun |  | **pro** + ject + ion + ist |
+| proportionate | adj |  | **pro** + portion + ate |
 | progestational | adj |  | **pro** + gestational |
+| proinflammatory | adj |  | **pro** + inflammatory |
 
 ## 证据原文
 

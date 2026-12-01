@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,10 @@
 | placement | noun |  | **place** + ment |
 | workplace | noun |  | work + **place** |
 | everyplace | adv |  | every + **place** |
+| replaceable | adj |  | re + **place** + able |
+| replacement | noun |  | re + **place** + ment |
+| misplacement | noun |  | mis + **place** + ment |
+| replaceability | noun |  | re + **place** + ability |
 | birthplace | noun |  | birth + **place** |
 
 ## 证据原文

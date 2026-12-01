@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | boyfriend | verb |  | boy + **friend** |
 | friendless | adj |  | **friend** + less |
 | girlfriend | verb |  | girl + **friend** |
+| friendlessness | noun |  | **friend** + less + ness |
 
 ## 证据原文
 

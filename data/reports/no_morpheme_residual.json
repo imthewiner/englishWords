@@ -1,0 +1,632 @@
+{
+  "generated_at": "2026-12-02 01:45:03",
+  "words": 88,
+  "counts": {
+    "proper_name_base": 67,
+    "hyphen_compound": 17,
+    "undecomposable": 4
+  },
+  "rows": [
+    {
+      "word": "actinozoan",
+      "missing": [
+        "actinozoa"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "afghani",
+      "missing": [
+        "afghan"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "andesite",
+      "missing": [
+        "andes"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "anthozoan",
+      "missing": [
+        "anthozoa"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "aplacophoran",
+      "missing": [
+        "aplacophora"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "arabesque",
+      "missing": [
+        "arab"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "archosaurian",
+      "missing": [
+        "archosauria"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "argonaut",
+      "missing": [
+        "argo"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "austenite",
+      "missing": [
+        "austen"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "bilharziasis",
+      "missing": [
+        "bilharz"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "boskopoid",
+      "missing": [
+        "boskop"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "bougainvillea",
+      "missing": [
+        "bougainville"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "boysenberry",
+      "missing": [
+        "boysen"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "brazilwood",
+      "missing": [
+        "brazil"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "buckminsterfullerene",
+      "missing": [
+        "buckminster",
+        "fuller"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "carnotite",
+      "missing": [
+        "carnot"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "ceratopsian",
+      "missing": [
+        "ceratops"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "clementine",
+      "missing": [
+        "clement"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "corinthian",
+      "missing": [
+        "corinth"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "coxsackievirus",
+      "missing": [
+        "coxsackie"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "damourite",
+      "missing": [
+        "damour"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "danewort",
+      "missing": [
+        "dane"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "denazification",
+      "missing": [
+        "nazification"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "dobsonfly",
+      "missing": [
+        "dobson"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "dog-eared",
+      "missing": [
+        "dog-ear"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "fair-mindedness",
+      "missing": [
+        "fair-minded"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "fergusonite",
+      "missing": [
+        "ferguson"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "flat-footed",
+      "missing": [
+        "flat-foot"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "gawk",
+      "missing": [
+        "gaw",
+        "k"
+      ],
+      "note": "undecomposable"
+    },
+    {
+      "word": "gegenschein",
+      "missing": [
+        "gegen",
+        "schein"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "good-naturedness",
+      "missing": [
+        "good-natured"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "hahnium",
+      "missing": [
+        "hahn"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "half-hourly",
+      "missing": [
+        "half-hour"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "half-yearly",
+      "missing": [
+        "half-year"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "hamburger",
+      "missing": [
+        "hamburg"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "high-handedly",
+      "missing": [
+        "high-handed"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "high-handedness",
+      "missing": [
+        "high-handed"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "ilium",
+      "missing": [
+        "ili"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "jimsonweed",
+      "missing": [
+        "jimson"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "juneberry",
+      "missing": [
+        "june"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "kind-heartedness",
+      "missing": [
+        "kind-hearted"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "knickerbockers",
+      "missing": [
+        "knickerbocker"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "kunzite",
+      "missing": [
+        "kunz"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "langbeinite",
+      "missing": [
+        "langbein"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "latinate",
+      "missing": [
+        "latin"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "latinize",
+      "missing": [
+        "latin"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "lenten",
+      "missing": [
+        "lent"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "light-handedly",
+      "missing": [
+        "light-handed"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "light-headedly",
+      "missing": [
+        "light-headed"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "light-heartedly",
+      "missing": [
+        "light-hearted"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "loganberry",
+      "missing": [
+        "logan"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "macadamia",
+      "missing": [
+        "mac",
+        "adam"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "machmeter",
+      "missing": [
+        "mach"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "mongolianism",
+      "missing": [
+        "mongolian"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "mongolism",
+      "missing": [
+        "mongol"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "morganite",
+      "missing": [
+        "morgan"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "mouse-eared",
+      "missing": [
+        "mouse-ear"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "nicotine",
+      "missing": [
+        "nicot"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "nomogram",
+      "missing": [
+        "o"
+      ],
+      "note": "undecomposable"
+    },
+    {
+      "word": "old-fashionedness",
+      "missing": [
+        "old-fashioned"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "pentecostal",
+      "missing": [
+        "pentecost"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "pentlandite",
+      "missing": [
+        "pentland"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "philhellenic",
+      "missing": [
+        "hellenic"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "picornavirus",
+      "missing": [
+        "rna"
+      ],
+      "note": "undecomposable"
+    },
+    {
+      "word": "pollyannaish",
+      "missing": [
+        "pollyanna"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "premie",
+      "missing": [
+        "prem"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "presocratic",
+      "missing": [
+        "socratic"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "rhinestone",
+      "missing": [
+        "rhine"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "rosemary",
+      "missing": [
+        "mary"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "satanophobia",
+      "missing": [
+        "satan"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "saxophone",
+      "missing": [
+        "sax"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "self-indulgently",
+      "missing": [
+        "self-indulgent"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "small-mindedly",
+      "missing": [
+        "small-minded"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "sodomite",
+      "missing": [
+        "sodom"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "sousaphone",
+      "missing": [
+        "sousa"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "spongillafly",
+      "missing": [
+        "spongilla"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "subarctic",
+      "missing": [
+        "arctic"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "tenonitis",
+      "missing": [
+        "tenon"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "thortveitite",
+      "missing": [
+        "thortveit"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "transatlantic",
+      "missing": [
+        "atlantic"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "turkey",
+      "missing": [
+        "turke"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "up-to-dateness",
+      "missing": [
+        "up-to-date"
+      ],
+      "note": "hyphen_compound"
+    },
+    {
+      "word": "vesuvianite",
+      "missing": [
+        "vesuvian"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "vulcanize",
+      "missing": [
+        "vulcan"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "webcam",
+      "missing": [
+        "cam"
+      ],
+      "note": "undecomposable"
+    },
+    {
+      "word": "wellerism",
+      "missing": [
+        "weller"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "wulfenite",
+      "missing": [
+        "wulfen"
+      ],
+      "note": "proper_name_base"
+    },
+    {
+      "word": "zinnwaldite",
+      "missing": [
+        "zinnwald"
+      ],
+      "note": "proper_name_base"
+    }
+  ],
+  "applied": 88
+}

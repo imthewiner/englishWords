@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | romanticist | noun |  | **romantic** + ist |
 | romanticize | verb |  | **romantic** + ize |
 | romantically | adv |  | **romantic** + ally |
+| unromantically | adv |  | un + **romantic** + ally |
 | romanticisation | noun |  | **romantic** + isation |
 | romanticization | noun |  | **romantic** + ization |
 

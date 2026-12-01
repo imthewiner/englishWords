@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | christian | name |  | **christ** + ian |
 | christlike | adj |  | **christ** + like |
 | christless | adj |  | **christ** + less |
+| unchristianly | adv |  | un + **christ** + ian + ly |
 
 ## 证据原文
 

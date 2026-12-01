@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | oxybenzene | noun |  | oxy + **benzene** |
 | nitrobenzene | noun |  | nitro + **benzene** |
 | chlorobenzene | noun |  | chloro + **benzene** |
+| hydroxybenzene | noun |  | hydroxy + **benzene** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | womanlike | adj |  | **woman** + like |
 | kinswoman | noun |  | kin + s + **woman** |
 | oarswoman | noun |  | oar + s + **woman** |
+| unwomanly | adj |  | un + **woman** + ly |
 | clanswoman | noun |  | clan + s + **woman** |
 
 ## 证据原文

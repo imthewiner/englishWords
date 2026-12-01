@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | physicality | noun |  | **physical** + ity |
 | physicalness | noun |  | **physical** + ness |
 | metaphysical | adj |  | meta + **physical** |
+| astrophysical | adj |  | astro + **physical** |
 
 ## 证据原文
 

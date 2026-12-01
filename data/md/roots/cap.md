@@ -13,7 +13,7 @@
 3. 拉丁 capere
 4. 英语 -ceive / -cept / -capt
 
-## 相关单词（11）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,9 +24,15 @@
 | concept | n. | 概念 | con + **cept** |
 | receive | v. | 收到；接收 | re + **ceiv** + e |
 | capable | adj. | 有能力的 | **cap** + able |
+| accepted |  |  | ac + **cept** + ed |
 | intercept | v. | 拦截；截获 | inter + **cept** |
 | incapable | adj. | 无能力的 | in + **cap** + able |
+| acceptant |  |  | ac + **cept** + ant |
+| recapture | noun |  | re + **capt** + ure |
 | anticipate | verb |  | anti + **cip** + ate |
+| unaccepted | adj |  | un + ac + **cept** + ed |
+| acceptation |  |  | ac + **cept** + ation |
+| nonacceptance | noun |  | non + ac + **cept** + ance |
 | blackcap | noun |  | black + **cap** |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | hearing | noun |  | **hear** + ing |
 | hearable | adj |  | **hear** + able |
 | overhear | verb |  | over + **hear** |
+| unhearing | adj |  | un + **hear** + ing |
 
 ## 证据原文
 

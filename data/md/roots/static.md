@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | metastatic | adj |  | meta + **static** |
 | homeostatic | adj |  | homeo + **static** |
 | thermostatic | adj |  | thermo + **static** |
+| thermostatically | adv |  | thermo + **static** + ally |
 | bacteriostatic | adj |  | bacterio + **static** |
 
 ## 证据原文

@@ -9,15 +9,19 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| deary | noun |  | **dear** + y |
 | dearly | adv |  | **dear** + ly |
 | dearth | noun |  | **dear** + th |
 | dearie | noun |  | **dear** + ie |
 | endear | verb |  | en + **dear** |
 | dearness | noun |  | **dear** + ness |
+| endearing | adj |  | en + **dear** + ing |
+| endearment | noun |  | en + **dear** + ment |
+| endearingly | adv |  | en + **dear** + ing + ly |
 
 ## 证据原文
 

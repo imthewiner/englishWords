@@ -13,7 +13,7 @@
 3. 拉丁 pēs / pedis
 4. 英语 -ped-
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,8 +22,10 @@
 | impede | v. | 阻碍；妨碍 | im + **ped** + e |
 | expedite | v. | 加快；促进 | ex + **ped** + ite |
 | pedology | noun |  | **ped** + o + log + y |
+| cirriped | noun |  | cirri + **ped** |
 | quadruped | noun |  | quadru + **ped** |
 | pedestrian | n. | 行人 | **ped** + estr + ian |
+| quadrupedal | adj |  | quadru + **ped** + al |
 | pedometer | noun |  | **ped** + o + meter |
 | orthopedic | adj. | 骨科的 | orth + o + **ped** + ic |
 | pediatrics | noun |  | **ped** + iatrics |

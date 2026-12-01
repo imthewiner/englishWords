@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | outerwear | noun |  | outer + **wear** |
 | activewear |  |  | active + **wear** |
 | formalwear | noun |  | formal + **wear** |
+| loungewear | noun |  | lounge + **wear** |
+| eveningwear | noun |  | even + ing + **wear** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 拉丁 vertere
 4. 英语 -vert / -vers
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | introvert | noun |  | in + tro + **vert** |
 | extrovert | adj |  | ex + tro + **vert** |
 | extravert | noun |  | ex + tra + **vert** |
+| reversely | adv |  | re + **vers** + e + ly |
+| subversion | noun |  | sub + **vers** + ion |
 
 ## 证据原文
 

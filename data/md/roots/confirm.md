@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reconfirm | verb |  | re + **confirm** |
+| confirmable | adj |  | **confirm** + able |
 | confirmation | noun |  | **confirm** + ation |
 | confirmative | adj |  | **confirm** + ative |
 

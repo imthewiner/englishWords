@@ -13,7 +13,7 @@
 3. 希腊 γράφω
 4. 英语 -graph / -gram
 
-## 相关单词（52）
+## 相关单词（64）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,16 +39,27 @@
 | kymograph | noun |  | kymo + **graph** |
 | milligram | noun |  | milli + **gram** |
 | myriagram | noun |  | myria + **gram** |
+| cymograph | noun |  | cymo + **graph** |
 | stenograph | noun |  | s + ten + o + **graph** |
 | phonograph | noun |  | phon + o + **graph** |
+| holography | noun |  | holo + **graph** + y |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
 | thermograph | noun |  | thermo + **graph** |
 | holographic | adj |  | holo + **graph** + ic |
 | choreograph | verb |  | choreo + **graph** |
+| autographed | adj |  | auto + **graph** + ed |
+| autographic | adj |  | auto + **graph** + ic |
+| telegrapher | noun |  | tele + **graph** + er |
+| telegraphic | adj |  | tele + **graph** + ic |
 | spectrograph |  |  | spec + tro + **graph** |
 | orthographic | adj |  | orth + o + **graph** + ic |
 | electrograph | noun |  | e + lect + ro + **graph** |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
+| biogeography | noun |  | bio + geo + **graph** + y |
+| telegraphist | noun |  | tele + **graph** + ist |
+| choreographer | noun |  | choreo + **graph** + er |
+| telegraphically | adv |  | tele + **graph** + ic + ally |
+| photographically | adv |  | photo + **graph** + ic + ally |
 | lipogram | noun |  | lipo + **gram** |
 | kilogram | noun |  | kilo + **gram** |
 | telegraph | n. | 电报 | tele + **graph** |
@@ -69,6 +80,7 @@
 | autobiography | n. | 自传 | auto + bio + **graph** + y |
 | electrocardiograph | noun |  | electro + cardio + **graph** |
 | pneumoencephalogram | noun |  | pneumo + encephalo + **gram** |
+| electrocardiographic | adj |  | electro + cardio + **graph** + ic |
 
 ## 证据原文
 

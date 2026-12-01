@@ -13,13 +13,14 @@
 3. 拉丁 māter
 4. 英语 -matr-
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | matron | n. | 主妇；女总管 | **matr** + on |
 | matrix | n. | 矩阵；母体 | **matr** + ix |
 | maternal | adj. | 母亲的；母系的 | **mater** + n + al |
+| matronly | adj |  | **matr** + on + ly |
 | maternity | n. | 母性；产科 | **mater** + n + ity |
 
 ## 证据原文

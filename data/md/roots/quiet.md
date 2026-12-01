@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | quietist | noun |  | **quiet** + ist |
 | disquiet | noun |  | dis + **quiet** |
 | quietness | noun |  | **quiet** + ness |
+| disquieting | adj |  | dis + **quiet** + ing |
+| disquietingly | adv |  | dis + **quiet** + ing + ly |
 
 ## 证据原文
 

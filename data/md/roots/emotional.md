@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | unemotional | adj |  | un + **emotional** |
 | emotionality | noun |  | **emotional** + ity |
 | overemotional | adj |  | over + **emotional** |
+| unemotionally | adv |  | un + **emotional** + ly |
+| unemotionality | noun |  | un + **emotional** + ity |
 
 ## 证据原文
 

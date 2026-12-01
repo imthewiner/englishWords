@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | distaste | noun |  | dis + **taste** |
 | foretaste | verb |  | fore + **taste** |
 | tasteless | adj |  | **taste** + less |
+| tastelessly | adv |  | **taste** + less + ly |
+| tastelessness | noun |  | **taste** + less + ness |
 | aftertaste | noun |  | after + **taste** |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | longish | adj |  | **long** + ish |
 | longness | noun |  | **long** + ness |
 | longwise | adv |  | **long** + wise |
+| longways | adv |  | **long** + ways |
+| longingly | adv |  | **long** + ing + ly |
 | yearlong | adj |  | year + **long** |
 | hourlong | adj |  | hour + **long** |
 | lifelong | adj |  | life + **long** |

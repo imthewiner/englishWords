@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | stealer | noun |  | **steal** + er |
 | stealth | noun |  | **steal** + th |
+| stealthy | adj |  | **steal** + th + y |
 
 ## 证据原文
 

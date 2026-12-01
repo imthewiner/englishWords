@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | geographer | noun |  | **geo** + grapher |
 | geophysical | adj |  | **geo** + physical |
 | geophysicist | noun |  | **geo** + physicist |
+| biogeography | noun |  | bio + **geo** + graph + y |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（65）
+## 相关单词（69）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -76,7 +76,11 @@
 | archaeology | noun |  | archaeo + **logy** |
 | ornithology | noun |  | ornitho + **logy** |
 | anthropology | noun |  | anthropo + **logy** |
+| paleoecology | noun |  | paleo + eco + **logy** |
 | ophthalmology | noun |  | ophthalmo + **logy** |
+| palaeoecology | noun |  | palaeo + eco + **logy** |
+| neurophysiology | noun |  | neuro + physio + **logy** |
+| paleoanthropology | noun |  | paleo + anthropo + **logy** |
 | palaeoanthropology | noun |  | palaeo + anthropo + **logy** |
 
 ## 证据原文

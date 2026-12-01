@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | pentangular | adj |  | pent + **angular** |
 | equiangular | adj |  | equi + **angular** |
 | quadrangular | adj |  | quadr + **angular** |
+| triangularity | noun |  | tri + **angular** + ity |
 
 ## 证据原文
 

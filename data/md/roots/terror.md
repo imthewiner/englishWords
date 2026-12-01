@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | terrorism | noun |  | **terror** + ism |
 | terrorist | adj |  | **terror** + ist |
 | terrorize | verb |  | **terror** + ize |
+| bioterrorism | noun |  | bio + **terror** + ism |
+| ecoterrorism | noun |  | eco + **terror** + ism |
+| counterterrorist | adj |  | counter + **terror** + ist |
 | counterterror | noun |  | counter + **terror** |
 
 ## 证据原文

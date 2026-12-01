@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | copalite | noun |  | copal + **ite** |
 | hematite | noun |  | hemat + **ite** |
 | stannite | noun |  | stann + **ite** |
+| siderite | noun |  | sider + **ite** |
 | socialite | noun |  | social + **ite** |
 | bentonite | noun |  | benton + **ite** |
 | aragonite | noun |  | aragon + **ite** |
@@ -46,10 +47,14 @@
 | magnetite | noun |  | magnet + **ite** |
 | meteorite | noun |  | meteor + **ite** |
 | quartzite | noun |  | quartz + **ite** |
+| diatomite | noun |  | di + atom + **ite** |
 | heulandite | noun |  | heuland + **ite** |
 | garnierite | noun |  | garnier + **ite** |
 | anthracite | noun |  | anthrac + **ite** |
+| peridotite | noun |  | peridot + **ite** |
+| wolframite | noun |  | wolfram + **ite** |
 | hausmannite | noun |  | hausmann + **ite** |
+| suburbanite | noun |  | sub + urban + **ite** |
 | strontianite | noun |  | strontian + **ite** |
 | wollastonite | noun |  | wollaston + **ite** |
 | micrometeorite | noun |  | micro + meteor + **ite** |

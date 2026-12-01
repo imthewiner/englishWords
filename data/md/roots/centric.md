@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| acentric |  |  | a + **centric** |
 | centrical | adj |  | **centric** + al |
 | exocentric | adj |  | exo + **centric** |
 | egocentric | adj |  | ego + **centric** |

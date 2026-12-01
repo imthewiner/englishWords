@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | largely | adv |  | **large** + ly |
 | overlarge | adj |  | over + **large** |
 | largeness | noun |  | **large** + ness |
+| enlargement | noun |  | en + **large** + ment |
 
 ## 证据原文
 

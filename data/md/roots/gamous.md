@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | autogamous | adj |  | auto + **gamous** |
 | allogamous |  |  | allo + **gamous** |
 | anisogamous | adj |  | aniso + **gamous** |
+| monogamousness | noun |  | mono + **gamous** + ness |
 | cryptogamous | adj |  | crypto + **gamous** |
 
 ## 证据原文

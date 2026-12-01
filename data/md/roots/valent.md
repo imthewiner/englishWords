@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,8 @@
 | tetravalent | adj |  | tetra + **valent** |
 | multivalent | adj |  | multi + **valent** |
 | pentavalent | adj |  | penta + **valent** |
+| nonequivalent | adj |  | non + equi + **valent** |
+| milliequivalent | noun |  | milli + equi + **valent** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | bacteriostatic | adj |  | **bacterio** + static |
 | bacteriologist | noun |  | **bacterio** + logist |
 | bacteriological | adj |  | **bacterio** + logical |
+| bacteriochlorophyll | noun |  | **bacterio** + chlorophyll |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 拉丁 pater
 4. 英语 -patr-
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | patriot | n. | 爱国者 | **patr** + iot |
 | paternal | adj. | 父亲的；父系的 | **pater** + n + al |
 | paternity | n. | 父权；父系 | **pater** + n + ity |
+| paternally | adv |  | **pater** + n + al + ly |
+| paternalistic | adj |  | **pater** + n + al + istic |
 
 ## 证据原文
 

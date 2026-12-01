@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | radiophone | noun |  | **radio** + phone |
 | radiometer | noun |  | **radio** + meter |
 | radiolysis | noun |  | **radio** + lysis |
+| nonradioactive | adj |  | non + **radio** + act + ive |
 | radiophonic | adj |  | **radio** + phonic |
 | radiocarbon | noun |  | **radio** + carbon |
 | radiobiology | noun |  | **radio** + biology |

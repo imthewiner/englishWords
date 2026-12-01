@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | insert | noun |  | in + **ser** + t |
 | observe | verb |  | ob + **ser** + ve |
 | antiserum | noun |  | anti + **ser** + um |
+| sermonise | verb |  | **ser** + mon + ise |
+| sermonize | verb |  | **ser** + mon + ize |
 | serigraph | noun |  | **ser** + i + graph |
 
 ## 证据原文

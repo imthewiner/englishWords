@@ -13,7 +13,7 @@
 3. 中古法语 ex-
 4. 英语 ex-
 
-## 相关单词（18）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,9 +32,26 @@
 | evidence | n. | 证据 | **e** + vid + ence |
 | expedite | v. | 加快；促进 | **ex** + ped + ite |
 | efferent | noun |  | **ef** + fer + ent |
+| effector | noun |  | **ef** + fect + or |
+| nonevent | noun |  | non + **e** + vent |
 | extrovert | adj |  | **ex** + tro + vert |
 | extravert | noun |  | **ex** + tra + vert |
+| intensely | adv |  | in + tens + **e** + ly |
+| pulseless | adj |  | puls + **e** + less |
+| reversely | adv |  | re + vers + **e** + ly |
+| effrontery | noun |  | **ef** + front + er + y |
+| exportable | adj |  | **ex** + port + able |
+| extendable | adj |  | **ex** + tend + able |
+| extendible | adj |  | **ex** + tend + ible |
+| inducement | noun |  | in + duc + **e** + ment |
+| reelection | noun |  | re + **e** + lect + ion |
+| effectively | adv |  | **ef** + fect + ive + ly |
+| exportation | noun |  | **ex** + port + ation |
+| expostulate | verb |  | **ex** + postulate |
+| extractable | adj |  | **ex** + tract + able |
 | exterritorial | adj |  | **ex** + territorial |
+| effectiveness | noun |  | **ef** + fect + ive + ness |
+| voicelessness | noun |  | voic + **e** + less + ness |
 
 ## 证据原文
 

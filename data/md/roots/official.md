@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | officialdom | noun |  | **official** + dom |
 | officialese | noun |  | **official** + ese |
 | officialise | verb |  | **official** + ise |
+| unofficially | adv |  | un + **official** + ly |
 
 ## 证据原文
 

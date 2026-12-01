@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | showing | noun |  | **show** + ing |
 | showman | noun |  | **show** + man |
 | showboat | noun |  | **show** + boat |
+| showmanship | noun |  | **show** + man + ship |
 | foreshow | verb |  | fore + **show** |
 | sideshow | noun |  | side + **show** |
 

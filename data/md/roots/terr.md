@@ -13,7 +13,7 @@
 3. 拉丁 terra
 4. 英语 -terr-
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | terrace | n. | 露台；梯田 | **terr** + ace |
 | territory | n. | 领土；领域 | **terr** + it + ory |
 | terrestrial | adj. | 地球的；陆地的 | **terr** + estr + ial |
+| extraterrestrial | adj |  | extra + **terr** + estr + ial |
 
 ## 证据原文
 

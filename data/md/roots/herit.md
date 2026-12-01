@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | heritor | noun |  | **herit** + or |
 | heritage | noun |  | **herit** + age |
 | heritable | adj |  | **herit** + able |
+| nonheritable | adj |  | non + **herit** + able |
 
 ## 证据原文
 

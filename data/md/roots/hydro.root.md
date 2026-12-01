@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | hydropathy | noun |  | **hydro** + pathy |
 | hydropathic | adj |  | **hydro** + pathic |
 | hydrophilic | adj |  | **hydro** + philic |
+| dehydroretinol | noun |  | de + **hydro** + retinol |
+| magnetohydrodynamics | noun |  | magneto + **hydro** + dynamics |
 
 ## 证据原文
 

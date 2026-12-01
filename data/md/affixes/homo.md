@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | homozygote | noun |  | **homo** + zygote |
 | homozygous | adj |  | **homo** + zygous |
 | homosporous | adj |  | **homo** + sporous |
+| homological | adj |  | **homo** + log + ic + al |
+| homomorphism | noun |  | **homo** + morphism |
 | homochromatic | adj |  | **homo** + chromatic |
 
 ## 证据原文

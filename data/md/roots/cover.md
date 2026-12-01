@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | recover | verb |  | re + **cover** |
 | covering |  |  | **cover** + ing |
 | coverage | noun |  | **cover** + age |
+| recoverer | noun |  | re + **cover** + er |
+| irrecoverable | adj |  | ir + re + **cover** + able |
 
 ## 证据原文
 

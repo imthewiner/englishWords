@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（38）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | workload | noun |  | **work** + load |
 | workmate | noun |  | **work** + mate |
 | workweek | noun |  | **work** + week |
+| workaday | adj |  | **work** + a + day |
 | workaholic | noun |  | **work** + aholic |
 | firework | noun |  | fire + **work** |
 | footwork | noun |  | foot + **work** |
@@ -50,7 +51,10 @@
 | coursework | noun |  | course + **work** |
 | bridgework | noun |  | bridge + **work** |
 | needlework | noun |  | needle + **work** |
+| dockworker | noun |  | dock + **work** + er |
 | cabinetwork | noun |  | cabinet + **work** |
+| hardworking | adj |  | hard + **work** + ing |
+| woodworking | noun |  | wood + **work** + ing |
 
 ## 证据原文
 

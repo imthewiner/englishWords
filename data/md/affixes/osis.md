@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | hydatidosis | noun |  | hydatid + **osis** |
 | aspergillosis | noun |  | aspergill + **osis** |
 | mucoviscidosis | noun |  | muco + viscid + **osis** |
+| sporotrichosis | noun |  | sporotrich + **osis** |
 | hemochromatosis | noun |  | hemo + chromat + **osis** |
 
 ## 证据原文

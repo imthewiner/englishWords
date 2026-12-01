@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | affection | noun |  | **affect** + ion |
 | disaffect | verb |  | dis + **affect** |
+| affective | adj |  | **affect** + ive |
+| affectation | noun |  | **affect** + ation |
+| disaffected | verb |  | dis + **affect** + ed |
+| disaffection | noun |  | dis + **affect** + ion |
 
 ## 证据原文
 

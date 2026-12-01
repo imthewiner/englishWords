@@ -12,7 +12,7 @@
 2. 拉丁 -ica
 3. 英语 -ics
 
-## 相关单词（10）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,9 +23,18 @@
 | cryonics | noun |  | cryo + n + **ics** |
 | phonetics | n. | 语音学 | phon + et + **ics** |
 | magnetics | noun |  | magnet + **ics** |
+| didactics | noun |  | didact + **ics** |
 | nucleonics | noun |  | nucleon + **ics** |
+| acrobatics |  |  | acrobat + **ics** |
+| cryogenics |  |  | cryogen + **ics** |
 | linguistics | n. | 语言学 | lingu + ist + **ics** |
 | electronics | noun |  | electron + **ics** |
+| thermionics | noun |  | therm + ion + **ics** |
+| prosthodontics | noun |  | prosth + odont + **ics** |
+| electromagnetics | noun |  | electro + magnet + **ics** |
+| neurolinguistics | noun |  | neuro + lingu + ist + **ics** |
+| sociolinguistics | noun |  | socio + lingu + ist + **ics** |
+| psycholinguistics | noun |  | psycho + lingu + ist + **ics** |
 
 ## 证据原文
 

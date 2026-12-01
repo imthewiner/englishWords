@@ -9,17 +9,20 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | freely | adj |  | **free** + ly |
 | freedom | adj |  | **free** + dom |
 | freeman | noun |  | **free** + man |
+| freebie | noun |  | **free** + bie |
 | freeware | noun |  | **free** + ware |
 | freeloader | noun |  | **free** + load + er |
 | freelance | noun |  | **free** + lance |
 | freewheel | noun |  | **free** + wheel |
+| freewheeler | noun |  | **free** + wheel + er |
+| freewheeling | adj |  | **free** + wheel + ing |
 
 ## 证据原文
 

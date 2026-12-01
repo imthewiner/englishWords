@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | hysterotomy | noun |  | hystero + **tomy** |
 | valvulotomy | noun |  | valvulo + **tomy** |
 | amygdalotomy | noun |  | amygdalo + **tomy** |
+| neuroanatomy | noun |  | neuro + ana + **tomy** |
 
 ## 证据原文
 

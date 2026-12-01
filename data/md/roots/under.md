@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（66）
+## 相关单词（67）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -65,6 +65,7 @@
 | undershirt | noun |  | **under** + shirt |
 | understate | verb |  | **under** + state |
 | underwrite | verb |  | **under** + write |
+| misunderstanding | noun |  | mis + **under** + stand + ing |
 | undercharge | noun |  | **under** + charge |
 | underexpose | verb |  | **under** + expose |
 | underhanded | adj |  | **under** + handed |

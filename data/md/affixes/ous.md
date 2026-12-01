@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（52）
+## 相关单词（104）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | amebous | adj |  | ameb + **ous** |
 | riotous | adj |  | riot + **ous** |
 | cormous | adj |  | corm + **ous** |
+| pompous | adj |  | pomp + **ous** |
+| ruinous | adj |  | ruin + **ous** |
+| zealous | adj |  | zeal + **ous** |
 | stannous | adj |  | stann + **ous** |
 | amoebous | adj |  | amoeb + **ous** |
 | mucinous | adj |  | mucin + **ous** |
@@ -31,6 +34,10 @@
 | humorous | adj |  | humor + **ous** |
 | spermous | adj |  | sperm + **ous** |
 | feverous | adj |  | fever + **ous** |
+| nacreous | adj |  | nacre + **ous** |
+| perilous | adj |  | peril + **ous** |
+| resinous | adj |  | resin + **ous** |
+| ulcerous | adj |  | ulcer + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -47,6 +54,16 @@
 | sulfurous | adj |  | sulfur + **ous** |
 | cancerous | adj |  | cancer + **ous** |
 | cankerous | adj |  | canker + **ous** |
+| chitinous | adj |  | chitin + **ous** |
+| cretinous | adj |  | cretin + **ous** |
+| humourous | adj |  | humour + **ous** |
+| marvelous | adj |  | marvel + **ous** |
+| murmurous | adj |  | murmur + **ous** |
+| rancorous | adj |  | rancor + **ous** |
+| riotously | adv |  | riot + **ous** + ly |
+| ruinously | adv |  | ruin + **ous** + ly |
+| stuporous | adj |  | stupor + **ous** |
+| verminous | adj |  | vermin + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -62,13 +79,48 @@
 | treasonous | adj |  | treason + **ous** |
 | scandalous | adj |  | scandal + **ous** |
 | slumberous | adj |  | slumber + **ous** |
+| adactylous |  |  | a + dactyl + **ous** |
+| antonymous | adj |  | ant + onym + **ous** |
+| blusterous | adj |  | bluster + **ous** |
+| clangorous | adj |  | clangor + **ous** |
+| coniferous | adj |  | con + i + fer + **ous** |
+| portentous | adj |  | portent + **ous** |
+| slanderous | adj |  | slander + **ous** |
+| solicitous | adj |  | solicit + **ous** |
+| venomously | adv |  | venom + **ous** + ly |
+| villainous | adj |  | villain + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 | collagenous | adj |  | collagen + **ous** |
 | mountainous | adj |  | mountain + **ous** |
+| androgenous | adj |  | androgen + **ous** |
+| anonymously | adv |  | an + onym + **ous** + ly |
+| clamorously | adv |  | clamor + **ous** + ly |
+| cruciferous | adj |  | crucifer + **ous** |
+| dangerously | adv |  | danger + **ous** + ly |
+| filamentous | adj |  | filament + **ous** |
+| marvelously | adv |  | marvel + **ous** + ly |
+| nitrogenous | adj |  | nitrogen + **ous** |
+| nonvenomous | adj |  | non + venom + **ous** |
+| poisonously | adv |  | poison + **ous** + ly |
+| somniferous | adj |  | somnifer + **ous** |
+| treacherous | adj |  | treacher + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
 | slaughterous | adj |  | slaughter + **ous** |
+| monotonously | adv |  | mono + ton + **ous** + ly |
+| portentously | adv |  | portent + **ous** + ly |
+| precancerous | adj |  | pre + cancer + **ous** |
+| angiospermous | adj |  | angio + sperm + **ous** |
+| dangerousness | noun |  | danger + **ous** + ness |
+| lecherousness | noun |  | lecher + **ous** + ness |
+| polydactylous | adj |  | poly + dactyl + **ous** |
+| treacherously | adv |  | treacher + **ous** + ly |
+| advantageously |  |  | advantage + **ous** + ly |
+| chlorophyllous | adj |  | chlorophyll + **ous** |
+| dicotyledonous | adj |  | dicotyledon + **ous** |
+| disadvantageous | adj |  | disadvantage + **ous** |
 | monocotyledonous |  |  | mono + cotyledon + **ous** |
+| advantageousness |  |  | advantage + **ous** + ness |
 
 ## 证据原文
 

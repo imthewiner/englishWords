@@ -13,7 +13,7 @@
 3. 拉丁 dīcere
 4. 英语 -dict
 
-## 相关单词（7）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,11 @@
 | dictate | v. | 口述；命令 | **dict** + ate |
 | indicate | v. | 指示；表明 | in + **dic** + ate |
 | dedicate | v. | 奉献；致力于 | de + **dic** + ate |
+| rededicate | verb |  | re + de + **dic** + ate |
+| predictable | noun |  | pre + **dict** + able |
+| unpredictable | adj |  | un + pre + **dict** + able |
+| contraindicate | verb |  | contra + in + **dic** + ate |
+| unpredictability | noun |  | un + pre + **dict** + ability |
 | biomedical | adj |  | bio + me + **dic** + al |
 | biomedicine | noun |  | bio + me + **dic** + ine |
 

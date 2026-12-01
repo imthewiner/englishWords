@@ -13,7 +13,7 @@
 3. 拉丁 regere
 4. 英语 -rect
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | regular | adj. | 规则的；常规的 | **reg** + ul + ar |
 | correct | adj./v. | 正确的；改正 | cor + **rect** |
 | regulate | v. | 调节；管理 | **reg** + ul + ate |
+| regional | adj |  | **reg** + ion + al |
+| correctly | adv |  | cor + **rect** + ly |
+| regionally | adv |  | **reg** + ion + al + ly |
 | autoregulation | noun |  | auto + **reg** + u + lat + ion |
 
 ## 证据原文

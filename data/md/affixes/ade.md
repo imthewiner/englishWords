@@ -9,14 +9,18 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| decade | noun |  | dec + **ade** |
 | limeade | noun |  | lime + **ade** |
 | blockade | noun |  | block + **ade** |
+| stockade | noun |  | stock + **ade** |
 | gasconade | noun |  | gascon + **ade** |
 | orangeade | noun |  | orange + **ade** |
+| cannonade | noun |  | cannon + **ade** |
+| tamponade | noun |  | tampon + **ade** |
 
 ## 证据原文
 

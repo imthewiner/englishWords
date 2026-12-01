@@ -13,7 +13,7 @@
 3. 拉丁 iacere
 4. 英语 -ject
 
-## 相关单词（6）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,13 @@
 | object | n./v. | 物体；反对 | ob + **ject** |
 | project | n./v. | 项目；投射 | pro + **ject** |
 | subject | n. | 主题；主语 | sub + **ject** |
+| injection | noun |  | in + **ject** + ion |
+| objectify | verb |  | ob + **ject** + ify |
+| objective | noun |  | ob + **ject** + ive |
+| injectable | adj |  | in + **ject** + able |
+| subjection | noun |  | sub + **ject** + ion |
+| unobjective | adj |  | un + ob + **ject** + ive |
+| projectionist | noun |  | pro + **ject** + ion + ist |
 
 ## 证据原文
 

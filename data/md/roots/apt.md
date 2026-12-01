@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | aptly | adv |  | **apt** + ly |
 | aptness | noun |  | **apt** + ness |
 | aptitude | noun |  | **apt** + itude |
+| inaptness | noun |  | in + **apt** + ness |
 
 ## 证据原文
 

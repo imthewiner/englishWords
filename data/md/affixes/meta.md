@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,11 +19,15 @@
 | metastable | adj |  | **meta** + stable |
 | metastasis | noun |  | **meta** + stasis |
 | metastatic | adj |  | **meta** + static |
+| metatarsal | adj |  | **meta** + tarsal |
 | metagenesis | noun |  | **meta** + genesis |
+| metaphysics | noun |  | **meta** + physics |
+| metasequoia | noun |  | **meta** + sequoia |
 | metalanguage | noun |  | **meta** + language |
 | metaphysical | adj |  | **meta** + physical |
 | metaknowledge | noun |  | **meta** + knowledge |
 | metastability | noun |  | **meta** + stability |
+| metamathematics | noun |  | **meta** + mathematics |
 
 ## 证据原文
 

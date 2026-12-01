@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,7 +29,11 @@
 | handwork | noun |  | **hand** + work |
 | overhand | adj |  | over + **hand** |
 | handball | verb |  | **hand** + ball |
+| handyman | noun |  | **hand** + y + man |
 | handcraft | noun |  | **hand** + craft |
+| overhanded | verb |  | over + **hand** + ed |
+| offhandedly | adv |  | off + **hand** + ed + ly |
+| underhandedly | adv |  | under + **hand** + ed + ly |
 | backhand | noun |  | back + **hand** |
 | forehand | noun |  | fore + **hand** |
 | farmhand | noun |  | farm + **hand** |
@@ -38,9 +42,11 @@
 | secondhand | adj |  | second + **hand** |
 | handbarrow | noun |  | **hand** + barrow |
 | handmaiden | noun |  | **hand** + maiden |
+| backhander | noun |  | back + **hand** + er |
 | handbreadth | noun |  | **hand** + breadth |
 | handwriting | noun |  | **hand** + writing |
 | handsbreadth | noun |  | **hand** + s + breadth |
+| evenhandedly | adv |  | even + **hand** + ed + ly |
 
 ## 证据原文
 

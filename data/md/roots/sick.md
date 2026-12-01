@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | seasick | adj |  | sea + **sick** |
 | sickish | adj |  | **sick** + ish |
 | sickness | noun |  | **sick** + ness |
+| sickening | verb |  | **sick** + en + ing |
+| heartsickness | noun |  | heart + **sick** + ness |
 | homesick | adj |  | home + **sick** |
 | heartsick | adj |  | heart + **sick** |
 | homesickness | noun |  | home + **sick** + ness |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,8 @@
 | beachball | noun |  | beach + **ball** |
 | basketball | verb |  | basket + **ball** |
 | greaseball | noun |  | grease + **ball** |
+| footballer | noun |  | foot + **ball** + er |
+| tetherball | noun |  | tether + **ball** |
 
 ## 证据原文
 

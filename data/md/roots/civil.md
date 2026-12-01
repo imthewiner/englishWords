@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | civilize | verb |  | **civil** + ize |
 | civilian | noun |  | **civil** + ian |
 | civility | noun |  | **civil** + ity |
+| uncivilly | adv |  | un + **civil** + ly |
+| incivility | noun |  | in + **civil** + ity |
 | civilisation | noun |  | **civil** + isation |
 | civilization | name |  | **civil** + ization |
 

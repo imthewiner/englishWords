@@ -28,13 +28,23 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 
 ## 以该字母开头的词根
 
+- [yacht](yacht.md) — 
+- [yam](yam.md) — 
 - [yank](yank.md) — 
 - [yard](yard.md) — 
 - [year](year.md) — 
 - [yearn](yearn.md) — 
+- [yearning](yearning.md) — 
+- [yeast](yeast.md) — 
 - [yell](yell.md) — 
 - [yellow](yellow.md) — 
+- [yelp](yelp.md) — 
 - [yeoman](yeoman.md) — 
 - [yester](yester.md) — 
 - [yield](yield.md) — 
+- [yielding](yielding.md) — 
+- [yoke](yoke.md) — 
 - [yokel](yokel.md) — 
+- [young](young.md) — 
+- [youth](youth.md) — 
+- [youthful](youthful.md) — 
