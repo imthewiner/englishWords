@@ -26,11 +26,11 @@
 | footwork | noun |  | **foot** + work |
 | football | verb |  | **foot** + ball |
 | underfoot | adj |  | under + **foot** |
-| footballer | noun |  | **foot** + ball + er |
-| barefoot | adj |  | bare + **foot** |
 | cocksfoot | noun |  | cock + s + **foot** |
 | coltsfoot | noun |  | colt + s + **foot** |
 | goatsfoot | noun |  | goat + s + **foot** |
+| footballer | noun |  | **foot** + ball + er |
+| barefoot | adj |  | bare + **foot** |
 | footbridge | noun |  | **foot** + bridge |
 | splayfooted | adj |  | splay + **foot** + ed |
 

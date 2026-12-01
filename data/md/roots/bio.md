@@ -13,7 +13,7 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（16）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,9 +30,6 @@
 | microbiologist | noun |  | micro + **bio** + log + ist |
 | biology | n. | 生物学 | **bio** + log + y |
 | biography | n. | 传记 | **bio** + graph + y |
-| biogenous | adj |  | **bio** + genous |
-| bionomics | noun |  | **bio** + nomics |
-| biosphere | noun |  | **bio** + sphere |
 
 ## 证据原文
 

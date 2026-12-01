@@ -9,13 +9,17 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pentatone | noun |  | **penta** + tone |
+| pentagram | noun |  | **penta** + gram |
 | pentameter | noun |  | **penta** + meter |
 | pentatonic | adj |  | **penta** + tonic |
+| pentamerous | adj |  | **penta** + merous |
+| pentahedron | noun |  | **penta** + hedron |
+| pentavalent | adj |  | **penta** + valent |
 | pentaerythritol | noun |  | **penta** + erythritol |
 
 ## 证据原文

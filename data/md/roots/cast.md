@@ -21,9 +21,9 @@
 | outcast | noun |  | out + **cast** |
 | forecast | verb |  | fore + **cast** |
 | overcast | noun |  | over + **cast** |
+| downcast | adj |  | down + **cast** |
 | castling | noun |  | **cast** + ling |
 | forecaster | noun |  | fore + **cast** + er |
-| downcast | adj |  | down + **cast** |
 | typecast | noun |  | type + **cast** |
 | broadcast | adj |  | broad + **cast** |
 | newscaster | noun |  | news + **cast** + er |

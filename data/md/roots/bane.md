@@ -13,8 +13,8 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| baneberry | noun |  | **bane** + berry |
 | wolfsbane | noun |  | wolf + s + **bane** |
+| baneberry | noun |  | **bane** + berry |
 
 ## 证据原文
 

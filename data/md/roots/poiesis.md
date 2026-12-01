@@ -16,8 +16,8 @@
 | hemopoiesis | noun |  | hemo + **poiesis** |
 | haemopoiesis | noun |  | haemo + **poiesis** |
 | hematopoiesis | noun |  | hemato + **poiesis** |
-| erythropoiesis | noun |  | erythro + **poiesis** |
 | haematopoiesis | noun |  | haemato + **poiesis** |
+| erythropoiesis | noun |  | erythro + **poiesis** |
 
 ## 证据原文
 

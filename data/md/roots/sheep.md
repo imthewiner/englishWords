@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | sheepdog | noun |  | **sheep** + dog |
 | sheeplike | adj |  | **sheep** + like |
 | sheepfold | noun |  | **sheep** + fold |
-| sheepshead | noun |  | **sheep** + s + head |
 
 ## 证据原文
 

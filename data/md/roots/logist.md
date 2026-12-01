@@ -24,12 +24,12 @@
 | osteologist | noun |  | osteo + **logist** |
 | phytologist | noun |  | phyto + **logist** |
 | neurologist | noun |  | neuro + **logist** |
-| dermatologist | noun |  | dermato + **logist** |
 | cardiologist | noun |  | cardio + **logist** |
 | cryptologist | noun |  | crypto + **logist** |
-| gynecologist | noun |  | gyneco + **logist** |
 | lexicologist | noun |  | lexico + **logist** |
+| dermatologist | noun |  | dermato + **logist** |
 | bacteriologist | noun |  | bacterio + **logist** |
+| gynecologist | noun |  | gyneco + **logist** |
 
 ## 证据原文
 

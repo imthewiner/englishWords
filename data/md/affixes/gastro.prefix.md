@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | gastroenterology | noun |  | **gastro** + enterology |
 | gastroesophageal | adj |  | **gastro** + esophageal |
 | gastrointestinal | adj |  | **gastro** + intestinal |
+| gastroenterostomy | noun |  | **gastro** + entero + stomy |
 
 ## 证据原文
 

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fluoroform | noun |  | **fluoro** + form |
+| fluorochrome | noun |  | **fluoro** + chrome |
 | fluorouracil | noun |  | **fluoro** + uracil |
 | tetrafluoroethylene | noun |  | tetra + **fluoro** + ethylene |
 

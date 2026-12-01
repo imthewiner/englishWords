@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | myogram | noun |  | **myo** + gram |
 | myoclonus | noun |  | **myo** + clonus |
+| myopathic | adj |  | **myo** + pathic |
 | myosarcoma | noun |  | **myo** + sarcoma |
 | myonecrosis | noun |  | **myo** + necrosis |
 | myometritis | noun |  | **myo** + metr + itis |

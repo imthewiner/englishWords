@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | electrocautery | noun |  | **electro** + cautery |
 | electrotherapy | noun |  | **electro** + therapy |
 | electromyogram | noun |  | **electro** + myo + gram |
+| electrophoresis | noun |  | **electro** + phoresis |
 | electromagnetic | adj |  | **electro** + magnetic |
 | electrochemical | adj |  | **electro** + chemical |
 | electromyograph | noun |  | **electro** + myograph |
@@ -32,9 +33,12 @@
 | electromagnetism | noun |  | **electro** + magnetism |
 | electromagnetics | noun |  | **electro** + magnet + ics |
 | electromyography | noun |  | **electro** + myography |
+| electrocardiogram | noun |  | **electro** + cardio + gram |
+| electroretinogram | noun |  | **electro** + retino + gram |
 | electrodeposition | noun |  | **electro** + deposition |
 | electromechanical | adj |  | **electro** + mechanic + al |
 | electronegativity | noun |  | **electro** + negativity |
+| electrocardiograph | noun |  | **electro** + cardio + graph |
 | electrodynamometer | noun |  | **electro** + dynamo + meter |
 | electrocardiography | noun |  | **electro** + cardiography |
 | electrocardiographic | adj |  | **electro** + cardio + graph + ic |

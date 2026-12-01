@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| downcast | adj |  | **down** + cast |
+| downpour | noun |  | **down** + pour |
 | downfall | noun |  | **down** + fall |
 | downhill | adv |  | **down** + hill |
 | downplay | verb |  | **down** + play |

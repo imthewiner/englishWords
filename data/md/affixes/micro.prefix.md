@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | microradian | noun |  | **micro** + radian |
 | microfossil | noun |  | **micro** + fossil |
 | microsecond | noun |  | **micro** + second |
+| microcephaly | noun |  | **micro** + cephaly |
 | microcircuit | noun |  | **micro** + circuit |
 | microsurgery | adj |  | **micro** + surgery |
 | microbalance | noun |  | **micro** + balance |
@@ -38,6 +39,7 @@
 | micronutrient | noun |  | **micro** + nutrient |
 | microorganism | noun |  | **micro** + organ + ism |
 | microbiologist | noun |  | **micro** + bio + log + ist |
+| microcephalous | adj |  | **micro** + cephalous |
 | microeconomist | noun |  | **micro** + economist |
 | microevolution | noun |  | **micro** + evolution |
 | micrometeorite | noun |  | **micro** + meteor + ite |

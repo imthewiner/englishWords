@@ -24,13 +24,13 @@
 | ectotherm | noun |  | ecto + **therm** |
 | diathermy | noun |  | dia + **therm** + y |
 | thermally | adv |  | **therm** + al + ly |
+| homeotherm | noun |  | homeo + **therm** |
 | nonthermal | adj |  | non + **therm** + al |
 | thermometer | n. | 温度计 | **therm** + o + meter |
 | ectothermic | adj |  | ecto + **therm** + ic |
 | thermionics | noun |  | **therm** + ion + ics |
 | hyperthermia | noun |  | hyper + **therm** + ia |
 | normothermia | noun |  | norm + o + **therm** + ia |
-| homeotherm | noun |  | homeo + **therm** |
 | poikilotherm | adj |  | poikilo + **therm** |
 
 ## 证据原文

@@ -16,8 +16,8 @@
 | acardia |  |  | a + **cardia** |
 | tachycardia | noun |  | tachy + **cardia** |
 | bradycardia | noun |  | brady + **cardia** |
-| dextrocardia | noun |  | dextro + **cardia** |
 | megalocardia | noun |  | megalo + **cardia** |
+| dextrocardia | noun |  | dextro + **cardia** |
 
 ## 证据原文
 

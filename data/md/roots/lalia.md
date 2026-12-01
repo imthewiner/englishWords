@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | alalia | noun |  | a + **lalia** |
 | echolalia | noun |  | echo + **lalia** |
-| coprolalia | noun |  | copro + **lalia** |
 | glossolalia | noun |  | glosso + **lalia** |
+| coprolalia | noun |  | copro + **lalia** |
 
 ## 证据原文
 

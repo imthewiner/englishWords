@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | telomere | noun |  | **telo** + mere |
-| telocentric | adj |  | **telo** + centric |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | heartache | noun |  | **heart** + ache |
 | heartsick | adj |  | **heart** + sick |
 | heartburn | noun |  | **heart** + burn |
-| heartsease | noun |  | **heart** + s + ease |
 | heartbroken | adj |  | **heart** + broken |
 
 ## 证据原文

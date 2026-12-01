@@ -34,12 +34,15 @@
 | unmanly | adj |  | un + **man** + ly |
 | mankind | name |  | **man** + kind |
 | superman | name |  | super + **man** |
+| townsman | noun |  | town + s + **man** |
 | manually | adv |  | **man** + ual + ly |
+| fieldsman | noun |  | field + s + **man** |
 | mismanage | verb |  | mis + **man** + age |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
 | workmanlike | adj |  | work + **man** + like |
 | unmanageable | adj |  | un + **man** + age + able |
+| privateersman | noun |  | privateer + s + **man** |
 | mismanagement | noun |  | mis + **man** + age + ment |
 | gasman | noun |  | gas + **man** |
 | bellman | noun |  | bell + **man** |
@@ -47,7 +50,6 @@
 | plowman | noun |  | plow + **man** |
 | frogman | noun |  | frog + **man** |
 | geomancy | noun |  | geo + **man** + cy |
-| townsman | noun |  | town + s + **man** |
 | helmsman | noun |  | helm + s + **man** |
 | marksman | noun |  | mark + s + **man** |
 | nobleman | noun |  | noble + **man** |
@@ -55,7 +57,6 @@
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
 | middleman | noun |  | middle + **man** |
-| fieldsman | noun |  | field + s + **man** |
 | ploughman | noun |  | plough + **man** |
 | groomsman | noun |  | groom + s + **man** |
 | swordsman | noun |  | sword + s + **man** |
@@ -73,7 +74,6 @@
 | salesmanship | noun |  | sales + **man** + ship |
 | frontiersman | noun |  | frontiers + **man** |
 | manslaughter | noun |  | **man** + slaughter |
-| privateersman | noun |  | privateer + s + **man** |
 | draftsmanship | noun |  | draft + s + **man** + ship |
 | statesmanlike | adj |  | state + s + **man** + like |
 | statesmanship | noun |  | state + s + **man** + ship |

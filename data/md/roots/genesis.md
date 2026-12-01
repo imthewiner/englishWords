@@ -41,8 +41,8 @@
 | blastogenesis | noun |  | blasto + **genesis** |
 | atherogenesis | noun |  | athero + **genesis** |
 | haematogenesis | noun |  | haemato + **genesis** |
-| spermatogenesis | noun |  | spermato + **genesis** |
 | anthropogenesis | noun |  | anthropo + **genesis** |
+| spermatogenesis | noun |  | spermato + **genesis** |
 | parthenogenesis | noun |  | partheno + **genesis** |
 
 ## 证据原文

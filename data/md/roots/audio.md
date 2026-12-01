@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | audiology | noun |  | **audio** + logy |
 | audiometry | noun |  | **audio** + metry |
-| audiometric | adj |  | **audio** + metric |
 
 ## 证据原文
 

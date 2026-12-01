@@ -15,6 +15,7 @@
 | --- | --- | --- | --- |
 | aback |  |  | a + **back** |
 | backing | noun |  | **back** + ing |
+| halfback | noun |  | half + **back** |
 | backbeat | noun |  | **back** + beat |
 | backhand | noun |  | **back** + hand |
 | backless | adj |  | **back** + less |
@@ -28,7 +29,6 @@
 | backspin | noun |  | **back** + spin |
 | backhander | noun |  | **back** + hand + er |
 | backhanded | adj |  | **back** + hand + ed |
-| halfback | noun |  | half + **back** |
 | feedback | noun |  | feed + **back** |
 | grayback | noun |  | gray + **back** |
 | backtrack | noun |  | **back** + track |

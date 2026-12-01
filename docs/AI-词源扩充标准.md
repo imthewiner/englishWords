@@ -262,7 +262,7 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 
 - **compose 路径的锚定口径**：显式构词式是文本给出的拆分，锚定门与整词祖先门不再适用；
   该放宽只对 compose 路径生效，模板路径与 DP-only 仍按原门（`gate_split(compose_evidence=)`）。
-- **复合词复核口径**：kaikki `etymology_templates` 的 `compound`/`com` 名单为权威；英语自由词复合一律退回 `draft`，拉丁/希腊词源层复合（`adopt=ad+optō`）不算自由词复合，保留。
+- **复合词复核口径**：kaikki `etymology_templates` 的 `compound`/`com` 名单为权威（现存命中 438 条 / 2.33%）；英语自由词复合一律退回 `draft`，拉丁/希腊词源层复合（`adopt=ad+optō`）不算自由词复合，保留。
 - **不再放开 DP-only**：零残留池 40 条抽检错切 25%，整批不发布；`dp_only` 只作探源展示。
 - **不追求把 `words` 数字做大**：可发布量已到顶，继续扩量只能靠补词素或降低证据标准（禁止）。
 - 报告与复跑：`python scripts/uncaptured_report.py`（→ `data/reports/uncaptured.json` + `.md`）、

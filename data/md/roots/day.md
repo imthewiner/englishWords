@@ -16,6 +16,7 @@
 | days | adv |  | **day** + s |
 | dayboy | noun |  | **day** + boy |
 | daylong | adj |  | **day** + long |
+| doomsday | noun |  | doom + s + **day** |
 | everyday | adj |  | every + **day** |
 | yesterday | noun |  | yester + **day** |
 | workday | noun |  | work + **day** |
@@ -23,7 +24,6 @@
 | someday | adv |  | some + **day** |
 | daybook | noun |  | **day** + book |
 | daygirl | noun |  | **day** + girl |
-| doomsday | noun |  | doom + s + **day** |
 | workaday | adj |  | work + a + **day** |
 | birthday | verb |  | birth + **day** |
 | daydream | noun |  | **day** + dream |

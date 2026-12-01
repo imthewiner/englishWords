@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | amyotrophy | noun |  | a + **myo** + trophy |
 | cardiomyopathy | noun |  | cardio + **myo** + pathy |
 | electromyogram | noun |  | electro + **myo** + gram |
-| myopathic | adj |  | **myo** + pathic |
 
 ## 证据原文
 

@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| sociopath | noun |  | **socio** + path |
 | sociology | noun |  | **socio** + logy |
 | sociometry | noun |  | **socio** + metry |
-| sociopathic | adj |  | **socio** + pathic |
 
 ## 证据原文
 

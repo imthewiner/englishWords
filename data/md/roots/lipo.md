@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | liposome | noun |  | **lipo** + some |
-| lipogram | noun |  | **lipo** + gram |
-| lipotropic | adj |  | **lipo** + tropic |
 
 ## 证据原文
 

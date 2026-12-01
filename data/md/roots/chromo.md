@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | chromosome | noun |  | **chromo** + some |
 | chromophore | noun |  | **chromo** + phore |
 | chromoplast | noun |  | **chromo** + plast |
-| chromosphere | noun |  | **chromo** + sphere |
 
 ## 证据原文
 

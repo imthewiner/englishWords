@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（17）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,8 +33,6 @@
 | radiomicrometer | noun |  | radio + **micro** + meter |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |
-| microcephaly | noun |  | **micro** + cephaly |
-| microcephalous | adj |  | **micro** + cephalous |
 
 ## 证据原文
 

@@ -1,0 +1,5855 @@
+{
+  "count": 645,
+  "parts": 656,
+  "words": [
+    {
+      "word": "dialect",
+      "parts": [
+        {
+          "surface": "lect",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dialog",
+      "parts": [
+        {
+          "surface": "log",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "phonics",
+      "parts": [
+        {
+          "surface": "phon",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "diachronic",
+      "parts": [
+        {
+          "surface": "chron",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pathetic",
+      "parts": [
+        {
+          "surface": "path",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "asterism",
+      "parts": [
+        {
+          "surface": "aster",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "biped",
+      "parts": [
+        {
+          "surface": "ped",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synchronic",
+      "parts": [
+        {
+          "surface": "chron",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "synchronism",
+      "parts": [
+        {
+          "surface": "chron",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ambivalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "seismograph",
+      "parts": [
+        {
+          "surface": "seismo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "seismology",
+      "parts": [
+        {
+          "surface": "seismo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "coprolite",
+      "parts": [
+        {
+          "surface": "copro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "fungicide",
+      "parts": [
+        {
+          "surface": "fungi",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bromide",
+      "parts": [
+        {
+          "surface": "brom",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dimer",
+      "parts": [
+        {
+          "surface": "mer",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "isomer",
+      "parts": [
+        {
+          "surface": "mer",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "octane",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "trimer",
+      "parts": [
+        {
+          "surface": "mer",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adenoid",
+      "parts": [
+        {
+          "surface": "aden",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acanthosis",
+      "parts": [
+        {
+          "surface": "acanth",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "appendicitis",
+      "parts": [
+        {
+          "surface": "appendic",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "idiopathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hygroscope",
+      "parts": [
+        {
+          "surface": "hygro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "melanoma",
+      "parts": [
+        {
+          "surface": "melan",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmology",
+      "parts": [
+        {
+          "surface": "ophthalmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "actinism",
+      "parts": [
+        {
+          "surface": "actin",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bivalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "apophysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ichthyology",
+      "parts": [
+        {
+          "surface": "ichthyo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "geophagia",
+      "parts": [
+        {
+          "surface": "phagia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "necrophagia",
+      "parts": [
+        {
+          "surface": "phagia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hygrometer",
+      "parts": [
+        {
+          "surface": "hygro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dysphasia",
+      "parts": [
+        {
+          "surface": "phasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematology",
+      "parts": [
+        {
+          "surface": "hemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pyrogenous",
+      "parts": [
+        {
+          "surface": "genous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pyromaniac",
+      "parts": [
+        {
+          "surface": "maniac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tetrode",
+      "parts": [
+        {
+          "surface": "tetr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "oneiric",
+      "parts": [
+        {
+          "surface": "oneir",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "trivalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tetravalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dysplasia",
+      "parts": [
+        {
+          "surface": "plasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spermatogenesis",
+      "parts": [
+        {
+          "surface": "spermato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "electrophoresis",
+      "parts": [
+        {
+          "surface": "phoresis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "craniology",
+      "parts": [
+        {
+          "surface": "cranio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hagiology",
+      "parts": [
+        {
+          "surface": "hagio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ileitis",
+      "parts": [
+        {
+          "surface": "ile",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "demographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "paraplegic",
+      "parts": [
+        {
+          "surface": "plegic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spherocyte",
+      "parts": [
+        {
+          "surface": "sphero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "batholith",
+      "parts": [
+        {
+          "surface": "batho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dendrite",
+      "parts": [
+        {
+          "surface": "dendr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hagiolatry",
+      "parts": [
+        {
+          "surface": "hagio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lipotropic",
+      "parts": [
+        {
+          "surface": "tropic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antiferromagnetic",
+      "parts": [
+        {
+          "surface": "antiferro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "rhombohedron",
+      "parts": [
+        {
+          "surface": "rhombo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "exocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zygodactyl",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "laparoscope",
+      "parts": [
+        {
+          "surface": "laparo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmoscope",
+      "parts": [
+        {
+          "surface": "ophthalmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proctoscope",
+      "parts": [
+        {
+          "surface": "procto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gastritis",
+      "parts": [
+        {
+          "surface": "gastr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anglophile",
+      "parts": [
+        {
+          "surface": "anglo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "egomaniac",
+      "parts": [
+        {
+          "surface": "maniac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "actinomorphous",
+      "parts": [
+        {
+          "surface": "morphous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "proctology",
+      "parts": [
+        {
+          "surface": "proct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cryptographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oneirism",
+      "parts": [
+        {
+          "surface": "oneir",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "macrocephalous",
+      "parts": [
+        {
+          "surface": "cephalous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychokinesis",
+      "parts": [
+        {
+          "surface": "kinesis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "myrmecophile",
+      "parts": [
+        {
+          "surface": "myrmeco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "melanocyte",
+      "parts": [
+        {
+          "surface": "melano",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "siderocyte",
+      "parts": [
+        {
+          "surface": "sidero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hypostasis",
+      "parts": [
+        {
+          "surface": "stasis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "diakinesis",
+      "parts": [
+        {
+          "surface": "kinesis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tetramerous",
+      "parts": [
+        {
+          "surface": "merous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pentamerous",
+      "parts": [
+        {
+          "surface": "merous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gametophyte",
+      "parts": [
+        {
+          "surface": "gameto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "biparous",
+      "parts": [
+        {
+          "surface": "parous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "stannic",
+      "parts": [
+        {
+          "surface": "stann",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bromic",
+      "parts": [
+        {
+          "surface": "brom",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "aplasia",
+      "parts": [
+        {
+          "surface": "plasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "trophoblast",
+      "parts": [
+        {
+          "surface": "tropho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "embolic",
+      "parts": [
+        {
+          "surface": "embol",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "archeozoic",
+      "parts": [
+        {
+          "surface": "archeo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "rhizotomy",
+      "parts": [
+        {
+          "surface": "rhizo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "autolytic",
+      "parts": [
+        {
+          "surface": "lytic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "homeostatic",
+      "parts": [
+        {
+          "surface": "static",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydrant",
+      "parts": [
+        {
+          "surface": "hydr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lysogeny",
+      "parts": [
+        {
+          "surface": "lyso",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lysogenic",
+      "parts": [
+        {
+          "surface": "lyso",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "thermostatic",
+      "parts": [
+        {
+          "surface": "static",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "stannous",
+      "parts": [
+        {
+          "surface": "stann",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dimorphism",
+      "parts": [
+        {
+          "surface": "morphism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tachometer",
+      "parts": [
+        {
+          "surface": "tacho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "myrmecophagous",
+      "parts": [
+        {
+          "surface": "myrmeco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "octette",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "endocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "epitope",
+      "parts": [
+        {
+          "surface": "tope",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bathometer",
+      "parts": [
+        {
+          "surface": "batho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bolometric",
+      "parts": [
+        {
+          "surface": "bolo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "craniometer",
+      "parts": [
+        {
+          "surface": "cranio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "spherometer",
+      "parts": [
+        {
+          "surface": "sphero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "epiphysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amoebic",
+      "parts": [
+        {
+          "surface": "amoeb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "telocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polyvalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gastrectomy",
+      "parts": [
+        {
+          "surface": "gastr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cosmogenic",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ethnocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aurify",
+      "parts": [
+        {
+          "surface": "aur",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "paleographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "seismography",
+      "parts": [
+        {
+          "surface": "seismo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hemophiliac",
+      "parts": [
+        {
+          "surface": "philiac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "autotrophic",
+      "parts": [
+        {
+          "surface": "trophic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cytokinesis",
+      "parts": [
+        {
+          "surface": "kinesis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sporophore",
+      "parts": [
+        {
+          "surface": "sporo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "erythropoiesis",
+      "parts": [
+        {
+          "surface": "erythro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "appendicectomy",
+      "parts": [
+        {
+          "surface": "appendic",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pancreatectomy",
+      "parts": [
+        {
+          "surface": "pancreat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "nephrectomy",
+      "parts": [
+        {
+          "surface": "nephr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "karyokinesis",
+      "parts": [
+        {
+          "surface": "kinesis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "syndactylism",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "monoploid",
+      "parts": [
+        {
+          "surface": "ploid",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zoomorphism",
+      "parts": [
+        {
+          "surface": "morphism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allopathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prognathous",
+      "parts": [
+        {
+          "surface": "gnathous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypoplasia",
+      "parts": [
+        {
+          "surface": "plasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oscillogram",
+      "parts": [
+        {
+          "surface": "oscillo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "coprolalia",
+      "parts": [
+        {
+          "surface": "copro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "rhombohedral",
+      "parts": [
+        {
+          "surface": "rhombo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "psychonomics",
+      "parts": [
+        {
+          "surface": "nomics",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dyslogistic",
+      "parts": [
+        {
+          "surface": "logistic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "auriform",
+      "parts": [
+        {
+          "surface": "aur",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "thermotropism",
+      "parts": [
+        {
+          "surface": "tropism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allotropism",
+      "parts": [
+        {
+          "surface": "tropism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "diaphysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amoeboid",
+      "parts": [
+        {
+          "surface": "amoeb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amoebous",
+      "parts": [
+        {
+          "surface": "amoeb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amebous",
+      "parts": [
+        {
+          "surface": "ameb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "haemophiliac",
+      "parts": [
+        {
+          "surface": "philiac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adenosis",
+      "parts": [
+        {
+          "surface": "aden",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "melanoblast",
+      "parts": [
+        {
+          "surface": "melano",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "schizocarp",
+      "parts": [
+        {
+          "surface": "schizo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "uniparous",
+      "parts": [
+        {
+          "surface": "parous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amygdaliform",
+      "parts": [
+        {
+          "surface": "amygdal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dizygous",
+      "parts": [
+        {
+          "surface": "zygous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematuria",
+      "parts": [
+        {
+          "surface": "hemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "angiocarpous",
+      "parts": [
+        {
+          "surface": "carpous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monovalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synclinal",
+      "parts": [
+        {
+          "surface": "clinal",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "seismogram",
+      "parts": [
+        {
+          "surface": "seismo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "homosporous",
+      "parts": [
+        {
+          "surface": "sporous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "laparotomy",
+      "parts": [
+        {
+          "surface": "laparo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "neoplasia",
+      "parts": [
+        {
+          "surface": "plasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "angiitis",
+      "parts": [
+        {
+          "surface": "angi",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "neurotropism",
+      "parts": [
+        {
+          "surface": "tropism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "haemolytic",
+      "parts": [
+        {
+          "surface": "lytic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sporophyll",
+      "parts": [
+        {
+          "surface": "sporo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "tachograph",
+      "parts": [
+        {
+          "surface": "tacho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "angioma",
+      "parts": [
+        {
+          "surface": "angi",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "oscillograph",
+      "parts": [
+        {
+          "surface": "oscillo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "necrophilism",
+      "parts": [
+        {
+          "surface": "philism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmoplegia",
+      "parts": [
+        {
+          "surface": "ophthalmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proctoscopy",
+      "parts": [
+        {
+          "surface": "procto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amoebiasis",
+      "parts": [
+        {
+          "surface": "amoeb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "erythroblast",
+      "parts": [
+        {
+          "surface": "erythro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proctitis",
+      "parts": [
+        {
+          "surface": "proct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "sideroblast",
+      "parts": [
+        {
+          "surface": "sidero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "matricentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "retroversion",
+      "parts": [
+        {
+          "surface": "version",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hemiplegic",
+      "parts": [
+        {
+          "surface": "plegic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gastralgia",
+      "parts": [
+        {
+          "surface": "gastr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cosmotron",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lymphadenitis",
+      "parts": [
+        {
+          "surface": "aden",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amebiasis",
+      "parts": [
+        {
+          "surface": "ameb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "iridocyclitis",
+      "parts": [
+        {
+          "surface": "cycl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "trophobiosis",
+      "parts": [
+        {
+          "surface": "tropho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "haemostasis",
+      "parts": [
+        {
+          "surface": "stasis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bologram",
+      "parts": [
+        {
+          "surface": "bolo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gametophore",
+      "parts": [
+        {
+          "surface": "gameto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "perigonium",
+      "parts": [
+        {
+          "surface": "gonium",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synoecious",
+      "parts": [
+        {
+          "surface": "oecious",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zoophilism",
+      "parts": [
+        {
+          "surface": "philism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "entoblast",
+      "parts": [
+        {
+          "surface": "ento",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acanthoma",
+      "parts": [
+        {
+          "surface": "acanth",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ophthalmoscopy",
+      "parts": [
+        {
+          "surface": "ophthalmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "metaphysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acrocarpous",
+      "parts": [
+        {
+          "surface": "carpous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "iridectomy",
+      "parts": [
+        {
+          "surface": "irid",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "rhizomorph",
+      "parts": [
+        {
+          "surface": "rhizo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bacteriemia",
+      "parts": [
+        {
+          "surface": "bacteri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "syncarpous",
+      "parts": [
+        {
+          "surface": "carpous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amygdaline",
+      "parts": [
+        {
+          "surface": "amygdal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "archeologic",
+      "parts": [
+        {
+          "surface": "archeo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "zygomorphous",
+      "parts": [
+        {
+          "surface": "morphous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephralgia",
+      "parts": [
+        {
+          "surface": "nephr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ichthyolatry",
+      "parts": [
+        {
+          "surface": "ichthyo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "craniometric",
+      "parts": [
+        {
+          "surface": "cranio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hexangular",
+      "parts": [
+        {
+          "surface": "angular",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "allomerous",
+      "parts": [
+        {
+          "surface": "merous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "monoclinal",
+      "parts": [
+        {
+          "surface": "clinal",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cosmolatry",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hypognathous",
+      "parts": [
+        {
+          "surface": "gnathous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pentangular",
+      "parts": [
+        {
+          "surface": "angular",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "jejunoileitis",
+      "parts": [
+        {
+          "surface": "ile",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acanthotic",
+      "parts": [
+        {
+          "surface": "acanth",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "laparocele",
+      "parts": [
+        {
+          "surface": "laparo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "melanosis",
+      "parts": [
+        {
+          "surface": "melan",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "homomorphy",
+      "parts": [
+        {
+          "surface": "morphy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sideropenia",
+      "parts": [
+        {
+          "surface": "sidero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proctocele",
+      "parts": [
+        {
+          "surface": "procto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "entoderm",
+      "parts": [
+        {
+          "surface": "ento",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "paraphysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spermatocide",
+      "parts": [
+        {
+          "surface": "spermato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "melanoderma",
+      "parts": [
+        {
+          "surface": "melano",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "isoclinal",
+      "parts": [
+        {
+          "surface": "clinal",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "microcephalous",
+      "parts": [
+        {
+          "surface": "cephalous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dendroid",
+      "parts": [
+        {
+          "surface": "dendr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "akinesis",
+      "parts": [
+        {
+          "surface": "kinesis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zymolytic",
+      "parts": [
+        {
+          "surface": "lytic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adactyly",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "coprolith",
+      "parts": [
+        {
+          "surface": "copro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "nanocephalic",
+      "parts": [
+        {
+          "surface": "cephalic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "myrmecophilous",
+      "parts": [
+        {
+          "surface": "myrmeco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "embolectomy",
+      "parts": [
+        {
+          "surface": "embol",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "biogenous",
+      "parts": [
+        {
+          "surface": "genous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "patricentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spermatocele",
+      "parts": [
+        {
+          "surface": "spermato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proctalgia",
+      "parts": [
+        {
+          "surface": "proct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ergotropic",
+      "parts": [
+        {
+          "surface": "tropic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bacteriaemia",
+      "parts": [
+        {
+          "surface": "bacteri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cataphasia",
+      "parts": [
+        {
+          "surface": "phasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cataplasia",
+      "parts": [
+        {
+          "surface": "plasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ectomorphy",
+      "parts": [
+        {
+          "surface": "morphy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ionophoresis",
+      "parts": [
+        {
+          "surface": "phoresis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "azygous",
+      "parts": [
+        {
+          "surface": "zygous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "troponomy",
+      "parts": [
+        {
+          "surface": "tropo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anglophil",
+      "parts": [
+        {
+          "surface": "anglo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hyponym",
+      "parts": [
+        {
+          "surface": "nym",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "abdominous",
+      "parts": [
+        {
+          "surface": "abdomin",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "epitaph",
+      "parts": [
+        {
+          "surface": "taph",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nonagon",
+      "parts": [
+        {
+          "surface": "nona",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "undecagon",
+      "parts": [
+        {
+          "surface": "undeca",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dodecagon",
+      "parts": [
+        {
+          "surface": "dodeca",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "fungicidal",
+      "parts": [
+        {
+          "surface": "fungi",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "sialolith",
+      "parts": [
+        {
+          "surface": "sialo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "polyandry",
+      "parts": [
+        {
+          "surface": "andry",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "synonymy",
+      "parts": [
+        {
+          "surface": "onymy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "xylene",
+      "parts": [
+        {
+          "surface": "xyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ethology",
+      "parts": [
+        {
+          "surface": "etho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "parthenogenesis",
+      "parts": [
+        {
+          "surface": "partheno",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "encephalitis",
+      "parts": [
+        {
+          "surface": "encephal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gynaecology",
+      "parts": [
+        {
+          "surface": "gynaeco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "allotropy",
+      "parts": [
+        {
+          "surface": "tropy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "stethoscope",
+      "parts": [
+        {
+          "surface": "stetho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hysterectomy",
+      "parts": [
+        {
+          "surface": "hyster",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ribosome",
+      "parts": [
+        {
+          "surface": "ribo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "phagocyte",
+      "parts": [
+        {
+          "surface": "phago",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "androgyny",
+      "parts": [
+        {
+          "surface": "gyny",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "triskaidekaphobic",
+      "parts": [
+        {
+          "surface": "triskaideka",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "varicosis",
+      "parts": [
+        {
+          "surface": "varic",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "reticulocyte",
+      "parts": [
+        {
+          "surface": "reticulo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "episiotomy",
+      "parts": [
+        {
+          "surface": "episio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proterozoic",
+      "parts": [
+        {
+          "surface": "protero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ochlocracy",
+      "parts": [
+        {
+          "surface": "ochlo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "tribology",
+      "parts": [
+        {
+          "surface": "tribo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "speleology",
+      "parts": [
+        {
+          "surface": "speleo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "laryngectomy",
+      "parts": [
+        {
+          "surface": "laryng",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "psychrometer",
+      "parts": [
+        {
+          "surface": "psychro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "detoxify",
+      "parts": [
+        {
+          "surface": "tox",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "telescopic",
+      "parts": [
+        {
+          "surface": "scopic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "triton",
+      "parts": [
+        {
+          "surface": "trit",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "numerology",
+      "parts": [
+        {
+          "surface": "numero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "esophagitis",
+      "parts": [
+        {
+          "surface": "esophag",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "salpingitis",
+      "parts": [
+        {
+          "surface": "salping",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ligneous",
+      "parts": [
+        {
+          "surface": "lign",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "otitis",
+      "parts": [
+        {
+          "surface": "ot",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "iatrogenic",
+      "parts": [
+        {
+          "surface": "iatro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "heptane",
+      "parts": [
+        {
+          "surface": "hept",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "choanocyte",
+      "parts": [
+        {
+          "surface": "choano",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "echinoderm",
+      "parts": [
+        {
+          "surface": "echino",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "toxicology",
+      "parts": [
+        {
+          "surface": "toxico",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "archaeozoic",
+      "parts": [
+        {
+          "surface": "archaeo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "tympanoplasty",
+      "parts": [
+        {
+          "surface": "tympano",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pyorrhoea",
+      "parts": [
+        {
+          "surface": "rrhoea",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "epitaxy",
+      "parts": [
+        {
+          "surface": "taxy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "auriscope",
+      "parts": [
+        {
+          "surface": "auri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ankylosaurus",
+      "parts": [
+        {
+          "surface": "ankylo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "natrolite",
+      "parts": [
+        {
+          "surface": "natro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "meningocele",
+      "parts": [
+        {
+          "surface": "meningo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "optometry",
+      "parts": [
+        {
+          "surface": "opto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "nephology",
+      "parts": [
+        {
+          "surface": "nepho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ctenophore",
+      "parts": [
+        {
+          "surface": "cteno",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "tachymeter",
+      "parts": [
+        {
+          "surface": "tachy",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "serology",
+      "parts": [
+        {
+          "surface": "sero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "osteoclasis",
+      "parts": [
+        {
+          "surface": "clasis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "orthodontia",
+      "parts": [
+        {
+          "surface": "odontia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "virology",
+      "parts": [
+        {
+          "surface": "viro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "schizogony",
+      "parts": [
+        {
+          "surface": "schizo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "centrifuge",
+      "parts": [
+        {
+          "surface": "centri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gynecocracy",
+      "parts": [
+        {
+          "surface": "gyneco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hypocalcemia",
+      "parts": [
+        {
+          "surface": "calc",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cladogram",
+      "parts": [
+        {
+          "surface": "clado",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "phalloplasty",
+      "parts": [
+        {
+          "surface": "phallo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hyponatremia",
+      "parts": [
+        {
+          "surface": "natr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ophidism",
+      "parts": [
+        {
+          "surface": "ophid",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "placoderm",
+      "parts": [
+        {
+          "surface": "placo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "haplotype",
+      "parts": [
+        {
+          "surface": "haplo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hymenopterous",
+      "parts": [
+        {
+          "surface": "pterous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "siphonophore",
+      "parts": [
+        {
+          "surface": "siphono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "poikilotherm",
+      "parts": [
+        {
+          "surface": "poikilo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "xenogeneic",
+      "parts": [
+        {
+          "surface": "geneic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "analeptic",
+      "parts": [
+        {
+          "surface": "leptic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acariasis",
+      "parts": [
+        {
+          "surface": "acar",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "onycholysis",
+      "parts": [
+        {
+          "surface": "onycho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "steatorrhea",
+      "parts": [
+        {
+          "surface": "steato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "endergonic",
+      "parts": [
+        {
+          "surface": "ergonic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "splenomegaly",
+      "parts": [
+        {
+          "surface": "spleno",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bacteremia",
+      "parts": [
+        {
+          "surface": "bacter",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "xeroma",
+      "parts": [
+        {
+          "surface": "xer",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "plesiosaur",
+      "parts": [
+        {
+          "surface": "plesio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ornithopod",
+      "parts": [
+        {
+          "surface": "ornitho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cytostome",
+      "parts": [
+        {
+          "surface": "stome",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lymphopenia",
+      "parts": [
+        {
+          "surface": "lympho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "urethritis",
+      "parts": [
+        {
+          "surface": "urethr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ileostomy",
+      "parts": [
+        {
+          "surface": "ileo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "alveolitis",
+      "parts": [
+        {
+          "surface": "alveol",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "onomatomania",
+      "parts": [
+        {
+          "surface": "onomato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ameloblast",
+      "parts": [
+        {
+          "surface": "amelo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "oesophagitis",
+      "parts": [
+        {
+          "surface": "oesophag",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chondroma",
+      "parts": [
+        {
+          "surface": "chondr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "mastopexy",
+      "parts": [
+        {
+          "surface": "masto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ascariasis",
+      "parts": [
+        {
+          "surface": "ascar",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "urethrocele",
+      "parts": [
+        {
+          "surface": "urethro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "xerodermia",
+      "parts": [
+        {
+          "surface": "dermia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pachydermatous",
+      "parts": [
+        {
+          "surface": "dermatous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "archegonium",
+      "parts": [
+        {
+          "surface": "gonium",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prognathic",
+      "parts": [
+        {
+          "surface": "gnathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tonometry",
+      "parts": [
+        {
+          "surface": "tono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "multinomial",
+      "parts": [
+        {
+          "surface": "nomial",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "merozoite",
+      "parts": [
+        {
+          "surface": "zoite",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zooerastia",
+      "parts": [
+        {
+          "surface": "erastia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "zooerasty",
+      "parts": [
+        {
+          "surface": "erasty",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "valvotomy",
+      "parts": [
+        {
+          "surface": "valvo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acephalia",
+      "parts": [
+        {
+          "surface": "cephalia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "valvulotomy",
+      "parts": [
+        {
+          "surface": "valvulo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "varicocele",
+      "parts": [
+        {
+          "surface": "varico",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "omphalocele",
+      "parts": [
+        {
+          "surface": "omphalo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "splenitis",
+      "parts": [
+        {
+          "surface": "splen",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "odontology",
+      "parts": [
+        {
+          "surface": "odonto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pneumatophore",
+      "parts": [
+        {
+          "surface": "pneumato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "paraphrenia",
+      "parts": [
+        {
+          "surface": "phrenia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aeolotropic",
+      "parts": [
+        {
+          "surface": "tropic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "rhodolite",
+      "parts": [
+        {
+          "surface": "rhodo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "oneiromancer",
+      "parts": [
+        {
+          "surface": "oneiro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "stomatopod",
+      "parts": [
+        {
+          "surface": "stomato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "thaumatolatry",
+      "parts": [
+        {
+          "surface": "thaumato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ophiolatry",
+      "parts": [
+        {
+          "surface": "ophio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "aortitis",
+      "parts": [
+        {
+          "surface": "aort",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "iconolatry",
+      "parts": [
+        {
+          "surface": "icono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ankylotic",
+      "parts": [
+        {
+          "surface": "ankyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "spondylarthritis",
+      "parts": [
+        {
+          "surface": "arthr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "phytophagic",
+      "parts": [
+        {
+          "surface": "phagic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "calorifacient",
+      "parts": [
+        {
+          "surface": "facient",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chondrify",
+      "parts": [
+        {
+          "surface": "chondri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cephalitis",
+      "parts": [
+        {
+          "surface": "cephal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pleurodont",
+      "parts": [
+        {
+          "surface": "pleur",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dictyosome",
+      "parts": [
+        {
+          "surface": "dictyo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gangliocyte",
+      "parts": [
+        {
+          "surface": "ganglio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "galactocele",
+      "parts": [
+        {
+          "surface": "galacto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "myringoplasty",
+      "parts": [
+        {
+          "surface": "myringo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anthracosis",
+      "parts": [
+        {
+          "surface": "anthrac",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amygdalotomy",
+      "parts": [
+        {
+          "surface": "amygdalo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "esophagoscope",
+      "parts": [
+        {
+          "surface": "esophago",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "scapulohumeral",
+      "parts": [
+        {
+          "surface": "scapulo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "scatophagy",
+      "parts": [
+        {
+          "surface": "scato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "viscometry",
+      "parts": [
+        {
+          "surface": "visco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "selenolatry",
+      "parts": [
+        {
+          "surface": "seleno",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "topolatry",
+      "parts": [
+        {
+          "surface": "topo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amylolysis",
+      "parts": [
+        {
+          "surface": "amylo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gnathion",
+      "parts": [
+        {
+          "surface": "gnath",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "onychosis",
+      "parts": [
+        {
+          "surface": "onych",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acapnic",
+      "parts": [
+        {
+          "surface": "capnic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "colpocele",
+      "parts": [
+        {
+          "surface": "colpo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dactylomegaly",
+      "parts": [
+        {
+          "surface": "dactylo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "icterogenic",
+      "parts": [
+        {
+          "surface": "ictero",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "foetometry",
+      "parts": [
+        {
+          "surface": "foeto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "myringectomy",
+      "parts": [
+        {
+          "surface": "myring",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "homosexual",
+      "parts": [
+        {
+          "surface": "sexual",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "universe",
+      "parts": [
+        {
+          "surface": "verse",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "septillion",
+      "parts": [
+        {
+          "surface": "illion",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "parapraxis",
+      "parts": [
+        {
+          "surface": "praxis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "enteritis",
+      "parts": [
+        {
+          "surface": "enter",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "neolithic",
+      "parts": [
+        {
+          "surface": "lithic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "propane",
+      "parts": [
+        {
+          "surface": "prop",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "allotrope",
+      "parts": [
+        {
+          "surface": "trope",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cyanide",
+      "parts": [
+        {
+          "surface": "cyan",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amylase",
+      "parts": [
+        {
+          "surface": "amyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "synaesthesia",
+      "parts": [
+        {
+          "surface": "aesthesia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "antiferromagnetism",
+      "parts": [
+        {
+          "surface": "antiferro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "isothermic",
+      "parts": [
+        {
+          "surface": "thermic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "saponin",
+      "parts": [
+        {
+          "surface": "sapon",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amygdalin",
+      "parts": [
+        {
+          "surface": "amygdal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "photic",
+      "parts": [
+        {
+          "surface": "phot",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "plumbous",
+      "parts": [
+        {
+          "surface": "plumb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dynamometer",
+      "parts": [
+        {
+          "surface": "dynamo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "duodenal",
+      "parts": [
+        {
+          "surface": "duoden",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "podiatry",
+      "parts": [
+        {
+          "surface": "iatry",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "fluorosis",
+      "parts": [
+        {
+          "surface": "fluor",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chiromantic",
+      "parts": [
+        {
+          "surface": "mantic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aspergillosis",
+      "parts": [
+        {
+          "surface": "aspergill",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "aerogramme",
+      "parts": [
+        {
+          "surface": "gramme",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pancreatin",
+      "parts": [
+        {
+          "surface": "pancreat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "haematemesis",
+      "parts": [
+        {
+          "surface": "haemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "metrorrhagia",
+      "parts": [
+        {
+          "surface": "rrhagia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tympanitis",
+      "parts": [
+        {
+          "surface": "tympan",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "thenal",
+      "parts": [
+        {
+          "surface": "then",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "astomatous",
+      "parts": [
+        {
+          "surface": "stomatous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "decrypt",
+      "parts": [
+        {
+          "surface": "crypt",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lithic",
+      "parts": [
+        {
+          "surface": "lith",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "dermatome",
+      "parts": [
+        {
+          "surface": "derma",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "blastoma",
+      "parts": [
+        {
+          "surface": "blast",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "abdominal",
+      "parts": [
+        {
+          "surface": "abdomin",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acarine",
+      "parts": [
+        {
+          "surface": "acar",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "actinide",
+      "parts": [
+        {
+          "surface": "actin",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "adenine",
+      "parts": [
+        {
+          "surface": "aden",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "agronomy",
+      "parts": [
+        {
+          "surface": "agro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "allotropic",
+      "parts": [
+        {
+          "surface": "tropic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "amebic",
+      "parts": [
+        {
+          "surface": "ameb",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amelogenesis",
+      "parts": [
+        {
+          "surface": "amelo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anaesthesia",
+      "parts": [
+        {
+          "surface": "aesthesia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ankylosis",
+      "parts": [
+        {
+          "surface": "ankyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anonym",
+      "parts": [
+        {
+          "surface": "onym",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "anthracite",
+      "parts": [
+        {
+          "surface": "anthrac",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "antonym",
+      "parts": [
+        {
+          "surface": "onym",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aortic",
+      "parts": [
+        {
+          "surface": "aort",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "apocarpous",
+      "parts": [
+        {
+          "surface": "carpous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arthritis",
+      "parts": [
+        {
+          "surface": "arthr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bacteriostatic",
+      "parts": [
+        {
+          "surface": "static",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "barite",
+      "parts": [
+        {
+          "surface": "bar",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bicorn",
+      "parts": [
+        {
+          "surface": "corn",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "binomial",
+      "parts": [
+        {
+          "surface": "nomial",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bionomics",
+      "parts": [
+        {
+          "surface": "nomics",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "brachypterous",
+      "parts": [
+        {
+          "surface": "pterous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "calcium",
+      "parts": [
+        {
+          "surface": "calc",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cataphoresis",
+      "parts": [
+        {
+          "surface": "phoresis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cephalalgia",
+      "parts": [
+        {
+          "surface": "cephal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cholestasis",
+      "parts": [
+        {
+          "surface": "stasis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chondrin",
+      "parts": [
+        {
+          "surface": "chondr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chondrite",
+      "parts": [
+        {
+          "surface": "chondr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chronograph",
+      "parts": [
+        {
+          "surface": "chrono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chronometer",
+      "parts": [
+        {
+          "surface": "chrono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cosmogony",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cosmonaut",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cytokine",
+      "parts": [
+        {
+          "surface": "kine",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dendriform",
+      "parts": [
+        {
+          "surface": "dendr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "diploid",
+      "parts": [
+        {
+          "surface": "ploid",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dipterous",
+      "parts": [
+        {
+          "surface": "pterous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "dodecahedron",
+      "parts": [
+        {
+          "surface": "dodeca",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "efferent",
+      "parts": [
+        {
+          "surface": "fer",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "egocentric",
+      "parts": [
+        {
+          "surface": "centric",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "endoscopic",
+      "parts": [
+        {
+          "surface": "scopic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "epigastric",
+      "parts": [
+        {
+          "surface": "gastr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "equivalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gametocyte",
+      "parts": [
+        {
+          "surface": "gameto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gastric",
+      "parts": [
+        {
+          "surface": "gastr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "heliotrope",
+      "parts": [
+        {
+          "surface": "trope",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "heliotropism",
+      "parts": [
+        {
+          "surface": "tropism",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hematemesis",
+      "parts": [
+        {
+          "surface": "hemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hematin",
+      "parts": [
+        {
+          "surface": "hemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hematite",
+      "parts": [
+        {
+          "surface": "hemat",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hemostatic",
+      "parts": [
+        {
+          "surface": "static",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "heterogenous",
+      "parts": [
+        {
+          "surface": "genous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "heteroploid",
+      "parts": [
+        {
+          "surface": "ploid",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "heterozygous",
+      "parts": [
+        {
+          "surface": "zygous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "holonym",
+      "parts": [
+        {
+          "surface": "hol",
+          "role": "prefix"
+        },
+        {
+          "surface": "onym",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "homonym",
+      "parts": [
+        {
+          "surface": "onym",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "homozygous",
+      "parts": [
+        {
+          "surface": "zygous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypersplenism",
+      "parts": [
+        {
+          "surface": "splen",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hypophysis",
+      "parts": [
+        {
+          "surface": "physis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ichthyosaurus",
+      "parts": [
+        {
+          "surface": "ichthyo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "iconoclast",
+      "parts": [
+        {
+          "surface": "icono",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "isobar",
+      "parts": [
+        {
+          "surface": "bar",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "kinaesthesia",
+      "parts": [
+        {
+          "surface": "aesthesia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "laryngitis",
+      "parts": [
+        {
+          "surface": "laryng",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lymphocyte",
+      "parts": [
+        {
+          "surface": "lympho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "lymphokine",
+      "parts": [
+        {
+          "surface": "lympho",
+          "role": "prefix"
+        },
+        {
+          "surface": "kine",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lymphopoiesis",
+      "parts": [
+        {
+          "surface": "lympho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "megalomaniac",
+      "parts": [
+        {
+          "surface": "maniac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "megascopic",
+      "parts": [
+        {
+          "surface": "scopic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "melanin",
+      "parts": [
+        {
+          "surface": "melan",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "multivalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "nephoscope",
+      "parts": [
+        {
+          "surface": "nepho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "nephritis",
+      "parts": [
+        {
+          "surface": "nephr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "nymphomaniac",
+      "parts": [
+        {
+          "surface": "maniac",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "octad",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "octal",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "octangular",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        },
+        {
+          "surface": "angular",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pentavalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "peristome",
+      "parts": [
+        {
+          "surface": "stome",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "phycoerythrin",
+      "parts": [
+        {
+          "surface": "erythr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pleuralgia",
+      "parts": [
+        {
+          "surface": "pleur",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "polydactyl",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "polynomial",
+      "parts": [
+        {
+          "surface": "nomial",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prevalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychosis",
+      "parts": [
+        {
+          "surface": "psych",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pyrite",
+      "parts": [
+        {
+          "surface": "pyr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pyrolignic",
+      "parts": [
+        {
+          "surface": "lign",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "schizophrenia",
+      "parts": [
+        {
+          "surface": "schizo",
+          "role": "prefix"
+        },
+        {
+          "surface": "phrenia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spermatocyte",
+      "parts": [
+        {
+          "surface": "spermato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "spermatozoon",
+      "parts": [
+        {
+          "surface": "spermato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "splenic",
+      "parts": [
+        {
+          "surface": "splen",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "sporocarp",
+      "parts": [
+        {
+          "surface": "sporo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "stannite",
+      "parts": [
+        {
+          "surface": "stann",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "thrombolytic",
+      "parts": [
+        {
+          "surface": "lytic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "triangular",
+      "parts": [
+        {
+          "surface": "angular",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tricorn",
+      "parts": [
+        {
+          "surface": "corn",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tritium",
+      "parts": [
+        {
+          "surface": "trit",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "trophozoite",
+      "parts": [
+        {
+          "surface": "tropho",
+          "role": "prefix"
+        },
+        {
+          "surface": "zoite",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "troposphere",
+      "parts": [
+        {
+          "surface": "tropo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "univalent",
+      "parts": [
+        {
+          "surface": "valent",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "urethral",
+      "parts": [
+        {
+          "surface": "urethr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "varicose",
+      "parts": [
+        {
+          "surface": "varic",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acephalism",
+      "parts": [
+        {
+          "surface": "cephal",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "acephalous",
+      "parts": [
+        {
+          "surface": "cephalous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "adactylism",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "agromania",
+      "parts": [
+        {
+          "surface": "agro",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anthropomorphous",
+      "parts": [
+        {
+          "surface": "morphous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aphasia",
+      "parts": [
+        {
+          "surface": "phasia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "apterous",
+      "parts": [
+        {
+          "surface": "pterous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "archaeology",
+      "parts": [
+        {
+          "surface": "archaeo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "archeology",
+      "parts": [
+        {
+          "surface": "archeo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bacteriological",
+      "parts": [
+        {
+          "surface": "logical",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bicephalous",
+      "parts": [
+        {
+          "surface": "cephalous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bisexual",
+      "parts": [
+        {
+          "surface": "sexual",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "chronological",
+      "parts": [
+        {
+          "surface": "chrono",
+          "role": "prefix"
+        },
+        {
+          "surface": "logical",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cosmographer",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        },
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cosmography",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cosmology",
+      "parts": [
+        {
+          "surface": "cosmo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "craniometry",
+      "parts": [
+        {
+          "surface": "cranio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "endothermic",
+      "parts": [
+        {
+          "surface": "thermic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ethnographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "exothermic",
+      "parts": [
+        {
+          "surface": "thermic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "foetology",
+      "parts": [
+        {
+          "surface": "foeto",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "geographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "gynecologist",
+      "parts": [
+        {
+          "surface": "gyneco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gynecology",
+      "parts": [
+        {
+          "surface": "gyneco",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "gynecomastia",
+      "parts": [
+        {
+          "surface": "gyneco",
+          "role": "prefix"
+        },
+        {
+          "surface": "mastia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "holistic",
+      "parts": [
+        {
+          "surface": "hol",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "homeothermic",
+      "parts": [
+        {
+          "surface": "thermic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hydropathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hypothermic",
+      "parts": [
+        {
+          "surface": "thermic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "isomorphous",
+      "parts": [
+        {
+          "surface": "morphous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lexicographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "mesolithic",
+      "parts": [
+        {
+          "surface": "lithic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "metamorphous",
+      "parts": [
+        {
+          "surface": "morphous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "myopathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ornithology",
+      "parts": [
+        {
+          "surface": "ornitho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "paleolithic",
+      "parts": [
+        {
+          "surface": "lithic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pansexual",
+      "parts": [
+        {
+          "surface": "sexual",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "parthenocarpy",
+      "parts": [
+        {
+          "surface": "partheno",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "physiological",
+      "parts": [
+        {
+          "surface": "logical",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "psychopathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "sociopathic",
+      "parts": [
+        {
+          "surface": "pathic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "spectroscopic",
+      "parts": [
+        {
+          "surface": "scopic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "tachycardia",
+      "parts": [
+        {
+          "surface": "tachy",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chondrule",
+      "parts": [
+        {
+          "surface": "chondr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cryesthesia",
+      "parts": [
+        {
+          "surface": "cry",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "diplococcus",
+      "parts": [
+        {
+          "surface": "diplo",
+          "role": "prefix"
+        },
+        {
+          "surface": "coccus",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pentangle",
+      "parts": [
+        {
+          "surface": "angle",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "photographic",
+      "parts": [
+        {
+          "surface": "graphic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "planographic",
+      "parts": [
+        {
+          "surface": "graphic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pneumococcus",
+      "parts": [
+        {
+          "surface": "coccus",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "prefix",
+      "parts": [
+        {
+          "surface": "fix",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "pterodactyl",
+      "parts": [
+        {
+          "surface": "dactyl",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "retrograde",
+      "parts": [
+        {
+          "surface": "grade",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "streptococcus",
+      "parts": [
+        {
+          "surface": "coccus",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "taxidermy",
+      "parts": [
+        {
+          "surface": "taxi",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "triangle",
+      "parts": [
+        {
+          "surface": "angle",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "choreographic",
+      "parts": [
+        {
+          "surface": "graphic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "agoraphobic",
+      "parts": [
+        {
+          "surface": "agora",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ankyloglossia",
+      "parts": [
+        {
+          "surface": "ankylo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chromaesthesia",
+      "parts": [
+        {
+          "surface": "aesthesia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "lithuresis",
+      "parts": [
+        {
+          "surface": "lith",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "mutafacient",
+      "parts": [
+        {
+          "surface": "facient",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ornithopter",
+      "parts": [
+        {
+          "surface": "ornitho",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "quadrangular",
+      "parts": [
+        {
+          "surface": "angular",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "quadrillion",
+      "parts": [
+        {
+          "surface": "illion",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "quadruped",
+      "parts": [
+        {
+          "surface": "ped",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "natriuresis",
+      "parts": [
+        {
+          "surface": "natr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pornographer",
+      "parts": [
+        {
+          "surface": "grapher",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "acanthocytosis",
+      "parts": [
+        {
+          "surface": "sis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "aerodontalgia",
+      "parts": [
+        {
+          "surface": "odont",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "alphanumerical",
+      "parts": [
+        {
+          "surface": "alpha",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "amniocentesis",
+      "parts": [
+        {
+          "surface": "amnio",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "apotheosis",
+      "parts": [
+        {
+          "surface": "sis",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "arccosecant",
+      "parts": [
+        {
+          "surface": "arc",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "arccotangent",
+      "parts": [
+        {
+          "surface": "arc",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "atopognosia",
+      "parts": [
+        {
+          "surface": "topo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "bacterioid",
+      "parts": [
+        {
+          "surface": "bacter",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "balletomane",
+      "parts": [
+        {
+          "surface": "mane",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bibliotheca",
+      "parts": [
+        {
+          "surface": "theca",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "bilirubin",
+      "parts": [
+        {
+          "surface": "rub",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cenotaph",
+      "parts": [
+        {
+          "surface": "taph",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "centime",
+      "parts": [
+        {
+          "surface": "cent",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "centriole",
+      "parts": [
+        {
+          "surface": "centri",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "chaetognath",
+      "parts": [
+        {
+          "surface": "gnath",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cirriped",
+      "parts": [
+        {
+          "surface": "ped",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "cranberry",
+      "parts": [
+        {
+          "surface": "cran",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "demagogue",
+      "parts": [
+        {
+          "surface": "dem",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "eolithic",
+      "parts": [
+        {
+          "surface": "lith",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "estrone",
+      "parts": [
+        {
+          "surface": "one",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "hippocampus",
+      "parts": [
+        {
+          "surface": "hippo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hippodrome",
+      "parts": [
+        {
+          "surface": "hippo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hydrargyrum",
+      "parts": [
+        {
+          "surface": "hydr",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hypoxia",
+      "parts": [
+        {
+          "surface": "ox",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "idiot",
+      "parts": [
+        {
+          "surface": "ot",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "isotopic",
+      "parts": [
+        {
+          "surface": "topic",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "laryngismus",
+      "parts": [
+        {
+          "surface": "laryng",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "megohm",
+      "parts": [
+        {
+          "surface": "meg",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "method",
+      "parts": [
+        {
+          "surface": "hod",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "methyltestosterone",
+      "parts": [
+        {
+          "surface": "methyl",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "mollify",
+      "parts": [
+        {
+          "surface": "moll",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "octuple",
+      "parts": [
+        {
+          "surface": "oct",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "onomatopoeia",
+      "parts": [
+        {
+          "surface": "onomato",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "oophorosalpingectomy",
+      "parts": [
+        {
+          "surface": "salping",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "opisthognathous",
+      "parts": [
+        {
+          "surface": "gnathous",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oviduct",
+      "parts": [
+        {
+          "surface": "duct",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "oxide",
+      "parts": [
+        {
+          "surface": "ox",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "paraesthesia",
+      "parts": [
+        {
+          "surface": "par",
+          "role": "prefix"
+        },
+        {
+          "surface": "aesthesia",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "parenthetical",
+      "parts": [
+        {
+          "surface": "par",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "parvovirus",
+      "parts": [
+        {
+          "surface": "parvo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "pleurisy",
+      "parts": [
+        {
+          "surface": "pleur",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "proxemics",
+      "parts": [
+        {
+          "surface": "prox",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "psychiatric",
+      "parts": [
+        {
+          "surface": "psych",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "quintessence",
+      "parts": [
+        {
+          "surface": "quint",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ridley",
+      "parts": [
+        {
+          "surface": "ley",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "servomechanism",
+      "parts": [
+        {
+          "surface": "servo",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "staphylococcus",
+      "parts": [
+        {
+          "surface": "coccus",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "theurgy",
+      "parts": [
+        {
+          "surface": "urgy",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "unnilquadium",
+      "parts": [
+        {
+          "surface": "nil",
+          "role": "prefix"
+        },
+        {
+          "surface": "quad",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "unquestionably",
+      "parts": [
+        {
+          "surface": "ably",
+          "role": "suffix"
+        }
+      ]
+    },
+    {
+      "word": "ununquadium",
+      "parts": [
+        {
+          "surface": "quad",
+          "role": "prefix"
+        }
+      ]
+    }
+  ]
+}

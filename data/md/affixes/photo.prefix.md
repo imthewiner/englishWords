@@ -9,11 +9,16 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | photocopy | noun |  | **photo** + copy |
+| photograph | verb |  | **photo** + graph |
+| photosphere | noun |  | **photo** + sphere |
+| photometric | adj |  | **photo** + metric |
+| photography | noun |  | **photo** + graphy |
+| photographic | adj |  | **photo** + graphic |
 | photocathode | noun |  | **photo** + cathode |
 | photogravure | noun |  | **photo** + gravure |
 | photomontage | noun |  | **photo** + montage |
@@ -22,6 +27,7 @@
 | photoelectron | noun |  | **photo** + electron |
 | photochemical | adj |  | **photo** + chemical |
 | photoemissive | adj |  | **photo** + emissive |
+| cytophotometer | noun |  | cyto + **photo** + meter |
 | photosensitive | adj |  | **photo** + sensitive |
 | photosensitize | verb |  | **photo** + sensitize |
 | photochemistry | noun |  | **photo** + chemistry |

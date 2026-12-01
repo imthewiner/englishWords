@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | downy | adj |  | **down** + y |
-| downcast | adj |  | **down** + cast |
-| downpour | noun |  | **down** + pour |
 | downlike | adj |  | **down** + like |
 | downward | adj |  | **down** + ward |
 | downwards | adj |  | **down** + wards |

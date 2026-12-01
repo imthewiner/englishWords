@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | paleography | noun |  | **paleo** + graphy |
 | paleocortex | noun |  | **paleo** + cortex |
+| paleolithic | name |  | **paleo** + lithic |
 | paleobotany | noun |  | **paleo** + botany |
 | paleographer | noun |  | **paleo** + grapher |
 | paleogeology | noun |  | **paleo** + geology |

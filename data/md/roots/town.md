@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,6 @@
 | townee | noun |  | **town** + ee |
 | townie | noun |  | **town** + ie |
 | township | noun |  | **town** + ship |
-| townsman | noun |  | **town** + s + man |
 | crosstown | adj |  | cross + **town** |
 | townsfolk | noun |  | **town** + s + folk |
 | hometown | noun |  | home + **town** |

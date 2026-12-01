@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | haematocele | noun |  | **haemato** + cele |
 | haematogenic | adj |  | **haemato** + genic |
 | haematolysis | noun |  | **haemato** + lysis |
-| haematopoiesis | noun |  | **haemato** + poiesis |
 | haematopoietic | adj |  | **haemato** + poietic |
 
 ## 证据原文

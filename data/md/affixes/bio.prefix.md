@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,10 @@
 | biotype | noun |  | **bio** + type |
 | biochip | noun |  | **bio** + chip |
 | bioassay | noun |  | **bio** + assay |
+| biogenous | adj |  | **bio** + genous |
 | biopiracy | noun |  | **bio** + piracy |
+| bionomics | noun |  | **bio** + nomics |
+| biosphere | noun |  | **bio** + sphere |
 | bioweapon | noun |  | **bio** + weapon |
 | bioattack | noun |  | **bio** + attack |
 | bioethics | noun |  | **bio** + ethics |

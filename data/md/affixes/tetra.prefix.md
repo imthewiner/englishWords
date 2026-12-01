@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | tetraspore | noun |  | **tetra** + spore |
 | tetrameter | noun |  | **tetra** + meter |
+| tetravalent | adj |  | **tetra** + valent |
+| tetramerous | adj |  | **tetra** + merous |
 | tetrametric | adj |  | **tetra** + metric |
 | tetrahalide | noun |  | **tetra** + halide |
 | tetrachloride | noun |  | **tetra** + chloride |

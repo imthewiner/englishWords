@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| anthropomorphic | adj |  | **anthropo** + morphic |
+| anthropogenesis | noun |  | **anthropo** + genesis |
 | anthropophagite | noun |  | **anthropo** + phagite |
+| anthropocentrism | noun |  | **anthropo** + centrism |
 | anthropomorphise | verb |  | **anthropo** + morph + ise |
 | anthropomorphize | verb |  | **anthropo** + morph + ize |
 

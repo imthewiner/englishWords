@@ -14,15 +14,13 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（30）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monomer | noun |  | **mono** + m + er |
-| monopoly | noun |  | **mono** + poly |
 | monorail | n. | 单轨铁路 | **mono** + rail |
 | monolith | noun |  | **mono** + lith |
-| monogram | noun |  | **mono** + gram |
 | monocarp | noun |  | **mono** + carp |
 | monogamy | noun |  | **mono** + gamy |
 | monologue | n. | 独白 | **mono** + log + ue |
@@ -41,13 +39,6 @@
 | antimonopoly | adj |  | anti + **mono** + poly |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
-| monoploid | adj |  | **mono** + ploid |
-| monophony | noun |  | **mono** + phony |
-| monochrome | noun |  | **mono** + chrome |
-| monotheist | noun |  | **mono** + theist |
-| monovalent | adj |  | **mono** + valent |
-| monoplegia | noun |  | **mono** + plegia |
-| monoclinal | adj |  | **mono** + clinal |
 
 ## 证据原文
 

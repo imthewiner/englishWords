@@ -9,14 +9,23 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| monopoly | noun |  | **mono** + poly |
+| monogram | noun |  | **mono** + gram |
 | monotype | noun |  | **mono** + type |
 | monoplane | adj |  | **mono** + plane |
+| monoploid | adj |  | **mono** + ploid |
+| monophony | noun |  | **mono** + phony |
 | monotypic |  |  | **mono** + typic |
 | monophonic | adj |  | **mono** + phon + ic |
+| monochrome | noun |  | **mono** + chrome |
+| monotheist | noun |  | **mono** + theist |
+| monovalent | adj |  | **mono** + valent |
+| monoplegia | noun |  | **mono** + plegia |
+| monoclinal | adj |  | **mono** + clinal |
 | monohybrid | noun |  | **mono** + hybrid |
 | monotheism | noun |  | **mono** + theism |
 | monoatomic | adj |  | **mono** + atomic |

@@ -25,11 +25,11 @@
 | pathetic | adj |  | **path** + et + ic |
 | pathless | adj |  | **path** + less |
 | pathology | n. | 病理学 | **path** + o + log + y |
-| pathetically | adv |  | **path** + et + ic + ally |
-| telepathy | n. | 心灵感应 | tele + **path** + y |
 | osteopath | noun |  | osteo + **path** |
 | sociopath | noun |  | socio + **path** |
 | homeopath | noun |  | homeo + **path** |
+| pathetically | adv |  | **path** + et + ic + ally |
+| telepathy | n. | 心灵感应 | tele + **path** + y |
 
 ## 证据原文
 

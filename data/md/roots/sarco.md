@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | sarcomere | noun |  | **sarco** + mere |
 | sarcosome | noun |  | **sarco** + some |
-| sarcoplasm | noun |  | **sarco** + plasm |
 | sarcostyle | noun |  | **sarco** + style |
 
 ## 证据原文

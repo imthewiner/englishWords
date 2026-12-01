@@ -17,8 +17,8 @@
 | homophone | noun |  | homo + **phone** |
 | xylophone | noun |  | xylo + **phone** |
 | phonebook | noun |  | **phone** + book |
-| interphone | noun |  | inter + **phone** |
 | radiophone | noun |  | radio + **phone** |
+| interphone | noun |  | inter + **phone** |
 
 ## 证据原文
 

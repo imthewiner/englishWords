@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（59）
+## 相关单词（61）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | forewing | noun |  | **fore** + wing |
 | forewarn | verb |  | **fore** + warn |
 | foretaste | verb |  | **fore** + taste |
+| forestage | noun |  | **fore** + stage |
 | foretoken | noun |  | **fore** + token |
 | forestall | verb |  | **fore** + stall |
 | foreclose | verb |  | **fore** + close |
@@ -64,6 +65,7 @@
 | foreperson | noun |  | **fore** + person |
 | forerunner | noun |  | **fore** + runner |
 | forecaster | noun |  | **fore** + cast + er |
+| forethought | noun |  | **fore** + thought |
 | foresighted | adj |  | **fore** + sight + ed |
 | foreshorten | verb |  | **fore** + shorten |
 | forequarter | noun |  | **fore** + quarter |

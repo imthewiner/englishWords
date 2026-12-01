@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sociopath | noun |  | **socio** + path |
+| sociopathic | adj |  | **socio** + pathic |
 | sociobiology | noun |  | **socio** + biology |
 | sociocultural | adj |  | **socio** + cultural |
 | sociobiologist | noun |  | **socio** + biologist |

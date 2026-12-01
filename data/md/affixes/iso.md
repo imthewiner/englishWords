@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | isothermic | adj |  | **iso** + thermic |
 | isometropia | noun |  | **iso** + metr + opia |
 | isoantibody | noun |  | **iso** + antibody |
+| isomorphous | adj |  | **iso** + morphous |
 | isobutylene | noun |  | **iso** + butylene |
 | isopropanol | noun |  | **iso** + propanol |
 | isobilateral | adj |  | **iso** + bilateral |

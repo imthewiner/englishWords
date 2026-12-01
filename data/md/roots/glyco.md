@@ -9,12 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | glycolysis | noun |  | **glyco** + lysis |
-| glycogenesis | noun |  | **glyco** + genesis |
 
 ## 证据原文
 

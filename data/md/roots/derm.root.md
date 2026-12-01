@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | epidermal | adj |  | epi + **derm** + al |
 | mesodermal | adj |  | meso + **derm** + al |
 | pachydermal | adj |  | pachy + **derm** + al |
-| taxidermy | noun |  | taxi + **derm** + y |
 
 ## 证据原文
 

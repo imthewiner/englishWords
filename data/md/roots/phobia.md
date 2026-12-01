@@ -27,8 +27,8 @@
 | acarophobia |  |  | acaro + **phobia** |
 | nyctophobia | noun |  | nycto + **phobia** |
 | phobophobia | noun |  | phobo + **phobia** |
-| ailurophobia | noun |  | ailuro + **phobia** |
 | entomophobia | noun |  | entomo + **phobia** |
+| ailurophobia | noun |  | ailuro + **phobia** |
 
 ## 证据原文
 

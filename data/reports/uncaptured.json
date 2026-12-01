@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 02:44:03",
+  "generated_at": "2026-12-02 03:04:29",
   "db": "data/db/etymology.db",
   "master_total": 68251,
   "words_published": 18808,
@@ -330,5 +330,5 @@
     "publishable_not_published": 10,
     "unaccounted": 0
   },
-  "elapsed_sec": 6.2
+  "elapsed_sec": 6.7
 }

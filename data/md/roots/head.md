@@ -31,6 +31,7 @@
 | headache | noun |  | **head** + ache |
 | headband | noun |  | **head** + band |
 | headwind | noun |  | **head** + wind |
+| sheepshead | noun |  | sheep + s + **head** |
 | subheading | noun |  | sub + **head** + ing |
 | bulkhead | noun |  | bulk + **head** |
 | bitthead | noun |  | bitt + **head** |
@@ -45,7 +46,6 @@
 | beachhead | noun |  | beach + **head** |
 | headcount | noun |  | **head** + count |
 | thickhead | noun |  | thick + **head** |
-| sheepshead | noun |  | sheep + s + **head** |
 | bridgehead | noun |  | bridge + **head** |
 | showerhead | noun |  | shower + **head** |
 | headstream | noun |  | **head** + stream |

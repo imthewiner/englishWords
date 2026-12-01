@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | prototype | noun |  | **proto** + type |
 | protozoon | noun |  | **proto** + zoon |
 | protology | noun |  | **proto** + logy |
-| protoplasm | noun |  | **proto** + plasm |
 
 ## 证据原文
 

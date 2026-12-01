@@ -1,0 +1,9645 @@
+{
+  "count": 964,
+  "words": [
+    {
+      "word": "allograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "digraph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "stenograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mon",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phonograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polymer",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "orthographic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "telemetry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tele",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astrology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astrometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "telecast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tele",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allomorph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polysemantic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperthermia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "therm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "allomorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polyphone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megacycle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mega",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "autoregulation",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polybutene",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "normothermia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "therm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "microseism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "electrograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monocracy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "adman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cowman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monomania",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "geomancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "geo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pantropical",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pan",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polyploid",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polyphony",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monoamine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monocline",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "prospect",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spect",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autotroph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "biomedicine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "geotropism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "geo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monocycle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "coalman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "biform",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "form",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microphage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ametria",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metr",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aback",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "back",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "forecast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cast",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "retrovirus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "virus",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hexahedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hedron",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "homophone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phone",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "behold",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hold",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "overcast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cast",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "complex",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plex",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "underlie",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lie",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "uphold",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hold",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "withdraw",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "draw",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "upcast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cast",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "trustworthy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "trust",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "glycolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "glyco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "decameter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "decimeter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "subway",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "way",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "decagram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gram",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "endogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryptology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crypto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "icosahedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hedron",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mycologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "prototype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "proto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "away",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "way",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pentagon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "penta",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ecologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "telescope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tele",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "agate",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gate",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "inside",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "side",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "phenotype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pheno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "forehead",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "ontogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "onto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "photogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "photo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "foremost",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fore",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "agenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "goatee",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "goat",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autobus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "midway",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "way",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "withhold",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hold",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "electrolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "electro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "classy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "class",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anagram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gram",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "newel",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "new",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "antinomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nomy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hexameter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "orthoclase",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ortho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "plagioclase",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plagio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "oligoclase",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oligo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pathogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "patho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homeless",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "home",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hemopoiesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poiesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "airing",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "air",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "working",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "work",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "perimeter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "upward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ward",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "misspeak",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "speak",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "dysthymia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thymia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "fielder",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "field",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megalith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mega",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "township",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "town",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "belie",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lie",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "histology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "histo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cytoplasm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plasm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pseudopod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pseudo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "biometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "osteopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "orthoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ortho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "objector",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "object",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ethnocentrism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centrism",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "outward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ward",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "zoophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "zoophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "xerography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tetralogy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tetra",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "necrology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "necro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cyanogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyano",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "atrophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "trophy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pathogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "patho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dyspnea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pnea",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mysophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "heady",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homeward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "home",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "blameworthy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blame",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "inward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ward",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pyromania",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mania",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pentode",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pent",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gynogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "homeopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homeo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bigamous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gamous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "zygomorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morphic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "euphony",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phony",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "superman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "encephalopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "encephalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "audiology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "audio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "blastoderm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blasto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phonology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "heliopause",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "helio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rhabdomancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "rhabdo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectoplasm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plasm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tomography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthroposophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "synchrotron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "synchro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haemophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hemophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hearty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "heart",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "centromere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "exosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "halophile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phile",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chloroplast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chloro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "neuritis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neur",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "embody",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "body",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "diamagnetic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "magnetic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "paramagnetic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "magnetic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "zoophagous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phagous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "epigenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "zymogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zymo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zymology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zymo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "immunogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "immuno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "jejunostomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "jejuno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "merman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "endoderm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fluoroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fluoro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gastroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gastro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neoplasm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plasm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "spectroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spectro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "stereoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "stereo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rhinorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "rhino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myalgia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "algia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "radioscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "radio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rhinoscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "rhino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dystrophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "trophy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "egomania",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mania",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "technocracy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "techno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "apnea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pnea",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "foreword",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "word",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "radiology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "radio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "subhead",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "holotype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "holo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astrocyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myelocyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myelo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ethnologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "spectrometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spectro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "protozoon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "proto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ideograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "holozoic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "holo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cytologic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cytogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "dimorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morphic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "necropolis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "necro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ecologic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "xenogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "digenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "geophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "geo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chloramine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "amine",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "liposome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lipo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "diamine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "amine",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "preterist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "preter",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "autogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "teratogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "terato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bloodmobile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blood",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "diol",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ol",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chromophore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chromo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "newness",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "new",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "diaphone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phone",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "ionosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "blameless",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blame",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "keratosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerat",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "abdominoplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "abdomino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megalopolis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "megalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "metagenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polygenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "forefoot",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "foot",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "osteology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "endocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectotherm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "therm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "photometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "photo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "unman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "man",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "aquanaut",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aqua",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "saprophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sapro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "blooded",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blood",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "echoic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "echo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "telomere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "telo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polyoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polyuria",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperpnea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pnea",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autosome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haemophilic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tetrapod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tetra",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "paleography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "spirometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spiro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gainer",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gain",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "miscast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cast",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "synchroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "synchro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homewards",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "home",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chlorophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chloro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "saprozoic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sapro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "morphogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "radiolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "radio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gainful",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gain",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "halophil",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phil",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "angiogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "decahedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hedron",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "sociometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "socio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "arthroplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "arthro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "actinomycete",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "actino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "inmate",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mate",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "teratology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "terato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "macrocephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "audiometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "audio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "objectification",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "object",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "triplex",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plex",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chirography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "osteoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microtome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "icosahedral",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hedral",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "centrosome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "headship",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "blameable",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blame",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hysteroscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hystero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "alalia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lalia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tomograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "neophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "haematology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryptobiosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crypto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allometric",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metric",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "thermometric",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metric",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "bathymetry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bathy",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ideography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "lithomancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "litho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "unperson",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "person",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hierolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hiero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "adenovirus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "virus",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "thermography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pseudomonad",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "monad",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cytochrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chrome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "unbar",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bar",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "retinopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "retino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nonlegal",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "legal",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyelography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypsometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hypso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "diarchy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "archy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "actinolite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "actino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sarcomere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "brachycephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "actinometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "actino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acrophony",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phony",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "microsome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gainly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gain",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "arthropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "arthro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "osteophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lithophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "litho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cyanophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyano",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryptophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crypto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "immunogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "immuno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "upbound",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bound",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hierocracy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hiero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homophile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phile",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "heliolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "helio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "algophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hysterotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hystero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neurogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypopnea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pnea",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "endogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haemopoiesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poiesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "enteropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "entero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mysophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "nephrolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nephro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cybernaut",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyber",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thermograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cardiopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anemometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anemo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rheologic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "gravimetry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gravi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hematogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myeloblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myelo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chromogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chromo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "psychogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "headlike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "iridotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "irido",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "oosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "gastroscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gastro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "paracentesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "encephalocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "encephalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "necrolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "necro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "counterblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blast",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "bibliolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "biblio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ureterocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "uretero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "arthromere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "arthro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megalosaur",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "megalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrometric",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metric",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "downlike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "down",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chondrosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "lymphadenitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lymph",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sideward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "side",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sidewards",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "side",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "palmlike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "palm",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "iridocyclitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "irido",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "barograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "workwear",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "work",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sheepish",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sheep",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "laryngotracheobronchitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bronchitis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "phenoplast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pheno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microbar",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bar",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "angiosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "panic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pan",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rhinoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "rhino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "micrometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "disproof",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "proof",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cataphyll",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phyll",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hemophilic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "karyoplasm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plasm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zymolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zymo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "perilymph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lymph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "keratoplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "osteolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "endoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acardia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthophilous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthophagous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phagous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "haematocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hematocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xerophile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phile",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "blameful",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blame",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "carpophore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "carpo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tetraspore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spore",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "lactogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lacto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cacogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "enterostomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "entero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "trichrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chrome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "enterotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "entero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chromoplast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chromo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "karyolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "karyo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bichrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chrome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "quadrasonic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sonic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "headful",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neurosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "echogram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "echo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tetrametric",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metric",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "neuromotor",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "motor",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "otologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "understock",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "stock",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polyose",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dyschezia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chezia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "heliotype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "helio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phytologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pleurocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pleuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allogamous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gamous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "astrolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pseudocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pseudo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mismate",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mate",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "jejunoileitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "jejuno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cystolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cysto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "endogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "opalesce",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "opal",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megalocyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "megalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haematogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "carpospore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spore",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "haematogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "agamous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gamous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "seedman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "seed",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "blastocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blasto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "interphone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phone",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "arthrospore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spore",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "epimorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morphic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "karyolymph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lymph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "aerophilic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "haemogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "keratoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "keratoscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "keratocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "glossoptosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ptosis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "aerophile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phile",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "oxycephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "haematolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hematolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mycophagy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phagy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "myosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "androgenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "planography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "lactogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lacto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nanocephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "nephroptosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ptosis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "phytophilous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "towner",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "town",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "keratoderma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kerato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "enteroptosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ptosis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "palaeology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "palaeo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "quadrisonic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sonic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypnogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypnophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "rhinotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "rhino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "holophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "holo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "leukoderma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "leuko",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "inpour",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pour",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "synchroflash",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "flash",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "sarcosome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aerophilous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tracheobronchitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bronchitis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "autogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "rhabdosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cryophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "blastomycete",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "blasto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "endozoic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "echolike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "echo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lymphuria",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lymph",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xylophone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phone",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "however",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ever",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "octagon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "octa",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cynophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "awkward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ward",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "gymnosophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gymno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "airborne",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "air",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "yesteryear",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "year",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mammography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "abiotrophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "trophy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "electrolyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "electro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "quadriceps",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "quadri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "opalescent",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "opal",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "plutocratic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cratic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pediatrics",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ped",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "froward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pteridophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pterido",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombocytosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "atherogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "technophobe",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "techno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "econometric",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metric",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "enologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "oenologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "phycology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phyco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "scaphocephaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cephaly",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "damnatory",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "damn",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megapode",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mega",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "octopod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "octo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "kymograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "allelomorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morphic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "myxovirus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "virus",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "bacteriostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bacterio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phragmocone",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cone",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "entomophilous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chlorhexidine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hex",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thromboplastin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pseudocyesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pseudo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acrodont",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "odont",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cheliferous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ferous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "underslung",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "under",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "carcinosarcoma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarcoma",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "underhung",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "under",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "underbred",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "under",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dekagram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gram",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "xanthomonad",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "monad",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chlamydospore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spore",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "acidophilous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "somatogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "somato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chiralgia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "algia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "gainsay",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "say",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "nullification",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "null",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "honeysuckle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "honey",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cyberpunk",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyber",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nympholepsy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nympho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bardolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bard",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "solidification",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "solid",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cybersex",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sex",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "prodrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "drome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hexad",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hex",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thromb",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pedicab",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cab",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cyclostyle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "style",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pseudopodium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pseudo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hectoliter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "liter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "underlip",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mastalgia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "algia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "osteoclast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "osteo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "spinmeister",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meister",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "trichloroethylene",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ethylene",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "medicolegal",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "legal",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "streptolysin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lysin",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "astrodome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "rectocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "recto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "extradural",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dural",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tunaburger",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tuna",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "taxability",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tax",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "minisub",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sub",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "quinquefoliate",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "foliate",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "amentaceous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ament",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "abdominovesical",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "vesical",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "bathyal",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bathy",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microbat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "undertide",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "under",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "binful",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bin",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cardiospasm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spasm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mandibulofacial",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "facial",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "oleophilic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "counterplan",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plan",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "gyroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "outage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "out",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "decagon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "deca",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "trigon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "logorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "macrophage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "macro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dislike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "like",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "theocracy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "theo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "triode",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acrogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "acro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ethnology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ethno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "isogon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "iso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fibroblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fibro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cytology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "triose",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "offing",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "off",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "godless",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "god",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "outing",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "out",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "menopause",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "poster",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "post",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dysuria",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dys",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "postal",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "post",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "isometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "iso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nonage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "age",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "supersonic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sonic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "myology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aerology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "colitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "col",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neuropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zoophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zoo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chiromancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chiro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperopia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "palmistry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "palm",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neurogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "periscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "peri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thermostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thermo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "amenorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zymosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zym",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "exogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "exo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesoderm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectoderm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ecto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fetoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "feto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "otoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryolite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haemostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aerolite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lipoid",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xerophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "xero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ecto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xeroderma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "xero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sexless",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sex",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "angioplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "angio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyromancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyroscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pyrostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pyro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xenolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "xeno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "psychopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "psycho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dysgenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dys",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "psychogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "psycho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "allo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aeronaut",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "exocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "exo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydromancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hydro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hydro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epizoic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epiphyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hexapod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hexa",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "allo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "overtax",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tax",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hydro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "midmost",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mid",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "allo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zoolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zoo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "halophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "halo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epicarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "adenopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "adeno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gynophore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gyno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hemolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hemo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "exogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "exo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lipemia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neuroblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hypoblast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hypo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "psychometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "psycho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "angiopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "angio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cytoplast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thermometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thermo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lipless",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "uropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "uro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "liplike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anabiosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ana",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "urolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "uro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "supertax",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tax",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mesotron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "idiolatry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "idio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "moblike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mob",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fetology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "feto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chirology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chiro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acrosome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "acro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "oospore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spore",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cacogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "caco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "amyotrophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hodoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hodo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "menorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epizoon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neuroplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "overlip",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "urocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "uro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "metamere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meta",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lipectomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectozoon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ecto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cytogeny",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "exogen",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "exo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "syncarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "syn",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "vasovasostomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "vaso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "paleolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "paleo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fetoscopy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "feto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mycophage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "pachyderma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pachy",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "adenomegaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "adeno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "paleology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "paleo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aerophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "angiocarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "angio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "algometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "algo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "vasotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "vaso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fetometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "feto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "patrikin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kin",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "matrikin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kin",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "godlike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "god",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acrophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "acrophobic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "amelogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "arthropod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "arthro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "autoplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "auto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bacteriolysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bacterio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bacteriostatic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bacterio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "barometer",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "binary",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bin",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "carcinogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "carcino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chromosome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chromo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "classical",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "class",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cyclothymia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyclo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cystocele",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cysto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectomorph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "egocentrism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centrism",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "endogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "enterolith",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "entero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epidermal",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "derm",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epidiascope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dia",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "forewoman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fore",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haloform",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "form",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "heliotrope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "helio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "isogram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gram",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "isotherm",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "therm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "karyotype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "karyo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "leukocyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "leuko",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "leukorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "leuko",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "megalomaniac",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "megalo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesomorph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "metritis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metr",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microcyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "microscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "micro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monogamous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "monogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myometritis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metr",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "necrobiosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "necro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neuralgia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neur",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nymphomaniac",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nympho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "octahedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "octa",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "onward",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ward",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pentad",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pent",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phlebotomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phlebo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phylogenesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polygamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polyhedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "saprolite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sapro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sarcostyle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sarco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "scleroderma",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sclero",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "somatotype",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "somato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "technocrat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "techno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "teratogenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "terato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tetrahedron",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tetra",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thermosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombocyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombolytic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "trigram",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gram",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "troposphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "xanthophyll",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "xantho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "xenophobic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "acromegaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "acro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acropolis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "acro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "agromania",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mania",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "aircraftsman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "aircraft",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anatomy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ana",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anisogamous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gamous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "antho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropomorphous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anthropo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "antibiosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "anti",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astronaut",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "bacteriological",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "bacterio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "belike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "like",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cardiomegaly",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "catalepsy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cata",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "catalysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cata",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chlorosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chlor",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "clansman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "clan",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cosmography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cracksman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crack",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryonic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryonics",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cryo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "decapod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "deca",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dermatologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "dextrocardia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "dialysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dia",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "diplegia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plegia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "ecology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "eco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "enology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "eno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "entomology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "entomo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "headsman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "head",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hemiplegia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plegia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hemostat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hemo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hexagon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hexa",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homophobe",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hydro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperaemia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperemesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperemia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ideology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ideo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "idiocy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "idio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "idiopathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "idio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "inwards",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "wards",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "isogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "iso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "isopod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "iso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "kinsman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kin",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "kinswoman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "kin",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lexicology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lexico",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "macrocytosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "macro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mastitis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mast",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "misally",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mis",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mobocracy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mob",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "multiplex",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plex",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "mycology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "necromancy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "necro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neophyte",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nephropathy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nephro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neurology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neuro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "oenology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oeno",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ontology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "onto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "otology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "otoplasty",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "otorrhea",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "paralysis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "para",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "parapodium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "para",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "patriarchy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "archy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pericarp",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "peri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "perigon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "peri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "peristyle",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "peri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "physiology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "physio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "plutocrat",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crat",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "protology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "proto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "psychopathic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "psycho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "seedsman",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "seed",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sociology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "socio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "spectroscopic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "spectro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sublet",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sub",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tachycardia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "tetragon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tetra",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "theogony",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "theo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "theology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "theo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "theosophy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "theo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thrombopenia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "thrombo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "trilogy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tripod",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ununhexium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hex",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ununpentium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pent",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "zymase",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "zym",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "anesthesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "esthesia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "basophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "basophilic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "catalogue",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cata",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "crossbred",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cross",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "endothelium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "endo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epilogue",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epithelium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "epi",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hemin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hem",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hypertonia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hypoesthesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "esthesia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypotonia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hypo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ideologue",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ideo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mesothelium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meso",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "myotonia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "myo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "oncologist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "perithelium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "peri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "retrograde",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "retro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "streptococcus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "strepto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "synesthesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "esthesia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "triennial",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tri",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "choreograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "choreography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chlorothiazide",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chloro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chromesthesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "esthesia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "decile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ile",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "downtrodden",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "down",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hydrochlorothiazide",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chloro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hypesthesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "esthesia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "orthopter",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ortho",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "palindrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "drome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "streptomycin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "strepto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "aquiferous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ferous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cacophonous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "caco",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cryptobiotic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "crypto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dysarthria",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dys",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dyskinesia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dys",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "dysphonia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dys",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "homophonous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hypernymy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hyper",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyponymy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "hypo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lipomatosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lip",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "macrobiotic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "macro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "macroglossia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "macro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "neomycin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "neo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "polemist",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ist",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "pornography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graphy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "quadruplex",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "plex",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "acanthocytosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyto",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "acarophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "amniocentesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "anthropophagite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phagite",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "apogamy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gamy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "apotheosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "theo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "architect",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tect",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "aristocratic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cratic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "arthrodesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "arthro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "atmosphere",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sphere",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "blastocoel",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "coel",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "bradycardia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cardia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "calciferous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ferous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "calcifugous",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "fugous",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "caliculus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ulus",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "calyculus",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ulus",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "carnage",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "carn",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "chaetodon",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "odon",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "chloroquine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "chloro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "contort",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tort",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "crackleware",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ware",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cranium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "um",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "cyclorama",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "cyclo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "cymograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "decade",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "dec",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "ectopia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ec",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "epizootic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "otic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "eugenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "febrile",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "febr",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fervor",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ferv",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "fervour",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ferv",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "gesture",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "gest",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "haematopoietic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "haemato",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hemianopsia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "an",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "holocaust",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "caust",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hominoid",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "homin",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "horoscope",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "scope",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "hypocapnia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "capn",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "idiosyncrasy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "syn",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "leporid",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lepor",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lorazepam",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "lor",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "lymphography",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ography",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "metropolis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "metro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "minocycline",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mino",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mucin",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "muc",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "mutagenic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "genic",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "navy",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "nav",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "nyctophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "odometer",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "meter",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "oligospermia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "oligo",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "orology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "logy",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "oviform",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "form",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "paedophilia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "philia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "phobophobia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "phobia",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "piscary",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "pisc",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "podlike",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "like",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "prosthodontics",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "odont",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "siderite",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sider",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "sporotrichosis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "sporotrich",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "stylopodium",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "podium",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "subocular",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "ocul",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "teliospore",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "telio",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "tetracaine",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tetra",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "thoracocentesis",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "centesis",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "trigonometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "trigono",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "velodrome",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "drome",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "logomania",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mania",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "underway",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "way",
+          "suffix"
+        ]
+      ]
+    }
+  ]
+}

@@ -18,6 +18,7 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | autocrat | n. | 独裁者 | auto + **crat** |
+| democrat | noun |  | demo + **crat** |
 | plutocrat | noun |  | pluto + **crat** |
 | democratic | adj |  | demo + **crat** + ic |
 | autocratic | adj |  | auto + **crat** + ic |
@@ -26,7 +27,6 @@
 | democratise | verb |  | demo + **crat** + ise |
 | autocratically | adv |  | auto + **crat** + ic + ally |
 | democratisation | noun |  | demo + **crat** + isation |
-| democrat | noun |  | demo + **crat** |
 | democracy | n. | 民主；民主制 | demo + **crac** + y |
 | monocracy |  |  | mono + **crac** + y |
 | bureaucratic | adj |  | bureau + **crat** + ic |

@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | stereoscope | noun |  | **stereo** + scope |
-| stereophony | noun |  | **stereo** + phony |
-| stereophonic | adj |  | **stereo** + phonic |
 
 ## 证据原文
 

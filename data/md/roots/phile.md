@@ -17,8 +17,8 @@
 | homophile | adj |  | homo + **phile** |
 | xerophile | noun |  | xero + **phile** |
 | aerophile | noun |  | aero + **phile** |
-| anglophile | adj |  | anglo + **phile** |
 | technophile | noun |  | techno + **phile** |
+| anglophile | adj |  | anglo + **phile** |
 | myrmecophile | noun |  | myrmeco + **phile** |
 
 ## 证据原文

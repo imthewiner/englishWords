@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cyberart | noun |  | **cyber** + art |
 | cybersex | noun |  | **cyber** + sex |
 | cyberwar | noun |  | **cyber** + war |
+| cyberphobia | noun |  | **cyber** + phobia |
+| cybernation | noun |  | **cyber** + nation |
 
 ## 证据原文
 

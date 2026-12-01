@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hyponymy | noun |  | **hypo** + nymy |
 | hypoblast | noun |  | **hypo** + blast |
 | hypotonia | noun |  | **hypo** + tonia |
-| hypothermic | adj |  | **hypo** + thermic |
 
 ## 证据原文
 

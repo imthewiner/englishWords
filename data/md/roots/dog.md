@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | dogfish | noun |  | **dog** + fish |
 | dogsled | noun |  | **dog** + sled |
 | doghouse | noun |  | **dog** + house |
-| dogsbody | noun |  | **dog** + s + body |
 | watchdog | noun |  | watch + **dog** |
 | sheepdog | noun |  | sheep + **dog** |
 

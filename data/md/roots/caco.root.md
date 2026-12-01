@@ -9,14 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cacogenic | adj |  | **caco** + genic |
 | cacophonous | adj |  | **caco** + phonous |
-| cacography | noun |  | **caco** + graphy |
-| cacophonic | adj |  | **caco** + phonic |
 
 ## 证据原文
 

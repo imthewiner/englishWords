@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| osteopath | noun |  | **osteo** + path |
+| osteologist | noun |  | **osteo** + logist |
+| osteoclasis | noun |  | **osteo** + clasis |
 | osteomalacia | noun |  | **osteo** + malacia |
 | osteosarcoma | noun |  | **osteo** + sarcoma |
 | osteoblastoma | noun |  | **osteo** + blastoma |

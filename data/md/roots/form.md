@@ -29,6 +29,8 @@
 | oviform | adj |  | ovi + **form** |
 | informal | adj. | 非正式的；日常的 | in + **form** + al |
 | reniform | adj |  | re + ni + **form** |
+| variform | adj |  | vari + **form** |
+| iodoform | noun |  | iodo + **form** |
 | formless | adj |  | **form** + less |
 | haloform | noun |  | halo + **form** |
 | transform | v. | 转变；改造 | trans + **form** |
@@ -36,9 +38,12 @@
 | cordiform | adj |  | cor + di + **form** |
 | disciform | adj |  | dis + ci + **form** |
 | formation | noun |  | **form** + ation |
+| bromoform | noun |  | bromo + **form** |
 | formative | adj |  | **form** + ative |
 | multiform | adj |  | multi + **form** |
 | informant | noun |  | in + **form** + ant |
+| fluoroform | noun |  | fluoro + **form** |
+| chloroform | verb |  | chloro + **form** |
 | formlessly | adv |  | **form** + less + ly |
 | informally | adv |  | in + **form** + al + ly |
 | performing | verb |  | per + **form** + ing |
@@ -51,11 +56,6 @@
 | transformable | adj |  | trans + **form** + able |
 | uninformative | adj |  | un + in + **form** + ative |
 | misinformation | noun |  | mis + in + **form** + ation |
-| variform | adj |  | vari + **form** |
-| iodoform | noun |  | iodo + **form** |
-| bromoform | noun |  | bromo + **form** |
-| fluoroform | noun |  | fluoro + **form** |
-| chloroform | verb |  | chloro + **form** |
 
 ## 证据原文
 

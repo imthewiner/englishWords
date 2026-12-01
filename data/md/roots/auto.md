@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（26）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,12 +34,7 @@
 | autoplasty | noun |  | **auto** + plasty |
 | autoregulation | noun |  | **auto** + reg + u + lat + ion |
 | autocrat | n. | 独裁者 | **auto** + crat |
-| autograph | noun |  | **auto** + graph |
-| autolytic | adj |  | **auto** + lytic |
 | automaker | noun |  | **auto** + maker |
-| autogamous | adj |  | **auto** + gamous |
-| autotrophic | adj |  | **auto** + trophic |
-| autogenesis | noun |  | **auto** + genesis |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 | semiautobiographical | adj |  | semi + **auto** + biographical |
 

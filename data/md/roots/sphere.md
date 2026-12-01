@@ -26,9 +26,9 @@
 | bathysphere | noun |  | bathy + **sphere** |
 | heliosphere | noun |  | helio + **sphere** |
 | troposphere | noun |  | tropo + **sphere** |
-| thermosphere | noun |  | thermo + **sphere** |
 | blastosphere | noun |  | blasto + **sphere** |
 | chromosphere | noun |  | chromo + **sphere** |
+| thermosphere | noun |  | thermo + **sphere** |
 | magnetosphere | noun |  | magneto + **sphere** |
 
 ## 证据原文

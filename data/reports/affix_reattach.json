@@ -1,0 +1,367 @@
+{
+  "generated_at": "2026-12-02 03:02:52",
+  "dry_run": false,
+  "words": 18808,
+  "reattach_words": 256,
+  "reattach_parts": 259,
+  "by_role": {
+    "prefix": 259
+  },
+  "candidate_words": 1220,
+  "skipped_words": 964,
+  "skipped_sample": [
+    {
+      "word": "allograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "digraph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "stenograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "monism",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "mon",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "phonograph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polymer",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "orthographic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "graph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "telemetry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tele",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astrology",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "astrometry",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "astro",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "telecast",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "tele",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "allomorph",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "polysemantic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "poly",
+          "prefix"
+        ]
+      ]
+    },
+    {
+      "word": "hyperthermia",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "therm",
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "word": "allomorphic",
+      "reason": "moving would drop root / demote head",
+      "cands": [
+        [
+          "morph",
+          "suffix"
+        ]
+      ]
+    }
+  ],
+  "review_words": 645,
+  "review_parts": 656,
+  "plan_sample": [
+    {
+      "word": "monopoly",
+      "word_id": 402,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "mono",
+          "from": "mono",
+          "to": "mono.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "autograph",
+      "word_id": 467,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "auto",
+          "from": "auto",
+          "to": "auto.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "telegram",
+      "word_id": 487,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "tele",
+          "from": "tele",
+          "to": "tele.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "polygraph",
+      "word_id": 544,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "poly",
+          "from": "poly",
+          "to": "poly.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "polymorph",
+      "word_id": 546,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "poly",
+          "from": "poly",
+          "to": "poly.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "democrat",
+      "word_id": 670,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "demo",
+          "from": "demo",
+          "to": "demo.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "photograph",
+      "word_id": 1260,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "photo",
+          "from": "photo",
+          "to": "photo.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "anthropomorphic",
+      "word_id": 1293,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "anthropo",
+          "from": "anthropo",
+          "to": "anthropo.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "ontogenesis",
+      "word_id": 1304,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "onto",
+          "from": "onto",
+          "to": "onto.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cardiologist",
+      "word_id": 1317,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "cardio",
+          "from": "cardio",
+          "to": "cardio.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "hologram",
+      "word_id": 1394,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "holo",
+          "from": "holo",
+          "to": "holo.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "cryptogram",
+      "word_id": 1398,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "crypto",
+          "from": "crypto",
+          "to": "crypto.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "technophile",
+      "word_id": 1408,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "techno",
+          "from": "techno",
+          "to": "techno.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "downcast",
+      "word_id": 1460,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "down",
+          "from": "down",
+          "to": "down.prefix",
+          "role": "prefix"
+        }
+      ]
+    },
+    {
+      "word": "heliogram",
+      "word_id": 1479,
+      "moves": [
+        {
+          "seq": 0,
+          "surface": "helio",
+          "from": "helio",
+          "to": "helio.prefix",
+          "role": "prefix"
+        }
+      ]
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261202-030252-pre-reattach",
+  "applied_words": 256,
+  "applied_parts": 259,
+  "words_after": 18808
+}

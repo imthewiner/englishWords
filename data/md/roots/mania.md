@@ -17,11 +17,11 @@
 | pyromania | noun |  | pyro + **mania** |
 | agromania |  |  | agro + **mania** |
 | logomania | noun |  | logo + **mania** |
-| nymphomania | noun |  | nympho + **mania** |
 | necromania | noun |  | necro + **mania** |
-| dipsomania | noun |  | dipso + **mania** |
 | bibliomania | noun |  | biblio + **mania** |
 | megalomania | noun |  | megalo + **mania** |
+| nymphomania | noun |  | nympho + **mania** |
+| dipsomania | noun |  | dipso + **mania** |
 | onomatomania | noun |  | onomato + **mania** |
 
 ## 证据原文

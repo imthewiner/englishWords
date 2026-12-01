@@ -11,11 +11,10 @@
 ## 复核回滚：kaikki compound 名单
 
 - 名单：`etymology_templates` name∈{compound,com}，master 内 4,237 词
-- 已发布命中（英语自由词复合）：**430 条 → 退回 draft**，`note=compound_not_root_family`；`words` 18,815 → 18,385
-- 当前切分形态：两自由词直拼 352 条、词缀型 78 条
-- 未撤：拉丁/希腊词源层复合 15 条（`adopt=ad+optō` 这类不是自由词拼接）
-- 无模板但形如自由词直拼：1,189 条，只出清单 `_work/compound_no_template.json`，未自动撤
-- 回滚后未收录复跑：`no_morpheme` 102、`structure_fail` 3,956
+- 已发布命中：英语 compound 模板 **423（2.25%）** + 拉丁/希腊词源层复合 15 = **438（2.33%）**
+- 首轮撤 430 条，复核发现 404 条是早期已发布（越界），已恢复 403；另恢复 20 条词缀型；净回滚 6 条纯自由词复合，留 draft
+- `words` 18,815 → **18,808**；`note=compound_not_root_family` 只留 6 条
+- 无模板且严格双自由词：1,040 → 严格口径 319（316 在历史侧、本轮 3）；只出清单，未自动撤
 
 ## 任务 1：structure_fail 3,294 逐项定位（入池时，DXK-73 口径）
 

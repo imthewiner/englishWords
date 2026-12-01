@@ -9,17 +9,15 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | arthropod | noun |  | **arthro** + pod |
 | arthromere | noun |  | **arthro** + mere |
-| arthrogram | noun |  | **arthro** + gram |
 | arthropathy | noun |  | **arthro** + pathy |
 | arthrodesis | noun |  | **arthro** + desis |
 | arthroplasty | noun |  | **arthro** + plasty |
-| arthrography | noun |  | **arthro** + graphy |
 
 ## 证据原文
 

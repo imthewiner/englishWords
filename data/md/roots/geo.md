@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（12）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,10 +26,6 @@
 | geotropism | noun |  | **geo** + tro + p + ism |
 | geology | n. | 地质学 | **geo** + log + y |
 | geography | n. | 地理学 | **geo** + graph + y |
-| geophagia | noun |  | **geo** + phagia |
-| geosphere | noun |  | **geo** + sphere |
-| geometric | adj |  | **geo** + metric |
-| geographer | noun |  | **geo** + grapher |
 | biogeography | noun |  | bio + **geo** + graph + y |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | allogamous |  |  | **allo** + gamous |
 | allogeneic |  |  | **allo** + gene + ic |
 | allotropic | adj |  | **allo** + tropic |
+| allophonic | adj |  | **allo** + phonic |
 | allotropism | noun |  | **allo** + tropism |
 | allochronic |  |  | **allo** + chronic |
 | alloantibody |  |  | **allo** + antibody |

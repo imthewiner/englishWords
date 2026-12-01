@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,6 @@
 | hydrometry | noun |  | **hydro** + metry |
 | hydrophyte | noun |  | **hydro** + phyte |
 | hydropathy | noun |  | **hydro** + pathy |
-| hydropathic | adj |  | **hydro** + pathic |
-| hydrophilic | adj |  | **hydro** + philic |
 | magnetohydrodynamics | noun |  | magneto + **hydro** + dynamics |
 
 ## 证据原文

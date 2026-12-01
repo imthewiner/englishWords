@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,7 +17,6 @@
 | homology | noun |  | **homo** + logy |
 | homophobe | noun |  | **homo** + phobe |
 | homophonous | adj |  | **homo** + phonous |
-| homophony | noun |  | **homo** + phony |
 
 ## 证据原文
 

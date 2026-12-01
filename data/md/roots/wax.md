@@ -15,8 +15,8 @@
 | --- | --- | --- | --- |
 | waxen | adj |  | **wax** + en |
 | waxlike | adj |  | **wax** + like |
-| earwax | noun |  | ear + **wax** |
 | beeswax | noun |  | bee + s + **wax** |
+| earwax | noun |  | ear + **wax** |
 
 ## 证据原文
 

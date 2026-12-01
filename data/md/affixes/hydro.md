@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | hydrography | noun |  | **hydro** + graphy |
 | hydrothorax | noun |  | **hydro** + thorax |
 | hydrometric | adj |  | **hydro** + metric |
+| hydropathic | adj |  | **hydro** + pathic |
+| hydrophilic | adj |  | **hydro** + philic |
 | hydrocolloid | noun |  | **hydro** + colloid |
 | hydrostatics | noun |  | **hydro** + statics |
 | hydrochloride | noun |  | **hydro** + chloride |

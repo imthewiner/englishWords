@@ -9,14 +9,13 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bacteriostat | noun |  | **bacterio** + stat |
 | bacteriolysis | noun |  | **bacterio** + lysis |
 | bacteriostatic | adj |  | **bacterio** + static |
-| bacteriologist | noun |  | **bacterio** + logist |
 | bacteriological | adj |  | **bacterio** + logical |
 
 ## 证据原文

@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,8 +24,6 @@
 | pantropical | adj |  | **pan** + tro + p + ical |
 | pancake | verb |  | **pan** + cake |
 | pandemic | adj. | 大流行的；全球流行的 | **pan** + dem + ic |
-| pansexual | adj |  | **pan** + sexual |
-| pancytopenia | noun |  | **pan** + cyto + penia |
 
 ## 证据原文
 

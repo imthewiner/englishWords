@@ -19,8 +19,8 @@
 | autogamous | adj |  | auto + **gamous** |
 | allogamous |  |  | allo + **gamous** |
 | anisogamous | adj |  | aniso + **gamous** |
-| monogamousness | noun |  | mono + **gamous** + ness |
 | cryptogamous | adj |  | crypto + **gamous** |
+| monogamousness | noun |  | mono + **gamous** + ness |
 
 ## 证据原文
 

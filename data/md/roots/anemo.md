@@ -9,13 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（1）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | anemometry | noun |  | **anemo** + metry |
-| anemography | noun |  | **anemo** + graphy |
-| anemophilous | adj |  | **anemo** + philous |
 
 ## 证据原文
 

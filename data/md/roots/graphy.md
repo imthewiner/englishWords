@@ -34,15 +34,15 @@
 | lithography | noun |  | litho + **graphy** |
 | photography | noun |  | photo + **graphy** |
 | pornography | noun |  | porno + **graphy** |
-| thermography | noun |  | thermo + **graphy** |
-| choreography | noun |  | choreo + **graphy** |
-| seismography | noun |  | seismo + **graphy** |
 | physiography | noun |  | physio + **graphy** |
+| thermography | noun |  | thermo + **graphy** |
 | arthrography | noun |  | arthro + **graphy** |
 | lexicography | noun |  | lexico + **graphy** |
 | cryptography | noun |  | crypto + **graphy** |
+| choreography | noun |  | choreo + **graphy** |
 | arteriography | noun |  | arterio + **graphy** |
 | encephalography | noun |  | encephalo + **graphy** |
+| seismography | noun |  | seismo + **graphy** |
 | cholangiography | noun |  | cholangio + **graphy** |
 
 ## 证据原文
