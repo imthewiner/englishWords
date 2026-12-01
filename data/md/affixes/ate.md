@@ -12,7 +12,7 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（21）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | dedicate | v. | 奉献；致力于 | de + dic + **ate** |
 | regulate | v. | 调节；管理 | reg + ul + **ate** |
 | nominate | v. | 提名；任命 | nomin + **ate** |
-| aberrate |  |  | aberr + **ate** |
 | literate | adj |  | li + ter + **ate** |
 | automate | verb |  | auto + m + **ate** |
 | corporate | adj. | 公司的；法人的 | corp + or + **ate** |

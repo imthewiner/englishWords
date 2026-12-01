@@ -32,7 +32,6 @@
 
 - [nem](nem.md) — 
 - [ner](ner.md) — 
-- [nes](nes.md) — 
 - [nesse](nesse.md) — 
 - [nomin](nomin.md) — 名字
 - [norm](norm.md) — 

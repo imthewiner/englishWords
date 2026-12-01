@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（29）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,7 +34,6 @@
 | invention | noun |  | in + vent + **ion** |
 | provision | noun |  | pro + vis + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
-| aberration |  |  | aberr + **ation** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | deportation |  |  | de + port + **ation** |
 | deification | noun |  | de + i + fic + **ation** |

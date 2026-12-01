@@ -13,7 +13,7 @@
 3. 拉丁 con-
 4. 英语 con-
 
-## 相关单词（27）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,11 +28,9 @@
 | correct | adj./v. | 正确的；改正 | **cor** + rect |
 | collect | v. | 收集；收藏 | **col** + lect |
 | comment | n./v. | 评论；注释 | **com** + ment |
-| coyness | noun |  | **co** + y + nes + s |
 | convoke | verb |  | **con** + vok + e |
 | contract | n./v. | 合同；收缩 | **con** + tract |
 | congress | n. | 国会；代表大会 | **con** + gress |
-| coziness | noun |  | **co** + zi + nes + s |
 | construct | v. | 建造；构造 | **con** + struct |
 | container | noun |  | **con** + tain + er |
 | copolymer | noun |  | **co** + poly + m + er |

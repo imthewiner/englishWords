@@ -13,13 +13,12 @@
 3. 拉丁 regere
 4. 英语 -rect
 
-## 相关单词（11）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | regime | n. | 政权；制度 | **reg** + ime |
 | region | n. | 地区；区域 | **reg** + ion |
-| regent | noun |  | **reg** + ent |
 | regular | adj. | 规则的；常规的 | **reg** + ul + ar |
 | correct | adj./v. | 正确的；改正 | cor + **rect** |
 | regency | noun |  | **reg** + ency |

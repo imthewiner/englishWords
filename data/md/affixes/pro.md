@@ -13,7 +13,7 @@
 3. 拉丁 prō
 4. 英语 pro-
 
-## 相关单词（13）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,9 +27,6 @@
 | prospect | noun |  | **pro** + spect |
 | propeller | n. | 螺旋桨 | **pro** + pel + ler |
 | provision | noun |  | **pro** + vis + ion |
-| provident | adj |  | **pro** + vid + ent |
-| proneness | noun |  | **pro** + ne + nes + s |
-| providential | adj |  | **pro** + vid + ent + ial |
 
 ## 证据原文
 

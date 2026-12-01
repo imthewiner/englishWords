@@ -28,8 +28,3 @@
 
 来源：en.wikipedia.org / E · 社区·非官方 · 抓取于 2026-11-30
 
-## 以该字母开头的词根
-
-- [emp](emp.md) — 
-- [ent](ent.md) — 
-- [ers](ers.md) — 

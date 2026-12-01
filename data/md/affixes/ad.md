@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（18）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,10 +26,8 @@
 | assert | noun |  | **as** + ser + t |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
-| aptness | noun |  | **ap** + t + nes + s |
 | aliform | adj |  | **al** + i + form |
 | algology | noun |  | **al** + go + log + y |
-| aridness | noun |  | **ar** + id + nes + s |
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | adduction |  |  | **ad** + duct + ion |
 | assembler | noun |  | **as** + sem + bl + er |

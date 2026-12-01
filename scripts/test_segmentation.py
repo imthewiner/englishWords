@@ -25,10 +25,10 @@ DB = os.path.join(ROOT, "data", "db", "etymology.db")
 
 # word -> 期望片段串（raw segment，不清空）、期望 root、期望发布判定
 CASES = {
-    "abruptness": ("abrupt|ness", None, False),          # ness 必须是 suffix，无 root → 不发布
-    "abstemiousness": ("abstemious|ness", None, False),    # 不许出现 abs/nes 这类 root
+    "abruptness": ("abrupt|ness", None, False),           # ness 是 suffix，无 root → 不发布
+    "abstemiousness": ("abstemious|ness", None, False),   # 不许出现 abs/nes 这类 root
     "abandonment": ("a|bandon|ment", "bandon", True),
-    "abnormal": ("ab|norma|l", "norma", None),            # 切分必须正确；发布由残留阈值定
+    "abnormal": ("ab|norm|al", "norm", True),             # DP：norm + al，不再吃 norma 留 l
 }
 
 

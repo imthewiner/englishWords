@@ -13,7 +13,7 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（22）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,7 +35,6 @@
 | retrain | verb |  | **re** + tra + in |
 | retract | verb |  | **re** + tract |
 | reniform | adj |  | **re** + ni + form |
-| realness | noun |  | **re** + al + nes + s |
 | retrospect | noun |  | **re** + tro + spect |
 | remunerate | verb |  | **re** + mu + ner + ate |
 | remuneration | noun |  | **re** + mu + ner + ation |
