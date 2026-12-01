@@ -13,17 +13,56 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（7）
+## 相关单词（46）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monism | noun |  | mon + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | asterism | noun |  | aster + **ism** |
+| humanism | noun |  | human + **ism** |
+| actinism |  |  | actin + **ism** |
+| oneirism | noun |  | oneir + **ism** |
+| legalism | noun |  | legal + **ism** |
+| idealism | noun |  | ideal + **ism** |
+| totalism | noun |  | total + **ism** |
+| ergotism | noun |  | ergot + **ism** |
+| ruralism | noun |  | rural + **ism** |
+| totemism | noun |  | totem + **ism** |
+| demonism | noun |  | demon + **ism** |
+| cabalism | noun |  | cabal + **ism** |
+| mutualism | noun |  | mutual + **ism** |
+| occultism | noun |  | occult + **ism** |
+| racialism | noun |  | racial + **ism** |
+| verbalism | noun |  | verbal + **ism** |
+| amoralism | noun |  | amoral + **ism** |
+| sovietism | noun |  | soviet + **ism** |
+| rusticism | noun |  | rustic + **ism** |
 | microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | geotropism | noun |  | geo + tro + p + **ism** |
+| naturalism | noun |  | natural + **ism** |
+| pacificism | noun |  | pacific + **ism** |
+| popularism | noun |  | popular + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
+| agnosticism | noun |  | a + gnostic + **ism** |
+| orientalism | noun |  | oriental + **ism** |
+| ecumenicism | noun |  | ecumenic + **ism** |
+| parallelism | noun |  | parallel + **ism** |
+| maternalism | noun |  | maternal + **ism** |
+| communalism | noun |  | communal + **ism** |
+| southernism | noun |  | southern + **ism** |
+| reactionism | noun |  | reaction + **ism** |
+| syndactylism | noun |  | syn + dactyl + **ism** |
+| deviationism | noun |  | deviation + **ism** |
+| particularism | noun |  | particular + **ism** |
+| ornamentalism | noun |  | ornamental + **ism** |
+| revolutionism | noun |  | revolution + **ism** |
+| occidentalism | noun |  | occidental + **ism** |
+| separationism | noun |  | separation + **ism** |
+| fundamentalism | noun |  | fundamental + **ism** |
+| hypoadrenalism | noun |  | hypo + adrenal + **ism** |
+| supernaturalism | noun |  | supernatural + **ism** |
 
 ## 证据原文
 

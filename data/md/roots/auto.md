@@ -12,21 +12,34 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（12）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | auto | noun |  | **auto** |
+| autobus | noun |  | **auto** + bus |
 | automate | verb |  | **auto** + m + ate |
 | autonomy | n. | 自治；自主 | **auto** + nom + y |
+| autogamy | noun |  | **auto** + gamy |
+| autosome | noun |  | **auto** + some |
+| autotomy | noun |  | **auto** + tomy |
+| autogeny | noun |  | **auto** + geny |
 | automatic | adj. | 自动的 | **auto** + mat + ic |
 | autotroph | noun |  | **auto** + tro + ph |
+| autolatry | noun |  | **auto** + latry |
+| autogenic | adj |  | **auto** + genic |
+| autophyte | noun |  | **auto** + phyte |
 | autostrada | noun |  | **auto** + s + tra + da |
 | automobile | n. | 汽车 | **auto** + mobil + e |
 | autocratic | adj |  | **auto** + crat + ic |
 | autoregulation | noun |  | **auto** + reg + u + lat + ion |
 | autocrat | n. | 独裁者 | **auto** + crat |
 | autograph | noun |  | **auto** + graph |
+| autolytic | adj |  | **auto** + lytic |
+| autogamous | adj |  | **auto** + gamous |
+| autotrophic | adj |  | **auto** + trophic |
+| autogenesis | noun |  | **auto** + genesis |
+| autogenetic | adj |  | **auto** + genetic |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 
 ## 证据原文

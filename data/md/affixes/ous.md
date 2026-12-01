@@ -13,14 +13,24 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（5）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| odorous | adj |  | odor + **ous** |
+| bulbous | adj |  | bulb + **ous** |
+| amebous | adj |  | ameb + **ous** |
+| stannous | adj |  | stann + **ous** |
+| amoebous | adj |  | amoeb + **ous** |
+| mucinous | adj |  | mucin + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
+| fibrinous | adj |  | fibrin + **ous** |
+| acanthous |  |  | acanth + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
+| gluttonous | adj |  | glutton + **ous** |
+| acronymous |  |  | acronym + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 
 ## 证据原文

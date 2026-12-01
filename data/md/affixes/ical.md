@@ -9,12 +9,17 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| poetical | adj |  | poet + **ical** |
 | geological | adj |  | geo + log + **ical** |
 | pantropical | adj |  | pan + tro + p + **ical** |
+| dialectical | adj |  | dialect + **ical** |
+| monarchical | adj |  | monarch + **ical** |
+| brahminical | adj |  | brahmin + **ical** |
+| archangelical | adj |  | archangel + **ical** |
 
 ## 证据原文
 

@@ -30,12 +30,72 @@
 
 ## 以该字母开头的词根
 
+- [tacho](tacho.md) — 
+- [tail](tail.md) — 
+- [take](take.md) — 
+- [tap](tap.md) — 
+- [taste](taste.md) — 
+- [tear](tear.md) — 
+- [techno](techno.md) — 
+- [tedious](tedious.md) — 
 - [tele](tele.md) — 远；远方
+- [telo](telo.md) — 
+- [temporal](temporal.md) — 
+- [tempt](tempt.md) — 
+- [tempting](tempting.md) — 
 - [ten](ten.md) — 握住；保持
 - [ter](ter.md) — 
+- [terato](terato.md) — 
 - [terr](terr.md) — 土地；陆地
+- [territorial](territorial.md) — 
+- [tetr](tetr.md) — 
+- [tetra](tetra.md) — 
+- [tetracycline](tetracycline.md) — 
+- [theist](theist.md) — 
+- [therapist](therapist.md) — 
+- [therapy](therapy.md) — 
 - [therm](therm.md) — 温暖的；热
+- [thermal](thermal.md) — 
+- [thievish](thievish.md) — 
+- [think](think.md) — 
+- [thorax](thorax.md) — 
+- [thought](thought.md) — 
+- [thriftless](thriftless.md) — 
+- [thromb](thromb.md) — 
+- [thrombo](thrombo.md) — 
+- [throw](throw.md) — 
+- [thunder](thunder.md) — 
+- [thwart](thwart.md) — 
+- [thymia](thymia.md) — 
+- [token](token.md) — 
+- [toll](toll.md) — 
+- [tooth](tooth.md) — 
+- [tope](tope.md) — 
+- [total](total.md) — 
+- [totem](totem.md) — 
+- [tour](tour.md) — 
+- [town](town.md) — 
+- [toxin](toxin.md) — 
 - [tra](tra.md) — 
+- [tracheo](tracheo.md) — 
+- [track](track.md) — 
 - [tract](tract.md) — 拉；拖
+- [train](train.md) — 
+- [transfer](transfer.md) — 
 - [tre](tre.md) — 
+- [treat](treat.md) — 
+- [tree](tree.md) — 
 - [tro](tro.md) — 
+- [trophic](trophic.md) — 
+- [tropho](tropho.md) — 
+- [trophy](trophy.md) — 
+- [tropic](tropic.md) — 
+- [tropism](tropism.md) — 
+- [tropo](tropo.md) — 
+- [truck](truck.md) — 
+- [trust](trust.md) — 
+- [tumid](tumid.md) — 
+- [tune](tune.md) — 
+- [turn](turn.md) — 
+- [tusk](tusk.md) — 
+- [typic](typic.md) — 

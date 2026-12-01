@@ -9,10 +9,16 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| vulgarian | noun |  | vulgar + **ian** |
+| academician |  |  | academic + **ian** |
+| logistician | noun |  | logistic + **ian** |
+| catapultian | adj |  | catapult + **ian** |
+| geometrician | noun |  | geometric + **ian** |
+| arithmetician | noun |  | arithmetic + **ian** |
 
 ## 证据原文
 

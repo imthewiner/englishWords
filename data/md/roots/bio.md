@@ -13,13 +13,14 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | biotic | noun |  | **bio** + t + ic |
 | bionic | adj |  | **bio** + n + ic |
 | bionics | noun |  | **bio** + n + ics |
+| biometry | noun |  | **bio** + metry |
 | antibiotic | n. | 抗生素 | anti + **bio** + tic |
 | biomedical | adj |  | **bio** + me + dic + al |
 | biomedicine | noun |  | **bio** + me + dic + ine |
@@ -27,6 +28,7 @@
 | autobiography | n. | 自传 | auto + **bio** + graph + y |
 | biology | n. | 生物学 | **bio** + log + y |
 | biography | n. | 传记 | **bio** + graph + y |
+| biogenous | adj |  | **bio** + genous |
 | microbiologist | noun |  | micro + **bio** + log + ist |
 
 ## 证据原文

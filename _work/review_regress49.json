@@ -1,0 +1,276 @@
+{
+  "mode": "dry-run",
+  "proposals": 36,
+  "passed": 0,
+  "rejected": 36,
+  "reject_reasons": {
+    "可回填草稿 <2": 25,
+    "候选词形未在原文逐字出现": 11,
+    "与现有 entries 归一化后重名": 7,
+    "语言阶段未在原文明确": 2
+  },
+  "passed_detail": [],
+  "rejected_detail": [
+    {
+      "id": "ab",
+      "form": "ab-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino-",
+      "reasons": [
+        "候选词形 abdomino- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "ac-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "af",
+      "form": "af-",
+      "reasons": [
+        "候选词形 af- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ag",
+      "form": "ag-",
+      "reasons": [
+        "候选词形 ag- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "all-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "an-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "as",
+      "form": "as-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "at",
+      "form": "at-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "back",
+      "form": "back-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "basi",
+      "form": "basi-",
+      "reasons": [
+        "候选词形 basi- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "be",
+      "form": "be-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bel",
+      "form": "bel-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bili",
+      "form": "bili-",
+      "reasons": [
+        "候选词形 bili- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "brevi",
+      "form": "brevi-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "cen",
+      "form": "cen-",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "co",
+      "form": "co-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "contra",
+      "form": "contra-",
+      "reasons": [
+        "候选词形 contra- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "di",
+      "form": "di-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bl",
+      "form": "bl-",
+      "reasons": [
+        "候选词形 bl- 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ability",
+      "form": "-ability",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ably",
+      "form": "-ably",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "-ac",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "acy",
+      "form": "-acy",
+      "reasons": [
+        "候选词形 -acy 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ade",
+      "form": "-ade",
+      "reasons": [
+        "候选词形 -ade 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "age",
+      "form": "-age",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "-all",
+      "reasons": [
+        "候选词形 -all 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ally",
+      "form": "-ally",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "-an",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "and",
+      "form": "-and",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ant",
+      "form": "-ant",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ar",
+      "form": "-ar",
+      "reasons": [
+        "候选词形 -ar 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ard",
+      "form": "-ard",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "arian",
+      "form": "-arian",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ase",
+      "form": "-ase",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ast",
+      "form": "-ast",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    }
+  ]
+}

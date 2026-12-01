@@ -28,3 +28,21 @@
 
 来源：en.wikipedia.org / I · 社区·非官方 · 抓取于 2026-11-30
 
+## 以该字母开头的词根
+
+- [ichthyo](ichthyo.md) — 
+- [ideal](ideal.md) — 
+- [ification](ification.md) — 
+- [ile](ile.md) — 
+- [illusion](illusion.md) — 
+- [immoderate](immoderate.md) — 
+- [immortal](immortal.md) — 
+- [immuno](immuno.md) — 
+- [inefficacious](inefficacious.md) — 
+- [infra](infra.md) — 
+- [insect](insect.md) — 
+- [intellectual](intellectual.md) — 
+- [interpret](interpret.md) — 
+- [introvert](introvert.md) — 
+- [irid](irid.md) — 
+- [irido](irido.md) — 

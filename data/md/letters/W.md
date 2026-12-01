@@ -26,3 +26,22 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 
 来源：en.wikipedia.org / W · 社区·非官方 · 抓取于 2026-11-30
 
+## 以该字母开头的词根
+
+- [wail](wail.md) — 
+- [wake](wake.md) — 
+- [ward](ward.md) — 
+- [wards](wards.md) — 
+- [wax](wax.md) — 
+- [way](way.md) — 
+- [weapon](weapon.md) — 
+- [weave](weave.md) — 
+- [wholesome](wholesome.md) — 
+- [wild](wild.md) — 
+- [wind](wind.md) — 
+- [with](with.md) — 
+- [wood](wood.md) — 
+- [work](work.md) — 
+- [worth](worth.md) — 
+- [worthy](worthy.md) — 
+- [wretched](wretched.md) — 

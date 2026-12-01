@@ -9,10 +9,16 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| epitope | noun |  | **epi** + tope |
+| epicentre | verb |  | **epi** + centre |
+| epiphysis | noun |  | **epi** + physis |
+| epigenesis | noun |  | **epi** + genesis |
+| epimorphic | adj |  | **epi** + morphic |
+| epicyclical | adj |  | **epi** + cyclical |
 
 ## 证据原文
 

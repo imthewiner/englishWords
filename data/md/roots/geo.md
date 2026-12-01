@@ -15,17 +15,20 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（7）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | geoduck | noun |  | **geo** + duc + k |
 | geometry | n. | 几何学 | **geo** + metr + y |
 | geomancy | noun |  | **geo** + man + cy |
+| geophyte | noun |  | **geo** + phyte |
 | geological | adj |  | **geo** + log + ical |
 | geotropism | noun |  | **geo** + tro + p + ism |
 | geology | n. | 地质学 | **geo** + log + y |
 | geography | n. | 地理学 | **geo** + graph + y |
+| geophagia | noun |  | **geo** + phagia |
+| geosphere | noun |  | **geo** + sphere |
 
 ## 证据原文
 

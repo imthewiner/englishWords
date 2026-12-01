@@ -1,0 +1,23 @@
+# 前缀 eco
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（3）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| ecologic | adj |  | **eco** + logic |
+| ecologist | noun |  | **eco** + logist |
+| ecosystem | noun |  | **eco** + system |
+
+## 证据原文
+
+> （未抓取到）
+

@@ -1,0 +1,17 @@
+{
+  "project_id": "d3429c6d-8895-4348-82d9-e7fd2e03a00b",
+  "project_title": "englishWords",
+  "project_description": "收录所有英语单词的词根词缀",
+  "resources": [
+    {
+      "id": "3d654572-b458-4e16-83c0-7830f121261d",
+      "resource_type": "local_directory",
+      "resource_ref": {
+        "label": "englishWords",
+        "daemon_id": "019ff8dc-6bd2-7cfc-a982-77384eb019e5",
+        "local_path": "D:\\000data\\002amdyData\\000gitData\\englishWords",
+        "execution_mode": "in_place"
+      }
+    }
+  ]
+}

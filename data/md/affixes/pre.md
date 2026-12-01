@@ -13,16 +13,19 @@
 3. 拉丁 prae-
 4. 英语 pre-
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | prefer | v. | 更喜欢；宁可 | **pre** + fer |
 | predict | v. | 预测 | **pre** + dict |
 | prevent | v. | 阻止；预防 | **pre** + vent |
+| premolar | noun |  | **pre** + molar |
 | pretender | noun |  | **pre** + tend + er |
 | pretension | verb |  | **pre** + ten + sion |
+| prepossess | verb |  | **pre** + possess |
 | prescription | n. | 处方；规定 | **pre** + script + ion |
+| preordination | noun |  | **pre** + ordination |
 
 ## 证据原文
 

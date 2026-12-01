@@ -1,0 +1,29 @@
+# 词根 phobia
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（9）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| zoophobia | noun |  | zoo + **phobia** |
+| neophobia | noun |  | neo + **phobia** |
+| pyrophobia | noun |  | pyro + **phobia** |
+| mysophobia | noun |  | myso + **phobia** |
+| cryophobia | noun |  | cryo + **phobia** |
+| hydrophobia | noun |  | hydro + **phobia** |
+| cyberphobia | noun |  | cyber + **phobia** |
+| phonophobia | noun |  | phono + **phobia** |
+| hypnophobia | noun |  | hypno + **phobia** |
+
+## 证据原文
+
+> （未抓取到）
+

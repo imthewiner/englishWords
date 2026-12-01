@@ -26,3 +26,5 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 ## 以该字母开头的词根
 
 - [ject](ject.md) — 投；掷
+- [jejuno](jejuno.md) — 
+- [join](join.md) — 

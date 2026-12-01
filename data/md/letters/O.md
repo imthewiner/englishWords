@@ -30,5 +30,29 @@
 
 ## 以该字母开头的词根
 
+- [object](object.md) — 
+- [occidental](occidental.md) — 
+- [occult](occult.md) — 
+- [oct](oct.md) — 
+- [odd](odd.md) — 
+- [odont](odont.md) — 
+- [odor](odor.md) — 
+- [oecious](oecious.md) — 
+- [ol](ol.md) — 
+- [oligo](oligo.md) — 
+- [oneir](oneir.md) — 
+- [oneiro](oneiro.md) — 
+- [onto](onto.md) — 
 - [onym](onym.md) — 名字
+- [opal](opal.md) — 
+- [ophthalmo](ophthalmo.md) — 
+- [ordain](ordain.md) — 
+- [ordination](ordination.md) — 
+- [oriental](oriental.md) — 
+- [orientate](orientate.md) — 
+- [ornamental](ornamental.md) — 
+- [orphan](orphan.md) — 
 - [orth](orth.md) — 直的；正确的
+- [ortho](ortho.md) — 
+- [oscillo](oscillo.md) — 
+- [osteo](osteo.md) — 

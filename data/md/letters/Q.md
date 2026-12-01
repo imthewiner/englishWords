@@ -28,3 +28,8 @@
 
 来源：en.wikipedia.org / Q · 社区·非官方 · 抓取于 2026-11-30
 
+## 以该字母开头的词根
+
+- [quadra](quadra.md) — 
+- [quadri](quadri.md) — 
+- [question](question.md) — 

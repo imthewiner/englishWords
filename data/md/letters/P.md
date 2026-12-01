@@ -30,16 +30,117 @@
 
 ## 以该字母开头的词根
 
+- [pacific](pacific.md) — 
+- [pack](pack.md) — 
+- [palaeo](palaeo.md) — 
+- [pallium](pallium.md) — 
+- [palm](palm.md) — 
 - [pan](pan.md) — 全部；所有
+- [pancreat](pancreat.md) — 
+- [parallel](parallel.md) — 
+- [parliament](parliament.md) — 
+- [parous](parous.md) — 
+- [particular](particular.md) — 
 - [path](path.md) — 感受；痛苦
+- [pathic](pathic.md) — 
+- [patho](patho.md) — 
+- [pathogenic](pathogenic.md) — 
 - [patr](patr.md) — 父亲
+- [patron](patron.md) — 
+- [pay](pay.md) — 
 - [ped](ped.md) — 脚
+- [peer](peer.md) — 
 - [pel](pel.md) — 推；驱赶
+- [pellucid](pellucid.md) — 
+- [pent](pent.md) — 
+- [penta](penta.md) — 
+- [person](person.md) — 
+- [petal](petal.md) — 
+- [petition](petition.md) — 
+- [phagia](phagia.md) — 
+- [phagous](phagous.md) — 
+- [phagy](phagy.md) — 
+- [phasia](phasia.md) — 
+- [pheno](pheno.md) — 
 - [phil](phil.md) — 亲爱的；所爱的
+- [philatelic](philatelic.md) — 
+- [phile](phile.md) — 
+- [philia](philia.md) — 
+- [philiac](philiac.md) — 
+- [philic](philic.md) — 
+- [philism](philism.md) — 
+- [philous](philous.md) — 
+- [phlebo](phlebo.md) — 
+- [phobia](phobia.md) — 
+- [phobic](phobic.md) — 
 - [phon](phon.md) — 声音；话音
+- [phone](phone.md) — 
+- [phonic](phonic.md) — 
+- [phono](phono.md) — 
+- [phony](phony.md) — 
+- [phoresis](phoresis.md) — 
+- [photo](photo.md) — 
+- [phyll](phyll.md) — 
+- [physio](physio.md) — 
+- [physiology](physiology.md) — 
+- [physis](physis.md) — 
+- [pi](pi.md) — 
+- [pick](pick.md) — 
+- [piece](piece.md) — 
+- [pig](pig.md) — 
+- [pigmentation](pigmentation.md) — 
+- [pinnatifid](pinnatifid.md) — 
+- [placental](placental.md) — 
+- [plagio](plagio.md) — 
+- [plane](plane.md) — 
+- [plankton](plankton.md) — 
+- [plant](plant.md) — 
+- [plasia](plasia.md) — 
+- [plasm](plasm.md) — 
+- [plasma](plasma.md) — 
+- [plate](plate.md) — 
+- [play](play.md) — 
+- [pleasant](pleasant.md) — 
+- [pleasing](pleasing.md) — 
+- [plegia](plegia.md) — 
+- [plegic](plegic.md) — 
+- [pleuro](pleuro.md) — 
+- [plex](plex.md) — 
+- [ploid](ploid.md) — 
+- [pnea](pnea.md) — 
+- [poet](poet.md) — 
+- [poiesis](poiesis.md) — 
+- [point](point.md) — 
+- [poison](poison.md) — 
+- [polemic](polemic.md) — 
 - [poly](poly.md) — 多
+- [polymer](polymer.md) — 
+- [popular](popular.md) — 
 - [port](port.md) — 搬运；运送
 - [pos](pos.md) — 放置
+- [position](position.md) — 
+- [possess](possess.md) — 
+- [pour](pour.md) — 
+- [preach](preach.md) — 
+- [prefer](prefer.md) — 
 - [pres](pres.md) — 
+- [present](present.md) — 
+- [preter](preter.md) — 
+- [prevent](prevent.md) — 
+- [price](price.md) — 
+- [prick](prick.md) — 
+- [priest](priest.md) — 
+- [print](print.md) — 
+- [prism](prism.md) — 
+- [proct](proct.md) — 
+- [procto](procto.md) — 
+- [proof](proof.md) — 
+- [proto](proto.md) — 
+- [provision](provision.md) — 
 - [pseud](pseud.md) — 假的；虚假
+- [pseudo](pseudo.md) — 
 - [psych](psych.md) — 呼吸；灵魂
+- [public](public.md) — 
+- [puck](puck.md) — 
+- [purpose](purpose.md) — 
+- [purulent](purulent.md) — 

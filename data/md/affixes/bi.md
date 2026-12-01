@@ -13,7 +13,7 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（5）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,23 @@
 | biform | adj |  | **bi** + form |
 | bigram | noun |  | **bi** + gram |
 | bicycle | n. | 自行车 | **bi** + cycl + e |
+| bifilar | adj |  | **bi** + filar |
+| biprism | noun |  | **bi** + prism |
+| bizonal | adj |  | **bi** + zonal |
+| bivalent | adj |  | **bi** + valent |
+| bigamous | adj |  | **bi** + gamous |
+| biparous | adj |  | **bi** + parous |
+| bilobate | adj |  | **bi** + lobate |
+| bicolour | adj |  | **bi** + colour |
+| bichrome | adj |  | **bi** + chrome |
 | bilingual | adj. | 双语的 | **bi** + lingu + al |
+| bilobated | adj |  | **bi** + lobated |
+| bimetallic | adj |  | **bi** + metallic |
+| bisectional | adj |  | **bi** + sectional |
+| bicuspidate | adj |  | **bi** + cuspidate |
+| biflagellate | adj |  | **bi** + flagellate |
+| bipinnatifid | adj |  | **bi** + pinnatifid |
+| bicylindrical | adj |  | **bi** + cylindrical |
 
 ## 证据原文
 

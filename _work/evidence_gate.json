@@ -1,0 +1,13 @@
+{
+  "total": 53263,
+  "with_root": 12313,
+  "anchored": 496,
+  "downgraded_by_coverage": 0,
+  "details": [],
+  "confidence": {
+    "high": 496,
+    "medium": 11817,
+    "low": 40950
+  },
+  "anchored_pct": 0.9
+}

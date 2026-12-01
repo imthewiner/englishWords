@@ -30,4 +30,42 @@
 
 ## 以该字母开头的词根
 
+- [hack](hack.md) — 
+- [haemato](haemato.md) — 
+- [hagio](hagio.md) — 
+- [hair](hair.md) — 
+- [hand](hand.md) — 
+- [hang](hang.md) — 
+- [hard](hard.md) — 
+- [harmonic](harmonic.md) — 
+- [harsh](harsh.md) — 
+- [hazardous](hazardous.md) — 
+- [head](head.md) — 
+- [heal](heal.md) — 
+- [heart](heart.md) — 
+- [hecto](hecto.md) — 
+- [hedral](hedral.md) — 
+- [hedron](hedron.md) — 
+- [helio](helio.md) — 
+- [help](help.md) — 
+- [hemat](hemat.md) — 
+- [hemato](hemato.md) — 
+- [herald](herald.md) — 
+- [hex](hex.md) — 
+- [hideous](hideous.md) — 
+- [hiero](hiero.md) — 
+- [histo](histo.md) — 
+- [hold](hold.md) — 
+- [holo](holo.md) — 
+- [home](home.md) — 
+- [homeo](homeo.md) — 
+- [hoof](hoof.md) — 
+- [horn](horn.md) — 
+- [human](human.md) — 
+- [hundred](hundred.md) — 
+- [hunt](hunt.md) — 
+- [hurt](hurt.md) — 
 - [hydr](hydr.md) — 水
+- [hygro](hygro.md) — 
+- [hypso](hypso.md) — 
+- [hystero](hystero.md) — 

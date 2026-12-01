@@ -30,6 +30,38 @@
 
 ## 以该字母开头的词根
 
+- [dactyl](dactyl.md) — 
+- [damn](damn.md) — 
+- [damp](damp.md) — 
+- [dark](dark.md) — 
+- [date](date.md) — 
+- [day](day.md) — 
+- [death](death.md) — 
+- [deck](deck.md) — 
+- [defenceless](defenceless.md) — 
+- [deliver](deliver.md) — 
 - [demo](demo.md) — 民众；分区
+- [demon](demon.md) — 
+- [dendr](dendr.md) — 
+- [desert](desert.md) — 
+- [deviation](deviation.md) — 
+- [devil](devil.md) — 
+- [dew](dew.md) — 
+- [dialect](dialect.md) — 
 - [dic](dic.md) — 说；宣告
+- [digestible](digestible.md) — 
+- [diluvian](diluvian.md) — 
+- [discern](discern.md) — 
+- [discretion](discretion.md) — 
+- [disembark](disembark.md) — 
+- [doctor](doctor.md) — 
+- [dolicho](dolicho.md) — 
+- [domestic](domestic.md) — 
+- [doubt](doubt.md) — 
+- [doubtful](doubtful.md) — 
+- [down](down.md) — 
+- [draw](draw.md) — 
+- [dress](dress.md) — 
 - [duc](duc.md) — 引导；带领
+- [duke](duke.md) — 
+- [dust](dust.md) — 

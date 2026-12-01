@@ -9,14 +9,18 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| saltine | noun |  | salt + **ine** |
+| sepaline | adj |  | sepal + **ine** |
 | hydrazine | noun |  | hydr + az + **ine** |
 | monoamine | noun |  | mono + am + **ine** |
 | monocline | noun |  | mono + cl + **ine** |
+| amygdaline | noun |  | amygdal + **ine** |
 | biomedicine | noun |  | bio + me + dic + **ine** |
+| labyrinthine | adj |  | labyrinth + **ine** |
 
 ## 证据原文
 

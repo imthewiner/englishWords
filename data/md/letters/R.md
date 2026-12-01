@@ -30,4 +30,37 @@
 
 ## 以该字母开头的词根
 
+- [racial](racial.md) — 
+- [radio](radio.md) — 
+- [rail](rail.md) — 
+- [range](range.md) — 
+- [rational](rational.md) — 
+- [reaction](reaction.md) — 
+- [receptor](receptor.md) — 
+- [reed](reed.md) — 
+- [refer](refer.md) — 
+- [reflex](reflex.md) — 
 - [reg](reg.md) — 统治；校正
+- [relax](relax.md) — 
+- [reproach](reproach.md) — 
+- [resin](resin.md) — 
+- [restful](restful.md) — 
+- [retino](retino.md) — 
+- [retract](retract.md) — 
+- [retro](retro.md) — 
+- [revolution](revolution.md) — 
+- [rhabdo](rhabdo.md) — 
+- [rhino](rhino.md) — 
+- [rhizo](rhizo.md) — 
+- [rhombo](rhombo.md) — 
+- [right](right.md) — 
+- [rise](rise.md) — 
+- [ritual](ritual.md) — 
+- [road](road.md) — 
+- [robot](robot.md) — 
+- [rotation](rotation.md) — 
+- [round](round.md) — 
+- [rule](rule.md) — 
+- [rural](rural.md) — 
+- [rush](rush.md) — 
+- [rustic](rustic.md) — 

@@ -9,12 +9,22 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hyperlink | noun |  | **hyper** + link |
+| hyperpnea | noun |  | **hyper** + pnea |
 | hyperthermia | noun |  | **hyper** + therm + ia |
 | hypertension | noun |  | **hyper** + ten + sion |
+| hyperthermal | adj |  | **hyper** + thermal |
+| hypersensitive | adj |  | **hyper** + sensitive |
+| hyperlipidaemia | noun |  | **hyper** + lipid + aemia |
+| hyperlipoidemia | noun |  | **hyper** + lipoid + emia |
+| hypercellularity | noun |  | **hyper** + cellularity |
+| hyperlipoidaemia | noun |  | **hyper** + lipoid + aemia |
+| hyperpigmentation | noun |  | **hyper** + pigmentation |
+| hyperbetalipoproteinemia | noun |  | **hyper** + betalipoprotein + emia |
 
 ## 证据原文
 

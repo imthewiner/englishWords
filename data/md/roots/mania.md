@@ -1,0 +1,25 @@
+# 词根 mania
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（5）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| egomania | noun |  | ego + **mania** |
+| pyromania | noun |  | pyro + **mania** |
+| logomania | noun |  | logo + **mania** |
+| necromania | noun |  | necro + **mania** |
+| bibliomania | noun |  | biblio + **mania** |
+
+## 证据原文
+
+> （未抓取到）
+

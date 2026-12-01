@@ -31,5 +31,40 @@
 ## 以该字母开头的词根
 
 - [fac](fac.md) — 做；造
+- [faint](faint.md) — 
+- [fair](fair.md) — 
+- [faith](faith.md) — 
+- [faithful](faithful.md) — 
+- [familiar](familiar.md) — 
+- [father](father.md) — 
 - [fer](fer.md) — 携带；承受
+- [fern](fern.md) — 
+- [fibrin](fibrin.md) — 
+- [field](field.md) — 
+- [filar](filar.md) — 
+- [fire](fire.md) — 
+- [firm](firm.md) — 
+- [fish](fish.md) — 
+- [fixed](fixed.md) — 
+- [flagellate](flagellate.md) — 
+- [flash](flash.md) — 
+- [flat](flat.md) — 
+- [flatter](flatter.md) — 
+- [flavor](flavor.md) — 
+- [flavour](flavour.md) — 
+- [flaw](flaw.md) — 
+- [flex](flex.md) — 
+- [float](float.md) — 
+- [flow](flow.md) — 
+- [flowing](flowing.md) — 
+- [fluoro](fluoro.md) — 
+- [fore](fore.md) — 
 - [form](form.md) — 形状；模型
+- [formal](formal.md) — 
+- [fragment](fragment.md) — 
+- [free](free.md) — 
+- [fruit](fruit.md) — 
+- [full](full.md) — 
+- [fulsome](fulsome.md) — 
+- [fundamental](fundamental.md) — 
+- [fungi](fungi.md) — 

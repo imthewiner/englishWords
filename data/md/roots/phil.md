@@ -14,13 +14,15 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| halophil | noun |  | halo + **phil** |
 | bibliophile | n. | 藏书家；书籍爱好者 | bibl + io + **phil** + e |
 | philanthropy | n. | 慈善；博爱 | **phil** + anthrop + y |
 | philharmonic | adj. | 爱乐的；交响乐团的 | **phil** + harmon + ic |
+| anglophil | noun |  | anglo + **phil** |
 | philosophy | n. | 哲学 | **phil** + o + soph + y |
 | philosopher | n. | 哲学家 | **phil** + o + soph + er |
 

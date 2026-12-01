@@ -1,0 +1,245 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 1,
+  "entries_new": 3603,
+  "entries_new_by_type": {
+    "root": 3371,
+    "prefix": 119,
+    "suffix": 113
+  },
+  "words_now": 2566,
+  "publishable": 3402,
+  "words_after": 5968,
+  "blocked": {
+    "已在 words": 2188,
+    "类型与位置冲突": 172,
+    "无 root": 147,
+    "部件含非字母": 17,
+    "部件未建档": 6
+  },
+  "blocked_df1_only_words": 4,
+  "blocked_forms": 21,
+  "top_blocked_parts": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    },
+    {
+      "part": "t",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "suffix"
+    },
+    {
+      "part": "n",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "suffix"
+    },
+    {
+      "part": "k",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "suffix"
+    },
+    {
+      "part": "i",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "suffix"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    }
+  ],
+  "selfcheck": [
+    {
+      "word": "abarticulation",
+      "parts": [
+        "ab(prefix)",
+        "articulation(root)"
+      ],
+      "root": "articulation",
+      "evidence": "template"
+    },
+    {
+      "word": "babelike",
+      "parts": [
+        "babe(root)",
+        "like(suffix)"
+      ],
+      "root": "babe",
+      "evidence": "template"
+    },
+    {
+      "word": "cabinet",
+      "parts": [
+        "cabin(root)",
+        "et(suffix)"
+      ],
+      "root": "cabin",
+      "evidence": "template"
+    },
+    {
+      "word": "dacoity",
+      "parts": [
+        "dacoit(root)",
+        "y(suffix)"
+      ],
+      "root": "dacoit",
+      "evidence": "template"
+    },
+    {
+      "word": "earpiece",
+      "parts": [
+        "ear(prefix)",
+        "piece(root)"
+      ],
+      "root": "piece",
+      "evidence": "template"
+    },
+    {
+      "word": "factualness",
+      "parts": [
+        "factual(root)",
+        "ness(suffix)"
+      ],
+      "root": "factual",
+      "evidence": "template"
+    },
+    {
+      "word": "gadgeteer",
+      "parts": [
+        "gadget(root)",
+        "eer(suffix)"
+      ],
+      "root": "gadget",
+      "evidence": "template"
+    },
+    {
+      "word": "haberdashery",
+      "parts": [
+        "haberdasher(root)",
+        "y(suffix)"
+      ],
+      "root": "haberdasher",
+      "evidence": "template"
+    },
+    {
+      "word": "iatrogenic",
+      "parts": [
+        "iatro(root)",
+        "genic(suffix)"
+      ],
+      "root": "iatro",
+      "evidence": "template"
+    },
+    {
+      "word": "jackanapes",
+      "parts": [
+        "jackanape(root)",
+        "s(suffix)"
+      ],
+      "root": "jackanape",
+      "evidence": "template"
+    },
+    {
+      "word": "kafkaesque",
+      "parts": [
+        "kafka(root)",
+        "esque(suffix)"
+      ],
+      "root": "kafka",
+      "evidence": "template"
+    },
+    {
+      "word": "laconicism",
+      "parts": [
+        "laconic(root)",
+        "ism(suffix)"
+      ],
+      "root": "laconic",
+      "evidence": "template"
+    },
+    {
+      "word": "macadamize",
+      "parts": [
+        "macadam(root)",
+        "ize(suffix)"
+      ],
+      "root": "macadam",
+      "evidence": "template"
+    },
+    {
+      "word": "nailer",
+      "parts": [
+        "nail(root)",
+        "er(suffix)"
+      ],
+      "root": "nail",
+      "evidence": "template"
+    },
+    {
+      "word": "oarsmanship",
+      "parts": [
+        "oarsman(root)",
+        "ship(suffix)"
+      ],
+      "root": "oarsman",
+      "evidence": "template"
+    },
+    {
+      "word": "pachydermatous",
+      "parts": [
+        "pachy(prefix)",
+        "dermatous(root)"
+      ],
+      "root": "dermatous",
+      "evidence": "template"
+    },
+    {
+      "word": "quadriceps",
+      "parts": [
+        "quadri(root)",
+        "ceps(suffix)"
+      ],
+      "root": "quadri",
+      "evidence": "template"
+    },
+    {
+      "word": "racketeer",
+      "parts": [
+        "racket(root)",
+        "eer(suffix)"
+      ],
+      "root": "racket",
+      "evidence": "template"
+    },
+    {
+      "word": "sackful",
+      "parts": [
+        "sack(root)",
+        "ful(suffix)"
+      ],
+      "root": "sack",
+      "evidence": "template"
+    },
+    {
+      "word": "tablespoonful",
+      "parts": [
+        "tablespoon(root)",
+        "ful(suffix)"
+      ],
+      "root": "tablespoon",
+      "evidence": "template"
+    }
+  ]
+}

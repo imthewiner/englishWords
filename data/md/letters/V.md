@@ -29,8 +29,31 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 
 ## 以该字母开头的词根
 
+- [valent](valent.md) — 
+- [vari](vari.md) — 
+- [vein](vein.md) — 
 - [ven](ven.md) — 来
+- [veno](veno.md) — 
+- [venom](venom.md) — 
+- [verbal](verbal.md) — 
+- [version](version.md) — 
 - [vert](vert.md) — 转；转向
+- [vestment](vestment.md) — 
+- [vicar](vicar.md) — 
+- [vicious](vicious.md) — 
 - [vid](vid.md) — 看见
+- [view](view.md) — 
+- [vindictive](vindictive.md) — 
+- [virtuous](virtuous.md) — 
+- [virus](virus.md) — 
+- [viscid](viscid.md) — 
+- [viscount](viscount.md) — 
+- [vision](vision.md) — 
+- [visual](visual.md) — 
+- [vital](vital.md) — 
 - [viv](viv.md) — 活；生命
 - [voc](voc.md) — 声音；呼唤
+- [voluntary](voluntary.md) — 
+- [vouch](vouch.md) — 
+- [vowel](vowel.md) — 
+- [vulgar](vulgar.md) — 

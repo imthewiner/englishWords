@@ -9,10 +9,20 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| adenoid |  |  | aden + **oid** |
+| factoid | noun |  | fact + **oid** |
+| humanoid | adj |  | human + **oid** |
+| amoeboid | adj |  | amoeb + **oid** |
+| virusoid | noun |  | virus + **oid** |
+| prismoid | adj |  | prism + **oid** |
+| resinoid | adj |  | resin + **oid** |
+| sepaloid | adj |  | sepal + **oid** |
+| dendroid | adj |  | dendr + **oid** |
+| mucinoid | adj |  | mucin + **oid** |
 | polyploid | adj |  | poly + pl + **oid** |
 
 ## 证据原文

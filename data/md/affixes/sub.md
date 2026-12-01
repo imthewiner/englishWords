@@ -13,18 +13,22 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（9）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | suffer | v. | 遭受；忍受 | **suf** + fer |
 | submit | v. | 提交；屈服 | **sub** + mit |
+| subway | noun |  | **sub** + way |
 | support | v. | 支持；支撑 | **sup** + port |
 | suspect | v. | 怀疑 | **su** + spect |
 | sustain | v. | 维持；支撑 | **sus** + tain |
 | subject | n. | 主题；主语 | **sub** + ject |
+| subhead | noun |  | **sub** + head |
 | subtract | v. | 减去 | **sub** + tract |
+| subshrub | noun |  | **sub** + shrub |
 | subscribe | v. | 订阅；认购 | **sub** + scrib + e |
+| subtropic | noun |  | **sub** + tropic |
 | suppression | noun |  | **sup** + pres + sion |
 
 ## 证据原文

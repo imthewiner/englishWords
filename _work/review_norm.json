@@ -1,0 +1,63 @@
+{
+  "mode": "apply",
+  "proposals": 1,
+  "passed": 1,
+  "rejected": 0,
+  "reject_reasons": {},
+  "passed_detail": [
+    {
+      "id": "norm",
+      "form": "norm",
+      "type": "root",
+      "coverable": 15,
+      "source": "live"
+    }
+  ],
+  "rejected_detail": [],
+  "write": {
+    "inserted": 1,
+    "backup": "_work/backups/etymology.db.bak-20261201-181905"
+  },
+  "resegment": {
+    "resegmented": 53217,
+    "confidence": {
+      "low": 49696,
+      "medium": 2189,
+      "high": 1332
+    }
+  },
+  "publish": {
+    "published": 2,
+    "added": 2,
+    "already": 0,
+    "blocked": {
+      "无可用切分": 8636,
+      "残留过大（单段残留 4 个字母）": 165,
+      "词根未锚定（anchor_ok=0）": 496,
+      "残留过大（单段残留 8 个字母）": 17,
+      "残留过大（残留占词长 33%）": 25,
+      "残留过大（单段残留 3 个字母）": 264,
+      "残留过大（残留占词长 50%）": 4,
+      "残留过大（单段残留 7 个字母）": 30,
+      "残留过大（单段残留 5 个字母）": 119,
+      "残留过大（单段残留 6 个字母）": 76,
+      "含连字符复合词": 71,
+      "残留过大（残留占词长 57%）": 5,
+      "残留过大（单段残留 9 个字母）": 8,
+      "残留过大（残留占词长 40%）": 39,
+      "残留过大（残留占词长 44%）": 3,
+      "整词祖先": 36,
+      "残留过大（单段残留 28 个字母）": 1,
+      "残留过大（残留占词长 36%）": 1,
+      "残留过大（单段残留 10 个字母）": 1,
+      "残留过大（单段残留 11 个字母）": 1
+    }
+  },
+  "spot_check": {
+    "checked": 1,
+    "failed": 0,
+    "fail_rate": 0.0,
+    "fails": []
+  },
+  "rollback": false
+}

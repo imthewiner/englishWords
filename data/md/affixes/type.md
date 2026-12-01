@@ -1,0 +1,24 @@
+# 后缀 type
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（4）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| holotype | noun |  | holo + **type** |
+| prototype | noun |  | proto + **type** |
+| phenotype | noun |  | pheno + **type** |
+| heliotype | noun |  | helio + **type** |
+
+## 证据原文
+
+> （未抓取到）
+

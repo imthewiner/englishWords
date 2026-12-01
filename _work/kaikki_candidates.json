@@ -1,0 +1,842 @@
+[
+  {
+    "form": "ly",
+    "role": "suffix",
+    "cover": 3160,
+    "df": 43,
+    "src": "template"
+  },
+  {
+    "form": "le",
+    "role": "suffix",
+    "cover": 1892,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ed",
+    "role": "suffix",
+    "cover": 1749,
+    "df": 52,
+    "src": "template"
+  },
+  {
+    "form": "ter",
+    "role": "root",
+    "cover": 1138,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "ty",
+    "role": "suffix",
+    "cover": 1007,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ent",
+    "role": "root",
+    "cover": 998,
+    "df": 19,
+    "src": "hyphen"
+  },
+  {
+    "form": "ry",
+    "role": "suffix",
+    "cover": 980,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "tic",
+    "role": "suffix",
+    "cover": 661,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "an",
+    "role": "prefix",
+    "cover": 603,
+    "df": 13,
+    "src": "template"
+  },
+  {
+    "form": "ia",
+    "role": "suffix",
+    "cover": 584,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "tra",
+    "role": "root",
+    "cover": 547,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "no",
+    "role": "prefix",
+    "cover": 538,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "or",
+    "role": "suffix",
+    "cover": 525,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ine",
+    "role": "suffix",
+    "cover": 503,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "and",
+    "role": "root",
+    "cover": 492,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "be",
+    "role": "prefix",
+    "cover": 442,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "tro",
+    "role": "root",
+    "cover": 442,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "et",
+    "role": "suffix",
+    "cover": 412,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "fo",
+    "role": "prefix",
+    "cover": 398,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ers",
+    "role": "root",
+    "cover": 390,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "ish",
+    "role": "suffix",
+    "cover": 364,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "né",
+    "role": "prefix",
+    "cover": 356,
+    "df": 10,
+    "src": "hyphen"
+  },
+  {
+    "form": "to",
+    "role": "prefix",
+    "cover": 327,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "less",
+    "role": "suffix",
+    "cover": 319,
+    "df": 59,
+    "src": "template"
+  },
+  {
+    "form": "ab",
+    "role": "prefix",
+    "cover": 299,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ite",
+    "role": "suffix",
+    "cover": 290,
+    "df": 5,
+    "src": "template"
+  },
+  {
+    "form": "ial",
+    "role": "suffix",
+    "cover": 290,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "th",
+    "role": "suffix",
+    "cover": 262,
+    "df": 4,
+    "src": "template"
+  },
+  {
+    "form": "el",
+    "role": "suffix",
+    "cover": 248,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ence",
+    "role": "suffix",
+    "cover": 238,
+    "df": 4,
+    "src": "template"
+  },
+  {
+    "form": "par",
+    "role": "prefix",
+    "cover": 237,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "over",
+    "role": "prefix",
+    "cover": 235,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "ative",
+    "role": "suffix",
+    "cover": 225,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "cy",
+    "role": "suffix",
+    "cover": 224,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "car",
+    "role": "prefix",
+    "cover": 224,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ful",
+    "role": "suffix",
+    "cover": 222,
+    "df": 29,
+    "src": "template"
+  },
+  {
+    "form": "logy",
+    "role": "suffix",
+    "cover": 209,
+    "df": 4,
+    "src": "template"
+  },
+  {
+    "form": "like",
+    "role": "suffix",
+    "cover": 209,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ization",
+    "role": "suffix",
+    "cover": 202,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "ology",
+    "role": "suffix",
+    "cover": 200,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ory",
+    "role": "suffix",
+    "cover": 198,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ian",
+    "role": "suffix",
+    "cover": 194,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ind",
+    "role": "root",
+    "cover": 192,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "ee",
+    "role": "suffix",
+    "cover": 187,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "tre",
+    "role": "root",
+    "cover": 183,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "tri",
+    "role": "prefix",
+    "cover": 181,
+    "df": 12,
+    "src": "template"
+  },
+  {
+    "form": "ner",
+    "role": "root",
+    "cover": 181,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "osis",
+    "role": "suffix",
+    "cover": 178,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "ster",
+    "role": "suffix",
+    "cover": 170,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "self",
+    "role": "prefix",
+    "cover": 157,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "mer",
+    "role": "root",
+    "cover": 155,
+    "df": 2,
+    "src": "hyphen"
+  },
+  {
+    "form": "ship",
+    "role": "suffix",
+    "cover": 152,
+    "df": 8,
+    "src": "template"
+  },
+  {
+    "form": "sur",
+    "role": "root",
+    "cover": 147,
+    "df": 2,
+    "src": "hyphen"
+  },
+  {
+    "form": "itis",
+    "role": "suffix",
+    "cover": 145,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "istic",
+    "role": "suffix",
+    "cover": 141,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "oid",
+    "role": "suffix",
+    "cover": 140,
+    "df": 5,
+    "src": "template"
+  },
+  {
+    "form": "cis",
+    "role": "root",
+    "cover": 140,
+    "df": 3,
+    "src": "hyphen"
+  },
+  {
+    "form": "kī",
+    "role": "prefix",
+    "cover": 139,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "ling",
+    "role": "suffix",
+    "cover": 138,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "uni",
+    "role": "prefix",
+    "cover": 135,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "out",
+    "role": "prefix",
+    "cover": 131,
+    "df": 9,
+    "src": "template"
+  },
+  {
+    "form": "under",
+    "role": "prefix",
+    "cover": 130,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "ication",
+    "role": "suffix",
+    "cover": 127,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ser",
+    "role": "root",
+    "cover": 127,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "cat",
+    "role": "prefix",
+    "cover": 120,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "des",
+    "role": "prefix",
+    "cover": 120,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ănă",
+    "role": "root",
+    "cover": 113,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "dia",
+    "role": "root",
+    "cover": 111,
+    "df": 4,
+    "src": "hyphen"
+  },
+  {
+    "form": "emp",
+    "role": "root",
+    "cover": 110,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "super",
+    "role": "prefix",
+    "cover": 105,
+    "df": 8,
+    "src": "template"
+  },
+  {
+    "form": "nān",
+    "role": "root",
+    "cover": 105,
+    "df": 7,
+    "src": "hyphen"
+  },
+  {
+    "form": "ande",
+    "role": "root",
+    "cover": 104,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "line",
+    "role": "suffix",
+    "cover": 103,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "pres",
+    "role": "root",
+    "cover": 103,
+    "df": 3,
+    "src": "hyphen"
+  },
+  {
+    "form": "let",
+    "role": "suffix",
+    "cover": 102,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "eous",
+    "role": "suffix",
+    "cover": 99,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "sel",
+    "role": "root",
+    "cover": 98,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "para",
+    "role": "prefix",
+    "cover": 97,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ec",
+    "role": "prefix",
+    "cover": 92,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "ūni",
+    "role": "root",
+    "cover": 92,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "epi",
+    "role": "prefix",
+    "cover": 91,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "es",
+    "role": "prefix",
+    "cover": 89,
+    "df": 7,
+    "src": "hyphen"
+  },
+  {
+    "form": "fore",
+    "role": "prefix",
+    "cover": 88,
+    "df": 4,
+    "src": "template"
+  },
+  {
+    "form": "mal",
+    "role": "root",
+    "cover": 86,
+    "df": 2,
+    "src": "hyphen"
+  },
+  {
+    "form": "mel",
+    "role": "root",
+    "cover": 86,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "sem",
+    "role": "root",
+    "cover": 85,
+    "df": 9,
+    "src": "hyphen"
+  },
+  {
+    "form": "way",
+    "role": "suffix",
+    "cover": 85,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ency",
+    "role": "suffix",
+    "cover": 83,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "syn",
+    "role": "prefix",
+    "cover": 82,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "wood",
+    "role": "suffix",
+    "cover": 81,
+    "df": 16,
+    "src": "template"
+  },
+  {
+    "form": "up",
+    "role": "prefix",
+    "cover": 79,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "ification",
+    "role": "suffix",
+    "cover": 78,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "back",
+    "role": "prefix",
+    "cover": 77,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "end",
+    "role": "prefix",
+    "cover": 77,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "board",
+    "role": "suffix",
+    "cover": 77,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "est",
+    "role": "suffix",
+    "cover": 77,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "hyper",
+    "role": "prefix",
+    "cover": 75,
+    "df": 5,
+    "src": "template"
+  },
+  {
+    "form": "counter",
+    "role": "prefix",
+    "cover": 75,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "ied",
+    "role": "suffix",
+    "cover": 75,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "hypo",
+    "role": "prefix",
+    "cover": 74,
+    "df": 10,
+    "src": "template"
+  },
+  {
+    "form": "weed",
+    "role": "suffix",
+    "cover": 74,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "graphy",
+    "role": "suffix",
+    "cover": 74,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "win",
+    "role": "prefix",
+    "cover": 72,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "semi",
+    "role": "prefix",
+    "cover": 71,
+    "df": 6,
+    "src": "template"
+  },
+  {
+    "form": "hand",
+    "role": "prefix",
+    "cover": 68,
+    "df": 4,
+    "src": "template"
+  },
+  {
+    "form": "on",
+    "role": "prefix",
+    "cover": 67,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "peri",
+    "role": "prefix",
+    "cover": 67,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "sea",
+    "role": "prefix",
+    "cover": 67,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "work",
+    "role": "suffix",
+    "cover": 66,
+    "df": 7,
+    "src": "template"
+  },
+  {
+    "form": "otic",
+    "role": "suffix",
+    "cover": 65,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "post",
+    "role": "prefix",
+    "cover": 64,
+    "df": 8,
+    "src": "template"
+  },
+  {
+    "form": "hydro",
+    "role": "prefix",
+    "cover": 63,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "neuro",
+    "role": "prefix",
+    "cover": 61,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "wort",
+    "role": "suffix",
+    "cover": 61,
+    "df": 3,
+    "src": "template"
+  },
+  {
+    "form": "war",
+    "role": "prefix",
+    "cover": 61,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "pin",
+    "role": "prefix",
+    "cover": 60,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "nem",
+    "role": "root",
+    "cover": 60,
+    "df": 1,
+    "src": "hyphen"
+  },
+  {
+    "form": "son",
+    "role": "suffix",
+    "cover": 60,
+    "df": 1,
+    "src": "template"
+  },
+  {
+    "form": "acy",
+    "role": "suffix",
+    "cover": 59,
+    "df": 2,
+    "src": "template"
+  },
+  {
+    "form": "apo",
+    "role": "prefix",
+    "cover": 58,
+    "df": 3,
+    "src": "hyphen"
+  }
+]

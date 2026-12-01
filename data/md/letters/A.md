@@ -30,8 +30,65 @@
 
 ## 以该字母开头的词根
 
+- [abdomino](abdomino.md) — 
+- [ability](ability.md) — 
+- [academic](academic.md) — 
+- [acanth](acanth.md) — 
+- [accomplish](accomplish.md) — 
+- [accord](accord.md) — 
+- [account](account.md) — 
+- [achieve](achieve.md) — 
+- [acid](acid.md) — 
+- [acronym](acronym.md) — 
+- [actin](actin.md) — 
+- [actino](actino.md) — 
+- [action](action.md) — 
+- [actual](actual.md) — 
+- [aden](aden.md) — 
+- [adenoma](adenoma.md) — 
+- [adrenal](adrenal.md) — 
+- [advised](advised.md) — 
+- [after](after.md) — 
+- [aged](aged.md) — 
+- [air](air.md) — 
+- [alderman](alderman.md) — 
+- [algia](algia.md) — 
+- [alpine](alpine.md) — 
+- [ameb](ameb.md) — 
+- [amine](amine.md) — 
+- [amoeb](amoeb.md) — 
+- [amoral](amoral.md) — 
+- [amygdal](amygdal.md) — 
+- [anaesthesia](anaesthesia.md) — 
+- [anemo](anemo.md) — 
+- [angi](angi.md) — 
+- [anglo](anglo.md) — 
+- [angular](angular.md) — 
+- [animate](animate.md) — 
+- [anthropo](anthropo.md) — 
+- [antibody](antibody.md) — 
+- [antiferro](antiferro.md) — 
+- [appendic](appendic.md) — 
+- [apportion](apportion.md) — 
 - [aqu](aqu.md) — 水
+- [aqua](aqua.md) — 
 - [arch](arch.md) — 开端；统治
+- [archangel](archangel.md) — 
+- [archeo](archeo.md) — 
+- [archy](archy.md) — 
+- [arithmetic](arithmetic.md) — 
+- [arm](arm.md) — 
+- [art](art.md) — 
+- [arterial](arterial.md) — 
+- [arterio](arterio.md) — 
+- [arteritis](arteritis.md) — 
+- [arthro](arthro.md) — 
+- [ascend](ascend.md) — 
 - [aster](aster.md) — 星
+- [asthenia](asthenia.md) — 
+- [attest](attest.md) — 
 - [aud](aud.md) — 听
+- [audio](audio.md) — 
+- [aur](aur.md) — 
 - [auto](auto.md) — 自己；自身
+- [avow](avow.md) — 

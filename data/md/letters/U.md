@@ -27,3 +27,13 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 
 来源：en.wikipedia.org / U · 社区·非官方 · 抓取于 2026-11-30
 
+## 以该字母开头的词根
+
+- [under](under.md) — 
+- [unmindful](unmindful.md) — 
+- [unpropitious](unpropitious.md) — 
+- [unrighteous](unrighteous.md) — 
+- [uretero](uretero.md) — 
+- [use](use.md) — 
+- [utter](utter.md) — 
+- [uxorious](uxorious.md) — 

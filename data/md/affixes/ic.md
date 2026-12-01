@@ -13,23 +13,42 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（25）
+## 相关单词（47）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | logic | n. | 逻辑；逻辑学 | log + **ic** |
+| baric | adj |  | bar + **ic** |
+| panic | adj |  | pan + **ic** |
 | biotic | noun |  | bio + t + **ic** |
 | bionic | adj |  | bio + n + **ic** |
+| bromic | adj |  | brom + **ic** |
+| iridic | adj |  | irid + **ic** |
+| echoic | adj |  | echo + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
 | chronic | adj. | 慢性的；长期的 | chron + **ic** |
 | kinetic | adj. | 动能的；运动的 | kinet + **ic** |
+| robotic | adj |  | robot + **ic** |
+| oneiric | adj |  | oneir + **ic** |
+| stannic | adj |  | stann + **ic** |
+| embolic | adj |  | embol + **ic** |
+| amoebic | adj |  | amoeb + **ic** |
+| ergotic | adj |  | ergot + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | pathetic | adj |  | path + et + **ic** |
+| heraldic | adj |  | herald + **ic** |
+| balsamic | adj |  | balsam + **ic** |
+| myelinic | adj |  | myelin + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
+| dialectic | noun |  | dialect + **ic** |
+| monarchic | adj |  | monarch + **ic** |
+| polymeric | adj |  | polymer + **ic** |
+| acronymic |  |  | acronym + **ic** |
+| brahminic | adj |  | brahmin + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | diachronic | adj |  | di + a + chron + **ic** |
@@ -37,8 +56,11 @@
 | autocratic | adj |  | auto + crat + **ic** |
 | polyphonic | adj |  | poly + phon + **ic** |
 | monophonic | adj |  | mono + phon + **ic** |
+| aldermanic | adj |  | alderman + **ic** |
+| catapultic | adj |  | catapult + **ic** |
 | allomorphic | adj |  | all + o + morph + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
+| archangelic | adj |  | archangel + **ic** |
 | orthographic | adj |  | orth + o + graph + **ic** |
 | polysemantic | adj |  | poly + se + man + t + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |

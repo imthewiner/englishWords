@@ -1,0 +1,23 @@
+# 词根 cranio
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（3）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| craniology | noun |  | **cranio** + logy |
+| craniometer | noun |  | **cranio** + meter |
+| craniometric | adj |  | **cranio** + metric |
+
+## 证据原文
+
+> （未抓取到）
+

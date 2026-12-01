@@ -1,0 +1,33 @@
+{
+  "mode": "apply",
+  "inputs": [
+    "data/research/shard-01.jsonl"
+  ],
+  "lines": 50,
+  "valid": 50,
+  "bad_json": 0,
+  "invalid": 0,
+  "duplicate_in_file": 0,
+  "already_in_db": 0,
+  "to_insert": 50,
+  "inserted": 50,
+  "resegmented": 42,
+  "publish": {
+    "published": 0,
+    "added": 0,
+    "already": 0,
+    "blocked": {
+      "无可用切分": 849,
+      "词根未锚定（anchor_ok=0）": 179,
+      "切分含库外词素": 37,
+      "含连字符复合词": 11
+    }
+  },
+  "counts": {
+    "words": 300,
+    "research": 1258,
+    "published": 16
+  },
+  "export": "md ok: 26 letters, 73 roots, 54 affixes, 176 sources",
+  "backup": "_work/backups/etymology.db.bak-20261201-170921"
+}

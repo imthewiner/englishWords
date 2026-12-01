@@ -1,0 +1,27 @@
+# 后缀 emia
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（7）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| acidemia |  |  | acid + **emia** |
+| lipidemia | noun |  | lipid + **emia** |
+| lipoidemia | noun |  | lipoid + **emia** |
+| bacteriemia | noun |  | bacteri + **emia** |
+| hyperlipoidemia | noun |  | hyper + lipoid + **emia** |
+| hypobetalipoproteinemia | noun |  | hypo + betalipoprotein + **emia** |
+| hyperbetalipoproteinemia | noun |  | hyper + betalipoprotein + **emia** |
+
+## 证据原文
+
+> （未抓取到）
+

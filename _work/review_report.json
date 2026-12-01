@@ -1,0 +1,392 @@
+{
+  "mode": "apply",
+  "proposals": 49,
+  "passed": 25,
+  "rejected": 24,
+  "reject_reasons": {
+    "可回填草稿 <2": 15,
+    "候选词形未在原文逐字出现": 11,
+    "语言阶段未在原文明确": 3,
+    "语言阶段未在原文出现": 1
+  },
+  "passed_detail": [
+    {
+      "id": "all",
+      "form": "all-",
+      "type": "prefix",
+      "coverable": 8,
+      "source": "live"
+    },
+    {
+      "id": "back",
+      "form": "back-",
+      "type": "prefix",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "bel",
+      "form": "bel-",
+      "type": "prefix",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "brevi",
+      "form": "brevi-",
+      "type": "prefix",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "cen",
+      "form": "cen-",
+      "type": "prefix",
+      "coverable": 6,
+      "source": "live"
+    },
+    {
+      "id": "multi",
+      "form": "multi",
+      "type": "prefix",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "aberro",
+      "form": "aberrō",
+      "type": "root",
+      "coverable": 5,
+      "source": "live"
+    },
+    {
+      "id": "abrogo",
+      "form": "abrogō",
+      "type": "root",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "brevio",
+      "form": "breviō",
+      "type": "root",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "norma",
+      "form": "norma",
+      "type": "root",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "ability",
+      "form": "-ability",
+      "type": "suffix",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "ably",
+      "form": "-ably",
+      "type": "suffix",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "age",
+      "form": "-age",
+      "type": "suffix",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "ally",
+      "form": "-ally",
+      "type": "suffix",
+      "coverable": 5,
+      "source": "live"
+    },
+    {
+      "id": "ance",
+      "form": "ance",
+      "type": "suffix",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "and",
+      "form": "-and",
+      "type": "suffix",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "ant",
+      "form": "-ant",
+      "type": "suffix",
+      "coverable": 5,
+      "source": "live"
+    },
+    {
+      "id": "ard",
+      "form": "-ard",
+      "type": "suffix",
+      "coverable": 5,
+      "source": "live"
+    },
+    {
+      "id": "arian",
+      "form": "-arian",
+      "type": "suffix",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "ary",
+      "form": "ary",
+      "type": "suffix",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "ase",
+      "form": "-ase",
+      "type": "suffix",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "ast",
+      "form": "-ast",
+      "type": "suffix",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "ical",
+      "form": "ical",
+      "type": "suffix",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "ing",
+      "form": "ing",
+      "type": "suffix",
+      "coverable": 15,
+      "source": "live"
+    },
+    {
+      "id": "tor",
+      "form": "tōr",
+      "type": "suffix",
+      "coverable": 11,
+      "source": "live"
+    }
+  ],
+  "rejected_detail": [
+    {
+      "id": "ab",
+      "form": "ab-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino-",
+      "reasons": [
+        "候选词形 abdomino- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "ac-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "af",
+      "form": "af-",
+      "reasons": [
+        "候选词形 af- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ag",
+      "form": "ag-",
+      "reasons": [
+        "候选词形 ag- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "an-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "as",
+      "form": "as-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "at",
+      "form": "at-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "basi",
+      "form": "basi-",
+      "reasons": [
+        "候选词形 basi- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "be",
+      "form": "be-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bili",
+      "form": "bili-",
+      "reasons": [
+        "候选词形 bili- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "co",
+      "form": "co-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "contra",
+      "form": "contra-",
+      "reasons": [
+        "候选词形 contra- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "di",
+      "form": "di-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "tri",
+      "form": "tri",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "abdomen",
+      "form": "abdōmen",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bl",
+      "form": "bl-",
+      "reasons": [
+        "候选词形 bl- 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "-ac",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "acy",
+      "form": "-acy",
+      "reasons": [
+        "候选词形 -acy 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ade",
+      "form": "-ade",
+      "reasons": [
+        "候选词形 -ade 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "-all",
+      "reasons": [
+        "候选词形 -all 未在原文逐字出现",
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "-an",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ar",
+      "form": "-ar",
+      "reasons": [
+        "候选词形 -ar 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ence",
+      "form": "ence",
+      "reasons": [
+        "语言阶段 Middle French 未在原文出现"
+      ]
+    }
+  ],
+  "write": {
+    "inserted": 25,
+    "backup": "_work/backups/etymology.db.bak-20261201-133033"
+  },
+  "resegment": {
+    "resegmented": 362,
+    "confidence": {
+      "low": 339,
+      "medium": 19,
+      "high": 4
+    }
+  },
+  "publish": {
+    "published": 73,
+    "added": 73,
+    "already": 0,
+    "blocked": {
+      "无可用切分": 289
+    }
+  },
+  "spot_check": {
+    "checked": 3,
+    "failed": 0,
+    "fail_rate": 0.0,
+    "fails": []
+  },
+  "rollback": false
+}

@@ -1,0 +1,368 @@
+[
+  {
+    "form": "bl-",
+    "type": "root",
+    "page": "bl-",
+    "cover": 28
+  },
+  {
+    "form": "ab-",
+    "type": "prefix",
+    "page": "ab-",
+    "cover": 204
+  },
+  {
+    "form": "abdomin-",
+    "type": "prefix",
+    "page": "abdomin-",
+    "cover": 6
+  },
+  {
+    "form": "abdomino-",
+    "type": "prefix",
+    "page": "abdomino-",
+    "cover": 5
+  },
+  {
+    "form": "abio-",
+    "type": "prefix",
+    "page": "abio-",
+    "cover": 4
+  },
+  {
+    "form": "ac-",
+    "type": "prefix",
+    "page": "ac-",
+    "cover": 26
+  },
+  {
+    "form": "af-",
+    "type": "prefix",
+    "page": "af-",
+    "cover": 2
+  },
+  {
+    "form": "aft-",
+    "type": "prefix",
+    "page": "aft-",
+    "cover": 2
+  },
+  {
+    "form": "ag-",
+    "type": "prefix",
+    "page": "ag-",
+    "cover": 6
+  },
+  {
+    "form": "ali-",
+    "type": "prefix",
+    "page": "ali-",
+    "cover": 7
+  },
+  {
+    "form": "all-",
+    "type": "prefix",
+    "page": "all-",
+    "cover": 8
+  },
+  {
+    "form": "an-",
+    "type": "prefix",
+    "page": "an-",
+    "cover": 28
+  },
+  {
+    "form": "anchi-",
+    "type": "prefix",
+    "page": "anchi-",
+    "cover": 3
+  },
+  {
+    "form": "ant-",
+    "type": "prefix",
+    "page": "ant-",
+    "cover": 5
+  },
+  {
+    "form": "ap-",
+    "type": "prefix",
+    "page": "ap-",
+    "cover": 2
+  },
+  {
+    "form": "ar-",
+    "type": "prefix",
+    "page": "ar-",
+    "cover": 29
+  },
+  {
+    "form": "as-",
+    "type": "prefix",
+    "page": "as-",
+    "cover": 23
+  },
+  {
+    "form": "at-",
+    "type": "prefix",
+    "page": "at-",
+    "cover": 57
+  },
+  {
+    "form": "axi-",
+    "type": "prefix",
+    "page": "axi-",
+    "cover": 2
+  },
+  {
+    "form": "back-",
+    "type": "prefix",
+    "page": "back-",
+    "cover": 2
+  },
+  {
+    "form": "bar-",
+    "type": "prefix",
+    "page": "bar-",
+    "cover": 2
+  },
+  {
+    "form": "bas-",
+    "type": "prefix",
+    "page": "bas-",
+    "cover": 8
+  },
+  {
+    "form": "basi-",
+    "type": "prefix",
+    "page": "basi-",
+    "cover": 2
+  },
+  {
+    "form": "bat-",
+    "type": "prefix",
+    "page": "bat-",
+    "cover": 9
+  },
+  {
+    "form": "be-",
+    "type": "prefix",
+    "page": "be-",
+    "cover": 25
+  },
+  {
+    "form": "bel-",
+    "type": "prefix",
+    "page": "bel-",
+    "cover": 3
+  },
+  {
+    "form": "bili-",
+    "type": "prefix",
+    "page": "bili-",
+    "cover": 2
+  },
+  {
+    "form": "bora-",
+    "type": "prefix",
+    "page": "bora-",
+    "cover": 2
+  },
+  {
+    "form": "brevi-",
+    "type": "prefix",
+    "page": "brevi-",
+    "cover": 4
+  },
+  {
+    "form": "cat-",
+    "type": "prefix",
+    "page": "cat-",
+    "cover": 5
+  },
+  {
+    "form": "cen-",
+    "type": "prefix",
+    "page": "cen-",
+    "cover": 6
+  },
+  {
+    "form": "cent-",
+    "type": "prefix",
+    "page": "cent-",
+    "cover": 5
+  },
+  {
+    "form": "chlor-",
+    "type": "prefix",
+    "page": "chlor-",
+    "cover": 2
+  },
+  {
+    "form": "co-",
+    "type": "prefix",
+    "page": "co-",
+    "cover": 28
+  },
+  {
+    "form": "au-",
+    "type": "prefix",
+    "page": "au-",
+    "cover": 2
+  },
+  {
+    "form": "ce-",
+    "type": "prefix",
+    "page": "ce-",
+    "cover": 20
+  },
+  {
+    "form": "contra-",
+    "type": "prefix",
+    "page": "contra-",
+    "cover": 2
+  },
+  {
+    "form": "di-",
+    "type": "prefix",
+    "page": "di-",
+    "cover": 13
+  },
+  {
+    "form": "ec-",
+    "type": "prefix",
+    "page": "ec-",
+    "cover": 12
+  },
+  {
+    "form": "ne-",
+    "type": "prefix",
+    "page": "ne-",
+    "cover": 23
+  },
+  {
+    "form": "po-",
+    "type": "prefix",
+    "page": "po-",
+    "cover": 5
+  },
+  {
+    "form": "-ab",
+    "type": "suffix",
+    "page": "-ab",
+    "cover": 204
+  },
+  {
+    "form": "-ability",
+    "type": "suffix",
+    "page": "-ability",
+    "cover": 2
+  },
+  {
+    "form": "-ably",
+    "type": "suffix",
+    "page": "-ably",
+    "cover": 2
+  },
+  {
+    "form": "-ac",
+    "type": "suffix",
+    "page": "-ac",
+    "cover": 26
+  },
+  {
+    "form": "-acy",
+    "type": "suffix",
+    "page": "-acy",
+    "cover": 3
+  },
+  {
+    "form": "-ade",
+    "type": "suffix",
+    "page": "-ade",
+    "cover": 5
+  },
+  {
+    "form": "-age",
+    "type": "suffix",
+    "page": "-age",
+    "cover": 3
+  },
+  {
+    "form": "-all",
+    "type": "suffix",
+    "page": "-all",
+    "cover": 8
+  },
+  {
+    "form": "-ally",
+    "type": "suffix",
+    "page": "-ally",
+    "cover": 5
+  },
+  {
+    "form": "-an",
+    "type": "suffix",
+    "page": "-an",
+    "cover": 28
+  },
+  {
+    "form": "-ance",
+    "type": "suffix",
+    "page": "-ance",
+    "cover": 3
+  },
+  {
+    "form": "-and",
+    "type": "suffix",
+    "page": "-and",
+    "cover": 4
+  },
+  {
+    "form": "-ant",
+    "type": "suffix",
+    "page": "-ant",
+    "cover": 5
+  },
+  {
+    "form": "-ar",
+    "type": "suffix",
+    "page": "-ar",
+    "cover": 29
+  },
+  {
+    "form": "-ard",
+    "type": "suffix",
+    "page": "-ard",
+    "cover": 5
+  },
+  {
+    "form": "-arian",
+    "type": "suffix",
+    "page": "-arian",
+    "cover": 3
+  },
+  {
+    "form": "-ary",
+    "type": "suffix",
+    "page": "-ary",
+    "cover": 3
+  },
+  {
+    "form": "-ase",
+    "type": "suffix",
+    "page": "-ase",
+    "cover": 4
+  },
+  {
+    "form": "-ast",
+    "type": "suffix",
+    "page": "-ast",
+    "cover": 4
+  },
+  {
+    "form": "-ata",
+    "type": "suffix",
+    "page": "-ata",
+    "cover": 2
+  }
+]

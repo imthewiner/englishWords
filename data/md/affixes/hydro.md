@@ -9,10 +9,15 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| hydrophobia | noun |  | **hydro** + phobia |
+| hydrosphere | noun |  | **hydro** + sphere |
+| hydrography | noun |  | **hydro** + graphy |
+| hydrothorax | noun |  | **hydro** + thorax |
+| hydrometric | adj |  | **hydro** + metric |
 
 ## 证据原文
 

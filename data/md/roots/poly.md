@@ -13,19 +13,23 @@
 3. 希腊 πολύς
 4. 英语 poly-
 
-## 相关单词（18）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | polymer | noun |  | **poly** + m + er |
 | polygon | n. | 多边形 | **poly** + gon |
+| polyoma | noun |  | **poly** + oma |
+| polyose | noun |  | **poly** + ose |
 | polyglot | n. | 通晓多语者 | **poly** + glot |
+| polyuria | noun |  | **poly** + uria |
 | polyphone | noun |  | **poly** + phon + e |
 | polyester | noun |  | **poly** + e + ster |
 | polyploid | adj |  | **poly** + pl + oid |
 | polyphony | noun |  | **poly** + phon + y |
 | copolymer | noun |  | co + **poly** + m + er |
 | polyphase | adj |  | **poly** + ph + ase |
+| polygenic | adj |  | **poly** + genic |
 | polysemous | adj |  | **poly** + sem + ous |
 | polybutene | noun |  | **poly** + bu + ten + e |
 | polytheism | n. | 多神教；多神论 | **poly** + the + ism |
@@ -35,6 +39,12 @@
 | monopoly | noun |  | mono + **poly** |
 | polygraph | noun |  | **poly** + graph |
 | polymorph | noun |  | **poly** + morph |
+| oligopoly | noun |  | oligo + **poly** |
+| polyhedral | adj |  | **poly** + hedral |
+| polygamous | adj |  | **poly** + gamous |
+| polychrome | adj |  | **poly** + chrome |
+| polyvalent | adj |  | **poly** + valent |
+| polyarteritis | noun |  | **poly** + arteritis |
 
 ## 证据原文
 

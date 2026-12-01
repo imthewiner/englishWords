@@ -1,0 +1,340 @@
+{
+  "source": "_work/tpl_affix.jsonl",
+  "rows": 5932,
+  "min_df": 2,
+  "entries_new": 1153,
+  "entries_new_by_type": {
+    "prefix": 128,
+    "root": 896,
+    "suffix": 129
+  },
+  "words_now": 441,
+  "publishable": 2125,
+  "words_after": 2566,
+  "blocked": {
+    "部件未建档": 3503,
+    "类型与位置冲突": 77,
+    "无 root": 147,
+    "已在 words": 63,
+    "部件含非字母": 17
+  },
+  "blocked_df1_only_words": 3501,
+  "blocked_forms": 3624,
+  "top_blocked_parts": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    },
+    {
+      "part": "lexico",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "nym",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "suffix"
+    },
+    {
+      "part": "articulation",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abdomin",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "bide",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abolition",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abort",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "broach",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abrupt",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abstract",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "absurd",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abysm",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abyss",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accept",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "accident",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "proportional",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "hardware",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "skill",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    },
+    {
+      "part": "abut",
+      "blocked_words": 1,
+      "df": 1,
+      "type": "root"
+    }
+  ],
+  "blocked_parts_df_ge_2": [
+    {
+      "part": "o",
+      "blocked_words": 2,
+      "df": 2,
+      "type": "root"
+    }
+  ],
+  "selfcheck": [
+    {
+      "word": "aback",
+      "parts": [
+        "a(prefix)",
+        "back(root)"
+      ],
+      "root": "back",
+      "evidence": "template"
+    },
+    {
+      "word": "bacteriaemia",
+      "parts": [
+        "bacteri(root)",
+        "aemia(suffix)"
+      ],
+      "root": "bacteri",
+      "evidence": "template"
+    },
+    {
+      "word": "cabalism",
+      "parts": [
+        "cabal(root)",
+        "ism(suffix)"
+      ],
+      "root": "cabal",
+      "evidence": "template"
+    },
+    {
+      "word": "damper",
+      "parts": [
+        "damp(root)",
+        "er(suffix)"
+      ],
+      "root": "damp",
+      "evidence": "template"
+    },
+    {
+      "word": "eagerly",
+      "parts": [
+        "eager(root)",
+        "ly(suffix)"
+      ],
+      "root": "eager",
+      "evidence": "template"
+    },
+    {
+      "word": "factoid",
+      "parts": [
+        "fact(root)",
+        "oid(suffix)"
+      ],
+      "root": "fac",
+      "evidence": "template"
+    },
+    {
+      "word": "gainer",
+      "parts": [
+        "gain(root)",
+        "er(suffix)"
+      ],
+      "root": "gain",
+      "evidence": "template"
+    },
+    {
+      "word": "hackee",
+      "parts": [
+        "hack(root)",
+        "ee(suffix)"
+      ],
+      "root": "hack",
+      "evidence": "template"
+    },
+    {
+      "word": "ichthyolatry",
+      "parts": [
+        "ichthyo(root)",
+        "latry(suffix)"
+      ],
+      "root": "ichthyo",
+      "evidence": "template"
+    },
+    {
+      "word": "jejunoileitis",
+      "parts": [
+        "jejuno(root)",
+        "ile(root)",
+        "itis(suffix)"
+      ],
+      "root": "jejuno",
+      "evidence": "template"
+    },
+    {
+      "word": "karyokinesis",
+      "parts": [
+        "karyo(root)",
+        "kinesis(root)"
+      ],
+      "root": "kinesis",
+      "evidence": "template"
+    },
+    {
+      "word": "labyrinthine",
+      "parts": [
+        "labyrinth(root)",
+        "ine(suffix)"
+      ],
+      "root": "labyrinth",
+      "evidence": "template"
+    },
+    {
+      "word": "macrocephalous",
+      "parts": [
+        "macro(prefix)",
+        "cephalous(root)"
+      ],
+      "root": "cephalous",
+      "evidence": "template"
+    },
+    {
+      "word": "nanocephalic",
+      "parts": [
+        "nano(prefix)",
+        "cephalic(root)"
+      ],
+      "root": "cephalic",
+      "evidence": "template"
+    },
+    {
+      "word": "objectification",
+      "parts": [
+        "object(root)",
+        "ification(root)"
+      ],
+      "root": "ification",
+      "evidence": "template"
+    },
+    {
+      "word": "pacificism",
+      "parts": [
+        "pacific(root)",
+        "ism(suffix)"
+      ],
+      "root": "pacific",
+      "evidence": "template"
+    },
+    {
+      "word": "quadraphonic",
+      "parts": [
+        "quadra(root)",
+        "phonic(root)"
+      ],
+      "root": "quadra",
+      "evidence": "template"
+    },
+    {
+      "word": "racialism",
+      "parts": [
+        "racial(root)",
+        "ism(suffix)"
+      ],
+      "root": "racial",
+      "evidence": "template"
+    },
+    {
+      "word": "saltine",
+      "parts": [
+        "salt(root)",
+        "ine(suffix)"
+      ],
+      "root": "salt",
+      "evidence": "template"
+    },
+    {
+      "word": "tachograph",
+      "parts": [
+        "tacho(root)",
+        "graph(root)"
+      ],
+      "root": "tacho",
+      "evidence": "template"
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261201-193908",
+  "entries_added": 1153,
+  "words_added": 2125,
+  "entries_after": 1340
+}

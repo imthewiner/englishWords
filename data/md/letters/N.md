@@ -30,9 +30,29 @@
 
 ## 以该字母开头的词根
 
+- [nasal](nasal.md) — 
+- [natal](natal.md) — 
+- [nation](nation.md) — 
+- [natural](natural.md) — 
+- [neck](neck.md) — 
+- [necro](necro.md) — 
+- [need](need.md) — 
+- [neglect](neglect.md) — 
 - [nem](nem.md) — 
+- [nephr](nephr.md) — 
+- [nephro](nephro.md) — 
 - [ner](ner.md) — 
 - [nesse](nesse.md) — 
+- [neur](neur.md) — 
+- [neutral](neutral.md) — 
+- [new](new.md) — 
+- [night](night.md) — 
+- [nomics](nomics.md) — 
 - [nomin](nomin.md) — 名字
+- [nomy](nomy.md) — 
 - [norm](norm.md) — 
 - [norma](norma.md) — 
+- [normal](normal.md) — 
+- [north](north.md) — 
+- [nourish](nourish.md) — 
+- [nucleate](nucleate.md) — 

@@ -13,14 +13,33 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（4）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| tourist | verb |  | tour + **ist** |
 | linguist | n. | 语言学家 | lingu + **ist** |
+| canonist | noun |  | canon + **ist** |
+| ruralist | noun |  | rural + **ist** |
+| vitalist | adj |  | vital + **ist** |
+| totemist | noun |  | totem + **ist** |
+| preterist | noun |  | preter + **ist** |
+| racialist | noun |  | racial + **ist** |
+| ritualist | noun |  | ritual + **ist** |
+| amoralist | noun |  | amoral + **ist** |
+| shamanist | noun |  | shaman + **ist** |
+| heraldist | noun |  | herald + **ist** |
+| mutualist | adj |  | mutual + **ist** |
+| naturalist | noun |  | natural + **ist** |
+| pacificist | noun |  | pacific + **ist** |
 | linguistics | n. | 语言学 | lingu + **ist** + ics |
+| reactionist | adj |  | reaction + **ist** |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
+| deviationist | noun |  | deviation + **ist** |
+| ornamentalist | noun |  | ornamental + **ist** |
+| separationist | noun |  | separation + **ist** |
 | microbiologist | noun |  | micro + bio + log + **ist** |
+| fundamentalist | noun |  | fundamental + **ist** |
 
 ## 证据原文
 

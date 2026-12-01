@@ -13,7 +13,7 @@
 3. πάθος
 4. 英语 -path / -pathy
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,9 @@
 | pathetic | adj |  | **path** + et + ic |
 | pathology | n. | 病理学 | **path** + o + log + y |
 | telepathy | n. | 心灵感应 | tele + **path** + y |
+| osteopath | noun |  | osteo + **path** |
+| sociopath | noun |  | socio + **path** |
+| homeopath | noun |  | homeo + **path** |
 
 ## 证据原文
 

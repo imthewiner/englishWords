@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（16）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,14 +25,31 @@
 | mention | v./n. | 提及 | ment + **ion** |
 | thermion | noun |  | therm + **ion** |
 | position | n. | 位置；立场 | posit + **ion** |
+| formation | noun |  | form + **ation** |
 | television | n. | 电视 | tele + vis + **ion** |
 | pretension | verb |  | pre + ten + **sion** |
+| expression | noun |  | express + **ion** |
+| combustion | noun |  | combust + **ion** |
+| temptation | noun |  | tempt + **ation** |
+| conduction | noun |  | conduct + **ion** |
+| relaxation | noun |  | relax + **ation** |
+| retraction | noun |  | retract + **ion** |
 | suppression | noun |  | sup + pres + **sion** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
+| occultation | noun |  | occult + **ation** |
+| subtraction | noun |  | subtract + **ion** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | hypertension | noun |  | hyper + ten + **sion** |
+| confirmation | noun |  | confirm + **ation** |
+| consultation | noun |  | consult + **ation** |
+| presentation | noun |  | present + **ation** |
 | teleportation | noun |  | tele + port + **ation** |
+| impersonation | noun |  | im + person + **ation** |
+| demyelination | noun |  | de + myelin + **ation** |
 | autoregulation | noun |  | auto + reg + u + lat + **ion** |
+| interpretation | noun |  | interpret + **ation** |
+| disembarkation | noun |  | disembark + **ation** |
+| experimentation | noun |  | experiment + **ation** |
 
 ## 证据原文
 

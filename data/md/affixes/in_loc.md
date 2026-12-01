@@ -13,12 +13,13 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（22）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | infer | v. | 推断；推论 | **in** + fer |
 | impel | v. | 驱使；推动 | **im** + pel |
+| inset | verb |  | **in** + set |
 | insert | noun |  | **in** + ser + t |
 | import | v. | 进口；输入 | **im** + port |
 | induce | v. | 诱导；引起 | **in** + duc + e |
@@ -29,16 +30,34 @@
 | infect | v. | 感染；传染 | **in** + fect |
 | impede | v. | 阻碍；妨碍 | **im** + ped + e |
 | invoke | v. | 调用；援引 | **in** + vok + e |
+| inside | prep |  | **in** + side |
+| inflow | verb |  | **in** + flow |
+| intake | noun |  | **in** + take |
+| inward | adj |  | **in** + ward |
+| inmate | noun |  | **in** + mate |
+| inpour | verb |  | **in** + pour |
 | inspect | v. | 检查；视察 | **in** + spect |
 | intense | adj |  | **in** + tens + e |
+| inweave | verb |  | **in** + weave |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
+| inaction | noun |  | **in** + action |
+| incurved | adj |  | **in** + curved |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | intensive | adj |  | **in** + tens + ive |
 | introvert | noun |  | **in** + tro + vert |
+| inflowing | adj |  | **in** + flowing |
+| incorrupt | adj |  | **in** + corrupt |
 | introspect | verb |  | **in** + tro + spect |
+| incomplete | adj |  | **in** + complete |
+| inharmonic | adj |  | **in** + harmonic |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
+| involuntary | adj |  | **in** + voluntary |
+| impersonation | noun |  | **im** + person + ation |
+| incombustible | adj |  | **in** + combust + ible |
+| insubordinate | adj |  | **in** + subordinate |
+| inconvertible | adj |  | **in** + convertible |
 
 ## 证据原文
 

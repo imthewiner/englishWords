@@ -9,10 +9,33 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| airing | noun |  | air + **ing** |
+| sewing | noun |  | sew + **ing** |
+| drawing | verb |  | draw + **ing** |
+| meaning | noun |  | mean + **ing** |
+| hanging | noun |  | hang + **ing** |
+| fishing | noun |  | fish + **ing** |
+| working | verb |  | work + **ing** |
+| bearing | verb |  | bear + **ing** |
+| healing | noun |  | heal + **ing** |
+| winding | noun |  | wind + **ing** |
+| wilding | verb |  | wild + **ing** |
+| hunting | verb |  | hunt + **ing** |
+| playing | noun |  | play + **ing** |
+| spelling | verb |  | spell + **ing** |
+| thinking | verb |  | think + **ing** |
+| dressing | noun |  | dress + **ing** |
+| guessing | noun |  | guess + **ing** |
+| shadowing | noun |  | shadow + **ing** |
+| gathering | noun |  | gather + **ing** |
+| accounting |  |  | account + **ing** |
+| flattering | adj |  | flatter + **ing** |
+| thundering | noun |  | thunder + **ing** |
+| questioning | noun |  | question + **ing** |
 
 ## 证据原文
 

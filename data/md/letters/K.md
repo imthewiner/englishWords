@@ -30,4 +30,11 @@
 
 ## 以该字母开头的词根
 
+- [karyo](karyo.md) — 
+- [kerat](kerat.md) — 
+- [kerato](kerato.md) — 
+- [kind](kind.md) — 
 - [kine](kine.md) — 运动
+- [kinesis](kinesis.md) — 
+- [kinetic](kinetic.md) — 
+- [king](king.md) — 

@@ -28,3 +28,37 @@
 
 来源：en.wikipedia.org / E · 社区·非官方 · 抓取于 2026-11-30
 
+## 以该字母开头的词根
+
+- [eager](eager.md) — 
+- [eat](eat.md) — 
+- [echo](echo.md) — 
+- [economic](economic.md) — 
+- [economist](economist.md) — 
+- [ecumenic](ecumenic.md) — 
+- [electrical](electrical.md) — 
+- [electro](electro.md) — 
+- [elf](elf.md) — 
+- [embol](embol.md) — 
+- [embolism](embolism.md) — 
+- [encephalitis](encephalitis.md) — 
+- [encephalo](encephalo.md) — 
+- [encephalon](encephalon.md) — 
+- [endo](endo.md) — 
+- [engage](engage.md) — 
+- [engine](engine.md) — 
+- [entero](entero.md) — 
+- [ento](ento.md) — 
+- [epiphyte](epiphyte.md) — 
+- [ergot](ergot.md) — 
+- [erythro](erythro.md) — 
+- [ether](ether.md) — 
+- [ever](ever.md) — 
+- [evil](evil.md) — 
+- [expect](expect.md) — 
+- [experiment](experiment.md) — 
+- [exploit](exploit.md) — 
+- [exploratory](exploratory.md) — 
+- [express](express.md) — 
+- [exterior](exterior.md) — 
+- [eye](eye.md) — 

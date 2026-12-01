@@ -13,7 +13,7 @@
 3. 中古法语 ex-
 4. 英语 ex-
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | expedite | v. | 加快；促进 | **ex** + ped + ite |
 | extrovert | adj |  | **ex** + tro + vert |
 | extravert | noun |  | **ex** + tra + vert |
+| exterritorial | adj |  | **ex** + territorial |
 
 ## 证据原文
 

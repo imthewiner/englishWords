@@ -13,11 +13,12 @@
 3. 希腊 ὕδωρ
 4. 英语 -hydr
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hydrate | verb |  | **hydr** + ate |
+| hydrant | noun |  | **hydr** + ant |
 | hydrogen | n. | 氢 | **hydr** + o + gen |
 | dehydrate | v. | 脱水；使干燥 | de + **hydr** + ate |
 | hydraulic | adj. | 液压的；水力的 | **hydr** + aul + ic |

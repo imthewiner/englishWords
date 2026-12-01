@@ -1,0 +1,1569 @@
+{
+  "mode": "apply",
+  "proposals": 212,
+  "passed": 83,
+  "rejected": 129,
+  "reject_reasons": {
+    "可回填草稿 <2": 53,
+    "候选词形未在原文逐字出现": 15,
+    "语言阶段未在原文明确": 10,
+    "语言阶段 Ancient Greek": 1,
+    "语言阶段 Latin": 1,
+    "与现有 entries 归一化后重名": 30,
+    "语言阶段 English": 27,
+    "原文缺失": 3,
+    "语言阶段 Proto-Italic": 1,
+    "语言阶段 Middle French": 1,
+    "source_url 打不开": 1
+  },
+  "passed_detail": [
+    {
+      "id": "abs",
+      "form": "abs",
+      "type": "prefix",
+      "coverable": 75,
+      "source": "live"
+    },
+    {
+      "id": "apo",
+      "form": "apo",
+      "type": "prefix",
+      "coverable": 58,
+      "source": "live"
+    },
+    {
+      "id": "back",
+      "form": "back-",
+      "type": "prefix",
+      "coverable": 77,
+      "source": "live"
+    },
+    {
+      "id": "bel",
+      "form": "bel-",
+      "type": "prefix",
+      "coverable": 60,
+      "source": "live"
+    },
+    {
+      "id": "brevi",
+      "form": "brevi-",
+      "type": "prefix",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "car",
+      "form": "car",
+      "type": "prefix",
+      "coverable": 224,
+      "source": "live"
+    },
+    {
+      "id": "cat",
+      "form": "cat",
+      "type": "prefix",
+      "coverable": 120,
+      "source": "live"
+    },
+    {
+      "id": "end",
+      "form": "end",
+      "type": "prefix",
+      "coverable": 77,
+      "source": "live"
+    },
+    {
+      "id": "epi",
+      "form": "epi",
+      "type": "prefix",
+      "coverable": 91,
+      "source": "live"
+    },
+    {
+      "id": "hand",
+      "form": "hand",
+      "type": "prefix",
+      "coverable": 68,
+      "source": "live"
+    },
+    {
+      "id": "hydro",
+      "form": "hydro",
+      "type": "prefix",
+      "coverable": 63,
+      "source": "live"
+    },
+    {
+      "id": "hyper",
+      "form": "hyper",
+      "type": "prefix",
+      "coverable": 75,
+      "source": "live"
+    },
+    {
+      "id": "over",
+      "form": "over",
+      "type": "prefix",
+      "coverable": 235,
+      "source": "live"
+    },
+    {
+      "id": "par",
+      "form": "par",
+      "type": "prefix",
+      "coverable": 237,
+      "source": "live"
+    },
+    {
+      "id": "para",
+      "form": "para",
+      "type": "prefix",
+      "coverable": 97,
+      "source": "live"
+    },
+    {
+      "id": "post",
+      "form": "post",
+      "type": "prefix",
+      "coverable": 64,
+      "source": "live"
+    },
+    {
+      "id": "sea",
+      "form": "sea",
+      "type": "prefix",
+      "coverable": 67,
+      "source": "live"
+    },
+    {
+      "id": "self",
+      "form": "self",
+      "type": "prefix",
+      "coverable": 157,
+      "source": "live"
+    },
+    {
+      "id": "semi",
+      "form": "semi",
+      "type": "prefix",
+      "coverable": 71,
+      "source": "live"
+    },
+    {
+      "id": "syn",
+      "form": "syn",
+      "type": "prefix",
+      "coverable": 82,
+      "source": "live"
+    },
+    {
+      "id": "under",
+      "form": "under",
+      "type": "prefix",
+      "coverable": 130,
+      "source": "live"
+    },
+    {
+      "id": "war",
+      "form": "war",
+      "type": "prefix",
+      "coverable": 61,
+      "source": "live"
+    },
+    {
+      "id": "abashen",
+      "form": "abashen",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "abatre",
+      "form": "abatre",
+      "type": "root",
+      "coverable": 6,
+      "source": "live"
+    },
+    {
+      "id": "aberr",
+      "form": "aberr",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "aberro",
+      "form": "aberrō",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "abeter",
+      "form": "abeter",
+      "type": "root",
+      "coverable": 14,
+      "source": "live"
+    },
+    {
+      "id": "abiden",
+      "form": "abiden",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "ablebor",
+      "form": "ablebor",
+      "type": "root",
+      "coverable": 123,
+      "source": "live"
+    },
+    {
+      "id": "aboleo",
+      "form": "aboleō",
+      "type": "root",
+      "coverable": 26,
+      "source": "live"
+    },
+    {
+      "id": "abolir",
+      "form": "abolir",
+      "type": "root",
+      "coverable": 22,
+      "source": "live"
+    },
+    {
+      "id": "aboliss",
+      "form": "aboliss",
+      "type": "root",
+      "coverable": 6,
+      "source": "live"
+    },
+    {
+      "id": "aborior",
+      "form": "aborior",
+      "type": "root",
+      "coverable": 21,
+      "source": "live"
+    },
+    {
+      "id": "abrado",
+      "form": "abrādō",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "and",
+      "form": "and",
+      "type": "root",
+      "coverable": 493,
+      "source": "live"
+    },
+    {
+      "id": "emp",
+      "form": "emp",
+      "type": "root",
+      "coverable": 110,
+      "source": "live"
+    },
+    {
+      "id": "ent",
+      "form": "ent",
+      "type": "root",
+      "coverable": 1000,
+      "source": "live"
+    },
+    {
+      "id": "ers",
+      "form": "ers",
+      "type": "root",
+      "coverable": 391,
+      "source": "live"
+    },
+    {
+      "id": "ind",
+      "form": "ind",
+      "type": "root",
+      "coverable": 193,
+      "source": "live"
+    },
+    {
+      "id": "mentom",
+      "form": "mentom",
+      "type": "root",
+      "coverable": 174,
+      "source": "live"
+    },
+    {
+      "id": "nem",
+      "form": "nem",
+      "type": "root",
+      "coverable": 60,
+      "source": "live"
+    },
+    {
+      "id": "ner",
+      "form": "ner",
+      "type": "root",
+      "coverable": 181,
+      "source": "live"
+    },
+    {
+      "id": "nes",
+      "form": "nes",
+      "type": "root",
+      "coverable": 2121,
+      "source": "live"
+    },
+    {
+      "id": "nesse",
+      "form": "nesse",
+      "type": "root",
+      "coverable": 9,
+      "source": "live"
+    },
+    {
+      "id": "pres",
+      "form": "pres",
+      "type": "root",
+      "coverable": 103,
+      "source": "live"
+    },
+    {
+      "id": "sel",
+      "form": "sel",
+      "type": "root",
+      "coverable": 98,
+      "source": "live"
+    },
+    {
+      "id": "sem",
+      "form": "sem",
+      "type": "root",
+      "coverable": 85,
+      "source": "live"
+    },
+    {
+      "id": "ser",
+      "form": "ser",
+      "type": "root",
+      "coverable": 127,
+      "source": "live"
+    },
+    {
+      "id": "ter",
+      "form": "ter",
+      "type": "root",
+      "coverable": 1138,
+      "source": "live"
+    },
+    {
+      "id": "tra",
+      "form": "tra",
+      "type": "root",
+      "coverable": 550,
+      "source": "live"
+    },
+    {
+      "id": "tre",
+      "form": "tre",
+      "type": "root",
+      "coverable": 183,
+      "source": "live"
+    },
+    {
+      "id": "tro",
+      "form": "tro",
+      "type": "root",
+      "coverable": 442,
+      "source": "live"
+    },
+    {
+      "id": "and",
+      "form": "-and",
+      "type": "suffix",
+      "coverable": 135,
+      "source": "live"
+    },
+    {
+      "id": "ative",
+      "form": "ative",
+      "type": "suffix",
+      "coverable": 225,
+      "source": "live"
+    },
+    {
+      "id": "board",
+      "form": "board",
+      "type": "suffix",
+      "coverable": 77,
+      "source": "live"
+    },
+    {
+      "id": "ency",
+      "form": "ency",
+      "type": "suffix",
+      "coverable": 83,
+      "source": "live"
+    },
+    {
+      "id": "eous",
+      "form": "eous",
+      "type": "suffix",
+      "coverable": 99,
+      "source": "live"
+    },
+    {
+      "id": "est",
+      "form": "est",
+      "type": "suffix",
+      "coverable": 77,
+      "source": "live"
+    },
+    {
+      "id": "ful",
+      "form": "ful",
+      "type": "suffix",
+      "coverable": 222,
+      "source": "live"
+    },
+    {
+      "id": "ial",
+      "form": "ial",
+      "type": "suffix",
+      "coverable": 290,
+      "source": "live"
+    },
+    {
+      "id": "ian",
+      "form": "ian",
+      "type": "suffix",
+      "coverable": 194,
+      "source": "live"
+    },
+    {
+      "id": "ication",
+      "form": "ication",
+      "type": "suffix",
+      "coverable": 127,
+      "source": "live"
+    },
+    {
+      "id": "ied",
+      "form": "ied",
+      "type": "suffix",
+      "coverable": 75,
+      "source": "live"
+    },
+    {
+      "id": "ine",
+      "form": "ine",
+      "type": "suffix",
+      "coverable": 503,
+      "source": "live"
+    },
+    {
+      "id": "ish",
+      "form": "ish",
+      "type": "suffix",
+      "coverable": 364,
+      "source": "live"
+    },
+    {
+      "id": "istic",
+      "form": "istic",
+      "type": "suffix",
+      "coverable": 141,
+      "source": "live"
+    },
+    {
+      "id": "ite",
+      "form": "ite",
+      "type": "suffix",
+      "coverable": 290,
+      "source": "live"
+    },
+    {
+      "id": "ization",
+      "form": "ization",
+      "type": "suffix",
+      "coverable": 202,
+      "source": "live"
+    },
+    {
+      "id": "less",
+      "form": "less",
+      "type": "suffix",
+      "coverable": 319,
+      "source": "live"
+    },
+    {
+      "id": "let",
+      "form": "let",
+      "type": "suffix",
+      "coverable": 102,
+      "source": "live"
+    },
+    {
+      "id": "like",
+      "form": "like",
+      "type": "suffix",
+      "coverable": 209,
+      "source": "live"
+    },
+    {
+      "id": "line",
+      "form": "line",
+      "type": "suffix",
+      "coverable": 103,
+      "source": "live"
+    },
+    {
+      "id": "ling",
+      "form": "ling",
+      "type": "suffix",
+      "coverable": 138,
+      "source": "live"
+    },
+    {
+      "id": "logy",
+      "form": "logy",
+      "type": "suffix",
+      "coverable": 209,
+      "source": "live"
+    },
+    {
+      "id": "oid",
+      "form": "oid",
+      "type": "suffix",
+      "coverable": 140,
+      "source": "live"
+    },
+    {
+      "id": "ology",
+      "form": "ology",
+      "type": "suffix",
+      "coverable": 200,
+      "source": "live"
+    },
+    {
+      "id": "ory",
+      "form": "ory",
+      "type": "suffix",
+      "coverable": 198,
+      "source": "live"
+    },
+    {
+      "id": "ship",
+      "form": "ship",
+      "type": "suffix",
+      "coverable": 152,
+      "source": "live"
+    },
+    {
+      "id": "ster",
+      "form": "ster",
+      "type": "suffix",
+      "coverable": 170,
+      "source": "live"
+    },
+    {
+      "id": "tic",
+      "form": "tic",
+      "type": "suffix",
+      "coverable": 661,
+      "source": "live"
+    },
+    {
+      "id": "way",
+      "form": "way",
+      "type": "suffix",
+      "coverable": 85,
+      "source": "live"
+    },
+    {
+      "id": "weed",
+      "form": "weed",
+      "type": "suffix",
+      "coverable": 74,
+      "source": "live"
+    },
+    {
+      "id": "wort",
+      "form": "wort",
+      "type": "suffix",
+      "coverable": 61,
+      "source": "live"
+    }
+  ],
+  "rejected_detail": [
+    {
+      "id": "ab",
+      "form": "ab-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino-",
+      "reasons": [
+        "候选词形 abdomino- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "abio",
+      "form": "abio",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "ac-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "acantho",
+      "form": "acantho",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "acar",
+      "form": "acar",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "acro",
+      "form": "acro",
+      "reasons": [
+        "语言阶段 Ancient Greek（Ancient Greek）未在原文出现"
+      ]
+    },
+    {
+      "id": "acu",
+      "form": "acu",
+      "reasons": [
+        "语言阶段 Latin（Latin）未在原文出现"
+      ]
+    },
+    {
+      "id": "adeno",
+      "form": "adeno",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "adren",
+      "form": "adren",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "adreno",
+      "form": "adreno",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "af",
+      "form": "af-",
+      "reasons": [
+        "候选词形 af- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ag",
+      "form": "ag-",
+      "reasons": [
+        "候选词形 ag- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "all-",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "an-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "as",
+      "form": "as-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "at",
+      "form": "at-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "basi",
+      "form": "basi-",
+      "reasons": [
+        "候选词形 basi- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "be",
+      "form": "be-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bili",
+      "form": "bili-",
+      "reasons": [
+        "候选词形 bili- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "cen",
+      "form": "cen-",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "co",
+      "form": "co-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "contra",
+      "form": "contra-",
+      "reasons": [
+        "候选词形 contra- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "counter",
+      "form": "counter",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "des",
+      "form": "des",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "di",
+      "form": "di-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ec",
+      "form": "ec",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "es",
+      "form": "es",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "fo",
+      "form": "fo",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "fore",
+      "form": "fore",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "hypo",
+      "form": "hypo",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "ki",
+      "form": "kī",
+      "reasons": [
+        "候选词形 kī 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "multi",
+      "form": "multi",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ne",
+      "form": "né",
+      "reasons": [
+        "候选词形 né 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "neuro",
+      "form": "neuro",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "no",
+      "form": "no",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "on",
+      "form": "on",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "out",
+      "form": "out",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "peri",
+      "form": "peri",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "pin",
+      "form": "pin",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "super",
+      "form": "super",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "to",
+      "form": "to",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "tri",
+      "form": "tri",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "uni",
+      "form": "uni",
+      "reasons": [
+        "原文缺失（库内无 etymology_en 且实时抓取失败）"
+      ]
+    },
+    {
+      "id": "up",
+      "form": "up",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "win",
+      "form": "win",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "abattre",
+      "form": "abattre",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomen",
+      "form": "abdōmen",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomin",
+      "form": "abdomin",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino",
+      "reasons": [
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abduco",
+      "form": "abdūcō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abecedary",
+      "form": "abecedary",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abhorreo",
+      "form": "abhorreō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abidan",
+      "form": "ābīdan",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ablacto",
+      "form": "ablactō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abnego",
+      "form": "abnegō",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abolitionemlbor",
+      "form": "abolitiōnemlbor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abominabilis",
+      "form": "abōminābilis",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abominor",
+      "form": "abōminor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abortionembor",
+      "form": "abortiōnembor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aboven",
+      "form": "aboven",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abrogat",
+      "form": "abrogat",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abrogo",
+      "form": "abrogō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ana",
+      "form": "ănă",
+      "reasons": [
+        "候选词形 ănă 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ande",
+      "form": "ande",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "bandon",
+      "form": "bandon",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "bandum",
+      "form": "bandum",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "bl",
+      "form": "bl-",
+      "reasons": [
+        "候选词形 bl- 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "brevio",
+      "form": "breviō",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "brevis",
+      "form": "brevis",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "cis",
+      "form": "cis",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "dia",
+      "form": "dia",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "dis",
+      "form": "dīs",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "genesis",
+      "form": "génesis",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "mal",
+      "form": "mal",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "mel",
+      "form": "mel",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "mer",
+      "form": "mer",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "mid",
+      "form": "mid",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "nan",
+      "form": "nān",
+      "reasons": [
+        "候选词形 nān 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "norm",
+      "form": "norm",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "norma",
+      "form": "norma",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ominor",
+      "form": "ōminor",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "sur",
+      "form": "sur",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "tio",
+      "form": "tiō",
+      "reasons": [
+        "语言阶段 Proto-Italic（Proto-Italic）未在原文出现"
+      ]
+    },
+    {
+      "id": "uni",
+      "form": "ūni",
+      "reasons": [
+        "原文缺失（库内无 etymology_en 且实时抓取失败）"
+      ]
+    },
+    {
+      "id": "ability",
+      "form": "-ability",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ably",
+      "form": "-ably",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "-ac",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "acy",
+      "form": "-acy",
+      "reasons": [
+        "候选词形 -acy 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ade",
+      "form": "-ade",
+      "reasons": [
+        "候选词形 -ade 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "age",
+      "form": "-age",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "-all",
+      "reasons": [
+        "候选词形 -all 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ally",
+      "form": "-ally",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "-an",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ance",
+      "form": "ance",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ant",
+      "form": "-ant",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ar",
+      "form": "-ar",
+      "reasons": [
+        "候选词形 -ar 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ard",
+      "form": "-ard",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "arian",
+      "form": "-arian",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ary",
+      "form": "ary",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ase",
+      "form": "-ase",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ast",
+      "form": "-ast",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ator",
+      "form": "ātor",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "cy",
+      "form": "cy",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ed",
+      "form": "ed",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ee",
+      "form": "ee",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "el",
+      "form": "el",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ence",
+      "form": "ence",
+      "reasons": [
+        "语言阶段 Middle French（Middle French）未在原文出现"
+      ]
+    },
+    {
+      "id": "et",
+      "form": "et",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "graphy",
+      "form": "graphy",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "ia",
+      "form": "ia",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ical",
+      "form": "ical",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ification",
+      "form": "ification",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "ing",
+      "form": "ing",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ist",
+      "form": "ĭst",
+      "reasons": [
+        "原文缺失（库内无 etymology_en 且实时抓取失败）",
+        "source_url 打不开（无 URL）",
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "itis",
+      "form": "itis",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "le",
+      "form": "le",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ly",
+      "form": "ly",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ness",
+      "form": "ness",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "or",
+      "form": "or",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "osis",
+      "form": "osis",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "otic",
+      "form": "otic",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "ry",
+      "form": "ry",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "son",
+      "form": "son",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "th",
+      "form": "th",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "tor",
+      "form": "tōr",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ty",
+      "form": "ty",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "wood",
+      "form": "wood",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    },
+    {
+      "id": "work",
+      "form": "work",
+      "reasons": [
+        "语言阶段 English（English）未在原文出现"
+      ]
+    }
+  ],
+  "write": {
+    "inserted": 83,
+    "backup": "_work/backups/etymology.db.bak-20261201-184055"
+  },
+  "resegment": {
+    "resegmented": 53215,
+    "confidence": {
+      "low": 47551,
+      "medium": 3550,
+      "high": 2114
+    }
+  },
+  "publish": {
+    "published": 14,
+    "added": 14,
+    "already": 0,
+    "blocked": {
+      "残留过大（单段残留 5 个字母）": 144,
+      "残留过大（单段残留 4 个字母）": 251,
+      "无可用切分": 8002,
+      "词根未锚定（anchor_ok=0）": 780,
+      "残留过大（单段残留 8 个字母）": 20,
+      "残留过大（单段残留 3 个字母）": 394,
+      "残留过大（单段残留 9 个字母）": 7,
+      "残留过大（残留占词长 33%）": 46,
+      "残留过大（残留占词长 50%）": 3,
+      "整词祖先": 43,
+      "残留过大（单段残留 15 个字母）": 1,
+      "残留过大（单段残留 6 个字母）": 91,
+      "残留过大（残留占词长 36%）": 3,
+      "含连字符复合词": 71,
+      "残留过大（残留占词长 57%）": 6,
+      "残留过大（单段残留 7 个字母）": 41,
+      "残留过大（单段残留 13 个字母）": 1,
+      "残留过大（残留占词长 40%）": 71,
+      "残留过大（单段残留 11 个字母）": 3,
+      "残留过大（残留占词长 44%）": 5,
+      "残留过大（单段残留 28 个字母）": 1,
+      "残留过大（单段残留 10 个字母）": 2
+    }
+  },
+  "spot_check": {
+    "checked": 8,
+    "failed": 0,
+    "fail_rate": 0.0,
+    "fails": []
+  },
+  "rollback": false
+}

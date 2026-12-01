@@ -1,0 +1,7058 @@
+{
+ "accountant": {
+  "word": "accountant",
+  "parts": [
+   "account",
+   "ant"
+  ],
+  "template": "suffix"
+ },
+ "musical": {
+  "word": "musical",
+  "parts": [
+   "music",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "update": {
+  "word": "update",
+  "parts": [
+   "up-",
+   "date"
+  ],
+  "template": "prefix"
+ },
+ "reset": {
+  "word": "reset",
+  "parts": [
+   "re",
+   "set"
+  ],
+  "template": "prefix"
+ },
+ "hangdog": {
+  "word": "hangdog",
+  "parts": [
+   "hang",
+   "dog"
+  ],
+  "template": "compound"
+ },
+ "hyperlink": {
+  "word": "hyperlink",
+  "parts": [
+   "hyper",
+   "link"
+  ],
+  "template": "prefix"
+ },
+ "democrat": {
+  "word": "democrat",
+  "parts": [
+   "demo-",
+   "-crat"
+  ],
+  "template": "affix"
+ },
+ "railroad": {
+  "word": "railroad",
+  "parts": [
+   "rail",
+   "road"
+  ],
+  "template": "compound"
+ },
+ "evergreen": {
+  "word": "evergreen",
+  "parts": [
+   "ever",
+   "green"
+  ],
+  "template": "compound"
+ },
+ "speaker": {
+  "word": "speaker",
+  "parts": [
+   "speak",
+   "-er"
+  ],
+  "template": "affix"
+ },
+ "ghostwriter": {
+  "word": "ghostwriter",
+  "parts": [
+   "ghost",
+   "writer"
+  ],
+  "template": "compound"
+ },
+ "printer": {
+  "word": "printer",
+  "parts": [
+   "print",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "cowboy": {
+  "word": "cowboy",
+  "parts": [
+   "cow",
+   "boy"
+  ],
+  "template": "compound"
+ },
+ "stakeholder": {
+  "word": "stakeholder",
+  "parts": [
+   "stake",
+   "holder"
+  ],
+  "template": "compound"
+ },
+ "hardcore": {
+  "word": "hardcore",
+  "parts": [
+   "hard",
+   "core"
+  ],
+  "template": "compound"
+ },
+ "gentleman": {
+  "word": "gentleman",
+  "parts": [
+   "gentle",
+   "man"
+  ],
+  "template": "compound"
+ },
+ "autolatry": {
+  "word": "autolatry",
+  "parts": [
+   "auto",
+   "latry"
+  ],
+  "template": "confix"
+ },
+ "feeling": {
+  "word": "feeling",
+  "parts": [
+   "feel",
+   "ing"
+  ],
+  "template": "suffix"
+ },
+ "airport": {
+  "word": "airport",
+  "parts": [
+   "air",
+   "port"
+  ],
+  "template": "compound"
+ },
+ "diode": {
+  "word": "diode",
+  "parts": [
+   "di",
+   "ode"
+  ],
+  "template": "confix"
+ },
+ "banker": {
+  "word": "banker",
+  "parts": [
+   "bank",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "referee": {
+  "word": "referee",
+  "parts": [
+   "refer",
+   "ee"
+  ],
+  "template": "suffix"
+ },
+ "buzzword": {
+  "word": "buzzword",
+  "parts": [
+   "buzz",
+   "word"
+  ],
+  "template": "affix"
+ },
+ "upcoming": {
+  "word": "upcoming",
+  "parts": [
+   "up",
+   "coming"
+  ],
+  "template": "compound"
+ },
+ "fishing": {
+  "word": "fishing",
+  "parts": [
+   "fish",
+   "ing"
+  ],
+  "template": "suffix"
+ },
+ "warlord": {
+  "word": "warlord",
+  "parts": [
+   "war",
+   "lord"
+  ],
+  "template": "compound"
+ },
+ "seagoing": {
+  "word": "seagoing",
+  "parts": [
+   "sea",
+   "going"
+  ],
+  "template": "compound"
+ },
+ "pinball": {
+  "word": "pinball",
+  "parts": [
+   "pin",
+   "ball"
+  ],
+  "template": "compound"
+ },
+ "printmaking": {
+  "word": "printmaking",
+  "parts": [
+   "print",
+   "making"
+  ],
+  "template": "compound"
+ },
+ "folklore": {
+  "word": "folklore",
+  "parts": [
+   "folk",
+   "lore"
+  ],
+  "template": "compound"
+ },
+ "outfit": {
+  "word": "outfit",
+  "parts": [
+   "out-",
+   "fit"
+  ],
+  "template": "prefix"
+ },
+ "township": {
+  "word": "township",
+  "parts": [
+   "town",
+   "-ship"
+  ],
+  "template": "suffix"
+ },
+ "amidships": {
+  "word": "amidships",
+  "parts": [
+   "amid",
+   "ships"
+  ],
+  "template": "compound"
+ },
+ "standing": {
+  "word": "standing",
+  "parts": [
+   "stand",
+   "ing"
+  ],
+  "template": "suffix"
+ },
+ "impeachment": {
+  "word": "impeachment",
+  "parts": [
+   "impeach",
+   "-ment"
+  ],
+  "template": "suffix"
+ },
+ "offstage": {
+  "word": "offstage",
+  "parts": [
+   "off",
+   "stage"
+  ],
+  "template": "compound"
+ },
+ "necrophagia": {
+  "word": "necrophagia",
+  "parts": [
+   "necro",
+   "phagia"
+  ],
+  "template": "confix"
+ },
+ "carpetbag": {
+  "word": "carpetbag",
+  "parts": [
+   "carpet",
+   "bag"
+  ],
+  "template": "compound"
+ },
+ "concertina": {
+  "word": "concertina",
+  "parts": [
+   "concert",
+   "ina"
+  ],
+  "template": "suffix"
+ },
+ "therewithal": {
+  "word": "therewithal",
+  "parts": [
+   "there",
+   "withal"
+  ],
+  "template": "compound"
+ },
+ "marshmallow": {
+  "word": "marshmallow",
+  "parts": [
+   "marsh",
+   "mallow"
+  ],
+  "template": "compound"
+ },
+ "backbench": {
+  "word": "backbench",
+  "parts": [
+   "back",
+   "bench"
+  ],
+  "template": "compound"
+ },
+ "blockbuster": {
+  "word": "blockbuster",
+  "parts": [
+   "block",
+   "buster"
+  ],
+  "template": "compound"
+ },
+ "gynogenesis": {
+  "word": "gynogenesis",
+  "parts": [
+   "gyno",
+   "genesis"
+  ],
+  "template": "confix"
+ },
+ "finis": {
+  "word": "finis",
+  "parts": [
+   "fini",
+   "s"
+  ],
+  "template": "suffix"
+ },
+ "dressing": {
+  "word": "dressing",
+  "parts": [
+   "dress",
+   "ing"
+  ],
+  "template": "suffix"
+ },
+ "mastermind": {
+  "word": "mastermind",
+  "parts": [
+   "master",
+   "mind"
+  ],
+  "template": "compound"
+ },
+ "tricolor": {
+  "word": "tricolor",
+  "parts": [
+   "tri",
+   "color"
+  ],
+  "template": "prefix"
+ },
+ "neurogenic": {
+  "word": "neurogenic",
+  "parts": [
+   "neuro",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "kingpin": {
+  "word": "kingpin",
+  "parts": [
+   "king",
+   "pin"
+  ],
+  "template": "compound"
+ },
+ "headline": {
+  "word": "headline",
+  "parts": [
+   "head",
+   "line"
+  ],
+  "template": "compound"
+ },
+ "airfreight": {
+  "word": "airfreight",
+  "parts": [
+   "air",
+   "freight"
+  ],
+  "template": "compound"
+ },
+ "hillbilly": {
+  "word": "hillbilly",
+  "parts": [
+   "hill",
+   "billy"
+  ],
+  "template": "compound"
+ },
+ "all-embracing": {
+  "word": "all-embracing",
+  "parts": [
+   "all",
+   "embracing"
+  ],
+  "template": "compound"
+ },
+ "exocentric": {
+  "word": "exocentric",
+  "parts": [
+   "exo",
+   "centric"
+  ],
+  "template": "confix"
+ },
+ "native-born": {
+  "word": "native-born",
+  "parts": [
+   "native",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "zygodactyl": {
+  "word": "zygodactyl",
+  "parts": [
+   "zygo",
+   "dactyl"
+  ],
+  "template": "confix"
+ },
+ "all-time": {
+  "word": "all-time",
+  "parts": [
+   "all",
+   "time"
+  ],
+  "template": "compound"
+ },
+ "spadework": {
+  "word": "spadework",
+  "parts": [
+   "spade",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "autogamous": {
+  "word": "autogamous",
+  "parts": [
+   "auto",
+   "gamous"
+  ],
+  "template": "confix"
+ },
+ "lipoid": {
+  "word": "lipoid",
+  "parts": [
+   "lip",
+   "oid"
+  ],
+  "template": "confix"
+ },
+ "timework": {
+  "word": "timework",
+  "parts": [
+   "time",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "tetramerous": {
+  "word": "tetramerous",
+  "parts": [
+   "tetra",
+   "merous"
+  ],
+  "template": "confix"
+ },
+ "pentamerous": {
+  "word": "pentamerous",
+  "parts": [
+   "penta",
+   "merous"
+  ],
+  "template": "confix"
+ },
+ "archaeozoic": {
+  "word": "archaeozoic",
+  "parts": [
+   "archaeo",
+   "zoic"
+  ],
+  "template": "confix"
+ },
+ "paperback": {
+  "word": "paperback",
+  "parts": [
+   "paper",
+   "back"
+  ],
+  "template": "compound"
+ },
+ "typeset": {
+  "word": "typeset",
+  "parts": [
+   "type",
+   "set"
+  ],
+  "template": "compound"
+ },
+ "flashback": {
+  "word": "flashback",
+  "parts": [
+   "flash",
+   "back"
+  ],
+  "template": "compound"
+ },
+ "archeozoic": {
+  "word": "archeozoic",
+  "parts": [
+   "archeo",
+   "zoic"
+  ],
+  "template": "confix"
+ },
+ "anyplace": {
+  "word": "anyplace",
+  "parts": [
+   "any",
+   "place"
+  ],
+  "template": "compound"
+ },
+ "isothermic": {
+  "word": "isothermic",
+  "parts": [
+   "iso",
+   "thermic"
+  ],
+  "template": "confix"
+ },
+ "pacemaker": {
+  "word": "pacemaker",
+  "parts": [
+   "pace",
+   "maker"
+  ],
+  "template": "compound"
+ },
+ "headhunter": {
+  "word": "headhunter",
+  "parts": [
+   "head",
+   "hunter"
+  ],
+  "template": "compound"
+ },
+ "hydrant": {
+  "word": "hydrant",
+  "parts": [
+   "hydr",
+   "ant"
+  ],
+  "template": "confix"
+ },
+ "amygdalin": {
+  "word": "amygdalin",
+  "parts": [
+   "amygdal",
+   "in"
+  ],
+  "template": "confix"
+ },
+ "lifesaving": {
+  "word": "lifesaving",
+  "parts": [
+   "life",
+   "saving"
+  ],
+  "template": "compound"
+ },
+ "pyromancy": {
+  "word": "pyromancy",
+  "parts": [
+   "pyro",
+   "mancy"
+  ],
+  "template": "confix"
+ },
+ "iridic": {
+  "word": "iridic",
+  "parts": [
+   "irid",
+   "ic"
+  ],
+  "template": "confix"
+ },
+ "sixpence": {
+  "word": "sixpence",
+  "parts": [
+   "six",
+   "pence"
+  ],
+  "template": "compound"
+ },
+ "backstair": {
+  "word": "backstair",
+  "parts": [
+   "back",
+   "stair"
+  ],
+  "template": "compound"
+ },
+ "holograph": {
+  "word": "holograph",
+  "parts": [
+   "holo",
+   "graph"
+  ],
+  "template": "confix"
+ },
+ "nohow": {
+  "word": "nohow",
+  "parts": [
+   "no",
+   "how"
+  ],
+  "template": "compound"
+ },
+ "sightseeing": {
+  "word": "sightseeing",
+  "parts": [
+   "sight",
+   "seeing"
+  ],
+  "template": "compound"
+ },
+ "onstage": {
+  "word": "onstage",
+  "parts": [
+   "on",
+   "stage"
+  ],
+  "template": "compound"
+ },
+ "catwalk": {
+  "word": "catwalk",
+  "parts": [
+   "cat",
+   "walk"
+  ],
+  "template": "compound"
+ },
+ "blackwood": {
+  "word": "blackwood",
+  "parts": [
+   "black",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "millwork": {
+  "word": "millwork",
+  "parts": [
+   "mill",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "monogenic": {
+  "word": "monogenic",
+  "parts": [
+   "mono",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "strikebound": {
+  "word": "strikebound",
+  "parts": [
+   "strike",
+   "bound"
+  ],
+  "template": "compound"
+ },
+ "polygenic": {
+  "word": "polygenic",
+  "parts": [
+   "poly",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "full-bodied": {
+  "word": "full-bodied",
+  "parts": [
+   "full",
+   "bodied"
+  ],
+  "template": "compound"
+ },
+ "surfriding": {
+  "word": "surfriding",
+  "parts": [
+   "surf",
+   "riding"
+  ],
+  "template": "compound"
+ },
+ "casework": {
+  "word": "casework",
+  "parts": [
+   "case",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "conjoined": {
+  "word": "conjoined",
+  "parts": [
+   "conjoin",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "tomfool": {
+  "word": "tomfool",
+  "parts": [
+   "tom",
+   "fool"
+  ],
+  "template": "compound"
+ },
+ "endocentric": {
+  "word": "endocentric",
+  "parts": [
+   "endo",
+   "centric"
+  ],
+  "template": "confix"
+ },
+ "windjammer": {
+  "word": "windjammer",
+  "parts": [
+   "wind",
+   "jammer"
+  ],
+  "template": "compound"
+ },
+ "bolometric": {
+  "word": "bolometric",
+  "parts": [
+   "bolo",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "echoic": {
+  "word": "echoic",
+  "parts": [
+   "echo",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "billboard": {
+  "word": "billboard",
+  "parts": [
+   "bill",
+   "board"
+  ],
+  "template": "compound"
+ },
+ "hydrometry": {
+  "word": "hydrometry",
+  "parts": [
+   "hydro",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "orthodontia": {
+  "word": "orthodontia",
+  "parts": [
+   "orth-",
+   "-odontia"
+  ],
+  "template": "confix"
+ },
+ "icebound": {
+  "word": "icebound",
+  "parts": [
+   "ice",
+   "bound"
+  ],
+  "template": "compound"
+ },
+ "telocentric": {
+  "word": "telocentric",
+  "parts": [
+   "telo",
+   "centric"
+  ],
+  "template": "confix"
+ },
+ "wavelet": {
+  "word": "wavelet",
+  "parts": [
+   "wave",
+   "let"
+  ],
+  "template": "suffix"
+ },
+ "on-site": {
+  "word": "on-site",
+  "parts": [
+   "on",
+   "site"
+  ],
+  "template": "compound"
+ },
+ "ofttimes": {
+  "word": "ofttimes",
+  "parts": [
+   "oft",
+   "times"
+  ],
+  "template": "compound"
+ },
+ "cosmogenic": {
+  "word": "cosmogenic",
+  "parts": [
+   "cosmo",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "two-handed": {
+  "word": "two-handed",
+  "parts": [
+   "two",
+   "handed"
+  ],
+  "template": "compound"
+ },
+ "two-ply": {
+  "word": "two-ply",
+  "parts": [
+   "two",
+   "ply"
+  ],
+  "template": "compound"
+ },
+ "haemophilic": {
+  "word": "haemophilic",
+  "parts": [
+   "haemo",
+   "philic"
+  ],
+  "template": "confix"
+ },
+ "biofeedback": {
+  "word": "biofeedback",
+  "parts": [
+   "bio",
+   "feedback"
+  ],
+  "template": "prefix"
+ },
+ "carport": {
+  "word": "carport",
+  "parts": [
+   "car",
+   "port"
+  ],
+  "template": "compound"
+ },
+ "stereophony": {
+  "word": "stereophony",
+  "parts": [
+   "stereo",
+   "phony"
+  ],
+  "template": "confix"
+ },
+ "downhearted": {
+  "word": "downhearted",
+  "parts": [
+   "down",
+   "hearted"
+  ],
+  "template": "compound"
+ },
+ "autotrophic": {
+  "word": "autotrophic",
+  "parts": [
+   "auto",
+   "trophic"
+  ],
+  "template": "confix"
+ },
+ "skywriting": {
+  "word": "skywriting",
+  "parts": [
+   "sky",
+   "writing"
+  ],
+  "template": "compound"
+ },
+ "sky-high": {
+  "word": "sky-high",
+  "parts": [
+   "sky",
+   "high"
+  ],
+  "template": "compound"
+ },
+ "cyberphobia": {
+  "word": "cyberphobia",
+  "parts": [
+   "cyber",
+   "phobia"
+  ],
+  "template": "confix"
+ },
+ "shadowboxing": {
+  "word": "shadowboxing",
+  "parts": [
+   "shadow",
+   "boxing"
+  ],
+  "template": "compound"
+ },
+ "sidesaddle": {
+  "word": "sidesaddle",
+  "parts": [
+   "side",
+   "saddle"
+  ],
+  "template": "compound"
+ },
+ "monoploid": {
+  "word": "monoploid",
+  "parts": [
+   "mono",
+   "ploid"
+  ],
+  "template": "confix"
+ },
+ "globetrotter": {
+  "word": "globetrotter",
+  "parts": [
+   "globe",
+   "trotter"
+  ],
+  "template": "compound"
+ },
+ "headfirst": {
+  "word": "headfirst",
+  "parts": [
+   "head",
+   "first"
+  ],
+  "template": "compound"
+ },
+ "triplex": {
+  "word": "triplex",
+  "parts": [
+   "tri",
+   "plex"
+  ],
+  "template": "confix"
+ },
+ "churchgoing": {
+  "word": "churchgoing",
+  "parts": [
+   "church",
+   "going"
+  ],
+  "template": "compound"
+ },
+ "shortcake": {
+  "word": "shortcake",
+  "parts": [
+   "short",
+   "cake"
+  ],
+  "template": "compound"
+ },
+ "airmanship": {
+  "word": "airmanship",
+  "parts": [
+   "airman",
+   "-ship"
+  ],
+  "template": "affix"
+ },
+ "flyaway": {
+  "word": "flyaway",
+  "parts": [
+   "fly",
+   "away"
+  ],
+  "template": "compound"
+ },
+ "sideburn": {
+  "word": "sideburn",
+  "parts": [
+   "side",
+   "burn"
+  ],
+  "template": "compound"
+ },
+ "crusher": {
+  "word": "crusher",
+  "parts": [
+   "crush",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "shorthorn": {
+  "word": "shorthorn",
+  "parts": [
+   "short",
+   "horn"
+  ],
+  "template": "compound"
+ },
+ "barehanded": {
+  "word": "barehanded",
+  "parts": [
+   "bare",
+   "handed"
+  ],
+  "template": "compound"
+ },
+ "explainable": {
+  "word": "explainable",
+  "parts": [
+   "explain",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "econometric": {
+  "word": "econometric",
+  "parts": [
+   "econo",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "ophidism": {
+  "word": "ophidism",
+  "parts": [
+   "ophid",
+   "ism"
+  ],
+  "template": "confix"
+ },
+ "bitterroot": {
+  "word": "bitterroot",
+  "parts": [
+   "bitter",
+   "root"
+  ],
+  "template": "compound"
+ },
+ "strong-arm": {
+  "word": "strong-arm",
+  "parts": [
+   "strong",
+   "arm"
+  ],
+  "template": "compound"
+ },
+ "foldaway": {
+  "word": "foldaway",
+  "parts": [
+   "fold",
+   "away"
+  ],
+  "template": "compound"
+ },
+ "horseflesh": {
+  "word": "horseflesh",
+  "parts": [
+   "horse",
+   "flesh"
+  ],
+  "template": "compound"
+ },
+ "tasseled": {
+  "word": "tasseled",
+  "parts": [
+   "tassel",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "chiromantic": {
+  "word": "chiromantic",
+  "parts": [
+   "chiro",
+   "mantic"
+  ],
+  "template": "confix"
+ },
+ "broadleaf": {
+  "word": "broadleaf",
+  "parts": [
+   "broad",
+   "leaf"
+  ],
+  "template": "compound"
+ },
+ "freehand": {
+  "word": "freehand",
+  "parts": [
+   "free",
+   "hand"
+  ],
+  "template": "compound"
+ },
+ "full-length": {
+  "word": "full-length",
+  "parts": [
+   "full",
+   "length"
+  ],
+  "template": "compound"
+ },
+ "allometric": {
+  "word": "allometric",
+  "parts": [
+   "allo",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "overleaf": {
+  "word": "overleaf",
+  "parts": [
+   "over",
+   "leaf"
+  ],
+  "template": "compound"
+ },
+ "bathymetric": {
+  "word": "bathymetric",
+  "parts": [
+   "bathy",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "tenpins": {
+  "word": "tenpins",
+  "parts": [
+   "ten",
+   "pins"
+  ],
+  "template": "compound"
+ },
+ "taxpaying": {
+  "word": "taxpaying",
+  "parts": [
+   "tax",
+   "paying"
+  ],
+  "template": "compound"
+ },
+ "trapshooting": {
+  "word": "trapshooting",
+  "parts": [
+   "trap",
+   "shooting"
+  ],
+  "template": "compound"
+ },
+ "lithomancy": {
+  "word": "lithomancy",
+  "parts": [
+   "litho",
+   "mancy"
+  ],
+  "template": "confix"
+ },
+ "heavyhearted": {
+  "word": "heavyhearted",
+  "parts": [
+   "heavy",
+   "hearted"
+  ],
+  "template": "compound"
+ },
+ "moneymaking": {
+  "word": "moneymaking",
+  "parts": [
+   "money",
+   "making"
+  ],
+  "template": "compound"
+ },
+ "hierolatry": {
+  "word": "hierolatry",
+  "parts": [
+   "hiero",
+   "latry"
+  ],
+  "template": "confix"
+ },
+ "rainmaking": {
+  "word": "rainmaking",
+  "parts": [
+   "rain",
+   "making"
+  ],
+  "template": "compound"
+ },
+ "allogamy": {
+  "word": "allogamy",
+  "parts": [
+   "allo",
+   "gamy"
+  ],
+  "template": "confix"
+ },
+ "amidship": {
+  "word": "amidship",
+  "parts": [
+   "amid",
+   "ship"
+  ],
+  "template": "compound"
+ },
+ "slaveholding": {
+  "word": "slaveholding",
+  "parts": [
+   "slave",
+   "holding"
+  ],
+  "template": "compound"
+ },
+ "xenogeneic": {
+  "word": "xenogeneic",
+  "parts": [
+   "xeno",
+   "geneic"
+  ],
+  "template": "confix"
+ },
+ "supperless": {
+  "word": "supperless",
+  "parts": [
+   "supper",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "hereinbefore": {
+  "word": "hereinbefore",
+  "parts": [
+   "herein",
+   "before"
+  ],
+  "template": "compound"
+ },
+ "sixpenny": {
+  "word": "sixpenny",
+  "parts": [
+   "six",
+   "penny"
+  ],
+  "template": "compound"
+ },
+ "fluoroform": {
+  "word": "fluoroform",
+  "parts": [
+   "fluoro",
+   "form"
+  ],
+  "template": "confix"
+ },
+ "screwtop": {
+  "word": "screwtop",
+  "parts": [
+   "screw",
+   "top"
+  ],
+  "template": "compound"
+ },
+ "uniparous": {
+  "word": "uniparous",
+  "parts": [
+   "uni",
+   "parous"
+  ],
+  "template": "confix"
+ },
+ "dizygous": {
+  "word": "dizygous",
+  "parts": [
+   "di",
+   "zygous"
+  ],
+  "template": "confix"
+ },
+ "monovalent": {
+  "word": "monovalent",
+  "parts": [
+   "mono",
+   "valent"
+  ],
+  "template": "confix"
+ },
+ "homophile": {
+  "word": "homophile",
+  "parts": [
+   "homo",
+   "phile"
+  ],
+  "template": "confix"
+ },
+ "shareholding": {
+  "word": "shareholding",
+  "parts": [
+   "share",
+   "holding"
+  ],
+  "template": "compound"
+ },
+ "homosporous": {
+  "word": "homosporous",
+  "parts": [
+   "homo",
+   "sporous"
+  ],
+  "template": "confix"
+ },
+ "never-ending": {
+  "word": "never-ending",
+  "parts": [
+   "never",
+   "ending"
+  ],
+  "template": "compound"
+ },
+ "minesweeping": {
+  "word": "minesweeping",
+  "parts": [
+   "mine",
+   "sweeping"
+  ],
+  "template": "compound"
+ },
+ "jobcentre": {
+  "word": "jobcentre",
+  "parts": [
+   "job",
+   "centre"
+  ],
+  "template": "compound"
+ },
+ "moviemaking": {
+  "word": "moviemaking",
+  "parts": [
+   "movie",
+   "making"
+  ],
+  "template": "compound"
+ },
+ "alveolitis": {
+  "word": "alveolitis",
+  "parts": [
+   "alveol",
+   "itis"
+  ],
+  "template": "confix"
+ },
+ "crabmeat": {
+  "word": "crabmeat",
+  "parts": [
+   "crab",
+   "meat"
+  ],
+  "template": "compound"
+ },
+ "rheologic": {
+  "word": "rheologic",
+  "parts": [
+   "rheo",
+   "logic"
+  ],
+  "template": "confix"
+ },
+ "opencast": {
+  "word": "opencast",
+  "parts": [
+   "open",
+   "cast"
+  ],
+  "template": "compound"
+ },
+ "footgear": {
+  "word": "footgear",
+  "parts": [
+   "foot",
+   "gear"
+  ],
+  "template": "compound"
+ },
+ "leftfield": {
+  "word": "leftfield",
+  "parts": [
+   "left",
+   "field"
+  ],
+  "template": "compound"
+ },
+ "thermometry": {
+  "word": "thermometry",
+  "parts": [
+   "thermo",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "antidiabetic": {
+  "word": "antidiabetic",
+  "parts": [
+   "anti",
+   "diabetic"
+  ],
+  "template": "prefix"
+ },
+ "unquotable": {
+  "word": "unquotable",
+  "parts": [
+   "un",
+   "quotable"
+  ],
+  "template": "prefix"
+ },
+ "unabused": {
+  "word": "unabused",
+  "parts": [
+   "un",
+   "abused"
+  ],
+  "template": "prefix"
+ },
+ "bedless": {
+  "word": "bedless",
+  "parts": [
+   "bed",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "undrained": {
+  "word": "undrained",
+  "parts": [
+   "un",
+   "drained"
+  ],
+  "template": "prefix"
+ },
+ "unjointed": {
+  "word": "unjointed",
+  "parts": [
+   "un",
+   "jointed"
+  ],
+  "template": "prefix"
+ },
+ "unmated": {
+  "word": "unmated",
+  "parts": [
+   "un",
+   "mated"
+  ],
+  "template": "prefix"
+ },
+ "unasterisked": {
+  "word": "unasterisked",
+  "parts": [
+   "un",
+   "asterisked"
+  ],
+  "template": "prefix"
+ },
+ "sizeableness": {
+  "word": "sizeableness",
+  "parts": [
+   "sizeable",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unsanded": {
+  "word": "unsanded",
+  "parts": [
+   "un",
+   "sanded"
+  ],
+  "template": "prefix"
+ },
+ "curtainless": {
+  "word": "curtainless",
+  "parts": [
+   "curtain",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "uncurtained": {
+  "word": "uncurtained",
+  "parts": [
+   "un",
+   "curtained"
+  ],
+  "template": "prefix"
+ },
+ "aneurysmal": {
+  "word": "aneurysmal",
+  "parts": [
+   "aneurysm",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "memberless": {
+  "word": "memberless",
+  "parts": [
+   "member",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "viewless": {
+  "word": "viewless",
+  "parts": [
+   "view",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "utterness": {
+  "word": "utterness",
+  "parts": [
+   "utter",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "paperbacked": {
+  "word": "paperbacked",
+  "parts": [
+   "paper",
+   "backed"
+  ],
+  "template": "compound"
+ },
+ "newsless": {
+  "word": "newsless",
+  "parts": [
+   "news",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "orthopnea": {
+  "word": "orthopnea",
+  "parts": [
+   "ortho",
+   "pnea"
+  ],
+  "template": "confix"
+ },
+ "slaveless": {
+  "word": "slaveless",
+  "parts": [
+   "slave",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "jejuneness": {
+  "word": "jejuneness",
+  "parts": [
+   "jejune",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unlobed": {
+  "word": "unlobed",
+  "parts": [
+   "un",
+   "lobed"
+  ],
+  "template": "prefix"
+ },
+ "unrimed": {
+  "word": "unrimed",
+  "parts": [
+   "un",
+   "rimed"
+  ],
+  "template": "prefix"
+ },
+ "untufted": {
+  "word": "untufted",
+  "parts": [
+   "un",
+   "tufted"
+  ],
+  "template": "prefix"
+ },
+ "lipless": {
+  "word": "lipless",
+  "parts": [
+   "lip",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "mastoidal": {
+  "word": "mastoidal",
+  "parts": [
+   "mastoid",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "mateless": {
+  "word": "mateless",
+  "parts": [
+   "mate",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unsmilingly": {
+  "word": "unsmilingly",
+  "parts": [
+   "unsmiling",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "toeless": {
+  "word": "toeless",
+  "parts": [
+   "toe",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "hemiplegic": {
+  "word": "hemiplegic",
+  "parts": [
+   "hemi-",
+   "-plegic"
+  ],
+  "template": "affix"
+ },
+ "animateness": {
+  "word": "animateness",
+  "parts": [
+   "animate",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unexhausted": {
+  "word": "unexhausted",
+  "parts": [
+   "un",
+   "exhausted"
+  ],
+  "template": "prefix"
+ },
+ "unmitigable": {
+  "word": "unmitigable",
+  "parts": [
+   "un-",
+   "mitigable"
+  ],
+  "template": "affix"
+ },
+ "unvulcanized": {
+  "word": "unvulcanized",
+  "parts": [
+   "un",
+   "vulcanized"
+  ],
+  "template": "prefix"
+ },
+ "sandaled": {
+  "word": "sandaled",
+  "parts": [
+   "sandal",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "viscousness": {
+  "word": "viscousness",
+  "parts": [
+   "viscous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "viscidness": {
+  "word": "viscidness",
+  "parts": [
+   "viscid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "purpleness": {
+  "word": "purpleness",
+  "parts": [
+   "purple",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unmown": {
+  "word": "unmown",
+  "parts": [
+   "un",
+   "mown"
+  ],
+  "template": "prefix"
+ },
+ "whiskerless": {
+  "word": "whiskerless",
+  "parts": [
+   "whisker",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "breastless": {
+  "word": "breastless",
+  "parts": [
+   "breast",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "factualness": {
+  "word": "factualness",
+  "parts": [
+   "factual",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "midweekly": {
+  "word": "midweekly",
+  "parts": [
+   "mid",
+   "weekly"
+  ],
+  "template": "prefix"
+ },
+ "unfilmed": {
+  "word": "unfilmed",
+  "parts": [
+   "un",
+   "filmed"
+  ],
+  "template": "prefix"
+ },
+ "medicolegal": {
+  "word": "medicolegal",
+  "parts": [
+   "medico",
+   "legal"
+  ],
+  "template": "prefix"
+ },
+ "xerodermia": {
+  "word": "xerodermia",
+  "parts": [
+   "xero",
+   "dermia"
+  ],
+  "template": "confix"
+ },
+ "hydrometric": {
+  "word": "hydrometric",
+  "parts": [
+   "hydro",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "homocercal": {
+  "word": "homocercal",
+  "parts": [
+   "homo",
+   "cercal"
+  ],
+  "template": "prefix"
+ },
+ "aneurismal": {
+  "word": "aneurismal",
+  "parts": [
+   "aneurism",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "unshadowed": {
+  "word": "unshadowed",
+  "parts": [
+   "un",
+   "shadowed"
+  ],
+  "template": "prefix"
+ },
+ "gutlessness": {
+  "word": "gutlessness",
+  "parts": [
+   "gutless",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unscalable": {
+  "word": "unscalable",
+  "parts": [
+   "un",
+   "scalable"
+  ],
+  "template": "prefix"
+ },
+ "unverbalized": {
+  "word": "unverbalized",
+  "parts": [
+   "un",
+   "verbalized"
+  ],
+  "template": "prefix"
+ },
+ "unfattened": {
+  "word": "unfattened",
+  "parts": [
+   "un",
+   "fattened"
+  ],
+  "template": "prefix"
+ },
+ "unavowed": {
+  "word": "unavowed",
+  "parts": [
+   "un",
+   "avowed"
+  ],
+  "template": "prefix"
+ },
+ "autogenesis": {
+  "word": "autogenesis",
+  "parts": [
+   "auto",
+   "genesis"
+  ],
+  "template": "confix"
+ },
+ "undesigned": {
+  "word": "undesigned",
+  "parts": [
+   "un",
+   "designed"
+  ],
+  "template": "prefix"
+ },
+ "unspaced": {
+  "word": "unspaced",
+  "parts": [
+   "un",
+   "spaced"
+  ],
+  "template": "prefix"
+ },
+ "tutorially": {
+  "word": "tutorially",
+  "parts": [
+   "tutorial",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "circumboreal": {
+  "word": "circumboreal",
+  "parts": [
+   "circum",
+   "boreal"
+  ],
+  "template": "prefix"
+ },
+ "unmined": {
+  "word": "unmined",
+  "parts": [
+   "un",
+   "mined"
+  ],
+  "template": "prefix"
+ },
+ "eclecticist": {
+  "word": "eclecticist",
+  "parts": [
+   "eclectic",
+   "ist"
+  ],
+  "template": "suffix"
+ },
+ "shitwork": {
+  "word": "shitwork",
+  "parts": [
+   "shit",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "eyedness": {
+  "word": "eyedness",
+  "parts": [
+   "eyed",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "inaugurally": {
+  "word": "inaugurally",
+  "parts": [
+   "inaugural",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "unrevised": {
+  "word": "unrevised",
+  "parts": [
+   "un",
+   "revised"
+  ],
+  "template": "prefix"
+ },
+ "largemouth": {
+  "word": "largemouth",
+  "parts": [
+   "large",
+   "mouth"
+  ],
+  "template": "compound"
+ },
+ "trilobate": {
+  "word": "trilobate",
+  "parts": [
+   "tri",
+   "lobate"
+  ],
+  "template": "prefix"
+ },
+ "antecubital": {
+  "word": "antecubital",
+  "parts": [
+   "ante",
+   "cubital"
+  ],
+  "template": "prefix"
+ },
+ "unratified": {
+  "word": "unratified",
+  "parts": [
+   "un",
+   "ratified"
+  ],
+  "template": "prefix"
+ },
+ "pensionary": {
+  "word": "pensionary",
+  "parts": [
+   "pension",
+   "ary"
+  ],
+  "template": "suffix"
+ },
+ "wellborn": {
+  "word": "wellborn",
+  "parts": [
+   "well",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "inodorous": {
+  "word": "inodorous",
+  "parts": [
+   "in",
+   "odorous"
+  ],
+  "template": "prefix"
+ },
+ "unpermed": {
+  "word": "unpermed",
+  "parts": [
+   "un",
+   "permed"
+  ],
+  "template": "prefix"
+ },
+ "azoimide": {
+  "word": "azoimide",
+  "parts": [
+   "azo-",
+   "imide"
+  ],
+  "template": "affix"
+ },
+ "managerially": {
+  "word": "managerially",
+  "parts": [
+   "managerial",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "rustless": {
+  "word": "rustless",
+  "parts": [
+   "rust",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "uxoriousness": {
+  "word": "uxoriousness",
+  "parts": [
+   "uxorious",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "undescended": {
+  "word": "undescended",
+  "parts": [
+   "un",
+   "descended"
+  ],
+  "template": "prefix"
+ },
+ "barebacked": {
+  "word": "barebacked",
+  "parts": [
+   "bare",
+   "backed"
+  ],
+  "template": "compound"
+ },
+ "pleasingness": {
+  "word": "pleasingness",
+  "parts": [
+   "pleasing",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "liveborn": {
+  "word": "liveborn",
+  "parts": [
+   "live",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "gauntleted": {
+  "word": "gauntleted",
+  "parts": [
+   "gauntlet",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "petticoated": {
+  "word": "petticoated",
+  "parts": [
+   "petticoat",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "unstilted": {
+  "word": "unstilted",
+  "parts": [
+   "un",
+   "stilted"
+  ],
+  "template": "prefix"
+ },
+ "unawakened": {
+  "word": "unawakened",
+  "parts": [
+   "un",
+   "awakened"
+  ],
+  "template": "prefix"
+ },
+ "sicklepod": {
+  "word": "sicklepod",
+  "parts": [
+   "sickle",
+   "pod"
+  ],
+  "template": "compound"
+ },
+ "acronymic": {
+  "word": "acronymic",
+  "parts": [
+   "acronym",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "acronymous": {
+  "word": "acronymous",
+  "parts": [
+   "acronym",
+   "ous"
+  ],
+  "template": "suffix"
+ },
+ "unrepressed": {
+  "word": "unrepressed",
+  "parts": [
+   "un",
+   "repressed"
+  ],
+  "template": "prefix"
+ },
+ "prepubertal": {
+  "word": "prepubertal",
+  "parts": [
+   "pre",
+   "pubertal"
+  ],
+  "template": "prefix"
+ },
+ "thwartwise": {
+  "word": "thwartwise",
+  "parts": [
+   "thwart",
+   "wise"
+  ],
+  "template": "suffix"
+ },
+ "unbelted": {
+  "word": "unbelted",
+  "parts": [
+   "un",
+   "belted"
+  ],
+  "template": "prefix"
+ },
+ "totalistic": {
+  "word": "totalistic",
+  "parts": [
+   "totalist",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "sombreness": {
+  "word": "sombreness",
+  "parts": [
+   "sombre",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "solubleness": {
+  "word": "solubleness",
+  "parts": [
+   "soluble",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "sinlessness": {
+  "word": "sinlessness",
+  "parts": [
+   "sinless",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "mesonic": {
+  "word": "mesonic",
+  "parts": [
+   "meson",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "sapidness": {
+  "word": "sapidness",
+  "parts": [
+   "sapid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "visibleness": {
+  "word": "visibleness",
+  "parts": [
+   "visible",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "flexibleness": {
+  "word": "flexibleness",
+  "parts": [
+   "flexible",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "haleness": {
+  "word": "haleness",
+  "parts": [
+   "hale",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "postbiblical": {
+  "word": "postbiblical",
+  "parts": [
+   "post",
+   "biblical"
+  ],
+  "template": "prefix"
+ },
+ "monoplegia": {
+  "word": "monoplegia",
+  "parts": [
+   "mono",
+   "plegia"
+  ],
+  "template": "confix"
+ },
+ "strikingness": {
+  "word": "strikingness",
+  "parts": [
+   "striking",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "untimbered": {
+  "word": "untimbered",
+  "parts": [
+   "un",
+   "timbered"
+  ],
+  "template": "prefix"
+ },
+ "allochronic": {
+  "word": "allochronic",
+  "parts": [
+   "allo",
+   "chronic"
+  ],
+  "template": "prefix"
+ },
+ "seagirt": {
+  "word": "seagirt",
+  "parts": [
+   "sea",
+   "girt"
+  ],
+  "template": "compound"
+ },
+ "abaxially": {
+  "word": "abaxially",
+  "parts": [
+   "abaxial",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "adaxially": {
+  "word": "adaxially",
+  "parts": [
+   "adaxial",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "karyokinetic": {
+  "word": "karyokinetic",
+  "parts": [
+   "karyo",
+   "kinetic"
+  ],
+  "template": "prefix"
+ },
+ "pigswill": {
+  "word": "pigswill",
+  "parts": [
+   "pig",
+   "swill"
+  ],
+  "template": "compound"
+ },
+ "bilobate": {
+  "word": "bilobate",
+  "parts": [
+   "bi",
+   "lobate"
+  ],
+  "template": "prefix"
+ },
+ "fibrinous": {
+  "word": "fibrinous",
+  "parts": [
+   "fibrin",
+   "ous"
+  ],
+  "template": "suffix"
+ },
+ "ownerless": {
+  "word": "ownerless",
+  "parts": [
+   "owner",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unmingled": {
+  "word": "unmingled",
+  "parts": [
+   "un",
+   "mingled"
+  ],
+  "template": "prefix"
+ },
+ "ungarbed": {
+  "word": "ungarbed",
+  "parts": [
+   "un",
+   "garbed"
+  ],
+  "template": "prefix"
+ },
+ "outflowing": {
+  "word": "outflowing",
+  "parts": [
+   "out",
+   "flowing"
+  ],
+  "template": "prefix"
+ },
+ "nitrocalcite": {
+  "word": "nitrocalcite",
+  "parts": [
+   "nitro",
+   "calcite"
+  ],
+  "template": "prefix"
+ },
+ "torpidness": {
+  "word": "torpidness",
+  "parts": [
+   "torpid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unfurrowed": {
+  "word": "unfurrowed",
+  "parts": [
+   "un",
+   "furrowed"
+  ],
+  "template": "prefix"
+ },
+ "unmechanized": {
+  "word": "unmechanized",
+  "parts": [
+   "un",
+   "mechanized"
+  ],
+  "template": "prefix"
+ },
+ "tricuspidate": {
+  "word": "tricuspidate",
+  "parts": [
+   "tri",
+   "cuspidate"
+  ],
+  "template": "prefix"
+ },
+ "upstair": {
+  "word": "upstair",
+  "parts": [
+   "up",
+   "stair"
+  ],
+  "template": "compound"
+ },
+ "downstair": {
+  "word": "downstair",
+  "parts": [
+   "down",
+   "stair"
+  ],
+  "template": "compound"
+ },
+ "micrometry": {
+  "word": "micrometry",
+  "parts": [
+   "micro",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "unbeloved": {
+  "word": "unbeloved",
+  "parts": [
+   "un",
+   "beloved"
+  ],
+  "template": "prefix"
+ },
+ "creaseless": {
+  "word": "creaseless",
+  "parts": [
+   "crease",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "uncreased": {
+  "word": "uncreased",
+  "parts": [
+   "un",
+   "creased"
+  ],
+  "template": "prefix"
+ },
+ "multinomial": {
+  "word": "multinomial",
+  "parts": [
+   "multi",
+   "nomial"
+  ],
+  "template": "confix"
+ },
+ "migrational": {
+  "word": "migrational",
+  "parts": [
+   "migration",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "unnotched": {
+  "word": "unnotched",
+  "parts": [
+   "un",
+   "notched"
+  ],
+  "template": "prefix"
+ },
+ "powerfulness": {
+  "word": "powerfulness",
+  "parts": [
+   "powerful",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unmethodical": {
+  "word": "unmethodical",
+  "parts": [
+   "un-",
+   "methodical"
+  ],
+  "template": "affix"
+ },
+ "unflawed": {
+  "word": "unflawed",
+  "parts": [
+   "un",
+   "flawed"
+  ],
+  "template": "prefix"
+ },
+ "inaesthetic": {
+  "word": "inaesthetic",
+  "parts": [
+   "in",
+   "aesthetic"
+  ],
+  "template": "prefix"
+ },
+ "monometallic": {
+  "word": "monometallic",
+  "parts": [
+   "mono",
+   "metallic"
+  ],
+  "template": "prefix"
+ },
+ "telerobotics": {
+  "word": "telerobotics",
+  "parts": [
+   "tele",
+   "robotics"
+  ],
+  "template": "prefix"
+ },
+ "voteless": {
+  "word": "voteless",
+  "parts": [
+   "vote",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "secureness": {
+  "word": "secureness",
+  "parts": [
+   "secure",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "prepacked": {
+  "word": "prepacked",
+  "parts": [
+   "pre",
+   "packed"
+  ],
+  "template": "prefix"
+ },
+ "acrodont": {
+  "word": "acrodont",
+  "parts": [
+   "acr",
+   "odont"
+  ],
+  "template": "confix"
+ },
+ "bifilar": {
+  "word": "bifilar",
+  "parts": [
+   "bi",
+   "filar"
+  ],
+  "template": "prefix"
+ },
+ "biform": {
+  "word": "biform",
+  "parts": [
+   "bi",
+   "form"
+  ],
+  "template": "confix"
+ },
+ "bigeneric": {
+  "word": "bigeneric",
+  "parts": [
+   "bi",
+   "generic"
+  ],
+  "template": "prefix"
+ },
+ "bimillenary": {
+  "word": "bimillenary",
+  "parts": [
+   "bi",
+   "millenary"
+  ],
+  "template": "prefix"
+ },
+ "bisectional": {
+  "word": "bisectional",
+  "parts": [
+   "bi",
+   "sectional"
+  ],
+  "template": "prefix"
+ },
+ "bisulcate": {
+  "word": "bisulcate",
+  "parts": [
+   "bi",
+   "sulcate"
+  ],
+  "template": "prefix"
+ },
+ "heatless": {
+  "word": "heatless",
+  "parts": [
+   "heat",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "ringleted": {
+  "word": "ringleted",
+  "parts": [
+   "ringlet",
+   "-ed"
+  ],
+  "template": "affix"
+ },
+ "unstratified": {
+  "word": "unstratified",
+  "parts": [
+   "un",
+   "stratified"
+  ],
+  "template": "prefix"
+ },
+ "mucopurulent": {
+  "word": "mucopurulent",
+  "parts": [
+   "muco",
+   "purulent"
+  ],
+  "template": "prefix"
+ },
+ "springless": {
+  "word": "springless",
+  "parts": [
+   "spring",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "gourmandism": {
+  "word": "gourmandism",
+  "parts": [
+   "gourmand",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "fetology": {
+  "word": "fetology",
+  "parts": [
+   "feto",
+   "logy"
+  ],
+  "template": "confix"
+ },
+ "southernness": {
+  "word": "southernness",
+  "parts": [
+   "southern",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unshuttered": {
+  "word": "unshuttered",
+  "parts": [
+   "un",
+   "shuttered"
+  ],
+  "template": "prefix"
+ },
+ "sterileness": {
+  "word": "sterileness",
+  "parts": [
+   "sterile",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unsilenced": {
+  "word": "unsilenced",
+  "parts": [
+   "un",
+   "silenced"
+  ],
+  "template": "prefix"
+ },
+ "isogonic": {
+  "word": "isogonic",
+  "parts": [
+   "isogon",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "uncheckable": {
+  "word": "uncheckable",
+  "parts": [
+   "un",
+   "checkable"
+  ],
+  "template": "prefix"
+ },
+ "thornless": {
+  "word": "thornless",
+  "parts": [
+   "thorn",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unkemptness": {
+  "word": "unkemptness",
+  "parts": [
+   "unkempt",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "parenterally": {
+  "word": "parenterally",
+  "parts": [
+   "parenteral",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "cytokinetic": {
+  "word": "cytokinetic",
+  "parts": [
+   "cyto",
+   "kinetic"
+  ],
+  "template": "prefix"
+ },
+ "dripless": {
+  "word": "dripless",
+  "parts": [
+   "drip",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "windlessness": {
+  "word": "windlessness",
+  "parts": [
+   "windless",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "cedarwood": {
+  "word": "cedarwood",
+  "parts": [
+   "cedar",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "incorrupt": {
+  "word": "incorrupt",
+  "parts": [
+   "in",
+   "corrupt"
+  ],
+  "template": "prefix"
+ },
+ "vegetational": {
+  "word": "vegetational",
+  "parts": [
+   "vegetation",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "gelidity": {
+  "word": "gelidity",
+  "parts": [
+   "gelid",
+   "ity"
+  ],
+  "template": "suffix"
+ },
+ "alligatored": {
+  "word": "alligatored",
+  "parts": [
+   "alligator",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "unintrusive": {
+  "word": "unintrusive",
+  "parts": [
+   "un",
+   "intrusive"
+  ],
+  "template": "prefix"
+ },
+ "turbidness": {
+  "word": "turbidness",
+  "parts": [
+   "turbid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "basifixed": {
+  "word": "basifixed",
+  "parts": [
+   "basi",
+   "fixed"
+  ],
+  "template": "prefix"
+ },
+ "zooerastia": {
+  "word": "zooerastia",
+  "parts": [
+   "zoo",
+   "erastia"
+  ],
+  "template": "confix"
+ },
+ "zooerasty": {
+  "word": "zooerasty",
+  "parts": [
+   "zoo",
+   "erasty"
+  ],
+  "template": "confix"
+ },
+ "yardgrass": {
+  "word": "yardgrass",
+  "parts": [
+   "yard",
+   "grass"
+  ],
+  "template": "compound"
+ },
+ "prepuberty": {
+  "word": "prepuberty",
+  "parts": [
+   "pre",
+   "puberty"
+  ],
+  "template": "prefix"
+ },
+ "zoophilism": {
+  "word": "zoophilism",
+  "parts": [
+   "zoo",
+   "philism"
+  ],
+  "template": "confix"
+ },
+ "scorpionweed": {
+  "word": "scorpionweed",
+  "parts": [
+   "scorpion",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "bareboat": {
+  "word": "bareboat",
+  "parts": [
+   "bare",
+   "boat"
+  ],
+  "template": "compound"
+ },
+ "unfueled": {
+  "word": "unfueled",
+  "parts": [
+   "un",
+   "fueled"
+  ],
+  "template": "prefix"
+ },
+ "wakeless": {
+  "word": "wakeless",
+  "parts": [
+   "wake",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "chinless": {
+  "word": "chinless",
+  "parts": [
+   "chin",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "acephalia": {
+  "word": "acephalia",
+  "parts": [
+   "a",
+   "cephalia"
+  ],
+  "template": "confix"
+ },
+ "shrewishness": {
+  "word": "shrewishness",
+  "parts": [
+   "shrewish",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "bicapsular": {
+  "word": "bicapsular",
+  "parts": [
+   "bi",
+   "capsular"
+  ],
+  "template": "prefix"
+ },
+ "creedal": {
+  "word": "creedal",
+  "parts": [
+   "creed",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "gaseousness": {
+  "word": "gaseousness",
+  "parts": [
+   "gaseous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "vaporousness": {
+  "word": "vaporousness",
+  "parts": [
+   "vaporous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "motorless": {
+  "word": "motorless",
+  "parts": [
+   "motor",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unicuspid": {
+  "word": "unicuspid",
+  "parts": [
+   "uni",
+   "cuspid"
+  ],
+  "template": "prefix"
+ },
+ "interlobular": {
+  "word": "interlobular",
+  "parts": [
+   "inter",
+   "lobular"
+  ],
+  "template": "prefix"
+ },
+ "sundrops": {
+  "word": "sundrops",
+  "parts": [
+   "sun",
+   "drops"
+  ],
+  "template": "compound"
+ },
+ "acrocarpous": {
+  "word": "acrocarpous",
+  "parts": [
+   "acro",
+   "carpous"
+  ],
+  "template": "confix"
+ },
+ "paleozoology": {
+  "word": "paleozoology",
+  "parts": [
+   "paleo",
+   "zoology"
+  ],
+  "template": "prefix"
+ },
+ "eyelessness": {
+  "word": "eyelessness",
+  "parts": [
+   "eyeless",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unmutilated": {
+  "word": "unmutilated",
+  "parts": [
+   "un",
+   "mutilated"
+  ],
+  "template": "prefix"
+ },
+ "partialness": {
+  "word": "partialness",
+  "parts": [
+   "partial",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unperplexed": {
+  "word": "unperplexed",
+  "parts": [
+   "un",
+   "perplexed"
+  ],
+  "template": "prefix"
+ },
+ "ribless": {
+  "word": "ribless",
+  "parts": [
+   "rib",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unsown": {
+  "word": "unsown",
+  "parts": [
+   "un",
+   "sown"
+  ],
+  "template": "prefix"
+ },
+ "trichromatic": {
+  "word": "trichromatic",
+  "parts": [
+   "tri",
+   "chromatic"
+  ],
+  "template": "prefix"
+ },
+ "unsoured": {
+  "word": "unsoured",
+  "parts": [
+   "un",
+   "soured"
+  ],
+  "template": "prefix"
+ },
+ "contractable": {
+  "word": "contractable",
+  "parts": [
+   "contract",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "liquidness": {
+  "word": "liquidness",
+  "parts": [
+   "liquid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "raftered": {
+  "word": "raftered",
+  "parts": [
+   "rafter",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "mucinous": {
+  "word": "mucinous",
+  "parts": [
+   "mucin",
+   "ous"
+  ],
+  "template": "suffix"
+ },
+ "cryptogamic": {
+  "word": "cryptogamic",
+  "parts": [
+   "cryptogam",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "fairish": {
+  "word": "fairish",
+  "parts": [
+   "fair",
+   "ish"
+  ],
+  "template": "suffix"
+ },
+ "tributyrin": {
+  "word": "tributyrin",
+  "parts": [
+   "tri",
+   "butyrin"
+  ],
+  "template": "prefix"
+ },
+ "cacogenesis": {
+  "word": "cacogenesis",
+  "parts": [
+   "caco",
+   "genesis"
+  ],
+  "template": "confix"
+ },
+ "audiometric": {
+  "word": "audiometric",
+  "parts": [
+   "audio",
+   "metric"
+  ],
+  "template": "confix"
+ },
+ "storeyed": {
+  "word": "storeyed",
+  "parts": [
+   "storey",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "bimanual": {
+  "word": "bimanual",
+  "parts": [
+   "bi",
+   "manual"
+  ],
+  "template": "prefix"
+ },
+ "odontology": {
+  "word": "odontology",
+  "parts": [
+   "odonto",
+   "logy"
+  ],
+  "template": "confix"
+ },
+ "nucleonics": {
+  "word": "nucleonics",
+  "parts": [
+   "nucleon",
+   "ics"
+  ],
+  "template": "suffix"
+ },
+ "untaped": {
+  "word": "untaped",
+  "parts": [
+   "un",
+   "taped"
+  ],
+  "template": "prefix"
+ },
+ "baseborn": {
+  "word": "baseborn",
+  "parts": [
+   "base",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "depictive": {
+  "word": "depictive",
+  "parts": [
+   "depict",
+   "ive"
+  ],
+  "template": "suffix"
+ },
+ "incommutable": {
+  "word": "incommutable",
+  "parts": [
+   "in",
+   "commutable"
+  ],
+  "template": "prefix"
+ },
+ "catechetical": {
+  "word": "catechetical",
+  "parts": [
+   "catechetic",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "lendable": {
+  "word": "lendable",
+  "parts": [
+   "lend",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "unpromised": {
+  "word": "unpromised",
+  "parts": [
+   "un",
+   "promised"
+  ],
+  "template": "prefix"
+ },
+ "uninucleate": {
+  "word": "uninucleate",
+  "parts": [
+   "uni",
+   "nucleate"
+  ],
+  "template": "prefix"
+ },
+ "ninepenny": {
+  "word": "ninepenny",
+  "parts": [
+   "nine",
+   "penny"
+  ],
+  "template": "compound"
+ },
+ "unsized": {
+  "word": "unsized",
+  "parts": [
+   "un",
+   "sized"
+  ],
+  "template": "prefix"
+ },
+ "fineable": {
+  "word": "fineable",
+  "parts": [
+   "fine",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "planoconcave": {
+  "word": "planoconcave",
+  "parts": [
+   "plano",
+   "concave"
+  ],
+  "template": "prefix"
+ },
+ "planoconvex": {
+  "word": "planoconvex",
+  "parts": [
+   "plano",
+   "convex"
+  ],
+  "template": "prefix"
+ },
+ "prankishness": {
+  "word": "prankishness",
+  "parts": [
+   "prankish",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "undischarged": {
+  "word": "undischarged",
+  "parts": [
+   "un",
+   "discharged"
+  ],
+  "template": "prefix"
+ },
+ "popularism": {
+  "word": "popularism",
+  "parts": [
+   "popular",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "filmdom": {
+  "word": "filmdom",
+  "parts": [
+   "film",
+   "dom"
+  ],
+  "template": "suffix"
+ },
+ "unwooded": {
+  "word": "unwooded",
+  "parts": [
+   "un",
+   "wooded"
+  ],
+  "template": "prefix"
+ },
+ "centroidal": {
+  "word": "centroidal",
+  "parts": [
+   "centroid",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "aeromedical": {
+  "word": "aeromedical",
+  "parts": [
+   "aero",
+   "medical"
+  ],
+  "template": "prefix"
+ },
+ "aeromedicine": {
+  "word": "aeromedicine",
+  "parts": [
+   "aero",
+   "medicine"
+  ],
+  "template": "prefix"
+ },
+ "unsheared": {
+  "word": "unsheared",
+  "parts": [
+   "un",
+   "sheared"
+  ],
+  "template": "prefix"
+ },
+ "voltaic": {
+  "word": "voltaic",
+  "parts": [
+   "Volta",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "neuroplasty": {
+  "word": "neuroplasty",
+  "parts": [
+   "neuro",
+   "plasty"
+  ],
+  "template": "confix"
+ },
+ "unappareled": {
+  "word": "unappareled",
+  "parts": [
+   "un",
+   "appareled"
+  ],
+  "template": "prefix"
+ },
+ "coastward": {
+  "word": "coastward",
+  "parts": [
+   "coast",
+   "ward"
+  ],
+  "template": "suffix"
+ },
+ "handsewn": {
+  "word": "handsewn",
+  "parts": [
+   "hand",
+   "sewn"
+  ],
+  "template": "compound"
+ },
+ "karyolysis": {
+  "word": "karyolysis",
+  "parts": [
+   "karyo",
+   "lysis"
+  ],
+  "template": "confix"
+ },
+ "bichrome": {
+  "word": "bichrome",
+  "parts": [
+   "bi",
+   "chrome"
+  ],
+  "template": "prefix"
+ },
+ "binaurally": {
+  "word": "binaurally",
+  "parts": [
+   "binaural",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "syncarpous": {
+  "word": "syncarpous",
+  "parts": [
+   "syn",
+   "carpous"
+  ],
+  "template": "confix"
+ },
+ "unpierced": {
+  "word": "unpierced",
+  "parts": [
+   "un",
+   "pierced"
+  ],
+  "template": "prefix"
+ },
+ "operoseness": {
+  "word": "operoseness",
+  "parts": [
+   "operose",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "temptingness": {
+  "word": "temptingness",
+  "parts": [
+   "tempting",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "orangeness": {
+  "word": "orangeness",
+  "parts": [
+   "orange",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "earthborn": {
+  "word": "earthborn",
+  "parts": [
+   "earth",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "uncurved": {
+  "word": "uncurved",
+  "parts": [
+   "un",
+   "curved"
+  ],
+  "template": "prefix"
+ },
+ "amygdaline": {
+  "word": "amygdaline",
+  "parts": [
+   "amygdal",
+   "ine"
+  ],
+  "template": "confix"
+ },
+ "aeolotropic": {
+  "word": "aeolotropic",
+  "parts": [
+   "aeolo",
+   "tropic"
+  ],
+  "template": "confix"
+ },
+ "usableness": {
+  "word": "usableness",
+  "parts": [
+   "usable",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "toilsomeness": {
+  "word": "toilsomeness",
+  "parts": [
+   "toilsome",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "tetrametric": {
+  "word": "tetrametric",
+  "parts": [
+   "tetra",
+   "metric"
+  ],
+  "template": "prefix"
+ },
+ "uncaulked": {
+  "word": "uncaulked",
+  "parts": [
+   "un",
+   "caulked"
+  ],
+  "template": "prefix"
+ },
+ "taxability": {
+  "word": "taxability",
+  "parts": [
+   "tax",
+   "ability"
+  ],
+  "template": "suffix"
+ },
+ "neuromotor": {
+  "word": "neuromotor",
+  "parts": [
+   "neuro",
+   "motor"
+  ],
+  "template": "prefix"
+ },
+ "clothesless": {
+  "word": "clothesless",
+  "parts": [
+   "clothes",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "hipless": {
+  "word": "hipless",
+  "parts": [
+   "hip",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "uppityness": {
+  "word": "uppityness",
+  "parts": [
+   "uppity",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "venomed": {
+  "word": "venomed",
+  "parts": [
+   "venom",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "hypovolaemic": {
+  "word": "hypovolaemic",
+  "parts": [
+   "hypo",
+   "volaemic"
+  ],
+  "template": "prefix"
+ },
+ "summational": {
+  "word": "summational",
+  "parts": [
+   "summation",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "interchurch": {
+  "word": "interchurch",
+  "parts": [
+   "inter",
+   "church"
+  ],
+  "template": "prefix"
+ },
+ "telegraphese": {
+  "word": "telegraphese",
+  "parts": [
+   "telegraph",
+   "ese"
+  ],
+  "template": "suffix"
+ },
+ "unexportable": {
+  "word": "unexportable",
+  "parts": [
+   "un",
+   "exportable"
+  ],
+  "template": "prefix"
+ },
+ "archeologic": {
+  "word": "archeologic",
+  "parts": [
+   "archeo",
+   "logic"
+  ],
+  "template": "confix"
+ },
+ "sunstruck": {
+  "word": "sunstruck",
+  "parts": [
+   "sun",
+   "struck"
+  ],
+  "template": "compound"
+ },
+ "buttercrunch": {
+  "word": "buttercrunch",
+  "parts": [
+   "butter",
+   "crunch"
+  ],
+  "template": "compound"
+ },
+ "strayer": {
+  "word": "strayer",
+  "parts": [
+   "stray",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "bitterish": {
+  "word": "bitterish",
+  "parts": [
+   "bitter",
+   "ish"
+  ],
+  "template": "suffix"
+ },
+ "oblongness": {
+  "word": "oblongness",
+  "parts": [
+   "oblong",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "northernness": {
+  "word": "northernness",
+  "parts": [
+   "northern",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "gainfulness": {
+  "word": "gainfulness",
+  "parts": [
+   "gainful",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "awayness": {
+  "word": "awayness",
+  "parts": [
+   "away",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "underived": {
+  "word": "underived",
+  "parts": [
+   "un",
+   "derived"
+  ],
+  "template": "prefix"
+ },
+ "trustingness": {
+  "word": "trustingness",
+  "parts": [
+   "trusting",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "wigless": {
+  "word": "wigless",
+  "parts": [
+   "wig",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "autogenetic": {
+  "word": "autogenetic",
+  "parts": [
+   "auto",
+   "genetic"
+  ],
+  "template": "prefix"
+ },
+ "niggardness": {
+  "word": "niggardness",
+  "parts": [
+   "niggard",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "postexilic": {
+  "word": "postexilic",
+  "parts": [
+   "post",
+   "exilic"
+  ],
+  "template": "prefix"
+ },
+ "undraped": {
+  "word": "undraped",
+  "parts": [
+   "un",
+   "draped"
+  ],
+  "template": "prefix"
+ },
+ "unfaceted": {
+  "word": "unfaceted",
+  "parts": [
+   "un",
+   "faceted"
+  ],
+  "template": "prefix"
+ },
+ "stonewash": {
+  "word": "stonewash",
+  "parts": [
+   "stone",
+   "wash"
+  ],
+  "template": "compound"
+ },
+ "crownless": {
+  "word": "crownless",
+  "parts": [
+   "crown",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "bosomed": {
+  "word": "bosomed",
+  "parts": [
+   "bosom",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "insectan": {
+  "word": "insectan",
+  "parts": [
+   "insect",
+   "an"
+  ],
+  "template": "suffix"
+ },
+ "syllabically": {
+  "word": "syllabically",
+  "parts": [
+   "syllabic",
+   "ally"
+  ],
+  "template": "suffix"
+ },
+ "crocketed": {
+  "word": "crocketed",
+  "parts": [
+   "crocket",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "forceless": {
+  "word": "forceless",
+  "parts": [
+   "force",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "dyschezia": {
+  "word": "dyschezia",
+  "parts": [
+   "dys-",
+   "-chezia"
+  ],
+  "template": "confix"
+ },
+ "unrevived": {
+  "word": "unrevived",
+  "parts": [
+   "un",
+   "revived"
+  ],
+  "template": "prefix"
+ },
+ "antitypical": {
+  "word": "antitypical",
+  "parts": [
+   "anti",
+   "typical"
+  ],
+  "template": "prefix"
+ },
+ "fluidness": {
+  "word": "fluidness",
+  "parts": [
+   "fluid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "semihard": {
+  "word": "semihard",
+  "parts": [
+   "semi",
+   "hard"
+  ],
+  "template": "prefix"
+ },
+ "unusefulness": {
+  "word": "unusefulness",
+  "parts": [
+   "unuseful",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unlaureled": {
+  "word": "unlaureled",
+  "parts": [
+   "un",
+   "laureled"
+  ],
+  "template": "prefix"
+ },
+ "unbloody": {
+  "word": "unbloody",
+  "parts": [
+   "un",
+   "bloody"
+  ],
+  "template": "prefix"
+ },
+ "ichorous": {
+  "word": "ichorous",
+  "parts": [
+   "ichor",
+   "ous"
+  ],
+  "template": "suffix"
+ },
+ "undepicted": {
+  "word": "undepicted",
+  "parts": [
+   "un",
+   "depicted"
+  ],
+  "template": "prefix"
+ },
+ "homostyled": {
+  "word": "homostyled",
+  "parts": [
+   "homo",
+   "styled"
+  ],
+  "template": "prefix"
+ },
+ "putridness": {
+  "word": "putridness",
+  "parts": [
+   "putrid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unchewable": {
+  "word": "unchewable",
+  "parts": [
+   "un",
+   "chewable"
+  ],
+  "template": "prefix"
+ },
+ "unvitrified": {
+  "word": "unvitrified",
+  "parts": [
+   "un",
+   "vitrified"
+  ],
+  "template": "prefix"
+ },
+ "visored": {
+  "word": "visored",
+  "parts": [
+   "visor",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "unannealed": {
+  "word": "unannealed",
+  "parts": [
+   "un",
+   "annealed"
+  ],
+  "template": "prefix"
+ },
+ "unhoped": {
+  "word": "unhoped",
+  "parts": [
+   "un",
+   "hoped"
+  ],
+  "template": "prefix"
+ },
+ "unbodied": {
+  "word": "unbodied",
+  "parts": [
+   "un",
+   "bodied"
+  ],
+  "template": "prefix"
+ },
+ "unconstraint": {
+  "word": "unconstraint",
+  "parts": [
+   "un",
+   "constraint"
+  ],
+  "template": "prefix"
+ },
+ "unpatronized": {
+  "word": "unpatronized",
+  "parts": [
+   "un",
+   "patronized"
+  ],
+  "template": "prefix"
+ },
+ "unpigmented": {
+  "word": "unpigmented",
+  "parts": [
+   "un",
+   "pigmented"
+  ],
+  "template": "prefix"
+ },
+ "unwilled": {
+  "word": "unwilled",
+  "parts": [
+   "un",
+   "willed"
+  ],
+  "template": "prefix"
+ },
+ "touristry": {
+  "word": "touristry",
+  "parts": [
+   "tourist",
+   "ry"
+  ],
+  "template": "suffix"
+ },
+ "logicalness": {
+  "word": "logicalness",
+  "parts": [
+   "logical",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "prolixness": {
+  "word": "prolixness",
+  "parts": [
+   "prolix",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "shipside": {
+  "word": "shipside",
+  "parts": [
+   "ship",
+   "side"
+  ],
+  "template": "suffix"
+ },
+ "unparented": {
+  "word": "unparented",
+  "parts": [
+   "un",
+   "parented"
+  ],
+  "template": "prefix"
+ },
+ "unbanded": {
+  "word": "unbanded",
+  "parts": [
+   "un",
+   "banded"
+  ],
+  "template": "prefix"
+ },
+ "uniovulate": {
+  "word": "uniovulate",
+  "parts": [
+   "uni",
+   "ovulate"
+  ],
+  "template": "prefix"
+ },
+ "unifilar": {
+  "word": "unifilar",
+  "parts": [
+   "uni",
+   "filar"
+  ],
+  "template": "prefix"
+ },
+ "immatureness": {
+  "word": "immatureness",
+  "parts": [
+   "immature",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "smithy": {
+  "word": "smithy",
+  "parts": [
+   "Smith",
+   "y"
+  ],
+  "template": "suffix"
+ },
+ "humidness": {
+  "word": "humidness",
+  "parts": [
+   "humid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "ergotic": {
+  "word": "ergotic",
+  "parts": [
+   "ergot",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "glycogenic": {
+  "word": "glycogenic",
+  "parts": [
+   "glycogen",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "sublittoral": {
+  "word": "sublittoral",
+  "parts": [
+   "sub",
+   "littoral"
+  ],
+  "template": "prefix"
+ },
+ "unlocated": {
+  "word": "unlocated",
+  "parts": [
+   "un",
+   "located"
+  ],
+  "template": "prefix"
+ },
+ "gladfulness": {
+  "word": "gladfulness",
+  "parts": [
+   "gladful",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "mediateness": {
+  "word": "mediateness",
+  "parts": [
+   "mediate",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "globularness": {
+  "word": "globularness",
+  "parts": [
+   "globular",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "anaphrodisia": {
+  "word": "anaphrodisia",
+  "parts": [
+   "an",
+   "aphrodisia"
+  ],
+  "template": "prefix"
+ },
+ "boatmanship": {
+  "word": "boatmanship",
+  "parts": [
+   "boatman",
+   "ship"
+  ],
+  "template": "suffix"
+ },
+ "allomerous": {
+  "word": "allomerous",
+  "parts": [
+   "allo",
+   "merous"
+  ],
+  "template": "confix"
+ },
+ "invalidness": {
+  "word": "invalidness",
+  "parts": [
+   "invalid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "ascensional": {
+  "word": "ascensional",
+  "parts": [
+   "ascension",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "basined": {
+  "word": "basined",
+  "parts": [
+   "basin",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "perviousness": {
+  "word": "perviousness",
+  "parts": [
+   "pervious",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "mutableness": {
+  "word": "mutableness",
+  "parts": [
+   "mutable",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "telegnostic": {
+  "word": "telegnostic",
+  "parts": [
+   "tele",
+   "gnostic"
+  ],
+  "template": "prefix"
+ },
+ "veinal": {
+  "word": "veinal",
+  "parts": [
+   "vein",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "thievishness": {
+  "word": "thievishness",
+  "parts": [
+   "thievish",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "elkwood": {
+  "word": "elkwood",
+  "parts": [
+   "elk",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "bivalved": {
+  "word": "bivalved",
+  "parts": [
+   "bi",
+   "valved"
+  ],
+  "template": "prefix"
+ },
+ "overmuchness": {
+  "word": "overmuchness",
+  "parts": [
+   "overmuch",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "gradational": {
+  "word": "gradational",
+  "parts": [
+   "gradation",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "hebdomadally": {
+  "word": "hebdomadally",
+  "parts": [
+   "hebdomadal",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "intralobular": {
+  "word": "intralobular",
+  "parts": [
+   "intra",
+   "lobular"
+  ],
+  "template": "prefix"
+ },
+ "fourhanded": {
+  "word": "fourhanded",
+  "parts": [
+   "four",
+   "handed"
+  ],
+  "template": "compound"
+ },
+ "extirpable": {
+  "word": "extirpable",
+  "parts": [
+   "extirp",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "trifoliolate": {
+  "word": "trifoliolate",
+  "parts": [
+   "tri",
+   "foliolate"
+  ],
+  "template": "prefix"
+ },
+ "enduringness": {
+  "word": "enduringness",
+  "parts": [
+   "enduring",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "allogamous": {
+  "word": "allogamous",
+  "parts": [
+   "allo",
+   "gamous"
+  ],
+  "template": "confix"
+ },
+ "rationalness": {
+  "word": "rationalness",
+  "parts": [
+   "rational",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "gibbousness": {
+  "word": "gibbousness",
+  "parts": [
+   "gibbous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "astrolatry": {
+  "word": "astrolatry",
+  "parts": [
+   "astro",
+   "latry"
+  ],
+  "template": "confix"
+ },
+ "garmented": {
+  "word": "garmented",
+  "parts": [
+   "garment",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "frostwort": {
+  "word": "frostwort",
+  "parts": [
+   "frost",
+   "wort"
+  ],
+  "template": "compound"
+ },
+ "stolidness": {
+  "word": "stolidness",
+  "parts": [
+   "stolid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "dementedness": {
+  "word": "dementedness",
+  "parts": [
+   "demented",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "bipinnatifid": {
+  "word": "bipinnatifid",
+  "parts": [
+   "bi",
+   "pinnatifid"
+  ],
+  "template": "prefix"
+ },
+ "perilousness": {
+  "word": "perilousness",
+  "parts": [
+   "perilous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "earreach": {
+  "word": "earreach",
+  "parts": [
+   "ear",
+   "reach"
+  ],
+  "template": "compound"
+ },
+ "sedulousness": {
+  "word": "sedulousness",
+  "parts": [
+   "sedulous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "overfatigue": {
+  "word": "overfatigue",
+  "parts": [
+   "over",
+   "fatigue"
+  ],
+  "template": "prefix"
+ },
+ "precautional": {
+  "word": "precautional",
+  "parts": [
+   "precaution",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "semiopaque": {
+  "word": "semiopaque",
+  "parts": [
+   "semi",
+   "opaque"
+  ],
+  "template": "prefix"
+ },
+ "acaridiasis": {
+  "word": "acaridiasis",
+  "parts": [
+   "acarid",
+   "iasis"
+  ],
+  "template": "suffix"
+ },
+ "acathexis": {
+  "word": "acathexis",
+  "parts": [
+   "a",
+   "cathexis"
+  ],
+  "template": "prefix"
+ },
+ "insaneness": {
+  "word": "insaneness",
+  "parts": [
+   "insane",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "regimentally": {
+  "word": "regimentally",
+  "parts": [
+   "regimental",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "incognizance": {
+  "word": "incognizance",
+  "parts": [
+   "in",
+   "cognizance"
+  ],
+  "template": "prefix"
+ },
+ "tympanitis": {
+  "word": "tympanitis",
+  "parts": [
+   "tympan",
+   "itis"
+  ],
+  "template": "confix"
+ },
+ "frogbit": {
+  "word": "frogbit",
+  "parts": [
+   "frog",
+   "bit"
+  ],
+  "template": "compound"
+ },
+ "atrip": {
+  "word": "atrip",
+  "parts": [
+   "a",
+   "trip"
+  ],
+  "template": "prefix"
+ },
+ "trilobed": {
+  "word": "trilobed",
+  "parts": [
+   "tri",
+   "lobed"
+  ],
+  "template": "prefix"
+ },
+ "pineweed": {
+  "word": "pineweed",
+  "parts": [
+   "pine",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "supraocular": {
+  "word": "supraocular",
+  "parts": [
+   "supra",
+   "ocular"
+  ],
+  "template": "prefix"
+ },
+ "tripinnate": {
+  "word": "tripinnate",
+  "parts": [
+   "tri",
+   "pinnate"
+  ],
+  "template": "prefix"
+ },
+ "stalkless": {
+  "word": "stalkless",
+  "parts": [
+   "stalk",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "chafeweed": {
+  "word": "chafeweed",
+  "parts": [
+   "chafe",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "monophony": {
+  "word": "monophony",
+  "parts": [
+   "mono",
+   "phony"
+  ],
+  "template": "confix"
+ },
+ "soundable": {
+  "word": "soundable",
+  "parts": [
+   "sound",
+   "able"
+  ],
+  "template": "suffix"
+ },
+ "preexistent": {
+  "word": "preexistent",
+  "parts": [
+   "pre",
+   "existent"
+  ],
+  "template": "prefix"
+ },
+ "prepupal": {
+  "word": "prepupal",
+  "parts": [
+   "pre",
+   "pupal"
+  ],
+  "template": "prefix"
+ },
+ "stableness": {
+  "word": "stableness",
+  "parts": [
+   "stable",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "princewood": {
+  "word": "princewood",
+  "parts": [
+   "prince",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "anemography": {
+  "word": "anemography",
+  "parts": [
+   "anemo-",
+   "-graphy"
+  ],
+  "template": "affix"
+ },
+ "petiteness": {
+  "word": "petiteness",
+  "parts": [
+   "petite",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "muskwood": {
+  "word": "muskwood",
+  "parts": [
+   "musk",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "agamous": {
+  "word": "agamous",
+  "parts": [
+   "a",
+   "gamous"
+  ],
+  "template": "confix"
+ },
+ "trumpetwood": {
+  "word": "trumpetwood",
+  "parts": [
+   "trumpet",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "tetterwort": {
+  "word": "tetterwort",
+  "parts": [
+   "tetter",
+   "wort"
+  ],
+  "template": "compound"
+ },
+ "uninvitedly": {
+  "word": "uninvitedly",
+  "parts": [
+   "uninvited",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "perirhinal": {
+  "word": "perirhinal",
+  "parts": [
+   "peri",
+   "rhinal"
+  ],
+  "template": "prefix"
+ },
+ "stuntedness": {
+  "word": "stuntedness",
+  "parts": [
+   "stunted",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "commensally": {
+  "word": "commensally",
+  "parts": [
+   "commensal",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "haemothorax": {
+  "word": "haemothorax",
+  "parts": [
+   "haemo",
+   "thorax"
+  ],
+  "template": "prefix"
+ },
+ "two-lipped": {
+  "word": "two-lipped",
+  "parts": [
+   "two",
+   "lipped"
+  ],
+  "template": "compound"
+ },
+ "impiousness": {
+  "word": "impiousness",
+  "parts": [
+   "impious",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "mutualness": {
+  "word": "mutualness",
+  "parts": [
+   "mutual",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "teleselling": {
+  "word": "teleselling",
+  "parts": [
+   "tele",
+   "selling"
+  ],
+  "template": "prefix"
+ },
+ "basinal": {
+  "word": "basinal",
+  "parts": [
+   "basin",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "unrigged": {
+  "word": "unrigged",
+  "parts": [
+   "un",
+   "rigged"
+  ],
+  "template": "prefix"
+ },
+ "sensualness": {
+  "word": "sensualness",
+  "parts": [
+   "sensual",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "dibranchiate": {
+  "word": "dibranchiate",
+  "parts": [
+   "di",
+   "branchiate"
+  ],
+  "template": "prefix"
+ },
+ "proctocele": {
+  "word": "proctocele",
+  "parts": [
+   "procto",
+   "cele"
+  ],
+  "template": "confix"
+ },
+ "cephalitis": {
+  "word": "cephalitis",
+  "parts": [
+   "cephal",
+   "itis"
+  ],
+  "template": "confix"
+ },
+ "thenal": {
+  "word": "thenal",
+  "parts": [
+   "then-",
+   "-al"
+  ],
+  "template": "affix"
+ },
+ "admass": {
+  "word": "admass",
+  "parts": [
+   "ad",
+   "mass"
+  ],
+  "template": "compound"
+ },
+ "half-hourly": {
+  "word": "half-hourly",
+  "parts": [
+   "half-hour",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "ametabolic": {
+  "word": "ametabolic",
+  "parts": [
+   "a",
+   "metabolic"
+  ],
+  "template": "prefix"
+ },
+ "anoperineal": {
+  "word": "anoperineal",
+  "parts": [
+   "ano",
+   "perineal"
+  ],
+  "template": "prefix"
+ },
+ "camphoric": {
+  "word": "camphoric",
+  "parts": [
+   "camphor",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "enolic": {
+  "word": "enolic",
+  "parts": [
+   "enol",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "freehanded": {
+  "word": "freehanded",
+  "parts": [
+   "free",
+   "handed"
+  ],
+  "template": "compound"
+ },
+ "pantalooned": {
+  "word": "pantalooned",
+  "parts": [
+   "pantaloon",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "pleurodont": {
+  "word": "pleurodont",
+  "parts": [
+   "pleur-",
+   "-odont"
+  ],
+  "template": "affix"
+ },
+ "unaffixed": {
+  "word": "unaffixed",
+  "parts": [
+   "un",
+   "affixed"
+  ],
+  "template": "prefix"
+ },
+ "ectodermic": {
+  "word": "ectodermic",
+  "parts": [
+   "ectoderm",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "fetching": {
+  "word": "fetching",
+  "parts": [
+   "fetch",
+   "ing"
+  ],
+  "template": "suffix"
+ },
+ "unsymmetric": {
+  "word": "unsymmetric",
+  "parts": [
+   "un",
+   "symmetric"
+  ],
+  "template": "prefix"
+ },
+ "bicuspidate": {
+  "word": "bicuspidate",
+  "parts": [
+   "bi",
+   "cuspidate"
+  ],
+  "template": "prefix"
+ },
+ "misbegot": {
+  "word": "misbegot",
+  "parts": [
+   "mis",
+   "begot"
+  ],
+  "template": "prefix"
+ },
+ "astomatous": {
+  "word": "astomatous",
+  "parts": [
+   "a-",
+   "-stomatous"
+  ],
+  "template": "affix"
+ },
+ "garmentless": {
+  "word": "garmentless",
+  "parts": [
+   "garment",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "bicoloured": {
+  "word": "bicoloured",
+  "parts": [
+   "bi-",
+   "coloured"
+  ],
+  "template": "prefix"
+ },
+ "bicolored": {
+  "word": "bicolored",
+  "parts": [
+   "bi",
+   "colored"
+  ],
+  "template": "prefix"
+ },
+ "gritrock": {
+  "word": "gritrock",
+  "parts": [
+   "grit",
+   "rock"
+  ],
+  "template": "compound"
+ },
+ "lissomeness": {
+  "word": "lissomeness",
+  "parts": [
+   "lissome",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "footedness": {
+  "word": "footedness",
+  "parts": [
+   "footed",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unburnished": {
+  "word": "unburnished",
+  "parts": [
+   "un",
+   "burnished"
+  ],
+  "template": "prefix"
+ },
+ "anestrous": {
+  "word": "anestrous",
+  "parts": [
+   "an",
+   "estrous"
+  ],
+  "template": "prefix"
+ },
+ "brassbound": {
+  "word": "brassbound",
+  "parts": [
+   "brass",
+   "bound"
+  ],
+  "template": "compound"
+ },
+ "stoneroot": {
+  "word": "stoneroot",
+  "parts": [
+   "stone",
+   "root"
+  ],
+  "template": "compound"
+ },
+ "biaxal": {
+  "word": "biaxal",
+  "parts": [
+   "bi",
+   "axal"
+  ],
+  "template": "prefix"
+ },
+ "epimorphic": {
+  "word": "epimorphic",
+  "parts": [
+   "epi",
+   "morphic"
+  ],
+  "template": "confix"
+ },
+ "eruditeness": {
+  "word": "eruditeness",
+  "parts": [
+   "erudite",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "aerophilic": {
+  "word": "aerophilic",
+  "parts": [
+   "aero",
+   "philic"
+  ],
+  "template": "confix"
+ },
+ "keratoscopy": {
+  "word": "keratoscopy",
+  "parts": [
+   "kerato",
+   "scopy"
+  ],
+  "template": "confix"
+ },
+ "unverbalised": {
+  "word": "unverbalised",
+  "parts": [
+   "un",
+   "verbalised"
+  ],
+  "template": "prefix"
+ },
+ "unliveried": {
+  "word": "unliveried",
+  "parts": [
+   "un",
+   "liveried"
+  ],
+  "template": "prefix"
+ },
+ "brachycranic": {
+  "word": "brachycranic",
+  "parts": [
+   "brachy",
+   "cranic"
+  ],
+  "template": "prefix"
+ },
+ "beakless": {
+  "word": "beakless",
+  "parts": [
+   "beak",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "macroglia": {
+  "word": "macroglia",
+  "parts": [
+   "macro",
+   "glia"
+  ],
+  "template": "prefix"
+ },
+ "megacephaly": {
+  "word": "megacephaly",
+  "parts": [
+   "mega-",
+   "-cephaly"
+  ],
+  "template": "affix"
+ },
+ "monorchidism": {
+  "word": "monorchidism",
+  "parts": [
+   "monorchid",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "mycophagy": {
+  "word": "mycophagy",
+  "parts": [
+   "myco",
+   "phagy"
+  ],
+  "template": "confix"
+ },
+ "androgenetic": {
+  "word": "androgenetic",
+  "parts": [
+   "andro",
+   "genetic"
+  ],
+  "template": "prefix"
+ },
+ "anthracosis": {
+  "word": "anthracosis",
+  "parts": [
+   "anthrac",
+   "osis"
+  ],
+  "template": "confix"
+ },
+ "pachyderma": {
+  "word": "pachyderma",
+  "parts": [
+   "pachy",
+   "derma"
+  ],
+  "template": "confix"
+ },
+ "paleocortex": {
+  "word": "paleocortex",
+  "parts": [
+   "paleo",
+   "cortex"
+  ],
+  "template": "prefix"
+ },
+ "enamoredness": {
+  "word": "enamoredness",
+  "parts": [
+   "enamored",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "valorousness": {
+  "word": "valorousness",
+  "parts": [
+   "valorous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unmotorized": {
+  "word": "unmotorized",
+  "parts": [
+   "un",
+   "motorized"
+  ],
+  "template": "prefix"
+ },
+ "narcotraffic": {
+  "word": "narcotraffic",
+  "parts": [
+   "narco",
+   "traffic"
+  ],
+  "template": "prefix"
+ },
+ "loamless": {
+  "word": "loamless",
+  "parts": [
+   "loam",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "ungummed": {
+  "word": "ungummed",
+  "parts": [
+   "un",
+   "gummed"
+  ],
+  "template": "prefix"
+ },
+ "pigwash": {
+  "word": "pigwash",
+  "parts": [
+   "pig",
+   "wash"
+  ],
+  "template": "compound"
+ },
+ "huffishness": {
+  "word": "huffishness",
+  "parts": [
+   "huffish",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unpillared": {
+  "word": "unpillared",
+  "parts": [
+   "un",
+   "pillared"
+  ],
+  "template": "prefix"
+ },
+ "ignorantness": {
+  "word": "ignorantness",
+  "parts": [
+   "ignorant",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "self-acting": {
+  "word": "self-acting",
+  "parts": [
+   "self",
+   "acting"
+  ],
+  "template": "prefix"
+ },
+ "self-distrust": {
+  "word": "self-distrust",
+  "parts": [
+   "self",
+   "distrust"
+  ],
+  "template": "prefix"
+ },
+ "self-pride": {
+  "word": "self-pride",
+  "parts": [
+   "self",
+   "pride"
+  ],
+  "template": "prefix"
+ },
+ "gypsyweed": {
+  "word": "gypsyweed",
+  "parts": [
+   "gypsy",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "unenlivened": {
+  "word": "unenlivened",
+  "parts": [
+   "un",
+   "enlivened"
+  ],
+  "template": "prefix"
+ },
+ "unwiseness": {
+  "word": "unwiseness",
+  "parts": [
+   "unwise",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "undiscipline": {
+  "word": "undiscipline",
+  "parts": [
+   "un",
+   "discipline"
+  ],
+  "template": "prefix"
+ },
+ "unbalconied": {
+  "word": "unbalconied",
+  "parts": [
+   "un",
+   "balconied"
+  ],
+  "template": "prefix"
+ },
+ "half-bound": {
+  "word": "half-bound",
+  "parts": [
+   "half",
+   "bound"
+  ],
+  "template": "prefix"
+ },
+ "half-bred": {
+  "word": "half-bred",
+  "parts": [
+   "half",
+   "bred"
+  ],
+  "template": "prefix"
+ },
+ "unended": {
+  "word": "unended",
+  "parts": [
+   "un",
+   "ended"
+  ],
+  "template": "prefix"
+ },
+ "untoughened": {
+  "word": "untoughened",
+  "parts": [
+   "un",
+   "toughened"
+  ],
+  "template": "prefix"
+ },
+ "unlipped": {
+  "word": "unlipped",
+  "parts": [
+   "un",
+   "lipped"
+  ],
+  "template": "prefix"
+ },
+ "untipped": {
+  "word": "untipped",
+  "parts": [
+   "un",
+   "tipped"
+  ],
+  "template": "prefix"
+ },
+ "necromania": {
+  "word": "necromania",
+  "parts": [
+   "necro",
+   "mania"
+  ],
+  "template": "confix"
+ },
+ "nanocephaly": {
+  "word": "nanocephaly",
+  "parts": [
+   "nano",
+   "cephaly"
+  ],
+  "template": "confix"
+ },
+ "nephroptosis": {
+  "word": "nephroptosis",
+  "parts": [
+   "nephro",
+   "ptosis"
+  ],
+  "template": "prefix"
+ },
+ "hurriedness": {
+  "word": "hurriedness",
+  "parts": [
+   "hurried",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "ravenousness": {
+  "word": "ravenousness",
+  "parts": [
+   "ravenous",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "piquantness": {
+  "word": "piquantness",
+  "parts": [
+   "piquant",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "formalness": {
+  "word": "formalness",
+  "parts": [
+   "formal",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "possibleness": {
+  "word": "possibleness",
+  "parts": [
+   "possible",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "improperness": {
+  "word": "improperness",
+  "parts": [
+   "improper",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "modestness": {
+  "word": "modestness",
+  "parts": [
+   "modest",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "musicalness": {
+  "word": "musicalness",
+  "parts": [
+   "musical",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "variedness": {
+  "word": "variedness",
+  "parts": [
+   "varied",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "unlittered": {
+  "word": "unlittered",
+  "parts": [
+   "un",
+   "littered"
+  ],
+  "template": "prefix"
+ },
+ "unnourished": {
+  "word": "unnourished",
+  "parts": [
+   "un",
+   "nourished"
+  ],
+  "template": "prefix"
+ },
+ "semicomatose": {
+  "word": "semicomatose",
+  "parts": [
+   "semi",
+   "comatose"
+  ],
+  "template": "prefix"
+ },
+ "biogenous": {
+  "word": "biogenous",
+  "parts": [
+   "bio",
+   "genous"
+  ],
+  "template": "confix"
+ },
+ "arthropodal": {
+  "word": "arthropodal",
+  "parts": [
+   "arthropod",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "bowfront": {
+  "word": "bowfront",
+  "parts": [
+   "bow",
+   "front"
+  ],
+  "template": "compound"
+ },
+ "bibless": {
+  "word": "bibless",
+  "parts": [
+   "bib",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "sightedness": {
+  "word": "sightedness",
+  "parts": [
+   "sighted",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "semidark": {
+  "word": "semidark",
+  "parts": [
+   "semi",
+   "dark"
+  ],
+  "template": "prefix"
+ },
+ "boughed": {
+  "word": "boughed",
+  "parts": [
+   "bough",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "unreflected": {
+  "word": "unreflected",
+  "parts": [
+   "un",
+   "reflected"
+  ],
+  "template": "prefix"
+ },
+ "self-disgust": {
+  "word": "self-disgust",
+  "parts": [
+   "self",
+   "disgust"
+  ],
+  "template": "prefix"
+ },
+ "countryfolk": {
+  "word": "countryfolk",
+  "parts": [
+   "country",
+   "folk"
+  ],
+  "template": "compound"
+ },
+ "barographic": {
+  "word": "barographic",
+  "parts": [
+   "barograph",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "unaerated": {
+  "word": "unaerated",
+  "parts": [
+   "un",
+   "aerated"
+  ],
+  "template": "prefix"
+ },
+ "electrosleep": {
+  "word": "electrosleep",
+  "parts": [
+   "electro",
+   "sleep"
+  ],
+  "template": "prefix"
+ },
+ "cocuswood": {
+  "word": "cocuswood",
+  "parts": [
+   "cocus",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "oarsmanship": {
+  "word": "oarsmanship",
+  "parts": [
+   "oarsman",
+   "ship"
+  ],
+  "template": "suffix"
+ },
+ "unreportable": {
+  "word": "unreportable",
+  "parts": [
+   "un",
+   "reportable"
+  ],
+  "template": "prefix"
+ },
+ "silkgrass": {
+  "word": "silkgrass",
+  "parts": [
+   "silk",
+   "grass"
+  ],
+  "template": "compound"
+ },
+ "possumwood": {
+  "word": "possumwood",
+  "parts": [
+   "possum",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "levorotary": {
+  "word": "levorotary",
+  "parts": [
+   "levo",
+   "rotary"
+  ],
+  "template": "prefix"
+ },
+ "catapultian": {
+  "word": "catapultian",
+  "parts": [
+   "catapult",
+   "ian"
+  ],
+  "template": "suffix"
+ },
+ "neuronic": {
+  "word": "neuronic",
+  "parts": [
+   "neuron",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "camelpox": {
+  "word": "camelpox",
+  "parts": [
+   "camel",
+   "pox"
+  ],
+  "template": "compound"
+ },
+ "cryocautery": {
+  "word": "cryocautery",
+  "parts": [
+   "cryo",
+   "cautery"
+  ],
+  "template": "prefix"
+ },
+ "scatophagy": {
+  "word": "scatophagy",
+  "parts": [
+   "scato",
+   "phagy"
+  ],
+  "template": "confix"
+ },
+ "enteroptosis": {
+  "word": "enteroptosis",
+  "parts": [
+   "entero",
+   "ptosis"
+  ],
+  "template": "prefix"
+ },
+ "sunniness": {
+  "word": "sunniness",
+  "parts": [
+   "Sunni",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "paleogeology": {
+  "word": "paleogeology",
+  "parts": [
+   "paleo",
+   "geology"
+  ],
+  "template": "prefix"
+ },
+ "viscometry": {
+  "word": "viscometry",
+  "parts": [
+   "visco",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "sweptwing": {
+  "word": "sweptwing",
+  "parts": [
+   "swept",
+   "wing"
+  ],
+  "template": "compound"
+ },
+ "unremedied": {
+  "word": "unremedied",
+  "parts": [
+   "un",
+   "remedied"
+  ],
+  "template": "prefix"
+ },
+ "quadrisonic": {
+  "word": "quadrisonic",
+  "parts": [
+   "quadri",
+   "sonic"
+  ],
+  "template": "prefix"
+ },
+ "acetylic": {
+  "word": "acetylic",
+  "parts": [
+   "acetyl",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "foreign-born": {
+  "word": "foreign-born",
+  "parts": [
+   "foreign",
+   "born"
+  ],
+  "template": "compound"
+ },
+ "kelpwort": {
+  "word": "kelpwort",
+  "parts": [
+   "kelp",
+   "wort"
+  ],
+  "template": "compound"
+ },
+ "hypnophobia": {
+  "word": "hypnophobia",
+  "parts": [
+   "hypno",
+   "phobia"
+  ],
+  "template": "confix"
+ },
+ "burdenless": {
+  "word": "burdenless",
+  "parts": [
+   "burden",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "undesiring": {
+  "word": "undesiring",
+  "parts": [
+   "un",
+   "desiring"
+  ],
+  "template": "prefix"
+ },
+ "unopen": {
+  "word": "unopen",
+  "parts": [
+   "un",
+   "open"
+  ],
+  "template": "prefix"
+ },
+ "uniovular": {
+  "word": "uniovular",
+  "parts": [
+   "uni",
+   "ovular"
+  ],
+  "template": "prefix"
+ },
+ "aerophyte": {
+  "word": "aerophyte",
+  "parts": [
+   "aero",
+   "phyte"
+  ],
+  "template": "confix"
+ },
+ "proctalgia": {
+  "word": "proctalgia",
+  "parts": [
+   "proct",
+   "algia"
+  ],
+  "template": "confix"
+ },
+ "topolatry": {
+  "word": "topolatry",
+  "parts": [
+   "topo",
+   "latry"
+  ],
+  "template": "confix"
+ },
+ "unvendible": {
+  "word": "unvendible",
+  "parts": [
+   "un",
+   "vendible"
+  ],
+  "template": "prefix"
+ },
+ "silver-haired": {
+  "word": "silver-haired",
+  "parts": [
+   "silver",
+   "haired"
+  ],
+  "template": "compound"
+ },
+ "unbranching": {
+  "word": "unbranching",
+  "parts": [
+   "un",
+   "branching"
+  ],
+  "template": "prefix"
+ },
+ "locoism": {
+  "word": "locoism",
+  "parts": [
+   "loco",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "obiism": {
+  "word": "obiism",
+  "parts": [
+   "obi",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "ungusseted": {
+  "word": "ungusseted",
+  "parts": [
+   "un",
+   "gusseted"
+  ],
+  "template": "prefix"
+ },
+ "endothermal": {
+  "word": "endothermal",
+  "parts": [
+   "endo",
+   "thermal"
+  ],
+  "template": "prefix"
+ },
+ "algometry": {
+  "word": "algometry",
+  "parts": [
+   "algo",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "amylolysis": {
+  "word": "amylolysis",
+  "parts": [
+   "amylo-",
+   "-lysis"
+  ],
+  "template": "affix"
+ },
+ "handstitched": {
+  "word": "handstitched",
+  "parts": [
+   "hand",
+   "stitched"
+  ],
+  "template": "compound"
+ },
+ "blastodermic": {
+  "word": "blastodermic",
+  "parts": [
+   "blastoderm",
+   "-ic"
+  ],
+  "template": "affix"
+ },
+ "haptically": {
+  "word": "haptically",
+  "parts": [
+   "haptic",
+   "ally"
+  ],
+  "template": "suffix"
+ },
+ "unoxygenated": {
+  "word": "unoxygenated",
+  "parts": [
+   "un",
+   "oxygenated"
+  ],
+  "template": "prefix"
+ },
+ "vibrionic": {
+  "word": "vibrionic",
+  "parts": [
+   "vibrion",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "fernless": {
+  "word": "fernless",
+  "parts": [
+   "fern",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "monaurally": {
+  "word": "monaurally",
+  "parts": [
+   "monaural",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "sure-handed": {
+  "word": "sure-handed",
+  "parts": [
+   "sure",
+   "handed"
+  ],
+  "template": "compound"
+ },
+ "telecommerce": {
+  "word": "telecommerce",
+  "parts": [
+   "tele",
+   "commerce"
+  ],
+  "template": "prefix"
+ },
+ "blastocoelic": {
+  "word": "blastocoelic",
+  "parts": [
+   "blastocoel",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "pawer": {
+  "word": "pawer",
+  "parts": [
+   "paw",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "feetfirst": {
+  "word": "feetfirst",
+  "parts": [
+   "feet",
+   "first"
+  ],
+  "template": "compound"
+ },
+ "fingerroot": {
+  "word": "fingerroot",
+  "parts": [
+   "finger",
+   "root"
+  ],
+  "template": "compound"
+ },
+ "trinucleate": {
+  "word": "trinucleate",
+  "parts": [
+   "tri",
+   "nucleate"
+  ],
+  "template": "prefix"
+ },
+ "epicyclical": {
+  "word": "epicyclical",
+  "parts": [
+   "epi",
+   "cyclical"
+  ],
+  "template": "prefix"
+ },
+ "leaper": {
+  "word": "leaper",
+  "parts": [
+   "leap",
+   "er"
+  ],
+  "template": "suffix"
+ },
+ "screenland": {
+  "word": "screenland",
+  "parts": [
+   "screen",
+   "land"
+  ],
+  "template": "suffix"
+ },
+ "ulteriorly": {
+  "word": "ulteriorly",
+  "parts": [
+   "ulterior",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "pansinusitis": {
+  "word": "pansinusitis",
+  "parts": [
+   "pan",
+   "sinusitis"
+  ],
+  "template": "prefix"
+ },
+ "cytoplastic": {
+  "word": "cytoplastic",
+  "parts": [
+   "cytoplast",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "starchless": {
+  "word": "starchless",
+  "parts": [
+   "starch",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "lysogenicity": {
+  "word": "lysogenicity",
+  "parts": [
+   "lysogenic",
+   "ity"
+  ],
+  "template": "suffix"
+ },
+ "dwarfishness": {
+  "word": "dwarfishness",
+  "parts": [
+   "dwarfish",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "teemingness": {
+  "word": "teemingness",
+  "parts": [
+   "teeming",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "digitately": {
+  "word": "digitately",
+  "parts": [
+   "digitate",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "fervidness": {
+  "word": "fervidness",
+  "parts": [
+   "fervid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "vitalness": {
+  "word": "vitalness",
+  "parts": [
+   "vital",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "cruciality": {
+  "word": "cruciality",
+  "parts": [
+   "crucial",
+   "ity"
+  ],
+  "template": "suffix"
+ },
+ "feasibleness": {
+  "word": "feasibleness",
+  "parts": [
+   "feasible",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "overclothes": {
+  "word": "overclothes",
+  "parts": [
+   "over",
+   "clothes"
+  ],
+  "template": "prefix"
+ },
+ "unmechanised": {
+  "word": "unmechanised",
+  "parts": [
+   "un",
+   "mechanised"
+  ],
+  "template": "prefix"
+ },
+ "cowherb": {
+  "word": "cowherb",
+  "parts": [
+   "cow",
+   "herb"
+  ],
+  "template": "compound"
+ },
+ "redemptional": {
+  "word": "redemptional",
+  "parts": [
+   "redemption",
+   "al"
+  ],
+  "template": "suffix"
+ },
+ "trilobated": {
+  "word": "trilobated",
+  "parts": [
+   "tri",
+   "lobated"
+  ],
+  "template": "prefix"
+ },
+ "fugally": {
+  "word": "fugally",
+  "parts": [
+   "fugal",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "undelineated": {
+  "word": "undelineated",
+  "parts": [
+   "un",
+   "delineated"
+  ],
+  "template": "prefix"
+ },
+ "imminentness": {
+  "word": "imminentness",
+  "parts": [
+   "imminent",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "marblewood": {
+  "word": "marblewood",
+  "parts": [
+   "marble",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "matrilinear": {
+  "word": "matrilinear",
+  "parts": [
+   "matri",
+   "linear"
+  ],
+  "template": "prefix"
+ },
+ "nitrocotton": {
+  "word": "nitrocotton",
+  "parts": [
+   "nitro-",
+   "cotton"
+  ],
+  "template": "affix"
+ },
+ "semifluidity": {
+  "word": "semifluidity",
+  "parts": [
+   "semi",
+   "fluidity"
+  ],
+  "template": "prefix"
+ },
+ "unprovoking": {
+  "word": "unprovoking",
+  "parts": [
+   "un",
+   "provoking"
+  ],
+  "template": "prefix"
+ },
+ "tumidness": {
+  "word": "tumidness",
+  "parts": [
+   "tumid",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "subduedness": {
+  "word": "subduedness",
+  "parts": [
+   "subdued",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "peachwood": {
+  "word": "peachwood",
+  "parts": [
+   "peach",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "autosexing": {
+  "word": "autosexing",
+  "parts": [
+   "auto",
+   "sexing"
+  ],
+  "template": "prefix"
+ },
+ "beetleweed": {
+  "word": "beetleweed",
+  "parts": [
+   "beetle",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "serfhood": {
+  "word": "serfhood",
+  "parts": [
+   "serf",
+   "hood"
+  ],
+  "template": "suffix"
+ },
+ "ductileness": {
+  "word": "ductileness",
+  "parts": [
+   "ductile",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "polyoestrous": {
+  "word": "polyoestrous",
+  "parts": [
+   "poly",
+   "oestrous"
+  ],
+  "template": "prefix"
+ },
+ "uninjectable": {
+  "word": "uninjectable",
+  "parts": [
+   "un",
+   "injectable"
+  ],
+  "template": "prefix"
+ },
+ "spacewards": {
+  "word": "spacewards",
+  "parts": [
+   "space",
+   "wards"
+  ],
+  "template": "suffix"
+ },
+ "trinucleated": {
+  "word": "trinucleated",
+  "parts": [
+   "tri",
+   "nucleated"
+  ],
+  "template": "prefix"
+ },
+ "orangewood": {
+  "word": "orangewood",
+  "parts": [
+   "orange",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "northland": {
+  "word": "northland",
+  "parts": [
+   "north",
+   "land"
+  ],
+  "template": "suffix"
+ },
+ "southland": {
+  "word": "southland",
+  "parts": [
+   "south",
+   "land"
+  ],
+  "template": "suffix"
+ },
+ "citronwood": {
+  "word": "citronwood",
+  "parts": [
+   "citron",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "unpictured": {
+  "word": "unpictured",
+  "parts": [
+   "un",
+   "pictured"
+  ],
+  "template": "prefix"
+ },
+ "coreferent": {
+  "word": "coreferent",
+  "parts": [
+   "co",
+   "referent"
+  ],
+  "template": "prefix"
+ },
+ "flatwork": {
+  "word": "flatwork",
+  "parts": [
+   "flat",
+   "work"
+  ],
+  "template": "compound"
+ },
+ "unmodernised": {
+  "word": "unmodernised",
+  "parts": [
+   "un",
+   "modernised"
+  ],
+  "template": "prefix"
+ },
+ "unsyllabled": {
+  "word": "unsyllabled",
+  "parts": [
+   "un",
+   "syllabled"
+  ],
+  "template": "prefix"
+ },
+ "unsyllabic": {
+  "word": "unsyllabic",
+  "parts": [
+   "un",
+   "syllabic"
+  ],
+  "template": "prefix"
+ },
+ "unnumberable": {
+  "word": "unnumberable",
+  "parts": [
+   "un",
+   "numberable"
+  ],
+  "template": "prefix"
+ },
+ "unparallel": {
+  "word": "unparallel",
+  "parts": [
+   "un",
+   "parallel"
+  ],
+  "template": "prefix"
+ },
+ "collagenic": {
+  "word": "collagenic",
+  "parts": [
+   "collagen",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "crampbark": {
+  "word": "crampbark",
+  "parts": [
+   "cramp",
+   "bark"
+  ],
+  "template": "compound"
+ },
+ "reactionism": {
+  "word": "reactionism",
+  "parts": [
+   "reaction",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "ergotropic": {
+  "word": "ergotropic",
+  "parts": [
+   "ergo",
+   "tropic"
+  ],
+  "template": "confix"
+ },
+ "netmail": {
+  "word": "netmail",
+  "parts": [
+   "net",
+   "mail"
+  ],
+  "template": "compound"
+ },
+ "amoristic": {
+  "word": "amoristic",
+  "parts": [
+   "amorist",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "atoxic": {
+  "word": "atoxic",
+  "parts": [
+   "a",
+   "toxic"
+  ],
+  "template": "prefix"
+ },
+ "postmortal": {
+  "word": "postmortal",
+  "parts": [
+   "post",
+   "mortal"
+  ],
+  "template": "prefix"
+ },
+ "downbound": {
+  "word": "downbound",
+  "parts": [
+   "down",
+   "-bound"
+  ],
+  "template": "compound"
+ },
+ "isobilateral": {
+  "word": "isobilateral",
+  "parts": [
+   "iso",
+   "bilateral"
+  ],
+  "template": "prefix"
+ },
+ "auxinic": {
+  "word": "auxinic",
+  "parts": [
+   "auxin",
+   "ic"
+  ],
+  "template": "suffix"
+ },
+ "aerophilous": {
+  "word": "aerophilous",
+  "parts": [
+   "aero",
+   "philous"
+  ],
+  "template": "confix"
+ },
+ "agonadal": {
+  "word": "agonadal",
+  "parts": [
+   "a",
+   "gonadal"
+  ],
+  "template": "prefix"
+ },
+ "asynergic": {
+  "word": "asynergic",
+  "parts": [
+   "a",
+   "synergic"
+  ],
+  "template": "prefix"
+ },
+ "cataphasia": {
+  "word": "cataphasia",
+  "parts": [
+   "cata",
+   "phasia"
+  ],
+  "template": "confix"
+ },
+ "cataplasia": {
+  "word": "cataplasia",
+  "parts": [
+   "cata",
+   "plasia"
+  ],
+  "template": "confix"
+ },
+ "calc-tufa": {
+  "word": "calc-tufa",
+  "parts": [
+   "calc",
+   "tufa"
+  ],
+  "template": "prefix"
+ },
+ "cystoplegia": {
+  "word": "cystoplegia",
+  "parts": [
+   "cysto",
+   "plegia"
+  ],
+  "template": "confix"
+ },
+ "dactylomegaly": {
+  "word": "dactylomegaly",
+  "parts": [
+   "dactylo",
+   "megaly"
+  ],
+  "template": "confix"
+ },
+ "criminalism": {
+  "word": "criminalism",
+  "parts": [
+   "criminal",
+   "ism"
+  ],
+  "template": "suffix"
+ },
+ "reflexly": {
+  "word": "reflexly",
+  "parts": [
+   "reflex",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "protractible": {
+  "word": "protractible",
+  "parts": [
+   "protract",
+   "ible"
+  ],
+  "template": "suffix"
+ },
+ "unsubdivided": {
+  "word": "unsubdivided",
+  "parts": [
+   "un",
+   "subdivided"
+  ],
+  "template": "prefix"
+ },
+ "uninebriated": {
+  "word": "uninebriated",
+  "parts": [
+   "un",
+   "inebriated"
+  ],
+  "template": "prefix"
+ },
+ "intradermic": {
+  "word": "intradermic",
+  "parts": [
+   "intra",
+   "dermic"
+  ],
+  "template": "prefix"
+ },
+ "unsaponified": {
+  "word": "unsaponified",
+  "parts": [
+   "un",
+   "saponified"
+  ],
+  "template": "prefix"
+ },
+ "bilobated": {
+  "word": "bilobated",
+  "parts": [
+   "bi",
+   "lobated"
+  ],
+  "template": "prefix"
+ },
+ "somatogenic": {
+  "word": "somatogenic",
+  "parts": [
+   "somato",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "autogeny": {
+  "word": "autogeny",
+  "parts": [
+   "auto",
+   "geny"
+  ],
+  "template": "confix"
+ },
+ "ectomorphy": {
+  "word": "ectomorphy",
+  "parts": [
+   "ecto",
+   "morphy"
+  ],
+  "template": "confix"
+ },
+ "coralwood": {
+  "word": "coralwood",
+  "parts": [
+   "coral",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "heartrot": {
+  "word": "heartrot",
+  "parts": [
+   "heart",
+   "rot"
+  ],
+  "template": "compound"
+ },
+ "cubicity": {
+  "word": "cubicity",
+  "parts": [
+   "cubic",
+   "ity"
+  ],
+  "template": "suffix"
+ },
+ "brown-haired": {
+  "word": "brown-haired",
+  "parts": [
+   "brown",
+   "haired"
+  ],
+  "template": "compound"
+ },
+ "flagroot": {
+  "word": "flagroot",
+  "parts": [
+   "flag",
+   "root"
+  ],
+  "template": "compound"
+ },
+ "pricey": {
+  "word": "pricey",
+  "parts": [
+   "Price",
+   "y"
+  ],
+  "template": "suffix"
+ },
+ "foxy": {
+  "word": "foxy",
+  "parts": [
+   "Fox",
+   "y"
+  ],
+  "template": "suffix"
+ },
+ "icterogenic": {
+  "word": "icterogenic",
+  "parts": [
+   "ictero",
+   "genic"
+  ],
+  "template": "confix"
+ },
+ "geographics": {
+  "word": "geographics",
+  "parts": [
+   "geo",
+   "graphics"
+  ],
+  "template": "prefix"
+ },
+ "vestmented": {
+  "word": "vestmented",
+  "parts": [
+   "vestment",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "risklessness": {
+  "word": "risklessness",
+  "parts": [
+   "riskless",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "self-limited": {
+  "word": "self-limited",
+  "parts": [
+   "self",
+   "limited"
+  ],
+  "template": "prefix"
+ },
+ "spindle-shanked": {
+  "word": "spindle-shanked",
+  "parts": [
+   "spindle",
+   "shanked"
+  ],
+  "template": "compound"
+ },
+ "unappendaged": {
+  "word": "unappendaged",
+  "parts": [
+   "un",
+   "appendaged"
+  ],
+  "template": "prefix"
+ },
+ "fetometry": {
+  "word": "fetometry",
+  "parts": [
+   "feto",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "troponomy": {
+  "word": "troponomy",
+  "parts": [
+   "tropo",
+   "nomy"
+  ],
+  "template": "confix"
+ },
+ "foetometry": {
+  "word": "foetometry",
+  "parts": [
+   "foeto",
+   "metry"
+  ],
+  "template": "confix"
+ },
+ "ferned": {
+  "word": "ferned",
+  "parts": [
+   "fern",
+   "ed"
+  ],
+  "template": "suffix"
+ },
+ "mucinoid": {
+  "word": "mucinoid",
+  "parts": [
+   "mucin",
+   "oid"
+  ],
+  "template": "suffix"
+ },
+ "matrikin": {
+  "word": "matrikin",
+  "parts": [
+   "matri",
+   "kin"
+  ],
+  "template": "prefix"
+ },
+ "inhumaneness": {
+  "word": "inhumaneness",
+  "parts": [
+   "inhumane",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "airpost": {
+  "word": "airpost",
+  "parts": [
+   "air",
+   "post"
+  ],
+  "template": "compound"
+ },
+ "appositively": {
+  "word": "appositively",
+  "parts": [
+   "appositive",
+   "ly"
+  ],
+  "template": "suffix"
+ },
+ "comatoseness": {
+  "word": "comatoseness",
+  "parts": [
+   "comatose",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "raimentless": {
+  "word": "raimentless",
+  "parts": [
+   "raiment",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "splinterless": {
+  "word": "splinterless",
+  "parts": [
+   "splinter",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "unobligated": {
+  "word": "unobligated",
+  "parts": [
+   "un",
+   "obligated"
+  ],
+  "template": "prefix"
+ },
+ "weeness": {
+  "word": "weeness",
+  "parts": [
+   "wee",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "punctureless": {
+  "word": "punctureless",
+  "parts": [
+   "puncture",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "fledgeless": {
+  "word": "fledgeless",
+  "parts": [
+   "fledge",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "wrinkleproof": {
+  "word": "wrinkleproof",
+  "parts": [
+   "wrinkle",
+   "proof"
+  ],
+  "template": "suffix"
+ },
+ "wood-fired": {
+  "word": "wood-fired",
+  "parts": [
+   "wood",
+   "fired"
+  ],
+  "template": "compound"
+ },
+ "bimotored": {
+  "word": "bimotored",
+  "parts": [
+   "bi",
+   "motored"
+  ],
+  "template": "prefix"
+ },
+ "oldline": {
+  "word": "oldline",
+  "parts": [
+   "old",
+   "line"
+  ],
+  "template": "compound"
+ },
+ "unrenewable": {
+  "word": "unrenewable",
+  "parts": [
+   "un",
+   "renewable"
+  ],
+  "template": "prefix"
+ },
+ "moonless": {
+  "word": "moonless",
+  "parts": [
+   "Moon",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "cryophobia": {
+  "word": "cryophobia",
+  "parts": [
+   "cryo",
+   "phobia"
+  ],
+  "template": "confix"
+ },
+ "gangdom": {
+  "word": "gangdom",
+  "parts": [
+   "gang",
+   "dom"
+  ],
+  "template": "suffix"
+ },
+ "fanweed": {
+  "word": "fanweed",
+  "parts": [
+   "fan",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "rabbitweed": {
+  "word": "rabbitweed",
+  "parts": [
+   "rabbit",
+   "weed"
+  ],
+  "template": "compound"
+ },
+ "rabbitwood": {
+  "word": "rabbitwood",
+  "parts": [
+   "rabbit",
+   "wood"
+  ],
+  "template": "compound"
+ },
+ "chiralgia": {
+  "word": "chiralgia",
+  "parts": [
+   "chir",
+   "algia"
+  ],
+  "template": "confix"
+ },
+ "uncrannied": {
+  "word": "uncrannied",
+  "parts": [
+   "un",
+   "crannied"
+  ],
+  "template": "prefix"
+ },
+ "goal-directed": {
+  "word": "goal-directed",
+  "parts": [
+   "goal",
+   "directed"
+  ],
+  "template": "compound"
+ },
+ "unvariedness": {
+  "word": "unvariedness",
+  "parts": [
+   "unvaried",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "endozoic": {
+  "word": "endozoic",
+  "parts": [
+   "endo",
+   "-zoic"
+  ],
+  "template": "prefix"
+ },
+ "boughless": {
+  "word": "boughless",
+  "parts": [
+   "bough",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "silky-haired": {
+  "word": "silky-haired",
+  "parts": [
+   "silky",
+   "haired"
+  ],
+  "template": "compound"
+ },
+ "sereness": {
+  "word": "sereness",
+  "parts": [
+   "sere",
+   "ness"
+  ],
+  "template": "suffix"
+ },
+ "bibliolatry": {
+  "word": "bibliolatry",
+  "parts": [
+   "Biblio",
+   "latry"
+  ],
+  "template": "confix"
+ },
+ "cell-free": {
+  "word": "cell-free",
+  "parts": [
+   "cell",
+   "free"
+  ],
+  "template": "suffix"
+ },
+ "minelaying": {
+  "word": "minelaying",
+  "parts": [
+   "mine",
+   "laying"
+  ],
+  "template": "compound"
+ },
+ "rimeless": {
+  "word": "rimeless",
+  "parts": [
+   "rime",
+   "less"
+  ],
+  "template": "suffix"
+ },
+ "dumbstricken": {
+  "word": "dumbstricken",
+  "parts": [
+   "dumb",
+   "stricken"
+  ],
+  "template": "compound"
+ },
+ "catholicity": {
+  "word": "catholicity",
+  "parts": [
+   "Catholic",
+   "ity"
+  ],
+  "template": "suffix"
+ },
+ "lymphuria": {
+  "word": "lymphuria",
+  "parts": [
+   "lymph",
+   "uria"
+  ],
+  "template": "suffix"
+ },
+ "unascribable": {
+  "word": "unascribable",
+  "parts": [
+   "un",
+   "ascribable"
+  ],
+  "template": "prefix"
+ },
+ "mouse-eared": {
+  "word": "mouse-eared",
+  "parts": [
+   "mouse-ear",
+   "ed"
+  ],
+  "template": "suffix"
+ }
+}

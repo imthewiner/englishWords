@@ -13,7 +13,7 @@
 3. 希腊 κύκλος
 4. 英语 -cycle
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | cyclone | n. | 气旋；旋风 | **cycl** + one |
 | megacycle | noun |  | mega + **cycl** + e |
 | monocycle | noun |  | mono + **cycl** + e |
+| iridocyclitis | noun |  | irido + **cycl** + itis |
 
 ## 证据原文
 

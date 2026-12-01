@@ -13,28 +13,68 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（18）
+## 相关单词（58）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| abed |  |  | **a** + bed |
+| away | adv |  | **a** + way |
 | alter | verb |  | **al** + ter |
 | admit | v. | 承认；准许进入 | **ad** + mit |
 | adman |  |  | **ad** + man |
+| aback |  |  | **a** + back |
+| abase |  |  | **a** + base |
+| abode |  |  | **a** + bode |
+| abuzz |  |  | **a** + buzz |
+| arise | verb |  | **a** + rise |
+| agate | noun |  | **a** + gate |
+| aloud | adv |  | **a** + loud |
+| admix |  |  | **ad** + mix |
+| apnea | noun |  | **a** + pnea |
+| aline | verb |  | **a** + line |
 | addict | v./n. | 使上瘾；成瘾者 | **ad** + dict |
 | aspect | n. | 方面；外观 | **a** + spect |
 | accept | v. | 接受 | **ac** + cept |
 | avenue | n. | 大道；途径 | **a** + ven + ue |
+| abroad |  |  | **a** + broad |
+| alight | verb |  | **a** + light |
+| aright | verb |  | **a** + right |
+| around | prep |  | **a** + round |
+| alalia | noun |  | **a** + lalia |
+| azonal | adj |  | **a** + zonal |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
 | acronym |  |  | **ac** + r + onym |
 | aliform | adj |  | **al** + i + form |
+| athwart | adv |  | **a** + thwart |
+| atrophy | noun |  | **a** + trophy |
+| aground |  |  | **a** + ground |
+| aplasia | noun |  | **a** + plasia |
+| asocial | adj |  | **a** + social |
+| acardia |  |  | **a** + cardia |
+| astatic | adj |  | **a** + static |
+| agamous | adj |  | **a** + gamous |
+| azygous | adj |  | **a** + zygous |
+| agenesis | noun |  | **a** + genesis |
+| aspheric | adj |  | **a** + spheric |
+| acephaly |  |  | **a** + cephaly |
+| akinesis | noun |  | **a** + kinesis |
+| adactyly |  |  | **a** + dactyl + y |
 | assembler | noun |  | **as** + sem + bl + er |
 | alabaster | noun |  | **al** + ab + aster |
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | altimeter | noun |  | **al** + ti + meter |
 | algometer | noun |  | **al** + go + meter |
+| areflexia | noun |  | **a** + reflex + ia |
+| acellular |  |  | **a** + cellular |
+| amyotonia | noun |  | **a** + myotonia |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
+| achromatic |  |  | **a** + chromatic |
+| aplacental | adj |  | **a** + placental |
+| ametabolic | adj |  | **a** + metabolic |
 | arteriogram | noun |  | **ar** + ter + io + gram |
+| abranchiate |  |  | **a** + branchiate |
+| agnosticism | noun |  | **a** + gnostic + ism |
 
 ## 证据原文
 

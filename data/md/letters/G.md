@@ -29,6 +29,43 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 
 ## 以该字母开头的词根
 
+- [gain](gain.md) — 
+- [gamete](gamete.md) — 
+- [gameto](gameto.md) — 
+- [gamous](gamous.md) — 
+- [gang](gang.md) — 
+- [garment](garment.md) — 
+- [gastr](gastr.md) — 
+- [gastro](gastro.md) — 
+- [gate](gate.md) — 
+- [gather](gather.md) — 
+- [generator](generator.md) — 
+- [genesis](genesis.md) — 
+- [genetic](genetic.md) — 
+- [genous](genous.md) — 
 - [geo](geo.md) — 大地；土地
+- [geology](geology.md) — 
+- [geometric](geometric.md) — 
+- [gild](gild.md) — 
+- [glamour](glamour.md) — 
+- [glass](glass.md) — 
+- [glosso](glosso.md) — 
+- [glutton](glutton.md) — 
+- [glyco](glyco.md) — 
+- [gnathous](gnathous.md) — 
+- [gnostic](gnostic.md) — 
+- [goat](goat.md) — 
+- [gonium](gonium.md) — 
+- [gracious](gracious.md) — 
+- [grand](grand.md) — 
 - [graph](graph.md) — 写；刻画
+- [grapher](grapher.md) — 
+- [graphy](graphy.md) — 
+- [grass](grass.md) — 
+- [gravi](gravi.md) — 
+- [gregarious](gregarious.md) — 
 - [gress](gress.md) — 行走；步
+- [grey](grey.md) — 
+- [grim](grim.md) — 
+- [ground](ground.md) — 
+- [guess](guess.md) — 

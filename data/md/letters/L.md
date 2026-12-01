@@ -30,6 +30,51 @@
 
 ## 以该字母开头的词根
 
+- [labyrinth](labyrinth.md) — 
+- [lacto](lacto.md) — 
+- [lalia](lalia.md) — 
+- [lap](lap.md) — 
+- [laparo](laparo.md) — 
+- [lash](lash.md) — 
+- [lateral](lateral.md) — 
+- [law](law.md) — 
+- [lay](lay.md) — 
+- [leaded](leaded.md) — 
+- [leather](leather.md) — 
 - [leg](leg.md) — 收集；挑选；读
+- [legal](legal.md) — 
+- [leuko](leuko.md) — 
+- [liberal](liberal.md) — 
+- [lie](lie.md) — 
+- [light](light.md) — 
+- [line](line.md) — 
+- [linear](linear.md) — 
 - [lingu](lingu.md) — 舌头；语言
+- [linguistic](linguistic.md) — 
+- [link](link.md) — 
+- [lipid](lipid.md) — 
+- [lipo](lipo.md) — 
+- [lipoid](lipoid.md) — 
+- [literal](literal.md) — 
+- [litho](litho.md) — 
+- [litre](litre.md) — 
+- [little](little.md) — 
+- [lobate](lobate.md) — 
+- [lobated](lobated.md) — 
+- [lobed](lobed.md) — 
+- [lobular](lobular.md) — 
+- [local](local.md) — 
 - [log](log.md) — 言词；道理；学科
+- [logic](logic.md) — 
+- [logical](logical.md) — 
+- [logist](logist.md) — 
+- [logistic](logistic.md) — 
+- [long](long.md) — 
+- [lord](lord.md) — 
+- [loud](loud.md) — 
+- [lover](lover.md) — 
+- [low](low.md) — 
+- [lustful](lustful.md) — 
+- [lymph](lymph.md) — 
+- [lyso](lyso.md) — 
+- [lytic](lytic.md) — 

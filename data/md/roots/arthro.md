@@ -1,0 +1,26 @@
+# 词根 arthro
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（6）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| arthromere | noun |  | **arthro** + mere |
+| arthrogram | noun |  | **arthro** + gram |
+| arthropathy | noun |  | **arthro** + pathy |
+| arthrospore | noun |  | **arthro** + spore |
+| arthroplasty | noun |  | **arthro** + plasty |
+| arthrography | noun |  | **arthro** + graphy |
+
+## 证据原文
+
+> （未抓取到）
+

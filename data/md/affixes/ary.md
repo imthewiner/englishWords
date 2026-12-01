@@ -9,10 +9,16 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| petitionary | adj |  | petition + **ary** |
+| provisionary | adj |  | provision + **ary** |
+| revolutionary | adj |  | revolution + **ary** |
+| complementary | adj |  | complement + **ary** |
+| discretionary | adj |  | discretion + **ary** |
+| parliamentary | noun |  | parliament + **ary** |
 
 ## 证据原文
 

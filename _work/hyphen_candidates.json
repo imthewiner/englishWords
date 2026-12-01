@@ -1,0 +1,70 @@
+[
+  {
+    "form": "tri",
+    "drafts": [
+      "trichromatic",
+      "tripinnatifid"
+    ],
+    "quotes": [
+      {
+        "word": "trichromatic",
+        "sentence": "From tri- + chromatic.",
+        "url": "https://en.wiktionary.org/wiki/trichromatic"
+      },
+      {
+        "word": "tripinnatifid",
+        "sentence": "From tri- + pinnatifid.",
+        "url": "https://en.wiktionary.org/wiki/tripinnatifid"
+      }
+    ],
+    "urls": [
+      "https://en.wiktionary.org/wiki/trichromatic",
+      "https://en.wiktionary.org/wiki/tripinnatifid"
+    ],
+    "lang_hints": [],
+    "no_root_drafts": 2,
+    "stem_match": 2,
+    "hyphen": 2,
+    "roles": {
+      "prefix": 2
+    },
+    "retrieved_at": "2026-12-01",
+    "df": 2,
+    "language_hint": "",
+    "role": "prefix"
+  },
+  {
+    "form": "abio",
+    "drafts": [
+      "abiogenesis",
+      "abiotrophy"
+    ],
+    "quotes": [
+      {
+        "word": "abiogenesis",
+        "sentence": "From Ancient Greek ἀ- (a-, “not-”, the alpha privative) + βῐ́ος (bĭ́os, “life”) (ultimately from Proto-Indo-European *gʷeyh₃- (“to live”)) + γένεσις (génesis, “origin, source; manner of birth; creation”) (ultimately from Proto-Indo-European *ǵénh₁tis (“birth; production”)); equivalent to abio- + genesis.",
+        "url": "https://en.wiktionary.org/wiki/abiogenesis"
+      },
+      {
+        "word": "abiotrophy",
+        "sentence": "From abio- (“without life”) + -trophy (“development”).",
+        "url": "https://en.wiktionary.org/wiki/abiotrophy"
+      }
+    ],
+    "urls": [
+      "https://en.wiktionary.org/wiki/abiogenesis",
+      "https://en.wiktionary.org/wiki/abiotrophy"
+    ],
+    "lang_hints": [],
+    "no_root_drafts": 0,
+    "stem_match": 2,
+    "hyphen": 2,
+    "roles": {
+      "prefix": 2
+    },
+    "retrieved_at": "2026-12-01",
+    "df": 2,
+    "language_hint": "",
+    "role": "prefix"
+  }
+]

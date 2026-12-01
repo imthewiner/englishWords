@@ -30,9 +30,100 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 
 ## 以该字母开头的词根
 
+- [cabal](cabal.md) — 
+- [call](call.md) — 
+- [canon](canon.md) — 
 - [cap](cap.md) — 抓取；拿
+- [captain](captain.md) — 
+- [cardia](cardia.md) — 
+- [cardio](cardio.md) — 
+- [carpo](carpo.md) — 
+- [carpous](carpous.md) — 
+- [cask](cask.md) — 
+- [cast](cast.md) — 
+- [catapult](catapult.md) — 
+- [catholic](catholic.md) — 
+- [cautery](cautery.md) — 
+- [cellar](cellar.md) — 
+- [cellular](cellular.md) — 
+- [cellularity](cellularity.md) — 
+- [centenary](centenary.md) — 
+- [centennial](centennial.md) — 
+- [centesis](centesis.md) — 
+- [centre](centre.md) — 
+- [centric](centric.md) — 
+- [centrism](centrism.md) — 
+- [centro](centro.md) — 
+- [cephalic](cephalic.md) — 
+- [cephalous](cephalous.md) — 
+- [cephaly](cephaly.md) — 
+- [challenge](challenge.md) — 
+- [change](change.md) — 
+- [chaste](chaste.md) — 
+- [cheer](cheer.md) — 
+- [cheerful](cheerful.md) — 
+- [chezia](chezia.md) — 
+- [chieftain](chieftain.md) — 
+- [chloro](chloro.md) — 
+- [chondro](chondro.md) — 
+- [christ](christ.md) — 
+- [christian](christian.md) — 
+- [chromatic](chromatic.md) — 
+- [chromatism](chromatism.md) — 
+- [chrome](chrome.md) — 
+- [chromo](chromo.md) — 
 - [chron](chron.md) — 时间
+- [church](church.md) — 
 - [clar](clar.md) — 明亮；清楚；著名
+- [class](class.md) — 
+- [clinal](clinal.md) — 
+- [clothe](clothe.md) — 
+- [clothes](clothes.md) — 
+- [coast](coast.md) — 
+- [colon](colon.md) — 
+- [color](color.md) — 
+- [colour](colour.md) — 
+- [column](column.md) — 
+- [comatose](comatose.md) — 
+- [combust](combust.md) — 
+- [communal](communal.md) — 
+- [communication](communication.md) — 
+- [complement](complement.md) — 
+- [complete](complete.md) — 
+- [compress](compress.md) — 
+- [conceptual](conceptual.md) — 
+- [conduct](conduct.md) — 
+- [cone](cone.md) — 
+- [confirm](confirm.md) — 
+- [consult](consult.md) — 
+- [container](container.md) — 
+- [convertible](convertible.md) — 
+- [copro](copro.md) — 
+- [cord](cord.md) — 
+- [cordial](cordial.md) — 
+- [cork](cork.md) — 
 - [corp](corp.md) — 身体
+- [corrupt](corrupt.md) — 
+- [cortical](cortical.md) — 
+- [cosmo](cosmo.md) — 
+- [count](count.md) — 
+- [counter](counter.md) — 
+- [cranial](cranial.md) — 
+- [cranio](cranio.md) — 
 - [crat](crat.md) — 力量；统治
+- [crease](crease.md) — 
+- [crown](crown.md) — 
+- [crucial](crucial.md) — 
+- [crust](crust.md) — 
+- [crypto](crypto.md) — 
+- [culture](culture.md) — 
+- [cup](cup.md) — 
+- [curved](curved.md) — 
+- [cuspidate](cuspidate.md) — 
+- [cyano](cyano.md) — 
+- [cyber](cyber.md) — 
 - [cycl](cycl.md) — 圆；轮
+- [cycle](cycle.md) — 
+- [cyclical](cyclical.md) — 
+- [cylindrical](cylindrical.md) — 
+- [cysto](cysto.md) — 

@@ -15,18 +15,33 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（13）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | adman |  |  | ad + **man** |
+| manly | adj |  | **man** + ly |
+| unman | verb |  | un + **man** |
 | manual | adj./n. | 手动的；手册 | **man** + ual |
 | manage | v. | 管理；设法 | **man** + age |
 | cowman | noun |  | co + w + **man** |
+| manful | adj |  | **man** + ful |
 | coalman | noun |  | co + al + **man** |
+| superman | name |  | super + **man** |
 | management | n. | 管理；管理层 | **man** + age + ment |
 | manipulate | v. | 操纵；操作 | **man** + ipul + ate |
+| merman | noun |  | mer + **man** |
+| pigman | noun |  | pig + **man** |
+| freeman | noun |  | free + **man** |
+| dustman | noun |  | dust + **man** |
+| sandman | noun |  | sand + **man** |
+| linkman | noun |  | link + **man** |
+| packman | noun |  | pack + **man** |
+| roadman | noun |  | road + **man** |
+| tollman | noun |  | toll + **man** |
+| seedman | noun |  | seed + **man** |
 | geomancy | noun |  | geo + **man** + cy |
+| soundman | noun |  | sound + **man** |
 | manometer | noun |  | **man** + o + meter |
 | monomania | noun |  | mono + **man** + ia |
 | manuscript | n. | 手稿 | **manu** + script |

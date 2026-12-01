@@ -13,21 +13,43 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（11）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| diol | noun |  | **di** + ol |
+| dimer | noun |  | **di** + mer |
 | differ | v. | 不同；相异 | **dif** + fer |
 | divert | v. | 转移；使转向 | **di** + vert |
 | dialog | verb |  | **di** + a + log |
 | digram | noun |  | **di** + gram |
 | digraph | noun |  | **di** + graph |
 | dialect | noun |  | **di** + a + lect |
+| disavow | verb |  | **dis** + avow |
+| diamine | noun |  | **di** + amine |
+| diarchy | noun |  | **di** + archy |
 | distract | v. | 使分心 | **dis** + tract |
 | disaster | n. | 灾难 | **dis** + aster |
+| dismount | verb |  | **dis** + mount |
+| distrust | noun |  | **dis** + trust |
+| distaste | noun |  | **dis** + taste |
+| divalent | adj |  | **di** + valent |
+| dizygous | adj |  | **di** + zygous |
+| disproof | noun |  | **dis** + proof |
 | diachrony | noun |  | **di** + a + chron + y |
 | disciform | adj |  | **dis** + ci + form |
+| disengage | verb |  | **dis** + engage |
+| dimorphic | adj |  | **di** + morphic |
+| digenesis | noun |  | **di** + genesis |
 | diachronic | adj |  | **di** + a + chron + ic |
+| dimorphism | noun |  | **di** + morphism |
+| dispossess | verb |  | **dis** + possess |
+| disillusion | verb |  | **dis** + illusion |
+| disorientate | verb |  | **dis** + orientate |
+| dichromatism | noun |  | **di** + chromatism |
+| dibranchiate | adj |  | **di** + branchiate |
+| disengagement | noun |  | **dis** + engage + ment |
+| disillusionment | noun |  | **dis** + illusion + ment |
 
 ## 证据原文
 

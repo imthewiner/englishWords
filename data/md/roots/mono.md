@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（20）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | monomer | noun |  | **mono** + m + er |
 | monopoly | noun |  | **mono** + poly |
 | monorail | n. | 单轨铁路 | **mono** + rail |
+| monolith | noun |  | **mono** + lith |
+| monogram | noun |  | **mono** + gram |
+| monocarp | noun |  | **mono** + carp |
 | monologue | n. | 独白 | **mono** + log + ue |
 | monocracy |  |  | **mono** + crac + y |
 | monomania | noun |  | **mono** + man + ia |
@@ -31,6 +34,7 @@
 | monocycle | noun |  | **mono** + cycl + e |
 | monolatry | noun |  | **mono** + lat + ry |
 | monoblast | noun |  | **mono** + bl + ast |
+| monogenic | adj |  | **mono** + genic |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
 | monophonic | adj |  | **mono** + phon + ic |
 | monohydrate | noun |  | **mono** + hydr + ate |
@@ -38,6 +42,16 @@
 | monarch | noun |  | **mon** + arch |
 | monarchy | n. | 君主制 | **mon** + arch + y |
 | monograph | noun |  | **mono** + graph |
+| monoplane | adj |  | **mono** + plane |
+| monoploid | adj |  | **mono** + ploid |
+| monophony | noun |  | **mono** + phony |
+| monochrome | noun |  | **mono** + chrome |
+| monotheist | noun |  | **mono** + theist |
+| monovalent | adj |  | **mono** + valent |
+| monoplegia | noun |  | **mono** + plegia |
+| monoclinal | adj |  | **mono** + clinal |
+| monometallic | adj |  | **mono** + metallic |
+| monochromatism | noun |  | **mono** + chromatism |
 
 ## 证据原文
 

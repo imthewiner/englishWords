@@ -9,13 +9,17 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | synchrony | noun |  | **syn** + chron + y |
+| synclinal | noun |  | **syn** + clinal |
 | synchronic | adj |  | **syn** + chron + ic |
+| synoecious | adj |  | **syn** + oecious |
+| syncarpous | adj |  | **syn** + carpous |
 | synchronism | noun |  | **syn** + chron + ism |
+| syndactylism | noun |  | **syn** + dactyl + ism |
 
 ## 证据原文
 

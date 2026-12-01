@@ -9,10 +9,22 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| humanization | noun |  | human + **ization** |
+| symbolization | noun |  | symbol + **ization** |
+| socialization | noun |  | social + **ization** |
+| myelinization | noun |  | myelin + **ization** |
+| liberalization | noun |  | liberal + **ization** |
+| glamourization | noun |  | glamour + **ization** |
+| destalinization | noun |  | de + stalin + **ization** |
+| familiarization | noun |  | familiar + **ization** |
+| exteriorization | noun |  | exterior + **ization** |
+| sectionalization | noun |  | sectional + **ization** |
+| conceptualization | noun |  | conceptual + **ization** |
+| intellectualization | noun |  | intellectual + **ization** |
 
 ## 证据原文
 

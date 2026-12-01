@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（9）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,10 +21,34 @@
 | audible | adj. | 听得见的 | aud + **ible** |
 | capable | adj. | 有能力的 | cap + **able** |
 | legible | adj. | 可读的；清晰的 | leg + **ible** |
+| eatable | noun |  | eat + **able** |
 | portable | adj. | 便携的 | port + **able** |
+| flexible | adj |  | flex + **ible** |
+| bearable | adj |  | bear + **able** |
+| dateable | adj |  | date + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
+| countable | adj |  | count + **able** |
+| spendable | adj |  | spend + **able** |
+| blameable | adj |  | blame + **able** |
+| speakable | adj |  | speak + **able** |
+| trackable | adj |  | track + **able** |
+| temptable | adj |  | tempt + **able** |
+| soundable | adj |  | sound + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
+| actionable |  |  | action + **able** |
+| expectable | adj |  | expect + **able** |
+| ascendable | adj |  | ascend + **able** |
+| accountable |  |  | account + **able** |
+| discernable | adj |  | discern + **able** |
+| deliverable | adj |  | deliver + **able** |
+| transferable | adj |  | transfer + **able** |
+| compressible | adj |  | compress + **ible** |
+| positionable | adj |  | position + **able** |
+| incombustible | adj |  | in + combust + **ible** |
+| interpretable | adj |  | interpret + **able** |
+| challengeable | adj |  | challenge + **able** |
+| apportionable | adj |  | apportion + **able** |
 | unable | adj. | 不能的；不会的 | un + **able** |
 
 ## 证据原文

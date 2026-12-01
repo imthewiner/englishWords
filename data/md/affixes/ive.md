@@ -13,14 +13,17 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | intensive | adj |  | in + tens + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
+| preventive | adj |  | prevent + **ive** |
+| corruptive | adj |  | corrupt + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | coextensive | adj |  | co + ex + tens + **ive** |
+| introvertive | adj |  | introvert + **ive** |
 
 ## 证据原文
 

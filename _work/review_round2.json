@@ -1,0 +1,644 @@
+{
+  "mode": "dry-run",
+  "proposals": 86,
+  "passed": 7,
+  "rejected": 79,
+  "reject_reasons": {
+    "可回填草稿 <2": 56,
+    "候选词形未在原文逐字出现": 11,
+    "与现有 entries 归一化后重名": 27,
+    "语言阶段未在原文明确": 4,
+    "语言阶段未在原文出现": 2,
+    "原文缺失": 1,
+    "source_url 打不开": 1
+  },
+  "passed_detail": [
+    {
+      "id": "bandon",
+      "form": "bandon",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "bandum",
+      "form": "bandum",
+      "type": "root",
+      "coverable": 3,
+      "source": "live"
+    },
+    {
+      "id": "brevis",
+      "form": "brevis",
+      "type": "root",
+      "coverable": 4,
+      "source": "live"
+    },
+    {
+      "id": "mentom",
+      "form": "mentom",
+      "type": "root",
+      "coverable": 2,
+      "source": "live"
+    },
+    {
+      "id": "nes",
+      "form": "nes",
+      "type": "root",
+      "coverable": 5,
+      "source": "live"
+    },
+    {
+      "id": "ominor",
+      "form": "ōminor",
+      "type": "root",
+      "coverable": 11,
+      "source": "live"
+    },
+    {
+      "id": "ator",
+      "form": "ātor",
+      "type": "suffix",
+      "coverable": 6,
+      "source": "live"
+    }
+  ],
+  "rejected_detail": [
+    {
+      "id": "ab",
+      "form": "ab-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino-",
+      "reasons": [
+        "候选词形 abdomino- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "ac-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "af",
+      "form": "af-",
+      "reasons": [
+        "候选词形 af- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ag",
+      "form": "ag-",
+      "reasons": [
+        "候选词形 ag- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "all-",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "an-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "as",
+      "form": "as-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "at",
+      "form": "at-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "back",
+      "form": "back-",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "basi",
+      "form": "basi-",
+      "reasons": [
+        "候选词形 basi- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "be",
+      "form": "be-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bel",
+      "form": "bel-",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bili",
+      "form": "bili-",
+      "reasons": [
+        "候选词形 bili- 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "brevi",
+      "form": "brevi-",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "cen",
+      "form": "cen-",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "co",
+      "form": "co-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "contra",
+      "form": "contra-",
+      "reasons": [
+        "候选词形 contra- 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "di",
+      "form": "di-",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "multi",
+      "form": "multi",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "tri",
+      "form": "tri",
+      "reasons": [
+        "语言阶段未在原文明确"
+      ]
+    },
+    {
+      "id": "abashen",
+      "form": "abashen",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abatre",
+      "form": "abatre",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abattre",
+      "form": "abattre",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomen",
+      "form": "abdōmen",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomin",
+      "form": "abdomin",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abdomino",
+      "form": "abdomino",
+      "reasons": [
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abduco",
+      "form": "abdūcō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abecedary",
+      "form": "abecedary",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aberr",
+      "form": "aberr",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aberro",
+      "form": "aberrō",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abeter",
+      "form": "abeter",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abhorreo",
+      "form": "abhorreō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abidan",
+      "form": "ābīdan",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abiden",
+      "form": "abiden",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ablacto",
+      "form": "ablactō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ablebor",
+      "form": "ablebor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abnego",
+      "form": "abnegō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aboleo",
+      "form": "aboleō",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abolir",
+      "form": "abolir",
+      "reasons": [
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aboliss",
+      "form": "aboliss",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abolitionemlbor",
+      "form": "abolitiōnemlbor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abominabilis",
+      "form": "abōminābilis",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abominor",
+      "form": "abōminor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aborior",
+      "form": "aborior",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abortionembor",
+      "form": "abortiōnembor",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "aboven",
+      "form": "aboven",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abrado",
+      "form": "abrādō",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abrogat",
+      "form": "abrogat",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "abrogo",
+      "form": "abrogō",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "bl",
+      "form": "bl-",
+      "reasons": [
+        "候选词形 bl- 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "brevio",
+      "form": "breviō",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "genesis",
+      "form": "génesis",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "nesse",
+      "form": "nesse",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "norma",
+      "form": "norma",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "tio",
+      "form": "tiō",
+      "reasons": [
+        "语言阶段 Proto-Italic 未在原文出现"
+      ]
+    },
+    {
+      "id": "ability",
+      "form": "-ability",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ably",
+      "form": "-ably",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ac",
+      "form": "-ac",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "acy",
+      "form": "-acy",
+      "reasons": [
+        "候选词形 -acy 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "ade",
+      "form": "-ade",
+      "reasons": [
+        "候选词形 -ade 未在原文逐字出现"
+      ]
+    },
+    {
+      "id": "age",
+      "form": "-age",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "all",
+      "form": "-all",
+      "reasons": [
+        "候选词形 -all 未在原文逐字出现",
+        "语言阶段未在原文明确",
+        "与现有 entries 归一化后重名",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ally",
+      "form": "-ally",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "an",
+      "form": "-an",
+      "reasons": [
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ance",
+      "form": "ance",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "and",
+      "form": "-and",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ant",
+      "form": "-ant",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ar",
+      "form": "-ar",
+      "reasons": [
+        "候选词形 -ar 未在原文逐字出现",
+        "只能回填 0 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ard",
+      "form": "-ard",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "arian",
+      "form": "-arian",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ary",
+      "form": "ary",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ase",
+      "form": "-ase",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ast",
+      "form": "-ast",
+      "reasons": [
+        "与现有 entries 归一化后重名",
+        "只能回填 1 条草稿（要求 ≥2）"
+      ]
+    },
+    {
+      "id": "ence",
+      "form": "ence",
+      "reasons": [
+        "语言阶段 Middle French 未在原文出现"
+      ]
+    },
+    {
+      "id": "ical",
+      "form": "ical",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ing",
+      "form": "ing",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "ist",
+      "form": "ĭst",
+      "reasons": [
+        "原文缺失（库内无 etymology_en 且实时抓取失败）",
+        "source_url 打不开（无 URL）",
+        "与现有 entries 归一化后重名"
+      ]
+    },
+    {
+      "id": "tor",
+      "form": "tōr",
+      "reasons": [
+        "与现有 entries 归一化后重名"
+      ]
+    }
+  ]
+}

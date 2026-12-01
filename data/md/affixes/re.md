@@ -13,12 +13,16 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（17）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | refer | v. | 提及；参考 | **re** + fer |
 | repel | v. | 击退；排斥 | **re** + pel |
+| repay | verb |  | **re** + pay |
+| reset | noun |  | **re** + set |
+| recap | noun |  | **re** + cap |
+| renew | verb |  | **re** + new |
 | relate | v. | 使关联；讲述 | **re** + lat + e |
 | report | n./v. | 报告；报道 | **re** + port |
 | reduce | v. | 减少；降低 | **re** + duc + e |
@@ -26,14 +30,23 @@
 | reject | v. | 拒绝；驳回 | **re** + ject |
 | reform | v./n. | 改革 | **re** + form |
 | revive | v. | 复活；复兴 | **re** + viv + e |
+| remove | verb |  | **re** + move |
+| review | verb |  | **re** + view |
+| reflex | noun |  | **re** + flex |
 | respect | v./n. | 尊重；方面 | **re** + spect |
 | receive | v. | 收到；接收 | **re** + ceiv + e |
 | reverse | v./adj. | 反转；相反的 | **re** + vers + e |
 | regress | v. | 倒退；回归 | **re** + gress |
 | recycle | v. | 回收利用 | **re** + cycl + e |
+| remount | verb |  | **re** + mount |
+| resound | verb |  | **re** + sound |
+| reprint | noun |  | **re** + print |
 | retronym | noun |  | **re** + tr + onym |
 | reniform | adj |  | **re** + ni + form |
+| reanimate | verb |  | **re** + animate |
 | retrospect | noun |  | **re** + tro + spect |
+| reapportion | verb |  | **re** + apportion |
+| reorientate | verb |  | **re** + orientate |
 
 ## 证据原文
 

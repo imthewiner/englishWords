@@ -13,19 +13,34 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（9）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | deduct | v. | 扣除；减去 | **de** + duct |
+| demean | verb |  | **de** + mean |
+| debase | verb |  | **de** + base |
+| derail | noun |  | **de** + rail |
+| detusk | verb |  | **de** + tusk |
 | deposit | n./v. | 存款；放置 | **de** + posit |
 | declare | v. | 宣布；声明 | **de** + clar + e |
+| detrain | verb |  | **de** + train |
+| deplane | verb |  | **de** + plane |
 | dedicate | v. | 奉献；致力于 | **de** + dic + ate |
 | describe | v. | 描述 | **de** + scrib + e |
 | destruct | v. | 破坏 | **de** + struct |
 | dementia | n. | 痴呆症 | **de** + ment + ia |
+| destress | verb |  | **de** + stress |
+| decolour | verb |  | **de** + colour |
 | dehydrate | v. | 脱水；使干燥 | **de** + hydr + ate |
+| deodorize | verb |  | **de** + odor + ize |
+| deodorise | verb |  | **de** + odor + ise |
+| decolorize | verb |  | **de** + color + ize |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
+| destalinize | verb |  | **de** + stalin + ize |
+| demyelination | noun |  | **de** + myelin + ation |
+| depigmentation | noun |  | **de** + pigmentation |
+| destalinization | noun |  | **de** + stalin + ization |
 
 ## 证据原文
 

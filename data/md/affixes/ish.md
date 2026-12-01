@@ -9,10 +9,21 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| oddish | adj |  | odd + **ish** |
+| puckish | adj |  | puck + **ish** |
+| darkish | adj |  | dark + **ish** |
+| fairish | adj |  | fair + **ish** |
+| saltish | adj |  | salt + **ish** |
+| sheepish | adj |  | sheep + **ish** |
+| rightish | adj |  | right + **ish** |
+| brainish | adj |  | brain + **ish** |
+| silverish | adj |  | silver + **ish** |
+| bitterish | adj |  | bitter + **ish** |
+| introvertish | adj |  | introvert + **ish** |
 
 ## 证据原文
 
