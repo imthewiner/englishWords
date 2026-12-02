@@ -38,6 +38,7 @@ DB = os.path.join(ROOT, "data", "db", "etymology.db")
 REPORT_DIR = os.path.join(ROOT, "data", "reports")
 JSON_OUT = os.path.join(REPORT_DIR, "uncaptured.json")
 MD_OUT = os.path.join(REPORT_DIR, "uncaptured.md")
+CSV_OUT = os.path.join(REPORT_DIR, "uncaptured_words.csv")
 
 # 词源树碎片的判据：开头 140 字内没有句读，却平铺了 ≥3 个语言标签。
 # 例：`English conjugal Middle English -ly English -ly English conjugally From conjugal + -ly.`
@@ -87,6 +88,7 @@ def main() -> int:
     ap.add_argument("--db", default=DB)
     ap.add_argument("--json-out", default=JSON_OUT)
     ap.add_argument("--md-out", default=MD_OUT)
+    ap.add_argument("--csv-out", default=CSV_OUT)
     ap.add_argument("--top", type=int, default=20)
     args = ap.parse_args()
 
@@ -134,17 +136,23 @@ def main() -> int:
     missing_parts = collections.Counter()                      # no_morpheme 缺的部件
     missing_words = collections.defaultdict(set)
     publishable = {"template": [], "compose": []}
+    per_word: list[tuple[str, str, str]] = []                  # (word, 一级类别, 二级原因)
+
+    def mark(word: str, category: str, subcat: str = "") -> None:
+        per_word.append((word, category, subcat))
 
     def fail(word: str, gate: str) -> None:
         cat["structure_fail"] += 1
         key = gate_key(gate)
         gate_counts[key] += 1
         gate_detail[gate] += 1
+        mark(word, "structure_fail", key)
         add_example(examples, "structure_fail/" + key, word)
 
     def no_morpheme(word: str, parts: list[str], src: str) -> None:
         cat["no_morpheme"] += 1
         sub["no_morpheme"][src] += 1
+        mark(word, "no_morpheme", src)
         k = len(parts)
         sub["no_morpheme_missing"]["1" if k == 1 else "2" if k == 2 else "3+"] += 1
         for p in parts:
@@ -157,6 +165,7 @@ def main() -> int:
         if w not in research_rows or not txt.strip():
             cat["no_etymology"] += 1
             sub["no_etymology"]["no_research_row" if w not in research_rows else "empty_etymology"] += 1
+            mark(w, "no_etymology", "no_research_row" if w not in research_rows else "empty_etymology")
             add_example(examples, "no_etymology", w)
             continue
 
@@ -194,6 +203,7 @@ def main() -> int:
             gate = B.gate_split(ent, w, pieces, txt, tpl_params_of(w), compound, compose_evidence=not tpl)
             if gate is None:
                 publishable["template" if tpl else "compose"].append(w)
+                mark(w, "publishable", "template" if tpl else "compose")
             else:
                 fail(w, gate)
             continue
@@ -201,8 +211,9 @@ def main() -> int:
         if junk:
             cat["etymology_junk"] += 1
             dp_pieces, _cov = dp_estimate.segment_fast(w, trie)
-            sub["etymology_junk"]["dp_all_parts" if dp_pieces and all(p.get("id") for p in dp_pieces)
-                                  else "dp_no_usable_split"] += 1
+            junk_sub = "dp_all_parts" if dp_pieces and all(p.get("id") for p in dp_pieces) else "dp_no_usable_split"
+            sub["etymology_junk"][junk_sub] += 1
+            mark(w, "etymology_junk", junk_sub)
             add_example(examples, "etymology_junk", w)
             continue
 
@@ -213,24 +224,30 @@ def main() -> int:
         root = research.pick_root(dp_pieces) if zero else None
         if compound:
             sub["dp_only"]["compound_policy"] += 1
+            mark(w, "dp_only", "compound_policy")
             add_example(examples, "dp_only/compound", w)
         elif not dp_pieces:
             sub["dp_only"]["dp_no_split"] += 1
+            mark(w, "dp_only", "dp_no_split")
             add_example(examples, "dp_only/dp_no_split", w)
         elif not zero:
             sub["dp_only"]["dp_residue"] += 1
+            mark(w, "dp_only", "dp_residue")
             add_example(examples, "dp_only/dp_residue", w)
         elif not root:
             sub["dp_only"]["dp_zero_no_root"] += 1
+            mark(w, "dp_only", "dp_zero_no_root")
             add_example(examples, "dp_only/dp_zero_no_root", w)
         else:
             pieces = [{"surface": p["surface"], "id": p["id"], "type": p["type"]} for p in dp_pieces]
             gate = B.gate_split(ent, w, pieces, txt, tpl_params_of(w), False)
             if gate is None:
                 sub["dp_only"]["dp_zero_struct_pass"] += 1
+                mark(w, "dp_only", "dp_zero_struct_pass")
                 add_example(examples, "dp_only/dp_zero_struct_pass", w)
             else:
                 sub["dp_only"]["dp_zero_struct_fail"] += 1
+                mark(w, "dp_only", "dp_zero_struct_fail_" + gate_key(gate))
                 add_example(examples, "dp_only/dp_zero_struct_fail_" + gate_key(gate), w)
 
     documented = sum(cat[k] for k in CATEGORIES)
@@ -276,6 +293,10 @@ def main() -> int:
     with open(args.json_out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     write_md(out, args.md_out)
+    with open(args.csv_out, "w", encoding="utf-8-sig", newline="") as f:
+        f.write("word,category,subcategory\n")
+        for word, category, subcat in sorted(per_word):
+            f.write("%s,%s,%s\n" % (word, category, subcat))
     print(json.dumps({k: out[k] for k in ("master_total", "words_published", "candidates",
                                           "categories", "coverage_pct", "accounting", "elapsed_sec")},
                      ensure_ascii=False, indent=1))
