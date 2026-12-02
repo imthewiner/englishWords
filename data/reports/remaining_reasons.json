@@ -1,0 +1,147 @@
+{
+  "generated_at": "2026-12-02 17:05:25",
+  "words": 33011,
+  "candidates": 35240,
+  "top": {
+    "C 只有 DP，无构词式": 25405,
+    "A 无词源原文": 6741,
+    "B 原文是词源树碎片": 2608,
+    "D 结构门": 354,
+    "E 缺词素": 126,
+    "F 可发未发": 6
+  },
+  "sub": {
+    "C 只有 DP，无构词式": {
+      "DP 有残留": 18475,
+      "零残留但 锚定门": 4876,
+      "零残留但 整词祖先门": 868,
+      "零残留且结构全过（只差证据）": 670,
+      "零残留但无 root": 516
+    },
+    "A 无词源原文": {
+      "其他": 4490,
+      "屈折形后缀": 1444,
+      "连字符词": 710,
+      "≤3 字母": 97
+    },
+    "D 结构门": {
+      "无 root": 256,
+      "复合词但无自由词证据": 89,
+      "位置与词素类型冲突（末段是前缀）": 8,
+      "位置与词素类型冲突（首段是后缀）": 1
+    },
+    "E 缺词素": {
+      "构词式": 114,
+      "模板": 12
+    }
+  },
+  "examples": {
+    "C/残留": [
+      "a",
+      "aa",
+      "aah",
+      "aalii",
+      "aardvark",
+      "aardwolf"
+    ],
+    "C/锚定门": [
+      "abactinal",
+      "abalone",
+      "abash",
+      "abbot",
+      "abdicable",
+      "abdicate"
+    ],
+    "A 无词源原文/其他": [
+      "abamp",
+      "abatic",
+      "ablism",
+      "aboulia",
+      "aboveboard",
+      "acaracide"
+    ],
+    "C/整词祖先门": [
+      "abampere",
+      "abaxial",
+      "aberrant",
+      "abetment",
+      "abolitionism",
+      "aboral"
+    ],
+    "A 无词源原文/屈折形后缀": [
+      "abdominousness",
+      "absentminded",
+      "absentmindedness",
+      "acariosis",
+      "acarpelous",
+      "acclivitous"
+    ],
+    "C/零残留过门": [
+      "aberrate",
+      "aberration",
+      "about",
+      "accessary",
+      "accommodator",
+      "acquit"
+    ],
+    "A 无词源原文/连字符词": [
+      "able-bodism",
+      "above-mentioned",
+      "above-named",
+      "across-the-board",
+      "ad-lib",
+      "adam-and-eve"
+    ],
+    "A 无词源原文/≤3 字母": [
+      "adz",
+      "amp",
+      "ane",
+      "atm",
+      "azo",
+      "bm"
+    ]
+  },
+  "residue_top": {
+    "s": 601,
+    "e": 392,
+    "i": 375,
+    "t": 371,
+    "a": 354,
+    "p": 304,
+    "c": 281,
+    "r": 280,
+    "g": 269,
+    "d": 269,
+    "n": 261,
+    "b": 246,
+    "u": 232,
+    "l": 224,
+    "o": 219,
+    "m": 169,
+    "f": 168,
+    "h": 133,
+    "k": 108,
+    "v": 107,
+    "w": 92,
+    "st": 91,
+    "se": 77,
+    "ch": 64,
+    "-": 57,
+    "ul": 52,
+    "ma": 48,
+    "in": 46,
+    "ur": 46,
+    "ca": 46,
+    "er": 44,
+    "li": 41,
+    "sc": 40,
+    "qu": 40,
+    "ce": 39,
+    "z": 37,
+    "te": 36,
+    "sp": 36,
+    "ci": 35,
+    "ge": 35
+  },
+  "elapsed_sec": 7.6
+}
