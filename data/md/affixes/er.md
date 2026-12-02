@@ -13,12 +13,13 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（695）
+## 相关单词（994）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | doer | noun |  | do + **er** |
 | goer | noun |  | go + **er** |
+| seer | noun |  | se + **er** |
 | eater | noun |  | eat + **er** |
 | layer | noun |  | lay + **er** |
 | sewer | noun |  | sew + **er** |
@@ -34,6 +35,34 @@
 | oiler | noun |  | oil + **er** |
 | sower | noun |  | sow + **er** |
 | wooer | noun |  | woo + **er** |
+| pager | noun |  | pag + **er** |
+| miner | noun |  | min + **er** |
+| comer | noun |  | com + **er** |
+| drier | adj |  | dri + **er** |
+| piper | noun |  | pip + **er** |
+| maker | noun |  | mak + **er** |
+| baker | noun |  | bak + **er** |
+| later | intj |  | lat + **er** |
+| haler | adj |  | hal + **er** |
+| cager | noun |  | cag + **er** |
+| crier | noun |  | cri + **er** |
+| ruler | noun |  | rul + **er** |
+| goner | noun |  | gon + **er** |
+| flier | noun |  | fli + **er** |
+| voter | noun |  | vot + **er** |
+| fiver | noun |  | fiv + **er** |
+| riser | noun |  | ris + **er** |
+| niner | noun |  | nin + **er** |
+| wirer | noun |  | wir + **er** |
+| idler | noun |  | idl + **er** |
+| miler | noun |  | mil + **er** |
+| tiler | noun |  | til + **er** |
+| dozer | noun |  | doz + **er** |
+| mimer | noun |  | mim + **er** |
+| hirer | noun |  | hir + **er** |
+| muser | noun |  | mus + **er** |
+| waker | adj |  | wak + **er** |
+| hoper | noun |  | hop + **er** |
 | flower | noun |  | flow + **er** |
 | drawer | noun |  | draw + **er** |
 | damper | adj |  | damp + **er** |
@@ -203,6 +232,68 @@
 | touter | noun |  | tout + **er** |
 | washer | noun |  | wash + **er** |
 | zinger | noun |  | zing + **er** |
+| zipper | verb |  | zipp + **er** |
+| writer | noun |  | writ + **er** |
+| quaker | noun |  | quak + **er** |
+| robber | noun |  | robb + **er** |
+| glider | noun |  | glid + **er** |
+| runner | noun |  | runn + **er** |
+| placer | noun |  | plac + **er** |
+| nutter | noun |  | nutt + **er** |
+| bracer | noun |  | brac + **er** |
+| weaver | noun |  | weav + **er** |
+| jigger | verb |  | jigg + **er** |
+| lopper | noun |  | lopp + **er** |
+| mouser | noun |  | mous + **er** |
+| nurser | noun |  | nurs + **er** |
+| paster | noun |  | past + **er** |
+| popper | noun |  | popp + **er** |
+| ratter | noun |  | ratt + **er** |
+| rouser | noun |  | rous + **er** |
+| sapper | noun |  | sapp + **er** |
+| taster | noun |  | tast + **er** |
+| twiner | noun |  | twin + **er** |
+| grader | noun |  | grad + **er** |
+| waster | noun |  | wast + **er** |
+| whaler | noun |  | whal + **er** |
+| boozer | noun |  | booz + **er** |
+| ripper | noun |  | ripp + **er** |
+| shiner | noun |  | shin + **er** |
+| stoner | noun |  | ston + **er** |
+| hopper | noun |  | hopp + **er** |
+| forger | noun |  | forg + **er** |
+| sinner | noun |  | sinn + **er** |
+| angler | noun |  | angl + **er** |
+| potter | noun |  | pott + **er** |
+| planer | noun |  | plan + **er** |
+| larger | adj |  | larg + **er** |
+| shaper | noun |  | shap + **er** |
+| sitter | noun |  | sitt + **er** |
+| patter | noun |  | patt + **er** |
+| topper | noun |  | topp + **er** |
+| dowser | noun |  | dows + **er** |
+| wetter | adj |  | wett + **er** |
+| hitter | noun |  | hitt + **er** |
+| bobber | noun |  | bobb + **er** |
+| stoker | noun |  | stok + **er** |
+| whiner | noun |  | whin + **er** |
+| bidder | noun |  | bidd + **er** |
+| bather | noun |  | bath + **er** |
+| arguer | noun |  | argu + **er** |
+| rhymer | noun |  | rhym + **er** |
+| starer | noun |  | star + **er** |
+| briber | noun |  | brib + **er** |
+| framer | noun |  | fram + **er** |
+| bagger | noun |  | bagg + **er** |
+| sparer | adj |  | spar + **er** |
+| bedder | noun |  | bedd + **er** |
+| phoner | noun |  | phon + **er** |
+| scarer | noun |  | scar + **er** |
+| smiler | noun |  | smil + **er** |
+| plater | noun |  | plat + **er** |
+| shover | noun |  | shov + **er** |
+| quoter | noun |  | quot + **er** |
+| snarer | noun |  | snar + **er** |
 | monomer | noun |  | mono + m + **er** |
 | trucker | noun |  | truck + **er** |
 | speaker | noun |  | speak + **er** |
@@ -367,6 +458,79 @@
 | whiffer | noun |  | whiff + **er** |
 | whooper | noun |  | whoop + **er** |
 | wringer | noun |  | wring + **er** |
+| abetter |  |  | abett + **er** |
+| accuser |  |  | accus + **er** |
+| crapper | noun |  | crapp + **er** |
+| carrier | noun |  | carri + **er** |
+| buckler | noun |  | buckl + **er** |
+| slapper | noun |  | slapp + **er** |
+| trapper | noun |  | trapp + **er** |
+| babbler | noun |  | babbl + **er** |
+| seducer | noun |  | seduc + **er** |
+| officer | verb |  | offic + **er** |
+| slipper | noun |  | slipp + **er** |
+| mariner | noun |  | marin + **er** |
+| changer | noun |  | chang + **er** |
+| securer | adj |  | secur + **er** |
+| battler | noun |  | battl + **er** |
+| charger | noun |  | charg + **er** |
+| shitter | noun |  | shitt + **er** |
+| worrier | noun |  | worri + **er** |
+| swimmer | noun |  | swimm + **er** |
+| saddler | noun |  | saddl + **er** |
+| slugger | noun |  | slugg + **er** |
+| bumbler | noun |  | bumbl + **er** |
+| greaser | noun |  | greas + **er** |
+| rustler | noun |  | rustl + **er** |
+| pursuer | noun |  | pursu + **er** |
+| littler | adj |  | littl + **er** |
+| dawdler | noun |  | dawdl + **er** |
+| divider | noun |  | divid + **er** |
+| thinner | adj |  | thinn + **er** |
+| diviner | noun |  | divin + **er** |
+| meddler | noun |  | meddl + **er** |
+| whipper | noun |  | whipp + **er** |
+| strider | noun |  | strid + **er** |
+| knitter | noun |  | knitt + **er** |
+| chooser | noun |  | choos + **er** |
+| juggler | noun |  | juggl + **er** |
+| courser | noun |  | cours + **er** |
+| fondler | noun |  | fondl + **er** |
+| bungler | noun |  | bungl + **er** |
+| applier | noun |  | appli + **er** |
+| trifler | noun |  | trifl + **er** |
+| cropper | noun |  | cropp + **er** |
+| stirrer | noun |  | stirr + **er** |
+| cackler | noun |  | cackl + **er** |
+| sponger | noun |  | spong + **er** |
+| bragger | noun |  | bragg + **er** |
+| dallier | noun |  | dalli + **er** |
+| handler | noun |  | handl + **er** |
+| griever | noun |  | griev + **er** |
+| defamer | noun |  | defam + **er** |
+| defiler | noun |  | defil + **er** |
+| trimmer | adj |  | trimm + **er** |
+| imbiber | noun |  | imbib + **er** |
+| refiner | noun |  | refin + **er** |
+| pleaser | noun |  | pleas + **er** |
+| sneezer | noun |  | sneez + **er** |
+| igniter | noun |  | ignit + **er** |
+| shedder | noun |  | shedd + **er** |
+| spinner | noun |  | spinn + **er** |
+| groover | noun |  | groov + **er** |
+| locater | noun |  | locat + **er** |
+| plugger | noun |  | plugg + **er** |
+| coddler | noun |  | coddl + **er** |
+| figurer | noun |  | figur + **er** |
+| scriber | noun |  | scrib + **er** |
+| subduer | noun |  | subdu + **er** |
+| pledger | noun |  | pledg + **er** |
+| noticer | noun |  | notic + **er** |
+| dragger | noun |  | dragg + **er** |
+| turtler | noun |  | turtl + **er** |
+| debaser | noun |  | debas + **er** |
+| huddler | noun |  | huddl + **er** |
+| muzzler | noun |  | muzzl + **er** |
 | deserter | noun |  | desert + **er** |
 | engineer | verb |  | engine + **er** |
 | poisoner | noun |  | poison + **er** |
@@ -495,6 +659,46 @@
 | whitener | noun |  | whiten + **er** |
 | seafarer | noun |  | sea + far + **er** |
 | wayfarer | noun |  | way + far + **er** |
+| computer | verb |  | comput + **er** |
+| whistler | noun |  | whistl + **er** |
+| compiler | noun |  | compil + **er** |
+| strapper | noun |  | strapp + **er** |
+| breather | noun |  | breath + **er** |
+| restorer | noun |  | restor + **er** |
+| knuckler | noun |  | knuckl + **er** |
+| deceiver | noun |  | deceiv + **er** |
+| welcomer | adj |  | welcom + **er** |
+| procurer | noun |  | procur + **er** |
+| potholer | noun |  | pothol + **er** |
+| sniffler | noun |  | sniffl + **er** |
+| stumbler | noun |  | stumbl + **er** |
+| quarrier | noun |  | quarri + **er** |
+| wheedler | noun |  | wheedl + **er** |
+| reveller | noun |  | revell + **er** |
+| troubler | noun |  | troubl + **er** |
+| occupier | noun |  | occupi + **er** |
+| balancer | noun |  | balanc + **er** |
+| scrapper | noun |  | scrapp + **er** |
+| shuffler | noun |  | shuffl + **er** |
+| caroller | noun |  | caroll + **er** |
+| costumer | noun |  | costum + **er** |
+| beguiler | noun |  | beguil + **er** |
+| forgiver | noun |  | forgiv + **er** |
+| traducer | noun |  | traduc + **er** |
+| approver | noun |  | approv + **er** |
+| capturer | noun |  | captur + **er** |
+| reprover | noun |  | reprov + **er** |
+| inflater | noun |  | inflat + **er** |
+| promiser | noun |  | promis + **er** |
+| pedaller | noun |  | pedall + **er** |
+| confuter | noun |  | confut + **er** |
+| snuffler | noun |  | snuffl + **er** |
+| degrader | noun |  | degrad + **er** |
+| idolizer | noun |  | idoliz + **er** |
+| extoller | noun |  | extoll + **er** |
+| twinkler | noun |  | twinkl + **er** |
+| utilizer | noun |  | utiliz + **er** |
+| sprigger | noun |  | sprigg + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |
@@ -583,6 +787,38 @@
 | whisperer | noun |  | whisper + **er** |
 | manslayer | noun |  | man + slay + **er** |
 | wrongdoer | noun |  | wrong + do + **er** |
+| traveller | noun |  | travell + **er** |
+| strangler | noun |  | strangl + **er** |
+| embezzler | noun |  | embezzl + **er** |
+| equalizer | noun |  | equaliz + **er** |
+| straggler | noun |  | straggl + **er** |
+| dynamiter | noun |  | dynamit + **er** |
+| mortgager | noun |  | mortgag + **er** |
+| dispenser | noun |  | dispens + **er** |
+| signaller | noun |  | signall + **er** |
+| colonizer | noun |  | coloniz + **er** |
+| perspirer | noun |  | perspir + **er** |
+| contriver | noun |  | contriv + **er** |
+| falsifier | noun |  | falsifi + **er** |
+| justifier | noun |  | justifi + **er** |
+| throttler | noun |  | throttl + **er** |
+| exchanger | noun |  | exchang + **er** |
+| dissolver | noun |  | dissolv + **er** |
+| mystifier | noun |  | mystifi + **er** |
+| scheduler | noun |  | schedul + **er** |
+| energiser | noun |  | energis + **er** |
+| conceiver | noun |  | conceiv + **er** |
+| digitizer | noun |  | digitiz + **er** |
+| patroller | noun |  | patroll + **er** |
+| submitter | noun |  | submitt + **er** |
+| ridiculer | noun |  | ridicul + **er** |
+| satisfier | noun |  | satisfi + **er** |
+| gospeller | noun |  | gospell + **er** |
+| postponer | noun |  | postpon + **er** |
+| disburser | noun |  | disburs + **er** |
+| hosteller | noun |  | hostell + **er** |
+| vocalizer | noun |  | vocaliz + **er** |
+| marveller | noun |  | marvell + **er** |
 | questioner | noun |  | question + **er** |
 | petitioner | noun |  | petition + **er** |
 | subtracter | noun |  | subtract + **er** |
@@ -639,6 +875,48 @@
 | footballer | noun |  | foot + ball + **er** |
 | newscaster | noun |  | news + cast + **er** |
 | pufferfish | noun |  | puff + **er** + fish |
+| adventurer |  |  | adventur + **er** |
+| advertiser |  |  | advertis + **er** |
+| fertilizer | noun |  | fertiliz + **er** |
+| programmer | noun |  | programm + **er** |
+| determiner | noun |  | determin + **er** |
+| classifier | noun |  | classifi + **er** |
+| controller | noun |  | controll + **er** |
+| submariner | noun |  | submarin + **er** |
+| worshipper | noun |  | worshipp + **er** |
+| quantifier | noun |  | quantifi + **er** |
+| landscaper | noun |  | landscap + **er** |
+| stabiliser | noun |  | stabilis + **er** |
+| stabilizer | noun |  | stabiliz + **er** |
+| parachuter | noun |  | parachut + **er** |
+| visualizer | noun |  | visualiz + **er** |
+| sterilizer | noun |  | steriliz + **er** |
+| blasphemer | noun |  | blasphem + **er** |
+| reinforcer | noun |  | reinforc + **er** |
+| telephoner | noun |  | telephon + **er** |
+| tantalizer | noun |  | tantaliz + **er** |
+| harmonizer | noun |  | harmoniz + **er** |
+| reproducer | noun |  | reproduc + **er** |
+| sensitizer | noun |  | sensitiz + **er** |
+| reconciler | noun |  | reconcil + **er** |
+| sacrificer | noun |  | sacrific + **er** |
+| sensitiser | noun |  | sensitis + **er** |
+| vulcanizer | noun |  | vulcaniz + **er** |
+| subsidizer | noun |  | subsidiz + **er** |
+| manoeuvrer | noun |  | manoeuvr + **er** |
+| socializer | noun |  | socializ + **er** |
+| victimizer | noun |  | victimiz + **er** |
+| normalizer | noun |  | normaliz + **er** |
+| galvanizer | noun |  | galvaniz + **er** |
+| galvaniser | noun |  | galvanis + **er** |
+| verbalizer | noun |  | verbaliz + **er** |
+| tenpounder | noun |  | ten + pound + **er** |
+| quarreller | noun |  | quarrell + **er** |
+| authorizer | noun |  | authoriz + **er** |
+| symbolizer | noun |  | symboliz + **er** |
+| warehouser | noun |  | warehous + **er** |
+| pantomimer | noun |  | pantomim + **er** |
+| sculpturer | noun |  | sculptur + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
 | interpreter | noun |  | interpret + **er** |
 | frankfurter | noun |  | frankfurt + **er** |
@@ -685,6 +963,19 @@
 | blackmailer | noun |  | blackmail + **er** |
 | moonlighter | noun |  | moonlight + **er** |
 | snowboarder | noun |  | snowboard + **er** |
+| teetotaller | noun |  | teetotall + **er** |
+| transmitter | noun |  | transmitt + **er** |
+| conveyancer | noun |  | conveyanc + **er** |
+| plagiarizer | noun |  | plagiariz + **er** |
+| monopolizer | noun |  | monopoliz + **er** |
+| streamliner | noun |  | streamlin + **er** |
+| plagiariser | noun |  | plagiaris + **er** |
+| transferrer | noun |  | transferr + **er** |
+| distributer | noun |  | distribut + **er** |
+| specializer | noun |  | specializ + **er** |
+| bowdlerizer | noun |  | bowdleriz + **er** |
+| specialiser | noun |  | specialis + **er** |
+| bowdleriser | noun |  | bowdleris + **er** |
 | rubbernecker | noun |  | rubberneck + **er** |
 | backgrounder | noun |  | background + **er** |
 | transplanter | noun |  | transplant + **er** |
@@ -704,6 +995,14 @@
 | strengthener | noun |  | strengthen + **er** |
 | woolgatherer | noun |  | woolgather + **er** |
 | crossbencher | noun |  | cross + bench + **er** |
+| troublemaker | noun |  | trouble + mak + **er** |
+| tranquilizer | noun |  | tranquiliz + **er** |
+| alphabetizer | noun |  | alphabetiz + **er** |
+| synchronizer | noun |  | synchroniz + **er** |
+| merchandiser | noun |  | merchandis + **er** |
+| systematizer | noun |  | systematiz + **er** |
+| alphabetiser | noun |  | alphabetis + **er** |
+| standardizer | noun |  | standardiz + **er** |
 | supermarketer | noun |  | supermarket + **er** |
 | centerfielder | noun |  | centerfield + **er** |
 | choreographer | noun |  | choreo + graph + **er** |

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | subshrub | noun |  | sub + **shrub** |
 | shrublet | noun |  | **shrub** + let |
+| shrubbery | noun |  | **shrubb** + ery |
 | undershrub | noun |  | under + **shrub** |
 
 ## 证据原文

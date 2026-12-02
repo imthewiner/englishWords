@@ -38,9 +38,11 @@
 - [zest](zest.md) — 
 - [zestful](zestful.md) — 
 - [zing](zing.md) — 
+- [zip](zip.root.md) — 
 - [zodiac](zodiac.md) — 
 - [zoite](zoite.md) — 
 - [zonal](zonal.md) — 
+- [zone](zone.root.md) — 
 - [zoo](zoo.root.md) — 
 - [zoological](zoological.md) — 
 - [zoologist](zoologist.md) — 

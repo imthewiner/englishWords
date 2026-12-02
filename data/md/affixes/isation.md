@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（54）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | humanisation | noun |  | human + **isation** |
 | vaporisation | noun |  | vapor + **isation** |
 | polarisation | noun |  | polar + **isation** |
+| virilisation | noun |  | viril + **isation** |
 | myelinisation | noun |  | myelin + **isation** |
 | solemnisation | noun |  | solemn + **isation** |
 | symbolisation | noun |  | symbol + **isation** |
@@ -33,6 +34,8 @@
 | isomerisation | noun |  | iso + mer + **isation** |
 | pluralisation | noun |  | plural + **isation** |
 | signalisation | noun |  | signal + **isation** |
+| harmonisation | noun |  | harmon + **isation** |
+| vacuolisation | noun |  | vacuol + **isation** |
 | regularisation | noun |  | regular + **isation** |
 | channelisation | noun |  | channel + **isation** |
 | federalisation | noun |  | federal + **isation** |
@@ -40,6 +43,7 @@
 | liberalisation | noun |  | liberal + **isation** |
 | popularisation | noun |  | popular + **isation** |
 | dehumanisation | noun |  | de + human + **isation** |
+| categorisation | noun |  | categor + **isation** |
 | exteriorisation | noun |  | exterior + **isation** |
 | vascularisation | noun |  | vascular + **isation** |
 | memorialisation | noun |  | memorial + **isation** |
@@ -50,6 +54,8 @@
 | romanticisation | noun |  | romantic + **isation** |
 | diagonalisation | noun |  | diagonal + **isation** |
 | democratisation | noun |  | demo + crat + **isation** |
+| miniaturisation | noun |  | miniatur + **isation** |
+| masculinisation | noun |  | masculin + **isation** |
 | fictionalisation | noun |  | fictional + **isation** |
 | spiritualisation | noun |  | spiritual + **isation** |
 | conceptualisation | noun |  | conceptual + **isation** |

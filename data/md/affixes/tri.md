@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（40）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | tricycle | noun |  | **tri** + cycle |
 | triangle | noun |  | **tri** + angle |
 | triolein | noun |  | **tri** + olein |
+| trillion | noun |  | **tr** + illion |
 | trivalent | adj |  | **tri** + valent |
 | tricolour | noun |  | **tri** + colour |
 | trilobate | adj |  | **tri** + lobate |

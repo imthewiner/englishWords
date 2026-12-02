@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,10 +20,18 @@
 | bullet | verb |  | bull + **et** |
 | helmet | verb |  | helm + **et** |
 | lionet | noun |  | lion + **et** |
+| lappet | verb |  | lapp + **et** |
+| tappet | noun |  | tapp + **et** |
+| anklet | noun |  | ankl + **et** |
+| lancet | noun |  | lanc + **et** |
+| stylet | noun |  | styl + **et** |
 | pricket | noun |  | prick + **et** |
 | trinket | noun |  | trink + **et** |
 | cabinet | noun |  | cabin + **et** |
 | nymphet | noun |  | nymph + **et** |
+| triplet | noun |  | tripl + **et** |
+| doublet | noun |  | doubl + **et** |
+| couplet | noun |  | coupl + **et** |
 | banneret | noun |  | banner + **et** |
 | cellaret | noun |  | cellar + **et** |
 | toucanet | noun |  | toucan + **et** |

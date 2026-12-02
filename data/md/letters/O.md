@@ -47,6 +47,7 @@
 - [obligatory](obligatory.md) — 
 - [obliging](obliging.md) — 
 - [oblique](oblique.md) — 
+- [obliterate](obliterate.root.md) — 
 - [oblivious](oblivious.md) — 
 - [oblong](oblong.md) — 
 - [obnoxious](obnoxious.md) — 
@@ -57,6 +58,7 @@
 - [observable](observable.md) — 
 - [observant](observant.md) — 
 - [observation](observation.md) — 
+- [observe](observe.root.md) — 
 - [observed](observed.md) — 
 - [observing](observing.md) — 
 - [obsess](obsess.md) — 
@@ -139,6 +141,7 @@
 - [ominous](ominous.md) — 
 - [omphalo](omphalo.md) — 
 - [onan](onan.md) — 
+- [oncology](oncology.root.md) — 
 - [one](one.md) — 
 - [oneir](oneir.md) — 
 - [oneiro](oneiro.md) — 
@@ -158,6 +161,7 @@
 - [opened](opened.md) — 
 - [openhanded](openhanded.md) — 
 - [opening](opening.md) — 
+- [oper](oper.stem.md) — 
 - [opera](opera.md) — 
 - [operability](operability.md) — 
 - [operable](operable.md) — 
@@ -193,6 +197,7 @@
 - [ordain](ordain.md) — 
 - [order](order.md) — 
 - [ordered](ordered.md) — 
+- [orderly](orderly.root.md) — 
 - [ordinary](ordinary.md) — 
 - [ordinate](ordinate.md) — 
 - [ordination](ordination.md) — 
@@ -201,6 +206,7 @@
 - [organic](organic.md) — 
 - [organicist](organicist.md) — 
 - [organisation](organisation.md) — 
+- [organise](organise.root.md) — 
 - [organised](organised.md) — 
 - [organism](organism.md) — 
 - [organization](organization.md) — 
@@ -220,6 +226,7 @@
 - [ornamented](ornamented.md) — 
 - [ornate](ornate.md) — 
 - [ornitho](ornitho.md) — 
+- [ornithology](ornithology.root.md) — 
 - [orphan](orphan.md) — 
 - [orris](orris.md) — 
 - [orth](orth.md) — 直的；正确的
@@ -257,6 +264,7 @@
 - [outspoken](outspoken.md) — 
 - [outstanding](outstanding.md) — 
 - [outward](outward.md) — 
+- [ovary](ovary.root.md) — 
 - [oven](oven.md) — 
 - [over](over.root.md) — 
 - [overbearing](overbearing.md) — 
@@ -291,3 +299,4 @@
 - [oxygenate](oxygenate.md) — 
 - [oxygenated](oxygenated.md) — 
 - [oyster](oyster.md) — 
+- [ozone](ozone.root.md) — 

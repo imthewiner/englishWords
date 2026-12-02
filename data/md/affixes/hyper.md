@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（35）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | hypersensitivity | noun |  | **hyper** + sensitivity |
 | hyperpigmentation | noun |  | **hyper** + pigmentation |
 | hyperalimentation | noun |  | **hyper** + alimentation |
+| hyperaldosteronism | noun |  | **hyper** + aldosteron + ism |
 | hyperparathyroidism | noun |  | **hyper** + parathyroid + ism |
 | hypercholesterolemia | noun |  | **hyper** + cholesterol + emia |
 | hyperlipoproteinemia | noun |  | **hyper** + lipoprotein + emia |

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| fired | adj |  | **fir** + ed |
+| firing | noun |  | **fir** + ing |
 | misfire | noun |  | mis + **fire** |
 | fireman | noun |  | **fire** + man |
 | fireproof | adj |  | **fire** + proof |

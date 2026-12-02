@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,8 @@
 | auntie | verb |  | aunt + **ie** |
 | dormie | noun |  | dorm + **ie** |
 | lassie | noun |  | lass + **ie** |
+| baddie | noun |  | badd + **ie** |
+| falsie | noun |  | fals + **ie** |
 | sharpie | noun |  | sharp + **ie** |
 | brassie | noun |  | brass + **ie** |
 | nightie | phrase |  | night + **ie** |
@@ -42,6 +44,7 @@
 | weirdie | noun |  | weird + **ie** |
 | stoolie | noun |  | stool + **ie** |
 | toughie | noun |  | tough + **ie** |
+| scrapie | noun |  | scrap + **ie** |
 | smoothie | noun |  | smooth + **ie** |
 
 ## 证据原文

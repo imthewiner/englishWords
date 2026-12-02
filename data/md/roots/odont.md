@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | acrodont |  |  | acr + **odont** |
+| orthodontic | adj |  | orth + **odont** + ic |
 | aerodontalgia | noun |  | aer + **odont** + algia |
 | prosthodontics | noun |  | prosth + **odont** + ics |
 | pleurodont | adj |  | pleur + **odont** |

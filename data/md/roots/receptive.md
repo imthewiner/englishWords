@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | receptively | adv |  | **receptive** + ly |
 | unreceptive | adj |  | un + **receptive** |
+| receptivity | noun |  | **receptiv** + ity |
 | receptiveness | noun |  | **receptive** + ness |
 | chemoreceptive | adj |  | chemo + **receptive** |
 

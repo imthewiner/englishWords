@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| simply | adv |  | **simp** + ly |
+| simplify | verb |  | **simpl** + ify |
 | simpleton | noun |  | **simple** + ton |
 | simpleness | noun |  | **simple** + ness |
+| simplistic | adj |  | **simpl** + istic |
 
 ## 证据原文
 

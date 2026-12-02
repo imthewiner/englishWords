@@ -9,10 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| central | adj |  | **centr** + al |
+| centric | adj |  | **centr** + ic |
+| centrist | adj |  | **centr** + ist |
+| centroid | noun |  | **centr** + oid |
 | epicentre | verb |  | epi + **centre** |
 | concentre | verb |  | con + **centre** |
 | metacentre | noun |  | meta + **centre** |

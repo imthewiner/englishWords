@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | osteoclasis | noun |  | **osteo** + clasis |
 | osteomalacia | noun |  | **osteo** + malacia |
 | osteosarcoma | noun |  | **osteo** + sarcoma |
+| osteoporosis | noun |  | **osteo** + por + osis |
 | osteoblastoma | noun |  | **osteo** + blastoma |
 | osteomyelitis | noun |  | **osteo** + myelitis |
 | osteochondroma | noun |  | **osteo** + chondroma |

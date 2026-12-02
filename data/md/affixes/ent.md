@@ -9,19 +9,24 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | efferent | noun |  | ef + fer + **ent** |
 | existent | noun |  | exist + **ent** |
 | referent | noun |  | re + fer + **ent** |
+| resident | noun |  | resid + **ent** |
+| advertent |  |  | advert + **ent** |
 | persistent | adj |  | persist + **ent** |
 | consistent | noun |  | consist + **ent** |
+| coalescent | adj |  | coalesc + **ent** |
 | resplendent | adj |  | resplend + **ent** |
+| fluorescent | adj |  | fluoresc + **ent** |
 | transcendent | adj |  | transcend + **ent** |
 | consistently | adv |  | consist + **ent** + ly |
 | persistently | adv |  | persist + **ent** + ly |
+| efflorescent | adj |  | effloresc + **ent** |
 | resplendently | adv |  | resplend + **ent** + ly |
 
 ## 证据原文

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | uncut | adj |  | un + **cut** |
+| cutting | noun |  | **cutt** + ing |
 | undercut | noun |  | under + **cut** |
 | crosscut | noun |  | cross + **cut** |
 

@@ -13,7 +13,7 @@
 3. 拉丁 per-
 4. 英语 per-
 
-## 相关单词（25）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@
 | periodically | adv |  | **per** + iodic + ally |
 | imperfectness | noun |  | im + **per** + fect + ness |
 | perfectionist | noun |  | **per** + fect + ion + ist |
+| perambulation | noun |  | **per** + ambulat + ion |
 | perfectibility | noun |  | **per** + fect + ibility |
 
 ## 证据原文

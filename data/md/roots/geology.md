@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| geologic | adj |  | **geolog** + ic |
+| geologist | noun |  | **geolog** + ist |
 | paleogeology | noun |  | paleo + **geology** |
 | palaeogeology | noun |  | palaeo + **geology** |
 

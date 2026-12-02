@@ -34,6 +34,7 @@
 - [habiliment](habiliment.md) — 
 - [habit](habit.md) — 
 - [habitable](habitable.md) — 
+- [habitati](habitati.stem.md) — 
 - [habitation](habitation.md) — 
 - [habitual](habitual.md) — 
 - [hack](hack.md) — 
@@ -46,6 +47,7 @@
 - [hagio](hagio.md) — 
 - [hail](hail.md) — 
 - [hair](hair.md) — 
+- [haired](haired.root.md) — 
 - [hairless](hairless.md) — 
 - [hairy](hairy.md) — 
 - [hale](hale.md) — 
@@ -55,9 +57,11 @@
 - [hall](hall.md) — 
 - [hallow](hallow.md) — 
 - [hallowed](hallowed.md) — 
+- [hallucinate](hallucinate.root.md) — 
 - [hallucination](hallucination.md) — 
 - [hallucinogen](hallucinogen.md) — 
 - [halo](halo.root.md) — 
+- [halogen](halogen.root.md) — 
 - [halting](halting.md) — 
 - [hammer](hammer.md) — 
 - [hampered](hampered.md) — 
@@ -103,12 +107,14 @@
 - [harsh](harsh.md) — 
 - [harvest](harvest.md) — 
 - [hash](hash.md) — 
+- [haste](haste.root.md) — 
 - [hasty](hasty.md) — 
 - [hat](hat.md) — 
 - [hatch](hatch.md) — 
 - [hatched](hatched.md) — 
 - [hate](hate.md) — 
 - [hateful](hateful.md) — 
+- [haughty](haughty.root.md) — 
 - [haul](haul.md) — 
 - [hausmann](hausmann.md) — 
 - [have](have.md) — 
@@ -120,6 +126,7 @@
 - [hazard](hazard.md) — 
 - [hazardous](hazardous.md) — 
 - [hazel](hazel.md) — 
+- [hazy](hazy.root.md) — 
 - [head](head.md) — 
 - [headed](headed.md) — 
 - [heading](heading.md) — 
@@ -128,6 +135,7 @@
 - [healed](healed.md) — 
 - [health](health.md) — 
 - [healthful](healthful.md) — 
+- [healthy](healthy.root.md) — 
 - [heap](heap.md) — 
 - [hear](hear.md) — 
 - [hearable](hearable.md) — 
@@ -139,6 +147,7 @@
 - [hearth](hearth.md) — 
 - [heartless](heartless.md) — 
 - [heartsick](heartsick.md) — 
+- [hearty](hearty.root.md) — 
 - [heat](heat.md) — 
 - [heated](heated.md) — 
 - [heath](heath.md) — 
@@ -252,6 +261,7 @@
 - [histo](histo.md) — 
 - [histochemistry](histochemistry.md) — 
 - [histological](histological.md) — 
+- [histology](histology.root.md) — 
 - [historic](historic.md) — 
 - [historical](historical.md) — 
 - [history](history.md) — 
@@ -308,6 +318,7 @@
 - [hoof](hoof.md) — 
 - [hook](hook.md) — 
 - [hop](hop.md) — 
+- [hope](hope.root.md) — 
 - [hoped](hoped.md) — 
 - [hopeful](hopeful.md) — 
 - [hopeless](hopeless.md) — 
@@ -315,12 +326,14 @@
 - [horizontal](horizontal.md) — 
 - [hormone](hormone.md) — 
 - [horn](horn.md) — 
+- [horology](horology.root.md) — 
 - [horrid](horrid.md) — 
 - [horrifying](horrifying.md) — 
 - [horse](horse.md) — 
 - [horseback](horseback.md) — 
 - [horseman](horseman.md) — 
 - [horticultural](horticultural.md) — 
+- [horticulture](horticulture.root.md) — 
 - [hose](hose.md) — 
 - [hosier](hosier.md) — 
 - [hospitable](hospitable.md) — 
@@ -339,8 +352,10 @@
 - [howl](howl.md) — 
 - [hoyden](hoyden.md) — 
 - [hub](hub.md) — 
+- [huddle](huddle.root.md) — 
 - [huff](huff.md) — 
 - [huffish](huffish.md) — 
+- [huffy](huffy.root.md) — 
 - [huge](huge.md) — 
 - [hulk](hulk.md) — 
 - [human](human.md) — 
@@ -348,6 +363,7 @@
 - [humanisation](humanisation.md) — 
 - [humanise](humanise.md) — 
 - [humanist](humanist.md) — 
+- [humanize](humanize.root.md) — 
 - [humble](humble.md) — 
 - [humid](humid.md) — 
 - [humiliating](humiliating.md) — 
@@ -366,11 +382,14 @@
 - [husband](husband.md) — 
 - [husk](husk.md) — 
 - [husker](husker.md) — 
+- [husky](husky.root.md) — 
 - [hut](hut.md) — 
 - [hyalin](hyalin.md) — 
 - [hybrid](hybrid.md) — 
+- [hydantoin](hydantoin.root.md) — 
 - [hydatid](hydatid.md) — 
 - [hydr](hydr.md) — 水
+- [hydrate](hydrate.root.md) — 
 - [hydration](hydration.md) — 
 - [hydraulic](hydraulic.md) — 
 - [hydride](hydride.md) — 
@@ -383,6 +402,7 @@
 - [hydroxy](hydroxy.root.md) — 
 - [hydroxyphenyl](hydroxyphenyl.md) — 
 - [hydroxyquin](hydroxyquin.md) — 
+- [hygiene](hygiene.root.md) — 
 - [hygienic](hygienic.md) — 
 - [hygro](hygro.md) — 
 - [hymen](hymen.md) — 
@@ -400,6 +420,8 @@
 - [hypocritic](hypocritic.md) — 
 - [hypocritical](hypocritical.md) — 
 - [hypoderm](hypoderm.md) — 
+- [hypophysis](hypophysis.root.md) — 
+- [hypothesis](hypothesis.root.md) — 
 - [hypothetical](hypothetical.md) — 
 - [hypotonic](hypotonic.md) — 
 - [hypso](hypso.md) — 

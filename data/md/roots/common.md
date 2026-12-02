@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | commonly | adv |  | **common** + ly |
 | uncommon | adj |  | un + **common** |
 | uncommonly | adv |  | un + **common** + ly |
+| commonality | noun |  | **common** + ality |
 | uncommonness | noun |  | un + **common** + ness |
 
 ## 证据原文

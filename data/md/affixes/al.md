@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（443）
+## 相关单词（505）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,11 @@
 | vocal | adj. | 嗓音的；发声的 | voc + **al** |
 | octal | noun |  | oct + **al** |
 | banal | adj |  | ban + **al** |
+| molal | adj |  | mol + **al** |
+| areal | adj |  | are + **al** |
+| tidal | adj |  | tid + **al** |
+| zonal | adj |  | zon + **al** |
+| uveal | adj |  | uve + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
 | verbal | noun |  | verb + **al** |
@@ -33,6 +38,17 @@
 | normal | adj |  | norm + **al** |
 | herbal | adj |  | herb + **al** |
 | actual |  |  | act + u + **al** |
+| global | adv |  | glob + **al** |
+| bridal | noun |  | brid + **al** |
+| burial | noun |  | buri + **al** |
+| brutal | adj |  | brut + **al** |
+| primal | adj |  | prim + **al** |
+| tribal | adj |  | trib + **al** |
+| spinal | adj |  | spin + **al** |
+| causal | adj |  | caus + **al** |
+| vulval | adj |  | vulv + **al** |
+| bursal | adj |  | burs + **al** |
+| scopal | adj |  | scop + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -58,6 +74,12 @@
 | stoical | adj |  | stoic + **al** |
 | vitally | adv |  | vit + **al** + ly |
 | vocally | adv |  | voc + **al** + ly |
+| central | adj |  | centr + **al** |
+| vaginal | adj |  | vagin + **al** |
+| miasmal | adj |  | miasm + **al** |
+| refutal | noun |  | refut + **al** |
+| devisal | noun |  | devis + **al** |
+| pursual | noun |  | pursu + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
@@ -84,6 +106,15 @@
 | univocal | noun |  | uni + voc + **al** |
 | verbally | adv |  | verb + **al** + ly |
 | zodiacal | adj |  | zodiac + **al** |
+| acapnial |  |  | acapni + **al** |
+| reversal | adj |  | revers + **al** |
+| familial | adj |  | famili + **al** |
+| despisal | noun |  | despis + **al** |
+| reproval | noun |  | reprov + **al** |
+| pictural | noun |  | pictur + **al** |
+| remittal | noun |  | remitt + **al** |
+| dyspneal | adj |  | dyspne + **al** |
+| nurtural | adj |  | nurtur + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
 | fictional | adj |  | fiction + **al** |
@@ -123,6 +154,16 @@
 | thermally | adv |  | therm + **al** + ly |
 | unlogical | adj |  | un + log + ic + **al** |
 | unmusical | adj |  | un + music + **al** |
+| medicinal | adj |  | medicin + **al** |
+| continual | adj |  | continu + **al** |
+| conferral | noun |  | conferr + **al** |
+| custodial | adj |  | custodi + **al** |
+| placental | adj |  | placent + **al** |
+| prodromal | adj |  | prodrom + **al** |
+| sensorial | adj |  | sensori + **al** |
+| cursorial | adj |  | cursori + **al** |
+| blastemal | adj |  | blastem + **al** |
+| estuarial | adj |  | estuari + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -199,6 +240,14 @@
 | uninominal | adj |  | uni + nomin + **al** |
 | vocational | adj |  | vocation + **al** |
 | volitional | adj |  | volition + **al** |
+| adjectival |  |  | adjectiv + **al** |
+| structural | adj |  | structur + **al** |
+| ceremonial | adj |  | ceremoni + **al** |
+| archetypal | adj |  | archetyp + **al** |
+| sculptural | adj |  | sculptur + **al** |
+| antimonial | adj |  | antimoni + **al** |
+| prototypal | adj |  | prototyp + **al** |
+| endocrinal | adj |  | endocrin + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -266,6 +315,13 @@
 | trapezoidal | adj |  | trapezoid + **al** |
 | unequivocal | adj |  | un + equi + voc + **al** |
 | vibrational | adj |  | vibration + **al** |
+| transmittal | noun |  | transmitt + **al** |
+| secretarial | adj |  | secretari + **al** |
+| blastoporal | adj |  | blastopor + **al** |
+| sarcolemmal | adj |  | sarcolemm + **al** |
+| disciplinal | adj |  | disciplin + **al** |
+| transferral | noun |  | transferr + **al** |
+| apicultural | adj |  | apicultur + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |
@@ -329,6 +385,11 @@
 | unrhythmical | adj |  | un + rhythm + ic + **al** |
 | vocationally | adv |  | vocation + **al** + ly |
 | volitionally | adv |  | volition + **al** + ly |
+| agricultural |  |  | agricultur + **al** |
+| conjunctival | adj |  | conjunctiv + **al** |
+| methaqualone | noun |  | meth + aqu + **al** + one |
+| interspersal | noun |  | interspers + **al** |
+| sericultural | adj |  | sericultur + **al** |
 | combinational | adj |  | combination + **al** |
 | arbitrational | adj |  | arbitration + **al** |
 | interactional | adj |  | interaction + **al** |
@@ -382,6 +443,7 @@
 | unexceptional | adj |  | un + exception + **al** |
 | unintentional | adj |  | un + intent + ion + **al** |
 | unsensational | adj |  | un + sensation + **al** |
+| architectural | adj |  | architectur + **al** |
 | conversational | adj |  | conversation + **al** |
 | distributional | adj |  | distribution + **al** |
 | insurrectional | adj |  | insurrection + **al** |

@@ -45,6 +45,7 @@
 - [qualification](qualification.md) — 
 - [qualified](qualified.md) — 
 - [qualify](qualify.md) — 
+- [quantify](quantify.root.md) — 
 - [quark](quark.md) — 
 - [quarrel](quarrel.md) — 
 - [quarrelsome](quarrelsome.md) — 
@@ -57,6 +58,7 @@
 - [quaver](quaver.md) — 
 - [quavering](quavering.md) — 
 - [quay](quay.md) — 
+- [queasy](queasy.root.md) — 
 - [queen](queen.md) — 
 - [queer](queer.md) — 
 - [quench](quench.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | diachronic | adj |  | **dia** + chron + ic |
 | diamagnetic | adj |  | **dia** + magnetic |
 | diamagnetism | noun |  | **dia** + magnetism |
+| diencephalon | noun |  | **di** + encephalon |
 
 ## 证据原文
 

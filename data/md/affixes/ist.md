@@ -13,7 +13,7 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（173）
+## 相关单词（261）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | tourist | verb |  | tour + **ist** |
 | tsarist | noun |  | tsar + **ist** |
 | palmist | noun |  | palm + **ist** |
+| pianist | noun |  | pian + **ist** |
+| cyclist | noun |  | cycl + **ist** |
+| stylist | noun |  | styl + **ist** |
 | linguist | n. | 语言学家 | lingu + **ist** |
 | canonist | noun |  | canon + **ist** |
 | ruralist | noun |  | rural + **ist** |
@@ -34,6 +37,7 @@
 | annalist | noun |  | annal + **ist** |
 | organist | noun |  | organ + **ist** |
 | lutenist | noun |  | lute + n + **ist** |
+| centrist | adj |  | centr + **ist** |
 | preterist | noun |  | preter + **ist** |
 | racialist | noun |  | racial + **ist** |
 | ritualist | noun |  | ritual + **ist** |
@@ -61,6 +65,19 @@
 | occultist | noun |  | occult + **ist** |
 | pluralist | noun |  | plural + **ist** |
 | violinist | noun |  | violin + **ist** |
+| communist | adj |  | commun + **ist** |
+| alchemist | noun |  | alchem + **ist** |
+| geologist | noun |  | geolog + **ist** |
+| zoologist | noun |  | zoolog + **ist** |
+| biologist | noun |  | biolog + **ist** |
+| therapist | noun |  | therap + **ist** |
+| economist | noun |  | econom + **ist** |
+| extremist | noun |  | extrem + **ist** |
+| larcenist | noun |  | larcen + **ist** |
+| liturgist | noun |  | liturg + **ist** |
+| anatomist | noun |  | anatom + **ist** |
+| hygienist | noun |  | hygien + **ist** |
+| analogist | noun |  | analog + **ist** |
 | naturalist | noun |  | natural + **ist** |
 | pacificist | noun |  | pacific + **ist** |
 | treasonist | noun |  | treason + **ist** |
@@ -86,6 +103,24 @@
 | revivalist | noun |  | revival + **ist** |
 | surrealist | adj |  | sur + real + **ist** |
 | synonymist | noun |  | syn + onym + **ist** |
+| polygynist | noun |  | polygyn + **ist** |
+| horologist | noun |  | horolog + **ist** |
+| suffragist | noun |  | suffrag + **ist** |
+| cytologist | noun |  | cytolog + **ist** |
+| separatist | noun |  | separat + **ist** |
+| positivist | noun |  | positiv + **ist** |
+| ideologist | noun |  | ideolog + **ist** |
+| taxonomist | noun |  | taxonom + **ist** |
+| virologist | noun |  | virolog + **ist** |
+| anecdotist | noun |  | anecdot + **ist** |
+| strategist | noun |  | strateg + **ist** |
+| militarist | noun |  | militar + **ist** |
+| etiologist | noun |  | etiolog + **ist** |
+| dynamitist | noun |  | dynamit + **ist** |
+| seminarist | noun |  | seminar + **ist** |
+| negativist | noun |  | negativ + **ist** |
+| exodontist | noun |  | ex + odont + **ist** |
+| serologist | noun |  | serolog + **ist** |
 | linguistics | n. | 语言学 | lingu + **ist** + ics |
 | reactionist | adj |  | reaction + **ist** |
 | eclecticist | adj |  | eclectic + **ist** |
@@ -111,6 +146,29 @@
 | tobacconist | noun |  | tobacco + n + **ist** |
 | tobogganist | noun |  | toboggan + **ist** |
 | vacationist | noun |  | vacation + **ist** |
+| genealogist | noun |  | genealog + **ist** |
+| radiologist | noun |  | radiolog + **ist** |
+| etymologist | noun |  | etymolog + **ist** |
+| opportunist | noun |  | opportun + **ist** |
+| philatelist | noun |  | philatel + **ist** |
+| cosmologist | noun |  | cosmolog + **ist** |
+| parachutist | noun |  | parachut + **ist** |
+| anthologist | noun |  | antholog + **ist** |
+| telephonist | noun |  | telephon + **ist** |
+| theosophist | noun |  | theosoph + **ist** |
+| limnologist | noun |  | limnolog + **ist** |
+| philologist | noun |  | philolog + **ist** |
+| astrologist | noun |  | astrolog + **ist** |
+| bimetallist | noun |  | bi + metall + **ist** |
+| histologist | noun |  | histolog + **ist** |
+| miniaturist | noun |  | miniatur + **ist** |
+| phonologist | noun |  | phonolog + **ist** |
+| pantomimist | noun |  | pantomim + **ist** |
+| landscapist | noun |  | landscap + **ist** |
+| corporatist | adj |  | corporat + **ist** |
+| mammalogist | noun |  | mammalog + **ist** |
+| determinist | noun |  | determin + **ist** |
+| aetiologist | noun |  | aetiolog + **ist** |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
 | deviationist | noun |  | deviation + **ist** |
 | abolitionist |  |  | abolition + **ist** |
@@ -138,6 +196,21 @@
 | reversionist | noun |  | reversion + **ist** |
 | semifinalist | noun |  | semi + final + **ist** |
 | telegraphist | noun |  | tele + graph + **ist** |
+| seismologist | noun |  | seismolog + **ist** |
+| propagandist | noun |  | propagand + **ist** |
+| entomologist | noun |  | entomolog + **ist** |
+| proctologist | noun |  | procto + log + **ist** |
+| toxicologist | noun |  | toxicolog + **ist** |
+| collectivist | adj |  | collectiv + **ist** |
+| numerologist | noun |  | numerolog + **ist** |
+| clarinettist | noun |  | clarinett + **ist** |
+| embryologist | noun |  | embryolog + **ist** |
+| immunologist | noun |  | immunolog + **ist** |
+| metallurgist | noun |  | metallurg + **ist** |
+| phlebotomist | noun |  | phlebotom + **ist** |
+| microscopist | noun |  | microscop + **ist** |
+| subjectivist | adj |  | subjectiv + **ist** |
+| apiculturist | noun |  | apicultur + **ist** |
 | ornamentalist | noun |  | ornamental + **ist** |
 | separationist | noun |  | separation + **ist** |
 | distortionist | noun |  | distortion + **ist** |
@@ -157,6 +230,15 @@
 | revolutionist | noun |  | revolution + **ist** |
 | unilateralist | adj |  | uni + lateral + **ist** |
 | watercolorist | noun |  | watercolor + **ist** |
+| agriculturist |  |  | agricultur + **ist** |
+| climatologist | noun |  | climatolog + **ist** |
+| criminologist | noun |  | criminolog + **ist** |
+| ornithologist | noun |  | ornitholog + **ist** |
+| meteorologist | noun |  | meteorolog + **ist** |
+| pteridologist | noun |  | pteridolog + **ist** |
+| gerontologist | noun |  | gerontolog + **ist** |
+| gynaecologist | noun |  | gynaecolog + **ist** |
+| sericulturist | noun |  | sericultur + **ist** |
 | microbiologist | noun |  | micro + bio + log + **ist** |
 | fundamentalist | noun |  | fundamental + **ist** |
 | operationalist | noun |  | operational + **ist** |
@@ -172,6 +254,12 @@
 | sensationalist | adj |  | sensation + al + **ist** |
 | vivisectionist | noun |  | vivisection + **ist** |
 | watercolourist | noun |  | watercolour + **ist** |
+| anthropologist | noun |  | anthropolog + **ist** |
+| constructivist | adj |  | constructiv + **ist** |
+| paleontologist | noun |  | paleontolog + **ist** |
+| epidemiologist | noun |  | epidemiolog + **ist** |
+| pharmacologist | noun |  | pharmacolog + **ist** |
+| epistemologist | noun |  | epistemolog + **ist** |
 | conversationist | noun |  | conversation + **ist** |
 | insurrectionist | noun |  | insurrection + **ist** |
 | agriculturalist |  |  | agricultural + **ist** |

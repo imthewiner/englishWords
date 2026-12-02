@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,10 @@
 | christian | name |  | christ + **ian** |
 | physician | noun |  | physic + **ian** |
 | tactician | noun |  | tactic + **ian** |
+| tragedian | noun |  | traged + **ian** |
+| custodian | noun |  | custod + **ian** |
 | stentorian | adj |  | stentor + **ian** |
+| practician | noun |  | practic + **ian** |
 | academician |  |  | academic + **ian** |
 | logistician | noun |  | logistic + **ian** |
 | catapultian | adj |  | catapult + **ian** |

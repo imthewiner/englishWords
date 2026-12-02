@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| procurator | noun |  | procur + **ator** |
+| conspirator | noun |  | conspir + **ator** |
 
 ## 证据原文
 

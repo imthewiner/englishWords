@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [fable](fable.root.md) — 
 - [fabricate](fabricate.md) — 
 - [fabrication](fabrication.md) — 
 - [fabulous](fabulous.md) — 
@@ -41,10 +42,12 @@
 - [facetious](facetious.md) — 
 - [facial](facial.md) — 
 - [facient](facient.md) — 
+- [facilitate](facilitate.root.md) — 
 - [fact](fact.root.md) — 
 - [factor](factor.md) — 
 - [factorial](factorial.md) — 
 - [factual](factual.md) — 
+- [fad](fad.root.md) — 
 - [faddish](faddish.md) — 
 - [failing](failing.md) — 
 - [faint](faint.md) — 
@@ -58,8 +61,10 @@
 - [fallen](fallen.md) — 
 - [fallible](fallible.md) — 
 - [false](false.md) — 
+- [falsify](falsify.root.md) — 
 - [falter](falter.md) — 
 - [faltering](faltering.md) — 
+- [fame](fame.root.md) — 
 - [familiar](familiar.md) — 
 - [familiarity](familiarity.md) — 
 - [family](family.md) — 
@@ -72,6 +77,7 @@
 - [fang](fang.md) — 
 - [fangled](fangled.md) — 
 - [fantastic](fantastic.md) — 
+- [fantasy](fantasy.root.md) — 
 - [far](far.md) — 
 - [farad](farad.md) — 
 - [faraway](faraway.md) — 
@@ -91,6 +97,7 @@
 - [fastened](fastened.md) — 
 - [fastidious](fastidious.md) — 
 - [fat](fat.md) — 
+- [fata](fata.stem.md) — 
 - [fatal](fatal.md) — 
 - [fatalist](fatalist.md) — 
 - [fate](fate.md) — 
@@ -164,8 +171,11 @@
 - [ferous](ferous.md) — 
 - [ferry](ferry.md) — 
 - [fertile](fertile.md) — 
+- [fertilise](fertilise.root.md) — 
 - [fertilised](fertilised.md) — 
 - [fertility](fertility.md) — 
+- [fertilization](fertilization.root.md) — 
+- [fertilize](fertilize.root.md) — 
 - [fertilized](fertilized.md) — 
 - [ferv](ferv.root.md) — 
 - [fervent](fervent.md) — 
@@ -177,6 +187,7 @@
 - [fetish](fetish.md) — 
 - [feto](feto.root.md) — 
 - [fettered](fettered.md) — 
+- [fetus](fetus.root.md) — 
 - [feudal](feudal.md) — 
 - [fever](fever.md) — 
 - [feverish](feverish.md) — 
@@ -202,6 +213,7 @@
 - [fiend](fiend.md) — 
 - [fiendish](fiendish.md) — 
 - [fierce](fierce.md) — 
+- [fiery](fiery.root.md) — 
 - [fifteen](fifteen.md) — 
 - [fifth](fifth.md) — 
 - [fig](fig.md) — 
@@ -218,6 +230,7 @@
 - [film](film.md) — 
 - [filmed](filmed.md) — 
 - [filth](filth.md) — 
+- [filthy](filthy.root.md) — 
 - [fin](fin.md) — 
 - [final](final.md) — 
 - [finalist](finalist.md) — 
@@ -259,6 +272,7 @@
 - [flaccid](flaccid.md) — 
 - [flag](flag.md) — 
 - [flagellate](flagellate.md) — 
+- [flagellum](flagellum.root.md) — 
 - [flagging](flagging.md) — 
 - [flagrant](flagrant.md) — 
 - [flake](flake.md) — 
@@ -270,6 +284,7 @@
 - [flap](flap.md) — 
 - [flare](flare.md) — 
 - [flash](flash.md) — 
+- [flashy](flashy.root.md) — 
 - [flask](flask.md) — 
 - [flat](flat.md) — 
 - [flatter](flatter.md) — 
@@ -301,6 +316,7 @@
 - [flexion](flexion.md) — 
 - [flicker](flicker.md) — 
 - [flight](flight.md) — 
+- [flimsy](flimsy.root.md) — 
 - [flinching](flinching.md) — 
 - [flint](flint.md) — 
 - [flippant](flippant.md) — 
@@ -311,6 +327,7 @@
 - [floodlight](floodlight.md) — 
 - [floor](floor.md) — 
 - [flop](flop.md) — 
+- [flor](flor.stem.md) — 
 - [flora](flora.md) — 
 - [florid](florid.md) — 
 - [floss](floss.md) — 
@@ -331,6 +348,7 @@
 - [fluoresce](fluoresce.md) — 
 - [fluorescence](fluorescence.md) — 
 - [fluorescent](fluorescent.md) — 
+- [fluoride](fluoride.root.md) — 
 - [fluoro](fluoro.md) — 
 - [fluorocarbon](fluorocarbon.md) — 
 - [flurried](flurried.md) — 
@@ -354,6 +372,7 @@
 - [folks](folks.md) — 
 - [foment](foment.md) — 
 - [fond](fond.md) — 
+- [fondle](fondle.root.md) — 
 - [font](font.md) — 
 - [food](food.md) — 
 - [fool](fool.md) — 
@@ -364,6 +383,7 @@
 - [foppish](foppish.md) — 
 - [forbear](forbear.md) — 
 - [forbearing](forbearing.md) — 
+- [forbid](forbid.root.md) — 
 - [forbidding](forbidding.md) — 
 - [force](force.md) — 
 - [forced](forced.md) — 
@@ -422,6 +442,7 @@
 - [foul](foul.md) — 
 - [found](found.md) — 
 - [founded](founded.md) — 
+- [founder](founder.root.md) — 
 - [fountain](fountain.md) — 
 - [four](four.md) — 
 - [fourteen](fourteen.md) — 
@@ -429,6 +450,7 @@
 - [fovea](fovea.md) — 
 - [fowl](fowl.md) — 
 - [fox](fox.md) — 
+- [foxy](foxy.root.md) — 
 - [fraction](fraction.md) — 
 - [fractious](fractious.md) — 
 - [fracture](fracture.md) — 
@@ -464,6 +486,7 @@
 - [fried](fried.md) — 
 - [friend](friend.md) — 
 - [friendless](friendless.md) — 
+- [friendly](friendly.root.md) — 
 - [fright](fright.md) — 
 - [frighten](frighten.md) — 
 - [frightened](frightened.md) — 
@@ -473,6 +496,7 @@
 - [frill](frill.md) — 
 - [fringe](fringe.md) — 
 - [frisk](frisk.md) — 
+- [frisky](frisky.root.md) — 
 - [frivolous](frivolous.md) — 
 - [frizz](frizz.md) — 
 - [fro](fro.root.md) — 
@@ -487,7 +511,9 @@
 - [frontiers](frontiers.md) — 
 - [frost](frost.md) — 
 - [frosted](frosted.md) — 
+- [frosty](frosty.root.md) — 
 - [froth](froth.md) — 
+- [frothy](frothy.root.md) — 
 - [frowning](frowning.md) — 
 - [frozen](frozen.md) — 
 - [frugal](frugal.md) — 
@@ -496,6 +522,7 @@
 - [fruitless](fruitless.md) — 
 - [frump](frump.md) — 
 - [frumpish](frumpish.md) — 
+- [frustrate](frustrate.root.md) — 
 - [fry](fry.md) — 
 - [fuck](fuck.md) — 
 - [fucker](fucker.md) — 
@@ -535,6 +562,7 @@
 - [furtive](furtive.md) — 
 - [fuse](fuse.md) — 
 - [fuss](fuss.md) — 
+- [fussy](fussy.root.md) — 
 - [fust](fust.md) — 
 - [futile](futile.md) — 
 - [future](future.md) — 

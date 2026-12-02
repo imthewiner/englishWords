@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（69）
+## 相关单词（75）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | demonization | noun |  | demon + **ization** |
 | novelization | noun |  | novel + **ization** |
 | penalization | noun |  | penal + **ization** |
+| sanitization | noun |  | sanit + **ization** |
 | symbolization | noun |  | symbol + **ization** |
 | socialization | noun |  | social + **ization** |
 | myelinization | noun |  | myelin + **ization** |
@@ -46,6 +47,8 @@
 | isomerization | noun |  | iso + mer + **ization** |
 | pluralization | noun |  | plural + **ization** |
 | signalization | noun |  | signal + **ization** |
+| sterilization | noun |  | steril + **ization** |
+| variolization | noun |  | variol + **ization** |
 | liberalization | noun |  | liberal + **ization** |
 | glamourization | noun |  | glamour + **ization** |
 | channelization | noun |  | channel + **ization** |
@@ -70,8 +73,11 @@
 | vascularization | noun |  | vascular + **ization** |
 | romanticization | noun |  | romantic + **ization** |
 | marginalization | noun |  | margin + al + **ization** |
+| crystallization | noun |  | crystall + **ization** |
+| miniaturization | noun |  | miniatur + **ization** |
 | sectionalization | noun |  | sectional + **ization** |
 | spiritualization | noun |  | spiritual + **ization** |
+| collectivization | noun |  | collectiv + **ization** |
 | conceptualization | noun |  | conceptual + **ization** |
 | particularization | noun |  | particular + **ization** |
 | commercialization | noun |  | commercial + **ization** |

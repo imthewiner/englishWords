@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | witchcraft | noun |  | witch + **craft** |
 | statecraft |  |  | state + **craft** |
 | tradecraft | noun |  | trade + **craft** |
+| handicraft | noun |  | handi + **craft** |
 | priestcraft | noun |  | priest + **craft** |
 | needlecraft | noun |  | needle + **craft** |
 

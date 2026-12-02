@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| defensive | noun |  | **defens** + ive |
 | biodefense | noun |  | bio + **defense** |
 | defenseless | adj |  | **defense** + less |
 | defenselessly | adv |  | **defense** + less + ly |

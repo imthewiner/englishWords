@@ -13,11 +13,12 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（170）
+## 相关单词（174）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | deice | verb |  | **de** + ice |
+| debut | noun |  | **de** + but |
 | deduct | v. | 扣除；减去 | **de** + duct |
 | demean | verb |  | **de** + mean |
 | debase | verb |  | **de** + base |
@@ -84,6 +85,8 @@
 | deodourise | verb |  | **de** + odour + ise |
 | depopulate | verb |  | **de** + populate |
 | rededicate | verb |  | re + **de** + dic + ate |
+| desalinize | verb |  | **de** + salin + ize |
+| desalinise | verb |  | **de** + salin + ise |
 | denominator | n. | 分母；命名者 | **de** + nomin + ator |
 | destalinize | verb |  | **de** + stalin + ize |
 | detribalize | verb |  | **de** + tribalize |
@@ -130,6 +133,7 @@
 | detumescence | noun |  | **de** + tumescence |
 | independence | noun |  | in + **de** + pend + ence |
 | redeployment | noun |  | re + **de** + ployment |
+| dechlorinate | verb |  | **de** + chlorin + ate |
 | demyelination | noun |  | **de** + myelin + ation |
 | demythologize | verb |  | **de** + mythologize |
 | decarboxylase | noun |  | **de** + carboxyl + ase |

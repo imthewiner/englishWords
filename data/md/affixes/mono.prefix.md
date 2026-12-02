@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（41）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -36,8 +36,10 @@
 | monoatomic | adj |  | **mono** + atomic |
 | monoclonal | adj |  | **mono** + clonal |
 | monolithic | adj |  | **mono** + lith + ic |
+| monoecious | adj |  | **mon** + oecious |
 | mononuclear | adj |  | **mono** + nuclear |
 | monozygotic | adj |  | **mono** + zygotic |
+| monoestrous | adj |  | **mon** + oestrous |
 | monometallic | adj |  | **mono** + metallic |
 | mononucleate | adj |  | **mono** + nucleate |
 | monosyllabic | noun |  | **mono** + syllabic |

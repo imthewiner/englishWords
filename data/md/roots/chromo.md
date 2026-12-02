@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| achromia |  |  | a + **chrom** + ia |
 | chromogen | noun |  | **chromo** + gen |
 | chromosome | noun |  | **chromo** + some |
 | chromophore | noun |  | **chromo** + phore |

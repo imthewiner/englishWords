@@ -2,8 +2,10 @@
 
 > 给任何接手本项目的 AI 的唯一操作规范。先完整读完本文，再执行查词、补词源、扩充词根词缀或批量入库。
 >
-> 版本：1.3 · 更新：2026-12-02 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+> 版本：1.4 · 更新：2026-12-02 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
 >
+> v1.4 变更（DXK-77）：新增 8.5 词形变形规则（R1–R11，逐接缝命名规则 + 派生词基 + 词干变体），
+> 吃下 2,562 条边界变体，`words` 17,885 → 20,447（30.0%）；9.2 第 3 条对 derived_base 开口子。
 > v1.3 变更（DXK-74）：显式构词式（`A + B + …` 拼接全等）即锚定证据，compose 路径不再适用
 > 锚定门与整词祖先门；补 5,962 条 text_expression 词素，`words` 11,766 → 17,885（26.2%，含历史复合词回滚与 11 条恢复）。
 > v1.2 变更：DXK-73 收口，写入覆盖率上限与未收录原因口径（第 7.5 节），并把「完成标准」改为
@@ -234,31 +236,33 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 
 判断「处理完」前必须先查有没有从未抓取的词（`research` 无记录）。口径与现状见 7.5。
 
-### 7.5 收录上限与未收录原因（v1.3 更新）
+### 7.5 收录上限与未收录原因（v1.4 更新）
 
 **结论：英语单词不可能全部做词根切分。** 当前 WordNet 3.0 词表 68,251 词，能靠证据进入 `words` 的是
-**17,885 词（26.2%）**，其余约七成只能作词源探源展示。这不是进度问题，是英语构词事实；
+**20,447 词（30.0%）**，其余约七成只能作词源探源展示。这不是进度问题，是英语构词事实；
 把非词根词缀结构的词硬切进词族，会污染词根高亮与词族关系，属数据造假。
 
-四条可发布口径（必须全过，详见第 8 节）：
+可发布口径（必须全过，详见第 8 节）：
 
 1. **词缀型模板**：`_work/tpl_affix.jsonl` 的部件拼接全等，部件全在 `entries`；
 2. **词源构词式全等**：`etymology_en` 原文写出的 `A + B` 拼接全等，部件全在 `entries`、≥1 root、残留合规；
 3. **原文连字符写法 + 结构门**：词根以 `-rog-`/`rog-` 形式出现在原文，过拼接、root、残留、锚定、整词祖先门；
-4. **已发布切分递归展开**：构词式里的整词基若已发布且有切分，展开到更深词根后再过门。
+4. **已发布切分递归展开**：构词式里的整词基若已发布且有切分，展开到更深词根后再过门；
+5. **词形变形规则**（8.5，DXK-77）：构词式与词形差在已登记接缝规则时，按规则还原后拼接全等；
+6. **派生词基 / 词干变体**（8.5，DXK-77）：自由词作派生基底、拉丁/希腊词干挂到英语词基。
 
-当前未收录 50,366 词的原因分布：
+当前未收录 47,804 词的原因分布：
 
 | 原因 | 词数 | 含义 |
 |---|---:|---|
 | `no_etymology` | 14,704 | 无原文（14,512 词从未抓取、192 词原文为空） |
-| `etymology_junk` | 3,359 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
-| `no_morpheme` | 104 | 模板路径缺部件 35、构词式路径缺部件 69；单字母部件不建条 |
-| `structure_fail` | 4,199 | 3,940 复合型政策、245 无 root、13 位置冲突、1 锚定 |
-| `dp_only` | 27,748 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
-| 可发未发 | 252 | 构词式路径结构门全过但未写库（发布收尾缺口） |
+| `etymology_junk` | 2,821 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
+| `no_morpheme` | 101 | 模板路径缺部件 35、构词式路径缺部件 66；单字母部件不建条 |
+| `structure_fail` | 4,166 | 复合型政策、无 root、位置冲突、残留超标 |
+| `dp_only` | 25,782 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
+| 可发未发 | 230 | 旧结构门全过但被 DXK-77 新门（复合词/词类位置/规则证据）拦下 |
 
-五类合计 50,114，加「可发未发」252 = 未收录 50,366 = 68,251 − 17,885，账完全吻合。复跑 `python scripts/uncaptured_report.py` 可重现同一组数。
+五类合计 47,574，加「可发未发」230 = 未收录 47,804 = 68,251 − 20,447，账完全吻合。复跑 `python scripts/uncaptured_report.py` 可重现同一组数。
 
 操作约束：
 
@@ -270,7 +274,7 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 - **不追求把 `words` 数字做大**：可发布量已到顶，继续扩量只能靠补词素或降低证据标准（禁止）。
 - 报告与复跑：`python scripts/uncaptured_report.py`（→ `data/reports/uncaptured.json` + `.md`）、
   `python scripts/verify_export.py`（全量导出 + 计数核对 + 20 条切分抽检）。
-- 面向用户的表述必须写「当前词表覆盖率 26.2%」，不得写「已收录所有英语单词」。
+- 面向用户的表述必须写「当前词表覆盖率 30.0%」，不得写「已收录所有英语单词」。
 
 ---
 
@@ -342,6 +346,56 @@ Invoke-RestMethod -Method Post `
 
 **不要**为了“让 added 变 true”去手工往 `words` 插记录，也不要改 `morphemes_json` 来迎合切分。
 
+### 8.5 词形变形规则（v1.4，DXK-77）
+
+英语派生时词干会在接缝处变形，构词式拼接因此不等于词形（`abate + able → abatable`）。
+这类边界变体不再靠猜测或编辑距离放行，而是走**逐接缝命名规则**：
+
+**硬约束**
+
+1. 每条接缝只允许一条**已登记**规则；一词最多两处规则接缝；
+2. 规则还原后的拼接必须**逐字符**等于词形；
+3. 变形规则的证据侧必须是登记词缀：词干变换（R1–R7、R10）要求右部件是真后缀，
+   前缀同化（R8）要求左部件是真前缀；
+4. 明确不接受 Levenshtein ≤1 / ≤2 这类任意编辑距离。
+
+**规则库**（`data/reports/boundary_rules.json`，由 `scripts/boundary_rules.py` 复跑）
+
+| id | 规则 | 触发 | 例 |
+|---|---|---|---|
+| R1 | 词尾 e 脱落 | e 结尾 + 元音起首后缀 | `abate + able → abatable` |
+| R2 | y → i | 辅音 + y 结尾 + 非 i 起首后缀 | `mangy + ly → mangily` |
+| R3 | 词干元音脱落 | 左元音 + 右元音 | `chromo + ia → chromia`、`actor + ess → actress` |
+| R4 | y 脱落 | y 结尾 + i 起首后缀 | `academy + ic → academic` |
+| R5 | -le → -ly | le 结尾 + ly | `able + ly → ably` |
+| R6 | 辅音双写 | 单元音 + 单辅音结尾 + 元音起首后缀 | `spot + y → spotty`、`crystal + ize → crystallize` |
+| R7 | f → v | f 结尾 + 复数 s/es | `leaf + s → leaves` |
+| R8 | 前缀同化 | 登记前缀的末辅音被同化 | `in + legal → illegal`、`ad + pend → append` |
+| R9 | 连接元音 -o- | 组合形式以 -o 结尾 | `bio + logy → biology`（不改写，只登记接缝） |
+| R10 | -de + -sion | de 结尾 + sion | `conclude + sion → conclusion` |
+| R11 | 地域/历史拼写 | -our/-or、-ise/-ize、-re/-er、clipping | `colour/color`（**单列 `spelling_variants`，不进词族**） |
+
+**验收（K4）**：每规则抽 40 条（跨字母段），机器判错切率 > 5% 即停用该规则并写入
+`disabled_rules`。机器判据只看可复核项：部件未建档、无 root、变形规则证据侧不是真词缀、
+词干变换的基底不是自由词、接缝处于否定/对照语境。
+
+**派生词基 `derived_base`（K2）**：整词也能作派生基底（`imagine` 类）。四条同时满足才建档：
+
+1. `W ∈ master.txt`；
+2. `W` 在 ≥2 个其它词的构词式里作为部件出现；
+3. `W` 不是**非自由词素条目**的真前缀（`mon←mono`、`poly←polymer` 这类截断），
+   衍生成词（`crystal→crystalline`、`compute→computer`）不算截断；
+4. `W` 自身 `etymology_en` 非空。
+
+落库仍是 `type='root'`，`extra_json.provenance='derived_base'`，不改表结构。
+`ancestor_guard` 对 `provenance ∈ {derived_base, stem_variant}` 放行；`mon`/`poly`/`ner` 没有
+provenance 标记，仍拦。
+
+**词干变体（K3）**：`imagin- ← imāgō / imāgin-em`，落 `data/reports/stem_variants.json`。
+结构化证据（kaikki `der`/`bor`/`inh` 模板，或原文给出主格/属格变化）才可发布；只有散文的
+只入候选。`imagery = image + -ry` 这类整词派生的先例继续有效；`imagine` 本身按
+`image + -ine`（R1）落库，词干变体 `imagin-` 挂在其下，两条证据都记。
+
 ---
 
 ## 9. 词根 / 词缀扩充
@@ -366,7 +420,8 @@ python scripts/etymology_cli.py sources fer --json
 
 1. 只取原文中带连字符的写法（`ab-` / `-rog-` / `fer-`），独立词形也接受，但必须能落在词素位置；
 2. `df ≥ 2`——单次证成的词素是同形异源高发区，**不放宽到 1**；
-3. 不等于 `master.txt` 里的任何英语词（排除整词祖先）；
+3. 不等于 `master.txt` 里的任何英语词（排除整词祖先），**除非满足 8.5 的 derived_base 四条**
+   （自由词作派生基底：`imagine`、`crystal`、`educate`）；
 4. 词形长度 ≥ 3；
 5. 能回填 ≥ 2 条草稿：前缀在词首、后缀在词尾、词根在词中。
 

@@ -13,7 +13,7 @@
 3. 拉丁 legere
 4. 英语 -lect
 
-## 相关单词（19）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | legless | adj |  | **leg** + less |
 | leglike | adj |  | **leg** + like |
 | foreleg | noun |  | fore + **leg** |
+| legging | noun |  | **legg** + ing |
 | collected | adj |  | col + **lect** + ed |
 | illegible | adj |  | il + **leg** + ible |
 | collecting | noun |  | col + **lect** + ing |

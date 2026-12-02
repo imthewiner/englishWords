@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hologram | noun |  | **holo** + gram |
+| holonymy | noun |  | **hol** + onymy |
 | holograph | noun |  | **holo** + graph |
 | holocaust | noun |  | **holo** + caust |
 | holography | noun |  | **holo** + graph + y |

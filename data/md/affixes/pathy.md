@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,12 +24,14 @@
 | adenopathy |  |  | adeno + **pathy** |
 | angiopathy | noun |  | angio + **pathy** |
 | hydropathy | noun |  | hydro + **pathy** |
+| gammopathy | noun |  | gamm + o + **pathy** |
 | retinopathy | noun |  | retino + **pathy** |
 | arthropathy | noun |  | arthro + **pathy** |
 | enteropathy | noun |  | entero + **pathy** |
 | cardiopathy | noun |  | cardio + **pathy** |
 | psychopathy | noun |  | psycho + **pathy** |
 | nephropathy | noun |  | nephro + **pathy** |
+| naturopathy | noun |  | natur + o + **pathy** |
 | encephalopathy | noun |  | encephalo + **pathy** |
 | cardiomyopathy | noun |  | cardio + myo + **pathy** |
 | lymphadenopathy | noun |  | lymph + adeno + **pathy** |

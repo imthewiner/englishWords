@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | hemophilic | adj |  | **hemo** + philic |
 | hemothorax | noun |  | **hemo** + thorax |
 | hemostatic | adj |  | **hemo** + static |
+| hemangioma | noun |  | **hem** + angioma |
 | hemopoiesis | noun |  | **hemo** + poiesis |
 | hemophiliac | noun |  | **hemo** + philiac |
 | hemodialyzer | noun |  | **hemo** + dialyzer |

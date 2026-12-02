@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（181）
+## 相关单词（182）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -105,6 +105,7 @@
 | disrespect | noun |  | **dis** + respect |
 | dissatisfy | verb |  | **dis** + satisfy |
 | dissimilar | adj |  | **dis** + similar |
+| dicynodont | noun |  | **di** + cyn + odont |
 | disillusion | verb |  | **dis** + illusion |
 | disbeliever | noun |  | **dis** + believer |
 | displeasing | adj |  | **dis** + pleasing |

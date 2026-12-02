@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,9 +18,13 @@
 | exurbia | noun |  | exurb + **ia** |
 | hypoxia | noun |  | hyp + ox + **ia** |
 | ametria | noun |  | a + metr + **ia** |
+| achylia |  |  | a + chyl + **ia** |
+| minutia | noun |  | minut + **ia** |
 | magnolia | noun |  | magnol + **ia** |
 | suburbia | noun |  | suburb + **ia** |
+| achromia |  |  | a + chrom + **ia** |
 | areflexia | noun |  | a + reflex + **ia** |
+| catatonia | noun |  | cata + ton + **ia** |
 | rickettsia | noun |  | ricketts + **ia** |
 | hypocapnia | noun |  | hypo + capn + **ia** |
 | marginalia | noun |  | margin + al + **ia** |

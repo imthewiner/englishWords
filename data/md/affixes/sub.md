@@ -13,7 +13,7 @@
 3. 拉丁 sub
 4. 英语 sub-
 
-## 相关单词（100）
+## 相关单词（101）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | submit | v. | 提交；屈服 | **sub** + mit |
 | subway | noun |  | **sub** + way |
 | subset | verb |  | **sub** + set |
+| suffix | noun |  | **suf** + fix |
 | support | v. | 支持；支撑 | **sup** + port |
 | suspect | v. | 怀疑 | **su** + spect |
 | sustain | v. | 维持；支撑 | **sus** + tain |

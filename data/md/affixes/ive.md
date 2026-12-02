@@ -13,13 +13,22 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（99）
+## 相关单词（179）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | active |  |  | act + **ive** |
+| abusive |  |  | abus + **ive** |
+| stative | noun |  | stat + **ive** |
 | abortive |  |  | abort + **ive** |
 | eruptive | adj |  | erupt + **ive** |
+| locative | adj |  | locat + **ive** |
+| relative | adv |  | relat + **ive** |
+| creative | noun |  | creat + **ive** |
+| sedative | noun |  | sedat + **ive** |
+| denotive | adj |  | denot + **ive** |
+| inducive | adj |  | induc + **ive** |
+| incitive | adj |  | incit + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
@@ -32,6 +41,14 @@
 | excessive | adj |  | excess + **ive** |
 | inventive | adj |  | in + vent + **ive** |
 | objective | noun |  | ob + ject + **ive** |
+| defensive | noun |  | defens + **ive** |
+| operative | adj |  | operat + **ive** |
+| purposive | adj |  | purpos + **ive** |
+| suffusive | adj |  | suffus + **ive** |
+| violative | adj |  | violat + **ive** |
+| promotive | adj |  | promot + **ive** |
+| reversive | adj |  | revers + **ive** |
+| enhancive | adj |  | enhanc + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -62,6 +79,20 @@
 | refractive | adj |  | refract + **ive** |
 | repressive | adj |  | repress + **ive** |
 | supportive | adj |  | sup + port + **ive** |
+| indicative | adj |  | indicat + **ive** |
+| infinitive | noun |  | infinit + **ive** |
+| generative | adj |  | generat + **ive** |
+| innovative | adj |  | innovat + **ive** |
+| initiative | adj |  | initiat + **ive** |
+| dispersive | adj |  | dispers + **ive** |
+| evaluative | adj |  | evaluat + **ive** |
+| detonative | adj |  | detonat + **ive** |
+| capacitive | adj |  | capacit + **ive** |
+| irritative | adj |  | irritat + **ive** |
+| mitigative | adj |  | mitigat + **ive** |
+| suspensive | adj |  | suspens + **ive** |
+| medicative | adj |  | medicat + **ive** |
+| permeative | adj |  | permeat + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
@@ -83,6 +114,24 @@
 | unassertive | adj |  | un + assert + **ive** |
 | uninventive | adj |  | un + in + vent + **ive** |
 | unobjective | adj |  | un + ob + ject + **ive** |
+| alleviative |  |  | alleviat + **ive** |
+| attributive | adj |  | attribut + **ive** |
+| alternative | adj |  | alternat + **ive** |
+| legislative | adj |  | legislat + **ive** |
+| calculative | adj |  | calculat + **ive** |
+| terminative | adj |  | terminat + **ive** |
+| stimulative | adj |  | stimulat + **ive** |
+| integrative | adj |  | integrat + **ive** |
+| evaporative | adj |  | evaporat + **ive** |
+| propagative | adj |  | propagat + **ive** |
+| implicative | adj |  | implicat + **ive** |
+| frustrative | adj |  | frustrat + **ive** |
+| designative | adj |  | designat + **ive** |
+| exonerative | adj |  | exonerat + **ive** |
+| gravitative | adj |  | gravitat + **ive** |
+| instigative | adj |  | instigat + **ive** |
+| denigrative | adj |  | denigrat + **ive** |
+| repudiative | adj |  | repudiat + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |
@@ -94,6 +143,24 @@
 | suggestively | adv |  | suggest + **ive** + ly |
 | unaggressive | adj |  | un + ag + gress + **ive** |
 | unsupportive | adj |  | un + sup + port + **ive** |
+| accelerative |  |  | accelerat + **ive** |
+| accumulative |  |  | accumulat + **ive** |
+| adjudicative |  |  | adjudicat + **ive** |
+| alliterative |  |  | alliterat + **ive** |
+| dissociative | noun |  | dissociat + **ive** |
+| vituperative | adj |  | vituperat + **ive** |
+| appreciative | adj |  | appreciat + **ive** |
+| coordinative | adj |  | coordinat + **ive** |
+| illustrative | adj |  | illustrat + **ive** |
+| contributive | adj |  | contribut + **ive** |
+| assimilative | adj |  | assimilat + **ive** |
+| anticipative | adj |  | anticipat + **ive** |
+| conciliative | adj |  | conciliat + **ive** |
+| facilitative | adj |  | facilitat + **ive** |
+| depreciative | noun |  | depreciat + **ive** |
+| propitiative | adj |  | propitiat + **ive** |
+| articulative | adj |  | articulat + **ive** |
+| emancipative | adj |  | emancipat + **ive** |
 | extrospective | adj |  | extrospect + **ive** |
 | retrospective | noun |  | retrospect + **ive** |
 | effectiveness | noun |  | ef + fect + **ive** + ness |
@@ -108,12 +175,25 @@
 | retroactively | adv |  | retro + act + **ive** + ly |
 | secretiveness | noun |  | secret + **ive** + ness |
 | unassertively | adv |  | un + assert + **ive** + ly |
+| accommodative |  |  | accommodat + **ive** |
+| ratiocinative | adj |  | ratiocinat + **ive** |
+| collaborative | adj |  | collaborat + **ive** |
+| interrogative | adj |  | interrogat + **ive** |
+| investigative | adj |  | investigat + **ive** |
+| commemorative | adj |  | commemorat + **ive** |
+| appropriative | adj |  | appropriat + **ive** |
+| approximative | adj |  | approximat + **ive** |
+| contaminative | adj |  | contaminat + **ive** |
+| disseminative | adj |  | disseminat + **ive** |
+| reverberative | adj |  | reverberat + **ive** |
 | aggressiveness | noun |  | ag + gress + **ive** + ness |
 | nonrestrictive | adj |  | non + restrict + **ive** |
 | oppressiveness | noun |  | oppress + **ive** + ness |
 | possessiveness | noun |  | possess + **ive** + ness |
 | reconstructive | adj |  | reconstruct + **ive** |
 | nonradioactive | adj |  | non + radio + act + **ive** |
+| administrative |  |  | administrat + **ive** |
+| disintegrative | adj |  | disintegrat + **ive** |
 | retrospectively | adv |  | re + tro + spect + **ive** + ly |
 | vasoconstrictive | adj |  | vaso + constrict + **ive** |
 

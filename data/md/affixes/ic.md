@@ -13,13 +13,17 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（272）
+## 相关单词（345）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | logic | n. | 逻辑；逻辑学 | log + **ic** |
 | baric | adj |  | bar + **ic** |
 | panic | adj |  | pan + **ic** |
+| music | verb |  | mus + **ic** |
+| cubic | adj |  | cub + **ic** |
+| conic | adj |  | con + **ic** |
+| lyric | adj |  | lyr + **ic** |
 | biotic | noun |  | bio + t + **ic** |
 | bionic | adj |  | bio + n + **ic** |
 | bromic | adj |  | brom + **ic** |
@@ -36,6 +40,11 @@
 | heroic | noun |  | hero + **ic** |
 | dyadic | adj |  | dyad + **ic** |
 | iconic | adj |  | icon + **ic** |
+| metric | adj |  | metr + **ic** |
+| azonic | adj |  | a + zon + **ic** |
+| cyclic | noun |  | cycl + **ic** |
+| gnomic | adj |  | gnom + **ic** |
+| scalic | adj |  | scal + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -60,6 +69,11 @@
 | demonic | adj |  | demon + **ic** |
 | oceanic | adj |  | ocean + **ic** |
 | cryonic | adj |  | cryo + n + **ic** |
+| seismic | adj |  | seism + **ic** |
+| melodic | adj |  | melod + **ic** |
+| centric | adj |  | centr + **ic** |
+| miasmic | adj |  | miasm + **ic** |
+| barytic | adj |  | baryt + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | heraldic | adj |  | herald + **ic** |
@@ -82,6 +96,17 @@
 | rhetoric | adj |  | rhetor + **ic** |
 | rhythmic | adj |  | rhythm + **ic** |
 | seraphic | adj |  | seraph + **ic** |
+| athletic | adj |  | athlet + **ic** |
+| metallic | adj |  | metall + **ic** |
+| geologic | adj |  | geolog + **ic** |
+| euphonic | adj |  | euphon + **ic** |
+| harmonic | adj |  | harmon + **ic** |
+| mercuric | adj |  | mercur + **ic** |
+| anatomic | adj |  | anatom + **ic** |
+| cathodic | adj |  | cathod + **ic** |
+| variolic | adj |  | variol + **ic** |
+| amphoric | adj |  | amphor + **ic** |
+| exogamic | adj |  | exogam + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -109,6 +134,13 @@
 | metonymic | adj |  | metonym + **ic** |
 | mythicize | verb |  | myth + **ic** + ize |
 | unlogical | adj |  | un + log + **ic** + al |
+| allegoric |  |  | allegor + **ic** |
+| symmetric | adj |  | symmetr + **ic** |
+| taxonomic | adj |  | taxonom + **ic** |
+| categoric | adj |  | categor + **ic** |
+| blastemic | adj |  | blastem + **ic** |
+| autotomic | adj |  | autotom + **ic** |
+| prodromic | adj |  | prodrom + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | synchronic | adj |  | syn + chron + **ic** |
@@ -172,6 +204,19 @@
 | unrhythmic | adj |  | un + rhythm + **ic** |
 | unsymbolic | adj |  | un + symbol + **ic** |
 | diachronic | adj |  | dia + chron + **ic** |
+| acetylenic |  |  | acetylen + **ic** |
+| geographic | adj |  | geograph + **ic** |
+| philatelic | adj |  | philatel + **ic** |
+| meteoritic | adj |  | meteorit + **ic** |
+| cosmogonic | adj |  | cosmogon + **ic** |
+| neurologic | adj |  | neurolog + **ic** |
+| cellulosic | adj |  | cellulos + **ic** |
+| telephonic | adj |  | telephon + **ic** |
+| prototypic | adj |  | prototyp + **ic** |
+| phagocytic | adj |  | phagocyt + **ic** |
+| histologic | adj |  | histolog + **ic** |
+| aetiologic | adj |  | aetiolog + **ic** |
+| algometric | adj |  | algometr + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | catechistic | adj |  | catechist + **ic** |
@@ -209,6 +254,22 @@
 | sycophantic | adj |  | sycophant + **ic** |
 | telegraphic | adj |  | tele + graph + **ic** |
 | allomorphic | adj |  | allo + morph + **ic** |
+| orthodontic | adj |  | orth + odont + **ic** |
+| typographic | adj |  | typograph + **ic** |
+| apostrophic | adj |  | apostroph + **ic** |
+| gynecologic | adj |  | gynecolog + **ic** |
+| seismologic | adj |  | seismolog + **ic** |
+| metallurgic | adj |  | metallurg + **ic** |
+| stereotypic | adj |  | stereotyp + **ic** |
+| synecdochic | adj |  | synecdoch + **ic** |
+| lymphocytic | adj |  | lymphocyt + **ic** |
+| blastoporic | adj |  | blastopor + **ic** |
+| morphologic | adj |  | morpholog + **ic** |
+| dramaturgic | adj |  | dramaturg + **ic** |
+| embryologic | adj |  | embryolog + **ic** |
+| toxicologic | adj |  | toxicolog + **ic** |
+| entomologic | adj |  | entomolog + **ic** |
+| sarcolemmic | adj |  | sarcolemm + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
 | journalistic | adj |  | journalist + **ic** |
 | militaristic | adj |  | militarist + **ic** |
@@ -243,6 +304,15 @@
 | rhythmically | adv |  | rhythm + **ic** + al + ly |
 | unrhythmical | adj |  | un + rhythm + **ic** + al |
 | orthographic | adj |  | ortho + graph + **ic** |
+| agrobiologic |  |  | agrobiolog + **ic** |
+| pornographic | adj |  | pornograph + **ic** |
+| stenographic | adj |  | stenograph + **ic** |
+| cartographic | adj |  | cartograph + **ic** |
+| meteorologic | adj |  | meteorolog + **ic** |
+| ethnographic | adj |  | ethnograph + **ic** |
+| granulocytic | adj |  | granulocyt + **ic** |
+| radiographic | adj |  | radiograph + **ic** |
+| arthrosporic | adj |  | arthrospor + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |
@@ -257,6 +327,7 @@
 | opportunistic | adj |  | opportunist + **ic** |
 | puritanically | adv |  | puritan + **ic** + al + ly |
 | trophoblastic | adj |  | tropho + blast + **ic** |
+| epidemiologic | adj |  | epidemiolog + **ic** |
 | propagandistic | adj |  | propagandist + **ic** |
 | collectivistic | adj |  | collectivist + **ic** |
 | autocratically | adv |  | auto + crat + **ic** + ally |
@@ -265,6 +336,8 @@
 | optimistically | adv |  | optimist + **ic** + ally |
 | pacifistically | adv |  | pacifist + **ic** + ally |
 | polyphonically | adv |  | poly + phon + **ic** + ally |
+| hermaphroditic | adj |  | hermaphrodit + **ic** |
+| anthropometric | adj |  | anthropometr + **ic** |
 | boustrophedonic | adj |  | boustrophedon + **ic** |
 | chronologically | adv |  | chrono + log + **ic** + al + ly |
 | conceptualistic | adj |  | conceptualist + **ic** |

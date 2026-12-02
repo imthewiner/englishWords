@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | gaseous | adj |  | gas + **eous** |
 | ligneous | adj |  | lign + **eous** |
 | courteous | adj |  | court + **eous** |
+| sanguineous | adj |  | sanguin + **eous** |
 | pyroligneous | adj |  | pyro + lign + **eous** |
 
 ## 证据原文

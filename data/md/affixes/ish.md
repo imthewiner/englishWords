@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（133）
+## 相关单词（166）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| apish | adj |  | ap + **ish** |
 | oddish | adj |  | odd + **ish** |
 | boyish | adj |  | boy + **ish** |
 | elfish | adj |  | elf + **ish** |
@@ -21,6 +22,14 @@
 | offish | adj |  | off + **ish** |
 | impish | adj |  | imp + **ish** |
 | oafish | adj |  | oaf + **ish** |
+| aguish |  |  | agu + **ish** |
+| vanish | verb |  | van + **ish** |
+| bluish | adj |  | blu + **ish** |
+| popish | adj |  | pop + **ish** |
+| modish | adj |  | mod + **ish** |
+| latish | adj |  | lat + **ish** |
+| mulish | adj |  | mul + **ish** |
+| palish | adj |  | pal + **ish** |
 | puckish | adj |  | puck + **ish** |
 | darkish | adj |  | dark + **ish** |
 | fairish | adj |  | fair + **ish** |
@@ -58,6 +67,23 @@
 | mawkish | adj |  | mawk + **ish** |
 | monkish | adj |  | monk + **ish** |
 | wimpish | adj |  | wimp + **ish** |
+| tannish |  |  | tann + **ish** |
+| slavish | adj |  | slav + **ish** |
+| piggish | adj |  | pigg + **ish** |
+| brutish | adj |  | brut + **ish** |
+| reddish | adj |  | redd + **ish** |
+| largish | adj |  | larg + **ish** |
+| hottish | adj |  | hott + **ish** |
+| cattish | adj |  | catt + **ish** |
+| pettish | adj |  | pett + **ish** |
+| gnomish | adj |  | gnom + **ish** |
+| biggish | adj |  | bigg + **ish** |
+| ruttish | adj |  | rutt + **ish** |
+| sottish | adj |  | sott + **ish** |
+| faddish | adj |  | fadd + **ish** |
+| mannish | adj |  | mann + **ish** |
+| fattish | adj |  | fatt + **ish** |
+| duncish | adj |  | dunc + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
@@ -99,6 +125,13 @@
 | toadyish | adj |  | toady + **ish** |
 | vixenish | adj |  | vixen + **ish** |
 | youngish | adj |  | young + **ish** |
+| purplish | adj |  | purpl + **ish** |
+| snappish | adj |  | snapp + **ish** |
+| cloddish | adj |  | clodd + **ish** |
+| orangish | adj |  | orang + **ish** |
+| squarish | adj |  | squar + **ish** |
+| brattish | adj |  | bratt + **ish** |
+| clubbish | adj |  | clubb + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |

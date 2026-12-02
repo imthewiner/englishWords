@@ -12,7 +12,7 @@
 2. κίνησις
 3. 英语 -kinesis / kinet-
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | cytokine | noun |  | cyto + **kine** |
 | kinescope | noun |  | **kine** + scope |
 | telekinesis | n. | 隔空移物 | tele + **kine** + sis |
+| kinesthesia | noun |  | **kin** + esthesia |
 | lymphokine | noun |  | lympho + **kine** |
 
 ## 证据原文

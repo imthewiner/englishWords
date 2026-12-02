@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（422）
+## 相关单词（556）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | going | verb |  | go + **ing** |
+| aging | verb |  | ag + **ing** |
 | airing | noun |  | air + **ing** |
 | sewing | noun |  | sew + **ing** |
 | offing | noun |  | off + **ing** |
@@ -32,6 +33,31 @@
 | buying | verb |  | buy + **ing** |
 | ending | verb |  | end + **ing** |
 | trying | adj |  | try + **ing** |
+| living | verb |  | liv + **ing** |
+| baking | verb |  | bak + **ing** |
+| boring | noun |  | bor + **ing** |
+| giving | verb |  | giv + **ing** |
+| making | verb |  | mak + **ing** |
+| taking | adj |  | tak + **ing** |
+| ruling | adj |  | rul + **ing** |
+| wiring | verb |  | wir + **ing** |
+| rising | verb |  | ris + **ing** |
+| liking | verb |  | lik + **ing** |
+| loving | noun |  | lov + **ing** |
+| firing | noun |  | fir + **ing** |
+| coming | verb |  | com + **ing** |
+| diving | verb |  | div + **ing** |
+| voting | adj |  | vot + **ing** |
+| racing | verb |  | rac + **ing** |
+| typing | noun |  | typ + **ing** |
+| tubing | noun |  | tub + **ing** |
+| gaping | verb |  | gap + **ing** |
+| caring | adj |  | car + **ing** |
+| paling | noun |  | pal + **ing** |
+| coding | noun |  | cod + **ing** |
+| curing | noun |  | cur + **ing** |
+| bluing | noun |  | blu + **ing** |
+| doting | verb |  | dot + **ing** |
 | drawing | verb |  | draw + **ing** |
 | meaning | noun |  | mean + **ing** |
 | hanging | noun |  | hang + **ing** |
@@ -142,6 +168,52 @@
 | willing | adj |  | will + **ing** |
 | wilting | verb |  | wilt + **ing** |
 | yelping | verb |  | yelp + **ing** |
+| writing | verb |  | writ + **ing** |
+| fencing | noun |  | fenc + **ing** |
+| amazing | verb |  | amaz + **ing** |
+| driving | verb |  | driv + **ing** |
+| wedding | noun |  | wedd + **ing** |
+| dancing | noun |  | danc + **ing** |
+| rigging | noun |  | rigg + **ing** |
+| bathing | noun |  | bath + **ing** |
+| running | verb |  | runn + **ing** |
+| cutting | noun |  | cutt + **ing** |
+| dowsing | noun |  | dows + **ing** |
+| putting | verb |  | putt + **ing** |
+| shaping | verb |  | shap + **ing** |
+| serving | noun |  | serv + **ing** |
+| banning | noun |  | bann + **ing** |
+| whiting | noun |  | whit + **ing** |
+| lodging | verb |  | lodg + **ing** |
+| bedding | noun |  | bedd + **ing** |
+| gliding | noun |  | glid + **ing** |
+| sitting | verb |  | sitt + **ing** |
+| cycling | verb |  | cycl + **ing** |
+| padding | noun |  | padd + **ing** |
+| smoking | verb |  | smok + **ing** |
+| shining | adj |  | shin + **ing** |
+| begging | verb |  | begg + **ing** |
+| warring | noun |  | warr + **ing** |
+| seizing | verb |  | seiz + **ing** |
+| rubbing | verb |  | rubb + **ing** |
+| voicing | verb |  | voic + **ing** |
+| tasting | verb |  | tast + **ing** |
+| raising | verb |  | rais + **ing** |
+| legging | noun |  | legg + **ing** |
+| topping | verb |  | topp + **ing** |
+| purging | verb |  | purg + **ing** |
+| amusing | verb |  | amus + **ing** |
+| glaring | adj |  | glar + **ing** |
+| bracing | verb |  | brac + **ing** |
+| teasing | verb |  | teas + **ing** |
+| choking | noun |  | chok + **ing** |
+| rotting | verb |  | rott + **ing** |
+| heaving | verb |  | heav + **ing** |
+| pruning | noun |  | prun + **ing** |
+| lapping | noun |  | lapp + **ing** |
+| plating | noun |  | plat + **ing** |
+| staging | verb |  | stag + **ing** |
+| cupping | noun |  | cupp + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |
@@ -232,6 +304,34 @@
 | unending | adj |  | un + end + **ing** |
 | unseeing | adj |  | un + see + **ing** |
 | wavering | adj |  | waver + **ing** |
+| twinning |  |  | twinn + **ing** |
+| kindling | noun |  | kindl + **ing** |
+| handling | noun |  | handl + **ing** |
+| alluring | adj |  | allur + **ing** |
+| clothing | verb |  | cloth + **ing** |
+| pleasing | adj |  | pleas + **ing** |
+| shipping | noun |  | shipp + **ing** |
+| knitting | verb |  | knitt + **ing** |
+| wrapping | noun |  | wrapp + **ing** |
+| shopping | verb |  | shopp + **ing** |
+| freezing | adj |  | freez + **ing** |
+| juggling | noun |  | juggl + **ing** |
+| cladding | noun |  | cladd + **ing** |
+| dropping | verb |  | dropp + **ing** |
+| dragging | adj |  | dragg + **ing** |
+| dazzling | verb |  | dazzl + **ing** |
+| coupling | noun |  | coupl + **ing** |
+| clipping | verb |  | clipp + **ing** |
+| emerging | adj |  | emerg + **ing** |
+| shitting | noun |  | shitt + **ing** |
+| stunning | noun |  | stunn + **ing** |
+| rustling | verb |  | rustl + **ing** |
+| clapping | adj |  | clapp + **ing** |
+| babbling | adj |  | babbl + **ing** |
+| scraping | noun |  | scrap + **ing** |
+| fondling | verb |  | fondl + **ing** |
+| dawdling | noun |  | dawdl + **ing** |
+| stirring | adj |  | stirr + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
 | belonging | noun |  | belong + **ing** |
@@ -294,6 +394,17 @@
 | uplifting | adj |  | up + lift + **ing** |
 | withering | adj |  | wither + **ing** |
 | farseeing | adj |  | farsee + **ing** |
+| computing | noun |  | comput + **ing** |
+| sparkling | verb |  | sparkl + **ing** |
+| crackling | adj |  | crackl + **ing** |
+| breathing | noun |  | breath + **ing** |
+| whistling | noun |  | whistl + **ing** |
+| welcoming | noun |  | welcom + **ing** |
+| twinkling | noun |  | twinkl + **ing** |
+| scrubbing | verb |  | scrubb + **ing** |
+| wheedling | verb |  | wheedl + **ing** |
+| believing | verb |  | believ + **ing** |
+| messaging | noun |  | messag + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
@@ -342,6 +453,9 @@
 | upstanding | adj |  | up + stand + **ing** |
 | worryingly | adv |  | worry + **ing** + ly |
 | yieldingly | adv |  | yield + **ing** + ly |
+| foreboding | noun |  | fore + bod + **ing** |
+| forbidding | adj |  | forbidd + **ing** |
+| increasing | verb |  | increas + **ing** |
 | questioning | noun |  | question + **ing** |
 | overweening | adj |  | overween + **ing** |
 | unaffecting | adj |  | unaffect + **ing** |
@@ -383,6 +497,14 @@
 | woodworking | noun |  | wood + work + **ing** |
 | shoplifting | noun |  | shoplift + **ing** |
 | cornhusking | noun |  | cornhusk + **ing** |
+| advertising |  |  | advertis + **ing** |
+| frustrating | adj |  | frustrat + **ing** |
+| infuriating | adj |  | infuriat + **ing** |
+| captivating | adj |  | captivat + **ing** |
+| parachuting | noun |  | parachut + **ing** |
+| warehousing | noun |  | warehous + **ing** |
+| roleplaying | verb |  | roleplay + **ing** |
+| caravanning | noun |  | caravann + **ing** |
 | forestalling | noun |  | forestall + **ing** |
 | bewitchingly | adv |  | be + witch + **ing** + ly |
 | despairingly | adv |  | despair + **ing** + ly |
@@ -401,6 +523,10 @@
 | unthinkingly | adv |  | un + think + **ing** + ly |
 | freewheeling | adj |  | free + wheel + **ing** |
 | woodgraining | verb |  | woodgrain + **ing** |
+| illuminating | adj |  | illuminat + **ing** |
+| exhilarating | verb |  | exhilarat + **ing** |
+| conveyancing | noun |  | conveyanc + **ing** |
+| asphyxiating | adj |  | asphyxiat + **ing** |
 | foreshadowing | noun |  | foreshadow + **ing** |
 | disconcerting | adj |  | disconcert + **ing** |
 | understanding | adj |  | understand + **ing** |
@@ -419,6 +545,14 @@
 | unfalteringly | adv |  | un + falter + **ing** + ly |
 | unquestioning | adj |  | un + question + **ing** |
 | unthreatening | adj |  | un + threat + en + **ing** |
+| accommodating |  |  | accommodat + **ing** |
+| weightlifting | verb |  | weightlift + **ing** |
+| incriminating | adj |  | incriminat + **ing** |
+| scintillating | verb |  | scintillat + **ing** |
+| communicating | verb |  | communicat + **ing** |
+| housecleaning | verb |  | houseclean + **ing** |
+| merchandising | noun |  | merchandis + **ing** |
+| tranquilizing | adj |  | tranquiliz + **ing** |
 | disgustingness | noun |  | dis + gust + **ing** + ness |
 | embarrassingly | adv |  | embarrass + **ing** + ly |
 | entertainingly | adv |  | entertain + **ing** + ly |

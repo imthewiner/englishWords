@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| caring | adj |  | **car** + ing |
 | careless | adj |  | **care** + less |
 | aftercare | noun |  | after + **care** |
 | carelessly | adv |  | **care** + less + ly |

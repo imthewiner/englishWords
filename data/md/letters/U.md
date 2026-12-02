@@ -31,12 +31,15 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 
 - [ubiquitous](ubiquitous.md) — 
 - [ug](ug.md) — 
+- [ugly](ugly.root.md) — 
 - [ulcer](ulcer.md) — 
 - [ulterior](ulterior.md) — 
 - [ultimate](ultimate.md) — 
 - [ultrasonic](ultrasonic.md) — 
 - [ulus](ulus.root.md) — 
 - [um](um.root.md) — 
+- [umbel](umbel.root.md) — 
+- [umbra](umbra.root.md) — 
 - [umbrage](umbrage.md) — 
 - [umbrella](umbrella.md) — 
 - [ump](ump.md) — 
@@ -110,12 +113,15 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [understate](understate.md) — 
 - [understood](understood.md) — 
 - [undeserved](undeserved.md) — 
+- [undesirable](undesirable.root.md) — 
 - [undiplomatic](undiplomatic.md) — 
 - [undisputed](undisputed.md) — 
 - [undo](undo.md) — 
 - [undoubted](undoubted.md) — 
 - [undramatic](undramatic.md) — 
+- [undulate](undulate.root.md) — 
 - [undutiful](undutiful.md) — 
+- [uneasy](uneasy.root.md) — 
 - [unemotional](unemotional.md) — 
 - [unending](unending.md) — 
 - [unequal](unequal.md) — 
@@ -146,6 +152,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [ungrasp](ungrasp.md) — 
 - [ungrateful](ungrateful.md) — 
 - [ungrudging](ungrudging.md) — 
+- [unhappy](unhappy.root.md) — 
 - [unharmonious](unharmonious.md) — 
 - [unhealthful](unhealthful.md) — 
 - [unhelpful](unhelpful.md) — 
@@ -219,6 +226,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unrestrained](unrestrained.md) — 
 - [unrighteous](unrighteous.md) — 
 - [unromantic](unromantic.md) — 
+- [unsatisfactory](unsatisfactory.root.md) — 
 - [unsaturated](unsaturated.md) — 
 - [unscientific](unscientific.md) — 
 - [unscrupulous](unscrupulous.md) — 
@@ -233,6 +241,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unsparing](unsparing.md) — 
 - [unsporting](unsporting.md) — 
 - [unstable](unstable.md) — 
+- [unsteady](unsteady.root.md) — 
 - [unstinting](unstinting.md) — 
 - [unsubstantial](unsubstantial.md) — 
 - [unsuitable](unsuitable.md) — 
@@ -243,18 +252,21 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unthaw](unthaw.md) — 
 - [unthinking](unthinking.md) — 
 - [unthoughtful](unthoughtful.md) — 
+- [untidy](untidy.root.md) — 
 - [untruthful](untruthful.md) — 
 - [untypical](untypical.md) — 
 - [unuseful](unuseful.md) — 
 - [unusual](unusual.md) — 
 - [unvaried](unvaried.md) — 
 - [unwanted](unwanted.md) — 
+- [unwary](unwary.root.md) — 
 - [unwavering](unwavering.md) — 
 - [unwell](unwell.md) — 
 - [unwholesome](unwholesome.md) — 
 - [unwise](unwise.md) — 
 - [unwitting](unwitting.md) — 
 - [unwonted](unwonted.md) — 
+- [unworthy](unworthy.root.md) — 
 - [unyielding](unyielding.md) — 
 - [upbraid](upbraid.md) — 
 - [upbring](upbring.md) — 
@@ -282,6 +294,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [urethro](urethro.md) — 
 - [urgy](urgy.md) — 
 - [urinary](urinary.md) — 
+- [urine](urine.root.md) — 
 - [uro](uro.root.md) — 
 - [urobilin](urobilin.md) — 
 - [usable](usable.md) — 
@@ -290,6 +303,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [used](used.md) — 
 - [useful](useful.md) — 
 - [useless](useless.md) — 
+- [user](user.root.md) — 
 - [usher](usher.md) — 
 - [usual](usual.md) — 
 - [usurious](usurious.md) — 
@@ -298,6 +312,8 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [utile](utile.md) — 
 - [utilisation](utilisation.md) — 
 - [utilization](utilization.md) — 
+- [utilize](utilize.root.md) — 
 - [utter](utter.md) — 
 - [utterable](utterable.md) — 
+- [uvea](uvea.root.md) — 
 - [uxorious](uxorious.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | hemin | noun |  | hem + **in** |
 | mucin | noun |  | muc + **in** |
 | herein | adv |  | here + **in** |
+| nubbin | noun |  | nubb + **in** |
+| fibrin | noun |  | fibr + **in** |
 | saponin | noun |  | sapon + **in** |
 | relaxin | noun |  | relax + **in** |
 | hematin | noun |  | hemat + **in** |
@@ -25,6 +27,7 @@
 | thrombin | noun |  | thromb + **in** |
 | chondrin | noun |  | chondr + **in** |
 | reinvent | verb |  | re + **in** + vent |
+| secretin | noun |  | secret + **in** |
 | amygdalin | noun |  | amygdal + **in** |
 | bilirubin | noun |  | bili + rub + **in** |
 | hematinic | adj |  | hemat + **in** + ic |

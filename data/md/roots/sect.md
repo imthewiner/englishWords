@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sectary | noun |  | **sect** + ary |
 | transect | verb |  | tran + **sect** |
 | intersect | verb |  | inter + **sect** |
 | sectarian | noun |  | **sect** + arian |

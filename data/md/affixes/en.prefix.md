@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（72）
+## 相关单词（75）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -75,6 +75,7 @@
 | enfranchise | verb |  | **en** + franchise |
 | engrossment | noun |  | **en** + gross + ment |
 | enlargement | noun |  | **en** + large + ment |
+| encapsulate | verb |  | **en** + capsul + ate |
 | encirclement | noun |  | **en** + circle + ment |
 | endangerment | noun |  | **en** + danger + ment |
 | enfeeblement | noun |  | **en** + feeble + ment |
@@ -84,6 +85,8 @@
 | entrancement | noun |  | **en** + trance + ment |
 | entrenchment | noun |  | **en** + trench + ment |
 | parenthetical | adj |  | par + **en** + thetical |
+| encapsulation | noun |  | **en** + capsul + ation |
+| enculturation | noun |  | **en** + cultur + ation |
 | enfranchisement | noun |  | **en** + franchise + ment |
 
 ## 证据原文

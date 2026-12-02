@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ably |  |  | **ab** + ly |
 | ableism |  |  | **able** + ism |
 | manageableness | noun |  | man + age + **able** + ness |
 | laudableness | noun |  | laud + **able** + ness |

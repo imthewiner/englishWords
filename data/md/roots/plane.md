@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| planar | adj |  | **plan** + ar |
+| planer | noun |  | **plan** + er |
 | deplane | verb |  | de + **plane** |
 | emplane | verb |  | em + **plane** |
 | midplane | noun |  | mid + **plane** |
@@ -21,6 +23,7 @@
 | gyroplane | noun |  | gyro + **plane** |
 | planeness | noun |  | **plane** + ness |
 | aeroplane | verb |  | aero + **plane** |
+| planation | noun |  | **plan** + ation |
 
 ## 证据原文
 

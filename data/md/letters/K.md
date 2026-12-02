@@ -35,6 +35,7 @@
 - [kaolin](kaolin.md) — 
 - [karyo](karyo.md) — 
 - [karyocyte](karyocyte.md) — 
+- [karyon](karyon.root.md) — 
 - [keel](keel.md) — 
 - [keen](keen.md) — 
 - [keep](keep.md) — 
@@ -50,6 +51,7 @@
 - [kerb](kerb.md) — 
 - [kern](kern.md) — 
 - [ketoacid](ketoacid.md) — 
+- [ketone](ketone.root.md) — 
 - [kettle](kettle.md) — 
 - [key](key.md) — 
 - [keyboard](keyboard.md) — 
@@ -104,4 +106,5 @@
 - [knowledgeable](knowledgeable.md) — 
 - [known](known.md) — 
 - [knuckle](knuckle.md) — 
+- [kookaburra](kookaburra.root.md) — 
 - [kymo](kymo.root.md) — 

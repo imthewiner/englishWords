@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| animator | noun |  | **animat** + or |
 | reanimate | verb |  | re + **animate** |
 | inanimate | adj |  | in + **animate** |
+| animatism | noun |  | **animat** + ism |
 | animateness | noun |  | **animate** + ness |
 | inanimateness | noun |  | in + **animate** + ness |
 

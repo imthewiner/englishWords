@@ -32,6 +32,7 @@
 
 - [eager](eager.md) — 
 - [ear](ear.md) — 
+- [eared](eared.root.md) — 
 - [earl](earl.md) — 
 - [early](early.md) — 
 - [earned](earned.md) — 
@@ -71,6 +72,7 @@
 - [economical](economical.md) — 
 - [economics](economics.md) — 
 - [economist](economist.md) — 
+- [economy](economy.root.md) — 
 - [ecstatic](ecstatic.md) — 
 - [ectasia](ectasia.md) — 
 - [ectasis](ectasis.md) — 
@@ -91,6 +93,7 @@
 - [education](education.md) — 
 - [educational](educational.md) — 
 - [eel](eel.md) — 
+- [eerie](eerie.root.md) — 
 - [effect](effect.md) — 
 - [effective](effective.md) — 
 - [effectual](effectual.md) — 
@@ -100,6 +103,7 @@
 - [efficacious](efficacious.md) — 
 - [efficiency](efficiency.md) — 
 - [efficient](efficient.md) — 
+- [effloresce](effloresce.root.md) — 
 - [effort](effort.md) — 
 - [effortful](effortful.md) — 
 - [effortless](effortless.md) — 
@@ -129,6 +133,7 @@
 - [electroencephalograph](electroencephalograph.md) — 
 - [electron](electron.md) — 
 - [electronic](electronic.md) — 
+- [electronics](electronics.root.md) — 
 - [electrophoresis](electrophoresis.md) — 
 - [electrostatic](electrostatic.md) — 
 - [elegant](elegant.md) — 
@@ -146,6 +151,7 @@
 - [eloquent](eloquent.md) — 
 - [else](else.md) — 
 - [elusive](elusive.md) — 
+- [emancipate](emancipate.root.md) — 
 - [emancipation](emancipation.md) — 
 - [embalm](embalm.md) — 
 - [embank](embank.md) — 
@@ -169,7 +175,9 @@
 - [embroid](embroid.md) — 
 - [embroider](embroider.md) — 
 - [embroil](embroil.md) — 
+- [embryology](embryology.root.md) — 
 - [emend](emend.md) — 
+- [emerge](emerge.root.md) — 
 - [eminent](eminent.md) — 
 - [emir](emir.md) — 
 - [emissive](emissive.md) — 
@@ -188,6 +196,7 @@
 - [employable](employable.md) — 
 - [employed](employed.md) — 
 - [empower](empower.md) — 
+- [empty](empty.root.md) — 
 - [emulous](emulous.md) — 
 - [emulsification](emulsification.md) — 
 - [enable](enable.md) — 
@@ -216,6 +225,7 @@
 - [encroach](encroach.md) — 
 - [encrypt](encrypt.md) — 
 - [encumbered](encumbered.md) — 
+- [encyclopedia](encyclopedia.root.md) — 
 - [encyst](encyst.md) — 
 - [end](end.root.md) — 
 - [endanger](endanger.md) — 
@@ -232,9 +242,11 @@
 - [endow](endow.md) — 
 - [endowed](endowed.md) — 
 - [endurable](endurable.md) — 
+- [endure](endure.root.md) — 
 - [enduring](enduring.md) — 
 - [energetic](energetic.md) — 
 - [energetically](energetically.md) — 
+- [energise](energise.root.md) — 
 - [enfeeble](enfeeble.md) — 
 - [enfeoff](enfeoff.md) — 
 - [enforce](enforce.md) — 
@@ -285,6 +297,7 @@
 - [enterprising](enterprising.md) — 
 - [entertain](entertain.md) — 
 - [entertaining](entertaining.md) — 
+- [entertainment](entertainment.root.md) — 
 - [enthrall](enthrall.md) — 
 - [enthralling](enthralling.md) — 
 - [enthrone](enthrone.md) — 
@@ -295,6 +308,7 @@
 - [ento](ento.md) — 
 - [entomb](entomb.md) — 
 - [entomo](entomo.root.md) — 
+- [entomology](entomology.root.md) — 
 - [entrance](entrance.md) — 
 - [entrant](entrant.md) — 
 - [entrap](entrap.md) — 
@@ -304,6 +318,7 @@
 - [entrepreneur](entrepreneur.md) — 
 - [entropic](entropic.md) — 
 - [entry](entry.md) — 
+- [enviable](enviable.root.md) — 
 - [envious](envious.md) — 
 - [environ](environ.md) — 
 - [environment](environment.md) — 
@@ -316,16 +331,19 @@
 - [ephemeral](ephemeral.md) — 
 - [epi](epi.root.md) — 
 - [epicurean](epicurean.md) — 
+- [epidemiology](epidemiology.root.md) — 
 - [epigraph](epigraph.md) — 
 - [epileptic](epileptic.md) — 
 - [epinephrine](epinephrine.md) — 
 - [epiphyte](epiphyte.md) — 
 - [episio](episio.md) — 
 - [episodic](episodic.md) — 
+- [epistemology](epistemology.root.md) — 
 - [epithelium](epithelium.md) — 
 - [eponym](eponym.md) — 
 - [equal](equal.md) — 
 - [equaled](equaled.md) — 
+- [equalize](equalize.root.md) — 
 - [equalized](equalized.md) — 
 - [equalled](equalled.md) — 
 - [equate](equate.md) — 
@@ -336,6 +354,7 @@
 - [equivalence](equivalence.md) — 
 - [equivalent](equivalent.md) — 
 - [equivocal](equivocal.md) — 
+- [erase](erase.root.md) — 
 - [erastia](erastia.md) — 
 - [erasty](erasty.md) — 
 - [erect](erect.md) — 
@@ -383,6 +402,7 @@
 - [estrange](estrange.md) — 
 - [estrogen](estrogen.md) — 
 - [estrous](estrous.md) — 
+- [estuary](estuary.root.md) — 
 - [etch](etch.md) — 
 - [eternal](eternal.md) — 
 - [ethane](ethane.md) — 
@@ -396,15 +416,20 @@
 - [ethnography](ethnography.md) — 
 - [etho](etho.md) — 
 - [ethylene](ethylene.md) — 
+- [etiology](etiology.root.md) — 
+- [etymology](etymology.root.md) — 
 - [eugenic](eugenic.md) — 
+- [eulogy](eulogy.root.md) — 
 - [euphemistic](euphemistic.md) — 
 - [euphonic](euphonic.md) — 
+- [euphony](euphony.root.md) — 
 - [evac](evac.md) — 
 - [evaluate](evaluate.md) — 
 - [evaluation](evaluation.md) — 
 - [evangel](evangel.md) — 
 - [evangelic](evangelic.md) — 
 - [evangelist](evangelist.md) — 
+- [evaporate](evaporate.root.md) — 
 - [evasive](evasive.md) — 
 - [even](even.md) — 
 - [evenhanded](evenhanded.md) — 
@@ -417,12 +442,14 @@
 - [evermore](evermore.md) — 
 - [everyday](everyday.md) — 
 - [evident](evident.md) — 
+- [evidenti](evidenti.stem.md) — 
 - [evil](evil.md) — 
 - [evolution](evolution.md) — 
 - [exacting](exacting.md) — 
 - [exactitude](exactitude.md) — 
 - [exaggerated](exaggerated.md) — 
 - [exalt](exalt.md) — 
+- [examination](examination.root.md) — 
 - [examine](examine.md) — 
 - [example](example.md) — 
 - [exampled](exampled.md) — 
@@ -446,8 +473,10 @@
 - [exciting](exciting.md) — 
 - [exclusive](exclusive.md) — 
 - [excruciating](excruciating.md) — 
+- [exculpate](exculpate.root.md) — 
 - [excursion](excursion.md) — 
 - [excused](excused.md) — 
+- [execute](execute.root.md) — 
 - [execution](execution.md) — 
 - [exempt](exempt.md) — 
 - [exert](exert.md) — 
@@ -458,6 +487,7 @@
 - [exhaustive](exhaustive.md) — 
 - [exhibit](exhibit.md) — 
 - [exhibition](exhibition.md) — 
+- [exhilarate](exhilarate.root.md) — 
 - [exhort](exhort.md) — 
 - [exilic](exilic.md) — 
 - [exist](exist.md) — 
@@ -465,6 +495,8 @@
 - [existent](existent.md) — 
 - [existential](existential.md) — 
 - [exo](exo.root.md) — 
+- [exogamy](exogamy.root.md) — 
+- [exonerate](exonerate.root.md) — 
 - [exorable](exorable.md) — 
 - [exorbitant](exorbitant.md) — 
 - [exotic](exotic.md) — 
@@ -474,6 +506,7 @@
 - [expect](expect.md) — 
 - [expectant](expectant.md) — 
 - [expected](expected.md) — 
+- [expectorate](expectorate.root.md) — 
 - [expedient](expedient.md) — 
 - [expedition](expedition.md) — 
 - [expeditious](expeditious.md) — 
@@ -486,6 +519,7 @@
 - [experimental](experimental.md) — 
 - [expert](expert.md) — 
 - [expiable](expiable.md) — 
+- [expire](expire.root.md) — 
 - [expired](expired.md) — 
 - [explain](explain.md) — 
 - [explained](explained.md) — 
@@ -497,6 +531,7 @@
 - [exploited](exploited.md) — 
 - [explorative](explorative.md) — 
 - [exploratory](exploratory.md) — 
+- [explore](explore.root.md) — 
 - [explored](explored.md) — 
 - [explosive](explosive.md) — 
 - [exponent](exponent.md) — 
@@ -527,18 +562,22 @@
 - [exterior](exterior.md) — 
 - [exterminable](exterminable.md) — 
 - [external](external.md) — 
+- [extinguish](extinguish.root.md) — 
 - [extirp](extirp.md) — 
 - [extirpable](extirpable.md) — 
 - [extol](extol.md) — 
 - [extort](extort.md) — 
 - [extortion](extortion.md) — 
 - [extortionate](extortionate.md) — 
+- [extr](extr.stem.md) — 
 - [extra](extra.md) — 
 - [extract](extract.md) — 
 - [extraneous](extraneous.md) — 
+- [extraordinary](extraordinary.root.md) — 
 - [extravagant](extravagant.md) — 
 - [extravert](extravert.md) — 
 - [extreme](extreme.md) — 
+- [extricate](extricate.root.md) — 
 - [extrospect](extrospect.md) — 
 - [extrovert](extrovert.md) — 
 - [exuberant](exuberant.md) — 

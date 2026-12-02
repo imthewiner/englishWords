@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| chlorinity | noun |  | **chlorin** + ity |
+| dechlorinate | verb |  | de + **chlorin** + ate |
 | radiochlorine | noun |  | radio + **chlorine** |
 
 ## 证据原文

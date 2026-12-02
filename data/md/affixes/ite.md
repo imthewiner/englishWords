@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（45）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | gunite | noun |  | gun + **ite** |
 | barite | noun |  | bar + **ite** |
 | pyrite | noun |  | pyr + **ite** |
+| somite | noun |  | som + **ite** |
 | cordite | noun |  | cord + **ite** |
 | biotite | noun |  | biot + **ite** |
 | kernite | noun |  | kern + **ite** |
@@ -31,6 +32,7 @@
 | hematite | noun |  | hemat + **ite** |
 | stannite | noun |  | stann + **ite** |
 | siderite | noun |  | sider + **ite** |
+| fluorite | noun |  | fluor + **ite** |
 | socialite | noun |  | social + **ite** |
 | bentonite | noun |  | benton + **ite** |
 | aragonite | noun |  | aragon + **ite** |
@@ -55,6 +57,7 @@
 | wolframite | noun |  | wolfram + **ite** |
 | hausmannite | noun |  | hausmann + **ite** |
 | suburbanite | noun |  | sub + urban + **ite** |
+| crystallite | noun |  | crystall + **ite** |
 | strontianite | noun |  | strontian + **ite** |
 | wollastonite | noun |  | wollaston + **ite** |
 | micrometeorite | noun |  | micro + meteor + **ite** |

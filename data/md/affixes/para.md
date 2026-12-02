@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（25）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| parotid | adj |  | **par** + ot + id |
 | parasail | noun |  | **para** + sail |
 | paranasal | adj |  | **para** + nasal |
 | parafovea | noun |  | **para** + fovea |

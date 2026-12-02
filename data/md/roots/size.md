@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sized | adj |  | **siz** + ed |
 | resize | verb |  | re + **size** |
 | outsize | noun |  | out + **size** |
 | oversize | adj |  | over + **size** |

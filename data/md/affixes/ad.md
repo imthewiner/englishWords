@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（36）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,15 +29,19 @@
 | adjust |  |  | **ad** + just |
 | adverb |  |  | **ad** + verb |
 | apiece | adv |  | **a** + piece |
+| append | verb |  | **ap** + pend |
+| azonic | adj |  | **a** + zon + ic |
 | attract | v. | 吸引 | **at** + tract |
 | regular | adj. | 规则的；常规的 | reg + ul + **ar** |
 | acronym |  |  | **ac** + r + onym |
 | aphasia | noun |  | **a** + phasia |
 | adaxial |  |  | **ad** + axial |
+| achylia |  |  | **a** + chyl + ia |
 | apterous | adj |  | **a** + pterous |
 | adequate |  |  | **ad** + equate |
 | peekaboo | noun |  | peek + **a** + boo |
 | workaday | adj |  | work + **a** + day |
+| achromia |  |  | **a** + chrom + ia |
 | assembler | noun |  | **as** + sem + bl + er |
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | admixture |  |  | **ad** + mixture |
@@ -52,7 +56,9 @@
 | adjustable |  |  | **ad** + just + able |
 | adverbially |  |  | **ad** + verb + ial + ly |
 | atopognosia | noun |  | **a** + topo + gnosia |
+| agranulosis |  |  | **a** + granul + osis |
 | adequateness |  |  | **ad** + equate + ness |
+| agranulocytosis |  |  | **a** + granulocyt + osis |
 
 ## 证据原文
 

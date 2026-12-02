@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | abase |  |  | a + **base** |
+| based | adj |  | **bas** + ed |
 | debase | verb |  | de + **base** |
 | basely | adv |  | **base** + ly |
 | surbase | noun |  | sur + **base** |

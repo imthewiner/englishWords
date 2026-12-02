@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,11 +18,16 @@
 | adenine |  |  | aden + **ine** |
 | heroine | noun |  | hero + **ine** |
 | cocaine | noun |  | coca + **ine** |
+| imagine | verb |  | imag + **ine** |
 | sepaline | adj |  | sepal + **ine** |
+| alkaline | adj |  | alkal + **ine** |
+| figurine | noun |  | figur + **ine** |
+| fluorine | noun |  | fluor + **ine** |
 | hydrazine | noun |  | hydr + az + **ine** |
 | saturnine | adj |  | saturn + **ine** |
 | nectarine | noun |  | nectar + **ine** |
 | argentine | adj |  | argent + **ine** |
+| estuarine | adj |  | estuar + **ine** |
 | amygdaline | noun |  | amygdal + **ine** |
 | adrenaline |  |  | adrenal + **ine** |
 | adamantine |  |  | adamant + **ine** |
@@ -31,6 +36,7 @@
 | serpentine | adj |  | serpent + **ine** |
 | amaranthine | noun |  | amaranth + **ine** |
 | amethystine | adj |  | amethyst + **ine** |
+| crystalline | noun |  | crystall + **ine** |
 | labyrinthine | adj |  | labyrinth + **ine** |
 | fluoresceine | noun |  | fluoresce + **ine** |
 | noradrenaline | noun |  | nor + adrenal + **ine** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | fivefold | adj |  | five + **fold** |
 | fourfold | adj |  | four + **fold** |
 | ninefold | adj |  | nine + **fold** |
+| manifold | adv |  | mani + **fold** |
 | sevenfold | adj |  | seven + **fold** |
 | threefold | adj |  | three + **fold** |
 | eightfold | adj |  | eight + **fold** |

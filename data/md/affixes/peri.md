@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | perirhinal | adj |  | **peri** + rhinal |
 | perithecium | noun |  | **peri** + thecium |
 | pericardial | adj |  | **peri** + cardial |
+| periodontics | noun |  | **peri** + odont + ics |
 | periarteritis | noun |  | **peri** + arteritis |
 
 ## 证据原文

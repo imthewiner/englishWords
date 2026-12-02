@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | animalise | verb |  | **animal** + ise |
 | animality | noun |  | **animal** + ity |
+| animalize | verb |  | **animal** + ize |
 | animalcule | noun |  | **animal** + cule |
 | animalistic | adj |  | **animal** + istic |
 

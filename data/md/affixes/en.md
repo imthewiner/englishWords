@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（78）
+## 相关单词（91）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,9 @@
 | ashen | verb |  | ash + **en** |
 | oaten | adj |  | oat + **en** |
 | oaken | adj |  | oak + **en** |
+| ripen | verb |  | rip + **en** |
+| linen | noun |  | lin + **en** |
+| widen | verb |  | wid + **en** |
 | wooden | adj |  | wood + **en** |
 | silken | adj |  | silk + **en** |
 | harden | verb |  | hard + **en** |
@@ -44,6 +47,13 @@
 | hempen | adj |  | hemp + **en** |
 | linden | adj |  | lind + **en** |
 | neaten | verb |  | neat + **en** |
+| driven | verb |  | driv + **en** |
+| rotten | adj |  | rott + **en** |
+| hasten | verb |  | hast + **en** |
+| redden | verb |  | redd + **en** |
+| whiten | verb |  | whit + **en** |
+| sadden | verb |  | sadd + **en** |
+| fatten | verb |  | fatt + **en** |
 | harshen | verb |  | harsh + **en** |
 | quicken | verb |  | quick + **en** |
 | steepen | verb |  | steep + **en** |
@@ -67,6 +77,9 @@
 | toughen | verb |  | tough + **en** |
 | earthen | verb |  | earth + **en** |
 | hearten | verb |  | heart + **en** |
+| flatten | verb |  | flatt + **en** |
+| gladden | verb |  | gladd + **en** |
+| coarsen | verb |  | coars + **en** |
 | christen | verb |  | christ + **en** |
 | frighten | verb |  | fright + **en** |
 | smoothen | verb |  | smooth + **en** |

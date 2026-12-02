@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ornithopod | noun |  | **ornitho** + pod |
+| ornithosis | noun |  | **ornith** + osis |
 | ornithology | noun |  | **ornitho** + logy |
 | ornithopter | noun |  | **ornitho** + pter |
 

@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | potful | noun |  | **pot** + ful |
 | potman | noun |  | **pot** + man |
+| potter | noun |  | **pott** + er |
+| potted | verb |  | **pott** + ed |
+| pottery | noun |  | **pott** + ery |
+| pottage | noun |  | **pott** + age |
 
 ## 证据原文
 

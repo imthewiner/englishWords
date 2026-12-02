@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| crier | noun |  | **cri** + er |
 | outcry | noun |  | out + **cry** |
 | crying | adj |  | **cry** + ing |
 | cryesthesia | noun |  | **cry** + esthesia |

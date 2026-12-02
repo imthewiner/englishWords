@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | opalescent | adj |  | opal + **escent** |
 | pearlescent | adj |  | pearl + **escent** |
+| alkalescent | adj |  | alkal + **escent** |
 
 ## 证据原文
 

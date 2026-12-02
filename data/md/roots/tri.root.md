@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | tripod | noun |  | **tri** + pod |
 | trilogy | noun |  | **tri** + logy |
 | triennial | adj |  | **tri** + ennial |
+| ununtrium | noun |  | un + un + **tr** + ium |
 
 ## 证据原文
 

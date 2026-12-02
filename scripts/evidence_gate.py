@@ -172,9 +172,20 @@ def ancestor_guard(con, entry_id: str, text: str, pieces: list[dict] | None = No
 
     规则：词根表面若在 etymology_en 里**作为独立整词出现、且没有连字符形式**，
     判为整词祖先，不得作词根（`abandon → a + bandon`，bandon 是法语整词，不是词根）。
+
+    DXK-77（2026-12-02）例外：条目 provenance 为 derived_base / stem_variant 时放行——
+    这类词基本身是自由词（imagine/crystal/educate），作派生基底是正当用途，
+    不是把整词残片当词根。`mon`/`poly`/`ner` 这类截断没有 provenance 标记，仍拦。
     """
     if not entry_id or not text:
         return False, "无词根或无原文"
+    row = con.execute("select coalesce(extra_json,'') from entries where id=?", (entry_id,)).fetchone()
+    try:
+        prov = json.loads(row[0] or "{}").get("provenance") if row else ""
+    except Exception:
+        prov = ""
+    if prov in ("derived_base", "stem_variant"):
+        return False, "派生词基/词干变体（provenance=%s），非整词祖先" % prov
     forms = forms_of(con, entry_id)
     L = "a-z\u00c0-\u024f\u0101-\u017f"
     low = text.lower()

@@ -1,0 +1,23 @@
+# 词根 depreciate
+
+>   — 
+
+## 词源
+
+
+
+## 演变链
+
+
+## 相关单词（3）
+
+| 单词 | 词性 | 释义 | 拆解 |
+| --- | --- | --- | --- |
+| depreciator | noun |  | **depreciat** + or |
+| depreciatory | adj |  | **depreciat** + ory |
+| depreciative | noun |  | **depreciat** + ive |
+
+## 证据原文
+
+> （未抓取到）
+

@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| inclined | adj |  | **inclin** + ed |
 | disincline | verb |  | dis + **incline** |
+| inclination | noun |  | **inclin** + ation |
+| inclinometer | noun |  | **inclin** + o + meter |
 
 ## 证据原文
 

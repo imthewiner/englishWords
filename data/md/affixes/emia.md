@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,14 @@
 | acidemia |  |  | acid + **emia** |
 | lipidemia | noun |  | lipid + **emia** |
 | hyperemia | noun |  | hyper + **emia** |
+| ketonemia | noun |  | keton + **emia** |
+| alkalemia | noun |  | alkal + **emia** |
 | lipoidemia | noun |  | lipoid + **emia** |
 | bacteremia | noun |  | bacter + **emia** |
+| acetonemia |  |  | aceton + **emia** |
 | bacteriemia | noun |  | bacteri + **emia** |
+| tyrosinemia | noun |  | tyrosin + **emia** |
+| carotenemia | noun |  | caroten + **emia** |
 | hypocalcemia | noun |  | hypo + calc + **emia** |
 | hyponatremia | noun |  | hypo + natr + **emia** |
 | hyperlipoidemia | noun |  | hyper + lipoid + **emia** |

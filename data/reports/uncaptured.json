@@ -1,55 +1,53 @@
 {
-  "generated_at": "2026-12-02 09:08:08",
+  "generated_at": "2026-12-02 11:25:01",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 17885,
-  "candidates": 50366,
+  "words_published": 20447,
+  "candidates": 47804,
   "categories": {
     "no_etymology": 14704,
-    "etymology_junk": 3359,
-    "no_morpheme": 104,
-    "structure_fail": 4199,
-    "dp_only": 27748
+    "etymology_junk": 2821,
+    "no_morpheme": 101,
+    "structure_fail": 4166,
+    "dp_only": 25782
   },
-  "coverage_pct": 26.2,
+  "coverage_pct": 29.96,
   "sub": {
     "dp_only": {
-      "dp_residue": 20604,
-      "dp_zero_struct_fail": 5539,
-      "dp_zero_struct_pass": 549,
-      "dp_zero_no_root": 529,
-      "compound_policy": 527
+      "dp_residue": 19043,
+      "dp_zero_struct_fail": 5202,
+      "compound_policy": 524,
+      "dp_zero_no_root": 508,
+      "dp_zero_struct_pass": 505
     },
     "no_etymology": {
       "no_research_row": 14512,
       "empty_etymology": 192
     },
     "etymology_junk": {
-      "dp_no_usable_split": 1896,
-      "dp_all_parts": 1463
+      "dp_no_usable_split": 1458,
+      "dp_all_parts": 1363
     },
     "no_morpheme": {
       "compose": 69,
-      "template": 35
+      "template": 32
     },
     "no_morpheme_missing": {
-      "1": 98,
-      "2": 6
+      "1": 97,
+      "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3940,
+    "复合型（政策：不进 words）": 3908,
     "无 root": 245,
     "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 2,
-    "锚定门": 1
+    "位置与词素类型冲突（首段是后缀）": 2
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3940,
+    "复合型（政策：不进 words）": 3908,
     "无 root": 245,
     "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 2,
-    "锚定门：词根表面未在原文以词素位置出现": 1
+    "位置与词素类型冲突（首段是后缀）": 2
   },
   "no_morpheme_missing_top": [
     {
@@ -218,13 +216,10 @@
   "publishable_not_published": {
     "template": [],
     "compose": [
-      "aerosol",
       "airbrush",
       "airfoil",
       "airsickness",
       "airstrip",
-      "ambrosian",
-      "ameban",
       "aminotransferase",
       "anglerfish",
       "arrowhead",
@@ -237,10 +232,13 @@
       "backrest",
       "backroom",
       "backseat",
-      "backtrack"
+      "backtrack",
+      "ballcock",
+      "baneberry",
+      "barleycorn"
     ],
     "template_count": 0,
-    "compose_count": 252
+    "compose_count": 230
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -268,15 +266,15 @@
       "abampere",
       "abaxial",
       "aberrant",
-      "abolitionism",
-      "aboral"
+      "abetment",
+      "abolitionism"
     ],
     "dp_only/dp_zero_no_root": [
       "abate",
       "abator",
       "abet",
       "able",
-      "ably"
+      "aby"
     ],
     "dp_only/dp_zero_struct_pass": [
       "aberrate",
@@ -302,9 +300,9 @@
     "structure_fail/复合型（政策：不进 words）": [
       "aboveground",
       "acrylamide",
-      "addlebrained",
       "addlehead",
-      "addlepated"
+      "addlepated",
+      "admass"
     ],
     "structure_fail/无 root": [
       "acapnotic",
@@ -330,15 +328,12 @@
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "asshole",
       "linseed"
-    ],
-    "structure_fail/锚定门": [
-      "hemianopia"
     ]
   },
   "accounting": {
-    "five_categories": 50114,
-    "publishable_not_published": 252,
+    "five_categories": 47574,
+    "publishable_not_published": 230,
     "unaccounted": 0
   },
-  "elapsed_sec": 6.7
+  "elapsed_sec": 6.2
 }

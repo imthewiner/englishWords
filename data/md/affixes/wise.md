@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,7 +28,9 @@
 | leastwise | adv |  | least + **wise** |
 | thwartwise | adj |  | thwart + **wise** |
 | lengthwise | adj |  | length + **wise** |
+| streetwise | adj |  | street + **wise** |
 | breadthwise | adj |  | breadth + **wise** |
+| contrariwise | adj |  | contrari + **wise** |
 | counterclockwise | adv |  | counter + clock + **wise** |
 
 ## 证据原文

@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | absolutely |  |  | **absolute** + ly |
+| absolutism |  |  | **absolut** + ism |
 | absoluteness |  |  | **absolute** + ness |
+| absolutistic |  |  | **absolut** + istic |
 
 ## 证据原文
 

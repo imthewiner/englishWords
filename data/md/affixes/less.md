@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（333）
+## 相关单词（337）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -137,6 +137,8 @@
 | planless | adj |  | plan + **less** |
 | riskless | adj |  | risk + **less** |
 | stemless | adj |  | stem + **less** |
+| pitiless | adj |  | piti + **less** |
+| bodiless | adj |  | bodi + **less** |
 | fruitless | adj |  | fruit + **less** |
 | faithless | adj |  | faith + **less** |
 | worthless | adj |  | worth + **less** |
@@ -222,6 +224,8 @@
 | spineless | adj |  | spine + **less** |
 | styleless | adj |  | style + **less** |
 | valueless | adj |  | value + **less** |
+| merciless | adj |  | merci + **less** |
+| penniless | adj |  | penni + **less** |
 | fatherless | adj |  | father + **less** |
 | motherless | adj |  | mother + **less** |
 | weaponless | adj |  | weapon + **less** |

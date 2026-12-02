@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | linearize | verb |  | **linear** + ize |
 | matrilinear | adj |  | matri + **linear** |
 | patrilinear | adj |  | patri + **linear** |
+| curvilinear | adj |  | curv + i + **linear** |
 
 ## 证据原文
 

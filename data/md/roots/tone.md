@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | toneless | adj |  | **tone** + less |
 | pentatone | noun |  | penta + **tone** |
 | undertone | noun |  | under + **tone** |
+| catatonia | noun |  | cata + **ton** + ia |
 | tonelessly | adv |  | **tone** + less + ly |
 
 ## 证据原文

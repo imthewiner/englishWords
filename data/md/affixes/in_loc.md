@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（26）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,12 +37,19 @@
 | intense | adj |  | **in** + tens + e |
 | inwards | noun |  | **in** + wards |
 | indrawn | adj |  | **in** + drawn |
+| insofar | adv |  | **in** + so + far |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
+| intubate | verb |  | **in** + tub + ate |
+| insomuch | adv |  | **in** + so + much |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | innocuous | adj |  | **in** + nocuous |
+| innervate | verb |  | **in** + nerv + ate |
+| immaculate | adj |  | **im** + macul + ate |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
+| indoctrinate | verb |  | **in** + doctrin + ate |
+| indeterminably | adv |  | **in** + determin + ably |
 
 ## 证据原文
 

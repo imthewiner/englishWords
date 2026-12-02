@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（41）
+## 相关单词（54）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,12 @@
 | buoyant | adj |  | buoy + **ant** |
 | coolant | noun |  | cool + **ant** |
 | sealant | noun |  | seal + **ant** |
+| servant | verb |  | serv + **ant** |
+| reliant | adj |  | reli + **ant** |
 | claimant | noun |  | claim + **ant** |
 | reactant | noun |  | re + act + **ant** |
+| pleasant | noun |  | pleas + **ant** |
+| inhalant | adj |  | inhal + **ant** |
 | accordant |  |  | accord + **ant** |
 | benignant | adj |  | benign + **ant** |
 | ascendant | adj |  | ascend + **ant** |
@@ -35,6 +39,12 @@
 | informant | noun |  | in + form + **ant** |
 | rampantly | adv |  | ramp + **ant** + ly |
 | repentant | adj |  | repent + **ant** |
+| pollutant | noun |  | pollut + **ant** |
+| luxuriant | adj |  | luxuri + **ant** |
+| compliant | adj |  | compli + **ant** |
+| disputant | noun |  | disput + **ant** |
+| nurturant | adj |  | nurtur + **ant** |
+| executant | noun |  | execut + **ant** |
 | accountant |  |  | account + **ant** |
 | protestant | noun |  | protest + **ant** |
 | retreatant | noun |  | retreat + **ant** |
@@ -42,11 +52,14 @@
 | depressant | noun |  | depress + **ant** |
 | discussant | noun |  | discuss + **ant** |
 | triumphant | adj |  | triumph + **ant** |
+| continuant | noun |  | continu + **ant** |
+| denaturant | noun |  | denatur + **ant** |
 | suppressant | noun |  | suppress + **ant** |
 | benignantly | adv |  | benign + **ant** + ly |
 | repentantly | adv |  | repent + **ant** + ly |
 | unrepentant | adj |  | un + repent + **ant** |
 | unresistant | adj |  | un + resist + **ant** |
+| determinant | noun |  | determin + **ant** |
 | disinfectant | adj |  | disinfect + **ant** |
 | noncombatant | noun |  | non + combat + **ant** |
 | nonresistant | adj |  | non + resist + **ant** |

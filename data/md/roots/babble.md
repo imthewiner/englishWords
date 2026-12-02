@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| babbler | noun |  | **babbl** + er |
+| babbling | adj |  | **babbl** + ing |
 | ecobabble | noun |  | eco + **babble** |
 | psychobabble | noun |  | psycho + **babble** |
 | technobabble | noun |  | techno + **babble** |

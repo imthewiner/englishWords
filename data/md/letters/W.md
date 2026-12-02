@@ -98,6 +98,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [weaken](weaken.md) — 
 - [weal](weal.md) — 
 - [wealth](wealth.md) — 
+- [wealthy](wealthy.root.md) — 
 - [weaned](weaned.md) — 
 - [weapon](weapon.md) — 
 - [wear](wear.root.md) — 
@@ -123,6 +124,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [weight](weight.md) — 
 - [weightless](weightless.md) — 
 - [weightlift](weightlift.md) — 
+- [weighty](weighty.root.md) — 
 - [weir](weir.md) — 
 - [weird](weird.md) — 
 - [welcome](welcome.md) — 
@@ -144,8 +146,10 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wharf](wharf.md) — 
 - [what](what.md) — 
 - [wheat](wheat.md) — 
+- [wheedle](wheedle.root.md) — 
 - [wheel](wheel.md) — 
 - [wheezing](wheezing.md) — 
+- [wheezy](wheezy.root.md) — 
 - [whelm](whelm.md) — 
 - [whereabout](whereabout.md) — 
 - [whiff](whiff.md) — 
@@ -184,6 +188,8 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wieldy](wieldy.md) — 
 - [wife](wife.md) — 
 - [wig](wig.md) — 
+- [wiggle](wiggle.root.md) — 
+- [wight](wight.root.md) — 
 - [wild](wild.md) — 
 - [wilder](wilder.md) — 
 - [wilful](wilful.md) — 
@@ -194,11 +200,13 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [willow](willow.md) — 
 - [wilt](wilt.md) — 
 - [wimp](wimp.md) — 
+- [win](win.root.md) — 
 - [wincey](wincey.md) — 
 - [wind](wind.md) — 
 - [winder](winder.md) — 
 - [windless](windless.md) — 
 - [window](window.md) — 
+- [windy](windy.root.md) — 
 - [wine](wine.md) — 
 - [wing](wing.md) — 
 - [winner](winner.md) — 
@@ -226,6 +234,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [withstanding](withstanding.md) — 
 - [witness](witness.md) — 
 - [witting](witting.md) — 
+- [witty](witty.root.md) — 
 - [wizard](wizard.md) — 
 - [wizen](wizen.md) — 
 - [woe](woe.md) — 
@@ -254,6 +263,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [woolgather](woolgather.md) — 
 - [word](word.md) — 
 - [wordless](wordless.md) — 
+- [wordy](wordy.root.md) — 
 - [work](work.md) — 
 - [workable](workable.md) — 
 - [worker](worker.md) — 

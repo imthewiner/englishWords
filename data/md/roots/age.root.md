@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| aging | verb |  | **ag** + ing |
+| agism | noun |  | **ag** + ism |
 | ageism | noun |  | **age** + ism |
 | nonage | noun |  | non + **age** |
 | ageless | adj |  | **age** + less |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（33）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | autoloader | noun |  | **auto** + loader |
 | autodidact | noun |  | **auto** + didact |
 | automotive | adj |  | **auto** + motive |
+| autoecious | adj |  | **aut** + oecious |
 | autotrophic | adj |  | **auto** + trophic |
 | autogenesis | noun |  | **auto** + genesis |
 | autogenetic | adj |  | **auto** + genetic |

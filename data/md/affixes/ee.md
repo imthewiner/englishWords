@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（39）
+## 相关单词（51）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,9 @@
 | bootee | noun |  | boot + **ee** |
 | passee | noun |  | pass + **ee** |
 | sendee | noun |  | send + **ee** |
+| bargee | noun |  | barg + **ee** |
+| puttee | noun |  | putt + **ee** |
+| muggee | noun |  | mugg + **ee** |
 | referee | noun |  | refer + **ee** |
 | vouchee | noun |  | vouch + **ee** |
 | standee | noun |  | stand + **ee** |
@@ -31,6 +34,12 @@
 | draftee | noun |  | draft + **ee** |
 | alienee | noun |  | alien + **ee** |
 | grantee | noun |  | grant + **ee** |
+| escapee | noun |  | escap + **ee** |
+| invitee | noun |  | invit + **ee** |
+| devotee | noun |  | devot + **ee** |
+| devisee | noun |  | devis + **ee** |
+| retiree | noun |  | retir + **ee** |
+| pledgee | noun |  | pledg + **ee** |
 | importee | noun |  | import + **ee** |
 | enrollee | noun |  | enroll + **ee** |
 | internee | noun |  | intern + **ee** |
@@ -45,10 +54,13 @@
 | enlistee | noun |  | enlist + **ee** |
 | inductee | noun |  | induct + **ee** |
 | patentee | noun |  | patent + **ee** |
+| examinee | noun |  | examin + **ee** |
+| promisee | noun |  | promis + **ee** |
 | contestee | noun |  | contest + **ee** |
 | warrantee | noun |  | warrant + **ee** |
 | consignee | noun |  | consign + **ee** |
 | garnishee | noun |  | garnish + **ee** |
+| mortgagee | noun |  | mortgag + **ee** |
 | transferee | noun |  | trans + fer + **ee** |
 | interviewee | noun |  | interview + **ee** |
 | traineeship | noun |  | train + **ee** + ship |

@@ -13,10 +13,13 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（104）
+## 相关单词（133）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| famous | adj |  | fam + **ous** |
+| porous | adj |  | por + **ous** |
+| uveous | adj |  | uve + **ous** |
 | odorous | adj |  | odor + **ous** |
 | bulbous | adj |  | bulb + **ous** |
 | amebous | adj |  | ameb + **ous** |
@@ -25,6 +28,11 @@
 | pompous | adj |  | pomp + **ous** |
 | ruinous | adj |  | ruin + **ous** |
 | zealous | adj |  | zeal + **ous** |
+| copious | adj |  | copi + **ous** |
+| various | det |  | vari + **ous** |
+| nervous | adj |  | nerv + **ous** |
+| anurous | adj |  | an + ur + **ous** |
+| spinous | adj |  | spin + **ous** |
 | stannous | adj |  | stann + **ous** |
 | amoebous | adj |  | amoeb + **ous** |
 | mucinous | adj |  | mucin + **ous** |
@@ -38,6 +46,9 @@
 | perilous | adj |  | peril + **ous** |
 | resinous | adj |  | resin + **ous** |
 | ulcerous | adj |  | ulcer + **ous** |
+| glorious | adj |  | glori + **ous** |
+| numerous | det |  | numer + **ous** |
+| nauseous | adj |  | nause + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -64,6 +75,13 @@
 | ruinously | adv |  | ruin + **ous** + ly |
 | stuporous | adj |  | stupor + **ous** |
 | verminous | adj |  | vermin + **ous** |
+| luxurious | adj |  | luxuri + **ous** |
+| rapturous | adj |  | raptur + **ous** |
+| venturous | adj |  | ventur + **ous** |
+| torturous | adj |  | tortur + **ous** |
+| troublous | adj |  | troubl + **ous** |
+| aluminous | adj |  | alumin + **ous** |
+| variolous | adj |  | variol + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -89,6 +107,10 @@
 | solicitous | adj |  | solicit + **ous** |
 | venomously | adv |  | venom + **ous** + ly |
 | villainous | adj |  | villain + **ous** |
+| ridiculous | adj |  | ridicul + **ous** |
+| homogenous | adj |  | homo + gen + **ous** |
+| harmonious | adj |  | harmoni + **ous** |
+| membranous | adj |  | membran + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 | collagenous | adj |  | collagen + **ous** |
 | mountainous | adj |  | mountain + **ous** |
@@ -104,6 +126,12 @@
 | poisonously | adv |  | poison + **ous** + ly |
 | somniferous | adj |  | somnifer + **ous** |
 | treacherous | adj |  | treacher + **ous** |
+| adventurous |  |  | adventur + **ous** |
+| androgynous | adj |  | andro + gyn + **ous** |
+| blasphemous | adj |  | blasphem + **ous** |
+| antimonious | adj |  | antimoni + **ous** |
+| ceremonious | adj |  | ceremoni + **ous** |
+| homostylous | adj |  | homo + styl + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
 | slaughterous | adj |  | slaughter + **ous** |
@@ -115,6 +143,7 @@
 | lecherousness | noun |  | lecher + **ous** + ness |
 | polydactylous | adj |  | poly + dactyl + **ous** |
 | treacherously | adv |  | treacher + **ous** + ly |
+| arthrosporous | adj |  | arthrospor + **ous** |
 | advantageously |  |  | advantage + **ous** + ly |
 | chlorophyllous | adj |  | chlorophyll + **ous** |
 | dicotyledonous | adj |  | dicotyledon + **ous** |

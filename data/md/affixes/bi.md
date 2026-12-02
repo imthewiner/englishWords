@@ -13,7 +13,7 @@
 3. 拉丁 bi-
 4. 英语 bi-
 
-## 相关单词（64）
+## 相关单词（65）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -72,6 +72,7 @@
 | bimetallism | noun |  | **bi** + metallism |
 | bimolecular | adj |  | **bi** + molecular |
 | bisexuality | noun |  | **bi** + sexual + ity |
+| bimetallist | noun |  | **bi** + metall + ist |
 | biflagellate | adj |  | **bi** + flagellate |
 | bipinnatifid | adj |  | **bi** + pinnatifid |
 | bilaterality | noun |  | **bi** + laterality |

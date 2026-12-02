@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（53）
+## 相关单词（103）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,10 +19,14 @@
 | jailor | noun |  | jail + **or** |
 | debtor | noun |  | debt + **or** |
 | fervor | noun |  | ferv + **or** |
+| tensor | noun |  | tens + **or** |
 | elector | noun |  | elect + **or** |
 | visitor | noun |  | visit + **or** |
 | heritor | noun |  | herit + **or** |
 | debitor | noun |  | debit + **or** |
+| abettor |  |  | abett + **or** |
+| locator | noun |  | locat + **or** |
+| ignitor | noun |  | ignit + **or** |
 | objector | noun |  | object + **or** |
 | attestor | noun |  | attest + **or** |
 | accentor |  |  | accent + **or** |
@@ -35,6 +39,11 @@
 | purveyor | noun |  | purvey + **or** |
 | sculptor |  |  | sculpt + **or** |
 | surveyor | noun |  | survey + **or** |
+| operator | noun |  | operat + **or** |
+| vibrator | noun |  | vibrat + **or** |
+| mediator | noun |  | mediat + **or** |
+| violator | noun |  | violat + **or** |
+| animator | noun |  | animat + **or** |
 | retractor | noun |  | retract + **or** |
 | oppressor | noun |  | oppress + **or** |
 | projector | noun |  | project + **or** |
@@ -47,20 +56,61 @@
 | exhibitor | noun |  | exhibit + **or** |
 | professor | noun |  | profess + **or** |
 | solicitor | noun |  | solicit + **or** |
+| detonator | noun |  | detonat + **or** |
+| navigator | noun |  | navigat + **or** |
+| indicator | noun |  | indicat + **or** |
+| moderator | noun |  | moderat + **or** |
+| initiator | noun |  | initiat + **or** |
+| innovator | noun |  | innovat + **or** |
+| estimator | noun |  | estimat + **or** |
+| laminator | noun |  | laminat + **or** |
+| depilator | noun |  | depilat + **or** |
 | compressor | noun |  | compress + **or** |
 | transferor | noun |  | transfer + **or** |
 | instructor | noun |  | instruct + **or** |
 | suppressor | noun |  | suppress + **or** |
 | transactor | noun |  | transact + **or** |
+| translator | noun |  | translat + **or** |
+| terminator | noun |  | terminat + **or** |
+| instigator | noun |  | instigat + **or** |
+| supervisor | noun |  | supervis + **or** |
+| prosecutor | noun |  | prosecut + **or** |
+| negotiator | noun |  | negotiat + **or** |
+| councillor | noun |  | councill + **or** |
+| vindicator | noun |  | vindicat + **or** |
+| cultivator | noun |  | cultivat + **or** |
+| vacillator | noun |  | vacillat + **or** |
+| segregator | noun |  | segregat + **or** |
+| syncopator | noun |  | syncopat + **or** |
 | vasopressor | adj |  | vaso + press + **or** |
 | constrictor | noun |  | constrict + **or** |
 | constructor | noun |  | con + struct + **or** |
 | corporality | noun |  | corp + **or** + al + ity |
+| accumulator |  |  | accumulat + **or** |
+| alliterator |  |  | alliterat + **or** |
+| contributor | noun |  | contribut + **or** |
+| appreciator | noun |  | appreciat + **or** |
+| conciliator | noun |  | conciliat + **or** |
+| emancipator | noun |  | emancipat + **or** |
+| articulator | noun |  | articulat + **or** |
+| obliterator | noun |  | obliterat + **or** |
+| invigorator | noun |  | invigorat + **or** |
+| depreciator | noun |  | depreciat + **or** |
+| asphyxiator | noun |  | asphyxiat + **or** |
 | transgressor | noun |  | transgress + **or** |
 | professorial | adj |  | profess + **or** + ial |
 | protectorate | noun |  | protect + **or** + ate |
+| precipitator | noun |  | precipitat + **or** |
+| investigator | noun |  | investigat + **or** |
+| interrogator | noun |  | interrogat + **or** |
+| communicator | noun |  | communicat + **or** |
+| disseminator | noun |  | disseminat + **or** |
+| ratiocinator | noun |  | ratiocinat + **or** |
+| assassinator | noun |  | assassinat + **or** |
+| expectorator | noun |  | expectorat + **or** |
 | professorship | noun |  | profess + **or** + ship |
 | protectorship | noun |  | protect + **or** + ship |
+| tergiversator | noun |  | tergiversat + **or** |
 | microprocessor | noun |  | micro + process + **or** |
 | multiprocessor | noun |  | multi + process + **or** |
 | professorially | adv |  | profess + **or** + ial + ly |

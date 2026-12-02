@@ -9,15 +9,18 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | stately | adj |  | **state** + ly |
+| stature | noun |  | **stat** + ure |
+| stative | noun |  | **stat** + ive |
 | statesman | noun |  | **state** + s + man |
 | overstate | verb |  | over + **state** |
 | statement | noun |  | **state** + ment |
 | statewide | adj |  | **state** + wide |
+| statistic | adj |  | **stat** + istic |
 | interstate | adj |  | inter + **state** |
 | understate | verb |  | under + **state** |
 | statecraft |  |  | **state** + craft |

@@ -36,6 +36,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cabinet](cabinet.md) — 
 - [cable](cable.md) — 
 - [cack](cack.md) — 
+- [cackle](cackle.root.md) — 
 - [caco](caco.root.md) — 
 - [cadaver](cadaver.md) — 
 - [caddis](caddis.md) — 
@@ -48,6 +49,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [calc](calc.md) — 
 - [calcaemia](calcaemia.md) — 
 - [calced](calced.md) — 
+- [calceol](calceol.stem.md) — 
 - [calciferol](calciferol.md) — 
 - [calcific](calcific.md) — 
 - [calcification](calcification.md) — 
@@ -69,6 +71,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [calm](calm.md) — 
 - [caloric](caloric.md) — 
 - [calorie](calorie.md) — 
+- [calumniate](calumniate.root.md) — 
 - [calumnious](calumnious.md) — 
 - [calyx](calyx.md) — 
 - [camel](camel.md) — 
@@ -90,6 +93,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cannabinol](cannabinol.md) — 
 - [cannibal](cannibal.md) — 
 - [cannon](cannon.md) — 
+- [cannula](cannula.root.md) — 
 - [canny](canny.md) — 
 - [canon](canon.md) — 
 - [canonical](canonical.md) — 
@@ -100,6 +104,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [capability](capability.md) — 
 - [capable](capable.md) — 
 - [capacious](capacious.md) — 
+- [capacity](capacity.root.md) — 
 - [caparison](caparison.md) — 
 - [capital](capital.md) — 
 - [capitalization](capitalization.md) — 
@@ -109,12 +114,16 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [capped](capped.md) — 
 - [capricious](capricious.md) — 
 - [capsular](capsular.md) — 
+- [capsule](capsule.root.md) — 
 - [captain](captain.md) — 
 - [captious](captious.md) — 
+- [captivate](captivate.root.md) — 
 - [captivating](captivating.md) — 
+- [captive](captive.root.md) — 
 - [capture](capture.md) — 
 - [car](car.md) — 
 - [caramel](caramel.md) — 
+- [caravan](caravan.root.md) — 
 - [carbon](carbon.md) — 
 - [carbonate](carbonate.md) — 
 - [carbonated](carbonated.md) — 
@@ -124,6 +133,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [carboxylate](carboxylate.md) — 
 - [carboxylation](carboxylation.md) — 
 - [carboxylic](carboxylic.md) — 
+- [carbuncle](carbuncle.root.md) — 
 - [carburize](carburize.md) — 
 - [carcino](carcino.md) — 
 - [carcinoma](carcinoma.md) — 
@@ -148,7 +158,9 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [carn](carn.root.md) — 
 - [carnal](carnal.md) — 
 - [carol](carol.md) — 
+- [carotene](carotene.root.md) — 
 - [carp](carp.root.md) — 
+- [carpel](carpel.root.md) — 
 - [carpet](carpet.md) — 
 - [carpeted](carpeted.md) — 
 - [carpo](carpo.md) — 
@@ -160,6 +172,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cart](cart.md) — 
 - [cartilage](cartilage.md) — 
 - [cartilaginous](cartilaginous.md) — 
+- [cartography](cartography.root.md) — 
 - [carton](carton.md) — 
 - [carved](carved.md) — 
 - [carver](carver.md) — 
@@ -191,6 +204,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [catechist](catechist.md) — 
 - [catechol](catechol.md) — 
 - [categorized](categorized.md) — 
+- [category](category.root.md) — 
 - [catheter](catheter.md) — 
 - [cathexis](cathexis.md) — 
 - [cathode](cathode.md) — 
@@ -200,6 +214,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [caulescent](caulescent.md) — 
 - [caulked](caulked.md) — 
 - [causal](causal.md) — 
+- [causativ](causativ.stem.md) — 
 - [causative](causative.md) — 
 - [cause](cause.md) — 
 - [caused](caused.md) — 
@@ -219,6 +234,8 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [ceasing](ceasing.md) — 
 - [cedar](cedar.md) — 
 - [ceiling](ceiling.md) — 
+- [celebrate](celebrate.root.md) — 
+- [celery](celery.root.md) — 
 - [cell](cell.md) — 
 - [cellar](cellar.md) — 
 - [cellular](cellular.md) — 
@@ -237,6 +254,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [central](central.md) — 
 - [centralisation](centralisation.md) — 
 - [centralist](centralist.md) — 
+- [centralize](centralize.root.md) — 
 - [centre](centre.md) — 
 - [centri](centri.md) — 
 - [centric](centric.md) — 
@@ -258,6 +276,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cerebrate](cerebrate.md) — 
 - [ceremonial](ceremonial.md) — 
 - [ceremonious](ceremonious.md) — 
+- [ceremony](ceremony.root.md) — 
 - [cerium](cerium.md) — 
 - [certain](certain.md) — 
 - [certified](certified.md) — 
@@ -306,6 +325,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [charted](charted.md) — 
 - [charter](charter.md) — 
 - [chartered](chartered.md) — 
+- [chary](chary.root.md) — 
 - [chase](chase.md) — 
 - [chaste](chaste.md) — 
 - [chat](chat.md) — 
@@ -320,9 +340,11 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [checked](checked.md) — 
 - [checker](checker.md) — 
 - [cheek](cheek.md) — 
+- [cheeky](cheeky.root.md) — 
 - [cheer](cheer.md) — 
 - [cheerful](cheerful.md) — 
 - [cheerless](cheerless.md) — 
+- [cheery](cheery.root.md) — 
 - [cheese](cheese.md) — 
 - [chemical](chemical.md) — 
 - [chemist](chemist.md) — 
@@ -354,6 +376,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [chir](chir.root.md) — 
 - [chiro](chiro.root.md) — 
 - [chirp](chirp.md) — 
+- [chirpy](chirpy.root.md) — 
 - [chitin](chitin.md) — 
 - [chivalrous](chivalrous.md) — 
 - [chlamydeous](chlamydeous.md) — 
@@ -387,6 +410,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [chondritis](chondritis.md) — 
 - [chondro](chondro.md) — 
 - [chondroma](chondroma.md) — 
+- [choose](choose.root.md) — 
 - [chop](chop.md) — 
 - [choral](choral.md) — 
 - [chord](chord.md) — 
@@ -417,6 +441,8 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [churchgoing](churchgoing.md) — 
 - [churl](churl.md) — 
 - [churlish](churlish.md) — 
+- [chyle](chyle.root.md) — 
+- [cicatrix](cicatrix.root.md) — 
 - [cigar](cigar.md) — 
 - [cinema](cinema.md) — 
 - [cinematograph](cinematograph.md) — 
@@ -426,11 +452,13 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [circular](circular.md) — 
 - [circumduct](circumduct.md) — 
 - [circumspect](circumspect.md) — 
+- [circumstance](circumstance.root.md) — 
 - [circumstantial](circumstantial.md) — 
 - [circumvent](circumvent.md) — 
 - [cite](cite.md) — 
 - [citizen](citizen.md) — 
 - [citron](citron.md) — 
+- [citrus](citrus.root.md) — 
 - [city](city.md) — 
 - [civil](civil.md) — 
 - [civilised](civilised.md) — 
@@ -470,6 +498,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [clear](clear.md) — 
 - [clearcut](clearcut.md) — 
 - [cleared](cleared.md) — 
+- [cleave](cleave.root.md) — 
 - [clergy](clergy.md) — 
 - [clerical](clerical.md) — 
 - [clerk](clerk.md) — 
@@ -489,6 +518,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [clip](clip.md) — 
 - [clipped](clipped.md) — 
 - [cliquish](cliquish.md) — 
+- [clitoris](clitoris.root.md) — 
 - [cloak](cloak.md) — 
 - [clock](clock.md) — 
 - [clockwise](clockwise.md) — 
@@ -514,6 +544,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cloy](cloy.md) — 
 - [cloying](cloying.md) — 
 - [club](club.md) — 
+- [clumsy](clumsy.root.md) — 
 - [clunk](clunk.md) — 
 - [clutter](clutter.md) — 
 - [coach](coach.md) — 
@@ -522,6 +553,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coagulative](coagulative.md) — 
 - [coagulator](coagulator.md) — 
 - [coal](coal.md) — 
+- [coalesce](coalesce.root.md) — 
 - [coarse](coarse.md) — 
 - [coast](coast.md) — 
 - [coaster](coaster.md) — 
@@ -532,6 +564,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cobalamin](cobalamin.md) — 
 - [cobble](cobble.md) — 
 - [coca](coca.md) — 
+- [cocaine](cocaine.root.md) — 
 - [coccus](coccus.md) — 
 - [cock](cock.md) — 
 - [cockle](cockle.md) — 
@@ -553,6 +586,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cognizance](cognizance.md) — 
 - [cognizant](cognizant.md) — 
 - [cognoscible](cognoscible.md) — 
+- [cohere](cohere.root.md) — 
 - [coherency](coherency.md) — 
 - [cohesive](cohesive.md) — 
 - [coil](coil.md) — 
@@ -567,8 +601,10 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coli](coli.md) — 
 - [colic](colic.md) — 
 - [coll](coll.md) — 
+- [collaborate](collaborate.root.md) — 
 - [collaboration](collaboration.md) — 
 - [collagen](collagen.md) — 
+- [collapse](collapse.root.md) — 
 - [collapsible](collapsible.md) — 
 - [collar](collar.md) — 
 - [collateral](collateral.md) — 
@@ -587,6 +623,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [colonialism](colonialism.md) — 
 - [colonisation](colonisation.md) — 
 - [colonization](colonization.md) — 
+- [colonize](colonize.root.md) — 
 - [color](color.md) — 
 - [colored](colored.md) — 
 - [colorless](colorless.md) — 
@@ -623,6 +660,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [coming](coming.md) — 
 - [command](command.md) — 
 - [commander](commander.md) — 
+- [commemorate](commemorate.root.md) — 
 - [commence](commence.md) — 
 - [commensal](commensal.md) — 
 - [commensurate](commensurate.md) — 
@@ -640,7 +678,9 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [commodious](commodious.md) — 
 - [common](common.md) — 
 - [commonplace](commonplace.md) — 
+- [commoti](commoti.stem.md) — 
 - [communal](communal.md) — 
+- [commune](commune.root.md) — 
 - [communicable](communicable.md) — 
 - [communicate](communicate.md) — 
 - [communication](communication.md) — 
@@ -648,6 +688,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [communion](communion.md) — 
 - [communist](communist.md) — 
 - [commutable](commutable.md) — 
+- [commute](commute.root.md) — 
 - [commuting](commuting.md) — 
 - [compact](compact.md) — 
 - [companion](companion.md) — 
@@ -667,6 +708,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [competence](competence.md) — 
 - [competent](competent.md) — 
 - [competitive](competitive.md) — 
+- [compile](compile.root.md) — 
 - [complacent](complacent.md) — 
 - [complain](complain.md) — 
 - [complaining](complaining.md) — 
@@ -679,6 +721,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [compliant](compliant.md) — 
 - [complicated](complicated.md) — 
 - [complimentary](complimentary.md) — 
+- [comply](comply.root.md) — 
 - [comport](comport.md) — 
 - [compose](compose.md) — 
 - [composed](composed.md) — 
@@ -703,6 +746,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [computable](computable.md) — 
 - [computation](computation.md) — 
 - [computational](computational.md) — 
+- [compute](compute.root.md) — 
 - [computer](computer.md) — 
 - [comrade](comrade.md) — 
 - [concave](concave.md) — 
@@ -722,6 +766,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [concert](concert.md) — 
 - [concerted](concerted.md) — 
 - [concession](concession.md) — 
+- [conciliate](conciliate.root.md) — 
 - [concise](concise.md) — 
 - [conclusive](conclusive.md) — 
 - [concrete](concrete.md) — 
@@ -770,11 +815,13 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [confrontation](confrontation.md) — 
 - [confused](confused.md) — 
 - [confusing](confusing.md) — 
+- [confute](confute.root.md) — 
 - [congeal](congeal.md) — 
 - [congener](congener.md) — 
 - [congenial](congenial.md) — 
 - [congeniality](congeniality.md) — 
 - [congest](congest.md) — 
+- [congratulate](congratulate.root.md) — 
 - [congregation](congregation.md) — 
 - [congress](congress.md) — 
 - [congression](congression.md) — 
@@ -788,6 +835,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [conjoin](conjoin.md) — 
 - [conjoint](conjoint.md) — 
 - [conjugal](conjugal.md) — 
+- [conjunctiva](conjunctiva.root.md) — 
 - [conjunctivitis](conjunctivitis.md) — 
 - [connect](connect.md) — 
 - [connected](connected.md) — 
@@ -810,6 +858,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [conservation](conservation.md) — 
 - [conservatism](conservatism.md) — 
 - [conservative](conservative.md) — 
+- [conserve](conserve.root.md) — 
 - [consider](consider.md) — 
 - [considerable](considerable.md) — 
 - [considerate](considerate.md) — 
@@ -818,6 +867,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [consist](consist.md) — 
 - [consistent](consistent.md) — 
 - [consolable](consolable.md) — 
+- [console](console.root.md) — 
 - [consolidated](consolidated.md) — 
 - [consoling](consoling.md) — 
 - [consonant](consonant.md) — 
@@ -838,9 +888,12 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [constrictor](constrictor.md) — 
 - [construct](construct.md) — 
 - [construction](construction.md) — 
+- [constructive](constructive.root.md) — 
 - [construe](construe.md) — 
+- [consuetude](consuetude.root.md) — 
 - [consul](consul.md) — 
 - [consult](consult.md) — 
+- [consume](consume.root.md) — 
 - [consumed](consumed.md) — 
 - [consummated](consummated.md) — 
 - [contagious](contagious.md) — 
@@ -865,16 +918,22 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [continental](continental.md) — 
 - [continual](continual.md) — 
 - [continuation](continuation.md) — 
+- [continue](continue.root.md) — 
 - [continuous](continuous.md) — 
 - [contortion](contortion.md) — 
 - [contraband](contraband.md) — 
 - [contract](contract.md) — 
 - [contractor](contractor.md) — 
 - [contractual](contractual.md) — 
+- [contradictory](contradictory.root.md) — 
+- [contrary](contrary.root.md) — 
 - [contrast](contrast.md) — 
 - [contrasting](contrasting.md) — 
+- [contribute](contribute.root.md) — 
 - [contrite](contrite.md) — 
+- [contrive](contrive.root.md) — 
 - [contrived](contrived.md) — 
+- [control](control.root.md) — 
 - [controllable](controllable.md) — 
 - [controlled](controlled.md) — 
 - [controller](controller.md) — 
@@ -888,6 +947,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [conventional](conventional.md) — 
 - [conventionality](conventionality.md) — 
 - [convergent](convergent.md) — 
+- [convers](convers.stem.md) — 
 - [conversation](conversation.md) — 
 - [conversational](conversational.md) — 
 - [converse](converse.md) — 
@@ -896,10 +956,12 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [convertible](convertible.md) — 
 - [convex](convex.md) — 
 - [convey](convey.md) — 
+- [conveyance](conveyance.root.md) — 
 - [convict](convict.md) — 
 - [convinced](convinced.md) — 
 - [convincing](convincing.md) — 
 - [convivial](convivial.md) — 
+- [convolute](convolute.root.md) — 
 - [convulsant](convulsant.md) — 
 - [convulsive](convulsive.md) — 
 - [cook](cook.md) — 
@@ -934,6 +996,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [correctable](correctable.md) — 
 - [corrected](corrected.md) — 
 - [correction](correction.md) — 
+- [correlate](correlate.root.md) — 
 - [correlated](correlated.md) — 
 - [correlation](correlation.md) — 
 - [correspond](correspond.md) — 
@@ -949,12 +1012,17 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [corticoid](corticoid.md) — 
 - [corticotropic](corticotropic.md) — 
 - [cortisone](cortisone.md) — 
+- [corundum](corundum.root.md) — 
 - [cosecant](cosecant.md) — 
 - [cosign](cosign.md) — 
 - [cosmetic](cosmetic.md) — 
 - [cosmo](cosmo.md) — 
+- [cosmogony](cosmogony.root.md) — 
+- [cosmology](cosmology.root.md) — 
 - [cost](cost.md) — 
 - [costal](costal.md) — 
+- [costume](costume.root.md) — 
+- [cosy](cosy.root.md) — 
 - [cot](cot.md) — 
 - [cotangent](cotangent.md) — 
 - [cote](cote.md) — 
@@ -1007,6 +1075,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [crackle](crackle.md) — 
 - [craft](craft.root.md) — 
 - [craftsman](craftsman.md) — 
+- [crafty](crafty.root.md) — 
 - [crag](crag.md) — 
 - [crake](crake.md) — 
 - [cramp](cramp.md) — 
@@ -1044,6 +1113,8 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [creed](creed.md) — 
 - [creep](creep.md) — 
 - [creeper](creeper.md) — 
+- [cremate](cremate.root.md) — 
+- [creosote](creosote.root.md) — 
 - [cress](cress.md) — 
 - [crest](crest.md) — 
 - [cretin](cretin.md) — 
@@ -1053,6 +1124,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [criminalisation](criminalisation.md) — 
 - [criminalize](criminalize.md) — 
 - [criminate](criminate.md) — 
+- [criminology](criminology.root.md) — 
 - [crimp](crimp.md) — 
 - [crimson](crimson.md) — 
 - [crinkle](crinkle.md) — 
@@ -1096,6 +1168,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cryptogam](cryptogam.md) — 
 - [cryptographic](cryptographic.md) — 
 - [cryptorchid](cryptorchid.md) — 
+- [crystal](crystal.root.md) — 
 - [crystalline](crystalline.md) — 
 - [cteno](cteno.md) — 
 - [cubby](cubby.md) — 
@@ -1119,21 +1192,25 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cultural](cultural.md) — 
 - [culture](culture.md) — 
 - [cultured](cultured.md) — 
+- [cumber](cumber.root.md) — 
 - [cumbersome](cumbersome.md) — 
 - [cumulative](cumulative.md) — 
 - [cumulus](cumulus.md) — 
 - [cunning](cunning.md) — 
 - [cup](cup.md) — 
 - [cups](cups.md) — 
+- [cupule](cupule.root.md) — 
 - [curator](curator.md) — 
 - [curb](curb.md) — 
 - [curbed](curbed.md) — 
 - [curd](curd.md) — 
+- [cure](cure.root.md) — 
 - [cured](cured.md) — 
 - [curie](curie.md) — 
 - [curious](curious.md) — 
 - [curl](curl.md) — 
 - [curled](curled.md) — 
+- [curly](curly.root.md) — 
 - [curmudgeon](curmudgeon.md) — 
 - [current](current.md) — 
 - [curricular](curricular.md) — 
@@ -1142,6 +1219,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cursed](cursed.md) — 
 - [cursive](cursive.md) — 
 - [cursor](cursor.md) — 
+- [cursory](cursory.root.md) — 
 - [curt](curt.md) — 
 - [curtail](curtail.md) — 
 - [curtain](curtain.md) — 
@@ -1155,6 +1233,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cuspidate](cuspidate.md) — 
 - [cussed](cussed.md) — 
 - [custodian](custodian.md) — 
+- [custody](custody.root.md) — 
 - [custom](custom.md) — 
 - [customs](customs.md) — 
 - [cut](cut.md) — 
@@ -1170,6 +1249,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cyano](cyano.md) — 
 - [cyanosis](cyanosis.md) — 
 - [cyber](cyber.md) — 
+- [cybernetic](cybernetic.root.md) — 
 - [cycl](cycl.md) — 圆；轮
 - [cycle](cycle.md) — 
 - [cyclic](cyclic.md) — 
@@ -1179,6 +1259,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cyclone](cyclone.md) — 
 - [cyclonic](cyclonic.md) — 
 - [cyclotron](cyclotron.md) — 
+- [cylinder](cylinder.root.md) — 
 - [cylindrical](cylindrical.md) — 
 - [cymbal](cymbal.md) — 
 - [cynic](cynic.md) — 
@@ -1188,6 +1269,7 @@ C 与 G 同源。腓尼基字母 gimel 的名称可能指“投石索”，也�
 - [cysto](cysto.md) — 
 - [cytidine](cytidine.md) — 
 - [cyto](cyto.root.md) — 
+- [cytology](cytology.root.md) — 
 - [cytophotometric](cytophotometric.md) — 
 - [cytoplasm](cytoplasm.md) — 
 - [cytoplasmic](cytoplasmic.md) — 

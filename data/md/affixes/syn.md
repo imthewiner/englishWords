@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | synonymist | noun |  | **syn** + onym + ist |
 | synchronism | noun |  | **syn** + chron + ism |
 | synesthesia | noun |  | **syn** + esthesia |
+| synchronise | verb |  | **syn** + chron + ise |
 | syndactylism | noun |  | **syn** + dactyl + ism |
 | synaesthesia | noun |  | **syn** + aesthesia |
 | idiosyncratic | adj |  | idio + **syn** + cratic |

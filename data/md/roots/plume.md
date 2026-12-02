@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| plumage | noun |  | **plum** + age |
+| plumose | adj |  | **plum** + ose |
+| plumule | noun |  | **plum** + ule |
 | displume | verb |  | dis + **plume** |
 | plumelike | adj |  | **plume** + like |
 

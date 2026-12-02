@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（264）
+## 相关单词（269）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | ointment | noun |  | oint + **ment** |
 | vestment | noun |  | vest + **ment** |
 | weldment | noun |  | weld + **ment** |
+| rudiment | noun |  | rud + i + **ment** |
 | treatment | noun |  | treat + **ment** |
 | devilment | noun |  | devil + **ment** |
 | amusement | noun |  | amuse + **ment** |
@@ -58,6 +59,8 @@
 | extolment | noun |  | extol + **ment** |
 | interment | noun |  | inter + **ment** |
 | atonement | noun |  | atone + **ment** |
+| merriment | noun |  | merri + **ment** |
+| worriment | noun |  | worri + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -134,6 +137,7 @@
 | revilement | noun |  | revile + **ment** |
 | settlement | noun |  | settle + **ment** |
 | solacement | noun |  | solace + **ment** |
+| embodiment | noun |  | embodi + **ment** |
 | containment | noun |  | con + tain + **ment** |
 | achievement |  |  | achieve + **ment** |
 | discernment | noun |  | discern + **ment** |
@@ -262,6 +266,7 @@
 | replenishment | noun |  | replenish + **ment** |
 | transshipment | noun |  | trans + ship + **ment** |
 | mismanagement | noun |  | mis + man + age + **ment** |
+| accompaniment |  |  | accompani + **ment** |
 | accomplishment |  |  | accomplish + **ment** |
 | aggrandizement | noun |  | aggrandize + **ment** |
 | understatement | noun |  | understate + **ment** |

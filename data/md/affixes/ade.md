@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | limeade | noun |  | lime + **ade** |
 | blockade | noun |  | block + **ade** |
 | stockade | noun |  | stock + **ade** |
+| marinade | noun |  | marin + **ade** |
 | gasconade | noun |  | gascon + **ade** |
 | orangeade | noun |  | orange + **ade** |
 | cannonade | noun |  | cannon + **ade** |

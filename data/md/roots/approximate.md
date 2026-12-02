@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| approximation | noun |  | **approximat** + ion |
+| approximative | adj |  | **approximat** + ive |
 
 ## 证据原文
 

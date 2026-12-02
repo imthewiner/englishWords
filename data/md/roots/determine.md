@@ -9,12 +9,20 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| determiner | noun |  | **determin** + er |
 | redetermine | verb |  | re + **determine** |
+| determinant | noun |  | **determin** + ant |
+| determinist | noun |  | **determin** + ist |
 | predetermine | verb |  | pre + **determine** |
+| determinable | noun |  | **determin** + able |
+| determination | noun |  | **determin** + ation |
+| determinative | noun |  | **determin** + ative |
+| indeterminably | adv |  | in + **determin** + ably |
+| undeterminable | adj |  | un + **determin** + able |
 
 ## 证据原文
 

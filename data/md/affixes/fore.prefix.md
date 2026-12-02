@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（61）
+## 相关单词（62）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -65,6 +65,7 @@
 | foreperson | noun |  | **fore** + person |
 | forerunner | noun |  | **fore** + runner |
 | forecaster | noun |  | **fore** + cast + er |
+| foreboding | noun |  | **fore** + bod + ing |
 | forethought | noun |  | **fore** + thought |
 | foresighted | adj |  | **fore** + sight + ed |
 | foreshorten | verb |  | **fore** + shorten |

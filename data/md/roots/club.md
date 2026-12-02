@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | clubable | adj |  | **club** + able |
+| clubbish | adj |  | **clubb** + ish |
+| clubbable | adj |  | **clubb** + able |
 
 ## 证据原文
 

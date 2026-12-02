@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| favourably | adv |  | **favourab** + ly |
 | unfavourable | adj |  | un + **favourable** |
 | favourableness | noun |  | **favourable** + ness |
 

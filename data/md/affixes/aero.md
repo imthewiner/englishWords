@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| aerosol | verb |  | **aero** + sol |
 | aerogram | noun |  | **aero** + gram |
 | aerophile | noun |  | **aero** + phile |
 | aeroplane | verb |  | **aero** + plane |

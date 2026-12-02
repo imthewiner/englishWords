@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| bracer | noun |  | **brac** + er |
 | embrace | verb |  | em + **brace** |
 | unbrace | verb |  | un + **brace** |
+| bracing | verb |  | **brac** + ing |
 | embracement | noun |  | em + **brace** + ment |
 
 ## 证据原文

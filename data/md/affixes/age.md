@@ -9,14 +9,17 @@
 ## 演变链
 
 
-## 相关单词（56）
+## 相关单词（66）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| usage | noun |  | us + **age** |
 | eatage | noun |  | eat + **age** |
 | towage | noun |  | tow + **age** |
 | ohmage | noun |  | ohm + **age** |
 | outage | noun |  | out + **age** |
+| dotage | noun |  | dot + **age** |
+| pipage | noun |  | pip + **age** |
 | package | verb |  | pack + **age** |
 | signage | noun |  | sign + **age** |
 | corkage | noun |  | cork + **age** |
@@ -35,6 +38,10 @@
 | tillage | noun |  | till + **age** |
 | herbage | noun |  | herb + **age** |
 | carnage | noun |  | carn + **age** |
+| tunnage |  |  | tunn + **age** |
+| baggage | noun |  | bagg + **age** |
+| plumage | noun |  | plum + **age** |
+| pottage | noun |  | pott + **age** |
 | truckage | noun |  | truck + **age** |
 | driftage | noun |  | drift + **age** |
 | baronage | noun |  | baron + **age** |
@@ -42,6 +49,7 @@
 | heritage | noun |  | herit + **age** |
 | leverage | noun |  | lever + **age** |
 | wharfage | noun |  | wharf + **age** |
+| drippage | noun |  | dripp + **age** |
 | patronage | noun |  | patron + **age** |
 | orphanage | noun |  | orphan + **age** |
 | cellarage | noun |  | cellar + **age** |
@@ -58,6 +66,7 @@
 | parsonage | noun |  | parson + **age** |
 | personage | noun |  | person + **age** |
 | pilferage | noun |  | pilfer + **age** |
+| pasturage | noun |  | pastur + **age** |
 | expressage | noun |  | express + **age** |
 | freightage | noun |  | freight + **age** |
 | baronetage | noun |  | baronet + **age** |
@@ -68,6 +77,7 @@
 | surplusage | noun |  | surplus + **age** |
 | telpherage | noun |  | telpher + **age** |
 | villeinage | noun |  | villein + **age** |
+| assemblage | noun |  | assembl + **age** |
 | patrilineage | noun |  | patri + line + **age** |
 
 ## 证据原文

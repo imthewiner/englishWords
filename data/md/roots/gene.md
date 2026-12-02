@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | transgene | noun |  | trans + **gene** |
 | allogeneic |  |  | allo + **gene** + ic |
 | biogenetic | adj |  | bio + **gene** + tic |
+| homogenous | adj |  | homo + **gen** + ous |
 | phylogenetically | adv |  | phylo + **gene** + tic + ally |
 
 ## 证据原文

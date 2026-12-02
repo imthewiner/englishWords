@@ -9,10 +9,15 @@
 ## 演变链
 
 
-## 相关单词（34）
+## 相关单词（50）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| guidance | noun |  | guid + **ance** |
+| variance | noun |  | vari + **ance** |
+| reliance | noun |  | reli + **ance** |
+| issuance | noun |  | issu + **ance** |
+| riddance | noun |  | ridd + **ance** |
 | semblance | noun |  | sem + bl + **ance** |
 | utterance | noun |  | utter + **ance** |
 | allowance | verb |  | allow + **ance** |
@@ -21,6 +26,12 @@
 | severance | noun |  | sever + **ance** |
 | annoyance | noun |  | annoy + **ance** |
 | reactance | noun |  | re + act + **ance** |
+| appliance | noun |  | appli + **ance** |
+| grievance | noun |  | griev + **ance** |
+| assurance | noun |  | assur + **ance** |
+| endurance | noun |  | endur + **ance** |
+| dalliance | noun |  | dalli + **ance** |
+| pursuance | noun |  | pursu + **ance** |
 | accordance |  |  | accord + **ance** |
 | acceptance |  |  | accept + **ance** |
 | resistance | noun |  | resist + **ance** |
@@ -34,12 +45,17 @@
 | reluctance | noun |  | reluct + **ance** |
 | repentance | noun |  | repent + **ance** |
 | sufferance | noun |  | suf + fer + **ance** |
+| admittance |  |  | admitt + **ance** |
+| remittance | noun |  | remitt + **ance** |
+| nurturance | noun |  | nurtur + **ance** |
 | conductance | noun |  | conduct + **ance** |
 | deliverance | noun |  | deliver + **ance** |
 | furtherance | noun |  | further + **ance** |
 | inheritance | noun |  | inherit + **ance** |
 | reflectance | noun |  | reflect + **ance** |
 | discordance | noun |  | discord + **ance** |
+| contrivance | noun |  | contriv + **ance** |
+| forbiddance | noun |  | forbidd + **ance** |
 | acquaintance |  |  | acquaint + **ance** |
 | reappearance | noun |  | reappear + **ance** |
 | disappearance | noun |  | disappear + **ance** |

@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| distributer | noun |  | **distribut** + er |
 | redistribute | verb |  | re + **distribute** |
+| distribution | noun |  | **distribut** + ion |
+| distributary | adj |  | **distribut** + ary |
 
 ## 证据原文
 

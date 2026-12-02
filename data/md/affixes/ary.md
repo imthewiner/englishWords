@@ -9,14 +9,19 @@
 ## 演变链
 
 
-## 相关单词（50）
+## 相关单词（68）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | binary | noun |  | bin + **ary** |
+| zonary | adj |  | zon + **ary** |
 | piscary | noun |  | pisc + **ary** |
+| urinary | adj |  | urin + **ary** |
+| mammary | adj |  | mamm + **ary** |
+| sectary | noun |  | sect + **ary** |
 | honorary | adj |  | honor + **ary** |
 | boundary | noun |  | bound + **ary** |
+| sanitary | adj |  | sanit + **ary** |
 | legendary | adj |  | legend + **ary** |
 | legionary | noun |  | legion + **ary** |
 | customary | adj |  | custom + **ary** |
@@ -25,11 +30,22 @@
 | secondary | adj |  | second + **ary** |
 | momentary | adj |  | moment + **ary** |
 | budgetary | adj |  | budget + **ary** |
+| adversary |  |  | advers + **ary** |
+| imaginary | adj |  | imagin + **ary** |
+| antiquary | noun |  | antiqu + **ary** |
+| papillary | adj |  | papill + **ary** |
+| maxillary | adj |  | maxill + **ary** |
+| medullary | adj |  | medull + **ary** |
+| mandatary | noun |  | mandat + **ary** |
+| ampullary | adj |  | ampull + **ary** |
+| temporary | adj |  | tempor + **ary** |
 | stationary | adj |  | station + **ary** |
 | pensionary | noun |  | pension + **ary** |
 | dictionary | verb |  | diction + **ary** |
 | elementary | adj |  | element + **ary** |
 | missionary | adj |  | miss + ion + **ary** |
+| carpellary | adj |  | carpell + **ary** |
+| sanguinary | adj |  | sanguin + **ary** |
 | petitionary | adj |  | petition + **ary** |
 | fragmentary | adj |  | fragment + **ary** |
 | illusionary | adj |  | illusion + **ary** |
@@ -38,6 +54,7 @@
 | functionary | noun |  | function + **ary** |
 | rudimentary | adj |  | rudiment + **ary** |
 | sedimentary | adj |  | sediment + **ary** |
+| evidentiary | adj |  | evidenti + **ary** |
 | provisionary | adj |  | provision + **ary** |
 | abolitionary |  |  | abolition + **ary** |
 | accretionary |  |  | accretion + **ary** |
@@ -48,6 +65,7 @@
 | probationary | adj |  | probation + **ary** |
 | recessionary | adj |  | recess + ion + **ary** |
 | reversionary | noun |  | reversion + **ary** |
+| distributary | adj |  | distribut + **ary** |
 | revolutionary | adj |  | revolution + **ary** |
 | complementary | adj |  | complement + **ary** |
 | discretionary | adj |  | discretion + **ary** |

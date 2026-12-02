@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| taster | noun |  | **tast** + er |
+| tasting | verb |  | **tast** + ing |
 | distaste | noun |  | dis + **taste** |
 | foretaste | verb |  | fore + **taste** |
 | tasteless | adj |  | **taste** + less |

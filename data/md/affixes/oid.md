@@ -9,13 +9,16 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | lipoid | adj |  | lip + **oid** |
+| conoid | adj |  | con + **oid** |
 | adenoid |  |  | aden + **oid** |
 | factoid | noun |  | fact + **oid** |
+| haploid | adj |  | hapl + **oid** |
+| ctenoid | adj |  | cten + **oid** |
 | humanoid | adj |  | human + **oid** |
 | amoeboid | adj |  | amoeb + **oid** |
 | virusoid | noun |  | virus + **oid** |
@@ -27,6 +30,11 @@
 | ammonoid | noun |  | ammon + **oid** |
 | sinusoid | noun |  | sinus + **oid** |
 | hominoid | noun |  | homin + **oid** |
+| centroid | noun |  | centr + **oid** |
+| medusoid | noun |  | medus + **oid** |
+| benzenoid | adj |  | benzen + **oid** |
+| erythroid | adj |  | erythr + **oid** |
+| blennioid | noun |  | blenni + **oid** |
 | asteroidal | adj |  | aster + **oid** + al |
 | sinusoidal | adj |  | sinus + **oid** + al |
 | sinusoidally | adv |  | sinus + **oid** + al + ly |

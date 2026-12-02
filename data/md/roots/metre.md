@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| metric | adj |  | **metr** + ic |
 | kilometre | noun |  | kilo + **metre** |
 | decametre | noun |  | deca + **metre** |
 | decimetre | noun |  | deci + **metre** |

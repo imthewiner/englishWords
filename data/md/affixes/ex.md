@@ -13,7 +13,7 @@
 3. 中古法语 ex-
 4. 英语 ex-
 
-## 相关单词（35）
+## 相关单词（38）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | expose | v. | 暴露；揭露 | **ex** + pos + e |
 | egress | n. | 外出；出口 | **e** + gress |
 | effect | n. | 效果；影响 | **ef** + fect |
+| nicety | noun |  | nic + **e** + ty |
 | educate | v. | 教育 | **e** + duc + ate |
 | extract | v. | 提取；摘录 | **ex** + tract |
 | evidence | n. | 证据 | **e** + vid + ence |
@@ -45,6 +46,8 @@
 | extendible | adj |  | **ex** + tend + ible |
 | inducement | noun |  | in + duc + **e** + ment |
 | reelection | noun |  | re + **e** + lect + ion |
+| exodontics | noun |  | **ex** + odont + ics |
+| exodontist | noun |  | **ex** + odont + ist |
 | effectively | adv |  | **ef** + fect + ive + ly |
 | exportation | noun |  | **ex** + port + ation |
 | expostulate | verb |  | **ex** + postulate |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | carpospore | noun |  | carpo + **spore** |
 | microspore | noun |  | micro + **spore** |
 | arthrospore | noun |  | arthro + **spore** |
+| archesporium | noun |  | arche + **spor** + ium |
 | chlamydospore | noun |  | chlamydo + **spore** |
 | teliospore | noun |  | telio + **spore** |
 

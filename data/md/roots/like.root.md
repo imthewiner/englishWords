@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | likely | adv |  | **like** + ly |
 | belike | verb |  | be + **like** |
+| liking | verb |  | **lik** + ing |
 | dislike | noun |  | dis + **like** |
 | podlike | adj |  | pod + **like** |
 | likewise | adv |  | **like** + wise |

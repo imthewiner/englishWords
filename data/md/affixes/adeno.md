@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | adenovirus |  |  | **adeno** + virus |
+| adenomyosis |  |  | **adeno** + my + osis |
 | adenocarcinoma |  |  | **adeno** + carcinoma |
 | adenomyosarcoma |  |  | **adeno** + myosarcoma |
 | adenocarcinomatous |  |  | **adeno** + carcinomatous |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,11 +19,13 @@
 | baroness | noun |  | baron + **ess** |
 | giantess | noun |  | giant + **ess** |
 | prioress | noun |  | prior + **ess** |
+| princess | noun |  | princ + **ess** |
 | murderess | noun |  | murder + **ess** |
 | patroness | noun |  | patron + **ess** |
 | priestess | noun |  | priest + **ess** |
 | authoress | noun |  | author + **ess** |
 | deaconess | noun |  | deacon + **ess** |
+| procuress | noun |  | procur + **ess** |
 | manageress | noun |  | manager + **ess** |
 | stewardess | noun |  | steward + **ess** |
 | prophetess | noun |  | prophet + **ess** |

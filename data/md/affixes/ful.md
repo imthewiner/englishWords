@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（251）
+## 相关单词（256）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -81,6 +81,7 @@
 | pailful | noun |  | pail + **ful** |
 | tankful | noun |  | tank + **ful** |
 | handful | noun |  | hand + **ful** |
+| dutiful | adj |  | duti + **ful** |
 | colorful | adj |  | color + **ful** |
 | scornful | adj |  | scorn + **ful** |
 | faithful | adj |  | faith + **ful** |
@@ -126,6 +127,8 @@
 | vengeful | adj |  | venge + **ful** |
 | wrathful | adj |  | wrath + **ful** |
 | youthful | adj |  | youth + **ful** |
+| fanciful | adj |  | fanci + **ful** |
+| merciful | adj |  | merci + **ful** |
 | stressful | adj |  | stress + **ful** |
 | sorrowful | adj |  | sorrow + **ful** |
 | flavorful | adj |  | flavor + **ful** |
@@ -172,6 +175,8 @@
 | unhelpful | adj |  | un + help + **ful** |
 | wishfully | adv |  | wish + **ful** + ly |
 | zestfully | adv |  | zest + **ful** + ly |
+| beautiful | noun |  | beauti + **ful** |
+| bountiful | adj |  | bounti + **ful** |
 | purposeful | adj |  | purpose + **ful** |
 | neglectful | adj |  | neglect + **ful** |
 | successful | adj |  | success + **ful** |

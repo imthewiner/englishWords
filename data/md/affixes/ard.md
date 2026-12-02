@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| dotard | noun |  | dot + **ard** |
 | dullard | noun |  | dull + **ard** |
 | standard | intj |  | stand + **ard** |
+| sluggard | noun |  | slugg + **ard** |
 | standardise | verb |  | stand + **ard** + ise |
 | standardize | verb |  | stand + **ard** + ize |
 | substandard | adj |  | sub + stand + **ard** |

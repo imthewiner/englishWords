@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | shipside | noun |  | **ship** + side |
 | shipmate | noun |  | **ship** + mate |
 | shipment | noun |  | **ship** + ment |
+| shipping | noun |  | **shipp** + ing |
 | reshipment | noun |  | re + **ship** + ment |
 | transshipment | noun |  | trans + **ship** + ment |
 

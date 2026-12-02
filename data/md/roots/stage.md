@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | upstage | noun |  | up + **stage** |
+| staging | verb |  | **stag** + ing |
 | forestage | noun |  | fore + **stage** |
 | downstage | adv |  | down + **stage** |
 | multistage | adj |  | multi + **stage** |

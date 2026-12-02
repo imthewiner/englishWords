@@ -55,6 +55,7 @@
 - [lame](lame.md) — 
 - [lament](lament.md) — 
 - [lamented](lamented.md) — 
+- [laminate](laminate.root.md) — 
 - [lamp](lamp.md) — 
 - [lampoon](lampoon.md) — 
 - [lance](lance.md) — 
@@ -62,6 +63,7 @@
 - [lancet](lancet.md) — 
 - [land](land.root.md) — 
 - [landlubber](landlubber.md) — 
+- [landscape](landscape.root.md) — 
 - [lane](lane.md) — 
 - [langlauf](langlauf.md) — 
 - [language](language.md) — 
@@ -72,6 +74,7 @@
 - [lantern](lantern.md) — 
 - [lap](lap.md) — 
 - [laparo](laparo.md) — 
+- [larceny](larceny.root.md) — 
 - [lard](lard.md) — 
 - [large](large.md) — 
 - [lark](lark.md) — 
@@ -89,6 +92,7 @@
 - [lateral](lateral.md) — 
 - [laterality](laterality.md) — 
 - [lather](lather.md) — 
+- [latitude](latitude.root.md) — 
 - [latter](latter.md) — 
 - [lattice](lattice.md) — 
 - [laud](laud.md) — 
@@ -135,6 +139,7 @@
 - [legged](legged.md) — 
 - [legible](legible.md) — 
 - [legion](legion.md) — 
+- [legislate](legislate.root.md) — 
 - [legislative](legislative.md) — 
 - [legislator](legislator.md) — 
 - [legitimacy](legitimacy.md) — 
@@ -147,6 +152,7 @@
 - [lender](lender.md) — 
 - [length](length.md) — 
 - [lengthen](lengthen.md) — 
+- [lengthy](lengthy.root.md) — 
 - [lenient](lenient.md) — 
 - [lens](lens.md) — 
 - [leopard](leopard.md) — 
@@ -209,6 +215,7 @@
 - [limn](limn.md) — 
 - [limn](limn.root.md) — 
 - [limnological](limnological.md) — 
+- [limnology](limnology.root.md) — 
 - [limp](limp.md) — 
 - [limpid](limpid.md) — 
 - [lind](lind.md) — 
@@ -246,6 +253,7 @@
 - [listless](listless.md) — 
 - [lit](lit.md) — 
 - [liter](liter.md) — 
+- [literacy](literacy.root.md) — 
 - [literal](literal.md) — 
 - [literary](literary.md) — 
 - [literate](literate.md) — 
@@ -265,6 +273,7 @@
 - [little](little.md) — 
 - [littoral](littoral.md) — 
 - [liturgic](liturgic.md) — 
+- [liturgy](liturgy.root.md) — 
 - [live](live.md) — 
 - [liveable](liveable.md) — 
 - [liver](liver.md) — 
@@ -298,6 +307,7 @@
 - [loculate](loculate.md) — 
 - [lodge](lodge.md) — 
 - [loft](loft.md) — 
+- [lofty](lofty.root.md) — 
 - [log](log.md) — 言词；道理；学科
 - [logarithm](logarithm.md) — 
 - [logarithmic](logarithmic.md) — 
@@ -324,6 +334,7 @@
 - [loose](loose.md) — 
 - [loosen](loosen.md) — 
 - [loot](loot.md) — 
+- [lop](lop.root.md) — 
 - [lope](lope.md) — 
 - [loper](loper.md) — 
 - [lopsided](lopsided.md) — 
@@ -332,6 +343,7 @@
 - [lord](lord.md) — 
 - [lore](lore.md) — 
 - [lorn](lorn.md) — 
+- [loss](loss.root.md) — 
 - [lot](lot.md) — 
 - [loud](loud.md) — 
 - [lounge](lounge.md) — 
@@ -350,11 +362,13 @@
 - [lowering](lowering.md) — 
 - [loyal](loyal.md) — 
 - [lubber](lubber.md) — 
+- [lubricate](lubricate.root.md) — 
 - [lubricated](lubricated.md) — 
 - [lucent](lucent.md) — 
 - [luci](luci.root.md) — 
 - [lucid](lucid.md) — 
 - [luck](luck.md) — 
+- [lucky](lucky.root.md) — 
 - [lucrative](lucrative.md) — 
 - [ludicrous](ludicrous.md) — 
 - [lug](lug.md) — 
@@ -381,17 +395,21 @@
 - [lustful](lustful.md) — 
 - [lustre](lustre.md) — 
 - [lustreless](lustreless.md) — 
+- [lusty](lusty.root.md) — 
 - [lute](lute.md) — 
 - [luxate](luxate.md) — 
 - [luxuriant](luxuriant.md) — 
 - [luxurious](luxurious.md) — 
+- [luxury](luxury.root.md) — 
 - [lying](lying.md) — 
 - [lymph](lymph.md) — 
 - [lympho](lympho.md) — 
+- [lymphocyte](lymphocyte.root.md) — 
 - [lynch](lynch.md) — 
 - [lyre](lyre.md) — 
 - [lyrical](lyrical.md) — 
 - [lysin](lysin.md) — 
+- [lysine](lysine.root.md) — 
 - [lyso](lyso.md) — 
 - [lysogenic](lysogenic.md) — 
 - [lytic](lytic.md) — 

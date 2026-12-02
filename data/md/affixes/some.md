@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（46）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -38,6 +38,8 @@
 | threesome | noun |  | three + **some** |
 | toothsome | adj |  | tooth + **some** |
 | loathsome | adj |  | loath + **some** |
+| wearisome | adj |  | weari + **some** |
+| worrisome | adj |  | worri + **some** |
 | centrosome | noun |  | centro + **some** |
 | dictyosome | noun |  | dictyo + **some** |
 | meddlesome | adj |  | meddle + **some** |

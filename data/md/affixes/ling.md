@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | greenling | noun |  | green + **ling** |
 | worldling | noun |  | world + **ling** |
 | foundling | noun |  | found + **ling** |
+| brambling | noun |  | bramb + **ling** |
 | changeling | noun |  | change + **ling** |
 | groundling | noun |  | ground + **ling** |
 | fingerling | noun |  | finger + **ling** |

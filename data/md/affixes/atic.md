@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | systematic | adv |  | system + **atic** |
 | problematic | noun |  | problem + **atic** |
 | symptomatic | adj |  | symptom + **atic** |
+| anagrammatic | adj |  | anagramm + **atic** |
 | axiomatically | adv |  | axiom + **atic** + ally |
 | problematical | adj |  | problem + **atic** + al |
 | problematically | adv |  | problem + **atic** + ally |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | disclose | noun |  | dis + **close** |
 | foreclose | verb |  | fore + **close** |
 | closeness | noun |  | **close** + ness |
+| closemouthed | adj |  | **close** + mouthed |
 
 ## 证据原文
 

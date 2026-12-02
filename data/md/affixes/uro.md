@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | urologist | noun |  | **uro** + logist |
 | urokinase | noun |  | **uro** + kinase |
 | urogenital | adj |  | **uro** + genital |
+| uranalysis | noun |  | **ur** + analysis |
+| urarthritis | noun |  | **ur** + arthritis |
 
 ## 证据原文
 

@@ -80,7 +80,9 @@
 - [tank](tank.md) — 
 - [tanker](tanker.md) — 
 - [tanned](tanned.md) — 
+- [tantalize](tantalize.root.md) — 
 - [tantalizing](tantalizing.md) — 
+- [tantalum](tantalum.root.md) — 
 - [tap](tap.md) — 
 - [tape](tape.md) — 
 - [taped](taped.md) — 
@@ -99,6 +101,7 @@
 - [tasted](tasted.md) — 
 - [tasteful](tasteful.md) — 
 - [tasteless](tasteless.md) — 
+- [tasty](tasty.root.md) — 
 - [tatter](tatter.md) — 
 - [tattle](tattle.md) — 
 - [tau](tau.md) — 
@@ -107,11 +110,13 @@
 - [taunting](taunting.md) — 
 - [tauon](tauon.md) — 
 - [taut](taut.md) — 
+- [tawdry](tawdry.root.md) — 
 - [tax](tax.root.md) — 
 - [taxable](taxable.md) — 
 - [taxed](taxed.md) — 
 - [taxi](taxi.md) — 
 - [taxonomic](taxonomic.md) — 
+- [taxonomy](taxonomy.root.md) — 
 - [taxy](taxy.md) — 
 - [tea](tea.md) — 
 - [teach](teach.md) — 
@@ -162,9 +167,12 @@
 - [temperament](temperament.md) — 
 - [temperamental](temperamental.md) — 
 - [temperate](temperate.md) — 
+- [tempered](tempered.root.md) — 
 - [tempest](tempest.md) — 
 - [tempestuous](tempestuous.md) — 
+- [tempor](tempor.stem.md) — 
 - [temporal](temporal.md) — 
+- [temporary](temporary.root.md) — 
 - [tempt](tempt.md) — 
 - [tempting](tempting.md) — 
 - [ten](ten.md) — 握住；保持
@@ -182,6 +190,7 @@
 - [tense](tense.md) — 
 - [tension](tension.md) — 
 - [tensive](tensive.md) — 
+- [tentacle](tentacle.root.md) — 
 - [tentative](tentative.md) — 
 - [tenter](tenter.md) — 
 - [tenth](tenth.md) — 
@@ -189,7 +198,10 @@
 - [tepid](tepid.md) — 
 - [ter](ter.md) — 
 - [terato](terato.md) — 
+- [tergiversate](tergiversate.root.md) — 
+- [term](term.root.md) — 
 - [terminal](terminal.md) — 
+- [terminate](terminate.root.md) — 
 - [terminous](terminous.md) — 
 - [terr](terr.md) — 土地；陆地
 - [terrestrial](terrestrial.md) — 
@@ -204,6 +216,8 @@
 - [tested](tested.md) — 
 - [testis](testis.md) — 
 - [testosterone](testosterone.md) — 
+- [testy](testy.root.md) — 
+- [tetchy](tetchy.root.md) — 
 - [tether](tether.md) — 
 - [tethered](tethered.md) — 
 - [tetr](tetr.md) — 
@@ -218,12 +232,14 @@
 - [thalamically](thalamically.md) — 
 - [thalamus](thalamus.md) — 
 - [thane](thane.md) — 
+- [thank](thank.root.md) — 
 - [thankful](thankful.md) — 
 - [thanks](thanks.md) — 
 - [thaumato](thaumato.md) — 
 - [thaw](thaw.md) — 
 - [theater](theater.md) — 
 - [theatre](theatre.md) — 
+- [theatric](theatric.stem.md) — 
 - [theatrical](theatrical.md) — 
 - [theca](theca.md) — 
 - [thecium](thecium.md) — 
@@ -236,7 +252,10 @@
 - [theo](theo.root.md) — 
 - [theocrat](theocrat.md) — 
 - [theological](theological.md) — 
+- [theology](theology.root.md) — 
 - [theoretical](theoretical.md) — 
+- [theory](theory.root.md) — 
+- [theosophy](theosophy.root.md) — 
 - [therapeutic](therapeutic.md) — 
 - [therapeutics](therapeutics.md) — 
 - [therapist](therapist.md) — 
@@ -255,9 +274,11 @@
 - [thiazine](thiazine.md) — 
 - [thick](thick.md) — 
 - [thicken](thicken.md) — 
+- [thieve](thieve.root.md) — 
 - [thievish](thievish.md) — 
 - [thigh](thigh.md) — 
 - [thimble](thimble.md) — 
+- [thin](thin.root.md) — 
 - [thing](thing.md) — 
 - [think](think.md) — 
 - [thinking](thinking.md) — 
@@ -292,6 +313,7 @@
 - [thromb](thromb.md) — 
 - [thrombin](thrombin.md) — 
 - [thrombo](thrombo.md) — 
+- [thrombocyte](thrombocyte.root.md) — 
 - [thrombosis](thrombosis.md) — 
 - [throne](throne.md) — 
 - [throttle](throttle.md) — 
@@ -415,6 +437,7 @@
 - [touchable](touchable.md) — 
 - [touched](touched.md) — 
 - [touching](touching.md) — 
+- [touchy](touchy.root.md) — 
 - [tough](tough.md) — 
 - [toughened](toughened.md) — 
 - [tour](tour.md) — 
@@ -428,6 +451,7 @@
 - [tox](tox.md) — 
 - [toxic](toxic.md) — 
 - [toxico](toxico.md) — 
+- [toxicology](toxicology.root.md) — 
 - [toxicosis](toxicosis.md) — 
 - [toxification](toxification.md) — 
 - [toxin](toxin.md) — 
@@ -447,6 +471,7 @@
 - [traditionalist](traditionalist.md) — 
 - [traduce](traduce.md) — 
 - [traffic](traffic.md) — 
+- [tragedy](tragedy.root.md) — 
 - [tragic](tragic.md) — 
 - [trail](trail.md) — 
 - [train](train.md) — 
@@ -458,10 +483,13 @@
 - [tramp](tramp.md) — 
 - [trance](trance.md) — 
 - [tranquil](tranquil.md) — 
+- [tranquilize](tranquilize.root.md) — 
 - [transact](transact.md) — 
 - [transcend](transcend.md) — 
+- [transcendent](transcendent.stem.md) — 
 - [transcendental](transcendental.md) — 
 - [transcript](transcript.md) — 
+- [transduce](transduce.root.md) — 
 - [transfer](transfer.md) — 
 - [transferable](transferable.md) — 
 - [transferase](transferase.md) — 
@@ -473,6 +501,7 @@
 - [transition](transition.md) — 
 - [transitional](transitional.md) — 
 - [transitive](transitive.md) — 
+- [transitory](transitory.root.md) — 
 - [translatable](translatable.md) — 
 - [translate](translate.md) — 
 - [translation](translation.md) — 
@@ -481,11 +510,13 @@
 - [transmit](transmit.md) — 
 - [transmitter](transmitter.md) — 
 - [transmutable](transmutable.md) — 
+- [transmute](transmute.root.md) — 
 - [transparency](transparency.md) — 
 - [transparent](transparent.md) — 
 - [transplant](transplant.md) — 
 - [transplantation](transplantation.md) — 
 - [transport](transport.md) — 
+- [transpose](transpose.root.md) — 
 - [transversal](transversal.md) — 
 - [transverse](transverse.md) — 
 - [trap](trap.md) — 
@@ -527,8 +558,10 @@
 - [trichloro](trichloro.md) — 
 - [trick](trick.md) — 
 - [tricks](tricks.md) — 
+- [tricky](tricky.root.md) — 
 - [tricyclic](tricyclic.md) — 
 - [tried](tried.md) — 
+- [trifle](trifle.root.md) — 
 - [trigger](trigger.md) — 
 - [trigon](trigon.md) — 
 - [trigono](trigono.root.md) — 
@@ -600,6 +633,7 @@
 - [tumor](tumor.md) — 
 - [tumour](tumour.md) — 
 - [tumultuous](tumultuous.md) — 
+- [tun](tun.root.md) — 
 - [tuna](tuna.md) — 
 - [tune](tune.md) — 
 - [tuneful](tuneful.md) — 
@@ -618,6 +652,7 @@
 - [tutored](tutored.md) — 
 - [tutorial](tutorial.md) — 
 - [tuxedo](tuxedo.md) — 
+- [twain](twain.root.md) — 
 - [tway](tway.md) — 
 - [tweed](tweed.md) — 
 - [tweet](tweet.md) — 
@@ -625,6 +660,7 @@
 - [twig](twig.md) — 
 - [twin](twin.md) — 
 - [twine](twine.md) — 
+- [twinkle](twinkle.root.md) — 
 - [twirling](twirling.md) — 
 - [twist](twist.md) — 
 - [twister](twister.md) — 
@@ -637,3 +673,6 @@
 - [typic](typic.md) — 
 - [typical](typical.md) — 
 - [typographical](typographical.md) — 
+- [typography](typography.root.md) — 
+- [tyranny](tyranny.root.md) — 
+- [tyrosine](tyrosine.root.md) — 

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| voter | noun |  | **vot** + er |
+| voting | adj |  | **vot** + ing |
 | outvote | verb |  | out + **vote** |
 | voteless | adj |  | **vote** + less |
 

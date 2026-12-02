@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| reputably | adv |  | **reputab** + ly |
 | disreputable | adj |  | dis + **reputable** |
 | disreputableness | noun |  | dis + **reputable** + ness |
 

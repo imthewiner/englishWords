@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | profiteer | noun |  | profit + **eer** |
 | puppeteer | noun |  | puppet + **eer** |
 | sloganeer | noun |  | slogan + **eer** |
+| privateer | noun |  | privat + **eer** |
 | harpooneer | noun |  | harpoon + **eer** |
 | patrioteer | noun |  | patriot + **eer** |
 | auctioneer | noun |  | auction + **eer** |

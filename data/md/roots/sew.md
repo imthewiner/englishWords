@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sewn | verb |  | **sew** + n |
 | sewer | noun |  | **sew** + er |
 | resew | verb |  | re + **sew** |
 | sewing | noun |  | **sew** + ing |

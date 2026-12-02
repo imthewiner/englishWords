@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,12 @@
 | polyose | noun |  | poly + **ose** |
 | cormose | adj |  | corm + **ose** |
 | maltose | noun |  | malt + **ose** |
+| viscose | noun |  | visc + **ose** |
+| plumose | adj |  | plum + **ose** |
 | varicose | adj |  | varic + **ose** |
+| nodulose | adj |  | nodul + **ose** |
 | quartzose | adj |  | quartz + **ose** |
+| granulose | noun |  | granul + **ose** |
 
 ## 证据原文
 

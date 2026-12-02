@@ -9,15 +9,45 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | directory | noun |  | direct + **ory** |
+| crematory | adj |  | cremat + **ory** |
+| mandatory | noun |  | mandat + **ory** |
+| statutory | adj |  | statut + **ory** |
+| vibratory | adj |  | vibrat + **ory** |
 | consistory | noun |  | consist + **ory** |
+| initiatory | adj |  | initiat + **ory** |
+| mitigatory | adj |  | mitigat + **ory** |
+| suspensory | adj |  | suspens + **ory** |
+| undulatory | adj |  | undulat + **ory** |
+| indicatory | adj |  | indicat + **ory** |
 | prohibitory | adj |  | prohibit + **ory** |
 | valedictory | adj |  | valedict + **ory** |
+| exculpatory | adj |  | exculpat + **ory** |
+| celebratory | adj |  | celebrat + **ory** |
+| supervisory | adj |  | supervis + **ory** |
+| approbatory | adj |  | approbat + **ory** |
+| retaliatory | adj |  | retaliat + **ory** |
+| ventilatory | adj |  | ventilat + **ory** |
+| vindicatory | adj |  | vindicat + **ory** |
+| denigratory | adj |  | denigrat + **ory** |
 | subdirectory | noun |  | sub + direct + **ory** |
+| anticipatory | adj |  | anticipat + **ory** |
+| assimilatory | adj |  | assimilat + **ory** |
+| articulatory | adj |  | articulat + **ory** |
+| depreciatory | adj |  | depreciat + **ory** |
+| facilitatory | adj |  | facilitat + **ory** |
+| calumniatory | adj |  | calumniat + **ory** |
+| hallucinatory | adj |  | hallucinat + **ory** |
+| investigatory | adj |  | investigat + **ory** |
+| participatory | adj |  | participat + **ory** |
+| incriminatory | adj |  | incriminat + **ory** |
+| communicatory | adj |  | communicat + **ory** |
+| discriminatory | adj |  | discriminat + **ory** |
+| congratulatory | adj |  | congratulat + **ory** |
 
 ## 证据原文
 

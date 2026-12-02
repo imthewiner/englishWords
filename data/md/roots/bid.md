@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | forbid | verb |  | for + **bid** |
 | outbid | verb |  | out + **bid** |
+| bidder | noun |  | **bidd** + er |
 | overbid | verb |  | over + **bid** |
 | underbid | verb |  | under + **bid** |
 

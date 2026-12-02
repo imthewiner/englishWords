@@ -13,13 +13,14 @@
 3. 拉丁 capere
 4. 英语 -ceive / -cept / -capt
 
-## 相关单词（16）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | recap | noun |  | re + **cap** |
 | accept | v. | 接受 | ac + **cept** |
 | capful | noun |  | **cap** + ful |
+| capped | adj |  | **capp** + ed |
 | capture | v. | 俘获；捕捉 | **capt** + ure |
 | concept | n. | 概念 | con + **cept** |
 | receive | v. | 收到；接收 | re + **ceiv** + e |

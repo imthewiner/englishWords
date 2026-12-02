@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（41）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,9 +31,11 @@
 | manlike |  |  | **man** + like |
 | unmanly | adj |  | un + **man** + ly |
 | mankind | name |  | **man** + kind |
+| mannish | adj |  | **mann** + ish |
 | superman | name |  | super + **man** |
 | townsman | noun |  | town + s + **man** |
 | manually | adv |  | **man** + ual + ly |
+| mannikin | noun |  | **mann** + ikin |
 | fieldsman | noun |  | field + s + **man** |
 | mismanage | verb |  | mis + **man** + age |
 | management | n. | 管理；管理层 | **man** + age + ment |

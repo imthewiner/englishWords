@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cupule | noun |  | cup + **ule** |
+| nodule | noun |  | nod + **ule** |
+| zonule | noun |  | zon + **ule** |
 | ductule | noun |  | duct + **ule** |
+| plumule | noun |  | plum + **ule** |
 | chondrule | noun |  | chondr + **ule** |
 
 ## 证据原文

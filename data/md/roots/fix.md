@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | affix | noun |  | af + **fix** |
 | fixate | verb |  | **fix** + ate |
 | prefix | noun |  | pre + **fix** |
+| suffix | noun |  | suf + **fix** |
 | postfix | verb |  | post + **fix** |
 | affixal | adj |  | af + **fix** + al |
 | fixation | noun |  | **fix** + ation |

@@ -1,0 +1,1087 @@
+{
+  "generated_at": "2026-12-02 11:24:03",
+  "method": "逐接缝命名规则；每条接缝只允许一条已登记规则；一词最多两处规则接缝；还原拼接必须逐字符等于词形。不接受任意 Levenshtein 编辑距离。",
+  "acceptance": "K4 每规则抽 40 条跨字母段，机器判错切率 > 5% 停用。",
+  "spelling_variants_note": "R11 地域/历史拼写（colour/color、-ise/-ize、-re/-er、clipping）单列 spelling_variants，不进词族。",
+  "rules": [
+    {
+      "id": "R1",
+      "code": "e_drop",
+      "name": "词尾 e 脱落",
+      "trigger": "左部件以 e 结尾，右部件以元音起首（真后缀）",
+      "forward": "abate + able → abat + able = abatable",
+      "inverse": "词形在接缝处少一个 e → 补回 e 即得左部件",
+      "risk": "只对元音起首后缀成立；abridgment/judgment 这类辅音起首的 e 脱落属拼写变体（R11），不放行。",
+      "hits_words": 2327,
+      "hits_published": 7,
+      "hits_draft": 2320,
+      "sampled": 48,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "abatable",
+          "parts": [
+            "abate",
+            "able"
+          ],
+          "evidence": "Middle English -able English -able English abatable From abate + -able."
+        },
+        {
+          "word": "abbreviation",
+          "parts": [
+            "abbreviate",
+            "ion"
+          ],
+          "evidence": "By surface analysis, abbreviate + -ion."
+        },
+        {
+          "word": "abdication",
+          "parts": [
+            "abdicate",
+            "ion"
+          ],
+          "evidence": "By surface analysis, abdicate + -ion."
+        },
+        {
+          "word": "ablative",
+          "parts": [
+            "ablate",
+            "ive"
+          ],
+          "evidence": "The engineering/nautical sense originates from ablate + -ive."
+        },
+        {
+          "word": "abnegator",
+          "parts": [
+            "abnegate",
+            "or"
+          ],
+          "evidence": "Equivalent to abnegate + -or."
+        },
+        {
+          "word": "abradant",
+          "parts": [
+            "abrade",
+            "ant"
+          ],
+          "evidence": "Proto-Indo-European *-onts Proto-Germanic *-andz Proto-West Germanic *-andī Old English -ende Middle English -ant English -ant English abradant From abrade + -ant."
+        },
+        {
+          "word": "abridged",
+          "parts": [
+            "abridge",
+            "ed"
+          ],
+          "evidence": "From abridge + -ed."
+        },
+        {
+          "word": "coincidence",
+          "parts": [
+            "coincide",
+            "ence"
+          ],
+          "evidence": "By surface analysis, coincide + -ence."
+        },
+        {
+          "word": "compartmentalization",
+          "parts": [
+            "compartmentalize",
+            "ation"
+          ],
+          "evidence": "Middle English -acioun English -ation English compartmentalization From compartmentalize + -ation."
+        },
+        {
+          "word": "cubiform",
+          "parts": [
+            "cube",
+            "iform"
+          ],
+          "evidence": "From cube + -iform."
+        },
+        {
+          "word": "masquerader",
+          "parts": [
+            "masquerade",
+            "er"
+          ],
+          "evidence": "Middle English -er English -er English masquerader From masquerade + -er."
+        },
+        {
+          "word": "movable",
+          "parts": [
+            "move",
+            "able"
+          ],
+          "evidence": "By surface analysis, move + -able."
+        }
+      ],
+      "canonical_examples": [
+        "abate + able → abatable",
+        "move + able → movable",
+        "create + ive → creative"
+      ]
+    },
+    {
+      "id": "R2",
+      "code": "y_to_i",
+      "name": "y → i",
+      "trigger": "左部件以「辅音 + y」结尾，右部件以非 i 起首（真后缀）",
+      "forward": "mangy + ly → mangi + ly = mangily",
+      "inverse": "接缝处 i ← y，且 y 前是辅音",
+      "risk": "buy + er 这类元音后的 y 不变；以 i 起首的后缀（-ing）不改 y。",
+      "hits_words": 741,
+      "hits_published": 1,
+      "hits_draft": 740,
+      "sampled": 44,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "abecedarian",
+          "parts": [
+            "abecedary",
+            "an"
+          ],
+          "evidence": "Equivalent to abecedary + -an."
+        },
+        {
+          "word": "mangily",
+          "parts": [
+            "mangy",
+            "ly"
+          ],
+          "evidence": "From mangy + -ly."
+        },
+        {
+          "word": "scarily",
+          "parts": [
+            "scary",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English scarily From scary + -ly."
+        },
+        {
+          "word": "accessorial",
+          "parts": [
+            "accessory",
+            "al"
+          ],
+          "evidence": "Middle English accessorie English accessory Proto-Indo-European *h₂el- Proto-Indo-European *-is Proto-Indo-European *h₂élisder.? Middle English -al English -al English accessorial From accessory + -al"
+        },
+        {
+          "word": "accompaniment",
+          "parts": [
+            "accompany",
+            "ment"
+          ],
+          "evidence": "equivalent to accompany + -ment."
+        },
+        {
+          "word": "acrimonious",
+          "parts": [
+            "acrimony",
+            "ous"
+          ],
+          "evidence": "From acrimony + -ous;"
+        },
+        {
+          "word": "alliance",
+          "parts": [
+            "ally",
+            "ance"
+          ],
+          "evidence": "Equivalent to ally + -ance."
+        },
+        {
+          "word": "stickiness",
+          "parts": [
+            "sticky",
+            "ness"
+          ],
+          "evidence": "English sticky Proto-Germanic *-inōną Proto-Indo-European *-dyé- Proto-Germanic *-atjaną Proto-Indo-European *-tus Proto-Germanic *-þuz Proto-Germanic *-assuz Proto-Germanic *-inassuz Proto-West Germa"
+        },
+        {
+          "word": "industrial",
+          "parts": [
+            "industry",
+            "al"
+          ],
+          "evidence": "By surface analysis, industry + -al."
+        },
+        {
+          "word": "handily",
+          "parts": [
+            "handy",
+            "ly"
+          ],
+          "evidence": "From handy + -ly."
+        },
+        {
+          "word": "handicraft",
+          "parts": [
+            "handy",
+            "craft"
+          ],
+          "evidence": "By surface analysis, handy + -craft."
+        },
+        {
+          "word": "handiness",
+          "parts": [
+            "handy",
+            "ness"
+          ],
+          "evidence": "English handy Proto-Germanic *-inōną Proto-Indo-European *-dyé- Proto-Germanic *-atjaną Proto-Indo-European *-tus Proto-Germanic *-þuz Proto-Germanic *-assuz Proto-Germanic *-inassuz Proto-West German"
+        }
+      ],
+      "canonical_examples": [
+        "mangy + ly → mangily",
+        "happy + ness → happiness",
+        "carry + ed → carried"
+      ]
+    },
+    {
+      "id": "R3",
+      "code": "vowel_drop",
+      "name": "词干元音脱落（连接元音截断）",
+      "trigger": "左部件以元音结尾且右部件以元音起首",
+      "forward": "chromo + ia → chrom + ia = chromia；actor + ess → actr + ess = actress",
+      "inverse": "接缝处两元音相撞，左元音被吞",
+      "risk": "左部件不得是后缀；右部件可为词根或后缀（mono + ovular）。会吞掉 -o 连接元音，需逐条核对。",
+      "hits_words": 400,
+      "hits_published": 7,
+      "hits_draft": 393,
+      "sampled": 44,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "abranchious",
+          "parts": [
+            "a",
+            "branchia",
+            "ous"
+          ],
+          "evidence": "From a- + branchia + -ous."
+        },
+        {
+          "word": "myriad",
+          "parts": [
+            "myria",
+            "ad"
+          ],
+          "evidence": "By surface analysis, myria- + -ad."
+        },
+        {
+          "word": "acapnial",
+          "parts": [
+            "acapnia",
+            "al"
+          ],
+          "evidence": "From acapnia + -al."
+        },
+        {
+          "word": "acetabular",
+          "parts": [
+            "acetabulo",
+            "ar"
+          ],
+          "evidence": "Spanish acetábulo Proto-Indo-European *h₂el- Proto-Indo-European *-is Proto-Indo-European *h₂élisder.? Proto-Italic *-ālis Latin -ālis Latin -āris Old Spanish -ar Spanish -ar Spanish acetabular From a"
+        },
+        {
+          "word": "achromatous",
+          "parts": [
+            "a",
+            "chromato",
+            "ous"
+          ],
+          "evidence": "From a- + chromato- + -ous."
+        },
+        {
+          "word": "achromia",
+          "parts": [
+            "a",
+            "chromo",
+            "ia"
+          ],
+          "evidence": "From a- + chromo- + -ia."
+        },
+        {
+          "word": "adenitis",
+          "parts": [
+            "adeno",
+            "itis"
+          ],
+          "evidence": "English -itis English adenitis From adeno- + -itis."
+        },
+        {
+          "word": "adenomyosis",
+          "parts": [
+            "adeno",
+            "myo",
+            "osis"
+          ],
+          "evidence": "From adeno- + myo- + -osis."
+        },
+        {
+          "word": "adiposis",
+          "parts": [
+            "adipo",
+            "osis"
+          ],
+          "evidence": "From adipo- + -osis."
+        },
+        {
+          "word": "adventitial",
+          "parts": [
+            "adventitia",
+            "al"
+          ],
+          "evidence": "From adventitia + -al."
+        },
+        {
+          "word": "alkaline",
+          "parts": [
+            "alkali",
+            "ine"
+          ],
+          "evidence": "From alkali + -ine, ultimately from Arabic اَلْقِلْي (al-qily, “alkali, ashes of the saltwort”), related to قَلَى (qalā, “to roast in a pan, fry”)."
+        },
+        {
+          "word": "trillion",
+          "parts": [
+            "tri",
+            "illion"
+          ],
+          "evidence": "Borrowed from French trillion, from French tri- (“three”) + -illion, equivalent to tri- + -illion."
+        }
+      ],
+      "canonical_examples": [
+        "chromo + ia → chromia",
+        "actor + ess → actress",
+        "mono + ovular → monovular"
+      ]
+    },
+    {
+      "id": "R4",
+      "code": "y_drop",
+      "name": "y 脱落（后接 i 起首后缀）",
+      "trigger": "左部件以 y 结尾，右部件以 i 起首（-ic/-ical 等真后缀）",
+      "forward": "academy + ic → academ + ic = academic",
+      "inverse": "接缝处 y 消失，右部件以 i 起首",
+      "risk": "与 R2 互斥：右部件以 i 起首时走 R4，否则走 R2。",
+      "hits_words": 358,
+      "hits_published": 0,
+      "hits_draft": 358,
+      "sampled": 40,
+      "sample_errors": [
+        {
+          "word": "ergonomic",
+          "errors": [
+            "E4 词干变换的基底不是自由词：nomy"
+          ]
+        }
+      ],
+      "error_rate": 0.025,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "metrological",
+          "parts": [
+            "metrology",
+            "ical"
+          ],
+          "evidence": "Middle English -ic Proto-Indo-European *h₂el- Proto-Indo-European *-is Proto-Indo-European *h₂élisder.? Middle English -al Middle English -ical English -ical English metrological From metrology + -ica"
+        },
+        {
+          "word": "serological",
+          "parts": [
+            "serology",
+            "ical"
+          ],
+          "evidence": "Middle English -ic Proto-Indo-European *h₂el- Proto-Indo-European *-is Proto-Indo-European *h₂élisder.? Middle English -al Middle English -ical English -ical English serological From serology + -ical."
+        },
+        {
+          "word": "academic",
+          "parts": [
+            "academy",
+            "ic"
+          ],
+          "evidence": "By surface analysis, academy + -ic."
+        },
+        {
+          "word": "agrobiologic",
+          "parts": [
+            "agrobiology",
+            "ic"
+          ],
+          "evidence": "From agrobiology + -ic."
+        },
+        {
+          "word": "agrobiological",
+          "parts": [
+            "agrobiology",
+            "ical"
+          ],
+          "evidence": "From agrobiology + -ical."
+        },
+        {
+          "word": "agrologic",
+          "parts": [
+            "agrology",
+            "ic"
+          ],
+          "evidence": "From agrology + -ic."
+        },
+        {
+          "word": "agronomist",
+          "parts": [
+            "agronomy",
+            "ist"
+          ],
+          "evidence": "Middle English -ist English -ist English agronomist From agronomy + -ist."
+        },
+        {
+          "word": "allegoric",
+          "parts": [
+            "allegory",
+            "ic"
+          ],
+          "evidence": "By surface analysis, allegory + -ic."
+        },
+        {
+          "word": "allegorical",
+          "parts": [
+            "allegory",
+            "ical"
+          ],
+          "evidence": "By surface analysis, allegory + -ical."
+        },
+        {
+          "word": "allegorize",
+          "parts": [
+            "allegory",
+            "ize"
+          ],
+          "evidence": "By surface analysis, allegory + -ize."
+        },
+        {
+          "word": "allergist",
+          "parts": [
+            "allergy",
+            "ist"
+          ],
+          "evidence": "Middle English -ist English -ist English allergist From allergy + -ist."
+        },
+        {
+          "word": "subsidiarity",
+          "parts": [
+            "subsidiary",
+            "ity"
+          ],
+          "evidence": "By surface analysis, subsidiary + -ity."
+        }
+      ],
+      "canonical_examples": [
+        "academy + ic → academic",
+        "metrology + ical → metrological"
+      ]
+    },
+    {
+      "id": "R5",
+      "code": "le_drop",
+      "name": "-le → -ly",
+      "trigger": "左部件以 le 结尾，右部件是 ly",
+      "forward": "able + ly → ab + ly = ably",
+      "inverse": "词形以 -ly 结尾且词干以 -le 结尾",
+      "risk": "只对 -ly 生效；-le 作后缀时（snare + le）不走此规则。",
+      "hits_words": 207,
+      "hits_published": 0,
+      "hits_draft": 207,
+      "sampled": 49,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "ably",
+          "parts": [
+            "able",
+            "ly"
+          ],
+          "evidence": "equivalent to able + -ly."
+        },
+        {
+          "word": "abominably",
+          "parts": [
+            "abominable",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English abominably From abominable + -ly."
+        },
+        {
+          "word": "acceptably",
+          "parts": [
+            "acceptable",
+            "ly"
+          ],
+          "evidence": "From Middle English acceptably, equivalent to acceptable + -ly."
+        },
+        {
+          "word": "admirably",
+          "parts": [
+            "admirable",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English admirably From admirable + -ly."
+        },
+        {
+          "word": "adorably",
+          "parts": [
+            "adorable",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English adorably From adorable + -ly."
+        },
+        {
+          "word": "agreeably",
+          "parts": [
+            "agreeable",
+            "ly"
+          ],
+          "evidence": "equivalent to agreeable + -ly."
+        },
+        {
+          "word": "laudably",
+          "parts": [
+            "laudable",
+            "ly"
+          ],
+          "evidence": "English laudable Middle English -ly English -ly English laudably From laudable + -ly."
+        },
+        {
+          "word": "ostensibly",
+          "parts": [
+            "ostensible",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English ostensibly From ostensible + -ly."
+        },
+        {
+          "word": "affably",
+          "parts": [
+            "affable",
+            "ly"
+          ],
+          "evidence": "English affable Middle English -ly English -ly English affably From affable + -ly."
+        },
+        {
+          "word": "amply",
+          "parts": [
+            "ample",
+            "ly"
+          ],
+          "evidence": "Middle English ample English ample Middle English -ly English -ly English amply From ample + -ly."
+        },
+        {
+          "word": "possibly",
+          "parts": [
+            "possible",
+            "ly"
+          ],
+          "evidence": "Proto-Germanic *-līkaz Proto-Germanic *-ê Proto-Germanic *-līkê Proto-West Germanic *-līkē Old English -līċe Middle English -ly English -ly English possibly From possible + -ly."
+        },
+        {
+          "word": "eaglet",
+          "parts": [
+            "eagle",
+            "let"
+          ],
+          "evidence": "English eagle Proto-Indo-European *-lós Proto-Indo-European *-elós Proto-Italic *-elos Latin -lus Latin -ellus Old French -el Proto-Indo-European *-tós Proto-Italic *-tosder.? Middle English -let Engl"
+        }
+      ],
+      "canonical_examples": [
+        "able + ly → ably",
+        "simple + ly → simply",
+        "comfortable + ly → comfortably"
+      ]
+    },
+    {
+      "id": "R6",
+      "code": "doubling",
+      "name": "辅音双写",
+      "trigger": "左部件以「单元音 + 单辅音」结尾，右部件以元音起首（真后缀）",
+      "forward": "spot + y → spott + y = spotty；compel + ing → compell + ing = compelling",
+      "inverse": "接缝处同辅音双写",
+      "risk": "不判重音，visit + ing 不会被误配（visitting ≠ visiting），但解释力弱于有重音标注的规则。",
+      "hits_words": 290,
+      "hits_published": 3,
+      "hits_draft": 287,
+      "sampled": 40,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "abetter",
+          "parts": [
+            "abet",
+            "er"
+          ],
+          "evidence": "By surface analysis, abet + -er."
+        },
+        {
+          "word": "abettor",
+          "parts": [
+            "abet",
+            "or"
+          ],
+          "evidence": "By surface analysis, abet + -or."
+        },
+        {
+          "word": "abhorrent",
+          "parts": [
+            "abhor",
+            "ent"
+          ],
+          "evidence": "Equivalent to abhor + -ent."
+        },
+        {
+          "word": "snuggery",
+          "parts": [
+            "snug",
+            "ery"
+          ],
+          "evidence": "From snug + -ery."
+        },
+        {
+          "word": "tannish",
+          "parts": [
+            "tan",
+            "ish"
+          ],
+          "evidence": "From tan + -ish."
+        },
+        {
+          "word": "tunnage",
+          "parts": [
+            "tun",
+            "age"
+          ],
+          "evidence": "From tun + -age."
+        },
+        {
+          "word": "twinning",
+          "parts": [
+            "twin",
+            "ing"
+          ],
+          "evidence": "From twin + -ing."
+        },
+        {
+          "word": "admittable",
+          "parts": [
+            "admit",
+            "able"
+          ],
+          "evidence": "Middle English -able English -able English admittable From admit + -able."
+        },
+        {
+          "word": "admittance",
+          "parts": [
+            "admit",
+            "ance"
+          ],
+          "evidence": "From admit + -ance."
+        },
+        {
+          "word": "zipper",
+          "parts": [
+            "zip",
+            "er"
+          ],
+          "evidence": "1925, zip + -er."
+        },
+        {
+          "word": "handicapper",
+          "parts": [
+            "handicap",
+            "er"
+          ],
+          "evidence": "From handicap + -er."
+        },
+        {
+          "word": "beginner",
+          "parts": [
+            "begin",
+            "er"
+          ],
+          "evidence": "From Middle English begynner, equivalent to begin + -er."
+        }
+      ],
+      "canonical_examples": [
+        "spot + y → spotty",
+        "compel + ing → compelling",
+        "crystal + ize → crystallize"
+      ]
+    },
+    {
+      "id": "R7",
+      "code": "f_to_v",
+      "name": "f → v",
+      "trigger": "左部件以 f 结尾，右部件是 s / es",
+      "forward": "leaf + s → leav + s = leaves",
+      "inverse": "接缝处 v ← f",
+      "risk": "仅限复数 s/es；-ful、-fy 不走此规则。",
+      "hits_words": 0,
+      "hits_published": 0,
+      "hits_draft": 0,
+      "sampled": 0,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [],
+      "canonical_examples": [
+        "leaf + s → leaves",
+        "wolf + es → wolves"
+      ],
+      "examples_note": "实测命中不足 10 条，按现有命中全列；标准用例见 canonical_examples。"
+    },
+    {
+      "id": "R8",
+      "code": "assimilation",
+      "name": "前缀同化",
+      "trigger": "左部件是登记前缀，其末辅音被右部件首辅音同化",
+      "forward": "in + legal → il + legal = illegal；ad + pend → ap + pend = append；sub + port → sup + port = support",
+      "inverse": "词首辅音与登记前缀的末辅音不同但同化表内对应",
+      "risk": "只在同化表内（in→il/im/ir、ad→ac/af/ag/al/ap/ar/as/at、sub→suc/suf/sup/sus、ob→oc/of/op、com/con→col/cor）；表外一律不认。",
+      "hits_words": 5,
+      "hits_published": 0,
+      "hits_draft": 5,
+      "sampled": 4,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "suffix",
+          "parts": [
+            "sub",
+            "fix"
+          ],
+          "evidence": "Borrowed from Latin suffīxus (“suffix”), from sub- (“under”) + fīxus (perfect passive participle of fīgere (“to fasten, fix”)), equivalent to sub- + -fix."
+        },
+        {
+          "word": "append",
+          "parts": [
+            "ad",
+            "pend"
+          ],
+          "evidence": "from ad (“on, upon, against”) + pendere (“to suspend, hang”), equivalent to ad- + pend."
+        },
+        {
+          "word": "arrest",
+          "parts": [
+            "ad",
+            "rest"
+          ],
+          "evidence": "From Middle English arest (noun) and aresten (verb), from Old French areste (noun) and arester (“to stay, stop”, verb), from Vulgar Latin *arrestō, from Latin ad- (“to”) + restō (“to stop, remain behi"
+        },
+        {
+          "word": "suffrutescent",
+          "parts": [
+            "sub",
+            "frutescent"
+          ],
+          "evidence": "For more, see sub- + frutescent."
+        },
+        {
+          "word": "immix",
+          "parts": [
+            "in",
+            "mix"
+          ],
+          "evidence": "From in- + mix."
+        }
+      ],
+      "canonical_examples": [
+        "in + legal → illegal",
+        "ad + pend → append",
+        "sub + port → support",
+        "ob + c + ... → occur",
+        "com + rect → correct"
+      ],
+      "examples_note": "实测命中不足 10 条，按现有命中全列；标准用例见 canonical_examples。"
+    },
+    {
+      "id": "R9",
+      "code": "linking_o",
+      "name": "连接元音 -o-",
+      "trigger": "左部件是以 -o 结尾的组合形式（combining form），右部件以辅音起首",
+      "forward": "bio + logy → bio + logy = biology（接缝不改写）",
+      "inverse": "无改写；只登记接缝类型",
+      "risk": "不改写字符，只作命中统计，不单独放行任何词；真正的判定靠两侧部件都已在库。",
+      "hits_words": 0,
+      "hits_published": 0,
+      "hits_draft": 0,
+      "sampled": 0,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [],
+      "canonical_examples": [
+        "bio + logy → biology",
+        "geo + graphy → geography",
+        "psycho + logy → psychology"
+      ],
+      "examples_note": "实测命中不足 10 条，按现有命中全列；标准用例见 canonical_examples。"
+    },
+    {
+      "id": "R10",
+      "code": "tion_sion",
+      "name": "-de + -sion → -sion",
+      "trigger": "左部件以 de 结尾，右部件以 s 起首（-sion 真后缀）",
+      "forward": "conclude + sion → conclus + sion = conclusion",
+      "inverse": "词形以 -sion 结尾，左部件以 -de 结尾",
+      "risk": "与 R1 互斥（R1 会得到 concludsion）；只对 -sion 生效。",
+      "hits_words": 1,
+      "hits_published": 0,
+      "hits_draft": 1,
+      "sampled": 0,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "cession",
+          "parts": [
+            "cede",
+            "sion"
+          ],
+          "evidence": "By surface analysis, cede + -sion."
+        }
+      ],
+      "canonical_examples": [
+        "conclude + sion → conclusion",
+        "decide + sion → decision"
+      ],
+      "examples_note": "实测命中不足 10 条，按现有命中全列；标准用例见 canonical_examples。"
+    }
+  ],
+  "disabled_rules": [],
+  "spelling_variants": {
+    "count": 815,
+    "sample": [
+      {
+        "a": "acclimatisation",
+        "b": "acclimatization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "acclimatise",
+        "b": "acclimatize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "accoutre",
+        "b": "accouter",
+        "kind": "-re/-er"
+      },
+      {
+        "a": "acetylise",
+        "b": "acetylize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "achromatise",
+        "b": "achromatize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "actualisation",
+        "b": "actualization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "actualise",
+        "b": "actualize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "advertise",
+        "b": "advertize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "aerosolise",
+        "b": "aerosolize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "aggrandise",
+        "b": "aggrandize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "agnise",
+        "b": "agnize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "agonise",
+        "b": "agonize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "alchemise",
+        "b": "alchemize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "alcoholise",
+        "b": "alcoholize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "alkalinise",
+        "b": "alkalinize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "alkalise",
+        "b": "alkalize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "allegorise",
+        "b": "allegorize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "alphabetisation",
+        "b": "alphabetization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "alphabetise",
+        "b": "alphabetize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "aluminise",
+        "b": "aluminize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "amortisation",
+        "b": "amortization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "amortise",
+        "b": "amortize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "amphitheatre",
+        "b": "amphitheater",
+        "kind": "-re/-er"
+      },
+      {
+        "a": "anaesthetise",
+        "b": "anaesthetize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anagrammatise",
+        "b": "anagrammatize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "analogise",
+        "b": "analogize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anathematisation",
+        "b": "anathematization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "anathematise",
+        "b": "anathematize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anathemise",
+        "b": "anathemize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anatomise",
+        "b": "anatomize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anesthetise",
+        "b": "anesthetize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anglicise",
+        "b": "anglicize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "animalisation",
+        "b": "animalization",
+        "kind": "-isation/-ization"
+      },
+      {
+        "a": "animalise",
+        "b": "animalize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "animise",
+        "b": "animize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anodise",
+        "b": "anodize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "antagonise",
+        "b": "antagonize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anthologise",
+        "b": "anthologize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "anthropomorphise",
+        "b": "anthropomorphize",
+        "kind": "-ise/-ize"
+      },
+      {
+        "a": "antitumour",
+        "b": "antitumor",
+        "kind": "-our/-or"
+      }
+    ],
+    "note": "只登记拼写对应关系，不据此建立词族切分。"
+  },
+  "totals": {
+    "words_with_etymology": 53263,
+    "words_with_equal_compose": 21443,
+    "words_with_rule_seam": 4328,
+    "words_no_chain": 27492
+  }
+}

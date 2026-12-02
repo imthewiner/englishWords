@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（44）
+## 相关单词（49）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | vicarial | adj |  | vicar + **ial** |
 | motorial | adj |  | motor + **ial** |
+| memorial | noun |  | memor + **ial** |
 | doctorial | adj |  | doctor + **ial** |
 | auctorial | adj |  | auctor + **ial** |
 | potential | adj |  | potent + **ial** |
@@ -25,18 +26,22 @@
 | factorial | noun |  | factor + **ial** |
 | gerundial | adj |  | gerund + **ial** |
 | raptorial | adj |  | raptor + **ial** |
+| financial | adj |  | financ + **ial** |
 | proverbial | adj |  | proverb + **ial** |
 | managerial | adj |  | manager + **ial** |
 | curatorial | adj |  | curator + **ial** |
 | senatorial | adj |  | senator + **ial** |
 | tangential | adj |  | tangent + **ial** |
 | torrential | adj |  | torrent + **ial** |
+| commercial | noun |  | commerc + **ial** |
+| evidential | adj |  | evident + **ial** |
 | mediatorial | adj |  | mediator + **ial** |
 | adverbially |  |  | ad + verb + **ial** + ly |
 | dictatorial | adj |  | dictator + **ial** |
 | editorially | adv |  | editor + **ial** + ly |
 | ministerial | adj |  | minister + **ial** |
 | potentially | adv |  | potent + **ial** + ly |
+| sacrificial | adj |  | sacrific + **ial** |
 | presidential | adj |  | president + **ial** |
 | differential | adj |  | different + **ial** |
 | editorialise | verb |  | editor + **ial** + ise |

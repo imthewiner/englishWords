@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | transferor | noun |  | **transfer** + or |
+| transferral | noun |  | **transferr** + al |
+| transferrer | noun |  | **transferr** + er |
 | transferable | adj |  | **transfer** + able |
 | transferability | noun |  | **transfer** + ability |
 

@@ -46,6 +46,7 @@
 - [nascent](nascent.md) — 
 - [natal](natal.md) — 
 - [natant](natant.md) — 
+- [natatori](natatori.stem.md) — 
 - [nation](nation.md) — 
 - [national](national.md) — 
 - [nationalisation](nationalisation.md) — 
@@ -58,12 +59,15 @@
 - [native](native.md) — 
 - [natr](natr.md) — 
 - [natro](natro.md) — 
+- [natty](natty.root.md) — 
 - [natural](natural.md) — 
 - [naturalise](naturalise.md) — 
 - [naturalised](naturalised.md) — 
 - [naturalized](naturalized.md) — 
 - [nature](nature.md) — 
 - [naught](naught.md) — 
+- [naughty](naughty.root.md) — 
+- [nausea](nausea.root.md) — 
 - [nauseating](nauseating.md) — 
 - [nautic](nautic.md) — 
 - [nautical](nautical.md) — 
@@ -89,6 +93,7 @@
 - [needle](needle.md) — 
 - [needless](needless.md) — 
 - [nefarious](nefarious.md) — 
+- [negative](negative.root.md) — 
 - [negativity](negativity.md) — 
 - [neglect](neglect.md) — 
 - [neglectful](neglectful.md) — 
@@ -120,6 +125,7 @@
 - [neur](neur.md) — 
 - [neuritis](neuritis.md) — 
 - [neuro](neuro.root.md) — 
+- [neurology](neurology.root.md) — 
 - [neuron](neuron.md) — 
 - [neuropathy](neuropathy.md) — 
 - [neurotic](neurotic.md) — 
@@ -132,6 +138,7 @@
 - [news](news.md) — 
 - [newscast](newscast.md) — 
 - [newspaper](newspaper.md) — 
+- [nib](nib.root.md) — 
 - [nice](nice.md) — 
 - [nick](nick.md) — 
 - [nickel](nickel.md) — 
@@ -144,6 +151,8 @@
 - [night](night.md) — 
 - [nihilist](nihilist.md) — 
 - [nil](nil.md) — 
+- [nim](nim.root.md) — 
+- [nimble](nimble.root.md) — 
 - [nine](nine.md) — 
 - [nineteen](nineteen.md) — 
 - [nit](nit.md) — 
@@ -154,6 +163,8 @@
 - [nocti](nocti.root.md) — 
 - [nocturnal](nocturnal.md) — 
 - [nocuous](nocuous.md) — 
+- [node](node.root.md) — 
+- [nodule](nodule.root.md) — 
 - [nog](nog.md) — 
 - [noise](noise.md) — 
 - [noiseless](noiseless.md) — 
@@ -192,6 +203,8 @@
 - [nosh](nosh.md) — 
 - [nostalgic](nostalgic.md) — 
 - [not](not.md) — 
+- [notable](notable.root.md) — 
+- [notary](notary.root.md) — 
 - [notched](notched.md) — 
 - [note](note.md) — 
 - [noted](noted.md) — 
@@ -205,6 +218,7 @@
 - [novel](novel.md) — 
 - [now](now.md) — 
 - [noxious](noxious.md) — 
+- [nub](nub.root.md) — 
 - [nuclear](nuclear.md) — 
 - [nucleate](nucleate.md) — 
 - [nucleated](nucleated.md) — 
@@ -220,11 +234,13 @@
 - [numerate](numerate.md) — 
 - [numerical](numerical.md) — 
 - [numero](numero.md) — 
+- [numerology](numerology.root.md) — 
 - [numerous](numerous.md) — 
 - [nuncio](nuncio.md) — 
 - [nuptial](nuptial.md) — 
 - [nurse](nurse.md) — 
 - [nursery](nursery.md) — 
+- [nurture](nurture.root.md) — 
 - [nut](nut.md) — 
 - [nutrient](nutrient.md) — 
 - [nutrition](nutrition.md) — 

@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（11）
+## 相关单词（254）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,9 +25,252 @@
 | mention | v./n. | 提及 | ment + **ion** |
 | position | n. | 位置；立场 | posit + **ion** |
 | gnathion | noun |  | gnath + **ion** |
+| location | noun |  | locat + **ion** |
+| creation | noun |  | creat + **ion** |
+| equation | noun |  | equat + **ion** |
+| relation | noun |  | relat + **ion** |
+| citation | noun |  | cit + **ation** |
+| notation | noun |  | not + **ation** |
+| devotion | noun |  | devot + **ion** |
+| oblation | noun |  | oblat + **ion** |
+| ignition | noun |  | ignit + **ion** |
+| pollution | noun |  | pollut + **ion** |
+| quotation | noun |  | quot + **ation** |
+| isolation | noun |  | isolat + **ion** |
+| gradation | noun |  | grad + **ation** |
+| migration | noun |  | migrat + **ion** |
+| execution | noun |  | execut + **ion** |
+| causation | noun |  | caus + **ation** |
+| cremation | noun |  | cremat + **ion** |
+| hydration | noun |  | hydrat + **ion** |
+| mediation | noun |  | mediat + **ion** |
+| variation | noun |  | vari + **ation** |
+| precision | noun |  | precis + **ion** |
+| promotion | noun |  | promot + **ion** |
+| vibration | noun |  | vibrat + **ion** |
+| erudition | noun |  | erudit + **ion** |
+| diffusion | noun |  | diffus + **ion** |
+| suffusion | noun |  | suffus + **ion** |
+| purgation | noun |  | purg + **ation** |
+| ovulation | noun |  | ovulat + **ion** |
+| summation | noun |  | summ + **ation** |
+| furcation | noun |  | furcat + **ion** |
+| planation | noun |  | plan + **ation** |
+| condylion | noun |  | condyl + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
+| abdication |  |  | abdicat + **ion** |
+| accusation |  |  | accus + **ation** |
+| activation |  |  | activ + **ation** |
+| allocation |  |  | allocat + **ion** |
+| denotation | noun |  | denot + **ation** |
+| definition | noun |  | defin + **ition** |
+| graduation | noun |  | graduat + **ion** |
+| federation | adj |  | federat + **ion** |
+| generation | noun |  | generat + **ion** |
+| separation | noun |  | separat + **ion** |
+| reputation | noun |  | reput + **ation** |
+| intimation | noun |  | intimat + **ion** |
+| population | noun |  | populat + **ion** |
+| refutation | noun |  | refut + **ation** |
+| estimation | noun |  | estimat + **ion** |
+| defamation | noun |  | defam + **ation** |
+| derivation | noun |  | deriv + **ation** |
+| evaluation | noun |  | evaluat + **ion** |
+| excitation | noun |  | excit + **ation** |
+| expiration | noun |  | expir + **ation** |
+| inhalation | noun |  | inhal + **ation** |
+| invitation | noun |  | invit + **ation** |
+| irritation | noun |  | irritat + **ion** |
+| starvation | noun |  | starv + **ation** |
+| indication | noun |  | indicat + **ion** |
+| medication | noun |  | medicat + **ion** |
+| dispersion | noun |  | dispers + **ion** |
+| nomination | noun |  | nominat + **ion** |
+| ionization | noun |  | ioniz + **ation** |
+| undulation | noun |  | undulat + **ion** |
+| validation | noun |  | validat + **ion** |
+| supination | noun |  | supin + **ation** |
+| lamination | noun |  | laminat + **ion** |
+| osculation | noun |  | osculat + **ion** |
+| numeration | noun |  | numerat + **ion** |
+| maturation | noun |  | matur + **ation** |
+| imbibition | noun |  | imbib + **ition** |
+| iodination | noun |  | iodin + **ation** |
+| sanitation | noun |  | sanit + **ation** |
+| habitation | noun |  | habit + **ation** |
+| coloration | noun |  | color + **ation** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
+| acclimation |  |  | acclimat + **ion** |
+| alleviation |  |  | alleviat + **ion** |
+| translation | noun |  | translat + **ion** |
+| gravitation | noun |  | gravitat + **ion** |
+| corporation | noun |  | corporat + **ion** |
+| alternation | noun |  | alternat + **ion** |
+| syncopation | noun |  | syncopat + **ion** |
+| penetration | noun |  | penetrat + **ion** |
+| approbation | noun |  | approbat + **ion** |
+| consolation | noun |  | consol + **ation** |
+| machination | noun |  | machin + **ation** |
+| correlation | noun |  | correlat + **ion** |
+| examination | noun |  | examin + **ation** |
+| calculation | noun |  | calculat + **ion** |
+| celebration | noun |  | celebrat + **ion** |
+| commutation | noun |  | commut + **ation** |
+| compilation | noun |  | compil + **ation** |
+| computation | noun |  | comput + **ation** |
+| confutation | noun |  | confut + **ation** |
+| cultivation | noun |  | cultivat + **ion** |
+| defoliation | noun |  | defoliat + **ion** |
+| degradation | noun |  | degrad + **ation** |
+| denigration | noun |  | denigrat + **ion** |
+| desperation | noun |  | desperat + **ion** |
+| disputation | noun |  | disput + **ation** |
+| elaboration | noun |  | elaborat + **ion** |
+| evaporation | noun |  | evaporat + **ion** |
+| exculpation | noun |  | exculpat + **ion** |
+| exoneration | noun |  | exonerat + **ion** |
+| exploration | noun |  | explor + **ation** |
+| extrication | noun |  | extricat + **ion** |
+| fabrication | noun |  | fabricat + **ion** |
+| frustration | noun |  | frustrat + **ion** |
+| granulation | noun |  | granul + **ation** |
+| imagination | noun |  | imagin + **ation** |
+| implication | noun |  | implicat + **ion** |
+| integration | noun |  | integrat + **ion** |
+| retaliation | noun |  | retaliat + **ion** |
+| disposition | noun |  | dispos + **ition** |
+| vacillation | noun |  | vacillat + **ion** |
+| association | noun |  | associat + **ion** |
+| pollination | noun |  | pollinat + **ion** |
+| inclination | noun |  | inclin + **ation** |
+| ventilation | noun |  | ventilat + **ion** |
+| vindication | noun |  | vindicat + **ion** |
+| negotiation | noun |  | negotiat + **ion** |
+| preparation | noun |  | prepar + **ation** |
+| profanation | noun |  | profan + **ation** |
+| legislation | noun |  | legislat + **ion** |
+| lubrication | noun |  | lubricat + **ion** |
+| repudiation | noun |  | repudiat + **ion** |
+| remediation | noun |  | remediat + **ion** |
+| utilization | noun |  | utiliz + **ation** |
+| restoration | noun |  | restor + **ation** |
+| convolution | noun |  | convolut + **ion** |
+| infuriation | noun |  | infuriat + **ion** |
+| idolization | noun |  | idoliz + **ation** |
+| prosecution | noun |  | prosecut + **ion** |
+| propagation | noun |  | propagat + **ion** |
+| stimulation | noun |  | stimulat + **ion** |
+| luxuriation | noun |  | luxuri + **ation** |
+| oxidization | noun |  | oxidiz + **ation** |
+| variegation | noun |  | variegat + **ion** |
+| carbonation | noun |  | carbonat + **ion** |
+| subjugation | noun |  | subjugat + **ion** |
+| captivation | noun |  | captivat + **ion** |
+| imbrication | noun |  | imbricat + **ion** |
+| variolation | noun |  | variol + **ation** |
+| vacuolation | noun |  | vacuol + **ation** |
+| cannulation | noun |  | cannul + **ation** |
+| affiliation | noun |  | affili + **ation** |
+| gravidation | noun |  | gravid + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
+| acceleration |  |  | accelerat + **ion** |
+| accumulation |  |  | accumulat + **ion** |
+| adjudication |  |  | adjudicat + **ion** |
+| adulteration |  |  | adulterat + **ion** |
+| distribution | noun |  | distribut + **ion** |
+| constitution | noun |  | constitut + **ion** |
+| organization | noun |  | organiz + **ation** |
+| capitulation | noun |  | capitulat + **ion** |
+| compensation | noun |  | compensat + **ion** |
+| conservation | noun |  | conserv + **ation** |
+| continuation | noun |  | continu + **ation** |
+| deliberation | noun |  | deliberat + **ion** |
+| equalization | noun |  | equaliz + **ation** |
+| exhilaration | noun |  | exhilarat + **ion** |
+| facilitation | noun |  | facilitat + **ion** |
+| illumination | noun |  | illuminat + **ion** |
+| illustration | noun |  | illustrat + **ion** |
+| preservation | noun |  | preserv + **ation** |
+| organisation | noun |  | organis + **ation** |
+| vituperation | noun |  | vituperat + **ion** |
+| contribution | noun |  | contribut + **ion** |
+| obliteration | noun |  | obliterat + **ion** |
+| perspiration | noun |  | perspir + **ation** |
+| articulation | noun |  | articulat + **ion** |
+| fluoridation | noun |  | fluorid + **ation** |
+| digitization | noun |  | digitiz + **ation** |
+| colonization | noun |  | coloniz + **ation** |
+| placentation | noun |  | placent + **ation** |
+| legitimation | noun |  | legitimat + **ion** |
+| vocalization | noun |  | vocaliz + **ation** |
+| asphyxiation | noun |  | asphyxiat + **ion** |
+| calumniation | noun |  | calumniat + **ion** |
+| anticipation | noun |  | anticipat + **ion** |
+| propitiation | noun |  | propitiat + **ion** |
+| reticulation | noun |  | reticulat + **ion** |
+| conversation | noun |  | convers + **ation** |
+| accommodation |  |  | accommodat + **ion** |
+| hallucination | noun |  | hallucinat + **ion** |
+| collaboration | noun |  | collaborat + **ion** |
+| commemoration | noun |  | commemorat + **ion** |
+| determination | noun |  | determin + **ation** |
+| disfiguration | noun |  | disfigur + **ation** |
+| domestication | noun |  | domesticat + **ion** |
+| dramatization | noun |  | dramatiz + **ation** |
+| encapsulation | noun |  | en + capsul + **ation** |
+| fertilization | noun |  | fertiliz + **ation** |
+| galvanization | noun |  | galvaniz + **ation** |
+| harmonization | noun |  | harmoniz + **ation** |
+| investigation | noun |  | investigat + **ion** |
+| assassination | noun |  | assassinat + **ion** |
+| ratiocination | noun |  | ratiocinat + **ion** |
+| participation | noun |  | participat + **ion** |
+| approximation | noun |  | approximat + **ion** |
+| stabilization | noun |  | stabiliz + **ation** |
+| precipitation | noun |  | precipitat + **ion** |
+| fertilisation | noun |  | fertilis + **ation** |
+| appropriation | noun |  | appropriat + **ion** |
+| galvanisation | noun |  | galvanis + **ation** |
+| dramatisation | noun |  | dramatis + **ation** |
+| magnetization | noun |  | magnetiz + **ation** |
+| authorization | noun |  | authoriz + **ation** |
+| enculturation | noun |  | en + cultur + **ation** |
+| visualization | noun |  | visualiz + **ation** |
+| interspersion | noun |  | interspers + **ion** |
+| vulcanization | noun |  | vulcaniz + **ation** |
+| reverberation | noun |  | reverberat + **ion** |
+| verbalization | noun |  | verbaliz + **ation** |
+| scintillation | noun |  | scintillat + **ion** |
+| sensitization | noun |  | sensitiz + **ation** |
+| subsidization | noun |  | subsidiz + **ation** |
+| perambulation | noun |  | per + ambulat + **ion** |
+| incrimination | noun |  | incriminat + **ion** |
+| tantalization | noun |  | tantaliz + **ation** |
+| sensitisation | noun |  | sensitis + **ation** |
+| specification | noun |  | specific + **ation** |
+| instantiation | noun |  | instanti + **ation** |
+| administration |  |  | administrat + **ion** |
+| congratulation | noun |  | congratulat + **ion** |
+| tergiversation | noun |  | tergiversat + **ion** |
+| bowdlerisation | noun |  | bowdleris + **ation** |
+| bowdlerization | noun |  | bowdleriz + **ation** |
+| predestination | noun |  | predestin + **ation** |
+| monopolization | noun |  | monopoliz + **ation** |
+| substantiation | noun |  | substantiat + **ion** |
+| militarization | noun |  | militariz + **ation** |
+| specialisation | noun |  | specialis + **ation** |
+| centrifugation | noun |  | centrifug + **ation** |
+| plagiarization | noun |  | plagiariz + **ation** |
+| plagiarisation | noun |  | plagiaris + **ation** |
+| synchronisation |  |  | synchronis + **ation** |
+| differentiation | noun |  | differentiat + **ion** |
+| alphabetization | noun |  | alphabetiz + **ation** |
+| synchronization | noun |  | synchroniz + **ation** |
+| standardization | noun |  | standardiz + **ation** |
+| systematization | noun |  | systematiz + **ation** |
+| alphabetisation | noun |  | alphabetis + **ation** |
+| mythologization | noun |  | mythologiz + **ation** |
+| professionalization | noun |  | professionaliz + **ation** |
 
 ## 证据原文
 

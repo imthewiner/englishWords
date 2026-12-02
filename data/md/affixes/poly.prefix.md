@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（49）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | polymer | noun |  | **poly** + mer |
 | polygene | noun |  | **poly** + gene |
 | polyfoam | noun |  | **poly** + foam |
+| polypore | noun |  | **poly** + pore |
 | polygraph | noun |  | **poly** + graph |
 | polymorph | noun |  | **poly** + morph |
 | polyandry | noun |  | **poly** + andry |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,8 +24,10 @@
 | homosexual | noun |  | **homo** + sexual |
 | homozygote | noun |  | **homo** + zygote |
 | homozygous | adj |  | **homo** + zygous |
+| homogenous | adj |  | **homo** + gen + ous |
 | homosporous | adj |  | **homo** + sporous |
 | homological | adj |  | **homo** + log + ic + al |
+| homostylous | adj |  | **homo** + styl + ous |
 | homomorphism | noun |  | **homo** + morphism |
 | homochromatic | adj |  | **homo** + chromatic |
 

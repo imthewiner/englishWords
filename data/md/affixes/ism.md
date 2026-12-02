@@ -13,21 +13,27 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（129）
+## 相关单词（148）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| agism | noun |  | ag + **ism** |
 | monism | noun |  | mon + **ism** |
 | holism | noun |  | hol + **ism** |
 | obiism | noun |  | obi + **ism** |
 | ageism | noun |  | age + **ism** |
 | egoism | noun |  | ego + **ism** |
+| nudism | noun |  | nud + **ism** |
+| racism | noun |  | rac + **ism** |
+| mutism | noun |  | mut + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | onanism | noun |  | onan + **ism** |
 | cultism | noun |  | cult + **ism** |
 | locoism | noun |  | loco + **ism** |
 | heroism | noun |  | hero + **ism** |
 | ableism |  |  | able + **ism** |
+| fattism | noun |  | fatt + **ism** |
+| imagism | noun |  | imag + **ism** |
 | asterism | noun |  | aster + **ism** |
 | humanism | noun |  | human + **ism** |
 | actinism |  |  | actin + **ism** |
@@ -48,6 +54,7 @@
 | organism | noun |  | organ + **ism** |
 | paganism | noun |  | pagan + **ism** |
 | stoicism | noun |  | stoic + **ism** |
+| virilism | noun |  | viril + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -66,6 +73,8 @@
 | terrorism | noun |  | terror + **ism** |
 | despotism | noun |  | despot + **ism** |
 | vandalism | noun |  | vandal + **ism** |
+| communism | noun |  | commun + **ism** |
+| animatism | noun |  | animat + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | naturalism | noun |  | natural + **ism** |
 | pacificism | noun |  | pacific + **ism** |
@@ -88,6 +97,11 @@
 | organismal | adj |  | organ + **ism** + al |
 | organismic | adj |  | organ + **ism** + ic |
 | surrealism | noun |  | sur + real + **ism** |
+| absolutism |  |  | absolut + **ism** |
+| concretism | noun |  | concret + **ism** |
+| parasitism | noun |  | parasit + **ism** |
+| moderatism | noun |  | moderat + **ism** |
+| suffragism | noun |  | suffrag + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -101,6 +115,9 @@
 | gourmandism | noun |  | gourmand + **ism** |
 | quislingism | noun |  | quisling + **ism** |
 | criminalism | noun |  | criminal + **ism** |
+| anachronism | noun |  | ana + chron + **ism** |
+| opportunism | noun |  | opportun + **ism** |
+| determinism | noun |  | determin + **ism** |
 | syndactylism | noun |  | syn + dactyl + **ism** |
 | deviationism | noun |  | deviation + **ism** |
 | monorchidism | noun |  | monorchid + **ism** |
@@ -122,6 +139,7 @@
 | protectionism | noun |  | protection + **ism** |
 | microorganism | noun |  | micro + organ + **ism** |
 | neoliberalism | noun |  | neo + liberal + **ism** |
+| aldosteronism | noun |  | aldosteron + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |
@@ -142,6 +160,7 @@
 | deconstructionism | noun |  | deconstruction + **ism** |
 | predestinarianism | noun |  | predestinarian + **ism** |
 | hypoparathyroidism | noun |  | hypo + parathyroid + **ism** |
+| hyperaldosteronism | noun |  | hyper + aldosteron + **ism** |
 | hyperparathyroidism | noun |  | hyper + parathyroid + **ism** |
 | antiestablishmentism | noun |  | antiestablishment + **ism** |
 | establishmentarianism | noun |  | establishmentarian + **ism** |

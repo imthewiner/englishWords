@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| shaped | adj |  | **shap** + ed |
+| shaper | noun |  | **shap** + er |
 | shapely | adj |  | **shape** + ly |
 | reshape | verb |  | re + **shape** |
+| shaping | verb |  | **shap** + ing |
 | shapeless | adj |  | **shape** + less |
 | unshapely | adj |  | un + **shape** + ly |
 | shapelessly | adv |  | **shape** + less + ly |

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | subspace | noun |  | sub + **space** |
+| spacious | adj |  | **spac** + ious |
 | aerospace | noun |  | aero + **space** |
 | spaceward | adv |  | **space** + ward |
 | spacewards | adv |  | **space** + wards |

@@ -38,6 +38,7 @@
 - [macro](macro.root.md) — 
 - [macrocosm](macrocosm.md) — 
 - [macroscopic](macroscopic.md) — 
+- [macule](macule.root.md) — 
 - [mad](mad.md) — 
 - [madden](madden.md) — 
 - [madder](madder.md) — 
@@ -88,6 +89,7 @@
 - [malt](malt.md) — 
 - [malted](malted.md) — 
 - [maltreat](maltreat.md) — 
+- [mamma](mamma.root.md) — 
 - [mammal](mammal.md) — 
 - [mammalogy](mammalogy.md) — 
 - [mammo](mammo.root.md) — 
@@ -97,6 +99,7 @@
 - [management](management.md) — 
 - [manager](manager.md) — 
 - [managerial](managerial.md) — 
+- [mandate](mandate.root.md) — 
 - [mandatory](mandatory.md) — 
 - [mandibular](mandibular.md) — 
 - [mandibulo](mandibulo.md) — 
@@ -104,6 +107,7 @@
 - [maneuver](maneuver.md) — 
 - [manful](manful.md) — 
 - [manganate](manganate.md) — 
+- [mangy](mangy.root.md) — 
 - [mania](mania.md) — 
 - [maniac](maniac.md) — 
 - [maniacal](maniacal.md) — 
@@ -122,6 +126,8 @@
 - [mantic](mantic.md) — 
 - [mantle](mantle.md) — 
 - [manual](manual.md) — 
+- [manus](manus.root.md) — 
+- [many](many.root.md) — 
 - [map](map.md) — 
 - [maple](maple.md) — 
 - [mapped](mapped.md) — 
@@ -155,6 +161,7 @@
 - [marvel](marvel.md) — 
 - [marvellous](marvellous.md) — 
 - [marvelous](marvelous.md) — 
+- [masculine](masculine.root.md) — 
 - [masculinise](masculinise.md) — 
 - [masculinize](masculinize.md) — 
 - [masdevall](masdevall.md) — 
@@ -224,6 +231,7 @@
 - [med](med.md) — 
 - [meddle](meddle.md) — 
 - [meddlesome](meddlesome.md) — 
+- [medi](medi.stem.md) — 
 - [media](media.md) — 
 - [mediant](mediant.md) — 
 - [mediate](mediate.md) — 
@@ -231,11 +239,14 @@
 - [mediator](mediator.md) — 
 - [medic](medic.md) — 
 - [medical](medical.md) — 
+- [medicate](medicate.root.md) — 
 - [medicinal](medicinal.md) — 
 - [medicine](medicine.md) — 
 - [medico](medico.md) — 
 - [meditate](meditate.md) — 
 - [meditative](meditative.md) — 
+- [medulla](medulla.root.md) — 
+- [medusa](medusa.root.md) — 
 - [meek](meek.md) — 
 - [meet](meet.md) — 
 - [meeting](meeting.md) — 
@@ -244,6 +255,7 @@
 - [megalith](megalith.md) — 
 - [megalo](megalo.md) — 
 - [megaloblast](megaloblast.md) — 
+- [megalomania](megalomania.root.md) — 
 - [meister](meister.md) — 
 - [meitner](meitner.md) — 
 - [melan](melan.md) — 
@@ -255,22 +267,26 @@
 - [melodious](melodious.md) — 
 - [melodrama](melodrama.md) — 
 - [melodramatic](melodramatic.md) — 
+- [melody](melody.root.md) — 
 - [melon](melon.md) — 
 - [melt](melt.md) — 
 - [member](member.md) — 
 - [membrane](membrane.md) — 
 - [memorable](memorable.md) — 
 - [memorial](memorial.md) — 
+- [memory](memory.root.md) — 
 - [menacing](menacing.md) — 
 - [mend](mend.md) — 
 - [mendacious](mendacious.md) — 
 - [menial](menial.md) — 
+- [meninges](meninges.root.md) — 
 - [meningitis](meningitis.md) — 
 - [meningo](meningo.md) — 
 - [meno](meno.root.md) — 
 - [menopausal](menopausal.md) — 
 - [menorrhea](menorrhea.md) — 
 - [menstrual](menstrual.md) — 
+- [menstruum](menstruum.root.md) — 
 - [ment](ment.md) — 心智；思想
 - [mental](mental.md) — 
 - [mention](mention.md) — 
@@ -279,10 +295,13 @@
 - [mer](mer.md) — 
 - [mercenary](mercenary.md) — 
 - [mercer](mercer.md) — 
+- [merchandise](merchandise.root.md) — 
 - [merchant](merchant.md) — 
 - [merchantable](merchantable.md) — 
 - [merciful](merciful.md) — 
 - [merciless](merciless.md) — 
+- [mercury](mercury.root.md) — 
+- [mercy](mercy.root.md) — 
 - [mere](mere.root.md) — 
 - [meretricious](meretricious.md) — 
 - [merge](merge.md) — 
@@ -299,7 +318,9 @@
 - [mesoderm](mesoderm.md) — 
 - [meson](meson.md) — 
 - [mess](mess.md) — 
+- [message](message.root.md) — 
 - [messiah](messiah.md) — 
+- [messy](messy.root.md) — 
 - [meta](meta.root.md) — 
 - [metabolic](metabolic.md) — 
 - [metabolism](metabolism.md) — 
@@ -307,6 +328,7 @@
 - [metal](metal.md) — 
 - [metallic](metallic.md) — 
 - [metallism](metallism.md) — 
+- [metallurgy](metallurgy.root.md) — 
 - [metamorph](metamorph.md) — 
 - [metamorphic](metamorphic.md) — 
 - [metamorphosis](metamorphosis.md) — 
@@ -314,9 +336,11 @@
 - [metaphoric](metaphoric.md) — 
 - [metaphysic](metaphysic.md) — 
 - [meteor](meteor.md) — 
+- [meteorite](meteorite.root.md) — 
 - [meteoritic](meteoritic.md) — 
 - [meteoroid](meteoroid.md) — 
 - [meteorological](meteorological.md) — 
+- [meteorology](meteorology.root.md) — 
 - [meter](meter.root.md) — 
 - [methamphetamine](methamphetamine.md) — 
 - [methane](methane.md) — 
@@ -338,19 +362,23 @@
 - [metrics](metrics.root.md) — 
 - [metritis](metritis.md) — 
 - [metro](metro.root.md) — 
+- [metropolis](metropolis.root.md) — 
 - [mettle](mettle.md) — 
 - [mettlesome](mettlesome.md) — 
+- [miasma](miasma.root.md) — 
 - [micro](micro.md) — 小的
 - [microbic](microbic.md) — 
 - [microcosm](microcosm.md) — 
 - [micrograph](micrograph.md) — 
 - [micrometer](micrometer.md) — 
 - [micron](micron.md) — 
+- [microscope](microscope.root.md) — 
 - [microscopic](microscopic.md) — 
 - [mid](mid.root.md) — 
 - [middle](middle.md) — 
 - [miff](miff.md) — 
 - [might](might.md) — 
+- [mighty](mighty.root.md) — 
 - [migrate](migrate.md) — 
 - [migration](migration.md) — 
 - [migratory](migratory.md) — 
@@ -373,12 +401,14 @@
 - [millimetre](millimetre.md) — 
 - [milliner](milliner.md) — 
 - [million](million.md) — 
+- [mime](mime.root.md) — 
 - [mimeo](mimeo.md) — 
 - [mimetic](mimetic.md) — 
 - [mimic](mimic.md) — 
 - [mince](mince.md) — 
 - [mincing](mincing.md) — 
 - [mind](mind.md) — 
+- [minded](minded.root.md) — 
 - [minder](minder.md) — 
 - [mindful](mindful.md) — 
 - [mindless](mindless.md) — 
@@ -393,6 +423,7 @@
 - [mingle](mingle.md) — 
 - [mingled](mingled.md) — 
 - [mini](mini.md) — 
+- [miniature](miniature.root.md) — 
 - [minimal](minimal.md) — 
 - [minister](minister.md) — 
 - [ministerial](ministerial.md) — 
@@ -425,10 +456,12 @@
 - [mistress](mistress.md) — 
 - [mistrust](mistrust.md) — 
 - [mistrustful](mistrustful.md) — 
+- [misty](misty.root.md) — 
 - [misunderstand](misunderstand.md) — 
 - [mit](mit.md) — 送；放
 - [miter](miter.md) — 
 - [mitigable](mitigable.md) — 
+- [mitigate](mitigate.root.md) — 
 - [mitigated](mitigated.md) — 
 - [mitosis](mitosis.md) — 
 - [mitre](mitre.md) — 
@@ -456,6 +489,7 @@
 - [modernism](modernism.md) — 
 - [modernized](modernized.md) — 
 - [modest](modest.md) — 
+- [modify](modify.root.md) — 
 - [modish](modish.md) — 
 - [modulated](modulated.md) — 
 - [modulation](modulation.md) — 
@@ -491,9 +525,11 @@
 - [monolingual](monolingual.md) — 
 - [monolith](monolith.md) — 
 - [monolog](monolog.md) — 
+- [monopolize](monopolize.root.md) — 
 - [monopoly](monopoly.md) — 
 - [monorchid](monorchid.md) — 
 - [monosyllabic](monosyllabic.md) — 
+- [monosyllable](monosyllable.root.md) — 
 - [monotonic](monotonic.md) — 
 - [monotonous](monotonous.md) — 
 - [monstrous](monstrous.md) — 
@@ -504,6 +540,7 @@
 - [monumental](monumental.md) — 
 - [mooch](mooch.md) — 
 - [mood](mood.md) — 
+- [moody](moody.root.md) — 
 - [moon](moon.md) — 
 - [moonlight](moonlight.md) — 
 - [moor](moor.md) — 
@@ -528,6 +565,7 @@
 - [morphy](morphy.md) — 
 - [mortal](mortal.md) — 
 - [mortar](mortar.md) — 
+- [mortgage](mortgage.root.md) — 
 - [mosaic](mosaic.md) — 
 - [mosquito](mosquito.md) — 
 - [moss](moss.md) — 
@@ -542,6 +580,7 @@
 - [motor](motor.md) — 
 - [motored](motored.md) — 
 - [motorized](motorized.md) — 
+- [mottle](mottle.root.md) — 
 - [mould](mould.md) — 
 - [moult](moult.md) — 
 - [mount](mount.md) — 
@@ -568,6 +607,7 @@
 - [mud](mud.md) — 
 - [muff](muff.md) — 
 - [mug](mug.md) — 
+- [mule](mule.root.md) — 
 - [mulish](mulish.md) — 
 - [mull](mull.md) — 
 - [mullion](mullion.md) — 
@@ -585,6 +625,7 @@
 - [murder](murder.md) — 
 - [murderous](murderous.md) — 
 - [murk](murk.md) — 
+- [murky](murky.root.md) — 
 - [murmur](murmur.md) — 
 - [muscle](muscle.md) — 
 - [muscular](muscular.md) — 
@@ -640,5 +681,6 @@
 - [mythologise](mythologise.md) — 
 - [mythologization](mythologization.md) — 
 - [mythologize](mythologize.md) — 
+- [mythology](mythology.root.md) — 
 - [myxo](myxo.root.md) — 
 - [myxovirus](myxovirus.md) — 

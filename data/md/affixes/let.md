@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | tartlet | noun |  | tart + **let** |
 | ringlet | noun |  | ring + **let** |
 | woodlet | noun |  | wood + **let** |
+| singlet | noun |  | sing + **let** |
 | bractlet | noun |  | bract + **let** |
 | shrublet | noun |  | shrub + **let** |
 | fruitlet | noun |  | fruit + **let** |

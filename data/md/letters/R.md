@@ -39,6 +39,8 @@
 - [rack](rack.md) — 
 - [racket](racket.md) — 
 - [racquet](racquet.md) — 
+- [racy](racy.root.md) — 
+- [radar](radar.root.md) — 
 - [radial](radial.md) — 
 - [radian](radian.md) — 
 - [radiant](radiant.md) — 
@@ -46,6 +48,7 @@
 - [radio](radio.md) — 
 - [radioactive](radioactive.md) — 
 - [radiography](radiography.md) — 
+- [radiology](radiology.root.md) — 
 - [radish](radish.md) — 
 - [raffish](raffish.md) — 
 - [raft](raft.md) — 
@@ -90,6 +93,7 @@
 - [ratable](ratable.md) — 
 - [rate](rate.md) — 
 - [ratified](ratified.md) — 
+- [ratiocinate](ratiocinate.root.md) — 
 - [rational](rational.md) — 
 - [rattle](rattle.md) — 
 - [raucous](raucous.md) — 
@@ -104,8 +108,11 @@
 - [reached](reached.md) — 
 - [react](react.md) — 
 - [reaction](reaction.md) — 
+- [reactive](reactive.root.md) — 
 - [read](read.md) — 
+- [readable](readable.root.md) — 
 - [reader](reader.md) — 
+- [ready](ready.root.md) — 
 - [real](real.md) — 
 - [realised](realised.md) — 
 - [realism](realism.md) — 
@@ -151,6 +158,7 @@
 - [recoil](recoil.md) — 
 - [recommend](recommend.md) — 
 - [reconcilable](reconcilable.md) — 
+- [reconcile](reconcile.root.md) — 
 - [reconciled](reconciled.md) — 
 - [recondite](recondite.md) — 
 - [reconsider](reconsider.md) — 
@@ -211,6 +219,7 @@
 - [refringent](refringent.md) — 
 - [refurbish](refurbish.md) — 
 - [refutable](refutable.md) — 
+- [refute](refute.root.md) — 
 - [reg](reg.md) — 统治；校正
 - [regal](regal.md) — 
 - [regard](regard.md) — 
@@ -221,6 +230,7 @@
 - [regimental](regimental.md) — 
 - [region](region.md) — 
 - [regional](regional.md) — 
+- [register](register.root.md) — 
 - [registered](registered.md) — 
 - [regret](regret.md) — 
 - [regretful](regretful.md) — 
@@ -250,6 +260,7 @@
 - [relent](relent.md) — 
 - [relenting](relenting.md) — 
 - [relentless](relentless.md) — 
+- [relevant](relevant.root.md) — 
 - [reliability](reliability.md) — 
 - [reliable](reliable.md) — 
 - [relieved](relieved.md) — 
@@ -258,11 +269,13 @@
 - [relinquish](relinquish.md) — 
 - [reluct](reluct.md) — 
 - [reluctant](reluctant.md) — 
+- [rely](rely.root.md) — 
 - [remain](remain.md) — 
 - [remark](remark.md) — 
 - [remarkable](remarkable.md) — 
 - [remarked](remarked.md) — 
 - [remediable](remediable.md) — 
+- [remediate](remediate.root.md) — 
 - [remediation](remediation.md) — 
 - [remedied](remedied.md) — 
 - [remember](remember.md) — 
@@ -314,10 +327,13 @@
 - [reproach](reproach.md) — 
 - [reproachable](reproachable.md) — 
 - [reproachful](reproachful.md) — 
+- [reproduce](reproduce.root.md) — 
 - [reproducible](reproducible.md) — 
 - [reproducibly](reproducibly.md) — 
+- [reprove](reprove.root.md) — 
 - [reproving](reproving.md) — 
 - [republic](republic.md) — 
+- [repudiate](repudiate.root.md) — 
 - [repulsive](repulsive.md) — 
 - [reputable](reputable.md) — 
 - [repute](repute.md) — 
@@ -332,6 +348,7 @@
 - [resent](resent.md) — 
 - [resentful](resentful.md) — 
 - [reserved](reserved.md) — 
+- [reside](reside.root.md) — 
 - [resident](resident.md) — 
 - [residential](residential.md) — 
 - [resign](resign.md) — 
@@ -344,6 +361,7 @@
 - [resistant](resistant.md) — 
 - [resistible](resistible.md) — 
 - [resisting](resisting.md) — 
+- [resistor](resistor.root.md) — 
 - [resolute](resolute.md) — 
 - [resolution](resolution.md) — 
 - [resolvable](resolvable.md) — 
@@ -363,6 +381,7 @@
 - [resplend](resplend.md) — 
 - [resplendent](resplendent.md) — 
 - [respondent](respondent.md) — 
+- [response](response.root.md) — 
 - [responsibility](responsibility.md) — 
 - [responsible](responsible.md) — 
 - [responsive](responsive.md) — 
@@ -372,17 +391,21 @@
 - [restful](restful.md) — 
 - [restive](restive.md) — 
 - [restless](restless.md) — 
+- [restore](restore.root.md) — 
 - [restrain](restrain.md) — 
 - [restraint](restraint.md) — 
 - [restrict](restrict.md) — 
 - [restricted](restricted.md) — 
 - [restrictive](restrictive.md) — 
 - [resurrect](resurrect.md) — 
+- [resurrecti](resurrecti.stem.md) — 
+- [retaliate](retaliate.root.md) — 
 - [retard](retard.md) — 
 - [retentive](retentive.md) — 
 - [reticent](reticent.md) — 
 - [reticulate](reticulate.md) — 
 - [reticulo](reticulo.md) — 
+- [retina](retina.root.md) — 
 - [retinitis](retinitis.md) — 
 - [retino](retino.md) — 
 - [retinol](retinol.md) — 
@@ -404,6 +427,7 @@
 - [revel](revel.md) — 
 - [revenge](revenge.md) — 
 - [revengeful](revengeful.md) — 
+- [reverberate](reverberate.root.md) — 
 - [reverence](reverence.md) — 
 - [reverent](reverent.md) — 
 - [reverential](reverential.md) — 
@@ -419,6 +443,7 @@
 - [revivalist](revivalist.md) — 
 - [revived](revived.md) — 
 - [revokable](revokable.md) — 
+- [revoke](revoke.root.md) — 
 - [revolting](revolting.md) — 
 - [revolution](revolution.md) — 
 - [revolutionary](revolutionary.md) — 
@@ -458,6 +483,7 @@
 - [ride](ride.md) — 
 - [rider](rider.md) — 
 - [ridge](ridge.md) — 
+- [ridicule](ridicule.root.md) — 
 - [ridiculous](ridiculous.md) — 
 - [riding](riding.md) — 
 - [riff](riff.md) — 
@@ -484,6 +510,7 @@
 - [rise](rise.md) — 
 - [risk](risk.md) — 
 - [riskless](riskless.md) — 
+- [risky](risky.root.md) — 
 - [ritual](ritual.md) — 
 - [rival](rival.md) — 
 - [rivaled](rivaled.md) — 
@@ -493,6 +520,7 @@
 - [roam](roam.md) — 
 - [roar](roar.md) — 
 - [roast](roast.md) — 
+- [rob](rob.root.md) — 
 - [robber](robber.md) — 
 - [robe](robe.md) — 
 - [robot](robot.md) — 
@@ -519,6 +547,7 @@
 - [roofed](roofed.md) — 
 - [rook](rook.md) — 
 - [room](room.md) — 
+- [roomy](roomy.root.md) — 
 - [roost](roost.md) — 
 - [root](root.md) — 
 - [roots](roots.md) — 
@@ -542,6 +571,7 @@
 - [routine](routine.md) — 
 - [row](row.md) — 
 - [rowan](rowan.md) — 
+- [rowdy](rowdy.root.md) — 
 - [roy](roy.md) — 
 - [royal](royal.md) — 
 - [royalty](royalty.md) — 
@@ -577,6 +607,8 @@
 - [rush](rush.md) — 
 - [rust](rust.md) — 
 - [rustic](rustic.md) — 
+- [rustle](rustle.root.md) — 
+- [rut](rut.root.md) — 
 - [ruth](ruth.md) — 
 - [rutherford](rutherford.md) — 
 - [ruthful](ruthful.md) — 

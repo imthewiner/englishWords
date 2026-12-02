@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | progressively | adv |  | **progressive** + ly |
 | unprogressive | adj |  | un + **progressive** |
+| progressivity | noun |  | **progressiv** + ity |
 | nonprogressive | adj |  | non + **progressive** |
 | progressiveness | noun |  | **progressive** + ness |
 
