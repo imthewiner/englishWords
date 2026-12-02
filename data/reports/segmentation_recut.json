@@ -1,0 +1,962 @@
+{
+  "total": 772,
+  "recut": 11,
+  "draft": 0,
+  "listed": 191,
+  "stats": {
+    "现有切分已合格（保留）": 570,
+    "无构词式全等（只出清单）": 191
+  },
+  "create_entries": 0,
+  "create_rows": [],
+  "recut_sample": [
+    {
+      "word": "aircraftsman",
+      "parts": [
+        "aircraft(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "clansman",
+      "parts": [
+        "clan(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "cracksman",
+      "parts": [
+        "crack(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "cryonic",
+      "parts": [
+        "cryo(root)",
+        "n(letter)",
+        "ic(suffix)"
+      ]
+    },
+    {
+      "word": "cryonics",
+      "parts": [
+        "cryo(root)",
+        "n(letter)",
+        "ics(suffix)"
+      ]
+    },
+    {
+      "word": "headsman",
+      "parts": [
+        "head(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "kinsman",
+      "parts": [
+        "kin(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "kinswoman",
+      "parts": [
+        "kin(root)",
+        "s(letter)",
+        "woman(suffix)"
+      ]
+    },
+    {
+      "word": "mobocracy",
+      "parts": [
+        "mob(root)",
+        "o(letter)",
+        "cracy(suffix)"
+      ]
+    },
+    {
+      "word": "seedsman",
+      "parts": [
+        "seed(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "interferometer",
+      "parts": [
+        "interfer(root)",
+        "o(letter)",
+        "meter(root)"
+      ]
+    }
+  ],
+  "recut_rows": [
+    {
+      "word": "aircraftsman",
+      "parts": [
+        "aircraft(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "clansman",
+      "parts": [
+        "clan(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "cracksman",
+      "parts": [
+        "crack(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "cryonic",
+      "parts": [
+        "cryo(root)",
+        "n(letter)",
+        "ic(suffix)"
+      ]
+    },
+    {
+      "word": "cryonics",
+      "parts": [
+        "cryo(root)",
+        "n(letter)",
+        "ics(suffix)"
+      ]
+    },
+    {
+      "word": "headsman",
+      "parts": [
+        "head(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "kinsman",
+      "parts": [
+        "kin(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "kinswoman",
+      "parts": [
+        "kin(root)",
+        "s(letter)",
+        "woman(suffix)"
+      ]
+    },
+    {
+      "word": "mobocracy",
+      "parts": [
+        "mob(root)",
+        "o(letter)",
+        "cracy(suffix)"
+      ]
+    },
+    {
+      "word": "seedsman",
+      "parts": [
+        "seed(root)",
+        "s(letter)",
+        "man(suffix)"
+      ]
+    },
+    {
+      "word": "interferometer",
+      "parts": [
+        "interfer(root)",
+        "o(letter)",
+        "meter(root)"
+      ]
+    }
+  ],
+  "draft_rows": [],
+  "listed_rows": [
+    {
+      "word": "acronym",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "alabaster",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "aliform",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "allomorph",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "altimeter",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "amorphous",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "anarchy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "anonymous",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "antibiotic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "antiserum",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "antisocial",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "apathy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "apology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "aquarium",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "aquatic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "archduchy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "architecture",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "aristocracy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "assembler",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "asterisk",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "asteroid",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "astrogate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "astronomy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "audience",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "audio",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "audit",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "autobiography",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "automate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "automatic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "automobile",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "autonomy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "autostrada",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "autotroph",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "avenue",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bible",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bibliography",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bibliophile",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bicycle",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "biography",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "biology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "biomedical",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bionic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bionics",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "biotic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "bureaucracy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "chronicle",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "chronology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "cinema",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "compose",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "conifer",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "convene",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "copolymer",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "cordiform",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "corporal",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "corporate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "corpse",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "cyclone",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "declare",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "dementia",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "democracy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "denominator",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "describe",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "diachrony",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "dialogue",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "diameter",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "disciform",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "empathy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "epidemic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "evidence",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "expedite",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "expose",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "facile",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "factory",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "formula",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "geoduck",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "geography",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "geology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "geometry",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "heteronym",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "hierarchy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "hydraulic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "hydrazine",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "hydrogen",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "impede",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "impose",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "impossible",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "incorporate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "induce",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "insert",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "intense",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "intervene",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "invoke",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "legend",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "manage",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "management",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "manipulate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "manual",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "maternal",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "maternity",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "matrix",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "matron",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "megabyte",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "megaphone",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "metamorphosis",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "microbiology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "microfiche",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "microphone",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "microwave",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "misuse",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "monarchy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "monologue",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "monomer",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "monorail",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "monotonous",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "morphology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "nonsense",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "observe",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "orthodox",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "orthography",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "orthopedic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "panorama",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pantheon",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "paragraph",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "paternal",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "paternity",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pathology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "patriot",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "patron",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pedestrian",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pedology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pedometer",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "philanthropy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "philharmonic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "philosopher",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "philosophy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "phonetics",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "polyester",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "polyglot",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "polygon",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "polyphase",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "polytheism",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pressure",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "produce",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "propeller",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "propose",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "provide",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "provoke",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pseudo",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pseudoscience",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "psychiatrist",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "psychology",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "pulse",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "receive",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "recycle",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "reduce",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "regime",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "regular",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "regulate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "relate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "reniform",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "retronym",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "reverse",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "revive",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "select",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "semblance",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "serigraph",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "spell",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "subscribe",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "symmetry",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "sympathy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "symphony",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "synchronize",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "synchrony",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "synonym",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "telekinesis",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "telepathy",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "telephone",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "telex",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "tenant",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "terrace",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "terrain",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "terrestrial",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "territory",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "thermometer",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "thermos",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "tractor",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "traffic",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "translate",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "troponym",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "vivid",
+      "why": "词源原文无「拼接全等」构词式"
+    },
+    {
+      "word": "voice",
+      "why": "词源原文无「拼接全等」构词式"
+    }
+  ],
+  "backup": "_work/backups/etymology.db.bak-20261202-085540",
+  "words_after": 17885,
+  "draft_after": 35662
+}
