@@ -1,63 +1,54 @@
 {
-  "generated_at": "2026-12-02 14:00:07",
+  "generated_at": "2026-12-02 16:01:12",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 23676,
-  "candidates": 44575,
+  "words_published": 28355,
+  "candidates": 39896,
   "categories": {
-    "no_etymology": 10513,
-    "etymology_junk": 2867,
-    "no_morpheme": 192,
-    "structure_fail": 4259,
-    "dp_only": 26449
+    "no_etymology": 6781,
+    "etymology_junk": 2731,
+    "no_morpheme": 175,
+    "structure_fail": 4249,
+    "dp_only": 25651
   },
-  "coverage_pct": 34.69,
+  "coverage_pct": 41.55,
   "sub": {
     "dp_only": {
-      "dp_residue": 19315,
-      "dp_zero_struct_fail": 5551,
-      "compound_policy": 536,
-      "dp_zero_struct_pass": 533,
-      "dp_zero_no_root": 514
+      "dp_residue": 18574,
+      "dp_zero_struct_fail": 5701,
+      "dp_zero_struct_pass": 546,
+      "dp_zero_no_root": 512,
+      "compound_policy": 318
     },
     "no_etymology": {
-      "empty_etymology": 10513
+      "empty_etymology": 6781
     },
     "etymology_junk": {
-      "dp_no_usable_split": 1436,
-      "dp_all_parts": 1431
+      "dp_all_parts": 1458,
+      "dp_no_usable_split": 1273
     },
     "no_morpheme": {
-      "compose": 160,
-      "template": 32
+      "compose": 150,
+      "template": 25
     },
     "no_morpheme_missing": {
-      "1": 188,
+      "1": 171,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3966,
-    "无 root": 280,
-    "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 2
+    "复合型（政策：不进 words）": 3963,
+    "无 root": 277,
+    "位置与词素类型冲突（末段是前缀）": 8,
+    "位置与词素类型冲突（首段是后缀）": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3966,
-    "无 root": 280,
-    "位置与词素类型冲突（末段是前缀）": 11,
-    "位置与词素类型冲突（首段是后缀）": 2
+    "复合型（政策：不进 words）": 3963,
+    "无 root": 277,
+    "位置与词素类型冲突（末段是前缀）": 8,
+    "位置与词素类型冲突（首段是后缀）": 1
   },
   "no_morpheme_missing_top": [
-    {
-      "part": "high-handed",
-      "words": 2,
-      "occurrences": 2,
-      "examples": [
-        "high-handedly",
-        "high-handedness"
-      ]
-    },
     {
       "part": "latin",
       "words": 2,
@@ -121,14 +112,6 @@
       "occurrences": 1,
       "examples": [
         "antiemetic"
-      ]
-    },
-    {
-      "part": "apart",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "apartment"
       ]
     },
     {
@@ -210,6 +193,22 @@
       "examples": [
         "beeper"
       ]
+    },
+    {
+      "part": "belly",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "bellyband"
+      ]
+    },
+    {
+      "part": "bev",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "bevatron"
+      ]
     }
   ],
   "publishable_not_published": {
@@ -224,7 +223,9 @@
       "anglerfish",
       "anticlockwise",
       "antinode",
+      "apartment",
       "arrowhead",
+      "asshole",
       "asymmetric",
       "asynchronous",
       "automaker",
@@ -232,12 +233,10 @@
       "backcross",
       "backdoor",
       "backdrop",
-      "backhand",
-      "backrest",
-      "backroom"
+      "backhand"
     ],
     "template_count": 0,
-    "compose_count": 295
+    "compose_count": 309
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -256,10 +255,10 @@
     ],
     "no_etymology": [
       "abamp",
-      "abashed",
       "abatic",
-      "abbreviated",
-      "abdominousness"
+      "abdominousness",
+      "able-bodism",
+      "ablism"
     ],
     "dp_only/dp_zero_struct_fail_整词祖先门": [
       "abampere",
@@ -279,8 +278,8 @@
       "aberrate",
       "aberration",
       "accessary",
-      "acetone",
-      "acropetal"
+      "accommodator",
+      "acquit"
     ],
     "etymology_junk": [
       "abhorrer",
@@ -291,10 +290,10 @@
     ],
     "dp_only/compound": [
       "about",
-      "about-face",
-      "add-in",
       "aeciospore",
-      "airdrop"
+      "airdrop",
+      "airship",
+      "alee"
     ],
     "structure_fail/复合型（政策：不进 words）": [
       "aboveground",
@@ -315,7 +314,7 @@
       "coeliac",
       "elsewhere",
       "hereof",
-      "holdall"
+      "nowhere"
     ],
     "no_morpheme": [
       "actinozoan",
@@ -325,14 +324,13 @@
       "anthozoan"
     ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
-      "asshole",
       "linseed"
     ]
   },
   "accounting": {
-    "five_categories": 44280,
-    "publishable_not_published": 295,
+    "five_categories": 39587,
+    "publishable_not_published": 309,
     "unaccounted": 0
   },
-  "elapsed_sec": 7.4
+  "elapsed_sec": 8.8
 }

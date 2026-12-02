@@ -1,0 +1,5816 @@
+{
+  "generated_at": "2026-12-02 16:00:40",
+  "applied": true,
+  "added": 967,
+  "lemma_entries_created": 334,
+  "skipped": {
+    "published": 0,
+    "suffix_missing": 0,
+    "lemma_not_master": 161,
+    "concat": 25
+  },
+  "details": [
+    {
+      "word": "rateables",
+      "lemma": "rateable",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "ratables",
+      "lemma": "ratable",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "bichromated",
+      "lemma": "bichromate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "featheredged",
+      "lemma": "featheredge",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "mons",
+      "lemma": "mon",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "adscripted",
+      "lemma": "adscript",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "marbleised",
+      "lemma": "marbleise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "marbleising",
+      "lemma": "marbleise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "birdnesting",
+      "lemma": "birdnest",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sailplaning",
+      "lemma": "sailplane",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "doweling",
+      "lemma": "dowel",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "stovepiping",
+      "lemma": "stovepipe",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stovepiped",
+      "lemma": "stovepipe",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "narcotising",
+      "lemma": "narcotise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "narcotised",
+      "lemma": "narcotise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "gimbaled",
+      "lemma": "gimbal",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "backgrounding",
+      "lemma": "background",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "tranquillising",
+      "lemma": "tranquillise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "overcoating",
+      "lemma": "overcoat",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "breeched",
+      "lemma": "breech",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ladened",
+      "lemma": "laden",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tabis",
+      "lemma": "tabi",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "luging",
+      "lemma": "luge",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "metalworks",
+      "lemma": "metalwork",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "burred",
+      "lemma": "burr",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "syllabled",
+      "lemma": "syllable",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "eristical",
+      "lemma": "eristic",
+      "suffix": "al",
+      "rule": "identity"
+    },
+    {
+      "word": "bouldered",
+      "lemma": "boulder",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "vaporing",
+      "lemma": "vapor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "editing",
+      "lemma": "edit",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "luting",
+      "lemma": "lute",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "whipstitching",
+      "lemma": "whipstitch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sceptered",
+      "lemma": "scepter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "beneficed",
+      "lemma": "benefice",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "leathered",
+      "lemma": "leather",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "settlings",
+      "lemma": "settling",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "lyophilised",
+      "lemma": "lyophilise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sceptred",
+      "lemma": "sceptre",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "undercoated",
+      "lemma": "undercoat",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "microphoning",
+      "lemma": "microphone",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "prelims",
+      "lemma": "prelim",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "articled",
+      "lemma": "article",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "silents",
+      "lemma": "silent",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "splotched",
+      "lemma": "splotch",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sloganeering",
+      "lemma": "sloganeer",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "misdating",
+      "lemma": "misdate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lexicalised",
+      "lemma": "lexicalise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "slicked",
+      "lemma": "slick",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "plyers",
+      "lemma": "plyer",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "slimed",
+      "lemma": "slime",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "kayoed",
+      "lemma": "kayo",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "crystalized",
+      "lemma": "crystalize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "crystalised",
+      "lemma": "crystalise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fuzzed",
+      "lemma": "fuzz",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "preconditioned",
+      "lemma": "precondition",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "jelled",
+      "lemma": "jell",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sauteed",
+      "lemma": "saute",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "durables",
+      "lemma": "durable",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "somersaulting",
+      "lemma": "somersault",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sassing",
+      "lemma": "sass",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sanitised",
+      "lemma": "sanitise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "junketing",
+      "lemma": "junket",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "prosthetics",
+      "lemma": "prosthetic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "propaedeutics",
+      "lemma": "propaedeutic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "foregrounding",
+      "lemma": "foreground",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "quadratics",
+      "lemma": "quadratic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "inventorying",
+      "lemma": "inventory",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "iodised",
+      "lemma": "iodise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "mainstreamed",
+      "lemma": "mainstream",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "recurved",
+      "lemma": "recurve",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sauteing",
+      "lemma": "saute",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "daubing",
+      "lemma": "daub",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "mercerised",
+      "lemma": "mercerise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "farrowing",
+      "lemma": "farrow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "hemstitching",
+      "lemma": "hemstitch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "chinked",
+      "lemma": "chink",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "homogenised",
+      "lemma": "homogenise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "permed",
+      "lemma": "perm",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "veneering",
+      "lemma": "veneer",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "rustproofed",
+      "lemma": "rustproof",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "goldfields",
+      "lemma": "goldfield",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "subsidised",
+      "lemma": "subsidise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "clerking",
+      "lemma": "clerk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "modernised",
+      "lemma": "modernise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "maximising",
+      "lemma": "maximise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "highjacking",
+      "lemma": "highjack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sulfurized",
+      "lemma": "sulfurize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sensitising",
+      "lemma": "sensitise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sensitised",
+      "lemma": "sensitise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "splattering",
+      "lemma": "splatter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "oxidised",
+      "lemma": "oxidise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quadrupling",
+      "lemma": "quadruple",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "harmonised",
+      "lemma": "harmonise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "raddled",
+      "lemma": "raddle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "flagellated",
+      "lemma": "flagellate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "goldbricking",
+      "lemma": "goldbrick",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "fumed",
+      "lemma": "fume",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "souring",
+      "lemma": "sour",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "demoralised",
+      "lemma": "demoralise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "demoralising",
+      "lemma": "demoralise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "trouncing",
+      "lemma": "trounce",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "splintering",
+      "lemma": "splinter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "strewing",
+      "lemma": "strew",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "nighted",
+      "lemma": "night",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "buttressing",
+      "lemma": "buttress",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "institutionalised",
+      "lemma": "institutionalise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "alphanumerics",
+      "lemma": "alphanumeric",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "babbitting",
+      "lemma": "babbitt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dowered",
+      "lemma": "dower",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "proofed",
+      "lemma": "proof",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sculling",
+      "lemma": "scull",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "parented",
+      "lemma": "parent",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "blockaded",
+      "lemma": "blockade",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "counterpoised",
+      "lemma": "counterpoise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "haying",
+      "lemma": "hay",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "habited",
+      "lemma": "habit",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "blueing",
+      "lemma": "blue",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "beaded",
+      "lemma": "bead",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "beetling",
+      "lemma": "beetle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "dighted",
+      "lemma": "dight",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "suckled",
+      "lemma": "suckle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "shingling",
+      "lemma": "shingle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stalemated",
+      "lemma": "stalemate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "arced",
+      "lemma": "arc",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "peeved",
+      "lemma": "peeve",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "splattered",
+      "lemma": "splatter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "golfing",
+      "lemma": "golf",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "brainwashed",
+      "lemma": "brainwash",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "braised",
+      "lemma": "braise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "prickling",
+      "lemma": "prickle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "alerting",
+      "lemma": "alert",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "groomed",
+      "lemma": "groom",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "commuting",
+      "lemma": "commute",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "regenerating",
+      "lemma": "regenerate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "caulked",
+      "lemma": "caulk",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "bobtailed",
+      "lemma": "bobtail",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "unionised",
+      "lemma": "unionise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "affined",
+      "lemma": "affine",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "adducting",
+      "lemma": "adduct",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "adducing",
+      "lemma": "adduce",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "leaching",
+      "lemma": "leach",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "stewing",
+      "lemma": "stew",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clunking",
+      "lemma": "clunk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "attenuated",
+      "lemma": "attenuate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "particularised",
+      "lemma": "particularise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "causing",
+      "lemma": "cause",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "meshed",
+      "lemma": "mesh",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "meshing",
+      "lemma": "mesh",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "beagling",
+      "lemma": "beagle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "alleviated",
+      "lemma": "alleviate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "raiding",
+      "lemma": "raid",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "scoffing",
+      "lemma": "scoff",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blockading",
+      "lemma": "blockade",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "receivables",
+      "lemma": "receivable",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stunting",
+      "lemma": "stunt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dirtying",
+      "lemma": "dirty",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "relishing",
+      "lemma": "relish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "vapours",
+      "lemma": "vapour",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "mated",
+      "lemma": "mate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "rippled",
+      "lemma": "ripple",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "crosshatched",
+      "lemma": "crosshatch",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "spoonfeeding",
+      "lemma": "spoonfeed",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "surfacing",
+      "lemma": "surface",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "muckraking",
+      "lemma": "muckrake",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "enkindled",
+      "lemma": "enkindle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "smoother",
+      "lemma": "smooth",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "nettled",
+      "lemma": "nettle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "dishonored",
+      "lemma": "dishonor",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "mechanized",
+      "lemma": "mechanize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pulsing",
+      "lemma": "pulse",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "marbling",
+      "lemma": "marble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "leveraging",
+      "lemma": "leverage",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "assassinated",
+      "lemma": "assassinate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "reorganised",
+      "lemma": "reorganise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "scowling",
+      "lemma": "scowl",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "stippled",
+      "lemma": "stipple",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "reprinting",
+      "lemma": "reprint",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "symbolising",
+      "lemma": "symbolise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "cobbling",
+      "lemma": "cobble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quantized",
+      "lemma": "quantize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pulverized",
+      "lemma": "pulverize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sublimed",
+      "lemma": "sublime",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quintupling",
+      "lemma": "quintuple",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "cantering",
+      "lemma": "canter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "salving",
+      "lemma": "salve",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stumping",
+      "lemma": "stump",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "disregarding",
+      "lemma": "disregard",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "suturing",
+      "lemma": "suture",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "idling",
+      "lemma": "idle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "moderating",
+      "lemma": "moderate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sousing",
+      "lemma": "souse",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hedged",
+      "lemma": "hedge",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hedging",
+      "lemma": "hedge",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "grazed",
+      "lemma": "graze",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "niggling",
+      "lemma": "niggle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "addled",
+      "lemma": "addle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "adulterating",
+      "lemma": "adulterate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "tripling",
+      "lemma": "triple",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lecturing",
+      "lemma": "lecture",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "easing",
+      "lemma": "ease",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lacing",
+      "lemma": "lace",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "agglomerated",
+      "lemma": "agglomerate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "puking",
+      "lemma": "puke",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "telescoped",
+      "lemma": "telescope",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "rouged",
+      "lemma": "rouge",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "roping",
+      "lemma": "rope",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "greased",
+      "lemma": "grease",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fording",
+      "lemma": "ford",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "papering",
+      "lemma": "paper",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "delegating",
+      "lemma": "delegate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "overcasting",
+      "lemma": "overcast",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "activating",
+      "lemma": "activate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "relegating",
+      "lemma": "relegate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hollering",
+      "lemma": "holler",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "razzing",
+      "lemma": "razz",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "evidenced",
+      "lemma": "evidence",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "tenpins",
+      "lemma": "tenpin",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "disadvantaged",
+      "lemma": "disadvantage",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "deadlocked",
+      "lemma": "deadlock",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "caning",
+      "lemma": "cane",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "dominating",
+      "lemma": "dominate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pickings",
+      "lemma": "picking",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "bellowing",
+      "lemma": "bellow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "shrilling",
+      "lemma": "shrill",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "recounting",
+      "lemma": "recount",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sintered",
+      "lemma": "sinter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "venting",
+      "lemma": "vent",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "combing",
+      "lemma": "comb",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "felted",
+      "lemma": "felt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "metrics",
+      "lemma": "metric",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "dented",
+      "lemma": "dent",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "unionized",
+      "lemma": "unionize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "grooving",
+      "lemma": "groove",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "spiraling",
+      "lemma": "spiral",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "coaching",
+      "lemma": "coach",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "graining",
+      "lemma": "grain",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "diverging",
+      "lemma": "diverge",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fueled",
+      "lemma": "fuel",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "snuggled",
+      "lemma": "snuggle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "savoring",
+      "lemma": "savor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "downsizing",
+      "lemma": "downsize",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "bronzed",
+      "lemma": "bronze",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "consummated",
+      "lemma": "consummate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "colonised",
+      "lemma": "colonise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "croaking",
+      "lemma": "croak",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "costing",
+      "lemma": "cost",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "barricaded",
+      "lemma": "barricade",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "authenticated",
+      "lemma": "authenticate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lapsing",
+      "lemma": "lapse",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fostering",
+      "lemma": "foster",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "piffling",
+      "lemma": "piffle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fixings",
+      "lemma": "fixing",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "sevens",
+      "lemma": "seven",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "cloning",
+      "lemma": "clone",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "drippings",
+      "lemma": "dripping",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "grooved",
+      "lemma": "groove",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "granulated",
+      "lemma": "granulate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fumbler",
+      "lemma": "fumble",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "extenuating",
+      "lemma": "extenuate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "swaggering",
+      "lemma": "swagger",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "burled",
+      "lemma": "burl",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "blindfolded",
+      "lemma": "blindfold",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "blemished",
+      "lemma": "blemish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "diggings",
+      "lemma": "digging",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "molded",
+      "lemma": "mold",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "aggregated",
+      "lemma": "aggregate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "wedged",
+      "lemma": "wedge",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "equipoised",
+      "lemma": "equipoise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "clinking",
+      "lemma": "clink",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "coevals",
+      "lemma": "coeval",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "smooching",
+      "lemma": "smooch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "differentiated",
+      "lemma": "differentiate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "crippling",
+      "lemma": "cripple",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "cracklings",
+      "lemma": "crackling",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "rusting",
+      "lemma": "rust",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "pleating",
+      "lemma": "pleat",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "compromising",
+      "lemma": "compromise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "harnessed",
+      "lemma": "harness",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "undersealed",
+      "lemma": "underseal",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "censoring",
+      "lemma": "censor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "malfunctioning",
+      "lemma": "malfunction",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "plastering",
+      "lemma": "plaster",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clanging",
+      "lemma": "clang",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blunted",
+      "lemma": "blunt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "dieting",
+      "lemma": "diet",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "toasting",
+      "lemma": "toast",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "signaling",
+      "lemma": "signal",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "narrowing",
+      "lemma": "narrow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "majors",
+      "lemma": "major",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "clamouring",
+      "lemma": "clamour",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "referenced",
+      "lemma": "reference",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "qualifying",
+      "lemma": "qualify",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "partitioning",
+      "lemma": "partition",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "thwarting",
+      "lemma": "thwart",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "shoring",
+      "lemma": "shore",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "shirtsleeves",
+      "lemma": "shirtsleeve",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "appareled",
+      "lemma": "apparel",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "pinioned",
+      "lemma": "pinion",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "snuffers",
+      "lemma": "snuffer",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "snarled",
+      "lemma": "snarl",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "principled",
+      "lemma": "principle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "minors",
+      "lemma": "minor",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "microelectronics",
+      "lemma": "microelectronic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "disinclined",
+      "lemma": "disincline",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "swilling",
+      "lemma": "swill",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "freeing",
+      "lemma": "free",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "enervating",
+      "lemma": "enervate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "reflexed",
+      "lemma": "reflex",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "hunched",
+      "lemma": "hunch",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "erring",
+      "lemma": "err",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "greaves",
+      "lemma": "greave",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "spoiling",
+      "lemma": "spoil",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clashing",
+      "lemma": "clash",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "feathering",
+      "lemma": "feather",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "lapsed",
+      "lemma": "lapse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "furrowed",
+      "lemma": "furrow",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "slacks",
+      "lemma": "slack",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "shamed",
+      "lemma": "shame",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "nucleated",
+      "lemma": "nucleate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "tinting",
+      "lemma": "tint",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "braising",
+      "lemma": "braise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "yips",
+      "lemma": "yip",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "beading",
+      "lemma": "bead",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blistering",
+      "lemma": "blister",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "bundling",
+      "lemma": "bundle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "clamoring",
+      "lemma": "clamor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "segmented",
+      "lemma": "segment",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "harmonics",
+      "lemma": "harmonic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "screeching",
+      "lemma": "screech",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "boned",
+      "lemma": "bone",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "scripted",
+      "lemma": "script",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "chafed",
+      "lemma": "chafe",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "outraged",
+      "lemma": "outrage",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "affixed",
+      "lemma": "affix",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "draining",
+      "lemma": "drain",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "pissing",
+      "lemma": "piss",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "rippling",
+      "lemma": "ripple",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "skulking",
+      "lemma": "skulk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clangoring",
+      "lemma": "clangor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "rationing",
+      "lemma": "ration",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "smothering",
+      "lemma": "smother",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "trumping",
+      "lemma": "trump",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "chomping",
+      "lemma": "chomp",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clumping",
+      "lemma": "clump",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "plumping",
+      "lemma": "plump",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "daydreaming",
+      "lemma": "daydream",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "moulting",
+      "lemma": "moult",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "punting",
+      "lemma": "punt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "installing",
+      "lemma": "install",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sloughing",
+      "lemma": "slough",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "squealing",
+      "lemma": "squeal",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "faulting",
+      "lemma": "fault",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "trolling",
+      "lemma": "troll",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "tenting",
+      "lemma": "tent",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "squirting",
+      "lemma": "squirt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "shelling",
+      "lemma": "shell",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "rioting",
+      "lemma": "riot",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "frisking",
+      "lemma": "frisk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "pealing",
+      "lemma": "peal",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "compounding",
+      "lemma": "compound",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "wrecking",
+      "lemma": "wreck",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "leveling",
+      "lemma": "level",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "frothing",
+      "lemma": "froth",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "forwarding",
+      "lemma": "forward",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "foiling",
+      "lemma": "foil",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "whacking",
+      "lemma": "whack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "foundering",
+      "lemma": "founder",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "awarding",
+      "lemma": "award",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "positioning",
+      "lemma": "position",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "fingerprinting",
+      "lemma": "fingerprint",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sprouting",
+      "lemma": "sprout",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "vacationing",
+      "lemma": "vacation",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "drafting",
+      "lemma": "draft",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "retailing",
+      "lemma": "retail",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "importing",
+      "lemma": "import",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "railroading",
+      "lemma": "railroad",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "centering",
+      "lemma": "center",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "screwing",
+      "lemma": "screw",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "voiding",
+      "lemma": "void",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dimensioning",
+      "lemma": "dimension",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "elbowing",
+      "lemma": "elbow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "soiling",
+      "lemma": "soil",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "humoring",
+      "lemma": "humor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "greening",
+      "lemma": "green",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "burping",
+      "lemma": "burp",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "jittering",
+      "lemma": "jitter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "boxcars",
+      "lemma": "boxcar",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "sputtering",
+      "lemma": "sputter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "foraging",
+      "lemma": "forage",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stereotyped",
+      "lemma": "stereotype",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "crumpled",
+      "lemma": "crumple",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "charades",
+      "lemma": "charade",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "bloomers",
+      "lemma": "bloomer",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "twilled",
+      "lemma": "twill",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "credentials",
+      "lemma": "credential",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "confiding",
+      "lemma": "confide",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "narrowed",
+      "lemma": "narrow",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "armoured",
+      "lemma": "armour",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "basics",
+      "lemma": "basic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "laboring",
+      "lemma": "labor",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "ruffled",
+      "lemma": "ruffle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "creaking",
+      "lemma": "creak",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "hauling",
+      "lemma": "haul",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "overlooking",
+      "lemma": "overlook",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sorbed",
+      "lemma": "sorb",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "waterproofing",
+      "lemma": "waterproof",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "warmongering",
+      "lemma": "warmonger",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "calendered",
+      "lemma": "calender",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "heralded",
+      "lemma": "herald",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "goaded",
+      "lemma": "goad",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "fouled",
+      "lemma": "foul",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "looted",
+      "lemma": "loot",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "shielded",
+      "lemma": "shield",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "plowed",
+      "lemma": "plow",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "exploited",
+      "lemma": "exploit",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "littered",
+      "lemma": "litter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "drilled",
+      "lemma": "drill",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "keyed",
+      "lemma": "key",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ironed",
+      "lemma": "iron",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "impacted",
+      "lemma": "impact",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "marooned",
+      "lemma": "maroon",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "aired",
+      "lemma": "air",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "disgraced",
+      "lemma": "disgrace",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "smoothed",
+      "lemma": "smooth",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tilled",
+      "lemma": "till",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "jackstraws",
+      "lemma": "jackstraw",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "isometrics",
+      "lemma": "isometric",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "offsides",
+      "lemma": "offside",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "straits",
+      "lemma": "strait",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "mods",
+      "lemma": "mod",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "taxis",
+      "lemma": "taxi",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "classics",
+      "lemma": "classic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "necking",
+      "lemma": "neck",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "aeromechanics",
+      "lemma": "aeromechanic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "hymeneals",
+      "lemma": "hymeneal",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "prompting",
+      "lemma": "prompt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "squared",
+      "lemma": "square",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "smacking",
+      "lemma": "smack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "ebbing",
+      "lemma": "ebb",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "wobbling",
+      "lemma": "wobble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "polishing",
+      "lemma": "polish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "counterbalanced",
+      "lemma": "counterbalance",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "splashing",
+      "lemma": "splash",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "browned",
+      "lemma": "brown",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "anguished",
+      "lemma": "anguish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "fattened",
+      "lemma": "fatten",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "doubling",
+      "lemma": "double",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "posed",
+      "lemma": "pose",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "shambling",
+      "lemma": "shamble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "mastered",
+      "lemma": "master",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ruining",
+      "lemma": "ruin",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "patented",
+      "lemma": "patent",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "perfected",
+      "lemma": "perfect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "simmering",
+      "lemma": "simmer",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "shrieked",
+      "lemma": "shriek",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sweats",
+      "lemma": "sweat",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "flirting",
+      "lemma": "flirt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "peeing",
+      "lemma": "pee",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "licenced",
+      "lemma": "licence",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "proposer",
+      "lemma": "propose",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hurting",
+      "lemma": "hurt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "orienting",
+      "lemma": "orient",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "seared",
+      "lemma": "sear",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "oftener",
+      "lemma": "often",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "corrupting",
+      "lemma": "corrupt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dyeing",
+      "lemma": "dye",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "forging",
+      "lemma": "forge",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "chafing",
+      "lemma": "chafe",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "congested",
+      "lemma": "congest",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "billed",
+      "lemma": "bill",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "angled",
+      "lemma": "angle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stocked",
+      "lemma": "stock",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "diffused",
+      "lemma": "diffuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "reeking",
+      "lemma": "reek",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "alienated",
+      "lemma": "alienate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "toned",
+      "lemma": "tone",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "forfeited",
+      "lemma": "forfeit",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "shadowed",
+      "lemma": "shadow",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "grumbling",
+      "lemma": "grumble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "joking",
+      "lemma": "joke",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "puffing",
+      "lemma": "puff",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "hiking",
+      "lemma": "hike",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "staggering",
+      "lemma": "stagger",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "inclining",
+      "lemma": "incline",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "frying",
+      "lemma": "fry",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "homing",
+      "lemma": "home",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "squeaking",
+      "lemma": "squeak",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "thwarted",
+      "lemma": "thwart",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "reformed",
+      "lemma": "reform",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "dyed",
+      "lemma": "dye",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "activated",
+      "lemma": "activate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "reversed",
+      "lemma": "reverse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pacing",
+      "lemma": "pace",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "infatuated",
+      "lemma": "infatuate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "feasting",
+      "lemma": "feast",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "grazing",
+      "lemma": "graze",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pounding",
+      "lemma": "pound",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "foiled",
+      "lemma": "foil",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tapering",
+      "lemma": "taper",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "threaded",
+      "lemma": "thread",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "chattering",
+      "lemma": "chatter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "battering",
+      "lemma": "batter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "rearing",
+      "lemma": "rear",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "admonishing",
+      "lemma": "admonish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "angered",
+      "lemma": "anger",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "spacing",
+      "lemma": "space",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "prejudiced",
+      "lemma": "prejudice",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "furnishing",
+      "lemma": "furnish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "scheming",
+      "lemma": "scheme",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pricking",
+      "lemma": "prick",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "humbling",
+      "lemma": "humble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "slowing",
+      "lemma": "slow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "bubbling",
+      "lemma": "bubble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "framing",
+      "lemma": "frame",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "purchasing",
+      "lemma": "purchase",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "investing",
+      "lemma": "invest",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "foaming",
+      "lemma": "foam",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blocking",
+      "lemma": "block",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "straining",
+      "lemma": "strain",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sighted",
+      "lemma": "sight",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tormented",
+      "lemma": "torment",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "disused",
+      "lemma": "disuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "overturned",
+      "lemma": "overturn",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "flats",
+      "lemma": "flat",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "arming",
+      "lemma": "arm",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "tapered",
+      "lemma": "taper",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "stonewalling",
+      "lemma": "stonewall",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "soured",
+      "lemma": "sour",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "caulking",
+      "lemma": "caulk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "imaging",
+      "lemma": "image",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "issuing",
+      "lemma": "issue",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "jabbering",
+      "lemma": "jabber",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "oozing",
+      "lemma": "ooze",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "unaffected",
+      "lemma": "unaffect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "vulcanised",
+      "lemma": "vulcanise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "phrasing",
+      "lemma": "phrase",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "wrenching",
+      "lemma": "wrench",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dominated",
+      "lemma": "dominate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "documented",
+      "lemma": "document",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "emptying",
+      "lemma": "empty",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "discouraging",
+      "lemma": "discourage",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quickest",
+      "lemma": "quick",
+      "suffix": "est",
+      "rule": "identity"
+    },
+    {
+      "word": "cramped",
+      "lemma": "cramp",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sanctioned",
+      "lemma": "sanction",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sanctioning",
+      "lemma": "sanction",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "disclosed",
+      "lemma": "disclose",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "smelling",
+      "lemma": "smell",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "fastest",
+      "lemma": "fast",
+      "suffix": "est",
+      "rule": "identity"
+    },
+    {
+      "word": "exercising",
+      "lemma": "exercise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "switching",
+      "lemma": "switch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "graver",
+      "lemma": "grave",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sainted",
+      "lemma": "saint",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "lamented",
+      "lemma": "lament",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "screaming",
+      "lemma": "scream",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "briefs",
+      "lemma": "brief",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "confirming",
+      "lemma": "confirm",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "highlighting",
+      "lemma": "highlight",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clouding",
+      "lemma": "cloud",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "angling",
+      "lemma": "angle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "toiling",
+      "lemma": "toil",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "cased",
+      "lemma": "case",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "taping",
+      "lemma": "tape",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "infected",
+      "lemma": "infect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tumbling",
+      "lemma": "tumble",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "remover",
+      "lemma": "remove",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "disliked",
+      "lemma": "dislike",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hoofing",
+      "lemma": "hoof",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "notched",
+      "lemma": "notch",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "rhyming",
+      "lemma": "rhyme",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "musing",
+      "lemma": "muse",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "wrangling",
+      "lemma": "wrangle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "towering",
+      "lemma": "tower",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "thronged",
+      "lemma": "throng",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "quarantined",
+      "lemma": "quarantine",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "refereeing",
+      "lemma": "referee",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "flooding",
+      "lemma": "flood",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sorting",
+      "lemma": "sort",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "directing",
+      "lemma": "direct",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "ordering",
+      "lemma": "order",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "coupled",
+      "lemma": "couple",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "adjusted",
+      "lemma": "adjust",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "murmuring",
+      "lemma": "murmur",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "nourished",
+      "lemma": "nourish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "interlacing",
+      "lemma": "interlace",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "interlaced",
+      "lemma": "interlace",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "cleaners",
+      "lemma": "cleaner",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "cleavers",
+      "lemma": "cleaver",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "hissing",
+      "lemma": "hiss",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "grits",
+      "lemma": "grit",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "launching",
+      "lemma": "launch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "lamenting",
+      "lemma": "lament",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "pending",
+      "lemma": "pend",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dumping",
+      "lemma": "dump",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "healed",
+      "lemma": "heal",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ageing",
+      "lemma": "age",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "compressing",
+      "lemma": "compress",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "retreated",
+      "lemma": "retreat",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "hysterics",
+      "lemma": "hysteric",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "listed",
+      "lemma": "list",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "undressed",
+      "lemma": "undress",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "whispering",
+      "lemma": "whisper",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "divided",
+      "lemma": "divide",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "conserved",
+      "lemma": "conserve",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "muttering",
+      "lemma": "mutter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "vaulted",
+      "lemma": "vault",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "snuggling",
+      "lemma": "snuggle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fettered",
+      "lemma": "fetter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "curled",
+      "lemma": "curl",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "costumed",
+      "lemma": "costume",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lats",
+      "lemma": "lat",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "quits",
+      "lemma": "quit",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "lettering",
+      "lemma": "letter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "frustrated",
+      "lemma": "frustrate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "punks",
+      "lemma": "punk",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "subjugated",
+      "lemma": "subjugate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quavering",
+      "lemma": "quaver",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "gaming",
+      "lemma": "game",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "spangled",
+      "lemma": "spangle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "alternating",
+      "lemma": "alternate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "loader",
+      "lemma": "load",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "fused",
+      "lemma": "fuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lees",
+      "lemma": "lee",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fragmented",
+      "lemma": "fragment",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "boards",
+      "lemma": "board",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "murdered",
+      "lemma": "murder",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "docking",
+      "lemma": "dock",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "simulated",
+      "lemma": "simulate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "spanking",
+      "lemma": "spank",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "fixer",
+      "lemma": "fix",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "assets",
+      "lemma": "asset",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "bowing",
+      "lemma": "bow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "salting",
+      "lemma": "salt",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "skating",
+      "lemma": "skate",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "awed",
+      "lemma": "awe",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "aquatics",
+      "lemma": "aquatic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "abscessed",
+      "lemma": "abscess",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tearing",
+      "lemma": "tear",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "glinting",
+      "lemma": "glint",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "doubles",
+      "lemma": "double",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "jacks",
+      "lemma": "jack",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "picking",
+      "lemma": "pick",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "whacked",
+      "lemma": "whack",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "shuffling",
+      "lemma": "shuffle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "finishing",
+      "lemma": "finish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "camping",
+      "lemma": "camp",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "swathing",
+      "lemma": "swathe",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "moulding",
+      "lemma": "mould",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "undoing",
+      "lemma": "undo",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "typewriting",
+      "lemma": "typewrite",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "blasted",
+      "lemma": "blast",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "edited",
+      "lemma": "edit",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "dreaming",
+      "lemma": "dream",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "adoring",
+      "lemma": "adore",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "bounded",
+      "lemma": "bound",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "crawling",
+      "lemma": "crawl",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "fawning",
+      "lemma": "fawn",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "flowery",
+      "lemma": "flower",
+      "suffix": "y",
+      "rule": "identity"
+    },
+    {
+      "word": "glimmering",
+      "lemma": "glimmer",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "craving",
+      "lemma": "crave",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "washed",
+      "lemma": "wash",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "adapted",
+      "lemma": "adapt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "bars",
+      "lemma": "bar",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "actuated",
+      "lemma": "actuate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "adorned",
+      "lemma": "adorn",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "reverting",
+      "lemma": "revert",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sucking",
+      "lemma": "suck",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "aided",
+      "lemma": "aid",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "capsizing",
+      "lemma": "capsize",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accoutered",
+      "lemma": "accouter",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "honours",
+      "lemma": "honour",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "panting",
+      "lemma": "pant",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "accusing",
+      "lemma": "accuse",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accrued",
+      "lemma": "accrue",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accented",
+      "lemma": "accent",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "accenting",
+      "lemma": "accent",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "tickling",
+      "lemma": "tickle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "abducting",
+      "lemma": "abduct",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "effected",
+      "lemma": "effect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "baptised",
+      "lemma": "baptise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "ethics",
+      "lemma": "ethic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "weeds",
+      "lemma": "weed",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "blinded",
+      "lemma": "blind",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "baiting",
+      "lemma": "bait",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "bellows",
+      "lemma": "bellow",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "logistics",
+      "lemma": "logistic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "knocking",
+      "lemma": "knock",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "twitching",
+      "lemma": "twitch",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "disordered",
+      "lemma": "disorder",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "chequered",
+      "lemma": "chequer",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "adopted",
+      "lemma": "adopt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "delayed",
+      "lemma": "delay",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "packing",
+      "lemma": "pack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "preserved",
+      "lemma": "preserve",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "cured",
+      "lemma": "cure",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "missed",
+      "lemma": "miss",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tested",
+      "lemma": "test",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "neglected",
+      "lemma": "neglect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "bones",
+      "lemma": "bone",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "owned",
+      "lemma": "own",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "leering",
+      "lemma": "leer",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "yachting",
+      "lemma": "yacht",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "absorbed",
+      "lemma": "absorb",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "posting",
+      "lemma": "post",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "trappings",
+      "lemma": "trapping",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "roads",
+      "lemma": "road",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "summons",
+      "lemma": "summon",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "entering",
+      "lemma": "enter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "folks",
+      "lemma": "folk",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "confirmed",
+      "lemma": "confirm",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "conditioned",
+      "lemma": "condition",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "elected",
+      "lemma": "elect",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "fielding",
+      "lemma": "field",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "braced",
+      "lemma": "brace",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "voiced",
+      "lemma": "voice",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "tiered",
+      "lemma": "tier",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ended",
+      "lemma": "end",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "addressed",
+      "lemma": "address",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "bringing",
+      "lemma": "bring",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "using",
+      "lemma": "use",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stressed",
+      "lemma": "stress",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "funded",
+      "lemma": "fund",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "mocking",
+      "lemma": "mock",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "noticed",
+      "lemma": "notice",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "established",
+      "lemma": "establish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "expressed",
+      "lemma": "express",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "forced",
+      "lemma": "force",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "lying",
+      "lemma": "lye",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accoutred",
+      "lemma": "accoutre",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "federated",
+      "lemma": "federate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "selling",
+      "lemma": "sell",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blanketed",
+      "lemma": "blanket",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "discovered",
+      "lemma": "discover",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "steps",
+      "lemma": "step",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "ceramics",
+      "lemma": "ceramic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "combining",
+      "lemma": "combine",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accompanying",
+      "lemma": "accompany",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "pocked",
+      "lemma": "pock",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "feelings",
+      "lemma": "feeling",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "furnished",
+      "lemma": "furnish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "iodized",
+      "lemma": "iodize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "opened",
+      "lemma": "open",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tempering",
+      "lemma": "temper",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "lacking",
+      "lemma": "lack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "arms",
+      "lemma": "arm",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "matted",
+      "lemma": "matt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "cashed",
+      "lemma": "cash",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "balding",
+      "lemma": "bald",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "colours",
+      "lemma": "colour",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "geriatrics",
+      "lemma": "geriatric",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "acres",
+      "lemma": "acre",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "muffled",
+      "lemma": "muffle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "shivering",
+      "lemma": "shiver",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "adored",
+      "lemma": "adore",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "excused",
+      "lemma": "excuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "stooped",
+      "lemma": "stoop",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "advertizing",
+      "lemma": "advertize",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quicker",
+      "lemma": "quick",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "regimented",
+      "lemma": "regiment",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "preaching",
+      "lemma": "preach",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "hurrying",
+      "lemma": "hurry",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "disguised",
+      "lemma": "disguise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "imported",
+      "lemma": "import",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "exporting",
+      "lemma": "export",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "glittering",
+      "lemma": "glitter",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "lowered",
+      "lemma": "lower",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "marching",
+      "lemma": "march",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "corked",
+      "lemma": "cork",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "corking",
+      "lemma": "cork",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "bonding",
+      "lemma": "bond",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "boiled",
+      "lemma": "boil",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "stained",
+      "lemma": "stain",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "slighting",
+      "lemma": "slight",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "crushed",
+      "lemma": "crush",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "kindled",
+      "lemma": "kindle",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "pierced",
+      "lemma": "pierce",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "contented",
+      "lemma": "content",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "weeping",
+      "lemma": "weep",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "humped",
+      "lemma": "hump",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "odds",
+      "lemma": "odd",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "heated",
+      "lemma": "heat",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "hurler",
+      "lemma": "hurl",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "boxed",
+      "lemma": "box",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sloped",
+      "lemma": "slope",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "doubled",
+      "lemma": "double",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "sensed",
+      "lemma": "sense",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "taped",
+      "lemma": "tape",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "crocked",
+      "lemma": "crock",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "totaled",
+      "lemma": "total",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "vented",
+      "lemma": "vent",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "dictated",
+      "lemma": "dictate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "flowering",
+      "lemma": "flower",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "ablated",
+      "lemma": "ablate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "scrubs",
+      "lemma": "scrub",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "props",
+      "lemma": "prop",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "sorted",
+      "lemma": "sort",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "twisting",
+      "lemma": "twist",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "hives",
+      "lemma": "hive",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "quarters",
+      "lemma": "quarter",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "nearest",
+      "lemma": "near",
+      "suffix": "est",
+      "rule": "identity"
+    },
+    {
+      "word": "trusted",
+      "lemma": "trust",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ruined",
+      "lemma": "ruin",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "cleared",
+      "lemma": "clear",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "deserted",
+      "lemma": "desert",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "parted",
+      "lemma": "part",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "shouted",
+      "lemma": "shout",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "bowed",
+      "lemma": "bow",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "interrupted",
+      "lemma": "interrupt",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "digs",
+      "lemma": "dig",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "manners",
+      "lemma": "manner",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "whispered",
+      "lemma": "whisper",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "tacking",
+      "lemma": "tack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "dialectics",
+      "lemma": "dialectic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "leavening",
+      "lemma": "leaven",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "spirited",
+      "lemma": "spirit",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "leftovers",
+      "lemma": "leftover",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "bicycling",
+      "lemma": "bicycle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "channels",
+      "lemma": "channel",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "ranking",
+      "lemma": "rank",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "crossed",
+      "lemma": "cross",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "centered",
+      "lemma": "center",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "chips",
+      "lemma": "chip",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "takings",
+      "lemma": "taking",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "backed",
+      "lemma": "back",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ranging",
+      "lemma": "range",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hired",
+      "lemma": "hire",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "failing",
+      "lemma": "fail",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "closest",
+      "lemma": "close",
+      "suffix": "est",
+      "rule": "e_drop"
+    },
+    {
+      "word": "corrected",
+      "lemma": "correct",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "biter",
+      "lemma": "bite",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "carjacking",
+      "lemma": "carjack",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "teens",
+      "lemma": "teen",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "duffer",
+      "lemma": "duff",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "sens",
+      "lemma": "sen",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "brushing",
+      "lemma": "brush",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "funding",
+      "lemma": "fund",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "clucking",
+      "lemma": "cluck",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "trading",
+      "lemma": "trade",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accelerated",
+      "lemma": "accelerate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "piercing",
+      "lemma": "pierce",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "fizzing",
+      "lemma": "fizz",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "graphics",
+      "lemma": "graphic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "toady",
+      "lemma": "toad",
+      "suffix": "y",
+      "rule": "identity"
+    },
+    {
+      "word": "sampling",
+      "lemma": "sample",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "curving",
+      "lemma": "curve",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "soiled",
+      "lemma": "soil",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "searching",
+      "lemma": "search",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "experienced",
+      "lemma": "experience",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "charged",
+      "lemma": "charge",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "vespers",
+      "lemma": "vesper",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "headquarters",
+      "lemma": "headquarter",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "shingles",
+      "lemma": "shingle",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "wounded",
+      "lemma": "wound",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "breeches",
+      "lemma": "breech",
+      "suffix": "es",
+      "rule": "identity"
+    },
+    {
+      "word": "bowling",
+      "lemma": "bowl",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "blazing",
+      "lemma": "blaze",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "grounds",
+      "lemma": "ground",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "waning",
+      "lemma": "wane",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "posted",
+      "lemma": "post",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "damaged",
+      "lemma": "damage",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "nourishing",
+      "lemma": "nourish",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "contents",
+      "lemma": "content",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "revolver",
+      "lemma": "revolve",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "marked",
+      "lemma": "mark",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "snorting",
+      "lemma": "snort",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "gens",
+      "lemma": "gen",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "winnings",
+      "lemma": "winning",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "growing",
+      "lemma": "grow",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "husking",
+      "lemma": "husk",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "chuffed",
+      "lemma": "chuff",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "craps",
+      "lemma": "crap",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "elated",
+      "lemma": "elate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "outer",
+      "lemma": "out",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "cosmos",
+      "lemma": "cosmo",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "antipodes",
+      "lemma": "antipode",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "depressed",
+      "lemma": "depress",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "innings",
+      "lemma": "inning",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "premises",
+      "lemma": "premise",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "times",
+      "lemma": "time",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "piles",
+      "lemma": "pile",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "housing",
+      "lemma": "house",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "trimmings",
+      "lemma": "trimming",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "papers",
+      "lemma": "paper",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "athletics",
+      "lemma": "athletic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "greatest",
+      "lemma": "great",
+      "suffix": "est",
+      "rule": "identity"
+    },
+    {
+      "word": "smaller",
+      "lemma": "small",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "customs",
+      "lemma": "custom",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "winded",
+      "lemma": "wind",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "diagnostics",
+      "lemma": "diagnostic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "mores",
+      "lemma": "more",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "copying",
+      "lemma": "copy",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "starting",
+      "lemma": "start",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "cobblers",
+      "lemma": "cobbler",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "lowering",
+      "lemma": "lower",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "stalling",
+      "lemma": "stall",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "wager",
+      "lemma": "wage",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "tracker",
+      "lemma": "track",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "sideways",
+      "lemma": "sideway",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "yaws",
+      "lemma": "yaw",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "mews",
+      "lemma": "mew",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "crooked",
+      "lemma": "crook",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "latest",
+      "lemma": "late",
+      "suffix": "est",
+      "rule": "e_drop"
+    },
+    {
+      "word": "boxing",
+      "lemma": "box",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sunglasses",
+      "lemma": "sunglass",
+      "suffix": "es",
+      "rule": "identity"
+    },
+    {
+      "word": "shortening",
+      "lemma": "shorten",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "bruising",
+      "lemma": "bruise",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "mnemonics",
+      "lemma": "mnemonic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "maths",
+      "lemma": "math",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "packed",
+      "lemma": "pack",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "specs",
+      "lemma": "spec",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "abounding",
+      "lemma": "abound",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "sooner",
+      "lemma": "soon",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "fixed",
+      "lemma": "fix",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "ironing",
+      "lemma": "iron",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "confused",
+      "lemma": "confuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "shilling",
+      "lemma": "shill",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "annals",
+      "lemma": "annal",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "amends",
+      "lemma": "amend",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "airs",
+      "lemma": "air",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "agreed",
+      "lemma": "agree",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "agonizing",
+      "lemma": "agonize",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "agonized",
+      "lemma": "agonize",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "overbearing",
+      "lemma": "overbear",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "advised",
+      "lemma": "advise",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "advancing",
+      "lemma": "advance",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "admired",
+      "lemma": "admire",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "addicted",
+      "lemma": "addict",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "acquiring",
+      "lemma": "acquire",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "acquired",
+      "lemma": "acquire",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accumulated",
+      "lemma": "accumulate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "baas",
+      "lemma": "baa",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "absolved",
+      "lemma": "absolve",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "abused",
+      "lemma": "abuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "eyeglasses",
+      "lemma": "eyeglass",
+      "suffix": "es",
+      "rule": "identity"
+    },
+    {
+      "word": "optics",
+      "lemma": "optic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "corps",
+      "lemma": "corp",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "statistics",
+      "lemma": "statistic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "clothes",
+      "lemma": "clothe",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "greater",
+      "lemma": "great",
+      "suffix": "er",
+      "rule": "identity"
+    },
+    {
+      "word": "billiards",
+      "lemma": "billiard",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "included",
+      "lemma": "include",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "aching",
+      "lemma": "ache",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hearts",
+      "lemma": "heart",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "pliers",
+      "lemma": "plier",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "drawers",
+      "lemma": "drawer",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "accursed",
+      "lemma": "accurse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "mechanics",
+      "lemma": "mechanic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "links",
+      "lemma": "link",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "famished",
+      "lemma": "famish",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "physics",
+      "lemma": "physic",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "grooming",
+      "lemma": "groom",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "settling",
+      "lemma": "settle",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "goggles",
+      "lemma": "goggle",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "bitters",
+      "lemma": "bitter",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "spoiled",
+      "lemma": "spoil",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sewed",
+      "lemma": "sew",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "sleeping",
+      "lemma": "sleep",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "scissors",
+      "lemma": "scissor",
+      "suffix": "s",
+      "rule": "identity"
+    },
+    {
+      "word": "lighted",
+      "lemma": "light",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "feed",
+      "lemma": "fee",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "accused",
+      "lemma": "accuse",
+      "suffix": "ed",
+      "rule": "e_drop"
+    },
+    {
+      "word": "species",
+      "lemma": "specie",
+      "suffix": "es",
+      "rule": "e_drop"
+    },
+    {
+      "word": "hiding",
+      "lemma": "hide",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "absorbing",
+      "lemma": "absorb",
+      "suffix": "ing",
+      "rule": "identity"
+    },
+    {
+      "word": "absolver",
+      "lemma": "absolve",
+      "suffix": "er",
+      "rule": "e_drop"
+    },
+    {
+      "word": "abashed",
+      "lemma": "abash",
+      "suffix": "ed",
+      "rule": "identity"
+    },
+    {
+      "word": "abiding",
+      "lemma": "abide",
+      "suffix": "ing",
+      "rule": "e_drop"
+    },
+    {
+      "word": "abbreviated",
+      "lemma": "abbreviate",
+      "suffix": "ed",
+      "rule": "e_drop"
+    }
+  ]
+}
