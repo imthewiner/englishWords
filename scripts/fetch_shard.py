@@ -45,7 +45,7 @@ def http_get(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return resp.read().decode("utf-8", "replace")
+            return resp.read()
     except urllib.error.HTTPError as e:
         if e.code in (429, 403):
             raise Blocked(f"HTTP {e.code}") from e

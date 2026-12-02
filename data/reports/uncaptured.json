@@ -1,28 +1,27 @@
 {
-  "generated_at": "2026-12-02 12:21:58",
+  "generated_at": "2026-12-02 13:49:11",
   "db": "data/db/etymology.db",
   "master_total": 68251,
   "words_published": 21126,
   "candidates": 47125,
   "categories": {
-    "no_etymology": 13065,
+    "no_etymology": 13063,
     "etymology_junk": 2867,
     "no_morpheme": 197,
     "structure_fail": 4258,
-    "dp_only": 26447
+    "dp_only": 26449
   },
   "coverage_pct": 30.95,
   "sub": {
     "dp_only": {
       "dp_residue": 19506,
-      "dp_zero_struct_fail": 5362,
+      "dp_zero_struct_fail": 5364,
       "compound_policy": 536,
       "dp_zero_struct_pass": 525,
       "dp_zero_no_root": 518
     },
     "no_etymology": {
-      "no_research_row": 12873,
-      "empty_etymology": 192
+      "empty_etymology": 13063
     },
     "etymology_junk": {
       "dp_no_usable_split": 1473,
@@ -335,5 +334,5 @@
     "publishable_not_published": 291,
     "unaccounted": 0
   },
-  "elapsed_sec": 9.5
+  "elapsed_sec": 10.6
 }
