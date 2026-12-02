@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | countess | noun |  | **count** + ess |
 | miscount | verb |  | mis + **count** |
 | discount | verb |  | dis + **count** |
+| counting |  |  | **count** + ing |
 | countable | adj |  | **count** + able |
 | countless | det |  | **count** + less |
 | discounter | noun |  | dis + **count** + er |

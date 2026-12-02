@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | motorial | adj |  | **motor** + ial |
 | motorman | noun |  | **motor** + man |
+| motorise |  |  | **motor** + ise |
 | motorless | adj |  | **motor** + less |
 | vasomotor | adj |  | vaso + **motor** |
 | neuromotor | adj |  | neuro + **motor** |

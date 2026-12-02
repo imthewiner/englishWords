@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（519）
+## 相关单词（550）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,8 @@
 | zonal | adj |  | zon + **al** |
 | uveal | adj |  | uve + **al** |
 | ideal | adj |  | ide + **al** |
+| hemal |  |  | hem + **al** |
+| pipal |  |  | pip + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
 | verbal | noun |  | verb + **al** |
@@ -51,6 +53,7 @@
 | bursal | adj |  | burs + **al** |
 | scopal | adj |  | scop + **al** |
 | lineal | adj |  | line + **al** |
+| credal |  |  | cred + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -82,6 +85,8 @@
 | refutal | noun |  | refut + **al** |
 | devisal | noun |  | devis + **al** |
 | pursual | noun |  | pursu + **al** |
+| ethanal |  |  | ethan + **al** |
+| seismal |  |  | seism + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
@@ -119,6 +124,14 @@
 | nurtural | adj |  | nurtur + **al** |
 | festival | adj |  | festiv + **al** |
 | supposal | noun |  | suppos + **al** |
+| baronial |  |  | baroni + **al** |
+| chiasmal |  |  | chiasm + **al** |
+| cuspidal |  |  | cuspid + **al** |
+| cyclonal |  |  | cyclon + **al** |
+| folderal |  |  | folder + **al** |
+| methanal |  |  | methan + **al** |
+| propanal |  |  | propan + **al** |
+| surmisal |  |  | surmis + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
 | fictional | adj |  | fiction + **al** |
@@ -169,6 +182,12 @@
 | blastemal | adj |  | blastem + **al** |
 | estuarial | adj |  | estuari + **al** |
 | universal | noun |  | univers + **al** |
+| alimental |  |  | aliment + **al** |
+| amyloidal |  |  | amyloid + **al** |
+| endemical |  |  | endemic + **al** |
+| epicarpal |  |  | epicarp + **al** |
+| perigonal |  |  | perigon + **al** |
+| rhizoidal |  |  | rhizoid + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -257,6 +276,11 @@
 | orchestral | adj |  | orchestr + **al** |
 | esthetical | adj |  | esthetic + **al** |
 | withdrawal | noun |  | withdraw + **al** |
+| antiphonal |  |  | antiphon + **al** |
+| autacoidal |  |  | autacoid + **al** |
+| categorial |  |  | categori + **al** |
+| geodesical |  |  | geodesic + **al** |
+| germicidal |  |  | germicid + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -335,6 +359,8 @@
 | idiomatical | adj |  | idiomatic + **al** |
 | intensional | adj |  | intension + **al** |
 | sentimental | adj |  | sentiment + **al** |
+| criterional |  |  | criterion + **al** |
+| purgatorial |  |  | purgatori + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |
@@ -403,6 +429,8 @@
 | methaqualone | noun |  | meth + aqu + **al** + one |
 | interspersal | noun |  | interspers + **al** |
 | sericultural | adj |  | sericultur + **al** |
+| aquicultural |  |  | aquicultur + **al** |
+| insecticidal |  |  | insecticid + **al** |
 | combinational | adj |  | combination + **al** |
 | arbitrational | adj |  | arbitration + **al** |
 | interactional | adj |  | interaction + **al** |
@@ -458,6 +486,7 @@
 | unsensational | adj |  | un + sensation + **al** |
 | architectural | adj |  | architectur + **al** |
 | horticultural | adj |  | horticultur + **al** |
+| apocalyptical |  |  | apocalyptic + **al** |
 | conversational | adj |  | conversation + **al** |
 | distributional | adj |  | distribution + **al** |
 | insurrectional | adj |  | insurrection + **al** |
@@ -480,6 +509,8 @@
 | unidimensional | adj |  | uni + dimension + **al** |
 | unidirectional | adj |  | uni + direct + ion + **al** |
 | unprofessional | adj |  | un + profess + ion + **al** |
+| megalomaniacal |  |  | megalomaniac + **al** |
+| nymphomaniacal |  |  | nymphomaniac + **al** |
 | communicational | adj |  | communication + **al** |
 | decompositional | adj |  | decomposition + **al** |
 | configurational | adj |  | configuration + **al** |

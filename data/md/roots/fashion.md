@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | refashion | verb |  | re + **fashion** |
+| fashioned |  |  | **fashion** + ed |
+| fashioning |  |  | **fashion** + ing |
 | fashionable | noun |  | **fashion** + able |
 | unfashionable | adj |  | un + **fashion** + able |
 

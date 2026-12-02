@@ -13,13 +13,17 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（141）
+## 相关单词（166）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | famous | adj |  | fam + **ous** |
 | porous | adj |  | por + **ous** |
 | uveous | adj |  | uve + **ous** |
+| cerous |  |  | cer + **ous** |
+| humous |  |  | hum + **ous** |
+| pilous |  |  | pil + **ous** |
+| ramous |  |  | ram + **ous** |
 | odorous | adj |  | odor + **ous** |
 | bulbous | adj |  | bulb + **ous** |
 | amebous | adj |  | ameb + **ous** |
@@ -33,6 +37,7 @@
 | nervous | adj |  | nerv + **ous** |
 | anurous | adj |  | an + ur + **ous** |
 | spinous | adj |  | spin + **ous** |
+| burnous |  |  | burn + **ous** |
 | stannous | adj |  | stann + **ous** |
 | amoebous | adj |  | amoeb + **ous** |
 | mucinous | adj |  | mucin + **ous** |
@@ -50,6 +55,7 @@
 | numerous | det |  | numer + **ous** |
 | nauseous | adj |  | nause + **ous** |
 | rigorous | adj |  | rigor + **ous** |
+| arborous |  |  | arbor + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -86,6 +92,10 @@
 | acidulous |  |  | acid + ul + **ous** |
 | glamorous | adj |  | glamor + **ous** |
 | hazardous | adj |  | hazard + **ous** |
+| dolourous |  |  | dolour + **ous** |
+| flavorous |  |  | flavor + **ous** |
+| jumentous |  |  | jument + **ous** |
+| libellous |  |  | libell + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -140,24 +150,39 @@
 | ceremonious | adj |  | ceremoni + **ous** |
 | homostylous | adj |  | homo + styl + **ous** |
 | contrarious | adj |  | contrari + **ous** |
+| ascocarpous |  |  | ascocarp + **ous** |
+| ascosporous |  |  | ascospor + **ous** |
+| congenerous |  |  | congener + **ous** |
+| malodourous |  |  | malodour + **ous** |
+| tendencious |  |  | tendenci + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
 | slaughterous | adj |  | slaughter + **ous** |
 | monotonously | adv |  | mono + ton + **ous** + ly |
 | portentously | adv |  | portent + **ous** + ly |
 | precancerous | adj |  | pre + cancer + **ous** |
+| carposporous |  |  | carpospor + **ous** |
+| monochromous |  |  | monochrom + **ous** |
+| pachydermous |  |  | pachyderm + **ous** |
 | angiospermous | adj |  | angio + sperm + **ous** |
 | dangerousness | noun |  | danger + **ous** + ness |
 | lecherousness | noun |  | lecher + **ous** + ness |
 | polydactylous | adj |  | poly + dactyl + **ous** |
 | treacherously | adv |  | treacher + **ous** + ly |
 | arthrosporous | adj |  | arthrospor + **ous** |
+| brachiopodous |  |  | brachiopod + **ous** |
+| gymnospermous |  |  | gymnosperm + **ous** |
 | advantageously |  |  | advantage + **ous** + ly |
 | chlorophyllous | adj |  | chlorophyll + **ous** |
 | dicotyledonous | adj |  | dicotyledon + **ous** |
+| artiodactylous |  |  | artiodactyl + **ous** |
+| basidiosporous |  |  | basidiospor + **ous** |
+| branchiopodous |  |  | branchiopod + **ous** |
+| chaetognathous |  |  | chaetognath + **ous** |
 | disadvantageous | adj |  | disadvantage + **ous** |
 | monocotyledonous |  |  | mono + cotyledon + **ous** |
 | advantageousness |  |  | advantage + **ous** + ness |
+| gynandromorphous |  |  | gynandromorph + **ous** |
 
 ## 证据原文
 

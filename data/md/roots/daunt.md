@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| daunted |  |  | **daunt** + ed |
 | daunting | adj |  | **daunt** + ing |
 | dauntless | adj |  | **daunt** + less |
 | dauntingly | adv |  | **daunt** + ing + ly |

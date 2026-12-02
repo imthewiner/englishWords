@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| humans |  |  | **human** + s |
 | unhuman | adj |  | un + **human** |
 | humanoid | adj |  | **human** + oid |
 | humanism | noun |  | **human** + ism |

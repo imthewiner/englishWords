@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | unpin | verb |  | un + **pin** |
+| pining |  |  | **pin** + ing |
+| pinning |  |  | **pinn** + ing |
 | underpin | verb |  | under + **pin** |
 | somatotropin | noun |  | somato + tro + **pin** |
 

@@ -36,6 +36,7 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [jam](jam.md) — 
 - [jamb](jamb.md) — 
 - [jammer](jammer.md) — 
+- [jangle](jangle.root.md) — 
 - [jar](jar.md) — 
 - [jarring](jarring.md) — 
 - [jaunty](jaunty.root.md) — 
@@ -56,11 +57,14 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [jest](jest.md) — 
 - [jesting](jesting.md) — 
 - [jet](jet.md) — 
+- [jetty](jetty.root.md) — 
 - [jewel](jewel.md) — 
 - [jig](jig.md) — 
 - [jigger](jigger.md) — 
 - [jihad](jihad.md) — 
+- [jimmy](jimmy.root.md) — 
 - [jingo](jingo.root.md) — 
+- [jinx](jinx.root.md) — 
 - [jitter](jitter.md) — 
 - [job](job.md) — 
 - [jobber](jobber.md) — 
@@ -76,6 +80,7 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [joking](joking.md) — 
 - [jolly](jolly.root.md) — 
 - [jolt](jolt.md) — 
+- [jostle](jostle.root.md) — 
 - [journal](journal.md) — 
 - [journalist](journalist.md) — 
 - [journalistic](journalistic.md) — 
@@ -96,6 +101,8 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [jug](jug.md) — 
 - [juggle](juggle.root.md) — 
 - [juice](juice.md) — 
+- [jumble](jumble.root.md) — 
+- [jument](jument.root.md) — 
 - [jump](jump.md) — 
 - [junction](junction.md) — 
 - [juncture](juncture.md) — 
@@ -109,3 +116,5 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [justifiable](justifiable.md) — 
 - [justified](justified.md) — 
 - [justify](justify.root.md) — 
+- [jut](jut.root.md) — 
+- [juxtapose](juxtapose.root.md) — 

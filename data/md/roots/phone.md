@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | phoner | noun |  | **phon** + er |
+| phoney |  |  | **phone** + y |
 | diaphone | noun |  | dia + **phone** |
 | phonetic | adj |  | **phon** + etic |
 | homophone | noun |  | homo + **phone** |

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | intransitively | adv |  | **intransitive** + ly |
 | intransitivize | verb |  | **intransitiv** + ize |
+| intransitivise |  |  | **intransitiv** + ise |
 | intransitiveness | noun |  | **intransitive** + ness |
 
 ## 证据原文

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| numbers |  |  | **number** + s |
 | numbering | noun |  | **number** + ing |
 | outnumber | verb |  | out + **number** |
 | numberless | adj |  | **number** + less |

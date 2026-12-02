@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | dearth | noun |  | **dear** + th |
 | dearie | noun |  | **dear** + ie |
 | endear | verb |  | en + **dear** |
+| dearest |  |  | **dear** + est |
 | dearness | noun |  | **dear** + ness |
 | endearing | adj |  | en + **dear** + ing |
 | endearment | noun |  | en + **dear** + ment |

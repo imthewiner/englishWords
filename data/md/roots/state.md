@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| stated |  |  | **stat** + ed |
 | stately | adj |  | **state** + ly |
 | stature | noun |  | **stat** + ure |
 | stative | noun |  | **stat** + ive |

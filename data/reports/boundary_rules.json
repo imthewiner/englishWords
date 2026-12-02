@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 12:19:59",
+  "generated_at": "2026-12-02 12:41:36",
   "method": "逐接缝命名规则；每条接缝只允许一条已登记规则；一词最多两处规则接缝；还原拼接必须逐字符等于词形。不接受任意 Levenshtein 编辑距离。",
   "acceptance": "K4 每规则抽 40 条跨字母段，机器判错切率 > 5% 停用。",
   "spelling_variants_note": "R11 地域/历史拼写（colour/color、-ise/-ize、-re/-er、clipping）单列 spelling_variants，不进词族。",
@@ -13,9 +13,9 @@
       "inverse": "词形在接缝处少一个 e → 补回 e 即得左部件",
       "risk": "只对元音起首后缀成立；abridgment/judgment 这类辅音起首的 e 脱落属拼写变体（R11），不放行。",
       "hits_words": 2436,
-      "hits_published": 1398,
-      "hits_draft": 1038,
-      "sampled": 54,
+      "hits_published": 1548,
+      "hits_draft": 888,
+      "sampled": 14,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -131,10 +131,10 @@
       "forward": "mangy + ly → mangi + ly = mangily",
       "inverse": "接缝处 i ← y，且 y 前是辅音",
       "risk": "buy + er 这类元音后的 y 不变；以 i 起首的后缀（-ing）不改 y。",
-      "hits_words": 756,
-      "hits_published": 425,
-      "hits_draft": 331,
-      "sampled": 31,
+      "hits_words": 755,
+      "hits_published": 451,
+      "hits_draft": 304,
+      "sampled": 4,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -178,14 +178,6 @@
             "ance"
           ],
           "evidence": "Equivalent to ally + -ance."
-        },
-        {
-          "word": "industrial",
-          "parts": [
-            "industry",
-            "al"
-          ],
-          "evidence": "By surface analysis, industry + -al."
         },
         {
           "word": "verifiable",
@@ -234,6 +226,14 @@
             "eth"
           ],
           "evidence": "equivalent to sixty + -eth."
+        },
+        {
+          "word": "seventieth",
+          "parts": [
+            "seventy",
+            "eth"
+          ],
+          "evidence": "equivalent to seventy + -eth."
         }
       ],
       "canonical_examples": [
@@ -251,9 +251,9 @@
       "inverse": "接缝处两元音相撞，左元音被吞",
       "risk": "左部件不得是后缀；右部件可为词根或后缀（mono + ovular）。会吞掉 -o 连接元音，需逐条核对。",
       "hits_words": 416,
-      "hits_published": 132,
-      "hits_draft": 284,
-      "sampled": 54,
+      "hits_published": 138,
+      "hits_draft": 278,
+      "sampled": 51,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -325,14 +325,6 @@
           "evidence": "From benzo- + -ol (“oil”)."
         },
         {
-          "word": "ideal",
-          "parts": [
-            "idea",
-            "al"
-          ],
-          "evidence": "From French idéal, from Late Latin ideālis (“existing in idea”), by surface analysis, idea + -al, from Latin idea (“idea”);"
-        },
-        {
           "word": "proton",
           "parts": [
             "proto",
@@ -355,6 +347,14 @@
             "on"
           ],
           "evidence": "By surface analysis, neo- + -on (suffix used in all noble gases)."
+        },
+        {
+          "word": "deuterium",
+          "parts": [
+            "deutero",
+            "ium"
+          ],
+          "evidence": "From deutero- + -ium."
         }
       ],
       "canonical_examples": [
@@ -372,9 +372,9 @@
       "inverse": "接缝处 y 消失，右部件以 i 起首",
       "risk": "与 R2 互斥：右部件以 i 起首时走 R4，否则走 R2。",
       "hits_words": 368,
-      "hits_published": 209,
-      "hits_draft": 159,
-      "sampled": 26,
+      "hits_published": 235,
+      "hits_draft": 133,
+      "sampled": 0,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -489,10 +489,10 @@
       "forward": "able + ly → ab + ly = ably",
       "inverse": "词形以 -ly 结尾且词干以 -le 结尾",
       "risk": "只对 -ly 生效；-le 作后缀时（snare + le）不走此规则。",
-      "hits_words": 226,
-      "hits_published": 119,
-      "hits_draft": 107,
-      "sampled": 16,
+      "hits_words": 227,
+      "hits_published": 135,
+      "hits_draft": 92,
+      "sampled": 1,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -609,9 +609,9 @@
       "inverse": "接缝处同辅音双写",
       "risk": "不判重音，visit + ing 不会被误配（visitting ≠ visiting），但解释力弱于有重音标注的规则。",
       "hits_words": 298,
-      "hits_published": 201,
-      "hits_draft": 97,
-      "sampled": 23,
+      "hits_published": 212,
+      "hits_draft": 86,
+      "sampled": 12,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -1070,9 +1070,9 @@
     "note": "只登记拼写对应关系，不据此建立词族切分。"
   },
   "totals": {
-    "words_with_etymology": 55186,
+    "words_with_etymology": 64953,
     "words_with_equal_compose": 22173,
     "words_with_rule_seam": 4505,
-    "words_no_chain": 28508
+    "words_no_chain": 38275
   }
 }

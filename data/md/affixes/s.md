@@ -9,13 +9,31 @@
 ## 演变链
 
 
-## 相关单词（91）
+## 相关单词（345）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | days | adv |  | day + **s** |
 | taps | noun |  | tap + **s** |
 | suds | noun |  | sud + **s** |
+| buns |  |  | bun + **s** |
+| cows |  |  | cow + **s** |
+| duds |  |  | dud + **s** |
+| eats |  |  | eat + **s** |
+| eggs |  |  | egg + **s** |
+| eyes |  |  | eye + **s** |
+| gobs |  |  | gob + **s** |
+| guts |  |  | gut + **s** |
+| hops |  |  | hop + **s** |
+| legs |  |  | leg + **s** |
+| lots |  |  | lot + **s** |
+| nuts |  |  | nut + **s** |
+| sops |  |  | sop + **s** |
+| togs |  |  | tog + **s** |
+| tons |  |  | ton + **s** |
+| wads |  |  | wad + **s** |
+| ways |  |  | way + **s** |
+| wits |  |  | wit + **s** |
 | needs | adv |  | need + **s** |
 | eaves | noun |  | eave + **s** |
 | finis | noun |  | fini + **s** |
@@ -24,14 +42,160 @@
 | flaps | noun |  | flap + **s** |
 | darts | noun |  | dart + **s** |
 | sudsy | adj |  | sud + **s** + y |
+| aloes |  |  | aloe + **s** |
+| beads |  |  | bead + **s** |
+| bends |  |  | bend + **s** |
+| blahs |  |  | blah + **s** |
+| bowls |  |  | bowl + **s** |
+| cards |  |  | card + **s** |
+| clams |  |  | clam + **s** |
+| costs |  |  | cost + **s** |
+| crabs |  |  | crab + **s** |
+| deeds |  |  | deed + **s** |
+| dumps |  |  | dump + **s** |
+| falls |  |  | fall + **s** |
+| fives |  |  | five + **s** |
+| fumes |  |  | fume + **s** |
+| funds |  |  | fund + **s** |
+| hands |  |  | hand + **s** |
+| heaps |  |  | heap + **s** |
+| hooks |  |  | hook + **s** |
+| hoops |  |  | hoop + **s** |
+| hours |  |  | hour + **s** |
+| irons |  |  | iron + **s** |
+| loads |  |  | load + **s** |
+| loins |  |  | loin + **s** |
+| mopes |  |  | mope + **s** |
+| names |  |  | name + **s** |
+| pains |  |  | pain + **s** |
+| parts |  |  | part + **s** |
+| polls |  |  | poll + **s** |
+| rafts |  |  | raft + **s** |
+| rails |  |  | rail + **s** |
+| rates |  |  | rate + **s** |
+| rings |  |  | ring + **s** |
+| rooms |  |  | room + **s** |
+| roots |  |  | root + **s** |
+| sands |  |  | sand + **s** |
+| scads |  |  | scad + **s** |
+| seats |  |  | seat + **s** |
+| shoes |  |  | shoe + **s** |
+| silks |  |  | silk + **s** |
+| slews |  |  | slew + **s** |
+| slops |  |  | slop + **s** |
+| snips |  |  | snip + **s** |
+| spots |  |  | spot + **s** |
+| stays |  |  | stay + **s** |
+| stops |  |  | stop + **s** |
+| tails |  |  | tail + **s** |
+| talks |  |  | talk + **s** |
+| tears |  |  | tear + **s** |
+| terms |  |  | term + **s** |
+| twins |  |  | twin + **s** |
+| vibes |  |  | vibe + **s** |
+| wages |  |  | wage + **s** |
+| wings |  |  | wing + **s** |
+| woods |  |  | wood + **s** |
+| words |  |  | word + **s** |
+| years |  |  | year + **s** |
 | always | noun |  | alway + **s** |
 | afters | noun |  | after + **s** |
 | greens | noun |  | green + **s** |
 | shorts | noun |  | short + **s** |
 | tights | noun |  | tight + **s** |
+| amnios |  |  | amnio + **s** |
+| bilges |  |  | bilge + **s** |
+| blinks |  |  | blink + **s** |
+| bounds |  |  | bound + **s** |
+| bowels |  |  | bowel + **s** |
+| boxers |  |  | boxer + **s** |
+| braces |  |  | brace + **s** |
+| brakes |  |  | brake + **s** |
+| chains |  |  | chain + **s** |
+| chives |  |  | chive + **s** |
+| cleats |  |  | cleat + **s** |
+| clocks |  |  | clock + **s** |
+| colors |  |  | color + **s** |
+| creeps |  |  | creep + **s** |
+| dozens |  |  | dozen + **s** |
+| gripes |  |  | gripe + **s** |
+| groats |  |  | groat + **s** |
+| heaves |  |  | heave + **s** |
+| humans |  |  | human + **s** |
+| indris |  |  | indri + **s** |
+| khakis |  |  | khaki + **s** |
+| morals |  |  | moral + **s** |
+| nerves |  |  | nerve + **s** |
+| nylons |  |  | nylon + **s** |
+| organs |  |  | organ + **s** |
+| quoits |  |  | quoit + **s** |
+| rayons |  |  | rayon + **s** |
+| scores |  |  | score + **s** |
+| scours |  |  | scour + **s** |
+| scraps |  |  | scrap + **s** |
+| shades |  |  | shade + **s** |
+| shears |  |  | shear + **s** |
+| sights |  |  | sight + **s** |
+| stacks |  |  | stack + **s** |
+| stairs |  |  | stair + **s** |
+| stakes |  |  | stake + **s** |
+| stocks |  |  | stock + **s** |
+| tallis |  |  | talli + **s** |
+| things |  |  | thing + **s** |
+| throes |  |  | throe + **s** |
+| troops |  |  | troop + **s** |
+| trunks |  |  | trunk + **s** |
+| values |  |  | value + **s** |
+| vapors |  |  | vapor + **s** |
+| viands |  |  | viand + **s** |
+| waders |  |  | wader + **s** |
 | besides | prep |  | beside + **s** |
 | betimes | adv |  | betime + **s** |
 | oarsman | noun |  | oar + **s** + man |
+| affairs |  |  | affair + **s** |
+| anklets |  |  | anklet + **s** |
+| assizes |  |  | assize + **s** |
+| barrels |  |  | barrel + **s** |
+| credits |  |  | credit + **s** |
+| damages |  |  | damage + **s** |
+| deserts |  |  | desert + **s** |
+| details |  |  | detail + **s** |
+| devices |  |  | device + **s** |
+| dominos |  |  | domino + **s** |
+| effects |  |  | effect + **s** |
+| hackles |  |  | hackle + **s** |
+| heights |  |  | height + **s** |
+| hippies |  |  | hippie + **s** |
+| hurdles |  |  | hurdle + **s** |
+| jitters |  |  | jitter + **s** |
+| lancers |  |  | lancer + **s** |
+| laurels |  |  | laurel + **s** |
+| leaders |  |  | leader + **s** |
+| letters |  |  | letter + **s** |
+| limbers |  |  | limber + **s** |
+| marbles |  |  | marble + **s** |
+| maulers |  |  | mauler + **s** |
+| megrims |  |  | megrim + **s** |
+| minutes |  |  | minute + **s** |
+| numbers |  |  | number + **s** |
+| peanuts |  |  | peanut + **s** |
+| peoples |  |  | people + **s** |
+| profits |  |  | profit + **s** |
+| pyrites |  |  | pyrite + **s** |
+| regrets |  |  | regret + **s** |
+| remains |  |  | remain + **s** |
+| rockers |  |  | rocker + **s** |
+| ruddles |  |  | ruddle + **s** |
+| savings |  |  | saving + **s** |
+| shekels |  |  | shekel + **s** |
+| spirits |  |  | spirit + **s** |
+| sprites |  |  | sprite + **s** |
+| strings |  |  | string + **s** |
+| stripes |  |  | stripe + **s** |
+| tactics |  |  | tactic + **s** |
+| tropics |  |  | tropic + **s** |
+| velours |  |  | velour + **s** |
+| viewers |  |  | viewer + **s** |
 | rounders | noun |  | round + er + **s** |
 | crackers | noun |  | cracker + **s** |
 | unawares | adv |  | unaware + **s** |
@@ -56,6 +220,46 @@
 | kinsfolk | noun |  | kin + **s** + folk |
 | aerobics | noun |  | aerobic + **s** |
 | dynamics | noun |  | dynamic + **s** |
+| anagrams |  |  | anagram + **s** |
+| ancients |  |  | ancient + **s** |
+| archives |  |  | archive + **s** |
+| auspices |  |  | auspice + **s** |
+| beatniks |  |  | beatnik + **s** |
+| buttocks |  |  | buttock + **s** |
+| checkers |  |  | checker + **s** |
+| clappers |  |  | clapper + **s** |
+| collards |  |  | collard + **s** |
+| comforts |  |  | comfort + **s** |
+| confines |  |  | confine + **s** |
+| dealings |  |  | dealing + **s** |
+| draughts |  |  | draught + **s** |
+| duckpins |  |  | duckpin + **s** |
+| elements |  |  | element + **s** |
+| fatigues |  |  | fatigue + **s** |
+| finances |  |  | finance + **s** |
+| findings |  |  | finding + **s** |
+| hipsters |  |  | hipster + **s** |
+| lashings |  |  | lashing + **s** |
+| leotards |  |  | leotard + **s** |
+| lodgings |  |  | lodging + **s** |
+| ninepins |  |  | ninepin + **s** |
+| nothings |  |  | nothing + **s** |
+| oddments |  |  | oddment + **s** |
+| plaudits |  |  | plaudit + **s** |
+| polemics |  |  | polemic + **s** |
+| privates |  |  | private + **s** |
+| proceeds |  |  | proceed + **s** |
+| receipts |  |  | receipt + **s** |
+| reserves |  |  | reserve + **s** |
+| respects |  |  | respect + **s** |
+| scruples |  |  | scruple + **s** |
+| services |  |  | service + **s** |
+| skittles |  |  | skittle + **s** |
+| trembles |  |  | tremble + **s** |
+| trumpets |  |  | trumpet + **s** |
+| victuals |  |  | victual + **s** |
+| whiskers |  |  | whisker + **s** |
+| workings |  |  | working + **s** |
 | economics | noun |  | economic + **s** |
 | liturgics | noun |  | liturgic + **s** |
 | sometimes | adv |  | sometime + **s** |
@@ -75,6 +279,26 @@
 | tribesman | noun |  | tribe + **s** + man |
 | yachtsman | noun |  | yacht + **s** + man |
 | hawksbill | noun |  | hawk + **s** + bill |
+| balusters |  |  | baluster + **s** |
+| bleachers |  |  | bleacher + **s** |
+| buckskins |  |  | buckskin + **s** |
+| conserves |  |  | conserve + **s** |
+| corduroys |  |  | corduroy + **s** |
+| droppings |  |  | dropping + **s** |
+| dumplings |  |  | dumpling + **s** |
+| followers |  |  | follower + **s** |
+| huaraches |  |  | huarache + **s** |
+| ironworks |  |  | ironwork + **s** |
+| occasions |  |  | occasion + **s** |
+| preserves |  |  | preserve + **s** |
+| relations |  |  | relation + **s** |
+| rudiments |  |  | rudiment + **s** |
+| skinheads |  |  | skinhead + **s** |
+| spareribs |  |  | sparerib + **s** |
+| splinters |  |  | splinter + **s** |
+| sprinkles |  |  | sprinkle + **s** |
+| strangles |  |  | strangle + **s** |
+| washables |  |  | washable + **s** |
 | jackanapes | noun |  | jackanape + **s** |
 | ballistics | noun |  | ballistic + **s** |
 | hereabouts | adv |  | hereabout + **s** |
@@ -84,6 +308,20 @@
 | crossbones | noun |  | cross + bone + **s** |
 | cranesbill | noun |  | crane + **s** + bill |
 | storksbill | noun |  | stork + **s** + bill |
+| antitrades |  |  | antitrade + **s** |
+| belongings |  |  | belonging + **s** |
+| candlepins |  |  | candlepin + **s** |
+| chilblains |  |  | chilblain + **s** |
+| conditions |  |  | condition + **s** |
+| crossroads |  |  | crossroad + **s** |
+| horseshoes |  |  | horseshoe + **s** |
+| operations |  |  | operation + **s** |
+| porcupines |  |  | porcupine + **s** |
+| pragmatics |  |  | pragmatic + **s** |
+| provisions |  |  | provision + **s** |
+| spectacles |  |  | spectacle + **s** |
+| spillikins |  |  | spillikin + **s** |
+| subtropics |  |  | subtropic + **s** |
 | whereabouts | adv |  | whereabout + **s** |
 | thereabouts | adv |  | thereabout + **s** |
 | acupressure |  |  | acu + pres + **s** + ure |
@@ -93,17 +331,33 @@
 | yachtswoman | noun |  | yacht + **s** + woman |
 | statesmanly | adj |  | state + **s** + man + ly |
 | tiddlywinks | noun |  | tiddlywink + **s** |
+| compliments |  |  | compliment + **s** |
+| corrections |  |  | correction + **s** |
+| descendants |  |  | descendant + **s** |
+| proceedings |  |  | proceeding + **s** |
+| silversides |  |  | silverside + **s** |
+| sweetbreads |  |  | sweetbread + **s** |
 | orthodontics | noun |  | orthodontic + **s** |
 | hermeneutics | noun |  | hermeneutic + **s** |
 | hairsbreadth | noun |  | hair + **s** + breadth |
+| conveniences |  |  | convenience + **s** |
+| fundamentals |  |  | fundamental + **s** |
+| hindquarters |  |  | hindquarter + **s** |
+| instructions |  |  | instruction + **s** |
+| summercaters |  |  | summercater + **s** |
+| transactions |  |  | transaction + **s** |
 | pharmaceutics | noun |  | pharmaceutic + **s** |
 | draftsmanship | noun |  | draft + **s** + man + ship |
 | statesmanlike | adj |  | state + **s** + man + like |
 | statesmanship | noun |  | state + **s** + man + ship |
 | swordsmanship | noun |  | sword + **s** + man + ship |
+| circumstances |  |  | circumstance + **s** |
+| stockholdings |  |  | stockholding + **s** |
 | frontierswoman | noun |  | frontier + **s** + woman |
 | microeconomics | noun |  | micro + economic + **s** |
 | coastguardsman | noun |  | coastguard + **s** + man |
+| communications |  |  | communication + **s** |
+| congratulations |  |  | congratulation + **s** |
 
 ## 证据原文
 

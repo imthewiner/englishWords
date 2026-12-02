@@ -32,14 +32,18 @@
 
 - [labeled](labeled.md) — 
 - [labelled](labelled.md) — 
+- [labial](labial.root.md) — 
 - [labor](labor.md) — 
 - [laborious](laborious.md) — 
+- [labour](labour.root.md) — 
 - [labyrinth](labyrinth.md) — 
 - [lace](lace.md) — 
+- [lacerate](lacerate.root.md) — 
 - [lack](lack.md) — 
 - [lackadaisical](lackadaisical.md) — 
 - [laconic](laconic.md) — 
 - [lacquer](lacquer.md) — 
+- [lactate](lactate.root.md) — 
 - [lactation](lactation.md) — 
 - [lacto](lacto.md) — 
 - [lade](lade.md) — 
@@ -60,7 +64,9 @@
 - [lampoon](lampoon.md) — 
 - [lance](lance.md) — 
 - [lanceolate](lanceolate.md) — 
+- [lancer](lancer.root.md) — 
 - [lancet](lancet.md) — 
+- [lancinate](lancinate.root.md) — 
 - [land](land.root.md) — 
 - [landlubber](landlubber.md) — 
 - [landscape](landscape.root.md) — 
@@ -74,6 +80,7 @@
 - [lantern](lantern.md) — 
 - [lap](lap.md) — 
 - [laparo](laparo.md) — 
+- [lapidary](lapidary.root.md) — 
 - [larceny](larceny.root.md) — 
 - [lard](lard.md) — 
 - [large](large.md) — 
@@ -83,6 +90,7 @@
 - [laryngology](laryngology.md) — 
 - [lascivious](lascivious.md) — 
 - [lash](lash.md) — 
+- [lashing](lashing.root.md) — 
 - [lass](lass.md) — 
 - [last](last.md) — 
 - [lasting](lasting.md) — 
@@ -125,6 +133,7 @@
 - [lease](lease.md) — 
 - [least](least.md) — 
 - [leather](leather.md) — 
+- [leave](leave.root.md) — 
 - [leavened](leavened.md) — 
 - [lecher](lecher.md) — 
 - [lecherous](lecherous.md) — 
@@ -157,10 +166,12 @@
 - [lenient](lenient.md) — 
 - [lens](lens.md) — 
 - [leopard](leopard.md) — 
+- [leotard](leotard.root.md) — 
 - [lepor](lepor.root.md) — 
 - [leptic](leptic.md) — 
 - [lepton](lepton.md) — 
 - [less](less.root.md) — 
+- [lessen](lessen.root.md) — 
 - [lethal](lethal.md) — 
 - [lethargic](lethargic.md) — 
 - [letter](letter.md) — 
@@ -174,14 +185,18 @@
 - [lever](lever.md) — 
 - [lewd](lewd.md) — 
 - [lexical](lexical.md) — 
+- [lexicalize](lexicalize.root.md) — 
 - [lexico](lexico.md) — 
 - [lexicographic](lexicographic.md) — 
 - [ley](ley.md) — 
+- [liability](liability.root.md) — 
 - [libel](libel.md) — 
 - [liberal](liberal.md) — 
 - [liberalism](liberalism.md) — 
 - [liberality](liberality.md) — 
+- [liberate](liberate.root.md) — 
 - [librarian](librarian.md) — 
+- [license](license.root.md) — 
 - [licensed](licensed.md) — 
 - [licentious](licentious.md) — 
 - [licit](licit.md) — 
@@ -207,8 +222,11 @@
 - [like](like.root.md) — 
 - [likeable](likeable.md) — 
 - [likely](likely.md) — 
+- [liken](liken.root.md) — 
+- [lilt](lilt.root.md) — 
 - [lily](lily.md) — 
 - [limb](limb.md) — 
+- [limber](limber.root.md) — 
 - [lime](lime.md) — 
 - [limit](limit.md) — 
 - [limitable](limitable.md) — 
@@ -245,7 +263,10 @@
 - [lipoprotein](lipoprotein.md) — 
 - [lipoproteinemia](lipoproteinemia.md) — 
 - [lipped](lipped.md) — 
+- [lipread](lipread.root.md) — 
+- [liquefy](liquefy.root.md) — 
 - [liquid](liquid.md) — 
+- [liquify](liquify.root.md) — 
 - [lisp](lisp.md) — 
 - [lisping](lisping.md) — 
 - [lissome](lissome.md) — 
@@ -299,6 +320,8 @@
 - [lobster](lobster.md) — 
 - [lobular](lobular.md) — 
 - [local](local.md) — 
+- [localise](localise.root.md) — 
+- [localize](localize.root.md) — 
 - [locate](locate.md) — 
 - [located](located.md) — 
 - [location](location.md) — 
@@ -308,6 +331,7 @@
 - [loco](loco.md) — 
 - [loculate](loculate.md) — 
 - [lodge](lodge.md) — 
+- [lodging](lodging.root.md) — 
 - [loft](loft.md) — 
 - [lofty](lofty.root.md) — 
 - [log](log.md) — 言词；道理；学科
@@ -410,10 +434,12 @@
 - [lympho](lympho.md) — 
 - [lymphocyte](lymphocyte.root.md) — 
 - [lynch](lynch.md) — 
+- [lyophilize](lyophilize.root.md) — 
 - [lyre](lyre.md) — 
 - [lyrical](lyrical.md) — 
 - [lysin](lysin.md) — 
 - [lysine](lysine.root.md) — 
 - [lyso](lyso.md) — 
 - [lysogenic](lysogenic.md) — 
+- [lysogeny](lysogeny.root.md) — 
 - [lytic](lytic.md) — 

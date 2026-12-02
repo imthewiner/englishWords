@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| names |  |  | **name** + s |
 | byname | noun |  | by + **name** |
 | namely | adv |  | **name** + ly |
 | rename | verb |  | re + **name** |
+| naming |  |  | **nam** + ing |
 | misname | noun |  | mis + **name** |
 | surname | noun |  | sur + **name** |
 | nameless | adj |  | **name** + less |

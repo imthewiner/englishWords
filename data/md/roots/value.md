@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| values |  |  | **value** + s |
 | revalue | verb |  | re + **value** |
 | valuable | adj |  | **valu** + able |
 | overvalue | verb |  | over + **value** |

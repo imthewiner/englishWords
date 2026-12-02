@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| regrets |  |  | **regret** + s |
 | regretful | adj |  | **regret** + ful |
 | regretfully | adv |  | **regret** + ful + ly |
 | unregretful | adj |  | un + **regret** + ful |

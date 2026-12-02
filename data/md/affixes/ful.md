@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（263）
+## 相关单词（264）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -134,6 +134,7 @@
 | eventful | adj |  | event + **ful** |
 | forceful | adj |  | force + **ful** |
 | tasteful | adj |  | taste + **ful** |
+| chockful |  |  | chock + **ful** |
 | stressful | adj |  | stress + **ful** |
 | sorrowful | adj |  | sorrow + **ful** |
 | flavorful | adj |  | flavor + **ful** |

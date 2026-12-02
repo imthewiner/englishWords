@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | excited | adj |  | **excit** + ed |
+| exciting |  |  | **excit** + ing |
 | excitable | adj |  | **excit** + able |
 | excitement | noun |  | **excite** + ment |
 | excitation | noun |  | **excit** + ation |

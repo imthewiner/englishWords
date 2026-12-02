@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | waxen | adj |  | **wax** + en |
+| waxed |  |  | **wax** + ed |
+| waxing |  |  | **wax** + ing |
 | waxlike | adj |  | **wax** + like |
 | beeswax | noun |  | bee + s + **wax** |
 

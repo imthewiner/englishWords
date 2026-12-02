@@ -59,6 +59,7 @@
 - [magnetize](magnetize.md) — 
 - [magneto](magneto.md) — 
 - [magnificent](magnificent.md) — 
+- [magnify](magnify.root.md) — 
 - [magniloquent](magniloquent.md) — 
 - [magnol](magnol.md) — 
 - [maid](maid.md) — 
@@ -86,6 +87,7 @@
 - [malleable](malleable.md) — 
 - [mallow](mallow.md) — 
 - [malodorous](malodorous.md) — 
+- [malodour](malodour.root.md) — 
 - [malonyl](malonyl.md) — 
 - [malt](malt.md) — 
 - [malted](malted.md) — 
@@ -108,6 +110,7 @@
 - [maneuver](maneuver.md) — 
 - [manful](manful.md) — 
 - [manganate](manganate.md) — 
+- [mange](mange.root.md) — 
 - [mangy](mangy.root.md) — 
 - [mania](mania.md) — 
 - [maniac](maniac.md) — 
@@ -136,6 +139,7 @@
 - [marathon](marathon.md) — 
 - [maraud](maraud.md) — 
 - [marble](marble.md) — 
+- [marbleize](marbleize.root.md) — 
 - [march](march.md) — 
 - [mare](mare.md) — 
 - [margin](margin.md) — 
@@ -196,17 +200,21 @@
 - [mathematics](mathematics.md) — 
 - [matr](matr.md) — 母亲
 - [matriarch](matriarch.md) — 
+- [matriculate](matriculate.root.md) — 
 - [matrilineal](matrilineal.md) — 
 - [matron](matron.md) — 
 - [matter](matter.md) — 
 - [maturation](maturation.md) — 
 - [mature](mature.md) — 
 - [maul](maul.md) — 
+- [mauler](mauler.root.md) — 
 - [mawk](mawk.md) — 
 - [mawkish](mawkish.md) — 
 - [maxilla](maxilla.md) — 
 - [maxillary](maxillary.md) — 
+- [maxim](maxim.root.md) — 
 - [maximal](maximal.md) — 
+- [maximize](maximize.root.md) — 
 - [may](may.md) — 
 - [maze](maze.md) — 
 - [meadow](meadow.md) — 
@@ -259,6 +267,8 @@
 - [megalo](megalo.md) — 
 - [megaloblast](megaloblast.md) — 
 - [megalomania](megalomania.root.md) — 
+- [megalomaniac](megalomaniac.root.md) — 
+- [megrim](megrim.root.md) — 
 - [meister](meister.md) — 
 - [meitner](meitner.md) — 
 - [melan](melan.md) — 
@@ -279,6 +289,7 @@
 - [memorable](memorable.md) — 
 - [memorial](memorial.md) — 
 - [memory](memory.root.md) — 
+- [menace](menace.root.md) — 
 - [menacing](menacing.md) — 
 - [mend](mend.md) — 
 - [mendacious](mendacious.md) — 
@@ -301,6 +312,7 @@
 - [mer](mer.md) — 
 - [mercenary](mercenary.md) — 
 - [mercer](mercer.md) — 
+- [mercerize](mercerize.root.md) — 
 - [merchandise](merchandise.root.md) — 
 - [merchant](merchant.md) — 
 - [merchantable](merchantable.md) — 
@@ -319,9 +331,11 @@
 - [merry](merry.md) — 
 - [mesh](mesh.md) — 
 - [mesmer](mesmer.md) — 
+- [mesmerize](mesmerize.root.md) — 
 - [meso](meso.root.md) — 
 - [mesoblast](mesoblast.md) — 
 - [mesoderm](mesoderm.md) — 
+- [mesomorph](mesomorph.root.md) — 
 - [meson](meson.md) — 
 - [mess](mess.md) — 
 - [message](message.root.md) — 
@@ -335,6 +349,7 @@
 - [metallic](metallic.md) — 
 - [metallism](metallism.md) — 
 - [metallurgy](metallurgy.root.md) — 
+- [metamere](metamere.root.md) — 
 - [metamorph](metamorph.md) — 
 - [metamorphic](metamorphic.md) — 
 - [metamorphosis](metamorphosis.md) — 
@@ -432,7 +447,9 @@
 - [mingled](mingled.md) — 
 - [mini](mini.md) — 
 - [miniature](miniature.root.md) — 
+- [minim](minim.root.md) — 
 - [minimal](minimal.md) — 
+- [minimize](minimize.root.md) — 
 - [minister](minister.md) — 
 - [ministerial](ministerial.md) — 
 - [minnow](minnow.md) — 
@@ -446,12 +463,18 @@
 - [mirth](mirth.md) — 
 - [mirthful](mirthful.md) — 
 - [mis](mis.root.md) — 
+- [misanthrope](misanthrope.root.md) — 
+- [misappropriate](misappropriate.root.md) — 
 - [mischievous](mischievous.md) — 
 - [miser](miser.md) — 
 - [miserable](miserable.md) — 
 - [misinterpret](misinterpret.md) — 
 - [mislead](mislead.md) — 
 - [misleading](misleading.md) — 
+- [mismatch](mismatch.root.md) — 
+- [mismate](mismate.root.md) — 
+- [misplace](misplace.root.md) — 
+- [misread](misread.root.md) — 
 - [misreckon](misreckon.md) — 
 - [misrepresent](misrepresent.md) — 
 - [miss](miss.root.md) — 
@@ -460,6 +483,7 @@
 - [mist](mist.md) — 
 - [mistake](mistake.md) — 
 - [mistaken](mistaken.md) — 
+- [mistime](mistime.root.md) — 
 - [mistreat](mistreat.md) — 
 - [mistress](mistress.md) — 
 - [mistrust](mistrust.md) — 
@@ -494,12 +518,15 @@
 - [moderation](moderation.md) — 
 - [moderator](moderator.md) — 
 - [modern](modern.md) — 
+- [moderne](moderne.root.md) — 
 - [modernised](modernised.md) — 
 - [modernism](modernism.md) — 
+- [modernize](modernize.root.md) — 
 - [modernized](modernized.md) — 
 - [modest](modest.md) — 
 - [modify](modify.root.md) — 
 - [modish](modish.md) — 
+- [modulate](modulate.root.md) — 
 - [modulated](modulated.md) — 
 - [modulation](modulation.md) — 
 - [moist](moist.md) — 
@@ -531,10 +558,13 @@
 - [monkey](monkey.md) — 
 - [mono](mono.md) — 单独；唯一
 - [monocarp](monocarp.md) — 
+- [monochrome](monochrome.root.md) — 
 - [monogamous](monogamous.md) — 
+- [monogyny](monogyny.root.md) — 
 - [monolingual](monolingual.md) — 
 - [monolith](monolith.md) — 
 - [monolog](monolog.md) — 
+- [monologue](monologue.root.md) — 
 - [monopolize](monopolize.root.md) — 
 - [monopoly](monopoly.md) — 
 - [monorchid](monorchid.md) — 
@@ -556,7 +586,10 @@
 - [moor](moor.md) — 
 - [moose](moose.md) — 
 - [mop](mop.md) — 
+- [mope](mope.root.md) — 
 - [moral](moral.md) — 
+- [moralise](moralise.root.md) — 
+- [moralize](moralize.root.md) — 
 - [morbid](morbid.md) — 
 - [mordacious](mordacious.md) — 
 - [morn](morn.md) — 
@@ -576,6 +609,7 @@
 - [mortal](mortal.md) — 
 - [mortar](mortar.md) — 
 - [mortgage](mortgage.root.md) — 
+- [mortify](mortify.root.md) — 
 - [mosaic](mosaic.md) — 
 - [mosquito](mosquito.md) — 
 - [moss](moss.md) — 
@@ -584,11 +618,14 @@
 - [motility](motility.md) — 
 - [motion](motion.md) — 
 - [motionless](motionless.md) — 
+- [motivate](motivate.root.md) — 
 - [motivated](motivated.md) — 
 - [motivation](motivation.md) — 
 - [motive](motive.md) — 
 - [motor](motor.md) — 
+- [motorcycle](motorcycle.root.md) — 
 - [motored](motored.md) — 
+- [motorize](motorize.root.md) — 
 - [motorized](motorized.md) — 
 - [mottle](mottle.root.md) — 
 - [mould](mould.md) — 
@@ -615,6 +652,7 @@
 - [muck](muck.md) — 
 - [mucosa](mucosa.md) — 
 - [mud](mud.md) — 
+- [muddle](muddle.root.md) — 
 - [muff](muff.md) — 
 - [mug](mug.md) — 
 - [mule](mule.root.md) — 
@@ -627,6 +665,7 @@
 - [multiplex](multiplex.md) — 
 - [multiplicative](multiplicative.md) — 
 - [multitudinous](multitudinous.md) — 
+- [mumble](mumble.root.md) — 
 - [mummer](mummer.md) — 
 - [mundane](mundane.md) — 
 - [municipal](municipal.md) — 
@@ -654,6 +693,7 @@
 - [mutable](mutable.md) — 
 - [mutation](mutation.md) — 
 - [mute](mute.md) — 
+- [mutilate](mutilate.root.md) — 
 - [mutilated](mutilated.md) — 
 - [mutter](mutter.md) — 
 - [mutton](mutton.md) — 

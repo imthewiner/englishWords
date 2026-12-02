@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（155）
+## 相关单词（165）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | nudism | noun |  | nud + **ism** |
 | racism | noun |  | rac + **ism** |
 | mutism | noun |  | mut + **ism** |
+| fatism |  |  | fat + **ism** |
 | sophism | n. | 诡辩；诡辩术 | soph + **ism** |
 | onanism | noun |  | onan + **ism** |
 | cultism | noun |  | cult + **ism** |
@@ -77,6 +78,7 @@
 | communism | noun |  | commun + **ism** |
 | animatism | noun |  | animat + **ism** |
 | socialism | noun |  | social + **ism** |
+| synergism |  |  | synerg + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | naturalism | noun |  | natural + **ism** |
 | pacificism | noun |  | pacific + **ism** |
@@ -131,6 +133,8 @@
 | secessionism | noun |  | secession + **ism** |
 | bioterrorism | noun |  | bio + terror + **ism** |
 | ecoterrorism | noun |  | eco + terror + **ism** |
+| religiousism |  |  | religious + **ism** |
+| somniloquism |  |  | somniloqu + **ism** |
 | particularism | noun |  | particular + **ism** |
 | ornamentalism | noun |  | ornamental + **ism** |
 | revolutionism | noun |  | revolution + **ism** |
@@ -147,6 +151,8 @@
 | aldosteronism | noun |  | aldosteron + **ism** |
 | trophotropism | noun |  | tropho + trop + **ism** |
 | descriptivism | noun |  | descriptiv + **ism** |
+| millenniumism |  |  | millennium + **ism** |
+| moderationism |  |  | moderation + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |
@@ -159,10 +165,14 @@
 | ecclesiasticism | noun |  | ecclesiastic + **ism** |
 | heterosexualism | noun |  | heterosexual + **ism** |
 | insurrectionism | noun |  | insurrection + **ism** |
+| brachycephalism |  |  | brachycephal + **ism** |
+| enantiomorphism |  |  | enantiomorph + **ism** |
 | collaborationism | noun |  | collaboration + **ism** |
 | configurationism | noun |  | configuration + **ism** |
 | reincarnationism | noun |  | reincarnation + **ism** |
 | establishmentism | noun |  | establishment + **ism** |
+| counterterrorism |  |  | counterterror + **ism** |
+| dolichocephalism |  |  | dolichocephal + **ism** |
 | denominationalism | noun |  | denominational + **ism** |
 | deconstructionism | noun |  | deconstruction + **ism** |
 | predestinarianism | noun |  | predestinarian + **ism** |

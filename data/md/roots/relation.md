@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| relations |  |  | **relation** + s |
 | relational | adj |  | **relation** + al |
 | relationship | noun |  | **relation** + ship |
 | interrelation | noun |  | inter + **relation** |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 12:19:59",
+  "generated_at": "2026-12-02 12:41:36",
   "note": "variant → base；结构化证据（kaikki der/bor/inh 或原文格变化）可发布，仅散文只入候选。",
   "variants": [
     {
@@ -124,7 +124,7 @@
     },
     {
       "variant": "categoric",
-      "base": "category",
+      "base": "categoric",
       "source_word": "categorical",
       "source_term": "catēgoricus",
       "evidence_sentence": "From Late Latin catēgoricus + -al.",
@@ -191,6 +191,26 @@
       "evidence_kind": "structured",
       "publishable": true,
       "reason": "kaikki 模板 af 给出 dēbilitō"
+    },
+    {
+      "variant": "declar",
+      "base": "declare",
+      "source_word": "declaration",
+      "source_term": "dēclārātiōnem",
+      "evidence_sentence": "From Middle English declaration, declaracion, declaracioun, from Old French declaration (French déclaration), from Latin dēclārātiōnem, accusative of Latin dēclārātiō.",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（dēclārātiōnem）"
+    },
+    {
+      "variant": "declarati",
+      "base": "declare",
+      "source_word": "declaration",
+      "source_term": "dēclārātiō",
+      "evidence_sentence": "From Middle English declaration, declaracion, declaracioun, from Old French declaration (French déclaration), from Latin dēclārātiōnem, accusative of Latin dēclārātiō.",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（dēclārātiō）"
     },
     {
       "variant": "determin",
@@ -281,6 +301,16 @@
       "evidence_kind": "structured",
       "publishable": true,
       "reason": "原文给出格变化（fāta）"
+    },
+    {
+      "variant": "felicitat",
+      "base": "felicity",
+      "source_word": "felicity",
+      "source_term": "fēlīcitātem",
+      "evidence_sentence": "From Middle English felicite (“bliss, happiness, joy;",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（fēlīcitātem）"
     },
     {
       "variant": "flor",
@@ -1873,6 +1903,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "agglomerat",
+      "base": "agglomerate",
+      "source_word": "agglomerative",
+      "source_term": "agglomerāt-",
+      "evidence_sentence": "From Latin agglomerāt- (past participial stem of agglomerō) + -ive.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "agglomerati",
+      "base": "agglomerate",
+      "source_word": "agglomeration",
+      "source_term": "agglomerātiō",
+      "evidence_sentence": "From Latin agglomerātiō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "aggress",
       "base": "aggress",
       "source_word": "aggressor",
@@ -2313,6 +2363,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "anarchi",
+      "base": "anarchy",
+      "source_word": "anarchy",
+      "source_term": "anarchia",
+      "evidence_sentence": "From New Latin anarchia, from Ancient Greek ἀναρχία (anarkhía).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "anathem",
       "base": "anathema",
       "source_word": "anathema",
@@ -2423,6 +2483,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "annihilati",
+      "base": "annihilate",
+      "source_word": "annihilation",
+      "source_term": "annihilātiō",
+      "evidence_sentence": "From Middle French annihilation, from Latin annihilātiō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "annu",
       "base": "annul",
       "source_word": "annuity",
@@ -2528,6 +2598,26 @@
       "source_word": "anxiety",
       "source_term": "ānxietās",
       "evidence_sentence": "Borrowed from Latin ānxietās, from ānxius (“anxious, solicitous, distressed, troubled”), from angō (“to distress, trouble”), akin to Ancient Greek ἄγχω (ánkhō, “to choke”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "apolog",
+      "base": "apology",
+      "source_word": "apologue",
+      "source_term": "apologus",
+      "evidence_sentence": "Borrowed from French apologue, from Latin apologus from Ancient Greek ἀπόλογος (apólogos, “story, tale, fable”) from ἀπό- (apó-, “off, away from”) + λόγος (lógos, “speech”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "apologi",
+      "base": "apology",
+      "source_word": "apologetics",
+      "source_term": "apologia",
+      "evidence_sentence": "From Late Latin apologia, from Ancient Greek ἀπολογία (apología, “a speech in defense”), from ἀπολογοῦμαι (apologoûmai, “I speak in one's defense”), from ἀπόλογος (apólogos, “an account, story”), from ἀπό (apó, “from, off”) (see apo-) + λόγος (lógos, “speech”)",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -3273,6 +3363,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "biographi",
+      "base": "biography",
+      "source_word": "biography",
+      "source_term": "biographia",
+      "evidence_sentence": "Borrowed from New Latin biographia, from Ancient Greek βιογραφίᾱ (biographíā), from βίος (bíos, life) + -γραφία (-graphía, writing).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "biologi",
       "base": "biology",
       "source_word": "biology",
@@ -3554,7 +3654,7 @@
     },
     {
       "variant": "camer",
-      "base": "camel",
+      "base": "camera",
       "source_word": "chamber",
       "source_term": "camera",
       "evidence_sentence": "From Middle English chambre, borrowed from Old French chambre, from Latin camera, from Ancient Greek καμάρα (kamára, “vaulted chamber”).",
@@ -3934,7 +4034,7 @@
     },
     {
       "variant": "categori",
-      "base": "category",
+      "base": "categoric",
       "source_word": "category",
       "source_term": "catēgoria",
       "evidence_sentence": "Late Middle English, borrowed from French catégorie, from Middle French categorie, from Late Latin catēgoria (“class of predicables”), from Ancient Greek κατηγορία (katēgoría, “head of predicables”).",
@@ -4035,9 +4135,9 @@
     {
       "variant": "censori",
       "base": "censor",
-      "source_word": "censorious",
+      "source_word": "censorial",
       "source_term": "cēnsōrius",
-      "evidence_sentence": "From Latin cēnsōrius (“of or pertaining to a censor; severe”).",
+      "evidence_sentence": "From Latin cēnsōrius + -al.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -4274,7 +4374,7 @@
     },
     {
       "variant": "circulati",
-      "base": "circular",
+      "base": "circulate",
       "source_word": "circulation",
       "source_term": "circulatio",
       "evidence_sentence": "From Middle English circulacioun, from Latin circulatio.",
@@ -6673,6 +6773,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "describ",
+      "base": "describe",
+      "source_word": "descry",
+      "source_term": "describere",
+      "evidence_sentence": "From Middle English descrien, descriven in the 14th century already had the dual sense of \"to proclaim, announce, make known\" and \"to see, discern, discover\".",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "descriptiv",
       "base": "descriptive",
       "source_word": "descriptive",
@@ -6778,6 +6888,26 @@
       "source_word": "despond",
       "source_term": "dēspondeō",
       "evidence_sentence": "From Latin dēspondeō (“give up, abandon”), from dē (“from”) + spondeō (“promise”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "destructi",
+      "base": "destruct",
+      "source_word": "construction",
+      "source_term": "dēstrūctiō",
+      "evidence_sentence": "Inherited from Middle English destruccioun, from Old French destrucion, from Latin dēstrūctiō, dēstrūctiōnem.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "destructibil",
+      "base": "destruct",
+      "source_word": "indestructible",
+      "source_term": "dēstrūctibilis",
+      "evidence_sentence": "Learned borrowing from Latin dēstrūctibilis.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -6933,6 +7063,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "dictat",
+      "base": "dictate",
+      "source_word": "dictator",
+      "source_term": "dictātor",
+      "evidence_sentence": "Borrowed from Latin dictātor (“a chief magistrate”), from dictō (“dictate, prescribe”), from dīcō (“say, speak”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "dictati",
+      "base": "dictate",
+      "source_word": "dictation",
+      "source_term": "dictātiō",
+      "evidence_sentence": "From Late Latin dictātiō, noun of action from dictātus, the perfect passive participle of dictō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "differ",
       "base": "differ",
       "source_word": "defer",
@@ -6968,6 +7118,16 @@
       "source_word": "digestive",
       "source_term": "dīgestīvus",
       "evidence_sentence": "From Old French digestif, from Late Latin dīgestīvus.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "dilut",
+      "base": "dilute",
+      "source_word": "dilute",
+      "source_term": "dīlūtus",
+      "evidence_sentence": "From Latin dīlūtus, from dīluere (“to wash away, dissolve, cause to melt, dilute”), from dī-, dis- (“away, apart”) + luere (“to wash”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -7593,6 +7753,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "duplicati",
+      "base": "duplicate",
+      "source_word": "duplication",
+      "source_term": "duplicātiō",
+      "evidence_sentence": "From Middle English duplicacioun, from Middle French duplication, from Late Latin duplicātiō, duplicātiōnem, from Latin duplicō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "eccentricit",
       "base": "eccentric",
       "source_word": "eccentricity",
@@ -7658,6 +7828,26 @@
       "source_word": "edition",
       "source_term": "ēditiō",
       "evidence_sentence": "From French édition, from Latin ēditiō, from ēdere (“to publish”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "educat",
+      "base": "educate",
+      "source_word": "educator",
+      "source_term": "ēducātor",
+      "evidence_sentence": "From Latin ēducātor.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "educati",
+      "base": "educate",
+      "source_word": "education",
+      "source_term": "ēducātiō",
+      "evidence_sentence": "Borrowed from Middle French éducation, from Latin ēducātiō (“a breeding, bringing up, rearing”), from ēducō (“to educate, train”), from ēdūcō (“to lead forth, to take out; to raise up, to erect”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -7808,6 +7998,16 @@
       "source_word": "encyclopedia",
       "source_term": "encyclopēdīa",
       "evidence_sentence": "Borrowed from New Latin encyclopēdīa, encyclopaedīa (“general education”), a univerbated form of Koine Greek ἐγκύκλιος παιδείᾱ (enkúklios paideíā, “education in the circle of arts and sciences”), from Ancient Greek ἐγκύκλιος (enkúklios, “circular”) + παιδείᾱ (",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "energi",
+      "base": "energy",
+      "source_word": "energy",
+      "source_term": "energia",
+      "evidence_sentence": "From Middle French énergie, from Late Latin energia, from Ancient Greek ἐνέργεια (enérgeia, “activity”), from ἐνεργός (energós, “active”), from ἐν (en, “in”) + ἔργον (érgon, “work”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -8403,6 +8603,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "facil",
+      "base": "facile",
+      "source_word": "facilitate",
+      "source_term": "facilis",
+      "evidence_sentence": "Anglicisation of French faciliter (“facilitate”) through -ate (verb-forming suffix), ultimately from Latin facilis.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "facilit",
+      "base": "facile",
+      "source_word": "facility",
+      "source_term": "facilitās",
+      "evidence_sentence": "From Middle English facilite, from Middle French facilité, and its source, Latin facilitās.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "facilitati",
       "base": "facilitate",
       "source_word": "facilitation",
@@ -8533,6 +8753,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "felicit",
+      "base": "felicity",
+      "source_word": "felicitate",
+      "source_term": "fēlicitātus",
+      "evidence_sentence": "From Latin fēlicitātus, perfect passive participle of fēlīcitō (“to felicitate”) (from fēlīx (“happy”)), see -ate (verb-forming suffix).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "feminin",
       "base": "feminine",
       "source_word": "feminine",
@@ -8568,6 +8798,26 @@
       "source_word": "infertility",
       "source_term": "fertilitās",
       "evidence_sentence": "From Middle French fertilité, from Latin fertilitās, equivalent to fertile + -ity.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "festiv",
+      "base": "festive",
+      "source_word": "festive",
+      "source_term": "festivus",
+      "evidence_sentence": "From French festif, from Latin festivus (“pertaining to a feast, gay, lively, joyous”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "festivit",
+      "base": "festive",
+      "source_word": "festivity",
+      "source_term": "festīvitas",
+      "evidence_sentence": "Inherited from Middle English festivite, from Middle French festivité, from Latin festīvitas, equivalent to festive + -ity.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -9194,7 +9444,7 @@
     },
     {
       "variant": "glorific",
-      "base": "glory",
+      "base": "glorify",
       "source_word": "glorify",
       "source_term": "glōrificō",
       "evidence_sentence": "From Middle English glorifien, from Anglo-Norman and Old French glorifier, from Late Latin glōrificō, from Latin glōria + -ficō (“to make”).",
@@ -9204,7 +9454,7 @@
     },
     {
       "variant": "glorificati",
-      "base": "glory",
+      "base": "glorify",
       "source_word": "vilification",
       "source_term": "glōrificātiō",
       "evidence_sentence": "From Middle English glorificacion, glorificacioun, from Middle French glorification and its etymon Latin glōrificātiō.",
@@ -9503,6 +9753,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "hierarchi",
+      "base": "hierarchy",
+      "source_word": "hierarchy",
+      "source_term": "hierarchia",
+      "evidence_sentence": "From Middle English ierarchie, jerarchie, from Old French ierarchie, jerarchie, from Late Latin ierarchia, from Latin hierarchia, from Ancient Greek ἱεραρχία (hierarkhía, “rule of a high priest”), from ἱεράρχης (hierárkhēs, “high priest”), from ἱερός (hierós, ",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "hieroglyphic",
       "base": "hieroglyph",
       "source_word": "hieroglyph",
@@ -9755,7 +10015,7 @@
     {
       "variant": "idea",
       "base": "ideal",
-      "source_word": "ideal",
+      "source_word": "filter",
       "source_term": "idea",
       "evidence_sentence": "From French idéal, from Late Latin ideālis (“existing in idea”), by surface analysis, idea + -al, from Latin idea (“idea”); see idea.",
       "evidence_kind": "prose",
@@ -10143,6 +10403,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "incorporati",
+      "base": "incorporate",
+      "source_word": "incorporation",
+      "source_term": "incorporatio",
+      "evidence_sentence": "From Middle English incorporacioun, from Old French incorporacion, from Late Latin incorporatio.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "indec",
       "base": "index",
       "source_word": "indecorum",
@@ -10303,6 +10573,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "industri",
+      "base": "industry",
+      "source_word": "industrialize",
+      "source_term": "industrius",
+      "evidence_sentence": "Proto-Indo-European *h₁n̥dó Old Latin endo Latin indu Proto-Indo-European *ster- Proto-Indo-European *sterh₃- Proto-Indo-European *strew- Proto-Indo-European *-eti Proto-Indo-European *stréweti Proto-Italic *strowō Latin struō ? Latin industrius Proto-Indo-Eur",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "inerti",
       "base": "inert",
       "source_word": "inertia",
@@ -10418,6 +10698,16 @@
       "source_word": "infestation",
       "source_term": "infestatio",
       "evidence_sentence": "From Middle French infestation, from Late Latin infestatio.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "infidelit",
+      "base": "infidel",
+      "source_word": "faithfulness",
+      "source_term": "īnfidēlitās",
+      "evidence_sentence": "From Middle English infidelite, from Middle French infidelité (modern French infidélité) and its etymon Latin īnfidēlitās.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -10648,6 +10938,16 @@
       "source_word": "insectivorous",
       "source_term": "insectum",
       "evidence_sentence": "From Latin insectum (“insect”) and -vorus, from vorō (“to eat”), equivalent to insectivore + -ous or insect + -i- + -vorous.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "insincer",
+      "base": "insincere",
+      "source_word": "insincere",
+      "source_term": "insincerus",
+      "evidence_sentence": "From Latin insincerus.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -12354,7 +12654,7 @@
     },
     {
       "variant": "medial",
-      "base": "medic",
+      "base": "medial",
       "source_word": "medal",
       "source_term": "mediālis",
       "evidence_sentence": "From Middle English [Term?], from Middle French medaille, medale, from Italian medaglia (originally \"half a denarius\"), from Early Medieval Latin medālia, feminine derived via dissimilation (/dj–lj/ > /d–lj/) from mediālia, neuter plural of Late Latin mediālis",
@@ -12374,7 +12674,7 @@
     },
     {
       "variant": "mediastin",
-      "base": "medic",
+      "base": "medial",
       "source_word": "mediastinum",
       "source_term": "mediastīnum",
       "evidence_sentence": "From New Latin mediastīnum, from Medieval Latin mediastīnus (“middling;",
@@ -13333,6 +13633,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "necessari",
+      "base": "necessary",
+      "source_word": "necessary",
+      "source_term": "necessārius",
+      "evidence_sentence": "From Middle English necessarye, from Old French necessaire, from Latin necessārius (“unavoidable, inevitable, required”), variant of necesse (“unavoidable, inevitable”), probably from ne or non cessum, from the perfect passive participle of cēdō (“yield;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "necessit",
+      "base": "necessity",
+      "source_word": "necessitate",
+      "source_term": "necessitātus",
+      "evidence_sentence": "From earlier necessitat, from Medieval Latin necessitātus, perfect past participle of necessitō (“to make necessary”) (see -ate (verb-forming suffix, of participial origin)), from Classical Latin necessitās (“necessity, need”) + -ō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "negativ",
       "base": "negative",
       "source_word": "affirmative",
@@ -13823,6 +14143,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "oppos",
+      "base": "oppose",
+      "source_word": "apposition",
+      "source_term": "oppositiō",
+      "evidence_sentence": "From Middle English opposicioun, from Old French oposicion (whence French opposition), from Late Latin oppositiō, translating Ancient Greek ἀντίθεσις (antíthesis), from the past participle stem of classical Latin oppōnō (“to set against”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "oppress",
       "base": "oppress",
       "source_word": "oppressor",
@@ -13908,6 +14238,16 @@
       "source_word": "orbiculate",
       "source_term": "orbiculātus",
       "evidence_sentence": "First attested in 1650;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "orchestr",
+      "base": "orchestra",
+      "source_word": "orchestra",
+      "source_term": "orchēstra",
+      "evidence_sentence": "Borrowed from Latin orchēstra, borrowed from Ancient Greek ὀρχήστρα (orkhḗstra), from ὀρχέομαι (orkhéomai, “to dance”) + -τρᾰ (-tră, “a suffix used to form instrument nouns (pl.)”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -14553,6 +14893,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "perfidi",
+      "base": "perfidy",
+      "source_word": "perfidy",
+      "source_term": "perfidia",
+      "evidence_sentence": "From Middle French perfidie, from Latin perfidia from perfidus (“faithless, treacherous, false”), from fides (“faith”);",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "perige",
       "base": "peril",
       "source_word": "apogee",
@@ -14778,6 +15128,26 @@
       "source_word": "philology",
       "source_term": "philologia",
       "evidence_sentence": "Inherited from Middle English Philologie, from Latin philologia, from Ancient Greek φιλολογίᾱ (philologíā, “love of argument or reasoning, love of learning and literature”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "philosoph",
+      "base": "philosophy",
+      "source_word": "gadfly",
+      "source_term": "philosopher",
+      "evidence_sentence": "From gad (“sharp point, spike; (dialectal) sharp-pointed rod for driving cattle, horses, etc., goad”) + fly, in the sense of a fly which irritates cattle, etc., by biting them, similar to the prodding of a goad.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "philosophi",
+      "base": "philosophy",
+      "source_word": "philosophy",
+      "source_term": "philosophia",
+      "evidence_sentence": "From Middle English philosophie, from Old French philosophie, from Latin philosophia, from Ancient Greek φιλοσοφία (philosophía), from φίλος (phílos, “loving”) + σοφία (sophía, “wisdom”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -15634,7 +16004,7 @@
     },
     {
       "variant": "priorit",
-      "base": "prior",
+      "base": "priority",
       "source_word": "priority",
       "source_term": "priōritās",
       "evidence_sentence": "From Old French priorite, from Latin priōritās.",
@@ -16054,7 +16424,7 @@
     },
     {
       "variant": "propell",
-      "base": "proper",
+      "base": "propel",
       "source_word": "propulsion",
       "source_term": "propello",
       "evidence_sentence": "Borrowed from Medieval Latin propulsio, propulsionis, from the past participle of Latin propello (“to drive forward, drive forth, drive away, drive out”).",
@@ -16253,11 +16623,31 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "provid",
+      "base": "provide",
+      "source_word": "purvey",
+      "source_term": "prōvidēre",
+      "evidence_sentence": "From Middle English purveyen, from Anglo-Norman purveer, purveir et al., Old French porveeir, porveoir, from Latin prōvidēre (“to provide”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "provide",
+      "base": "provide",
+      "source_word": "jurisprudence",
+      "source_term": "prōvideō",
+      "evidence_sentence": "Proto-Indo-European *h₂ey- Proto-Indo-European *-u Proto-Indo-European *h₂óyu Proto-Indo-European *h₂yew- Proto-Indo-European *-os Proto-Indo-European *h₂yéwos Proto-Italic *jowos Latin iūs Proto-Indo-European *per-der.? Proto-Indo-European *pér Proto-Indo-Eur",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "providenti",
       "base": "provident",
-      "source_word": "providence",
+      "source_word": "providential",
       "source_term": "prōvidentia",
-      "evidence_sentence": "From Middle English providence, from Anglo-Norman providence, Middle French providence, and their source, Latin prōvidentia (“providence, foresight”), from the present participle of prōvidēre (“to provide”).",
+      "evidence_sentence": "Proto-Indo-European *pér Proto-Indo-European *-o Proto-Indo-European *pró Proto-Indo-European *pro- Proto-Italic *pro- Latin prō- Proto-Indo-European *weyd- Proto-Indo-European *-éh₁ti Proto-Indo-European *-yeti Proto-Indo-European *-éh₁yeti Proto-Indo-Europea",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -16443,6 +16833,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "qualit",
+      "base": "quality",
+      "source_word": "quality",
+      "source_term": "quālitās",
+      "evidence_sentence": "From Middle English qualite, from Old French qualité, from Latin quālitās, quālitātem, from quālis (“of what kind”), from Proto-Indo-European *kʷo- (“who, how”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "quantific",
       "base": "quantify",
       "source_word": "quantify",
@@ -16554,7 +16954,7 @@
     },
     {
       "variant": "radiati",
-      "base": "radial",
+      "base": "radiate",
       "source_word": "radiation",
       "source_term": "radiatio",
       "evidence_sentence": "Borrowed from Latin radiatio, radiationis.",
@@ -16598,6 +16998,16 @@
       "source_word": "rapture",
       "source_term": "raptūra",
       "evidence_sentence": "Borrowed from Middle French rapture, from Latin raptūra, future active participle of rapiō (“snatch, carry off”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "rarefac",
+      "base": "rarefy",
+      "source_word": "condense",
+      "source_term": "rarefacere",
+      "evidence_sentence": "From Middle English rarefien, from Old French rarefier (French raréfier), from Latin rarefacere (“make rare”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -16668,6 +17078,36 @@
       "source_word": "redaction",
       "source_term": "redactiō",
       "evidence_sentence": "From French rédaction or its etymon New Latin redactiō (“redaction”), from Latin redigō (“to lead back, collect, prepare, reduce to a certain state”), from red- (“back”) + agō (“to put in motion, to drive”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reduc",
+      "base": "reduce",
+      "source_word": "oxidative",
+      "source_term": "reducere",
+      "evidence_sentence": "From Middle French réductif, from Late Latin reductivus, from the participle stem of Latin reducere (“to reduce”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reducti",
+      "base": "reduce",
+      "source_word": "elevation",
+      "source_term": "reductiō",
+      "evidence_sentence": "From Middle English reduccion, a borrowing from Old French reducion, from Latin reductiō, reductiōnem.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reductiv",
+      "base": "reduce",
+      "source_word": "oxidative",
+      "source_term": "reductivus",
+      "evidence_sentence": "From Middle French réductif, from Late Latin reductivus, from the participle stem of Latin reducere (“to reduce”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -16768,6 +17208,16 @@
       "source_word": "regime",
       "source_term": "regimen",
       "evidence_sentence": "From Middle English regime, regyme, from Middle French regime, from Latin regimen (“direction, government”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "regressi",
+      "base": "regress",
+      "source_word": "progression",
+      "source_term": "regressio",
+      "evidence_sentence": "Learned borrowing from Latin regressio.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -16948,6 +17398,16 @@
       "source_word": "rescission",
       "source_term": "rescindō",
       "evidence_sentence": "1651, Late Latin rescissio, from Latin rescindō (“to cut back”), from re- (“back”) + scindō (“to cut”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reserv",
+      "base": "reserve",
+      "source_word": "reserve",
+      "source_term": "reservō",
+      "evidence_sentence": "From Old French reserver, from Latin reservō (“to reserve, retain”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -17258,6 +17718,16 @@
       "source_word": "ridicule",
       "source_term": "rīdiculus",
       "evidence_sentence": "The obsolete adjective is borrowed from French ridicule, from Latin rīdiculus (“laughable, comical, amusing, absurd, ridiculous”), from ridere (“to laugh”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "rigor",
+      "base": "rigor",
+      "source_word": "rigour",
+      "source_term": "rigor",
+      "evidence_sentence": "From Middle English rigour, from Anglo-Norman, from Old French rigor, from Latin rigor (“stiffness, rigidity, rigor, cold, harshness”), from rigere (“to be rigid”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -19154,10 +19624,30 @@
     },
     {
       "variant": "supplicati",
-      "base": "supply",
+      "base": "supplicate",
       "source_word": "supplication",
       "source_term": "supplicatio",
       "evidence_sentence": "From Middle English supplicacioun, supplication, from Old French supplication, from Latin supplicatio, supplicationem, from supplicare (“to supplicate”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "suppos",
+      "base": "suppose",
+      "source_word": "supposition",
+      "source_term": "suppositiō",
+      "evidence_sentence": "From Middle English supposicioun, from Anglo-Norman supposicion, from Latin suppositiō, suppositiōnem (“supposition”), from sub- (“under”) + positiō, positiōnem (“position;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "suppositi",
+      "base": "suppose",
+      "source_word": "suppositious",
+      "source_term": "suppositius",
+      "evidence_sentence": "From New Latin suppositius, from Latin suppositīcius.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -19273,6 +19763,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "sympathi",
+      "base": "sympathy",
+      "source_word": "sympathy",
+      "source_term": "sympathīa",
+      "evidence_sentence": "Borrowed from Middle French sympathie, from Late Latin sympathīa (“feeling in common”), from Ancient Greek σῠμπᾰ́θειᾰ (sŭmpắtheiă, “fellow feeling”), from σῠμπᾰθής (sŭmpăthḗs, “affected by like feelings;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "synecdoch",
       "base": "synecdoche",
       "source_word": "synecdoche",
@@ -19338,6 +19838,36 @@
       "source_word": "tally",
       "source_term": "tallia",
       "evidence_sentence": "From Middle English talie, from Anglo-Norman tallie and Old French taille (“notch in a piece of wood signifying a debt”), from Medieval Latin tallia, from Latin talea (“a cutting, rod, stick”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tard",
+      "base": "tardy",
+      "source_word": "tardy",
+      "source_term": "tardus",
+      "evidence_sentence": "From an earlier tardive, from French tardif, from Late Latin tardīvus, from Latin tardus (“slow”, “sluggish”), of obscure origin.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tardigrad",
+      "base": "tardy",
+      "source_word": "tardigrade",
+      "source_term": "tardigradus",
+      "evidence_sentence": "From Latin tardigradus (“slowly stepping”), from tardus (“slow”) + gradior (“step, walk”), equivalent to Latin tardus + -i- + -grade.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tardiv",
+      "base": "tardy",
+      "source_word": "tardy",
+      "source_term": "tardīvus",
+      "evidence_sentence": "From an earlier tardive, from French tardif, from Late Latin tardīvus, from Latin tardus (“slow”, “sluggish”), of obscure origin.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -20453,6 +20983,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "univers",
+      "base": "universe",
+      "source_word": "universe",
+      "source_term": "universum",
+      "evidence_sentence": "From Middle English universe, from Old French univers, from Latin universum (“all things, as a whole, the universe”), neuter of universus (“all together, whole, entire, collective, general, literally turned or combined into one”), from uni-, combining form of ",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "universalit",
       "base": "universal",
       "source_word": "universality",
@@ -20554,7 +21094,7 @@
     },
     {
       "variant": "utilit",
-      "base": "utile",
+      "base": "utility",
       "source_word": "utility",
       "source_term": "ūtilitās",
       "evidence_sentence": "From Middle English utilite, from Old French utilite, utilitet (“usefulness”), from Latin ūtilitās, from uti (“to use”).",
@@ -20844,7 +21384,7 @@
     },
     {
       "variant": "vers",
-      "base": "verse",
+      "base": "verso",
       "source_word": "verse",
       "source_term": "versus",
       "evidence_sentence": "From Middle English vers, from a mixture of Old English fers and Old French vers;",
@@ -20854,7 +21394,7 @@
     },
     {
       "variant": "versatil",
-      "base": "verse",
+      "base": "verso",
       "source_word": "versatile",
       "source_term": "versātilis",
       "evidence_sentence": "From Latin versātilis (“turning easily”), from versātus, past participle of versō (“to turn, change”), frequentative of vertō (“to turn”).",
@@ -20864,7 +21404,7 @@
     },
     {
       "variant": "versi",
-      "base": "verse",
+      "base": "verso",
       "source_word": "version",
       "source_term": "versiō",
       "evidence_sentence": "Borrowed from Middle French version, from Medieval Latin versiō, from Latin vertō (“to turn”).",
@@ -20874,7 +21414,7 @@
     },
     {
       "variant": "versific",
-      "base": "verse",
+      "base": "verso",
       "source_word": "versify",
       "source_term": "versificāre",
       "evidence_sentence": "From Middle English versifien, from Old French versifier, learned borrowing from Latin versificāre (“versify”), from versus (see verse) + faciō (“make”).",
@@ -21396,7 +21936,7 @@
     },
     {
       "variant": "categoric",
-      "base": "category",
+      "base": "categoric",
       "source_word": "categorical",
       "source_term": "catēgoricus",
       "evidence_sentence": "From Late Latin catēgoricus + -al.",
@@ -21463,6 +22003,26 @@
       "evidence_kind": "structured",
       "publishable": true,
       "reason": "kaikki 模板 af 给出 dēbilitō"
+    },
+    {
+      "variant": "declar",
+      "base": "declare",
+      "source_word": "declaration",
+      "source_term": "dēclārātiōnem",
+      "evidence_sentence": "From Middle English declaration, declaracion, declaracioun, from Old French declaration (French déclaration), from Latin dēclārātiōnem, accusative of Latin dēclārātiō.",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（dēclārātiōnem）"
+    },
+    {
+      "variant": "declarati",
+      "base": "declare",
+      "source_word": "declaration",
+      "source_term": "dēclārātiō",
+      "evidence_sentence": "From Middle English declaration, declaracion, declaracioun, from Old French declaration (French déclaration), from Latin dēclārātiōnem, accusative of Latin dēclārātiō.",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（dēclārātiō）"
     },
     {
       "variant": "determin",
@@ -21553,6 +22113,16 @@
       "evidence_kind": "structured",
       "publishable": true,
       "reason": "原文给出格变化（fāta）"
+    },
+    {
+      "variant": "felicitat",
+      "base": "felicity",
+      "source_word": "felicity",
+      "source_term": "fēlīcitātem",
+      "evidence_sentence": "From Middle English felicite (“bliss, happiness, joy;",
+      "evidence_kind": "structured",
+      "publishable": true,
+      "reason": "原文给出格变化（fēlīcitātem）"
     },
     {
       "variant": "flor",
@@ -23147,6 +23717,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "agglomerat",
+      "base": "agglomerate",
+      "source_word": "agglomerative",
+      "source_term": "agglomerāt-",
+      "evidence_sentence": "From Latin agglomerāt- (past participial stem of agglomerō) + -ive.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "agglomerati",
+      "base": "agglomerate",
+      "source_word": "agglomeration",
+      "source_term": "agglomerātiō",
+      "evidence_sentence": "From Latin agglomerātiō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "aggress",
       "base": "aggress",
       "source_word": "aggressor",
@@ -23587,6 +24177,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "anarchi",
+      "base": "anarchy",
+      "source_word": "anarchy",
+      "source_term": "anarchia",
+      "evidence_sentence": "From New Latin anarchia, from Ancient Greek ἀναρχία (anarkhía).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "anathem",
       "base": "anathema",
       "source_word": "anathema",
@@ -23697,6 +24297,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "annihilati",
+      "base": "annihilate",
+      "source_word": "annihilation",
+      "source_term": "annihilātiō",
+      "evidence_sentence": "From Middle French annihilation, from Latin annihilātiō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "annu",
       "base": "annul",
       "source_word": "annuity",
@@ -23802,6 +24412,26 @@
       "source_word": "anxiety",
       "source_term": "ānxietās",
       "evidence_sentence": "Borrowed from Latin ānxietās, from ānxius (“anxious, solicitous, distressed, troubled”), from angō (“to distress, trouble”), akin to Ancient Greek ἄγχω (ánkhō, “to choke”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "apolog",
+      "base": "apology",
+      "source_word": "apologue",
+      "source_term": "apologus",
+      "evidence_sentence": "Borrowed from French apologue, from Latin apologus from Ancient Greek ἀπόλογος (apólogos, “story, tale, fable”) from ἀπό- (apó-, “off, away from”) + λόγος (lógos, “speech”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "apologi",
+      "base": "apology",
+      "source_word": "apologetics",
+      "source_term": "apologia",
+      "evidence_sentence": "From Late Latin apologia, from Ancient Greek ἀπολογία (apología, “a speech in defense”), from ἀπολογοῦμαι (apologoûmai, “I speak in one's defense”), from ἀπόλογος (apólogos, “an account, story”), from ἀπό (apó, “from, off”) (see apo-) + λόγος (lógos, “speech”)",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -24547,6 +25177,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "biographi",
+      "base": "biography",
+      "source_word": "biography",
+      "source_term": "biographia",
+      "evidence_sentence": "Borrowed from New Latin biographia, from Ancient Greek βιογραφίᾱ (biographíā), from βίος (bíos, life) + -γραφία (-graphía, writing).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "biologi",
       "base": "biology",
       "source_word": "biology",
@@ -24828,7 +25468,7 @@
     },
     {
       "variant": "camer",
-      "base": "camel",
+      "base": "camera",
       "source_word": "chamber",
       "source_term": "camera",
       "evidence_sentence": "From Middle English chambre, borrowed from Old French chambre, from Latin camera, from Ancient Greek καμάρα (kamára, “vaulted chamber”).",
@@ -25208,7 +25848,7 @@
     },
     {
       "variant": "categori",
-      "base": "category",
+      "base": "categoric",
       "source_word": "category",
       "source_term": "catēgoria",
       "evidence_sentence": "Late Middle English, borrowed from French catégorie, from Middle French categorie, from Late Latin catēgoria (“class of predicables”), from Ancient Greek κατηγορία (katēgoría, “head of predicables”).",
@@ -25309,9 +25949,9 @@
     {
       "variant": "censori",
       "base": "censor",
-      "source_word": "censorious",
+      "source_word": "censorial",
       "source_term": "cēnsōrius",
-      "evidence_sentence": "From Latin cēnsōrius (“of or pertaining to a censor; severe”).",
+      "evidence_sentence": "From Latin cēnsōrius + -al.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -25548,7 +26188,7 @@
     },
     {
       "variant": "circulati",
-      "base": "circular",
+      "base": "circulate",
       "source_word": "circulation",
       "source_term": "circulatio",
       "evidence_sentence": "From Middle English circulacioun, from Latin circulatio.",
@@ -27947,6 +28587,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "describ",
+      "base": "describe",
+      "source_word": "descry",
+      "source_term": "describere",
+      "evidence_sentence": "From Middle English descrien, descriven in the 14th century already had the dual sense of \"to proclaim, announce, make known\" and \"to see, discern, discover\".",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "descriptiv",
       "base": "descriptive",
       "source_word": "descriptive",
@@ -28052,6 +28702,26 @@
       "source_word": "despond",
       "source_term": "dēspondeō",
       "evidence_sentence": "From Latin dēspondeō (“give up, abandon”), from dē (“from”) + spondeō (“promise”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "destructi",
+      "base": "destruct",
+      "source_word": "construction",
+      "source_term": "dēstrūctiō",
+      "evidence_sentence": "Inherited from Middle English destruccioun, from Old French destrucion, from Latin dēstrūctiō, dēstrūctiōnem.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "destructibil",
+      "base": "destruct",
+      "source_word": "indestructible",
+      "source_term": "dēstrūctibilis",
+      "evidence_sentence": "Learned borrowing from Latin dēstrūctibilis.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -28207,6 +28877,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "dictat",
+      "base": "dictate",
+      "source_word": "dictator",
+      "source_term": "dictātor",
+      "evidence_sentence": "Borrowed from Latin dictātor (“a chief magistrate”), from dictō (“dictate, prescribe”), from dīcō (“say, speak”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "dictati",
+      "base": "dictate",
+      "source_word": "dictation",
+      "source_term": "dictātiō",
+      "evidence_sentence": "From Late Latin dictātiō, noun of action from dictātus, the perfect passive participle of dictō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "differ",
       "base": "differ",
       "source_word": "defer",
@@ -28242,6 +28932,16 @@
       "source_word": "digestive",
       "source_term": "dīgestīvus",
       "evidence_sentence": "From Old French digestif, from Late Latin dīgestīvus.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "dilut",
+      "base": "dilute",
+      "source_word": "dilute",
+      "source_term": "dīlūtus",
+      "evidence_sentence": "From Latin dīlūtus, from dīluere (“to wash away, dissolve, cause to melt, dilute”), from dī-, dis- (“away, apart”) + luere (“to wash”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -28867,6 +29567,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "duplicati",
+      "base": "duplicate",
+      "source_word": "duplication",
+      "source_term": "duplicātiō",
+      "evidence_sentence": "From Middle English duplicacioun, from Middle French duplication, from Late Latin duplicātiō, duplicātiōnem, from Latin duplicō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "eccentricit",
       "base": "eccentric",
       "source_word": "eccentricity",
@@ -28932,6 +29642,26 @@
       "source_word": "edition",
       "source_term": "ēditiō",
       "evidence_sentence": "From French édition, from Latin ēditiō, from ēdere (“to publish”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "educat",
+      "base": "educate",
+      "source_word": "educator",
+      "source_term": "ēducātor",
+      "evidence_sentence": "From Latin ēducātor.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "educati",
+      "base": "educate",
+      "source_word": "education",
+      "source_term": "ēducātiō",
+      "evidence_sentence": "Borrowed from Middle French éducation, from Latin ēducātiō (“a breeding, bringing up, rearing”), from ēducō (“to educate, train”), from ēdūcō (“to lead forth, to take out; to raise up, to erect”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -29082,6 +29812,16 @@
       "source_word": "encyclopedia",
       "source_term": "encyclopēdīa",
       "evidence_sentence": "Borrowed from New Latin encyclopēdīa, encyclopaedīa (“general education”), a univerbated form of Koine Greek ἐγκύκλιος παιδείᾱ (enkúklios paideíā, “education in the circle of arts and sciences”), from Ancient Greek ἐγκύκλιος (enkúklios, “circular”) + παιδείᾱ (",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "energi",
+      "base": "energy",
+      "source_word": "energy",
+      "source_term": "energia",
+      "evidence_sentence": "From Middle French énergie, from Late Latin energia, from Ancient Greek ἐνέργεια (enérgeia, “activity”), from ἐνεργός (energós, “active”), from ἐν (en, “in”) + ἔργον (érgon, “work”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -29677,6 +30417,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "facil",
+      "base": "facile",
+      "source_word": "facilitate",
+      "source_term": "facilis",
+      "evidence_sentence": "Anglicisation of French faciliter (“facilitate”) through -ate (verb-forming suffix), ultimately from Latin facilis.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "facilit",
+      "base": "facile",
+      "source_word": "facility",
+      "source_term": "facilitās",
+      "evidence_sentence": "From Middle English facilite, from Middle French facilité, and its source, Latin facilitās.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "facilitati",
       "base": "facilitate",
       "source_word": "facilitation",
@@ -29807,6 +30567,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "felicit",
+      "base": "felicity",
+      "source_word": "felicitate",
+      "source_term": "fēlicitātus",
+      "evidence_sentence": "From Latin fēlicitātus, perfect passive participle of fēlīcitō (“to felicitate”) (from fēlīx (“happy”)), see -ate (verb-forming suffix).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "feminin",
       "base": "feminine",
       "source_word": "feminine",
@@ -29842,6 +30612,26 @@
       "source_word": "infertility",
       "source_term": "fertilitās",
       "evidence_sentence": "From Middle French fertilité, from Latin fertilitās, equivalent to fertile + -ity.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "festiv",
+      "base": "festive",
+      "source_word": "festive",
+      "source_term": "festivus",
+      "evidence_sentence": "From French festif, from Latin festivus (“pertaining to a feast, gay, lively, joyous”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "festivit",
+      "base": "festive",
+      "source_word": "festivity",
+      "source_term": "festīvitas",
+      "evidence_sentence": "Inherited from Middle English festivite, from Middle French festivité, from Latin festīvitas, equivalent to festive + -ity.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -30468,7 +31258,7 @@
     },
     {
       "variant": "glorific",
-      "base": "glory",
+      "base": "glorify",
       "source_word": "glorify",
       "source_term": "glōrificō",
       "evidence_sentence": "From Middle English glorifien, from Anglo-Norman and Old French glorifier, from Late Latin glōrificō, from Latin glōria + -ficō (“to make”).",
@@ -30478,7 +31268,7 @@
     },
     {
       "variant": "glorificati",
-      "base": "glory",
+      "base": "glorify",
       "source_word": "vilification",
       "source_term": "glōrificātiō",
       "evidence_sentence": "From Middle English glorificacion, glorificacioun, from Middle French glorification and its etymon Latin glōrificātiō.",
@@ -30777,6 +31567,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "hierarchi",
+      "base": "hierarchy",
+      "source_word": "hierarchy",
+      "source_term": "hierarchia",
+      "evidence_sentence": "From Middle English ierarchie, jerarchie, from Old French ierarchie, jerarchie, from Late Latin ierarchia, from Latin hierarchia, from Ancient Greek ἱεραρχία (hierarkhía, “rule of a high priest”), from ἱεράρχης (hierárkhēs, “high priest”), from ἱερός (hierós, ",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "hieroglyphic",
       "base": "hieroglyph",
       "source_word": "hieroglyph",
@@ -31029,7 +31829,7 @@
     {
       "variant": "idea",
       "base": "ideal",
-      "source_word": "ideal",
+      "source_word": "filter",
       "source_term": "idea",
       "evidence_sentence": "From French idéal, from Late Latin ideālis (“existing in idea”), by surface analysis, idea + -al, from Latin idea (“idea”); see idea.",
       "evidence_kind": "prose",
@@ -31417,6 +32217,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "incorporati",
+      "base": "incorporate",
+      "source_word": "incorporation",
+      "source_term": "incorporatio",
+      "evidence_sentence": "From Middle English incorporacioun, from Old French incorporacion, from Late Latin incorporatio.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "indec",
       "base": "index",
       "source_word": "indecorum",
@@ -31577,6 +32387,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "industri",
+      "base": "industry",
+      "source_word": "industrialize",
+      "source_term": "industrius",
+      "evidence_sentence": "Proto-Indo-European *h₁n̥dó Old Latin endo Latin indu Proto-Indo-European *ster- Proto-Indo-European *sterh₃- Proto-Indo-European *strew- Proto-Indo-European *-eti Proto-Indo-European *stréweti Proto-Italic *strowō Latin struō ? Latin industrius Proto-Indo-Eur",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "inerti",
       "base": "inert",
       "source_word": "inertia",
@@ -31692,6 +32512,16 @@
       "source_word": "infestation",
       "source_term": "infestatio",
       "evidence_sentence": "From Middle French infestation, from Late Latin infestatio.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "infidelit",
+      "base": "infidel",
+      "source_word": "faithfulness",
+      "source_term": "īnfidēlitās",
+      "evidence_sentence": "From Middle English infidelite, from Middle French infidelité (modern French infidélité) and its etymon Latin īnfidēlitās.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -31922,6 +32752,16 @@
       "source_word": "insectivorous",
       "source_term": "insectum",
       "evidence_sentence": "From Latin insectum (“insect”) and -vorus, from vorō (“to eat”), equivalent to insectivore + -ous or insect + -i- + -vorous.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "insincer",
+      "base": "insincere",
+      "source_word": "insincere",
+      "source_term": "insincerus",
+      "evidence_sentence": "From Latin insincerus.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -33628,7 +34468,7 @@
     },
     {
       "variant": "medial",
-      "base": "medic",
+      "base": "medial",
       "source_word": "medal",
       "source_term": "mediālis",
       "evidence_sentence": "From Middle English [Term?], from Middle French medaille, medale, from Italian medaglia (originally \"half a denarius\"), from Early Medieval Latin medālia, feminine derived via dissimilation (/dj–lj/ > /d–lj/) from mediālia, neuter plural of Late Latin mediālis",
@@ -33648,7 +34488,7 @@
     },
     {
       "variant": "mediastin",
-      "base": "medic",
+      "base": "medial",
       "source_word": "mediastinum",
       "source_term": "mediastīnum",
       "evidence_sentence": "From New Latin mediastīnum, from Medieval Latin mediastīnus (“middling;",
@@ -34607,6 +35447,26 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "necessari",
+      "base": "necessary",
+      "source_word": "necessary",
+      "source_term": "necessārius",
+      "evidence_sentence": "From Middle English necessarye, from Old French necessaire, from Latin necessārius (“unavoidable, inevitable, required”), variant of necesse (“unavoidable, inevitable”), probably from ne or non cessum, from the perfect passive participle of cēdō (“yield;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "necessit",
+      "base": "necessity",
+      "source_word": "necessitate",
+      "source_term": "necessitātus",
+      "evidence_sentence": "From earlier necessitat, from Medieval Latin necessitātus, perfect past participle of necessitō (“to make necessary”) (see -ate (verb-forming suffix, of participial origin)), from Classical Latin necessitās (“necessity, need”) + -ō.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "negativ",
       "base": "negative",
       "source_word": "affirmative",
@@ -35097,6 +35957,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "oppos",
+      "base": "oppose",
+      "source_word": "apposition",
+      "source_term": "oppositiō",
+      "evidence_sentence": "From Middle English opposicioun, from Old French oposicion (whence French opposition), from Late Latin oppositiō, translating Ancient Greek ἀντίθεσις (antíthesis), from the past participle stem of classical Latin oppōnō (“to set against”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "oppress",
       "base": "oppress",
       "source_word": "oppressor",
@@ -35182,6 +36052,16 @@
       "source_word": "orbiculate",
       "source_term": "orbiculātus",
       "evidence_sentence": "First attested in 1650;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "orchestr",
+      "base": "orchestra",
+      "source_word": "orchestra",
+      "source_term": "orchēstra",
+      "evidence_sentence": "Borrowed from Latin orchēstra, borrowed from Ancient Greek ὀρχήστρα (orkhḗstra), from ὀρχέομαι (orkhéomai, “to dance”) + -τρᾰ (-tră, “a suffix used to form instrument nouns (pl.)”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -35827,6 +36707,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "perfidi",
+      "base": "perfidy",
+      "source_word": "perfidy",
+      "source_term": "perfidia",
+      "evidence_sentence": "From Middle French perfidie, from Latin perfidia from perfidus (“faithless, treacherous, false”), from fides (“faith”);",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "perige",
       "base": "peril",
       "source_word": "apogee",
@@ -36052,6 +36942,26 @@
       "source_word": "philology",
       "source_term": "philologia",
       "evidence_sentence": "Inherited from Middle English Philologie, from Latin philologia, from Ancient Greek φιλολογίᾱ (philologíā, “love of argument or reasoning, love of learning and literature”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "philosoph",
+      "base": "philosophy",
+      "source_word": "gadfly",
+      "source_term": "philosopher",
+      "evidence_sentence": "From gad (“sharp point, spike; (dialectal) sharp-pointed rod for driving cattle, horses, etc., goad”) + fly, in the sense of a fly which irritates cattle, etc., by biting them, similar to the prodding of a goad.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "philosophi",
+      "base": "philosophy",
+      "source_word": "philosophy",
+      "source_term": "philosophia",
+      "evidence_sentence": "From Middle English philosophie, from Old French philosophie, from Latin philosophia, from Ancient Greek φιλοσοφία (philosophía), from φίλος (phílos, “loving”) + σοφία (sophía, “wisdom”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -36908,7 +37818,7 @@
     },
     {
       "variant": "priorit",
-      "base": "prior",
+      "base": "priority",
       "source_word": "priority",
       "source_term": "priōritās",
       "evidence_sentence": "From Old French priorite, from Latin priōritās.",
@@ -37328,7 +38238,7 @@
     },
     {
       "variant": "propell",
-      "base": "proper",
+      "base": "propel",
       "source_word": "propulsion",
       "source_term": "propello",
       "evidence_sentence": "Borrowed from Medieval Latin propulsio, propulsionis, from the past participle of Latin propello (“to drive forward, drive forth, drive away, drive out”).",
@@ -37527,11 +38437,31 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "provid",
+      "base": "provide",
+      "source_word": "purvey",
+      "source_term": "prōvidēre",
+      "evidence_sentence": "From Middle English purveyen, from Anglo-Norman purveer, purveir et al., Old French porveeir, porveoir, from Latin prōvidēre (“to provide”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "provide",
+      "base": "provide",
+      "source_word": "jurisprudence",
+      "source_term": "prōvideō",
+      "evidence_sentence": "Proto-Indo-European *h₂ey- Proto-Indo-European *-u Proto-Indo-European *h₂óyu Proto-Indo-European *h₂yew- Proto-Indo-European *-os Proto-Indo-European *h₂yéwos Proto-Italic *jowos Latin iūs Proto-Indo-European *per-der.? Proto-Indo-European *pér Proto-Indo-Eur",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "providenti",
       "base": "provident",
-      "source_word": "providence",
+      "source_word": "providential",
       "source_term": "prōvidentia",
-      "evidence_sentence": "From Middle English providence, from Anglo-Norman providence, Middle French providence, and their source, Latin prōvidentia (“providence, foresight”), from the present participle of prōvidēre (“to provide”).",
+      "evidence_sentence": "Proto-Indo-European *pér Proto-Indo-European *-o Proto-Indo-European *pró Proto-Indo-European *pro- Proto-Italic *pro- Latin prō- Proto-Indo-European *weyd- Proto-Indo-European *-éh₁ti Proto-Indo-European *-yeti Proto-Indo-European *-éh₁yeti Proto-Indo-Europea",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -37717,6 +38647,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "qualit",
+      "base": "quality",
+      "source_word": "quality",
+      "source_term": "quālitās",
+      "evidence_sentence": "From Middle English qualite, from Old French qualité, from Latin quālitās, quālitātem, from quālis (“of what kind”), from Proto-Indo-European *kʷo- (“who, how”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "quantific",
       "base": "quantify",
       "source_word": "quantify",
@@ -37828,7 +38768,7 @@
     },
     {
       "variant": "radiati",
-      "base": "radial",
+      "base": "radiate",
       "source_word": "radiation",
       "source_term": "radiatio",
       "evidence_sentence": "Borrowed from Latin radiatio, radiationis.",
@@ -37872,6 +38812,16 @@
       "source_word": "rapture",
       "source_term": "raptūra",
       "evidence_sentence": "Borrowed from Middle French rapture, from Latin raptūra, future active participle of rapiō (“snatch, carry off”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "rarefac",
+      "base": "rarefy",
+      "source_word": "condense",
+      "source_term": "rarefacere",
+      "evidence_sentence": "From Middle English rarefien, from Old French rarefier (French raréfier), from Latin rarefacere (“make rare”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -37942,6 +38892,36 @@
       "source_word": "redaction",
       "source_term": "redactiō",
       "evidence_sentence": "From French rédaction or its etymon New Latin redactiō (“redaction”), from Latin redigō (“to lead back, collect, prepare, reduce to a certain state”), from red- (“back”) + agō (“to put in motion, to drive”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reduc",
+      "base": "reduce",
+      "source_word": "oxidative",
+      "source_term": "reducere",
+      "evidence_sentence": "From Middle French réductif, from Late Latin reductivus, from the participle stem of Latin reducere (“to reduce”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reducti",
+      "base": "reduce",
+      "source_word": "elevation",
+      "source_term": "reductiō",
+      "evidence_sentence": "From Middle English reduccion, a borrowing from Old French reducion, from Latin reductiō, reductiōnem.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reductiv",
+      "base": "reduce",
+      "source_word": "oxidative",
+      "source_term": "reductivus",
+      "evidence_sentence": "From Middle French réductif, from Late Latin reductivus, from the participle stem of Latin reducere (“to reduce”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -38042,6 +39022,16 @@
       "source_word": "regime",
       "source_term": "regimen",
       "evidence_sentence": "From Middle English regime, regyme, from Middle French regime, from Latin regimen (“direction, government”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "regressi",
+      "base": "regress",
+      "source_word": "progression",
+      "source_term": "regressio",
+      "evidence_sentence": "Learned borrowing from Latin regressio.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -38222,6 +39212,16 @@
       "source_word": "rescission",
       "source_term": "rescindō",
       "evidence_sentence": "1651, Late Latin rescissio, from Latin rescindō (“to cut back”), from re- (“back”) + scindō (“to cut”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "reserv",
+      "base": "reserve",
+      "source_word": "reserve",
+      "source_term": "reservō",
+      "evidence_sentence": "From Old French reserver, from Latin reservō (“to reserve, retain”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -38532,6 +39532,16 @@
       "source_word": "ridicule",
       "source_term": "rīdiculus",
       "evidence_sentence": "The obsolete adjective is borrowed from French ridicule, from Latin rīdiculus (“laughable, comical, amusing, absurd, ridiculous”), from ridere (“to laugh”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "rigor",
+      "base": "rigor",
+      "source_word": "rigour",
+      "source_term": "rigor",
+      "evidence_sentence": "From Middle English rigour, from Anglo-Norman, from Old French rigor, from Latin rigor (“stiffness, rigidity, rigor, cold, harshness”), from rigere (“to be rigid”).",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -40428,10 +41438,30 @@
     },
     {
       "variant": "supplicati",
-      "base": "supply",
+      "base": "supplicate",
       "source_word": "supplication",
       "source_term": "supplicatio",
       "evidence_sentence": "From Middle English supplicacioun, supplication, from Old French supplication, from Latin supplicatio, supplicationem, from supplicare (“to supplicate”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "suppos",
+      "base": "suppose",
+      "source_word": "supposition",
+      "source_term": "suppositiō",
+      "evidence_sentence": "From Middle English supposicioun, from Anglo-Norman supposicion, from Latin suppositiō, suppositiōnem (“supposition”), from sub- (“under”) + positiō, positiōnem (“position;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "suppositi",
+      "base": "suppose",
+      "source_word": "suppositious",
+      "source_term": "suppositius",
+      "evidence_sentence": "From New Latin suppositius, from Latin suppositīcius.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -40547,6 +41577,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "sympathi",
+      "base": "sympathy",
+      "source_word": "sympathy",
+      "source_term": "sympathīa",
+      "evidence_sentence": "Borrowed from Middle French sympathie, from Late Latin sympathīa (“feeling in common”), from Ancient Greek σῠμπᾰ́θειᾰ (sŭmpắtheiă, “fellow feeling”), from σῠμπᾰθής (sŭmpăthḗs, “affected by like feelings;",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "synecdoch",
       "base": "synecdoche",
       "source_word": "synecdoche",
@@ -40612,6 +41652,36 @@
       "source_word": "tally",
       "source_term": "tallia",
       "evidence_sentence": "From Middle English talie, from Anglo-Norman tallie and Old French taille (“notch in a piece of wood signifying a debt”), from Medieval Latin tallia, from Latin talea (“a cutting, rod, stick”).",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tard",
+      "base": "tardy",
+      "source_word": "tardy",
+      "source_term": "tardus",
+      "evidence_sentence": "From an earlier tardive, from French tardif, from Late Latin tardīvus, from Latin tardus (“slow”, “sluggish”), of obscure origin.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tardigrad",
+      "base": "tardy",
+      "source_word": "tardigrade",
+      "source_term": "tardigradus",
+      "evidence_sentence": "From Latin tardigradus (“slowly stepping”), from tardus (“slow”) + gradior (“step, walk”), equivalent to Latin tardus + -i- + -grade.",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
+      "variant": "tardiv",
+      "base": "tardy",
+      "source_word": "tardy",
+      "source_term": "tardīvus",
+      "evidence_sentence": "From an earlier tardive, from French tardif, from Late Latin tardīvus, from Latin tardus (“slow”, “sluggish”), of obscure origin.",
       "evidence_kind": "prose",
       "publishable": false,
       "reason": "仅散文提法"
@@ -41727,6 +42797,16 @@
       "reason": "仅散文提法"
     },
     {
+      "variant": "univers",
+      "base": "universe",
+      "source_word": "universe",
+      "source_term": "universum",
+      "evidence_sentence": "From Middle English universe, from Old French univers, from Latin universum (“all things, as a whole, the universe”), neuter of universus (“all together, whole, entire, collective, general, literally turned or combined into one”), from uni-, combining form of ",
+      "evidence_kind": "prose",
+      "publishable": false,
+      "reason": "仅散文提法"
+    },
+    {
       "variant": "universalit",
       "base": "universal",
       "source_word": "universality",
@@ -41828,7 +42908,7 @@
     },
     {
       "variant": "utilit",
-      "base": "utile",
+      "base": "utility",
       "source_word": "utility",
       "source_term": "ūtilitās",
       "evidence_sentence": "From Middle English utilite, from Old French utilite, utilitet (“usefulness”), from Latin ūtilitās, from uti (“to use”).",
@@ -42118,7 +43198,7 @@
     },
     {
       "variant": "vers",
-      "base": "verse",
+      "base": "verso",
       "source_word": "verse",
       "source_term": "versus",
       "evidence_sentence": "From Middle English vers, from a mixture of Old English fers and Old French vers;",
@@ -42128,7 +43208,7 @@
     },
     {
       "variant": "versatil",
-      "base": "verse",
+      "base": "verso",
       "source_word": "versatile",
       "source_term": "versātilis",
       "evidence_sentence": "From Latin versātilis (“turning easily”), from versātus, past participle of versō (“to turn, change”), frequentative of vertō (“to turn”).",
@@ -42138,7 +43218,7 @@
     },
     {
       "variant": "versi",
-      "base": "verse",
+      "base": "verso",
       "source_word": "version",
       "source_term": "versiō",
       "evidence_sentence": "Borrowed from Middle French version, from Medieval Latin versiō, from Latin vertō (“to turn”).",
@@ -42148,7 +43228,7 @@
     },
     {
       "variant": "versific",
-      "base": "verse",
+      "base": "verso",
       "source_word": "versify",
       "source_term": "versificāre",
       "evidence_sentence": "From Middle English versifien, from Old French versifier, learned borrowing from Latin versificāre (“versify”), from versus (see verse) + faciō (“make”).",

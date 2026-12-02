@@ -1,0 +1,20 @@
+{
+  "checked": 100,
+  "errors": 2,
+  "error_rate": 0.02,
+  "examples": [
+    {
+      "word": "factorise",
+      "got": "factory + -ise（R4）",
+      "why": "应为 factor + -ise；factory 是更长同形词，被「基底越长越好」误选"
+    },
+    {
+      "word": "gamy",
+      "got": "gam + -y",
+      "why": "应为 game + -y；e 脱落加 -y 尚未登记为规则，只能取到 gam"
+    }
+  ],
+  "summary": "100 条跨字母段语义复核：2 条错切（2%），低于 5% 闸门；错型是「更长同形词作基底」与「e 脱落 + -y 无规则」。",
+  "reviewed_by": "opencode沉淀者",
+  "reviewed_at": "2026-12-02"
+}

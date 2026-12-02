@@ -2,10 +2,13 @@
 
 > 给任何接手本项目的 AI 的唯一操作规范。先完整读完本文，再执行查词、补词源、扩充词根词缀或批量入库。
 >
-> 版本：1.4 · 更新：2026-12-02 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
+> 版本：1.5 · 更新：2026-12-02 · 适用项目：`D:\000data\002amdyData\000gitData\englishWords`
 >
+> v1.5 变更（DXK-77，用户授权推定线）：新增 8.6 推定切分 `surface_analysis`，对 Wiktionary 无词源段的词
+> 按「基底有词源 + 登记后缀 + 词类相容 + 规则还原」推定，抽 100 条错切 2 条后发布 2,550 条；
+> `words` 21,126 → 23,676（34.7%）。
 > v1.4 变更（DXK-77）：新增 8.5 词形变形规则（R1–R11，逐接缝命名规则 + 派生词基 + 词干变体），
-> 吃下 3,241 条边界变体（2,562 条规则接缝 + 679 条补导词源后新可发），`words` 17,885 → 21,126（31.0%）；9.2 第 3 条对 derived_base 开口子。
+> 吃下 3,241 条（2,562 条规则接缝 + 679 条补导词源后新可发），`words` 17,885 → 21,126（31.0%）；9.2 第 3 条对 derived_base 开口子。
 > v1.3 变更（DXK-74）：显式构词式（`A + B + …` 拼接全等）即锚定证据，compose 路径不再适用
 > 锚定门与整词祖先门；补 5,962 条 text_expression 词素，`words` 11,766 → 17,885（26.2%，含历史复合词回滚与 11 条恢复）。
 > v1.2 变更：DXK-73 收口，写入覆盖率上限与未收录原因口径（第 7.5 节），并把「完成标准」改为
@@ -239,7 +242,7 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 ### 7.5 收录上限与未收录原因（v1.4 更新）
 
 **结论：英语单词不可能全部做词根切分。** 当前 WordNet 3.0 词表 68,251 词，能靠证据进入 `words` 的是
-**21,126 词（31.0%）**，其余约七成只能作词源探源展示。这不是进度问题，是英语构词事实；
+**23,676 词（34.7%）**，其余约七成只能作词源探源展示。这不是进度问题，是英语构词事实；
 把非词根词缀结构的词硬切进词族，会污染词根高亮与词族关系，属数据造假。
 
 可发布口径（必须全过，详见第 8 节）：
@@ -249,20 +252,21 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 3. **原文连字符写法 + 结构门**：词根以 `-rog-`/`rog-` 形式出现在原文，过拼接、root、残留、锚定、整词祖先门；
 4. **已发布切分递归展开**：构词式里的整词基若已发布且有切分，展开到更深词根后再过门；
 5. **词形变形规则**（8.5，DXK-77）：构词式与词形差在已登记接缝规则时，按规则还原后拼接全等；
-6. **派生词基 / 词干变体**（8.5，DXK-77）：自由词作派生基底、拉丁/希腊词干挂到英语词基。
+6. **派生词基 / 词干变体**（8.5，DXK-77）：自由词作派生基底、拉丁/希腊词干挂到英语词基；
+7. **推定切分**（8.6，DXK-77，用户授权）：无 Wiktionary 词源段的词按「基底有词源 + 登记后缀 + 词类相容 + 规则还原」推定，标 `provenance=surface_analysis`。
 
-当前未收录 47,125 词的原因分布：
+当前未收录 44,575 词的原因分布：
 
 | 原因 | 词数 | 含义 |
 |---|---:|---|
-| `no_etymology` | 13,065 | 无原文（14,512 词从未抓取、192 词原文为空） |
+| `no_etymology` | 10,513 | Wiktionary 条目本身无 Etymology 段（`etymology_text` 与 `etymology_templates` 皆空） |
 | `etymology_junk` | 2,867 | 原文是 Wiktionary 词源树碎片，摘不出构词式 |
-| `no_morpheme` | 101 | 模板路径缺部件 35、构词式路径缺部件 66；单字母部件不建条 |
-| `structure_fail` | 4,258 | 复合型政策、无 root、位置冲突、残留超标 |
-| `dp_only` | 26,447 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
-| 可发未发 | 291 | 旧结构门全过但被 DXK-77 新门（复合词/词类位置/规则证据）拦下 |
+| `no_morpheme` | 192 | 模板路径缺部件 35、构词式路径缺部件 157；单字母部件不建条 |
+| `structure_fail` | 4,259 | 复合型政策、无 root、位置冲突、残留超标 |
+| `dp_only` | 26,449 | 无模板/构词式证据，只能 DP 猜（零残留池抽检错切 25%） |
+| 可发未发 | 295 | 旧结构门全过但被 DXK-77 新门（复合词/词类位置/规则证据）拦下 |
 
-五类合计 46,834，加「可发未发」291 = 未收录 47,125 = 68,251 − 21,126，账完全吻合。复跑 `python scripts/uncaptured_report.py` 可重现同一组数。
+五类合计 44,280，加「可发未发」295 = 未收录 44,575 = 68,251 − 23,676，账完全吻合。复跑 `python scripts/uncaptured_report.py` 可重现同一组数。
 
 操作约束：
 
@@ -274,7 +278,7 @@ python scripts/etymology_cli.py expand --file data/wordlists/batch-001.txt --no-
 - **不追求把 `words` 数字做大**：可发布量已到顶，继续扩量只能靠补词素或降低证据标准（禁止）。
 - 报告与复跑：`python scripts/uncaptured_report.py`（→ `data/reports/uncaptured.json` + `.md`）、
   `python scripts/verify_export.py`（全量导出 + 计数核对 + 20 条切分抽检）。
-- 面向用户的表述必须写「当前词表覆盖率 31.0%」，不得写「已收录所有英语单词」。
+- 面向用户的表述必须写「当前词表覆盖率 34.7%」，不得写「已收录所有英语单词」。
 
 ---
 
@@ -395,6 +399,31 @@ provenance 标记，仍拦。
 结构化证据（kaikki `der`/`bor`/`inh` 模板，或原文给出主格/属格变化）才可发布；只有散文的
 只入候选。`imagery = image + -ry` 这类整词派生的先例继续有效；`imagine` 本身按
 `image + -ine`（R1）落库，词干变体 `imagin-` 挂在其下，两条证据都记。
+
+### 8.6 推定切分（surface_analysis，v1.5，DXK-77，用户 2026-12-02 授权）
+
+Wiktionary 对大量派生形/屈折形不写 Etymology 段（`aeration`、`aerie`），这些词的词源只存在于
+基底词条里。经用户明确授权，允许对这类词做**推定切分**，与原文证据严格分开：
+
+**准入（四条同时满足）**
+
+1. 基底词有 Wiktionary 词源（`research.etymology_en` 非空），且在 `master.txt`；
+2. 后缀是 kaikki 已登记的真后缀（`_work/affix_whitelist.json` 的 suffix 集合）；
+3. 词类相容：`-ed/-ing` 的基底须是动词，`-ness/-ity` 的基底须是形容词，`-ation/-ment` 的基底须是动词……（脚本 `SUFFIX_POS`）；
+4. 接缝只用一条已登记规则，还原后逐字符等于词形。
+
+**首批不做**：`-er/-or` 代理名词（`corner`、`flower`、`tower` 这类「自由词 + -er」假朋友太多），
+外来整词（`kimono`）也不做——把整词建 root 等于把词自己当词根，词族会退化成同义词表。
+
+**验收与落库**
+
+- 报告 `data/reports/surface_analysis.json`，含候选、后缀分布、100 条跨字母段抽样与复核结论；
+- 100 条**语义复核**错切率 >5% 整批不发（`_work/surface_review.json` 记录 checked/errors/examples）；
+- 落库标 `research.note = evidence:surface_analysis | base=… | suffix=…`，`research.anchor_ok=0`，
+  基底条目 `extra_json.provenance='surface_analysis'`，`words.added_by='surface_analysis'`；
+- 复跑：`python scripts/surface_analysis.py --dry-run` / `--apply`。
+
+首批实测：13,063 个无词源词 → 2,569 条候选 → 抽 100 条复核错切 2 条（2%）→ 发布 2,550 条。
 
 ---
 

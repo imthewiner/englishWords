@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | sentimentalist | noun |  | **sentimental** + ist |
 | sentimentality | noun |  | **sentimental** + ity |
 | sentimentalize | verb |  | **sentimental** + ize |
+| sentimentalise |  |  | **sentimental** + ise |
 | unsentimentally | adv |  | un + **sentimental** + ly |
 | sentimentalisation | noun |  | **sentimental** + isation |
 | sentimentalization | noun |  | **sentimental** + ization |

@@ -32,6 +32,7 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 - [yam](yam.md) — 
 - [yank](yank.md) — 
 - [yard](yard.md) — 
+- [yawn](yawn.root.md) — 
 - [year](year.md) — 
 - [yearn](yearn.md) — 
 - [yearning](yearning.md) — 
@@ -44,6 +45,7 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 - [yester](yester.md) — 
 - [yield](yield.md) — 
 - [yielding](yielding.md) — 
+- [yodel](yodel.root.md) — 
 - [yoke](yoke.md) — 
 - [yokel](yokel.md) — 
 - [young](young.md) — 

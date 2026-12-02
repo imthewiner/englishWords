@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | ruly | adj |  | **ru** + ly |
 | ruler | noun |  | **rul** + er |
+| ruled |  |  | **rul** + ed |
 | ruling | adj |  | **rul** + ing |
 | unruly | adj |  | un + **ru** + ly |
 | misrule | noun |  | mis + **rule** |

@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| tired |  |  | **tir** + ed |
+| tiring |  |  | **tir** + ing |
 | tiresome | adj |  | **tire** + some |
 | overtire | verb |  | over + **tire** |
 | tireless | adj |  | **tire** + less |

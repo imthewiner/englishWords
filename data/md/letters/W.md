@@ -28,8 +28,11 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 
 ## 以该字母开头的词根
 
+- [wad](wad.root.md) — 
+- [wader](wader.root.md) — 
 - [waft](waft.md) — 
 - [wag](wag.md) — 
+- [wage](wage.root.md) — 
 - [wager](wager.md) — 
 - [waggish](waggish.md) — 
 - [waggon](waggon.md) — 
@@ -40,6 +43,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [waiter](waiter.md) — 
 - [wake](wake.md) — 
 - [wakeful](wakeful.md) — 
+- [waken](waken.root.md) — 
 - [wale](wale.md) — 
 - [walk](walk.md) — 
 - [walker](walker.md) — 
@@ -50,6 +54,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wan](wan.md) — 
 - [wan](wan.root.md) — 
 - [wander](wander.md) — 
+- [wangle](wangle.root.md) — 
 - [wanna](wanna.md) — 
 - [want](want.md) — 
 - [wanted](wanted.md) — 
@@ -99,6 +104,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [weal](weal.md) — 
 - [wealth](wealth.md) — 
 - [wealthy](wealthy.root.md) — 
+- [wean](wean.root.md) — 
 - [weaned](weaned.md) — 
 - [weapon](weapon.md) — 
 - [wear](wear.root.md) — 
@@ -148,6 +154,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wheat](wheat.md) — 
 - [wheedle](wheedle.root.md) — 
 - [wheel](wheel.md) — 
+- [wheeze](wheeze.root.md) — 
 - [wheezing](wheezing.md) — 
 - [wheezy](wheezy.root.md) — 
 - [whelm](whelm.md) — 
@@ -161,6 +168,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [whip](whip.md) — 
 - [whirl](whirl.md) — 
 - [whirly](whirly.md) — 
+- [whirr](whirr.root.md) — 
 - [whisk](whisk.md) — 
 - [whisker](whisker.md) — 
 - [whiskered](whiskered.md) — 
@@ -182,6 +190,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wicked](wicked.md) — 
 - [wicker](wicker.md) — 
 - [wide](wide.md) — 
+- [widen](widen.root.md) — 
 - [widow](widow.md) — 
 - [width](width.md) — 
 - [wield](wield.md) — 
@@ -209,8 +218,10 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [windy](windy.root.md) — 
 - [wine](wine.md) — 
 - [wing](wing.md) — 
+- [wink](wink.root.md) — 
 - [winner](winner.md) — 
 - [winning](winning.md) — 
+- [winnow](winnow.root.md) — 
 - [winsome](winsome.md) — 
 - [winter](winter.md) — 
 - [wire](wire.md) — 
@@ -278,6 +289,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [worried](worried.md) — 
 - [worry](worry.md) — 
 - [worrying](worrying.md) — 
+- [worsen](worsen.root.md) — 
 - [worship](worship.md) — 
 - [wort](wort.md) — 
 - [worth](worth.md) — 
@@ -297,6 +309,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wrest](wrest.md) — 
 - [wretch](wretch.md) — 
 - [wretched](wretched.md) — 
+- [wriggle](wriggle.root.md) — 
 - [wright](wright.md) — 
 - [wring](wring.md) — 
 - [wrinkle](wrinkle.md) — 
@@ -304,6 +317,7 @@ W 不是古典拉丁字母，而是7—8世纪日耳曼人在拉丁 V 基础上�
 - [wrist](wrist.md) — 
 - [write](write.md) — 
 - [writer](writer.md) — 
+- [writhe](writhe.root.md) — 
 - [writing](writing.md) — 
 - [written](written.md) — 
 - [wrong](wrong.md) — 

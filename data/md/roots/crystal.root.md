@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| crystalise |  |  | **crystal** + ise |
+| crystalize |  |  | **crystal** + ize |
 | crystalline | noun |  | **crystall** + ine |
 | crystallize | verb |  | **crystall** + ize |
 | crystallite | noun |  | **crystall** + ite |

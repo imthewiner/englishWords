@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（305）
+## 相关单词（412）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,6 +35,9 @@
 | oblation | noun |  | oblat + **ion** |
 | ignition | noun |  | ignit + **ion** |
 | dilution | noun |  | dilut + **ion** |
+| aeration |  |  | aerat + **ion** |
+| demotion |  |  | demot + **ion** |
+| exertion |  |  | exert + **ion** |
 | pollution | noun |  | pollut + **ion** |
 | quotation | noun |  | quot + **ation** |
 | isolation | noun |  | isolat + **ion** |
@@ -67,6 +70,10 @@
 | oxidation | noun |  | oxid + **ation** |
 | ruination | noun |  | ruin + **ation** |
 | violation | noun |  | violat + **ion** |
+| bisection |  |  | bisect + **ion** |
+| fellation |  |  | fellat + **ion** |
+| satiation |  |  | satiat + **ion** |
+| solvation |  |  | solv + **ation** |
 | television | n. | 电视 | tele + vis + **ion** |
 | abdication |  |  | abdicat + **ion** |
 | accusation |  |  | accus + **ation** |
@@ -123,6 +130,12 @@
 | opposition | noun |  | oppos + **ition** |
 | regression | noun |  | regress + **ion** |
 | exposition | noun |  | expos + **ition** |
+| arrogation |  |  | arrogat + **ion** |
+| cumulation |  |  | cumulat + **ion** |
+| exhumation |  |  | exhum + **ation** |
+| floatation |  |  | float + **ation** |
+| permeation |  |  | permeat + **ion** |
+| titivation |  |  | titivat + **ion** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | acclimation |  |  | acclimat + **ion** |
 | alleviation |  |  | alleviat + **ion** |
@@ -206,6 +219,26 @@
 | segregation | noun |  | segregat + **ion** |
 | permutation | noun |  | permut + **ation** |
 | termination | noun |  | termin + **ation** |
+| bombilation |  |  | bombilat + **ion** |
+| castigation |  |  | castigat + **ion** |
+| collimation |  |  | collimat + **ion** |
+| corrugation |  |  | corrugat + **ion** |
+| crenelation |  |  | crenelat + **ion** |
+| crepitation |  |  | crepitat + **ion** |
+| debarkation |  |  | debark + **ation** |
+| delineation |  |  | delineat + **ion** |
+| deprivation |  |  | depriv + **ation** |
+| elucidation |  |  | elucidat + **ion** |
+| embrocation |  |  | embrocat + **ion** |
+| expurgation |  |  | expurgat + **ion** |
+| formulation |  |  | formulat + **ion** |
+| idolisation |  |  | idolis + **ation** |
+| inculcation |  |  | inculcat + **ion** |
+| perennation |  |  | perennat + **ion** |
+| perforation |  |  | perforat + **ion** |
+| personation |  |  | personat + **ion** |
+| protraction |  |  | protract + **ion** |
+| unitisation |  |  | unitis + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | acceleration |  |  | accelerat + **ion** |
 | accumulation |  |  | accumulat + **ion** |
@@ -249,6 +282,32 @@
 | appreciation | noun |  | appreciat + **ion** |
 | cancellation | noun |  | cancell + **ation** |
 | transmission | noun |  | transmiss + **ion** |
+| canonisation |  |  | canonis + **ation** |
+| deracination |  |  | deracinat + **ion** |
+| despoilation |  |  | despoil + **ation** |
+| encrustation |  |  | encrust + **ation** |
+| evisceration |  |  | eviscerat + **ion** |
+| exasperation |  |  | exasperat + **ion** |
+| finalisation |  |  | finalis + **ation** |
+| finalization |  |  | finaliz + **ation** |
+| ingratiation |  |  | ingratiat + **ion** |
+| inosculation |  |  | inosculat + **ion** |
+| insemination |  |  | inseminat + **ion** |
+| inspissation |  |  | inspissat + **ion** |
+| intoxication |  |  | intoxicat + **ion** |
+| invigilation |  |  | invigilat + **ion** |
+| invigoration |  |  | invigorat + **ion** |
+| moralisation |  |  | moralis + **ation** |
+| novelisation |  |  | novelis + **ation** |
+| penalisation |  |  | penalis + **ation** |
+| perpetration |  |  | perpetrat + **ion** |
+| perpetuation |  |  | perpetuat + **ion** |
+| potentiation |  |  | potentiat + **ion** |
+| theorisation |  |  | theoris + **ation** |
+| theorization |  |  | theoriz + **ation** |
+| urbanisation |  |  | urbanis + **ation** |
+| vitalisation |  |  | vitalis + **ation** |
+| vocalisation |  |  | vocalis + **ation** |
 | accommodation |  |  | accommodat + **ion** |
 | hallucination | noun |  | hallucinat + **ion** |
 | collaboration | noun |  | collaborat + **ion** |
@@ -297,6 +356,29 @@
 | magnetisation | noun |  | magnetis + **ation** |
 | serialization | noun |  | serializ + **ation** |
 | expostulation | noun |  | expostul + **ation** |
+| animalisation |  |  | animalis + **ation** |
+| beneficiation |  |  | beneficiat + **ion** |
+| cannulisation |  |  | cannulis + **ation** |
+| carbonisation |  |  | carbonis + **ation** |
+| certification |  |  | certificat + **ion** |
+| decrepitation |  |  | decrepitat + **ion** |
+| disconcertion |  |  | disconcert + **ion** |
+| equilibration |  |  | equilibrat + **ion** |
+| expectoration |  |  | expectorat + **ion** |
+| formalisation |  |  | formalis + **ation** |
+| matriculation |  |  | matriculat + **ion** |
+| perseveration |  |  | perseverat + **ion** |
+| reexamination |  |  | reexamin + **ation** |
+| regurgitation |  |  | regurgitat + **ion** |
+| ruggedisation |  |  | ruggedis + **ation** |
+| serialisation |  |  | serialis + **ation** |
+| socialisation |  |  | socialis + **ation** |
+| stabilisation |  |  | stabilis + **ation** |
+| sterilisation |  |  | sterilis + **ation** |
+| tenderisation |  |  | tenderis + **ation** |
+| verbalisation |  |  | verbalis + **ation** |
+| visualisation |  |  | visualis + **ation** |
+| vulgarisation |  |  | vulgaris + **ation** |
 | administration |  |  | administrat + **ion** |
 | congratulation | noun |  | congratulat + **ion** |
 | tergiversation | noun |  | tergiversat + **ion** |
@@ -312,6 +394,17 @@
 | plagiarisation | noun |  | plagiaris + **ation** |
 | capitalization | noun |  | capitaliz + **ation** |
 | sophistication | noun |  | sophisticat + **ion** |
+| bastardisation |  |  | bastardis + **ation** |
+| depolarisation |  |  | depolaris + **ation** |
+| desalinization |  |  | desaliniz + **ation** |
+| digitalisation |  |  | digitalis + **ation** |
+| fluoridisation |  |  | fluoridis + **ation** |
+| fluoridization |  |  | fluoridiz + **ation** |
+| generalisation |  |  | generalis + **ation** |
+| naturalisation |  |  | naturalis + **ation** |
+| pasteurization |  |  | pasteuriz + **ation** |
+| scandalisation |  |  | scandalis + **ation** |
+| topicalization |  |  | topicaliz + **ation** |
 | synchronisation |  |  | synchronis + **ation** |
 | differentiation | noun |  | differentiat + **ion** |
 | alphabetization | noun |  | alphabetiz + **ation** |
@@ -321,7 +414,21 @@
 | alphabetisation | noun |  | alphabetis + **ation** |
 | mythologization | noun |  | mythologiz + **ation** |
 | nationalisation | noun |  | nationalis + **ation** |
+| catheterisation |  |  | catheteris + **ation** |
+| circularisation |  |  | circularis + **ation** |
+| crystallisation |  |  | crystallis + **ation** |
+| destabilisation |  |  | destabilis + **ation** |
+| diagonalization |  |  | diagonaliz + **ation** |
+| extemporization |  |  | extemporiz + **ation** |
+| hospitalisation |  |  | hospitalis + **ation** |
+| anathematisation |  |  | anathematis + **ation** |
+| collectivisation |  |  | collectivis + **ation** |
+| remilitarisation |  |  | remilitaris + **ation** |
+| sectionalisation |  |  | sectionalis + **ation** |
+| commercialisation |  |  | commercialis + **ation** |
+| individualisation |  |  | individualis + **ation** |
 | professionalization | noun |  | professionaliz + **ation** |
+| internationalisation |  |  | internationalis + **ation** |
 
 ## 证据原文
 

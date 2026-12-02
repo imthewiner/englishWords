@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | sexualize | verb |  | **sexual** + ize |
 | pansexual | adj |  | pan + **sexual** |
 | sexuality | noun |  | **sexual** + ity |
+| sexualise |  |  | **sexual** + ise |
 | homosexual | noun |  | homo + **sexual** |
 | transsexual | noun |  | trans + **sexual** |
 | bisexuality | noun |  | bi + **sexual** + ity |

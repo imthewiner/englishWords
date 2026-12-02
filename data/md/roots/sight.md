@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sights |  |  | **sight** + s |
 | insight | noun |  | in + **sight** |
 | sightly | adj |  | **sight** + ly |
 | oversight | noun |  | over + **sight** |

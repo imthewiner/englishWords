@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| organs |  |  | **organ** + s |
 | organism | noun |  | **organ** + ism |
 | organise | verb |  | **organ** + ise |
 | organist | noun |  | **organ** + ist |

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| praising |  |  | **prais** + ing |
 | praiseful | adj |  | **praise** + ful |
 | overpraise | verb |  | over + **praise** |
 | praiseworthy | adj |  | **praise** + worthy |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | plantal | adj |  | **plant** + al |
 | implant | verb |  | im + **plant** |
 | replant | verb |  | re + **plant** |
+| planting |  |  | **plant** + ing |
 | plantsman | noun |  | **plant** + s + man |
 | unplanted | adj |  | un + **plant** + ed |
 | transplant | verb |  | trans + **plant** |

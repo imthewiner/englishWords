@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | diagonally | adv |  | **diagonal** + ly |
 | diagonalize | verb |  | **diagonal** + ize |
+| diagonalise |  |  | **diagonal** + ise |
 | diagonalisation | noun |  | **diagonal** + isation |
 
 ## 证据原文

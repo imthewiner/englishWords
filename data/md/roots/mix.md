@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | admix |  |  | ad + **mix** |
 | commix | verb |  | com + **mix** |
 | premix | noun |  | pre + **mix** |
+| mixing |  |  | **mix** + ing |
 | unmixed | adj |  | un + **mix** + ed |
 | mixology | noun |  | **mix** + ology |
 | mixologist | noun |  | **mix** + ologist |

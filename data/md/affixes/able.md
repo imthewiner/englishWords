@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（395）
+## 相关单词（407）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,8 @@
 | lovable | adj |  | lov + **able** |
 | pliable | adj |  | pli + **able** |
 | finable | adj |  | fin + **able** |
+| getable |  |  | get + **able** |
+| ratable |  |  | rat + **able** |
 | portable | adj. | 便携的 | port + **able** |
 | bearable | adj |  | bear + **able** |
 | dateable | adj |  | date + **able** |
@@ -88,6 +90,8 @@
 | knowable | adj |  | know + **able** |
 | shakable | adj |  | shak + **able** |
 | suitable | adj |  | suit + **able** |
+| loveable |  |  | love + **able** |
+| vendable |  |  | vend + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -150,6 +154,8 @@
 | refutable | adj |  | refut + **able** |
 | spoilable | adj |  | spoil + **able** |
 | traceable | adj |  | trace + **able** |
+| raiseable |  |  | raise + **able** |
+| referable |  |  | refer + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -252,6 +258,9 @@
 | reformable | adj |  | reform + **able** |
 | resistible | adj |  | resist + **ible** |
 | terminable | adj |  | termin + **able** |
+| admittible |  |  | admitt + **ible** |
+| expandible |  |  | expand + **ible** |
+| travelable |  |  | travel + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -316,6 +325,7 @@
 | correctable | adj |  | correct + **able** |
 | enforceable | adj |  | enforce + **able** |
 | exhaustible | adj |  | exhaust + **ible** |
+| liquifiable |  |  | liquifi + **able** |
 | transferable | adj |  | transfer + **able** |
 | positionable | adj |  | position + **able** |
 | inexpugnable | adj |  | in + expugn + **able** |
@@ -392,6 +402,8 @@
 | transmittable | adj |  | transmitt + **able** |
 | substitutable | noun |  | substitut + **able** |
 | transmissible | adj |  | transmiss + **ible** |
+| transferrable |  |  | transferr + **able** |
+| volatilisable |  |  | volatilis + **able** |
 | accomplishable |  |  | accomplish + **able** |
 | unquestionable | adj |  | un + question + **able** |
 | understandable | adj |  | understand + **able** |

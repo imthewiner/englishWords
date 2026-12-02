@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | parenthood | noun |  | parent + **hood** |
 | personhood | noun |  | person + **hood** |
 | likelihood | noun |  | likeli + **hood** |
+| geezerhood |  |  | geezer + **hood** |
 | peasanthood | noun |  | peasant + **hood** |
 | brotherhood | noun |  | brother + **hood** |
 | bachelorhood | noun |  | bachelor + **hood** |

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | dismissal | noun |  | **dismiss** + al |
+| dismissed |  |  | **dismiss** + ed |
 | dismissive | adj |  | **dismiss** + ive |
 | dismission | noun |  | **dismiss** + ion |
 | dismissible | adj |  | **dismiss** + ible |

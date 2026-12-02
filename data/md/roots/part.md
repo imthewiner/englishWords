@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | party | verb |  | **part** + y |
+| parts |  |  | **part** + s |
 | parting | noun |  | **part** + ing |
 | subpart | noun |  | sub + **part** |
 | forepart | noun |  | fore + **part** |

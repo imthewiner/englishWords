@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | changer | noun |  | **chang** + er |
+| changed |  |  | **chang** + ed |
+| changing |  |  | **chang** + ing |
 | changeful | adj |  | **change** + ful |
 | changeling | noun |  | **change** + ling |
 | changeable | adj |  | **change** + able |

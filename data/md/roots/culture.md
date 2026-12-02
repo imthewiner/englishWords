@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cultured |  |  | **cultur** + ed |
 | viticulture | noun |  | viti + **culture** |
 | aquiculture | noun |  | aqui + **culture** |
 | silviculture | noun |  | silvi + **culture** |

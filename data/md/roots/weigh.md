@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aweigh | adj |  | a + **weigh** |
 | weight | verb |  | **weigh** + t |
 | outweigh | verb |  | out + **weigh** |
+| weighing |  |  | **weigh** + ing |
 | weightlessness | noun |  | **weigh** + t + less + ness |
 
 ## 证据原文

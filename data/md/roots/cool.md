@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cooly |  |  | **cool** + y |
 | coolly | adj |  | **cool** + ly |
 | uncool | adj |  | un + **cool** |
 | coolant | noun |  | **cool** + ant |

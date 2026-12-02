@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | mediator | noun |  | **mediat** + or |
+| mediated |  |  | **mediat** + ed |
 | immediate | adj |  | im + **mediate** |
 | mediation | noun |  | **mediat** + ion |
 | mediateness | noun |  | **mediate** + ness |

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | bargainer | noun |  | **bargain** + er |
+| bargaining |  |  | **bargain** + ing |
 
 ## 证据原文
 

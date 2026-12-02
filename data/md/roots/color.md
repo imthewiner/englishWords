@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| colors |  |  | **color** + s |
 | colored | adj |  | **color** + ed |
 | colorful | adj |  | **color** + ful |
 | tricolor | adj |  | tri + **color** |

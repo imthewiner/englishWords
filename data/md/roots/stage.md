@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| staged |  |  | **stag** + ed |
+| stagey |  |  | **stage** + y |
 | upstage | noun |  | up + **stage** |
 | staging | verb |  | **stag** + ing |
 | forestage | noun |  | fore + **stage** |

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | waster | noun |  | **wast** + er |
+| wasted |  |  | **wast** + ed |
+| wasting |  |  | **wast** + ing |
 | wasteful | adj |  | **waste** + ful |
 
 ## 证据原文

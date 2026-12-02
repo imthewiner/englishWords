@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | handy | noun |  | **hand** + y |
+| hands |  |  | **hand** + s |
 | handed | adj |  | **hand** + ed |
 | unhand | verb |  | un + **hand** |
 | handle | verb |  | **hand** + le |

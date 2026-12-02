@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（2520）
+## 相关单词（2531）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,8 @@
 | nobly | adv |  | nob + **ly** |
 | icily | adv |  | ici + **ly** |
 | laxly | adv |  | lax + **ly** |
+| drily |  |  | dri + **ly** |
+| gelly |  |  | gel + **ly** |
 | kindly | adv |  | kind + **ly** |
 | hardly | adv |  | hard + **ly** |
 | kingly | adj |  | king + **ly** |
@@ -174,6 +176,7 @@
 | rarely | adv |  | rare + **ly** |
 | sanely | adv |  | sane + **ly** |
 | slowly | adv |  | slow + **ly** |
+| pussly |  |  | puss + **ly** |
 | nightly | adj |  | night + **ly** |
 | eagerly | adv |  | eager + **ly** |
 | faintly | adv |  | faint + **ly** |
@@ -1048,6 +1051,7 @@
 | painterly | adj |  | painter + **ly** |
 | selfishly | adv |  | selfish + **ly** |
 | unhappily | adv |  | unhappi + **ly** |
+| screakily |  |  | screaki + **ly** |
 | singularly | adv |  | singular + **ly** |
 | pleasantly | adv |  | pleasant + **ly** |
 | pleasingly | adv |  | pleasing + **ly** |
@@ -1794,6 +1798,8 @@
 | practically | adv |  | practical + **ly** |
 | transiently | adv |  | transient + **ly** |
 | unknowingly | adv |  | unknowing + **ly** |
+| hydraulicly |  |  | hydraulic + **ly** |
+| untypically |  |  | untypical + **ly** |
 | electrically | adv |  | electrical + **ly** |
 | immoderately | adv |  | immoderate + **ly** |
 | thriftlessly | adv |  | thriftless + **ly** |
@@ -2106,6 +2112,7 @@
 | irrelevantly | adv |  | irrelevant + **ly** |
 | subjectively | adv |  | subjective + **ly** |
 | transitively | adv |  | transitive + **ly** |
+| nonlexically |  |  | nonlexical + **ly** |
 | defencelessly | adv |  | defenceless + **ly** |
 | unrighteously | adv |  | unrighteous + **ly** |
 | complainingly | adv |  | complaining + **ly** |
@@ -2319,6 +2326,8 @@
 | insensitively | adv |  | insensitive + **ly** |
 | traditionally | adv |  | traditional + **ly** |
 | unpredictably | adv |  | unpredictab + **ly** |
+| northeasterly |  |  | northeaster + **ly** |
+| precedentedly |  |  | precedented + **ly** |
 | unpropitiously | adv |  | unpropitious + **ly** |
 | reprehensively | adv |  | reprehensive + **ly** |
 | wholeheartedly | adv |  | wholehearted + **ly** |
@@ -2503,6 +2512,7 @@
 | contradictorily | adv |  | contradictori + **ly** |
 | inappropriately | adv |  | inappropriate + **ly** |
 | unceremoniously | adv |  | unceremonious + **ly** |
+| incriminatingly |  |  | incriminating + **ly** |
 | multiplicatively | adv |  | multiplicative + **ly** |
 | noncompetitively | adv |  | noncompetitive + **ly** |
 | meteorologically | adv |  | meteorological + **ly** |
@@ -2533,6 +2543,7 @@
 | counterintuitively | adv |  | counterintuitive + **ly** |
 | disproportionately | adv |  | dis + proportionate + **ly** |
 | unconstitutionally | adv |  | un + constitution + al + **ly** |
+| noncomprehensively |  |  | noncomprehensive + **ly** |
 
 ## 证据原文
 

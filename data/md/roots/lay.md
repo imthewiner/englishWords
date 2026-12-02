@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | relay | verb |  | re + **lay** |
 | mislay | verb |  | mis + **lay** |
 | outlay | noun |  | out + **lay** |
+| laying |  |  | **lay** + ing |
 | overlay | verb |  | over + **lay** |
 | delayer | verb |  | de + **lay** + er |
 | underlay | verb |  | under + **lay** |

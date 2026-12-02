@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | scalic | adj |  | **scal** + ic |
+| scaled |  |  | **scal** + ed |
+| scaley |  |  | **scale** + y |
 | upscale | adj |  | up + **scale** |
 | scalable | adj |  | **scal** + able |
 | downscale | adj |  | down + **scale** |

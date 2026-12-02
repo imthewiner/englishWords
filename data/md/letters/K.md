@@ -58,11 +58,13 @@
 - [key](key.md) — 
 - [keyboard](keyboard.md) — 
 - [keyed](keyed.md) — 
+- [khaki](khaki.root.md) — 
 - [khan](khan.md) — 
 - [kibbutz](kibbutz.md) — 
 - [kibitz](kibitz.md) — 
 - [kick](kick.md) — 
 - [kid](kid.md) — 
+- [kidnap](kidnap.root.md) — 
 - [kieser](kieser.md) — 
 - [kill](kill.md) — 
 - [killer](killer.md) — 

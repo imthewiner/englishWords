@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | suited | adj |  | **suit** + ed |
+| suiting |  |  | **suit** + ing |
 | unsuited | adj |  | un + **suit** + ed |
 | suitable | adj |  | **suit** + able |
 | countersuit | noun |  | counter + **suit** |

@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | distract | v. | 使分心 | dis + **tract** |
 | subtract | v. | 减去 | sub + **tract** |
 | protract | verb |  | pro + **tract** |
+| tractive |  |  | **tract** + ive |
 | attractable | adj |  | at + **tract** + able |
 | contraction | noun |  | con + **tract** + ion |
 | distraction | noun |  | dis + **tract** + ion |

@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（276）
+## 相关单词（283）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -61,6 +61,8 @@
 | atonement | noun |  | atone + **ment** |
 | merriment | noun |  | merri + **ment** |
 | worriment | noun |  | worri + **ment** |
+| alinement |  |  | aline + **ment** |
+| judgement |  |  | judge + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -207,6 +209,9 @@
 | appointment | noun |  | appoint + **ment** |
 | environment | noun |  | environ + **ment** |
 | improvement | noun |  | improve + **ment** |
+| divulgement |  |  | divulge + **ment** |
+| fulfillment |  |  | fulfill + **ment** |
+| reallotment |  |  | reallot + **ment** |
 | imprisonment | noun |  | imprison + **ment** |
 | displacement | noun |  | displace + **ment** |
 | bewilderment | noun |  | bewilder + **ment** |
@@ -249,6 +254,7 @@
 | reassignment | noun |  | re + assign + **ment** |
 | reenlistment | noun |  | re + enlist + **ment** |
 | renouncement | noun |  | renounce + **ment** |
+| prejudgement |  |  | prejudge + **ment** |
 | disengagement | noun |  | dis + engage + **ment** |
 | disembarkment | noun |  | disembark + **ment** |
 | advertisement |  |  | advertise + **ment** |
@@ -274,6 +280,7 @@
 | mismanagement | noun |  | mis + man + age + **ment** |
 | accompaniment |  |  | accompani + **ment** |
 | establishment | noun |  | establish + **ment** |
+| reenforcement |  |  | reenforce + **ment** |
 | accomplishment |  |  | accomplish + **ment** |
 | aggrandizement | noun |  | aggrandize + **ment** |
 | understatement | noun |  | understate + **ment** |

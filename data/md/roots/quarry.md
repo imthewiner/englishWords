@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | quarrier | noun |  | **quarri** + er |
 | quarryman | noun |  | **quarry** + man |
+| quarrying |  |  | **quarry** + ing |
 
 ## 证据原文
 

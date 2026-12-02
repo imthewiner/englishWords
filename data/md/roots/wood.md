@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | woody | noun |  | **wood** + y |
+| woods |  |  | **wood** + s |
 | wooden | adj |  | **wood** + en |
 | wooded | adj |  | **wood** + ed |
 | woodlet | noun |  | **wood** + let |

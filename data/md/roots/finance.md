@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| finances |  |  | **finance** + s |
 | refinance | verb |  | re + **finance** |
 | financial | adj |  | **financ** + ial |
 

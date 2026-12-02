@@ -13,13 +13,14 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（192）
+## 相关单词（215）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | active |  |  | act + **ive** |
 | abusive |  |  | abus + **ive** |
 | stative | noun |  | stat + **ive** |
+| emotive |  |  | emot + **ive** |
 | abortive |  |  | abort + **ive** |
 | eruptive | adj |  | erupt + **ive** |
 | locative | adj |  | locat + **ive** |
@@ -30,6 +31,8 @@
 | inducive | adj |  | induc + **ive** |
 | incitive | adj |  | incit + **ive** |
 | accusive |  |  | accus + **ive** |
+| fixative |  |  | fixat + **ive** |
+| tractive |  |  | tract + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
@@ -52,6 +55,8 @@
 | enhancive | adj |  | enhanc + **ive** |
 | sensitive | noun |  | sens + it + **ive** |
 | educative | adj |  | educat + **ive** |
+| expiative |  |  | expiat + **ive** |
+| irruptive |  |  | irrupt + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -101,6 +106,7 @@
 | disruptive | adj |  | disrupt + **ive** |
 | impressive | adj |  | impress + **ive** |
 | nominative | adj |  | nominat + **ive** |
+| conceptive |  |  | concept + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
@@ -141,6 +147,10 @@
 | denigrative | adj |  | denigrat + **ive** |
 | repudiative | adj |  | repudiat + **ive** |
 | circulative | adj |  | circulat + **ive** |
+| arbitrative |  |  | arbitrat + **ive** |
+| criminative |  |  | criminat + **ive** |
+| inculpative |  |  | inculpat + **ive** |
+| reiterative |  |  | reiterat + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |
@@ -172,6 +182,11 @@
 | emancipative | adj |  | emancipat + **ive** |
 | manipulative | adj |  | manipulat + **ive** |
 | annihilative | adj |  | annihilat + **ive** |
+| amalgamative |  |  | amalgamat + **ive** |
+| excogitative |  |  | excogitat + **ive** |
+| interpretive |  |  | interpret + **ive** |
+| recollective |  |  | recollect + **ive** |
+| recuperative |  |  | recuperat + **ive** |
 | extrospective | adj |  | extrospect + **ive** |
 | retrospective | noun |  | retrospect + **ive** |
 | effectiveness | noun |  | ef + fect + **ive** + ness |
@@ -199,6 +214,11 @@
 | reverberative | adj |  | reverberat + **ive** |
 | agglomerative | adj |  | agglomerat + **ive** |
 | incorporative | adj |  | incorporat + **ive** |
+| counteractive |  |  | counteract + **ive** |
+| dissimulative |  |  | dissimulat + **ive** |
+| reciprocative |  |  | reciprocat + **ive** |
+| recriminative |  |  | recriminat + **ive** |
+| retrogressive |  |  | retrogress + **ive** |
 | aggressiveness | noun |  | ag + gress + **ive** + ness |
 | nonrestrictive | adj |  | non + restrict + **ive** |
 | oppressiveness | noun |  | oppress + **ive** + ness |
@@ -207,7 +227,10 @@
 | nonradioactive | adj |  | non + radio + act + **ive** |
 | administrative |  |  | administrat + **ive** |
 | disintegrative | adj |  | disintegrat + **ive** |
+| discriminative |  |  | discriminat + **ive** |
+| substantiative |  |  | substantiat + **ive** |
 | retrospectively | adv |  | re + tro + spect + **ive** + ly |
+| prognosticative |  |  | prognosticat + **ive** |
 | vasoconstrictive | adj |  | vaso + constrict + **ive** |
 
 ## 证据原文

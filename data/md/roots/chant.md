@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| chanty |  |  | **chant** + y |
 | chanter | noun |  | **chant** + er |
+| chanted |  |  | **chant** + ed |
 | chanting | verb |  | **chant** + ing |
 | chantlike | adj |  | **chant** + like |
 

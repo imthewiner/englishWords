@@ -44,6 +44,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gallic](gallic.md) — 
 - [galvanise](galvanise.root.md) — 
 - [galvanize](galvanize.root.md) — 
+- [gam](gam.root.md) — 
 - [game](game.md) — 
 - [gamesman](gamesman.md) — 
 - [gamete](gamete.md) — 
@@ -61,6 +62,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gape](gape.md) — 
 - [garbage](garbage.md) — 
 - [garbed](garbed.md) — 
+- [garble](garble.root.md) — 
 - [garden](garden.md) — 
 - [garish](garish.md) — 
 - [garment](garment.md) — 
@@ -70,6 +72,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gas](gas.md) — 
 - [gascon](gascon.md) — 
 - [gaseous](gaseous.md) — 
+- [gasify](gasify.root.md) — 
 - [gaso](gaso.root.md) — 
 - [gastr](gastr.md) — 
 - [gastric](gastric.md) — 
@@ -94,6 +97,8 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gaze](gaze.md) — 
 - [gazer](gazer.md) — 
 - [gear](gear.md) — 
+- [geezer](geezer.root.md) — 
+- [gel](gel.root.md) — 
 - [gelatin](gelatin.md) — 
 - [gelatinous](gelatinous.md) — 
 - [geld](geld.md) — 
@@ -132,6 +137,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gentry](gentry.root.md) — 
 - [genuine](genuine.md) — 
 - [geo](geo.md) — 大地；土地
+- [geodesic](geodesic.root.md) — 
 - [geographic](geographic.md) — 
 - [geographical](geographical.md) — 
 - [geography](geography.md) — 
@@ -142,12 +148,14 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [geothermal](geothermal.md) — 
 - [germ](germ.md) — 
 - [germane](germane.md) — 
+- [germicide](germicide.root.md) — 
 - [geronto](geronto.md) — 
 - [gerontology](gerontology.root.md) — 
 - [gerund](gerund.md) — 
 - [gest](gest.root.md) — 
 - [gestation](gestation.md) — 
 - [gestational](gestational.md) — 
+- [gesticulate](gesticulate.root.md) — 
 - [get](get.md) — 
 - [ghetto](ghetto.md) — 
 - [ghost](ghost.md) — 
@@ -158,6 +166,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gibe](gibe.md) — 
 - [gibing](gibing.md) — 
 - [giddy](giddy.root.md) — 
+- [gift](gift.root.md) — 
 - [gild](gild.md) — 
 - [gill](gill.md) — 
 - [gimcrack](gimcrack.md) — 
@@ -172,7 +181,9 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [giver](giver.md) — 
 - [giving](giving.md) — 
 - [glacial](glacial.md) — 
+- [glaciate](glaciate.root.md) — 
 - [glad](glad.md) — 
+- [gladden](gladden.root.md) — 
 - [gladful](gladful.md) — 
 - [gladiator](gladiator.md) — 
 - [gladsome](gladsome.md) — 
@@ -193,7 +204,10 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [glib](glib.md) — 
 - [glide](glide.root.md) — 
 - [glimmer](glimmer.md) — 
+- [glisten](glisten.root.md) — 
+- [glister](glister.root.md) — 
 - [glitter](glitter.md) — 
+- [gloat](gloat.root.md) — 
 - [gloating](gloating.md) — 
 - [global](global.md) — 
 - [globe](globe.md) — 
@@ -212,6 +226,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [glossy](glossy.root.md) — 
 - [glove](glove.md) — 
 - [glow](glow.md) — 
+- [glower](glower.root.md) — 
 - [glowering](glowering.md) — 
 - [glowing](glowing.md) — 
 - [glucose](glucose.md) — 
@@ -227,6 +242,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [glyceride](glyceride.md) — 
 - [glycerin](glycerin.md) — 
 - [glycerine](glycerine.md) — 
+- [glycerol](glycerol.root.md) — 
 - [glyco](glyco.md) — 
 - [glycogen](glycogen.md) — 
 - [glyph](glyph.md) — 
@@ -243,6 +259,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [go](go.md) — 
 - [goal](goal.md) — 
 - [goat](goat.md) — 
+- [gob](gob.root.md) — 
 - [god](god.root.md) — 
 - [godless](godless.md) — 
 - [goer](goer.md) — 
@@ -305,11 +322,13 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [graphic](graphic.md) — 
 - [graphics](graphics.md) — 
 - [graphy](graphy.md) — 
+- [grapple](grapple.root.md) — 
 - [grasp](grasp.root.md) — 
 - [grass](grass.md) — 
 - [grate](grate.md) — 
 - [grateful](grateful.md) — 
 - [gratified](gratified.md) — 
+- [gratify](gratify.root.md) — 
 - [gratifying](gratifying.md) — 
 - [grating](grating.md) — 
 - [gratitude](gratitude.md) — 
@@ -334,6 +353,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [green](green.md) — 
 - [greengrocer](greengrocer.md) — 
 - [greenish](greenish.md) — 
+- [greensick](greensick.root.md) — 
 - [greet](greet.md) — 
 - [gregarious](gregarious.md) — 
 - [gress](gress.md) — 行走；步
@@ -348,13 +368,17 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [grime](grime.root.md) — 
 - [grind](grind.md) — 
 - [grip](grip.md) — 
+- [gripe](gripe.root.md) — 
 - [grist](grist.md) — 
 - [grit](grit.md) — 
+- [grizzle](grizzle.root.md) — 
 - [groan](groan.md) — 
+- [groat](groat.root.md) — 
 - [grocer](grocer.md) — 
 - [groom](groom.md) — 
 - [groomed](groomed.md) — 
 - [groove](groove.root.md) — 
+- [grope](grope.root.md) — 
 - [groping](groping.md) — 
 - [gross](gross.md) — 
 - [grotesque](grotesque.md) — 
@@ -410,12 +434,14 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [guts](guts.md) — 
 - [gutter](gutter.md) — 
 - [guttural](guttural.md) — 
+- [guzzle](guzzle.root.md) — 
 - [gym](gym.md) — 
 - [gymnast](gymnast.md) — 
 - [gymno](gymno.md) — 
 - [gymnosperm](gymnosperm.md) — 
 - [gynaeco](gynaeco.md) — 
 - [gynaecology](gynaecology.root.md) — 
+- [gynandromorph](gynandromorph.root.md) — 
 - [gyneco](gyneco.md) — 
 - [gynecology](gynecology.root.md) — 
 - [gyno](gyno.root.md) — 

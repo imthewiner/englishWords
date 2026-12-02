@@ -9,11 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | strangler | noun |  | **strangl** + er |
+| strangled |  |  | **strangl** + ed |
+| strangles |  |  | **strangle** + s |
+| strangling |  |  | **strangl** + ing |
 
 ## 证据原文
 

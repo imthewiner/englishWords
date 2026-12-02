@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | squanderer | noun |  | **squander** + er |
+| squandered |  |  | **squander** + ed |
+| squandering |  |  | **squander** + ing |
 | squandermania | noun |  | **squander** + mania |
 
 ## 证据原文

@@ -13,7 +13,7 @@
 3. 拉丁 tenēre
 4. 英语 -tain / -tent
 
-## 相关单词（20）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | tension | n. | 紧张；张力 | **tens** + ion |
 | intense | adj |  | in + **tens** + e |
 | tenfold | adj |  | **ten** + fold |
+| tending |  |  | **tend** + ing |
 | intensive | adj |  | in + **tens** + ive |
 | container | noun |  | con + **tain** + er |
 | intensely | adv |  | in + **tens** + e + ly |

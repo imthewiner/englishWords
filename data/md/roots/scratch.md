@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | scratchy | adj |  | **scratch** + y |
 | scratcher | noun |  | **scratch** + er |
+| scratching |  |  | **scratch** + ing |
 
 ## 证据原文
 

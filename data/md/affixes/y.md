@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（487）
+## 相关单词（540）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,11 @@
 | arty | adj |  | art + **y** |
 | awny | adj |  | awn + **y** |
 | navy | noun |  | nav + **y** |
+| bogy |  |  | bog + **y** |
+| fogy |  |  | fog + **y** |
+| gamy |  |  | gam + **y** |
+| pixy |  |  | pix + **y** |
+| tody |  |  | tod + **y** |
 | salty | adj |  | salt + **y** |
 | fishy | adj |  | fish + **y** |
 | heady | adj |  | head + **y** |
@@ -187,6 +192,14 @@
 | weepy | adj |  | weep + **y** |
 | wimpy | adj |  | wimp + **y** |
 | needy | adj |  | need + **y** |
+| cooky |  |  | cook + **y** |
+| cooly |  |  | cool + **y** |
+| hanky |  |  | hank + **y** |
+| kelpy |  |  | kelp + **y** |
+| pokey |  |  | poke + **y** |
+| ropey |  |  | rope + **y** |
+| wally |  |  | wall + **y** |
+| winey |  |  | wine + **y** |
 | brainy | adj |  | brain + **y** |
 | classy | adj |  | class + **y** |
 | crusty | adj |  | crust + **y** |
@@ -342,6 +355,23 @@
 | fleshy | adj |  | flesh + **y** |
 | floury | adj |  | flour + **y** |
 | freaky | adj |  | freak + **y** |
+| armory |  |  | armor + **y** |
+| chanty |  |  | chant + **y** |
+| dowery |  |  | dower + **y** |
+| flakey |  |  | flake + **y** |
+| flunky |  |  | flunk + **y** |
+| goosey |  |  | goose + **y** |
+| mangey |  |  | mange + **y** |
+| mousey |  |  | mouse + **y** |
+| phoney |  |  | phone + **y** |
+| scaley |  |  | scale + **y** |
+| scarey |  |  | scare + **y** |
+| scrimy |  |  | scrim + **y** |
+| sharpy |  |  | sharp + **y** |
+| slatey |  |  | slate + **y** |
+| spacey |  |  | space + **y** |
+| stagey |  |  | stage + **y** |
+| whacky |  |  | whack + **y** |
 | summery | adj |  | summer + **y** |
 | silvery | adj |  | silver + **y** |
 | spidery | adj |  | spider + **y** |
@@ -423,6 +453,11 @@
 | powdery | adj |  | powder + **y** |
 | preachy | adj |  | preach + **y** |
 | thrifty | adj |  | thrift + **y** |
+| choosey |  |  | choose + **y** |
+| diddley |  |  | diddle + **y** |
+| nectary |  |  | nectar + **y** |
+| savoury |  |  | savour + **y** |
+| wintery |  |  | winter + **y** |
 | thundery | adj |  | thunder + **y** |
 | bladdery | adj |  | bladder + **y** |
 | adactyly |  |  | a + dactyl + **y** |
@@ -465,6 +500,7 @@
 | villainy | adj |  | villain + **y** |
 | gluttony | noun |  | glutton + **y** |
 | jealousy | noun |  | jealous + **y** |
+| cryogeny |  |  | cryogen + **y** |
 | diathermy | noun |  | dia + therm + **y** |
 | viscounty | noun |  | viscount + **y** |
 | crotchety | adj |  | crotchet + **y** |
@@ -479,6 +515,12 @@
 | schmaltzy | adj |  | schmaltz + **y** |
 | splintery | adj |  | splint + er + **y** |
 | troponymy | noun |  | tro + p + onym + **y** |
+| anaglyphy |  |  | anaglyph + **y** |
+| androgeny |  |  | androgen + **y** |
+| antiphony |  |  | antiphon + **y** |
+| mediatory |  |  | mediator + **y** |
+| secretory |  |  | secretor + **y** |
+| seigneury |  |  | seigneur + **y** |
 | stationery | noun |  | stationer + **y** |
 | polyploidy | noun |  | polyploid + **y** |
 | sandpapery | adj |  | sandpaper + **y** |
@@ -488,15 +530,26 @@
 | embroidery | noun |  | embroid + er + **y** |
 | holography | noun |  | holo + graph + **y** |
 | presbytery | noun |  | presbyter + **y** |
+| endomorphy |  |  | endomorph + **y** |
+| mesomorphy |  |  | mesomorph + **y** |
+| regulatory |  |  | regulator + **y** |
+| serigraphy |  |  | serigraph + **y** |
 | absolvitory |  |  | absolvitor + **y** |
 | autochthony | noun |  | autochthon + **y** |
+| competitory |  |  | competitor + **y** |
+| homoeopathy |  |  | homoeopath + **y** |
+| inquisitory |  |  | inquisitor + **y** |
+| ironmongery |  |  | ironmonger + **y** |
+| oscillatory |  |  | oscillator + **y** |
 | haberdashery | noun |  | haberdasher + **y** |
 | greengrocery | noun |  | greengrocer + **y** |
 | biogeography | noun |  | bio + geo + graph + **y** |
+| annunciatory |  |  | annunciator + **y** |
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
 | parthenocarpy | noun |  | partheno + carp + **y** |
 | macrencephaly | noun |  | macr + encephal + **y** |
+| interlocutory |  |  | interlocutor + **y** |
 | cinematography | noun |  | cinematograph + **y** |
 | neuropsychology | noun |  | neuro + psych + o + log + **y** |
 | glottochronology | noun |  | glotto + chron + o + log + **y** |

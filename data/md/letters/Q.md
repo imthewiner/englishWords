@@ -62,6 +62,7 @@
 - [queasy](queasy.root.md) — 
 - [queen](queen.md) — 
 - [queer](queer.md) — 
+- [quell](quell.root.md) — 
 - [quench](quench.md) — 
 - [quenchable](quenchable.md) — 
 - [querulous](querulous.md) — 
@@ -82,6 +83,7 @@
 - [quixotic](quixotic.md) — 
 - [quiz](quiz.md) — 
 - [quizzical](quizzical.md) — 
+- [quoit](quoit.root.md) — 
 - [quotable](quotable.md) — 
 - [quotation](quotation.md) — 
 - [quote](quote.md) — 

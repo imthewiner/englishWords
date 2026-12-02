@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [sabbat](sabbat.root.md) — 
 - [saber](saber.md) — 
 - [sac](sac.md) — 
 - [saccharide](saccharide.md) — 
@@ -86,12 +87,14 @@
 - [sanguineous](sanguineous.md) — 
 - [sanit](sanit.stem.md) — 
 - [sanitary](sanitary.md) — 
+- [sanitize](sanitize.root.md) — 
 - [sanity](sanity.md) — 
 - [sap](sap.md) — 
 - [sapid](sapid.md) — 
 - [sapient](sapient.md) — 
 - [sapon](sapon.md) — 
 - [saponified](saponified.md) — 
+- [saponify](saponify.root.md) — 
 - [sapro](sapro.md) — 
 - [sarcastic](sarcastic.md) — 
 - [sarco](sarco.md) — 
@@ -103,6 +106,7 @@
 - [sated](sated.md) — 
 - [satellite](satellite.md) — 
 - [satiable](satiable.md) — 
+- [satiate](satiate.root.md) — 
 - [satiated](satiated.md) — 
 - [satin](satin.md) — 
 - [satire](satire.root.md) — 
@@ -113,6 +117,7 @@
 - [satisfied](satisfied.md) — 
 - [satisfy](satisfy.md) — 
 - [satisfying](satisfying.md) — 
+- [saturate](saturate.root.md) — 
 - [saturated](saturated.md) — 
 - [saturn](saturn.md) — 
 - [satyr](satyr.md) — 
@@ -120,6 +125,7 @@
 - [saucy](saucy.root.md) — 
 - [saunter](saunter.md) — 
 - [savage](savage.md) — 
+- [save](save.root.md) — 
 - [saved](saved.md) — 
 - [saver](saver.md) — 
 - [saving](saving.md) — 
@@ -131,12 +137,14 @@
 - [savoury](savoury.md) — 
 - [saw](saw.md) — 
 - [say](say.md) — 
+- [scad](scad.root.md) — 
 - [scaffold](scaffold.md) — 
 - [scalable](scalable.md) — 
 - [scale](scale.md) — 
 - [scallop](scallop.md) — 
 - [scalp](scalp.md) — 
 - [scandal](scandal.md) — 
+- [scandalise](scandalise.root.md) — 
 - [scandalmonger](scandalmonger.md) — 
 - [scandalous](scandalous.md) — 
 - [scant](scant.md) — 
@@ -147,6 +155,7 @@
 - [scare](scare.md) — 
 - [scarecrow](scarecrow.md) — 
 - [scarf](scarf.md) — 
+- [scathe](scathe.root.md) — 
 - [scathing](scathing.md) — 
 - [scato](scato.md) — 
 - [scatter](scatter.md) — 
@@ -205,6 +214,7 @@
 - [scratcher](scratcher.md) — 
 - [scrawl](scrawl.md) — 
 - [screak](screak.md) — 
+- [screaky](screaky.root.md) — 
 - [screaming](screaming.md) — 
 - [screech](screech.md) — 
 - [screen](screen.md) — 
@@ -212,6 +222,7 @@
 - [screwball](screwball.md) — 
 - [scrib](scrib.md) — 写；刻划
 - [scribe](scribe.md) — 
+- [scrim](scrim.root.md) — 
 - [scrimp](scrimp.md) — 
 - [scrimshank](scrimshank.md) — 
 - [script](script.md) — 
@@ -220,6 +231,7 @@
 - [scruff](scruff.md) — 
 - [scrump](scrump.md) — 
 - [scrumptious](scrumptious.md) — 
+- [scruple](scruple.root.md) — 
 - [scrupulous](scrupulous.md) — 
 - [scrutable](scrutable.md) — 
 - [scrutiny](scrutiny.root.md) — 
@@ -248,17 +260,21 @@
 - [sebaceous](sebaceous.md) — 
 - [secern](secern.md) — 
 - [secession](secession.md) — 
+- [seclude](seclude.root.md) — 
 - [second](second.md) — 
 - [secret](secret.md) — 
 - [secretary](secretary.md) — 
 - [secrete](secrete.root.md) — 
 - [secretion](secretion.md) — 
 - [secretive](secretive.md) — 
+- [secretor](secretor.root.md) — 
 - [sect](sect.md) — 
 - [sectari](sectari.stem.md) — 
 - [sectarian](sectarian.md) — 
+- [sectary](sectary.root.md) — 
 - [section](section.md) — 
 - [sectional](sectional.md) — 
+- [sectionalise](sectionalise.root.md) — 
 - [secular](secular.md) — 
 - [secure](secure.md) — 
 - [secured](secured.md) — 
@@ -279,6 +295,7 @@
 - [seeming](seeming.md) — 
 - [seemly](seemly.md) — 
 - [seen](seen.md) — 
+- [seep](seep.root.md) — 
 - [seer](seer.md) — 
 - [segment](segment.md) — 
 - [segmental](segmental.md) — 
@@ -286,6 +303,7 @@
 - [segregate](segregate.md) — 
 - [segregated](segregated.md) — 
 - [segregation](segregation.md) — 
+- [seigneur](seigneur.root.md) — 
 - [seism](seism.root.md) — 
 - [seismal](seismal.md) — 
 - [seismic](seismic.md) — 
@@ -351,9 +369,11 @@
 - [serene](serene.md) — 
 - [serf](serf.md) — 
 - [serial](serial.md) — 
+- [serialise](serialise.root.md) — 
 - [serialize](serialize.root.md) — 
 - [sericulture](sericulture.root.md) — 
 - [series](series.root.md) — 
+- [serigraph](serigraph.root.md) — 
 - [serious](serious.md) — 
 - [sermon](sermon.md) — 
 - [sero](sero.md) — 
@@ -426,6 +446,7 @@
 - [shared](shared.md) — 
 - [shark](shark.md) — 
 - [sharp](sharp.md) — 
+- [sharpen](sharpen.root.md) — 
 - [sharpened](sharpened.md) — 
 - [sharper](sharper.md) — 
 - [shatter](shatter.md) — 
@@ -443,6 +464,7 @@
 - [sheet](sheet.md) — 
 - [sheik](sheik.md) — 
 - [sheikh](sheikh.md) — 
+- [shekel](shekel.root.md) — 
 - [shelf](shelf.md) — 
 - [shell](shell.md) — 
 - [shelled](shelled.md) — 
@@ -461,6 +483,7 @@
 - [ship](ship.root.md) — 
 - [shipment](shipment.md) — 
 - [shirk](shirk.md) — 
+- [shirr](shirr.root.md) — 
 - [shirt](shirt.md) — 
 - [shit](shit.md) — 
 - [shiver](shiver.md) — 
@@ -502,11 +525,14 @@
 - [shrink](shrink.md) — 
 - [shrinkable](shrinkable.md) — 
 - [shrinking](shrinking.md) — 
+- [shrivel](shrivel.root.md) — 
 - [shroud](shroud.md) — 
 - [shrub](shrub.md) — 
 - [shudder](shudder.md) — 
 - [shuddering](shuddering.md) — 
 - [shuffle](shuffle.md) — 
+- [shun](shun.root.md) — 
+- [shut](shut.root.md) — 
 - [shutter](shutter.md) — 
 - [shuttered](shuttered.md) — 
 - [shy](shy.md) — 
@@ -539,6 +565,8 @@
 - [signed](signed.md) — 
 - [significance](significance.root.md) — 
 - [significant](significant.md) — 
+- [signify](signify.root.md) — 
+- [silence](silence.root.md) — 
 - [silenced](silenced.md) — 
 - [silent](silent.md) — 
 - [silicate](silicate.md) — 
@@ -548,6 +576,7 @@
 - [sill](sill.md) — 
 - [silt](silt.md) — 
 - [silver](silver.md) — 
+- [silverside](silverside.root.md) — 
 - [similar](similar.md) — 
 - [similitude](similitude.md) — 
 - [simper](simper.md) — 
@@ -581,12 +610,14 @@
 - [sit](sit.root.md) — 
 - [site](site.md) — 
 - [sitter](sitter.md) — 
+- [situate](situate.root.md) — 
 - [six](six.md) — 
 - [sixteen](sixteen.md) — 
 - [sixth](sixth.md) — 
 - [size](size.md) — 
 - [sizeable](sizeable.md) — 
 - [sized](sized.md) — 
+- [sizzle](sizzle.root.md) — 
 - [skank](skank.md) — 
 - [skate](skate.md) — 
 - [skateboard](skateboard.md) — 
@@ -599,24 +630,30 @@
 - [sketch](sketch.md) — 
 - [sketchy](sketchy.root.md) — 
 - [skew](skew.md) — 
+- [ski](ski.root.md) — 
 - [skid](skid.md) — 
 - [skilful](skilful.md) — 
 - [skill](skill.md) — 
 - [skilled](skilled.md) — 
 - [skillful](skillful.md) — 
+- [skim](skim.root.md) — 
 - [skimp](skimp.md) — 
 - [skin](skin.md) — 
+- [skinhead](skinhead.root.md) — 
 - [skipper](skipper.md) — 
 - [skirmish](skirmish.md) — 
 - [skirt](skirt.md) — 
 - [skirts](skirts.md) — 
 - [skite](skite.md) — 
 - [skittish](skittish.md) — 
+- [skittle](skittle.root.md) — 
 - [skulk](skulk.md) — 
 - [skull](skull.md) — 
 - [skunk](skunk.md) — 
 - [sky](sky.md) — 
 - [slack](slack.md) — 
+- [slacken](slacken.root.md) — 
+- [slake](slake.root.md) — 
 - [slander](slander.md) — 
 - [slanderous](slanderous.md) — 
 - [slang](slang.md) — 
@@ -625,6 +662,7 @@
 - [slanting](slanting.md) — 
 - [slap](slap.md) — 
 - [slash](slash.md) — 
+- [slate](slate.root.md) — 
 - [slattern](slattern.md) — 
 - [slaught](slaught.md) — 
 - [slaughter](slaughter.md) — 
@@ -639,10 +677,12 @@
 - [sleep](sleep.md) — 
 - [sleeping](sleeping.md) — 
 - [sleepless](sleepless.md) — 
+- [sleepwalk](sleepwalk.root.md) — 
 - [sleepy](sleepy.md) — 
 - [sleet](sleet.md) — 
 - [sleeve](sleeve.md) — 
 - [slender](slender.md) — 
+- [slew](slew.root.md) — 
 - [slick](slick.md) — 
 - [slide](slide.md) — 
 - [slight](slight.md) — 
@@ -674,6 +714,7 @@
 - [sluggish](sluggish.md) — 
 - [sluice](sluice.md) — 
 - [slumber](slumber.md) — 
+- [slur](slur.root.md) — 
 - [slush](slush.md) — 
 - [sluttish](sluttish.md) — 
 - [sly](sly.md) — 
@@ -695,6 +736,7 @@
 - [smith](smith.md) — 
 - [smock](smock.md) — 
 - [smoke](smoke.md) — 
+- [smolder](smolder.root.md) — 
 - [smoldering](smoldering.md) — 
 - [smooth](smooth.md) — 
 - [smoothed](smoothed.md) — 
@@ -703,6 +745,7 @@
 - [smouldering](smouldering.md) — 
 - [smudge](smudge.md) — 
 - [smug](smug.md) — 
+- [smuggle](smuggle.root.md) — 
 - [smutty](smutty.root.md) — 
 - [snail](snail.md) — 
 - [snake](snake.md) — 
@@ -719,15 +762,18 @@
 - [snide](snide.md) — 
 - [sniff](sniff.md) — 
 - [sniffle](sniffle.root.md) — 
+- [snip](snip.root.md) — 
 - [snipe](snipe.md) — 
 - [snips](snips.md) — 
 - [snitch](snitch.md) — 
 - [snivel](snivel.md) — 
 - [snob](snob.root.md) — 
 - [snobbish](snobbish.md) — 
+- [snog](snog.root.md) — 
 - [snoop](snoop.md) — 
 - [snoot](snoot.md) — 
 - [snooty](snooty.root.md) — 
+- [snore](snore.root.md) — 
 - [snort](snort.md) — 
 - [snot](snot.root.md) — 
 - [snow](snow.md) — 
@@ -738,14 +784,17 @@
 - [so](so.md) — 
 - [soak](soak.md) — 
 - [soap](soap.md) — 
+- [soar](soar.root.md) — 
 - [sobbing](sobbing.md) — 
 - [sober](sober.md) — 
 - [sociable](sociable.md) — 
 - [social](social.md) — 
+- [socialise](socialise.root.md) — 
 - [socialist](socialist.root.md) — 
 - [socialize](socialize.root.md) — 
 - [socio](socio.md) — 
 - [sociobiological](sociobiological.md) — 
+- [sociobiology](sociobiology.root.md) — 
 - [socioeconomic](socioeconomic.md) — 
 - [sociolinguistic](sociolinguistic.md) — 
 - [sociological](sociological.md) — 
@@ -770,6 +819,7 @@
 - [solicitor](solicitor.md) — 
 - [solicitous](solicitous.md) — 
 - [solid](solid.md) — 
+- [solidify](solidify.root.md) — 
 - [soliloquy](soliloquy.root.md) — 
 - [solitary](solitary.root.md) — 
 - [solubility](solubility.md) — 
@@ -786,6 +836,7 @@
 - [some](some.root.md) — 
 - [sometime](sometime.md) — 
 - [somnifer](somnifer.md) — 
+- [somniloquy](somniloquy.root.md) — 
 - [somnolent](somnolent.md) — 
 - [son](son.md) — 
 - [song](song.md) — 
@@ -794,13 +845,16 @@
 - [sonnet](sonnet.md) — 
 - [sonography](sonography.md) — 
 - [sonorous](sonorous.md) — 
+- [soon](soon.root.md) — 
 - [soot](soot.md) — 
+- [soothe](soothe.root.md) — 
 - [soothing](soothing.md) — 
 - [sop](sop.md) — 
 - [soph](soph.md) — 有智慧的
 - [sophist](sophist.md) — 
 - [sophisticate](sophisticate.root.md) — 
 - [sophisticated](sophisticated.md) — 
+- [sorcery](sorcery.root.md) — 
 - [sordid](sordid.md) — 
 - [sore](sore.md) — 
 - [sorrow](sorrow.md) — 
@@ -809,6 +863,7 @@
 - [sorter](sorter.md) — 
 - [sot](sot.md) — 
 - [sottish](sottish.md) — 
+- [sough](sough.root.md) — 
 - [sought](sought.md) — 
 - [soul](soul.md) — 
 - [soulful](soulful.md) — 
@@ -841,7 +896,9 @@
 - [span](span.md) — 
 - [spang](spang.md) — 
 - [spangle](spangle.md) — 
+- [spar](spar.root.md) — 
 - [spare](spare.md) — 
+- [sparerib](sparerib.root.md) — 
 - [sparing](sparing.md) — 
 - [spark](spark.md) — 
 - [sparkle](sparkle.md) — 
@@ -853,6 +910,7 @@
 - [spatter](spatter.md) — 
 - [spavin](spavin.md) — 
 - [spawn](spawn.md) — 
+- [spay](spay.root.md) — 
 - [speak](speak.md) — 
 - [speakable](speakable.md) — 
 - [speaker](speaker.md) — 
@@ -877,6 +935,7 @@
 - [spectacular](spectacular.md) — 
 - [spectro](spectro.md) — 
 - [spectrographic](spectrographic.md) — 
+- [spectrometry](spectrometry.root.md) — 
 - [speculative](speculative.md) — 
 - [speech](speech.md) — 
 - [speechless](speechless.md) — 
@@ -900,6 +959,7 @@
 - [spider](spider.md) — 
 - [spike](spike.md) — 
 - [spill](spill.md) — 
+- [spillikin](spillikin.root.md) — 
 - [spin](spin.md) — 
 - [spinal](spinal.md) — 
 - [spindle](spindle.md) — 
@@ -967,14 +1027,17 @@
 - [sprink](sprink.md) — 
 - [sprinkle](sprinkle.md) — 
 - [sprit](sprit.md) — 
+- [sprite](sprite.root.md) — 
 - [spritz](spritz.md) — 
 - [spruce](spruce.md) — 
 - [spunk](spunk.md) — 
 - [spur](spur.md) — 
 - [spurious](spurious.md) — 
 - [spurn](spurn.md) — 
+- [spurt](spurt.root.md) — 
 - [spy](spy.md) — 
 - [squalid](squalid.md) — 
+- [squall](squall.root.md) — 
 - [squander](squander.md) — 
 - [square](square.md) — 
 - [squash](squash.md) — 
@@ -986,6 +1049,7 @@
 - [squeamish](squeamish.md) — 
 - [squeeze](squeeze.root.md) — 
 - [squelch](squelch.md) — 
+- [squinch](squinch.root.md) — 
 - [squint](squint.md) — 
 - [squire](squire.md) — 
 - [squirm](squirm.md) — 
@@ -1026,6 +1090,7 @@
 - [stanch](stanch.md) — 
 - [stand](stand.md) — 
 - [standard](standard.md) — 
+- [standardise](standardise.root.md) — 
 - [standardize](standardize.root.md) — 
 - [stander](stander.md) — 
 - [standing](standing.md) — 
@@ -1035,9 +1100,11 @@
 - [star](star.md) — 
 - [starch](starch.md) — 
 - [stare](stare.md) — 
+- [stargaze](stargaze.root.md) — 
 - [stark](stark.md) — 
 - [start](start.md) — 
 - [starter](starter.md) — 
+- [startle](startle.root.md) — 
 - [startling](startling.md) — 
 - [starve](starve.md) — 
 - [stasis](stasis.md) — 
@@ -1081,9 +1148,11 @@
 - [step](step.root.md) — 
 - [stereo](stereo.md) — 
 - [stereognosis](stereognosis.md) — 
+- [stereoscope](stereoscope.root.md) — 
 - [stereotype](stereotype.root.md) — 
 - [stereotypical](stereotypical.md) — 
 - [sterile](sterile.md) — 
+- [sterilise](sterilise.root.md) — 
 - [sterilised](sterilised.md) — 
 - [sterilize](sterilize.root.md) — 
 - [sterilized](sterilized.md) — 
@@ -1101,6 +1170,7 @@
 - [stick](stick.md) — 
 - [sticky](sticky.root.md) — 
 - [stiff](stiff.md) — 
+- [stiffen](stiffen.root.md) — 
 - [stile](stile.md) — 
 - [still](still.md) — 
 - [stilt](stilt.md) — 
@@ -1120,6 +1190,7 @@
 - [stitched](stitched.md) — 
 - [stochastic](stochastic.md) — 
 - [stock](stock.root.md) — 
+- [stockholding](stockholding.root.md) — 
 - [stocking](stocking.md) — 
 - [stodgy](stodgy.root.md) — 
 - [stoic](stoic.md) — 
@@ -1198,6 +1269,7 @@
 - [strip](strip.md) — 
 - [stripe](stripe.md) — 
 - [striped](striped.md) — 
+- [strive](strive.root.md) — 
 - [stroke](stroke.md) — 
 - [strong](strong.md) — 
 - [strontian](strontian.md) — 
@@ -1222,7 +1294,9 @@
 - [stump](stump.md) — 
 - [stun](stun.root.md) — 
 - [stunning](stunning.md) — 
+- [stunt](stunt.root.md) — 
 - [stunted](stunted.md) — 
+- [stupefy](stupefy.root.md) — 
 - [stupendous](stupendous.md) — 
 - [stupid](stupid.md) — 
 - [stupor](stupor.md) — 
@@ -1231,9 +1305,11 @@
 - [stylar](stylar.md) — 
 - [style](style.root.md) — 
 - [styled](styled.md) — 
+- [stylise](stylise.root.md) — 
 - [stylish](stylish.md) — 
 - [stylist](stylist.md) — 
 - [stylistic](stylistic.md) — 
+- [stylize](stylize.root.md) — 
 - [styrene](styrene.md) — 
 - [suave](suave.md) — 
 - [sub](sub.root.md) — 
@@ -1245,9 +1321,13 @@
 - [subdued](subdued.md) — 
 - [subject](subject.md) — 
 - [subjective](subjective.md) — 
+- [subjoin](subjoin.root.md) — 
 - [subjugate](subjugate.root.md) — 
+- [sublimate](sublimate.root.md) — 
 - [sublime](sublime.md) — 
 - [submarine](submarine.md) — 
+- [submerge](submerge.root.md) — 
+- [submerse](submerse.root.md) — 
 - [submersible](submersible.md) — 
 - [submissive](submissive.md) — 
 - [submit](submit.md) — 
@@ -1255,9 +1335,12 @@
 - [subordinate](subordinate.md) — 
 - [subordination](subordination.md) — 
 - [suborn](suborn.md) — 
+- [subscribe](subscribe.root.md) — 
 - [subsequent](subsequent.md) — 
 - [subservient](subservient.md) — 
+- [subside](subside.root.md) — 
 - [subsidize](subsidize.root.md) — 
+- [subsidy](subsidy.root.md) — 
 - [subsist](subsist.md) — 
 - [substantial](substantial.md) — 
 - [substantiate](substantiate.md) — 
@@ -1265,8 +1348,11 @@
 - [substitute](substitute.root.md) — 
 - [subtle](subtle.md) — 
 - [subtract](subtract.md) — 
+- [subtropic](subtropic.root.md) — 
 - [suburb](suburb.md) — 
 - [suburban](suburban.md) — 
+- [suburbanise](suburbanise.root.md) — 
+- [suburbanize](suburbanize.root.md) — 
 - [suburbi](suburbi.stem.md) — 
 - [subversion](subversion.md) — 
 - [subversive](subversive.md) — 
@@ -1291,6 +1377,7 @@
 - [sufficiency](sufficiency.md) — 
 - [sufficient](sufficient.md) — 
 - [suffix](suffix.md) — 
+- [suffocate](suffocate.root.md) — 
 - [suffrage](suffrage.root.md) — 
 - [suffuse](suffuse.root.md) — 
 - [sugar](sugar.md) — 
@@ -1315,6 +1402,8 @@
 - [summary](summary.root.md) — 
 - [summation](summation.md) — 
 - [summer](summer.md) — 
+- [summercater](summercater.root.md) — 
+- [summery](summery.root.md) — 
 - [summon](summon.md) — 
 - [sumptuous](sumptuous.md) — 
 - [sun](sun.md) — 
@@ -1324,9 +1413,11 @@
 - [sunny](sunny.root.md) — 
 - [super](super.root.md) — 
 - [superb](superb.md) — 
+- [supercharge](supercharge.root.md) — 
 - [supercilious](supercilious.md) — 
 - [superficial](superficial.md) — 
 - [superfluous](superfluous.md) — 
+- [superimpose](superimpose.root.md) — 
 - [superlative](superlative.md) — 
 - [supermarket](supermarket.md) — 
 - [supernatural](supernatural.md) — 
@@ -1365,8 +1456,10 @@
 - [surgery](surgery.md) — 
 - [surgical](surgical.md) — 
 - [surly](surly.root.md) — 
+- [surmise](surmise.root.md) — 
 - [surmount](surmount.md) — 
 - [surmountable](surmountable.md) — 
+- [surpass](surpass.root.md) — 
 - [surpassable](surpassable.md) — 
 - [surpassed](surpassed.md) — 
 - [surpassing](surpassing.md) — 
@@ -1377,10 +1470,13 @@
 - [surrect](surrect.md) — 
 - [surrender](surrender.md) — 
 - [surreptitious](surreptitious.md) — 
+- [surround](surround.root.md) — 
 - [survey](survey.md) — 
 - [survival](survival.md) — 
+- [survive](survive.root.md) — 
 - [susceptibility](susceptibility.md) — 
 - [susceptible](susceptible.md) — 
+- [suspect](suspect.root.md) — 
 - [suspected](suspected.md) — 
 - [suspecting](suspecting.md) — 
 - [suspend](suspend.md) — 
@@ -1406,6 +1502,7 @@
 - [sweeper](sweeper.md) — 
 - [sweeping](sweeping.md) — 
 - [sweet](sweet.md) — 
+- [sweetbread](sweetbread.root.md) — 
 - [sweeten](sweeten.md) — 
 - [sweetened](sweetened.md) — 
 - [swell](swell.md) — 
@@ -1423,6 +1520,7 @@
 - [swipe](swipe.md) — 
 - [swish](swish.md) — 
 - [switch](switch.md) — 
+- [swoon](swoon.root.md) — 
 - [sword](sword.md) — 
 - [swordsman](swordsman.md) — 
 - [sworn](sworn.md) — 
@@ -1444,6 +1542,7 @@
 - [sympathising](sympathising.md) — 
 - [sympathizing](sympathizing.md) — 
 - [sympathy](sympathy.root.md) — 
+- [symphony](symphony.root.md) — 
 - [symptom](symptom.md) — 
 - [symptomatic](symptomatic.md) — 
 - [syn](syn.root.md) — 

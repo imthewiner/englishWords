@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| illuminated |  |  | **illuminat** + ed |
 | illumination | noun |  | **illuminat** + ion |
 | illuminating | adj |  | **illuminat** + ing |
 

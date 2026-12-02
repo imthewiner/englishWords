@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | investigation | noun |  | **investigat** + ion |
 | investigatory | adj |  | **investigat** + ory |
 | investigative | adj |  | **investigat** + ive |
+| investigating |  |  | **investigat** + ing |
 
 ## 证据原文
 

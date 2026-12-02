@@ -13,13 +13,21 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（315）
+## 相关单词（443）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| betise |  |  | bet + **ise** |
 | poetize | verb |  | poet + **ize** |
 | agonize |  |  | agon + **ize** |
 | stylize | verb |  | styl + **ize** |
+| agonise |  |  | agon + **ise** |
+| animise |  |  | anim + **ise** |
+| animize |  |  | anim + **ize** |
+| anodise |  |  | anod + **ise** |
+| ebonise |  |  | ebon + **ise** |
+| elegise |  |  | eleg + **ise** |
+| oxidise |  |  | oxid + **ise** |
 | localize | verb |  | local + **ize** |
 | idealize | verb |  | ideal + **ize** |
 | solarize | verb |  | solar + **ize** |
@@ -53,6 +61,25 @@
 | energize | verb |  | energ + **ize** |
 | energise | verb |  | energ + **ise** |
 | colorize | verb |  | color + **ize** |
+| amortise |  |  | amort + **ise** |
+| avianise |  |  | avian + **ise** |
+| botanise |  |  | botan + **ise** |
+| caponise |  |  | capon + **ise** |
+| colonise |  |  | colon + **ise** |
+| deputise |  |  | deput + **ise** |
+| digitise |  |  | digit + **ise** |
+| eulogize |  |  | eulog + **ize** |
+| focalise |  |  | focal + **ise** |
+| idealise |  |  | ideal + **ise** |
+| maximise |  |  | maxim + **ise** |
+| melodise |  |  | melod + **ise** |
+| memorise |  |  | memor + **ise** |
+| memorize |  |  | memor + **ize** |
+| minimise |  |  | minim + **ise** |
+| motorise |  |  | motor + **ise** |
+| nasalise |  |  | nasal + **ise** |
+| sanitise |  |  | sanit + **ise** |
+| solarise |  |  | solar + **ise** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -146,6 +173,38 @@
 | randomise | verb |  | random + **ise** |
 | vulgarize | verb |  | vulgar + **ize** |
 | communise | verb |  | commun + **ise** |
+| alchemize |  |  | alchem + **ize** |
+| analogise |  |  | analog + **ise** |
+| anatomise |  |  | anatom + **ise** |
+| authorise |  |  | author + **ise** |
+| carnalise |  |  | carnal + **ise** |
+| cauterise |  |  | cauter + **ise** |
+| customise |  |  | custom + **ise** |
+| economise |  |  | econom + **ise** |
+| empathise |  |  | empath + **ise** |
+| empathize |  |  | empath + **ize** |
+| epitomise |  |  | epitom + **ise** |
+| factorise |  |  | factor + **ise** |
+| fossilise |  |  | fossil + **ise** |
+| ghettoise |  |  | ghetto + **ise** |
+| hygienise |  |  | hygien + **ise** |
+| hygienize |  |  | hygien + **ize** |
+| isomerise |  |  | isomer + **ise** |
+| labialise |  |  | labial + **ise** |
+| marbleise |  |  | marble + **ise** |
+| mercerise |  |  | mercer + **ise** |
+| modernise |  |  | modern + **ise** |
+| mythicise |  |  | mythic + **ise** |
+| pauperise |  |  | pauper + **ise** |
+| powderise |  |  | powder + **ise** |
+| sexualise |  |  | sexual + **ise** |
+| shamanise |  |  | shaman + **ise** |
+| sorcerise |  |  | sorcer + **ise** |
+| sorcerize |  |  | sorcer + **ize** |
+| spiritise |  |  | spirit + **ise** |
+| subsidise |  |  | subsid + **ise** |
+| summerise |  |  | summer + **ise** |
+| symbolise |  |  | symbol + **ise** |
 | burglarize | verb |  | burglar + **ize** |
 | polemicize | verb |  | polemic + **ize** |
 | decolorize | verb |  | de + color + **ize** |
@@ -236,6 +295,31 @@
 | moisturize | verb |  | moistur + **ize** |
 | naturalize | verb |  | natural + **ize** |
 | pressurise | verb |  | pressur + **ise** |
+| alcoholise |  |  | alcohol + **ise** |
+| apostatise |  |  | apostat + **ise** |
+| autotomise |  |  | autotom + **ise** |
+| bestialise |  |  | bestial + **ise** |
+| burglarise |  |  | burglar + **ise** |
+| capitalise |  |  | capital + **ise** |
+| caramelise |  |  | caramel + **ise** |
+| crystalise |  |  | crystal + **ise** |
+| crystalize |  |  | crystal + **ize** |
+| eternalise |  |  | eternal + **ise** |
+| homogenise |  |  | homogen + **ise** |
+| homologise |  |  | homolog + **ise** |
+| homologize |  |  | homolog + **ize** |
+| initialise |  |  | initial + **ise** |
+| lexicalise |  |  | lexical + **ise** |
+| lysogenize |  |  | lysogen + **ize** |
+| macadamise |  |  | macadam + **ise** |
+| monopolise |  |  | monopol + **ise** |
+| politicise |  |  | politic + **ise** |
+| rhapsodise |  |  | rhapsod + **ise** |
+| secularise |  |  | secular + **ise** |
+| symphonise |  |  | symphon + **ise** |
+| symphonize |  |  | symphon + **ize** |
+| tabularise |  |  | tabular + **ise** |
+| theologise |  |  | theolog + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | exteriorize | verb |  | exterior + **ize** |
 | communalize | verb |  | communal + **ize** |
@@ -287,6 +371,26 @@
 | etymologise | verb |  | etymolog + **ise** |
 | soliloquise | verb |  | soliloqu + **ise** |
 | criminalise | verb |  | criminal + **ise** |
+| anthologise |  |  | antholog + **ise** |
+| cannibalize |  |  | cannibal + **ize** |
+| diagonalise |  |  | diagonal + **ise** |
+| dichotomise |  |  | dichotom + **ise** |
+| extemporise |  |  | extempor + **ise** |
+| externalise |  |  | external + **ise** |
+| formularize |  |  | formular + **ize** |
+| fragmentise |  |  | fragment + **ise** |
+| glycerolise |  |  | glycerol + **ise** |
+| glycerolize |  |  | glycerol + **ize** |
+| gourmandize |  |  | gourmand + **ize** |
+| hyperbolise |  |  | hyperbol + **ise** |
+| interiorise |  |  | interior + **ise** |
+| miniaturise |  |  | miniatur + **ise** |
+| monologuise |  |  | monologu + **ise** |
+| mythologise |  |  | mytholog + **ise** |
+| nitrogenise |  |  | nitrogen + **ise** |
+| proselytise |  |  | proselyt + **ise** |
+| telepathise |  |  | telepath + **ise** |
+| vasectomise |  |  | vasectom + **ise** |
 | sectionalize | verb |  | sectional + **ize** |
 | diphthongize | verb |  | diphthong + **ize** |
 | porcelainize | verb |  | porcelain + **ize** |
@@ -307,6 +411,20 @@
 | phlebotomize | verb |  | phlebotom + **ize** |
 | transitivize | verb |  | transitiv + **ize** |
 | philosophize | verb |  | philosoph + **ize** |
+| chronologise |  |  | chronolog + **ise** |
+| containerise |  |  | container + **ise** |
+| copolymerise |  |  | copolymer + **ise** |
+| diphthongise |  |  | diphthong + **ise** |
+| fictionalise |  |  | fictional + **ise** |
+| legitimatise |  |  | legitimat + **ise** |
+| philosophise |  |  | philosoph + **ise** |
+| phlebotomise |  |  | phlebotom + **ise** |
+| polychromise |  |  | polychrom + **ise** |
+| polychromize |  |  | polychrom + **ize** |
+| reflectorise |  |  | reflector + **ise** |
+| sentimentise |  |  | sentiment + **ise** |
+| sentimentize |  |  | sentiment + **ize** |
+| transitivise |  |  | transitiv + **ise** |
 | occidentalize | verb |  | occidental + **ize** |
 | antisepticize | verb |  | antiseptic + **ize** |
 | immaterialize | verb |  | immaterial + **ize** |
@@ -322,15 +440,25 @@
 | denationalize | verb |  | de + nation + al + **ize** |
 | depersonalize | verb |  | de + person + al + **ize** |
 | individualize | verb |  | individual + **ize** |
+| conceptualise |  |  | conceptual + **ise** |
+| immaterialise |  |  | immaterial + **ise** |
+| occidentalise |  |  | occidental + **ise** |
+| particularise |  |  | particular + **ise** |
 | territorialize | verb |  | territorial + **ize** |
 | sentimentalize | verb |  | sentimental + **ize** |
 | intransitivize | verb |  | intransitiv + **ize** |
+| intransitivise |  |  | intransitiv + **ise** |
+| sentimentalise |  |  | sentimental + **ise** |
 | conventionalize | verb |  | conventional + **ize** |
+| professionalise |  |  | professional + **ise** |
 | unsubstantialize | verb |  | unsubstantial + **ize** |
 | anthropomorphize | verb |  | anthropo + morph + **ize** |
 | compartmentalize | verb |  | compartment + al + **ize** |
 | institutionalize | verb |  | institution + al + **ize** |
 | internationalize | verb |  | inter + nation + al + **ize** |
+| hypophysectomise |  |  | hypophysectom + **ise** |
+| institutionalise |  |  | institutional + **ise** |
+| unsubstantialise |  |  | unsubstantial + **ise** |
 | constitutionalize | verb |  | constitution + al + **ize** |
 
 ## 证据原文

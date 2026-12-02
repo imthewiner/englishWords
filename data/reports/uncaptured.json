@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-02 13:49:11",
+  "generated_at": "2026-12-02 14:00:07",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 21126,
-  "candidates": 47125,
+  "words_published": 23676,
+  "candidates": 44575,
   "categories": {
-    "no_etymology": 13063,
+    "no_etymology": 10513,
     "etymology_junk": 2867,
-    "no_morpheme": 197,
-    "structure_fail": 4258,
+    "no_morpheme": 192,
+    "structure_fail": 4259,
     "dp_only": 26449
   },
-  "coverage_pct": 30.95,
+  "coverage_pct": 34.69,
   "sub": {
     "dp_only": {
-      "dp_residue": 19506,
-      "dp_zero_struct_fail": 5364,
+      "dp_residue": 19315,
+      "dp_zero_struct_fail": 5551,
       "compound_policy": 536,
-      "dp_zero_struct_pass": 525,
-      "dp_zero_no_root": 518
+      "dp_zero_struct_pass": 533,
+      "dp_zero_no_root": 514
     },
     "no_etymology": {
-      "empty_etymology": 13063
+      "empty_etymology": 10513
     },
     "etymology_junk": {
-      "dp_no_usable_split": 1473,
-      "dp_all_parts": 1394
+      "dp_no_usable_split": 1436,
+      "dp_all_parts": 1431
     },
     "no_morpheme": {
-      "compose": 165,
+      "compose": 160,
       "template": 32
     },
     "no_morpheme_missing": {
-      "1": 193,
+      "1": 188,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3965,
+    "复合型（政策：不进 words）": 3966,
     "无 root": 280,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3965,
+    "复合型（政策：不进 words）": 3966,
     "无 root": 280,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2
@@ -237,7 +237,7 @@
       "backroom"
     ],
     "template_count": 0,
-    "compose_count": 291
+    "compose_count": 295
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -330,9 +330,9 @@
     ]
   },
   "accounting": {
-    "five_categories": 46834,
-    "publishable_not_published": 291,
+    "five_categories": 44280,
+    "publishable_not_published": 295,
     "unaccounted": 0
   },
-  "elapsed_sec": 10.6
+  "elapsed_sec": 7.4
 }

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reassemble | verb |  | re + **assemble** |
 | assemblage | noun |  | **assembl** + age |
+| assembling |  |  | **assembl** + ing |
 | disassemble | verb |  | dis + **assemble** |
 | preassemble | verb |  | pre + **assemble** |
 

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | piper | noun |  | **pip** + er |
 | pipage | noun |  | **pip** + age |
+| piping |  |  | **pip** + ing |
 | pipeful | noun |  | **pipe** + ful |
 | pipette | noun |  | **pip** + ette |
 

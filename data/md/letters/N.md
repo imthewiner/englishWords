@@ -31,6 +31,7 @@
 ## 以该字母开头的词根
 
 - [nacre](nacre.md) — 
+- [nag](nag.root.md) — 
 - [nail](nail.md) — 
 - [naive](naive.md) — 
 - [naked](naked.md) — 
@@ -40,6 +41,7 @@
 - [nano](nano.root.md) — 
 - [nap](nap.md) — 
 - [narcissist](narcissist.md) — 
+- [narcotize](narcotize.root.md) — 
 - [nard](nard.md) — 
 - [narrow](narrow.md) — 
 - [nasal](nasal.md) — 
@@ -63,11 +65,13 @@
 - [natural](natural.md) — 
 - [naturalise](naturalise.md) — 
 - [naturalised](naturalised.md) — 
+- [naturalize](naturalize.root.md) — 
 - [naturalized](naturalized.md) — 
 - [nature](nature.md) — 
 - [naught](naught.md) — 
 - [naughty](naughty.root.md) — 
 - [nausea](nausea.root.md) — 
+- [nauseate](nauseate.root.md) — 
 - [nauseating](nauseating.md) — 
 - [nautic](nautic.md) — 
 - [nautical](nautical.md) — 
@@ -121,6 +125,7 @@
 - [ness](ness.root.md) — 
 - [nesse](nesse.md) — 
 - [nest](nest.md) — 
+- [nestle](nestle.root.md) — 
 - [net](net.md) — 
 - [nether](nether.md) — 
 - [nettle](nettle.md) — 
@@ -132,6 +137,8 @@
 - [neuropathy](neuropathy.md) — 
 - [neurotic](neurotic.md) — 
 - [neutral](neutral.md) — 
+- [neutralise](neutralise.root.md) — 
+- [neutralize](neutralize.root.md) — 
 - [neutrino](neutrino.md) — 
 - [neutron](neutron.md) — 
 - [never](never.md) — 
@@ -156,7 +163,9 @@
 - [nim](nim.root.md) — 
 - [nimble](nimble.root.md) — 
 - [nine](nine.md) — 
+- [ninepin](ninepin.root.md) — 
 - [nineteen](nineteen.md) — 
+- [nip](nip.root.md) — 
 - [nit](nit.md) — 
 - [nitrogen](nitrogen.md) — 
 - [no](no.md) — 
@@ -165,6 +174,7 @@
 - [nocti](nocti.root.md) — 
 - [nocturnal](nocturnal.md) — 
 - [nocuous](nocuous.md) — 
+- [nod](nod.root.md) — 
 - [node](node.root.md) — 
 - [nodule](nodule.root.md) — 
 - [nog](nog.md) — 
@@ -184,7 +194,9 @@
 - [nona](nona.md) — 
 - [nonchalant](nonchalant.md) — 
 - [noncompetitive](noncompetitive.md) — 
+- [noncomprehensive](noncomprehensive.root.md) — 
 - [none](none.md) — 
+- [nonlexical](nonlexical.root.md) — 
 - [nonpartisan](nonpartisan.md) — 
 - [nonsensical](nonsensical.md) — 
 - [nook](nook.md) — 
@@ -197,6 +209,7 @@
 - [normative](normative.md) — 
 - [north](north.md) — 
 - [northeast](northeast.md) — 
+- [northeaster](northeaster.root.md) — 
 - [northeastward](northeastward.md) — 
 - [norther](norther.md) — 
 - [northern](northern.md) — 
@@ -221,6 +234,7 @@
 - [nourished](nourished.md) — 
 - [nourishment](nourishment.md) — 
 - [novel](novel.md) — 
+- [novelise](novelise.root.md) — 
 - [now](now.md) — 
 - [noxious](noxious.md) — 
 - [nub](nub.root.md) — 
@@ -231,6 +245,7 @@
 - [nucleus](nucleus.md) — 
 - [nude](nude.md) — 
 - [null](null.md) — 
+- [nullify](nullify.root.md) — 
 - [numb](numb.md) — 
 - [number](number.md) — 
 - [numberable](numberable.md) — 
@@ -252,6 +267,8 @@
 - [nutritional](nutritional.md) — 
 - [nutritious](nutritious.md) — 
 - [nutritive](nutritive.md) — 
+- [nylon](nylon.root.md) — 
 - [nym](nym.md) — 
 - [nymph](nymph.md) — 
 - [nympho](nympho.md) — 
+- [nymphomaniac](nymphomaniac.root.md) — 

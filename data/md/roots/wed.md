@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| wedded |  |  | **wedd** + ed |
 | wedlock | noun |  | **wed** + lock |
 | wedding | noun |  | **wedd** + ing |
 | newlywed | noun |  | new + ly + **wed** |

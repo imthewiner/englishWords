@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | employee | noun |  | **employ** + ee |
 | employer | noun |  | **employ** + er |
+| employed |  |  | **employ** + ed |
 | employable | noun |  | **employ** + able |
 | unemployable | adj |  | un + **employ** + able |
 

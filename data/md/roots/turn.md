@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | turner | noun |  | **turn** + er |
 | upturn | noun |  | up + **turn** |
 | return | verb |  | re + **turn** |
+| turned |  |  | **turn** + ed |
 | turnery | noun |  | **turn** + ery |
 | turning |  |  | **turn** + ing |
 | overturn | noun |  | over + **turn** |

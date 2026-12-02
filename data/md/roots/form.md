@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（38）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | reform | v./n. | 改革 | re + **form** |
 | formal | adj. | 正式的 | **form** + al |
 | biform | adj |  | bi + **form** |
+| formed |  |  | **form** + ed |
 | formula | n. | 公式；配方 | **form** + ula |
 | aliform | adj |  | al + i + **form** |
 | perform | verb |  | per + **form** |

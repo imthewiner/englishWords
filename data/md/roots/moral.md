@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| morals |  |  | **moral** + s |
 | morally | adv |  | **moral** + ly |
 | moralise | verb |  | **moral** + ise |
 | moralize | verb |  | **moral** + ize |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | outbid | verb |  | out + **bid** |
 | bidder | noun |  | **bidd** + er |
 | overbid | verb |  | over + **bid** |
+| bidding |  |  | **bidd** + ing |
 | underbid | verb |  | under + **bid** |
 
 ## 证据原文

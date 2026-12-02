@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | regulation | noun |  | **regulat** + ion |
 | regulative | adj |  | **regulat** + ive |
+| regulating |  |  | **regulat** + ing |
 
 ## 证据原文
 

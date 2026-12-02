@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| cauterise |  |  | **cauter** + ise |
 | cryocautery | noun |  | cryo + **cautery** |
 | thermocautery | noun |  | thermo + **cautery** |
 | electrocautery | noun |  | electro + **cautery** |

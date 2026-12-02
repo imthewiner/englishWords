@@ -9,10 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| guided |  |  | **guid** + ed |
+| guiding |  |  | **guid** + ing |
 | misguide | verb |  | mis + **guide** |
 | guidance | noun |  | **guid** + ance |
 

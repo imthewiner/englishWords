@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | participation | noun |  | **participat** + ion |
 | participatory | adj |  | **participat** + ory |
+| participating |  |  | **participat** + ing |
 
 ## 证据原文
 

@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| lowest |  |  | low + **est** |
 | longest | adj |  | long + **est** |
 | nighest | adj |  | nigh + **est** |
+| dearest |  |  | dear + **est** |
+| slowest |  |  | slow + **est** |
+| soonest |  |  | soon + **est** |
 
 ## 证据原文
 

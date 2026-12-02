@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（362）
+## 相关单词（428）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | cubic | adj |  | cub + **ic** |
 | conic | adj |  | con + **ic** |
 | lyric | adj |  | lyr + **ic** |
+| ceric |  |  | cer + **ic** |
 | biotic | noun |  | bio + t + **ic** |
 | bionic | adj |  | bio + n + **ic** |
 | bromic | adj |  | brom + **ic** |
@@ -45,6 +46,8 @@
 | cyclic | noun |  | cycl + **ic** |
 | gnomic | adj |  | gnom + **ic** |
 | scalic | adj |  | scal + **ic** |
+| enatic |  |  | enat + **ic** |
+| entric |  |  | entr + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -74,6 +77,7 @@
 | centric | adj |  | centr + **ic** |
 | miasmic | adj |  | miasm + **ic** |
 | barytic | adj |  | baryt + **ic** |
+| rhombic |  |  | rhomb + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
 | heraldic | adj |  | herald + **ic** |
@@ -109,6 +113,13 @@
 | exogamic | adj |  | exogam + **ic** |
 | microbic | adj |  | microb + **ic** |
 | systemic | adj |  | system + **ic** |
+| amnionic |  |  | amnion + **ic** |
+| argentic |  |  | argent + **ic** |
+| bistroic |  |  | bistro + **ic** |
+| chiasmic |  |  | chiasm + **ic** |
+| extropic |  |  | extrop + **ic** |
+| sabbatic |  |  | sabbat + **ic** |
+| tyrannic |  |  | tyrann + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -147,6 +158,15 @@
 | alcoholic | noun |  | alcohol + **ic** |
 | algebraic | adj |  | algebra + **ic** |
 | ballistic | adj |  | ballist + **ic** |
+| autogamic |  |  | autogam + **ic** |
+| caffeinic |  |  | caffein + **ic** |
+| czaristic |  |  | czarist + **ic** |
+| etiologic |  |  | etiolog + **ic** |
+| homologic |  |  | homolog + **ic** |
+| ideologic |  |  | ideolog + **ic** |
+| metameric |  |  | metamer + **ic** |
+| monogynic |  |  | monogyn + **ic** |
+| tsaristic |  |  | tsarist + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | synchronic | adj |  | syn + chron + **ic** |
@@ -229,6 +249,21 @@
 | concentric | adj |  | con + centr + **ic** |
 | holophytic | adj |  | holophyt + **ic** |
 | linguistic | adj |  | linguist + **ic** |
+| anisogamic |  |  | anisogam + **ic** |
+| ascosporic |  |  | ascospor + **ic** |
+| astronomic |  |  | astronom + **ic** |
+| autophytic |  |  | autophyt + **ic** |
+| bacchantic |  |  | bacchant + **ic** |
+| biographic |  |  | biograph + **ic** |
+| carbonylic |  |  | carbonyl + **ic** |
+| carboxylic |  |  | carboxyl + **ic** |
+| cosmologic |  |  | cosmolog + **ic** |
+| cyanogenic |  |  | cyanogen + **ic** |
+| genealogic |  |  | genealog + **ic** |
+| mythologic |  |  | mytholog + **ic** |
+| phonologic |  |  | phonolog + **ic** |
+| tautologic |  |  | tautolog + **ic** |
+| thermionic |  |  | thermion + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | catechistic | adj |  | catechist + **ic** |
@@ -285,6 +320,20 @@
 | philosophic | adj |  | philosoph + **ic** |
 | prokaryotic | adj |  | prokaryot + **ic** |
 | socialistic | adj |  | socialist + **ic** |
+| anemometric |  |  | anemometr + **ic** |
+| angiocarpic |  |  | angiocarp + **ic** |
+| arthromeric |  |  | arthromer + **ic** |
+| astronautic |  |  | astronaut + **ic** |
+| cardiologic |  |  | cardiolog + **ic** |
+| cryptologic |  |  | cryptolog + **ic** |
+| hematologic |  |  | hematolog + **ic** |
+| heterologic |  |  | heterolog + **ic** |
+| ideographic |  |  | ideograph + **ic** |
+| immunologic |  |  | immunolog + **ic** |
+| monochromic |  |  | monochrom + **ic** |
+| phonogramic |  |  | phonogram + **ic** |
+| topographic |  |  | topograph + **ic** |
+| xerographic |  |  | xerograph + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
 | journalistic | adj |  | journalist + **ic** |
 | militaristic | adj |  | militarist + **ic** |
@@ -329,6 +378,13 @@
 | radiographic | adj |  | radiograph + **ic** |
 | arthrosporic | adj |  | arthrospor + **ic** |
 | autochthonic | adj |  | autochthon + **ic** |
+| anemographic |  |  | anemograph + **ic** |
+| anencephalic |  |  | anencephal + **ic** |
+| anisogametic |  |  | anisogamet + **ic** |
+| calorimetric |  |  | calorimetr + **ic** |
+| dermatologic |  |  | dermatolog + **ic** |
+| hyaloplasmic |  |  | hyaloplasm + **ic** |
+| stereoscopic |  |  | stereoscop + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |
@@ -345,6 +401,12 @@
 | trophoblastic | adj |  | tropho + blast + **ic** |
 | epidemiologic | adj |  | epidemiolog + **ic** |
 | bibliographic | adj |  | bibliograph + **ic** |
+| amphitheatric |  |  | amphitheatr + **ic** |
+| bacteriologic |  |  | bacteriolog + **ic** |
+| pharmacologic |  |  | pharmacolog + **ic** |
+| romanticistic |  |  | romanticist + **ic** |
+| sociobiologic |  |  | sociobiolog + **ic** |
+| spectrometric |  |  | spectrometr + **ic** |
 | propagandistic | adj |  | propagandist + **ic** |
 | collectivistic | adj |  | collectivist + **ic** |
 | autocratically | adv |  | auto + crat + **ic** + ally |
@@ -355,6 +417,8 @@
 | polyphonically | adv |  | poly + phon + **ic** + ally |
 | hermaphroditic | adj |  | hermaphrodit + **ic** |
 | anthropometric | adj |  | anthropometr + **ic** |
+| bacteriophagic |  |  | bacteriophag + **ic** |
+| behaviouristic |  |  | behaviourist + **ic** |
 | boustrophedonic | adj |  | boustrophedon + **ic** |
 | chronologically | adv |  | chrono + log + **ic** + al + ly |
 | conceptualistic | adj |  | conceptualist + **ic** |
@@ -366,6 +430,7 @@
 | physiologically | adv |  | physio + log + **ic** + al + ly |
 | sadomasochistic | adj |  | sadomasochist + **ic** |
 | telegraphically | adv |  | tele + graph + **ic** + ally |
+| gynandromorphic |  |  | gynandromorph + **ic** |
 | sensationalistic | adj |  | sensationalist + **ic** |
 | traditionalistic | adj |  | traditionalist + **ic** |
 | fundamentalistic | adj |  | fundamentalist + **ic** |
@@ -375,6 +440,7 @@
 | journalistically | adv |  | journal + ist + **ic** + ally |
 | photographically | adv |  | photo + graph + **ic** + ally |
 | relativistically | adv |  | relativist + **ic** + ally |
+| roentgenographic |  |  | roentgenograph + **ic** |
 | anachronistically | adv |  | anachronist + **ic** + ally |
 | neurophysiological | adj |  | neuro + physio + log + **ic** + al |
 | electrocardiographic | adj |  | electro + cardio + graph + **ic** |

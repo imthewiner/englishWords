@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（131）
+## 相关单词（133）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -52,6 +52,7 @@
 | censorship | noun |  | censor + **ship** |
 | editorship | noun |  | editor + **ship** |
 | rectorship | noun |  | rector + **ship** |
+| cattleship |  |  | cattle + **ship** |
 | captainship | noun |  | captain + **ship** |
 | soldiership | noun |  | soldier + **ship** |
 | workmanship | noun |  | workman + **ship** |
@@ -143,6 +144,7 @@
 | connoisseurship | noun |  | connoisseur + **ship** |
 | nonpartisanship | noun |  | non + partisan + **ship** |
 | acquaintanceship |  |  | acquaint + ance + **ship** |
+| headmistressship |  |  | headmistress + **ship** |
 | interrelationship | adj |  | inter + relation + **ship** |
 
 ## 证据原文
