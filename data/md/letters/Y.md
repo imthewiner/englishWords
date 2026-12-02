@@ -40,6 +40,7 @@ Y 是公元前1世纪罗马人第二次借入希腊 upsilon 的结果，专门�
 - [yellow](yellow.md) — 
 - [yelp](yelp.md) — 
 - [yeoman](yeoman.md) — 
+- [yes](yes.root.md) — 
 - [yester](yester.md) — 
 - [yield](yield.md) — 
 - [yielding](yielding.md) — 

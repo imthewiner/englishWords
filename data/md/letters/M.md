@@ -53,6 +53,7 @@
 - [magnet](magnet.md) — 
 - [magnetic](magnetic.md) — 
 - [magnetics](magnetics.md) — 
+- [magnetise](magnetise.root.md) — 
 - [magnetism](magnetism.md) — 
 - [magnetization](magnetization.md) — 
 - [magnetize](magnetize.md) — 
@@ -112,6 +113,7 @@
 - [maniac](maniac.md) — 
 - [maniacal](maniacal.md) — 
 - [manifest](manifest.md) — 
+- [manipulate](manipulate.root.md) — 
 - [manipulative](manipulative.md) — 
 - [mank](mank.md) — 
 - [manlike](manlike.md) — 
@@ -233,6 +235,7 @@
 - [meddlesome](meddlesome.md) — 
 - [medi](medi.stem.md) — 
 - [media](media.md) — 
+- [medial](medial.root.md) — 
 - [mediant](mediant.md) — 
 - [mediate](mediate.md) — 
 - [mediated](mediated.md) — 
@@ -270,6 +273,7 @@
 - [melody](melody.root.md) — 
 - [melon](melon.md) — 
 - [melt](melt.md) — 
+- [melted](melted.root.md) — 
 - [member](member.md) — 
 - [membrane](membrane.md) — 
 - [memorable](memorable.md) — 
@@ -279,6 +283,7 @@
 - [mend](mend.md) — 
 - [mendacious](mendacious.md) — 
 - [menial](menial.md) — 
+- [meninge](meninge.stem.md) — 
 - [meninges](meninges.root.md) — 
 - [meningitis](meningitis.md) — 
 - [meningo](meningo.md) — 
@@ -287,6 +292,7 @@
 - [menorrhea](menorrhea.md) — 
 - [menstrual](menstrual.md) — 
 - [menstruum](menstruum.root.md) — 
+- [mensurable](mensurable.root.md) — 
 - [ment](ment.md) — 心智；思想
 - [mental](mental.md) — 
 - [mention](mention.md) — 
@@ -334,6 +340,7 @@
 - [metamorphosis](metamorphosis.md) — 
 - [metaphor](metaphor.md) — 
 - [metaphoric](metaphoric.md) — 
+- [metaphorical](metaphorical.root.md) — 
 - [metaphysic](metaphysic.md) — 
 - [meteor](meteor.md) — 
 - [meteorite](meteorite.root.md) — 
@@ -367,6 +374,7 @@
 - [mettlesome](mettlesome.md) — 
 - [miasma](miasma.root.md) — 
 - [micro](micro.md) — 小的
+- [microbe](microbe.root.md) — 
 - [microbic](microbic.md) — 
 - [microcosm](microcosm.md) — 
 - [micrograph](micrograph.md) — 
@@ -476,6 +484,7 @@
 - [mob](mob.md) — 
 - [mobile](mobile.md) — 
 - [mobilisation](mobilisation.md) — 
+- [mobilization](mobilization.root.md) — 
 - [mock](mock.md) — 
 - [mocking](mocking.md) — 
 - [mode](mode.md) — 
@@ -495,6 +504,7 @@
 - [modulation](modulation.md) — 
 - [moist](moist.md) — 
 - [moisten](moisten.md) — 
+- [moisture](moisture.root.md) — 
 - [molar](molar.md) — 
 - [mold](mold.md) — 
 - [mole](mole.md) — 

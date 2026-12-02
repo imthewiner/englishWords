@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（75）
+## 相关单词（79）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,8 @@
 | novelization | noun |  | novel + **ization** |
 | penalization | noun |  | penal + **ization** |
 | sanitization | noun |  | sanit + **ization** |
+| immunization | noun |  | immun + **ization** |
+| virilization | noun |  | viril + **ization** |
 | symbolization | noun |  | symbol + **ization** |
 | socialization | noun |  | social + **ization** |
 | myelinization | noun |  | myelin + **ization** |
@@ -75,6 +77,7 @@
 | marginalization | noun |  | margin + al + **ization** |
 | crystallization | noun |  | crystall + **ization** |
 | miniaturization | noun |  | miniatur + **ization** |
+| circularization | noun |  | circular + **ization** |
 | sectionalization | noun |  | sectional + **ization** |
 | spiritualization | noun |  | spiritual + **ization** |
 | collectivization | noun |  | collectiv + **ization** |
@@ -85,6 +88,7 @@
 | denationalization | noun |  | de + nation + al + **ization** |
 | individualization | noun |  | individual + **ization** |
 | sentimentalization | noun |  | sentimental + **ization** |
+| territorialization | noun |  | territorial + **ization** |
 | intellectualization | noun |  | intellectual + **ization** |
 | conventionalization | noun |  | conventional + **ization** |
 | internationalization | noun |  | inter + nation + al + **ization** |

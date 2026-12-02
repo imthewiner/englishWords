@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,12 +24,14 @@
 | seventy | num |  | seven + **ty** |
 | novelty | noun |  | novel + **ty** |
 | jollity | noun |  | jolli + **ty** |
+| loyalty | noun |  | loyal + **ty** |
 | property | noun |  | proper + **ty** |
 | subtlety | noun |  | subtle + **ty** |
 | admiralty |  |  | admiral + **ty** |
 | severalty | noun |  | several + **ty** |
 | suzerainty | noun |  | suzerain + **ty** |
 | sovereignty | noun |  | sovereign + **ty** |
+| uncertainty | noun |  | uncertain + **ty** |
 | propertyless | adj |  | proper + **ty** + less |
 
 ## 证据原文

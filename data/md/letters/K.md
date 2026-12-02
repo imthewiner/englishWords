@@ -31,6 +31,7 @@
 ## 以该字母开头的词根
 
 - [kafka](kafka.md) — 
+- [kalemia](kalemia.root.md) — 
 - [kalm](kalm.md) — 
 - [kaolin](kaolin.md) — 
 - [karyo](karyo.md) — 
@@ -49,6 +50,7 @@
 - [keratin](keratin.md) — 
 - [kerato](kerato.md) — 
 - [kerb](kerb.md) — 
+- [kerchief](kerchief.root.md) — 
 - [kern](kern.md) — 
 - [ketoacid](ketoacid.md) — 
 - [ketone](ketone.root.md) — 

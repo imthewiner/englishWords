@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（182）
+## 相关单词（194）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | diplegia | noun |  | **di** + plegia |
 | disburse | verb |  | **dis** + burse |
 | disunite | verb |  | **dis** + unite |
+| disunify | verb |  | **dis** + unify |
 | diachrony | noun |  | **di** + a + chron + y |
 | disciform | adj |  | **dis** + ci + form |
 | disengage | verb |  | **dis** + engage |
@@ -80,6 +81,10 @@
 | disparity | noun |  | **dis** + parity |
 | disrepair | noun |  | **dis** + repair |
 | disrepute | noun |  | **dis** + repute |
+| dioecious | adj |  | **di** + oecious |
+| disbelief | noun |  | **dis** + belief |
+| disfavour | noun |  | **dis** + favour |
+| displease | verb |  | **dis** + please |
 | dimorphism | noun |  | **di** + morphism |
 | dispossess | verb |  | **dis** + possess |
 | disembroil | verb |  | **dis** + embroil |
@@ -106,6 +111,7 @@
 | dissatisfy | verb |  | **dis** + satisfy |
 | dissimilar | adj |  | **dis** + similar |
 | dicynodont | noun |  | **di** + cyn + odont |
+| disapprove | verb |  | **dis** + approve |
 | disillusion | verb |  | **dis** + illusion |
 | disbeliever | noun |  | **dis** + believer |
 | displeasing | adj |  | **dis** + pleasing |
@@ -124,6 +130,8 @@
 | disquieting | adj |  | **dis** + quiet + ing |
 | disquietude | noun |  | **dis** + quietude |
 | distraction | noun |  | **dis** + tract + ion |
+| discontinue | verb |  | **dis** + continue |
+| distasteful | adj |  | **dis** + tasteful |
 | disorientate | verb |  | **dis** + orientate |
 | discorporate | verb |  | **dis** + corporate |
 | disaffection | noun |  | **dis** + affect + ion |
@@ -144,6 +152,8 @@
 | disreputable | adj |  | **dis** + reputable |
 | dissatisfied | adj |  | **dis** + satisfied |
 | indifference | noun |  | in + **dif** + fer + ence |
+| discourteous | adj |  | **dis** + courteous |
+| disharmonize | verb |  | **dis** + harmonize |
 | disengagement | noun |  | **dis** + engage + ment |
 | dissolubility | noun |  | **dis** + solubility |
 | disarticulate | verb |  | **dis** + articulate |
@@ -157,6 +167,7 @@
 | disquietingly | adv |  | **dis** + quiet + ing + ly |
 | dissimilitude | noun |  | **dis** + similitude |
 | distrustfully | adv |  | **dis** + trust + ful + ly |
+| disrespectful | adj |  | **dis** + respectful |
 | disforestation | noun |  | **dis** + forestation |
 | disintegration | noun |  | **dis** + integration |
 | disorientation | noun |  | **dis** + orientation |
@@ -177,6 +188,7 @@
 | disgustingness | noun |  | **dis** + gust + ing + ness |
 | disheartenment | noun |  | **dis** + hearten + ment |
 | disinclination | noun |  | **dis** + inclination |
+| disenfranchise | verb |  | **dis** + enfranchise |
 | disillusionment | noun |  | **dis** + illusion + ment |
 | disorganization | noun |  | **dis** + organization |
 | dissatisfactory | adj |  | **dis** + satisfactory |

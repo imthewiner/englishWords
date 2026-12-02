@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | surprisingly | adv |  | **surprising** + ly |
+| unsurprising | adj |  | un + **surprising** |
 | surprisingness | noun |  | **surprising** + ness |
 
 ## 证据原文

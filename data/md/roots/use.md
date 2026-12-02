@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | useful | adj |  | **use** + ful |
 | disuse | noun |  | dis + **use** |
 | peruse | verb |  | per + **use** |
+| useless | adj |  | **use** + less |
 | usefully | adv |  | **use** + ful + ly |
 | usability | noun |  | **us** + ability |
 | usefulness | noun |  | **use** + ful + ness |

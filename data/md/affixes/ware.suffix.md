@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（26）
+## 相关单词（29）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,9 @@
 | freeware | noun |  | free + **ware** |
 | ironware | noun |  | iron + **ware** |
 | ovenware | noun |  | oven + **ware** |
+| firmware | noun |  | firm + **ware** |
+| hardware | noun |  | hard + **ware** |
+| software | noun |  | soft + **ware** |
 | chinaware | noun |  | china + **ware** |
 | glassware | noun |  | glass + **ware** |
 | metalware | noun |  | metal + **ware** |

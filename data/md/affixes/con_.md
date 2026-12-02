@@ -13,7 +13,7 @@
 3. 拉丁 con-
 4. 英语 con-
 
-## 相关单词（49）
+## 相关单词（53）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -47,6 +47,8 @@
 | congenital | adj |  | **con** + genital |
 | conferment | noun |  | **con** + fer + ment |
 | coniferous | adj |  | **con** + i + fer + ous |
+| concentric | adj |  | **con** + centr + ic |
+| consonance | noun |  | **con** + son + ance |
 | containment | noun |  | **con** + tain + ment |
 | consequence | noun |  | **con** + sequence |
 | consolidate | verb |  | **con** + solid + ate |
@@ -62,6 +64,8 @@
 | congresswoman | noun |  | **con** + gress + woman |
 | contractually | adv |  | **con** + tract + ual + ly |
 | inconsequence | noun |  | in + **con** + sequence |
+| concentration | noun |  | **con** + centr + at + ion |
+| commensurable | adj |  | **com** + mensurable |
 | conglutination | noun |  | **con** + glutination |
 | consanguineous | adj |  | **con** + sanguineous |
 | consubstantiate | adj |  | **con** + substantiate |

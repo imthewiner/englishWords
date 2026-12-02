@@ -13,7 +13,7 @@
 3. 拉丁 prae-
 4. 英语 pre-
 
-## 相关单词（102）
+## 相关单词（103）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | premix | noun |  | **pre** + mix |
 | preset | adj |  | **pre** + set |
 | prefix | noun |  | **pre** + fix |
+| prewar | adj |  | **pre** + war |
 | predict | v. | 预测 | **pre** + dict |
 | prevent | v. | 阻止；预防 | **pre** + vent |
 | prebend | verb |  | **pre** + bend |

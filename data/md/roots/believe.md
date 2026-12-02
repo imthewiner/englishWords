@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| believer | noun |  | **believ** + er |
 | believing | verb |  | **believ** + ing |
 | misbelieve | verb |  | mis + **believe** |
+| believable | adj |  | **believ** + able |
 | believability | noun |  | **believ** + ability |
 
 ## 证据原文

@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ergonomic | adj |  | **ergo** + nom + ic |
 | ergonomics | noun |  | **ergo** + nomics |
 | ergotropic | adj |  | **ergo** + tropic |
 | ergocalciferol | noun |  | **ergo** + calciferol |

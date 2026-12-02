@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | anestrous | adj |  | **an** + estrous |
 | analgesia | noun |  | **an** + algesia |
 | anorectic | adj |  | **an** + orectic |
+| anaerobic | adj |  | **an** + aerobic |
 | anesthetic | adj |  | **an** + esthetic |
 | analphabet | noun |  | **an** + alphabet |
 | anesthesia | noun |  | **an** + esthesia |

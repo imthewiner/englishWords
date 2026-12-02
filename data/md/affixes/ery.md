@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（43）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | apery | noun |  | ap + **ery** |
 | vinery | noun |  | vin + **ery** |
+| bakery | noun |  | bak + **ery** |
 | brewery | noun |  | brew + **ery** |
 | mockery | noun |  | mock + **ery** |
 | turnery | noun |  | turn + **ery** |
@@ -41,6 +42,7 @@
 | orangery | noun |  | orang + **ery** |
 | thievery | noun |  | thiev + **ery** |
 | saddlery | noun |  | saddl + **ery** |
+| snobbery | noun |  | snobb + **ery** |
 | stitchery | noun |  | stitch + **ery** |
 | machinery | noun |  | machin + **ery** |
 | jewellery | noun |  | jewell + **ery** |

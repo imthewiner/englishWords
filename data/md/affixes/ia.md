@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | hypocapnia | noun |  | hypo + capn + **ia** |
 | marginalia | noun |  | margin + al + **ia** |
 | masdevallia | noun |  | masdevall + **ia** |
+| hypothermia | noun |  | hypo + therm + **ia** |
 | eosinophilia | noun |  | eosinophil + **ia** |
 | hyperthermia | noun |  | hyper + therm + **ia** |
 | normothermia | noun |  | normo + therm + **ia** |

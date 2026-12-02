@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | uninitiate | noun |  | un + **initiate** |
 | initiative | adj |  | **initiat** + ive |
 | initiatory | adj |  | **initiat** + ory |
+| initiation | noun |  | **initiat** + ion |
 
 ## 证据原文
 

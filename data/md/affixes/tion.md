@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（254）
+## 相关单词（305）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | devotion | noun |  | devot + **ion** |
 | oblation | noun |  | oblat + **ion** |
 | ignition | noun |  | ignit + **ion** |
+| dilution | noun |  | dilut + **ion** |
 | pollution | noun |  | pollut + **ion** |
 | quotation | noun |  | quot + **ation** |
 | isolation | noun |  | isolat + **ion** |
@@ -57,6 +58,15 @@
 | furcation | noun |  | furcat + **ion** |
 | planation | noun |  | plan + **ation** |
 | condylion | noun |  | condyl + **ion** |
+| radiation | noun |  | radiat + **ion** |
+| dictation | noun |  | dictat + **ion** |
+| animation | noun |  | animat + **ion** |
+| detection | noun |  | detect + **ion** |
+| insertion | noun |  | insert + **ion** |
+| operation | noun |  | operat + **ion** |
+| oxidation | noun |  | oxid + **ation** |
+| ruination | noun |  | ruin + **ation** |
+| violation | noun |  | violat + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
 | abdication |  |  | abdicat + **ion** |
 | accusation |  |  | accus + **ation** |
@@ -99,6 +109,20 @@
 | sanitation | noun |  | sanit + **ation** |
 | habitation | noun |  | habit + **ation** |
 | coloration | noun |  | color + **ation** |
+| regulation | noun |  | regulat + **ion** |
+| insulation | noun |  | insulat + **ion** |
+| maculation | noun |  | macul + at + **ion** |
+| aggression | noun |  | ag + gress + **ion** |
+| decoration | noun |  | decorat + **ion** |
+| escalation | noun |  | escalat + **ion** |
+| inhumation | noun |  | inhum + **ation** |
+| initiation | noun |  | initiat + **ion** |
+| innovation | noun |  | innovat + **ion** |
+| limitation | noun |  | limit + **ation** |
+| navigation | noun |  | navigat + **ion** |
+| opposition | noun |  | oppos + **ition** |
+| regression | noun |  | regress + **ion** |
+| exposition | noun |  | expos + **ition** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | acclimation |  |  | acclimat + **ion** |
 | alleviation |  |  | alleviat + **ion** |
@@ -172,6 +196,16 @@
 | cannulation | noun |  | cannul + **ation** |
 | affiliation | noun |  | affili + **ation** |
 | gravidation | noun |  | gravid + **ation** |
+| duplication | noun |  | duplicat + **ion** |
+| realization | noun |  | realiz + **ation** |
+| circulation | noun |  | circulat + **ion** |
+| coagulation | noun |  | coagulat + **ion** |
+| combination | noun |  | combin + **ation** |
+| prohibition | noun |  | prohibit + **ion** |
+| reservation | noun |  | reserv + **ation** |
+| segregation | noun |  | segregat + **ion** |
+| permutation | noun |  | permut + **ation** |
+| termination | noun |  | termin + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | acceleration |  |  | accelerat + **ion** |
 | accumulation |  |  | accumulat + **ion** |
@@ -209,6 +243,12 @@
 | propitiation | noun |  | propitiat + **ion** |
 | reticulation | noun |  | reticulat + **ion** |
 | conversation | noun |  | convers + **ation** |
+| manipulation | noun |  | manipulat + **ion** |
+| supplication | noun |  | supplicat + **ion** |
+| annihilation | noun |  | annihilat + **ion** |
+| appreciation | noun |  | appreciat + **ion** |
+| cancellation | noun |  | cancell + **ation** |
+| transmission | noun |  | transmiss + **ion** |
 | accommodation |  |  | accommodat + **ion** |
 | hallucination | noun |  | hallucinat + **ion** |
 | collaboration | noun |  | collaborat + **ion** |
@@ -249,6 +289,14 @@
 | sensitisation | noun |  | sensitis + **ation** |
 | specification | noun |  | specific + **ation** |
 | instantiation | noun |  | instanti + **ation** |
+| concentration | noun |  | con + centr + at + **ion** |
+| incorporation | noun |  | incorporat + **ion** |
+| agglomeration | noun |  | agglomerat + **ion** |
+| communication | noun |  | communicat + **ion** |
+| fragmentation | noun |  | fragment + **ation** |
+| magnetisation | noun |  | magnetis + **ation** |
+| serialization | noun |  | serializ + **ation** |
+| expostulation | noun |  | expostul + **ation** |
 | administration |  |  | administrat + **ion** |
 | congratulation | noun |  | congratulat + **ion** |
 | tergiversation | noun |  | tergiversat + **ion** |
@@ -262,6 +310,8 @@
 | centrifugation | noun |  | centrifug + **ation** |
 | plagiarization | noun |  | plagiariz + **ation** |
 | plagiarisation | noun |  | plagiaris + **ation** |
+| capitalization | noun |  | capitaliz + **ation** |
+| sophistication | noun |  | sophisticat + **ion** |
 | synchronisation |  |  | synchronis + **ation** |
 | differentiation | noun |  | differentiat + **ion** |
 | alphabetization | noun |  | alphabetiz + **ation** |
@@ -270,6 +320,7 @@
 | systematization | noun |  | systematiz + **ation** |
 | alphabetisation | noun |  | alphabetis + **ation** |
 | mythologization | noun |  | mythologiz + **ation** |
+| nationalisation | noun |  | nationalis + **ation** |
 | professionalization | noun |  | professionaliz + **ation** |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | magnetics | noun |  | **magnet** + ics |
 | magnetite | noun |  | **magnet** + ite |
 | magnetize | verb |  | **magnet** + ize |
+| magnetise | verb |  | **magnet** + ise |
 | paramagnet | noun |  | para + **magnet** |
 | demagnetize | verb |  | de + **magnet** + ize |
 | electromagnet | noun |  | electro + **magnet** |

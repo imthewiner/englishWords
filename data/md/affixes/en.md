@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（91）
+## 相关单词（94）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -80,6 +80,7 @@
 | flatten | verb |  | flatt + **en** |
 | gladden | verb |  | gladd + **en** |
 | coarsen | verb |  | coars + **en** |
+| sweeten | verb |  | sweet + **en** |
 | christen | verb |  | christ + **en** |
 | frighten | verb |  | fright + **en** |
 | smoothen | verb |  | smooth + **en** |
@@ -89,6 +90,8 @@
 | threaten | verb |  | threat + **en** |
 | unbeaten | adj |  | un + beat + **en** |
 | weakener | noun |  | weak + **en** + er |
+| heighten | verb |  | height + **en** |
+| lengthen | verb |  | length + **en** |
 | fastening | verb |  | fast + **en** + ing |
 | moistener | noun |  | moist + **en** + er |
 | quickener | noun |  | quick + **en** + er |

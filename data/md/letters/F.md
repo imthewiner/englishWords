@@ -42,6 +42,7 @@
 - [facetious](facetious.md) — 
 - [facial](facial.md) — 
 - [facient](facient.md) — 
+- [facile](facile.root.md) — 
 - [facilitate](facilitate.root.md) — 
 - [fact](fact.root.md) — 
 - [factor](factor.md) — 
@@ -49,8 +50,10 @@
 - [factual](factual.md) — 
 - [fad](fad.root.md) — 
 - [faddish](faddish.md) — 
+- [fading](fading.root.md) — 
 - [failing](failing.md) — 
 - [faint](faint.md) — 
+- [fainthearted](fainthearted.root.md) — 
 - [fair](fair.md) — 
 - [fairy](fairy.md) — 
 - [faith](faith.md) — 
@@ -112,6 +115,7 @@
 - [fatuous](fatuous.md) — 
 - [fault](fault.md) — 
 - [faultless](faultless.md) — 
+- [faulty](faulty.root.md) — 
 - [favor](favor.md) — 
 - [favorable](favorable.md) — 
 - [favour](favour.md) — 
@@ -148,6 +152,7 @@
 - [feist](feist.md) — 
 - [felicitous](felicitous.md) — 
 - [felicitously](felicitously.md) — 
+- [felicity](felicity.root.md) — 
 - [fell](fell.md) — 
 - [fellow](fellow.md) — 
 - [felon](felon.md) — 
@@ -180,6 +185,7 @@
 - [ferv](ferv.root.md) — 
 - [fervent](fervent.md) — 
 - [fervid](fervid.md) — 
+- [festive](festive.root.md) — 
 - [festoon](festoon.md) — 
 - [fetch](fetch.md) — 
 - [fetich](fetich.md) — 
@@ -269,6 +275,7 @@
 - [fixation](fixation.md) — 
 - [fixed](fixed.md) — 
 - [fizz](fizz.md) — 
+- [flabby](flabby.root.md) — 
 - [flaccid](flaccid.md) — 
 - [flag](flag.md) — 
 - [flagellate](flagellate.md) — 
@@ -321,6 +328,7 @@
 - [flint](flint.md) — 
 - [flippant](flippant.md) — 
 - [flirt](flirt.md) — 
+- [flirtation](flirtation.root.md) — 
 - [flirtatious](flirtatious.md) — 
 - [float](float.md) — 
 - [flood](flood.md) — 

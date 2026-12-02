@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| foreigner | noun |  | **foreign** + er |
 | foreignness | noun |  | **foreign** + ness |
 
 ## 证据原文

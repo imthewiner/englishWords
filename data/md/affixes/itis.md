@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（49）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | laryngitis | noun |  | laryng + **itis** |
 | tendonitis | noun |  | tendon + **itis** |
 | stomatitis | noun |  | stomat + **itis** |
+| meningitis | noun |  | mening + **itis** |
 | esophagitis | noun |  | esophag + **itis** |
 | salpingitis | noun |  | salping + **itis** |
 | mastoiditis | noun |  | mastoid + **itis** |

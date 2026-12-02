@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | balancer | noun |  | **balanc** + er |
 | unbalance | verb |  | un + **balance** |
+| imbalance | noun |  | im + **balance** |
 | outbalance | verb |  | out + **balance** |
 | overbalance | verb |  | over + **balance** |
 | microbalance | noun |  | micro + **balance** |

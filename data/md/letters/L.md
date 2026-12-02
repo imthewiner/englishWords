@@ -134,6 +134,7 @@
 - [leg](leg.md) — 收集；挑选；读
 - [legal](legal.md) — 
 - [legality](legality.md) — 
+- [legalize](legalize.root.md) — 
 - [legate](legate.md) — 
 - [legend](legend.md) — 
 - [legged](legged.md) — 
@@ -274,6 +275,7 @@
 - [littoral](littoral.md) — 
 - [liturgic](liturgic.md) — 
 - [liturgy](liturgy.root.md) — 
+- [livable](livable.root.md) — 
 - [live](live.md) — 
 - [liveable](liveable.md) — 
 - [liver](liver.md) — 
@@ -368,6 +370,7 @@
 - [luci](luci.root.md) — 
 - [lucid](lucid.md) — 
 - [luck](luck.md) — 
+- [luckily](luckily.root.md) — 
 - [lucky](lucky.root.md) — 
 - [lucrative](lucrative.md) — 
 - [ludicrous](ludicrous.md) — 
@@ -398,6 +401,7 @@
 - [lusty](lusty.root.md) — 
 - [lute](lute.md) — 
 - [luxate](luxate.md) — 
+- [luxation](luxation.root.md) — 
 - [luxuriant](luxuriant.md) — 
 - [luxurious](luxurious.md) — 
 - [luxury](luxury.root.md) — 

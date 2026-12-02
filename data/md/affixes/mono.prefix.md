@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（43）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | monopoly | noun |  | **mono** + poly |
 | monogram | noun |  | **mono** + gram |
 | monotype | noun |  | **mono** + type |
+| monandry | noun |  | **mon** + andry |
+| monogyny | noun |  | **mono** + gyny |
 | monoplane | adj |  | **mono** + plane |
 | monoploid | adj |  | **mono** + ploid |
 | monophony | noun |  | **mono** + phony |

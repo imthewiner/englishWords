@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | residency | noun |  | resid + **ency** |
 | dependency | noun |  | depend + **ency** |
 | persistency | noun |  | persist + **ency** |
+| consistency | noun |  | consist + **ency** |
 | transcendency | noun |  | transcend + **ency** |
 | interdependency | noun |  | inter + depend + **ency** |
 

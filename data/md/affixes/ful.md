@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（256）
+## 相关单词（263）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -82,6 +82,8 @@
 | tankful | noun |  | tank + **ful** |
 | handful | noun |  | hand + **ful** |
 | dutiful | adj |  | duti + **ful** |
+| harmful | adj |  | harm + **ful** |
+| heedful | adj |  | heed + **ful** |
 | colorful | adj |  | color + **ful** |
 | scornful | adj |  | scorn + **ful** |
 | faithful | adj |  | faith + **ful** |
@@ -129,6 +131,9 @@
 | youthful | adj |  | youth + **ful** |
 | fanciful | adj |  | fanci + **ful** |
 | merciful | adj |  | merci + **ful** |
+| eventful | adj |  | event + **ful** |
+| forceful | adj |  | force + **ful** |
+| tasteful | adj |  | taste + **ful** |
 | stressful | adj |  | stress + **ful** |
 | sorrowful | adj |  | sorrow + **ful** |
 | flavorful | adj |  | flavor + **ful** |
@@ -207,6 +212,8 @@
 | watchfully | adv |  | watch + **ful** + ly |
 | wrathfully | adv |  | wrath + **ful** + ly |
 | youthfully | adv |  | youth + **ful** + ly |
+| meaningful | adj |  | meaning + **ful** |
+| thoughtful | adj |  | thought + **ful** |
 | reproachful | adj |  | reproach + **ful** |
 | resourceful | adj |  | resource + **ful** |
 | disgraceful | adj |  | disgrace + **ful** |

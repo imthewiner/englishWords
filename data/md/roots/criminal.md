@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | criminalism | noun |  | **criminal** + ism |
 | criminality | noun |  | **criminal** + ity |
 | criminalize | verb |  | **criminal** + ize |
+| criminalise | verb |  | **criminal** + ise |
 | criminalness | noun |  | **criminal** + ness |
 | decriminalize | verb |  | de + **criminal** + ize |
 | criminalisation | noun |  | **criminal** + isation |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（102）
+## 相关单词（109）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@
 | zoological | adj |  | zoolog + **ical** |
 | alchemical | adj |  | alchem + **ical** |
 | ecological | adj |  | ecolog + **ical** |
+| anarchical | adj |  | anarch + **ical** |
 | dialectical | adj |  | dialect + **ical** |
 | monarchical | adj |  | monarch + **ical** |
 | brahminical | adj |  | brahmin + **ical** |
@@ -55,6 +56,8 @@
 | categorical | noun |  | categor + **ical** |
 | virological | adj |  | virolog + **ical** |
 | anecdotical | adj |  | anecdot + **ical** |
+| atheistical | adj |  | atheist + **ical** |
+| paradoxical | adj |  | paradox + **ical** |
 | alphabetical | adj |  | alphabet + **ical** |
 | diplomatical | adj |  | diplomat + **ical** |
 | geologically | adv |  | geo + log + **ical** + ly |
@@ -79,6 +82,9 @@
 | limnological | adj |  | limnolog + **ical** |
 | philatelical | adj |  | philatel + **ical** |
 | algometrical | adj |  | algometr + **ical** |
+| hierarchical | adj |  | hierarch + **ical** |
+| biographical | adj |  | biograph + **ical** |
+| pathological | adj |  | patholog + **ical** |
 | archangelical | adj |  | archangel + **ical** |
 | alchemistical | adj |  | alchemist + **ical** |
 | astronautical | adj |  | astronaut + **ical** |
@@ -98,6 +104,7 @@
 | microscopical | adj |  | microscop + **ical** |
 | numerological | adj |  | numerolog + **ical** |
 | dramaturgical | adj |  | dramaturg + **ical** |
+| philosophical | adj |  | philosoph + **ical** |
 | ecclesiastical | adj |  | ecclesiast + **ical** |
 | hieroglyphical | adj |  | hieroglyph + **ical** |
 | alphabetically | adv |  | alphabet + **ical** + ly |

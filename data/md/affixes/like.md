@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（194）
+## 相关单词（197）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -187,6 +187,8 @@
 | unladylike | adj |  | un + lady + **like** |
 | wraithlike | adj |  | wraith + **like** |
 | seamanlike | adj |  | sea + man + **like** |
+| maidenlike | adj |  | maiden + **like** |
+| sisterlike | adj |  | sister + **like** |
 | bladderlike | adj |  | bladder + **like** |
 | leatherlike | adj |  | leather + **like** |
 | soldierlike | adj |  | soldier + **like** |
@@ -199,6 +201,7 @@
 | machinelike | adj |  | machine + **like** |
 | warriorlike | adj |  | warrior + **like** |
 | workmanlike | adj |  | work + man + **like** |
+| brotherlike | adj |  | brother + **like** |
 | umbrellalike | adj |  | umbrella + **like** |
 | businesslike | adj |  | business + **like** |
 | filamentlike | adj |  | filament + **like** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（54）
+## 相关单词（55）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | vaporisation | noun |  | vapor + **isation** |
 | polarisation | noun |  | polar + **isation** |
 | virilisation | noun |  | viril + **isation** |
+| immunisation | noun |  | immun + **isation** |
 | myelinisation | noun |  | myelin + **isation** |
 | solemnisation | noun |  | solemn + **isation** |
 | symbolisation | noun |  | symbol + **isation** |

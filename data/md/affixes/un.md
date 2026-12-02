@@ -13,7 +13,7 @@
 3. 古英语 un-
 4. 英语 un-
 
-## 相关单词（1469）
+## 相关单词（1536）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,8 @@
 | unlit | adj |  | **un** + lit |
 | unpin | verb |  | **un** + pin |
 | unsex | verb |  | **un** + sex |
+| untie | verb |  | **un** + tie |
+| unzip | verb |  | **un** + zip |
 | unbend | verb |  | **un** + bend |
 | uncork | verb |  | **un** + cork |
 | unlash | verb |  | **un** + lash |
@@ -94,6 +96,8 @@
 | unwary | adj |  | **un** + wary |
 | unyoke | verb |  | **un** + yoke |
 | unruly | adj |  | **un** + ru + ly |
+| unlace | verb |  | **un** + lace |
+| unreel | verb |  | **un** + reel |
 | unlobed | adj |  | **un** + lobed |
 | unbrace | verb |  | **un** + brace |
 | unweave | verb |  | **un** + weave |
@@ -181,6 +185,10 @@
 | untruth | noun |  | **un** + truth |
 | unwaxed | adj |  | **un** + waxed |
 | undrawn | adj |  | **un** + drawn |
+| uncloak | verb |  | **un** + cloak |
+| uncover | verb |  | **un** + cover |
+| unsound | adj |  | **un** + sound |
+| unsweet | adj |  | **un** + sweet |
 | unleaded | adj |  | **un** + leaded |
 | unclothe | verb |  | **un** + clothe |
 | unperson | noun |  | **un** + person |
@@ -344,6 +352,13 @@
 | unwieldy | adj |  | **un** + wieldy |
 | unwisely | adv |  | **un** + wise + ly |
 | unwonted | adj |  | **un** + wonted |
+| unfading | adj |  | **un** + fading |
+| unfreeze | verb |  | **un** + freeze |
+| unglazed | adj |  | **un** + glazed |
+| unmelted | adj |  | **un** + melted |
+| unsalted | adj |  | **un** + salted |
+| unseeded | adj |  | **un** + seeded |
+| unspoilt | adj |  | **un** + spoilt |
 | unadvised | adj |  | **un** + advised |
 | unthought | noun |  | **un** + thought |
 | unstilted | adj |  | **un** + stilted |
@@ -543,6 +558,20 @@
 | unworried | adj |  | **un** + worried |
 | unwounded | adj |  | **un** + wounded |
 | ununtrium | noun |  | **un** + **un** + tr + ium |
+| unaltered | adj |  | **un** + altered |
+| unethical | adj |  | **un** + ethical |
+| unfeeling | adj |  | **un** + feeling |
+| unhealthy | adj |  | **un** + healthy |
+| unlivable | adj |  | **un** + livable |
+| unluckily | adv |  | **un** + luckily |
+| unobvious | adj |  | **un** + obvious |
+| unplanned | adj |  | **un** + planned |
+| unpopular | adj |  | **un** + popular |
+| unselfish | adj |  | **un** + selfish |
+| unsmiling | adj |  | **un** + smiling |
+| untactful | adj |  | **un** + tactful |
+| untreated | adj |  | **un** + treated |
+| untypical | adj |  | **un** + typical |
 | unmerciful | adj |  | **un** + merciful |
 | ungracious | adj |  | **un** + gracious |
 | unfaithful | adj |  | **un** + faithful |
@@ -804,6 +833,14 @@
 | undeniable | adj |  | **un** + deni + able |
 | undeniably | adv |  | **un** + deni + ably |
 | unerasable | adj |  | **un** + eras + able |
+| uncompress | verb |  | **un** + compress |
+| uncritical | adj |  | **un** + critical |
+| unenviable | adj |  | **un** + enviable |
+| unfruitful | adj |  | **un** + fruitful |
+| unintended | adj |  | **un** + intended |
+| unpeaceful | adj |  | **un** + peaceful |
+| unreactive | adj |  | **un** + reactive |
+| unsanctify | verb |  | **un** + sanctify |
 | unchristian | adj |  | **un** + christian |
 | unadvisedly | adv |  | **un** + advised + ly |
 | unmalicious | adj |  | **un** + malicious |
@@ -1025,6 +1062,12 @@
 | unwarranted | adj |  | **un** + warranted |
 | unweathered | adj |  | **un** + weathered |
 | unwittingly | adv |  | **un** + witting + ly |
+| unalterable | adj |  | **un** + alterable |
+| undecorated | adj |  | **un** + decorated |
+| unnecessary | adj |  | **un** + necessary |
+| unrequested | adj |  | **un** + requested |
+| unspecified | adj |  | **un** + specified |
+| untalkative | adj |  | **un** + talkative |
 | ungregarious | adj |  | **un** + gregarious |
 | unvindictive | adj |  | **un** + vindictive |
 | unperceiving | adj |  | **un** + perceiving |
@@ -1218,6 +1261,21 @@
 | unmanageable | adj |  | **un** + man + age + able |
 | unmistakable | adj |  | **un** + mistak + able |
 | unconsolable | adj |  | **un** + consol + able |
+| undependable | adj |  | **un** + dependable |
+| undetectable | adj |  | **un** + detectable |
+| unelaborated | adj |  | **un** + elaborated |
+| unemployment | noun |  | **un** + employment |
+| unimprisoned | adj |  | **un** + imprisoned |
+| unpardonable | adj |  | **un** + pardonable |
+| unperceptive | adj |  | **un** + perceptive |
+| unremorseful | adj |  | **un** + remorseful |
+| unresponsive | adj |  | **un** + responsive |
+| unsatisfying | adj |  | **un** + satisfying |
+| unscrupulous | adj |  | **un** + scrupulous |
+| unsuccessful | adj |  | **un** + successful |
+| unsurprising | adj |  | **un** + surprising |
+| unsystematic | adj |  | **un** + systematic |
+| unvaccinated | adj |  | **un** + vaccinated |
 | unsusceptible | adj |  | **un** + susceptible |
 | unconvertible | adj |  | **un** + convertible |
 | unsynchronous | adj |  | **un** + synchronous |
@@ -1349,6 +1407,11 @@
 | untraversable | adj |  | **un** + traversable |
 | unwarrantable | adj |  | **un** + warrantable |
 | unforeseeable | adj |  | **un** + fore + see + able |
+| uncomfortable | adj |  | **un** + comfortable |
+| unexplainable | adj |  | **un** + explainable |
+| uninteresting | adj |  | **un** + interesting |
+| unprovocative | adj |  | **un** + provocative |
+| untrustworthy | adj |  | **un** + trustworthy |
 | unsympathising | adj |  | **un** + sympathising |
 | untransferable | adj |  | **un** + transferable |
 | unpalatability | noun |  | **un** + palatability |
@@ -1417,6 +1480,8 @@
 | unyieldingness | noun |  | **un** + yield + ing + ness |
 | unrecognizable | adj |  | **un** + recogniz + able |
 | undeterminable | adj |  | **un** + determin + able |
+| unavailability | noun |  | **un** + availability |
+| unconstructive | adj |  | **un** + constructive |
 | unconsciousness | noun |  | **un** + consciousness |
 | ungentlemanlike | adj |  | **un** + gentlemanlike |
 | unstatesmanlike | adj |  | **un** + statesmanlike |
@@ -1456,6 +1521,7 @@
 | unsportsmanlike | adj |  | **un** + sportsman + like |
 | unsubstantiated | adj |  | **un** + substantiated |
 | unbreakableness | noun |  | **un** + break + able + ness |
+| uncontroversial | adj |  | **un** + controversial |
 | uncommercialized | adj |  | **un** + commercialized |
 | unindustrialised | adj |  | **un** + industrialised |
 | unindustrialized | adj |  | **un** + industrialized |
@@ -1482,6 +1548,7 @@
 | unconventionality | noun |  | **un** + convention + al + ity |
 | undistinguishable | adj |  | **un** + distinguishable |
 | unsympathetically | adv |  | **un** + sympathetic + ally |
+| unintelligibility | noun |  | **un** + intelligibility |
 | unconstitutionally | adv |  | **un** + constitution + al + ly |
 | unquestionableness | noun |  | **un** + question + able + ness |
 | uncharacteristically | adv |  | **un** + character + istic + ally |

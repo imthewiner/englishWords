@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（149）
+## 相关单词（154）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | pitman | noun |  | pit + **man** |
 | hodman | noun |  | hod + **man** |
 | cowman | noun |  | cow + **man** |
+| barman | noun |  | bar + **man** |
 | freeman | noun |  | free + **man** |
 | dustman | noun |  | dust + **man** |
 | sandman | noun |  | sand + **man** |
@@ -101,6 +102,7 @@
 | clansman | noun |  | clan + s + **man** |
 | headsman | noun |  | head + s + **man** |
 | seedsman | noun |  | seed + s + **man** |
+| watchman | noun |  | watch + **man** |
 | roundsman | noun |  | rounds + **man** |
 | timberman | noun |  | timber + **man** |
 | chargeman | noun |  | charge + **man** |
@@ -132,6 +134,7 @@
 | tribesman | noun |  | tribe + s + **man** |
 | yachtsman | noun |  | yacht + s + **man** |
 | cracksman | noun |  | crack + s + **man** |
+| cameraman | noun |  | camera + **man** |
 | husbandman | noun |  | husband + **man** |
 | harvestman | noun |  | harvest + **man** |
 | poultryman | noun |  | poultry + **man** |
@@ -148,6 +151,8 @@
 | garbageman | noun |  | garbage + **man** |
 | laundryman | noun |  | laundry + **man** |
 | militiaman | noun |  | militia + **man** |
+| railwayman | noun |  | railway + **man** |
+| serviceman | noun |  | service + **man** |
 | hardwareman | noun |  | hardware + **man** |
 | draughtsman | noun |  | draughts + **man** |
 | businessman | noun |  | business + **man** |

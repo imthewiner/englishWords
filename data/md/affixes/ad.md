@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（42）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | aphasia | noun |  | **a** + phasia |
 | adaxial |  |  | **ad** + axial |
 | achylia |  |  | **a** + chyl + ia |
+| affable | adj |  | **af** + fable |
 | apterous | adj |  | **a** + pterous |
 | adequate |  |  | **ad** + equate |
 | peekaboo | noun |  | peek + **a** + boo |
@@ -46,6 +47,7 @@
 | advertise | v. | 做广告 | **ad** + vert + ise |
 | admixture |  |  | **ad** + mixture |
 | adverbial |  |  | **ad** + verb + ial |
+| apportion | verb |  | **ap** + portion |
 | aggressive | adj. | 侵略性的；好斗的 | **ag** + gress + ive |
 | amenorrhea | noun |  | **a** + meno + rrhea |
 | amyotrophy | noun |  | **a** + myo + trophy |
@@ -54,6 +56,7 @@
 | adactylism |  |  | **a** + dactyl + ism |
 | adequately |  |  | **ad** + equate + ly |
 | adjustable |  |  | **ad** + just + able |
+| aggression | noun |  | **ag** + gress + ion |
 | adverbially |  |  | **ad** + verb + ial + ly |
 | atopognosia | noun |  | **a** + topo + gnosia |
 | agranulosis |  |  | **a** + granul + osis |

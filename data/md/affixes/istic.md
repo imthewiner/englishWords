@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（49）
+## 相关单词（50）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | simplistic | adj |  | simpl + **istic** |
 | eulogistic | adj |  | eulog + **istic** |
 | naturistic | adj |  | natur + **istic** |
+| jingoistic | adj |  | jingo + **istic** |
 | animalistic | adj |  | animal + **istic** |
 | feudalistic | adj |  | feudal + **istic** |
 | modernistic | adj |  | modern + **istic** |

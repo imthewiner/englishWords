@@ -45,6 +45,7 @@
 - [qualification](qualification.md) — 
 - [qualified](qualified.md) — 
 - [qualify](qualify.md) — 
+- [quality](quality.root.md) — 
 - [quantify](quantify.root.md) — 
 - [quark](quark.md) — 
 - [quarrel](quarrel.md) — 

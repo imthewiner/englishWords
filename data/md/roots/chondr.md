@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | chondroma | noun |  | **chondr** + oma |
 | chondrite | noun |  | **chondr** + ite |
 | chondrule | noun |  | **chondr** + ule |
+| chondritic | adj |  | **chondr** + it + ic |
 
 ## 证据原文
 

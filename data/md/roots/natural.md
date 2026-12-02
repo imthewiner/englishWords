@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | nonnatural | adj |  | non + **natural** |
 | connatural | adj |  | con + **natural** |
 | naturalise | verb |  | **natural** + ise |
+| naturalize | verb |  | **natural** + ize |
+| naturalness | noun |  | **natural** + ness |
 | supernatural | adj |  | super + **natural** |
 | naturalistic | adj |  | **natural** + istic |
 | denaturalise | verb |  | de + **natural** + ise |

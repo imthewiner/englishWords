@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | hardship | verb |  | **hard** + ship |
 | hardness | noun |  | **hard** + ness |
 | semihard | adj |  | semi + **hard** |
+| hardware | noun |  | **hard** + ware |
 | hardworking | adj |  | **hard** + work + ing |
 
 ## 证据原文

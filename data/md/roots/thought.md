@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | unthought | noun |  | un + **thought** |
+| thoughtful | adj |  | **thought** + ful |
 | forethought | noun |  | fore + **thought** |
 | thoughtless | adj |  | **thought** + less |
 | afterthought | noun |  | after + **thought** |

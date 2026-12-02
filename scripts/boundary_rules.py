@@ -696,7 +696,7 @@ STEM_FINAL_RULES = {"R1", "R2", "R4", "R5", "R6", "R7", "R10"}
 
 
 def verify_split(word, parts, seams, entries, master, pre_wl, suf_wl, text, kai_params,
-                 extra_forms: set[str] | None = None):
+                 extra_forms: set[str] | None = None, known_words: set[str] | None = None):
     """机器验收：结构可复核的错切判据。
 
     错误项：
@@ -705,8 +705,12 @@ def verify_split(word, parts, seams, entries, master, pre_wl, suf_wl, text, kai_
       E3 变形接缝的证据侧不是登记词缀
       E4 词干变换的基底不是自由词（截断混入：mon←mono）
       E5 kaikki 词缀模板与切分冲突
+
+    known_words：master ∪ 已发布 words。WordNet 词表收了大量派生词却漏掉 where/here
+    这类功能词，只用 master 判「自由词」会把 where+ever 误判成截断。
     """
     extra_forms = extra_forms or set()
+    known = master | (known_words or set())
     errs = []
     n = len(parts)
     roles = []
@@ -727,11 +731,19 @@ def verify_split(word, parts, seams, entries, master, pre_wl, suf_wl, text, kai_
         elif rule["affix_side"] == "right":
             if i + 1 >= n or (roles[i + 1] != "suffix" and norm(parts[i + 1]) not in suf_wl):
                 errs.append("E3 变形规则右侧不是真后缀：%s" % (parts[i + 1] if i + 1 < n else ""))
-    # E4：只在"词干变换"接缝上要求基底是自由词（bound root 的元音脱落走 R3，不在此列）
+    # E4：只在"词干变换"接缝上要求基底是自由词（bound root 的元音脱落走 R3，不在此列）。
+    # 自由词的判据：master / 已发布 words / 原文里以独立词形出现（不带连字符，排除 -ule/-ate 这类词缀写法）。
     for i, (rid, surf) in enumerate(seams):
         if rid in STEM_FINAL_RULES:
             base = parts[i]
-            if base not in master and not entries.is_derived_base(base) and base not in extra_forms:
+            # 左部件本身是词缀（acid + -ule + -ate 里 -ule 去 e）时，变形发生在词缀链内部，
+            # 不适用「基底须为自由词」。
+            if "suffix" in entries.types(base) or norm(base) in suf_wl:
+                continue
+            standalone = bool(re.search(r"(?<![a-z\-])" + re.escape(base) + r"(?![a-z\-])",
+                                        (text or "").lower()))
+            if (base not in known and not standalone
+                    and not entries.is_derived_base(base) and base not in extra_forms):
                 errs.append("E4 词干变换的基底不是自由词：%s" % base)
     # kaikki 词缀模板的交叉核对只入报告（模板常给拉丁原形 + 词缀，和表层切分
     # 天然有差，如 allegorical 的 {{af|allegoricus|al}} 对 allegory+ical），不作硬错。
@@ -958,7 +970,8 @@ def main() -> int:
         if not ok_res:
             return "残留门：" + why
         errs = verify_split(rec["word"], parts, seams, entries, master, pre_wl, suf_wl,
-                            rec.get("evidence", ""), kai_params, extra_forms=new_forms)
+                            rec.get("evidence", ""), kai_params, extra_forms=new_forms,
+                            known_words=published)
         if errs:
             return "K4：" + "；".join(errs[:2])
         return None
@@ -986,7 +999,7 @@ def main() -> int:
             errs = verify_split(rec["word"], rec["parts"],
                                 [(x["rule"], x["surface"]) for x in rec["rules"]],
                                 entries, master, pre_wl, suf_wl, rec.get("evidence", ""),
-                                kai_params, extra_forms=new_forms)
+                                kai_params, extra_forms=new_forms, known_words=published)
             if errs:
                 bad.append({"word": rec["word"], "errors": errs})
         rate = (len(bad) / len(picks)) if picks else 0.0

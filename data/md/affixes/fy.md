@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| citify | verb |  | citi + **fy** |
+| rarefy | verb |  | rare + **fy** |
+| uglify | verb |  | ugli + **fy** |
 | glorify | verb |  | glori + **fy** |
 | dandify | verb |  | dandi + **fy** |
 | jellify | verb |  | jelli + **fy** |

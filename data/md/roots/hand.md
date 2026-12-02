@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（19）
+## 相关单词（20）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | handy | noun |  | **hand** + y |
 | handed | adj |  | **hand** + ed |
 | unhand | verb |  | un + **hand** |
+| handle | verb |  | **hand** + le |
 | offhand | adj |  | off + **hand** |
 | handful | noun |  | **hand** + ful |
 | handsome | verb |  | **hand** + some |

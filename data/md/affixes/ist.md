@@ -13,7 +13,7 @@
 3. 拉丁 -ista
 4. 英语 -ist
 
-## 相关单词（261）
+## 相关单词（271）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -78,6 +78,11 @@
 | anatomist | noun |  | anatom + **ist** |
 | hygienist | noun |  | hygien + **ist** |
 | analogist | noun |  | analog + **ist** |
+| anarchist | noun |  | anarch + **ist** |
+| apologist | noun |  | apolog + **ist** |
+| reservist | noun |  | reserv + **ist** |
+| bicyclist | noun |  | bicycl + **ist** |
+| socialist | adj |  | social + **ist** |
 | naturalist | noun |  | natural + **ist** |
 | pacificist | noun |  | pacific + **ist** |
 | treasonist | noun |  | treason + **ist** |
@@ -169,6 +174,9 @@
 | mammalogist | noun |  | mammalog + **ist** |
 | determinist | noun |  | determin + **ist** |
 | aetiologist | noun |  | aetiolog + **ist** |
+| pathologist | noun |  | patholog + **ist** |
+| nationalist | adj |  | national + **ist** |
+| rationalist | noun |  | rational + **ist** |
 | psychiatrist | n. | 精神科医生 | psych + iatr + **ist** |
 | deviationist | noun |  | deviation + **ist** |
 | abolitionist |  |  | abolition + **ist** |
@@ -260,6 +268,7 @@
 | epidemiologist | noun |  | epidemiolog + **ist** |
 | pharmacologist | noun |  | pharmacolog + **ist** |
 | epistemologist | noun |  | epistemolog + **ist** |
+| horticulturist | noun |  | horticultur + **ist** |
 | conversationist | noun |  | conversation + **ist** |
 | insurrectionist | noun |  | insurrection + **ist** |
 | agriculturalist |  |  | agricultural + **ist** |
@@ -267,6 +276,7 @@
 | emancipationist | noun |  | emancipation + **ist** |
 | instrumentalist | noun |  | instrument + al + **ist** |
 | preservationist | noun |  | preservation + **ist** |
+| supernaturalist | noun |  | supernatural + **ist** |
 | collaborationist | noun |  | collaboration + **ist** |
 | controversialist | noun |  | controversial + **ist** |
 | counterterrorist | adj |  | counter + terror + **ist** |

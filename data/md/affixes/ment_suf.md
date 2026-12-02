@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（269）
+## 相关单词（276）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -138,6 +138,9 @@
 | settlement | noun |  | settle + **ment** |
 | solacement | noun |  | solace + **ment** |
 | embodiment | noun |  | embodi + **ment** |
+| engagement | noun |  | engage + **ment** |
+| government | noun |  | govern + **ment** |
+| harassment | noun |  | harass + **ment** |
 | containment | noun |  | con + tain + **ment** |
 | achievement |  |  | achieve + **ment** |
 | discernment | noun |  | discern + **ment** |
@@ -201,6 +204,9 @@
 | requirement | noun |  | require + **ment** |
 | restatement | noun |  | re + state + **ment** |
 | sustainment | noun |  | sus + tain + **ment** |
+| appointment | noun |  | appoint + **ment** |
+| environment | noun |  | environ + **ment** |
+| improvement | noun |  | improve + **ment** |
 | imprisonment | noun |  | imprison + **ment** |
 | displacement | noun |  | displace + **ment** |
 | bewilderment | noun |  | bewilder + **ment** |
@@ -267,6 +273,7 @@
 | transshipment | noun |  | trans + ship + **ment** |
 | mismanagement | noun |  | mis + man + age + **ment** |
 | accompaniment |  |  | accompani + **ment** |
+| establishment | noun |  | establish + **ment** |
 | accomplishment |  |  | accomplish + **ment** |
 | aggrandizement | noun |  | aggrandize + **ment** |
 | understatement | noun |  | understate + **ment** |

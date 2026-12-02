@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aline | verb |  | a + **line** |
 | linen | noun |  | **lin** + en |
 | reline | verb |  | re + **line** |
+| lineal | adj |  | **line** + al |
 | lineage | noun |  | **line** + age |
 | lineman | noun |  | **line** + man |
 | midline | noun |  | mid + **line** |

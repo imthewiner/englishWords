@@ -12,7 +12,7 @@
 2. 拉丁 -ica
 3. 英语 -ics
 
-## 相关单词（25）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | heroics | noun |  | hero + **ics** |
 | robotics | noun |  | robot + **ics** |
 | cryonics | noun |  | cryo + n + **ics** |
+| genomics | noun |  | genom + **ics** |
 | phonetics | n. | 语音学 | phon + et + **ics** |
 | magnetics | noun |  | magnet + **ics** |
 | didactics | noun |  | didact + **ics** |
@@ -31,6 +32,7 @@
 | cryogenics |  |  | cryogen + **ics** |
 | exodontics | noun |  | ex + odont + **ics** |
 | strategics | noun |  | strateg + **ics** |
+| gymnastics | noun |  | gymnast + **ics** |
 | linguistics | n. | 语言学 | lingu + ist + **ics** |
 | electronics | noun |  | electron + **ics** |
 | thermionics | noun |  | therm + ion + **ics** |

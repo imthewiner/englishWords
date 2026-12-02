@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | hypotensive | noun |  | **hypo** + tensive |
 | hypovolemia | noun |  | **hypo** + volemia |
 | hypovolemic | adj |  | **hypo** + volemic |
+| hypothermia | noun |  | **hypo** + therm + ia |
 | hypognathous | adj |  | **hypo** + gnathous |
 | hypocalcemia | noun |  | **hypo** + calc + emia |
 | hyponatremia | noun |  | **hypo** + natr + emia |

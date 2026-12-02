@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | phagocytosis | noun |  | phagocyt + **osis** |
 | aspergillosis | noun |  | aspergill + **osis** |
 | lymphocytosis | noun |  | lymphocyt + **osis** |
+| histiocytosis | noun |  | histio + cyt + **osis** |
 | mucoviscidosis | noun |  | muco + viscid + **osis** |
 | sporotrichosis | noun |  | sporotrich + **osis** |
 | hemochromatosis | noun |  | hemo + chromat + **osis** |

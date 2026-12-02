@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | reread | verb |  | re + **read** |
 | unread | adj |  | un + **read** |
+| reader | noun |  | **read** + er |
 | misread | verb |  | mis + **read** |
 | readability | noun |  | **read** + ability |
 

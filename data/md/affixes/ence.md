@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,15 +21,19 @@
 | preference | noun |  | prefer + **ence** |
 | difference | noun |  | differ + **ence** |
 | insistence | noun |  | insist + **ence** |
+| providence | noun |  | provid + **ence** |
+| dependence | noun |  | depend + **ence** |
 | subsistence | noun |  | subsist + **ence** |
 | persistence | noun |  | persist + **ence** |
 | consistence | noun |  | consist + **ence** |
 | despondence | noun |  | despond + **ence** |
 | coalescence | noun |  | coalesc + **ence** |
+| convergence | noun |  | converg + **ence** |
 | independence | noun |  | in + de + pend + **ence** |
 | indifference | noun |  | in + dif + fer + **ence** |
 | interference | verb |  | interfer + **ence** |
 | efflorescence | noun |  | effloresc + **ence** |
+| transcendence | noun |  | transcend + **ence** |
 | correspondence | noun |  | correspond + **ence** |
 
 ## 证据原文

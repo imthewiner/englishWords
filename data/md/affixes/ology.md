@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | fossilology | noun |  | fossil + **ology** |
 | methodology | noun |  | met + hod + **ology** |
 | primatology | noun |  | primat + **ology** |
+| terminology | noun |  | termin + **ology** |
 | liturgiology | noun |  | liturgi + **ology** |
 | endocrinology | noun |  | endocrin + **ology** |
 

@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（345）
+## 相关单词（362）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -107,6 +107,8 @@
 | variolic | adj |  | variol + **ic** |
 | amphoric | adj |  | amphor + **ic** |
 | exogamic | adj |  | exogam + **ic** |
+| microbic | adj |  | microb + **ic** |
+| systemic | adj |  | system + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -141,6 +143,10 @@
 | blastemic | adj |  | blastem + **ic** |
 | autotomic | adj |  | autotom + **ic** |
 | prodromic | adj |  | prodrom + **ic** |
+| ergonomic | adj |  | ergo + nom + **ic** |
+| alcoholic | noun |  | alcohol + **ic** |
+| algebraic | adj |  | algebra + **ic** |
+| ballistic | adj |  | ballist + **ic** |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
 | synchronic | adj |  | syn + chron + **ic** |
@@ -217,6 +223,12 @@
 | histologic | adj |  | histolog + **ic** |
 | aetiologic | adj |  | aetiolog + **ic** |
 | algometric | adj |  | algometr + **ic** |
+| hierarchic | adj |  | hierarch + **ic** |
+| pathologic | adj |  | patholog + **ic** |
+| chondritic | adj |  | chondr + it + **ic** |
+| concentric | adj |  | con + centr + **ic** |
+| holophytic | adj |  | holophyt + **ic** |
+| linguistic | adj |  | linguist + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | catechistic | adj |  | catechist + **ic** |
@@ -270,6 +282,9 @@
 | toxicologic | adj |  | toxicolog + **ic** |
 | entomologic | adj |  | entomolog + **ic** |
 | sarcolemmic | adj |  | sarcolemm + **ic** |
+| philosophic | adj |  | philosoph + **ic** |
+| prokaryotic | adj |  | prokaryot + **ic** |
+| socialistic | adj |  | socialist + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
 | journalistic | adj |  | journalist + **ic** |
 | militaristic | adj |  | militarist + **ic** |
@@ -313,6 +328,7 @@
 | granulocytic | adj |  | granulocyt + **ic** |
 | radiographic | adj |  | radiograph + **ic** |
 | arthrosporic | adj |  | arthrospor + **ic** |
+| autochthonic | adj |  | autochthon + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |
@@ -328,6 +344,7 @@
 | puritanically | adv |  | puritan + **ic** + al + ly |
 | trophoblastic | adj |  | tropho + blast + **ic** |
 | epidemiologic | adj |  | epidemiolog + **ic** |
+| bibliographic | adj |  | bibliograph + **ic** |
 | propagandistic | adj |  | propagandist + **ic** |
 | collectivistic | adj |  | collectivist + **ic** |
 | autocratically | adv |  | auto + crat + **ic** + ally |

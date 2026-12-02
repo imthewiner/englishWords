@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | sensualize | verb |  | **sensual** + ize |
 | sensualise | verb |  | **sensual** + ise |
 | sensualist | noun |  | **sensual** + ist |
+| sensuality | noun |  | **sensual** + ity |
 | sensualness | noun |  | **sensual** + ness |
 
 ## 证据原文

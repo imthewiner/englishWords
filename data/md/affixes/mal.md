@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | malformed | adj |  | **mal** + formed |
 | malnourish | verb |  | **mal** + nourish |
 | malcontent | adj |  | **mal** + content |
+| malodorous | adj |  | **mal** + odorous |
 | maladaptive | adj |  | **mal** + adaptive |
 | maladjusted | adj |  | **mal** + adjusted |
 | maladroitly | adv |  | **mal** + adroit + ly |

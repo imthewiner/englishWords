@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（166）
+## 相关单词（171）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -84,6 +84,9 @@
 | mannish | adj |  | mann + **ish** |
 | fattish | adj |  | fatt + **ish** |
 | duncish | adj |  | dunc + **ish** |
+| bearish | adj |  | bear + **ish** |
+| foolish | adj |  | fool + **ish** |
+| stylish | adj |  | styl + **ish** |
 | sheepish | adj |  | sheep + **ish** |
 | rightish | adj |  | right + **ish** |
 | brainish | adj |  | brain + **ish** |
@@ -132,6 +135,8 @@
 | squarish | adj |  | squar + **ish** |
 | brattish | adj |  | bratt + **ish** |
 | clubbish | adj |  | clubb + **ish** |
+| snobbish | adj |  | snobb + **ish** |
+| blackish | adj |  | black + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |

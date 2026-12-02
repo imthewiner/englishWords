@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（2442）
+## 相关单词（2520）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@
 | amply | adv |  | amp + **ly** |
 | nobly | adv |  | nob + **ly** |
 | icily | adv |  | ici + **ly** |
+| laxly | adv |  | lax + **ly** |
 | kindly | adv |  | kind + **ly** |
 | hardly | adv |  | hard + **ly** |
 | kingly | adj |  | king + **ly** |
@@ -169,6 +170,10 @@
 | tidily | adv |  | tidi + **ly** |
 | punily | adv |  | puni + **ly** |
 | cackly | adj |  | cack + **ly** |
+| deftly | adv |  | deft + **ly** |
+| rarely | adv |  | rare + **ly** |
+| sanely | adv |  | sane + **ly** |
+| slowly | adv |  | slow + **ly** |
 | nightly | adj |  | night + **ly** |
 | eagerly | adv |  | eager + **ly** |
 | faintly | adv |  | faint + **ly** |
@@ -374,6 +379,11 @@
 | surlily | adv |  | surli + **ly** |
 | prosily | adv |  | prosi + **ly** |
 | balmily | adv |  | balmi + **ly** |
+| tardily | adv |  | tardi + **ly** |
+| ideally | adv |  | ideal + **ly** |
+| loosely | adv |  | loose + **ly** |
+| morally | adv |  | moral + **ly** |
+| sightly | adj |  | sight + **ly** |
 | actually |  |  | actual + **ly** |
 | motherly | adj |  | mother + **ly** |
 | priestly | adj |  | priest + **ly** |
@@ -677,6 +687,20 @@
 | chirpily | adv |  | chirpi + **ly** |
 | tetchily | adv |  | tetchi + **ly** |
 | wheezily | adv |  | wheezi + **ly** |
+| faultily | adv |  | faulti + **ly** |
+| flabbily | adv |  | flabbi + **ly** |
+| hungrily | adv |  | hungri + **ly** |
+| credibly | adv |  | credib + **ly** |
+| feasibly | adv |  | feasib + **ly** |
+| formally | adv |  | formal + **ly** |
+| maidenly | adj |  | maiden + **ly** |
+| medially | adv |  | medial + **ly** |
+| savagely | adv |  | savage + **ly** |
+| tangibly | adv |  | tangib + **ly** |
+| unevenly | adv |  | uneven + **ly** |
+| unfairly | adv |  | unfair + **ly** |
+| urgently | adv |  | urgent + **ly** |
+| variably | adv |  | variab + **ly** |
 | cordially | adv |  | cordial + **ly** |
 | purposely | adv |  | purpose + **ly** |
 | presently | adv |  | present + **ly** |
@@ -1015,6 +1039,15 @@
 | scrappily | adv |  | scrappi + **ly** |
 | wealthily | adv |  | wealthi + **ly** |
 | palatably | adv |  | palatab + **ly** |
+| thriftily | adv |  | thrifti + **ly** |
+| ethically | adv |  | ethical + **ly** |
+| helpfully | adv |  | helpful + **ly** |
+| inexactly | adv |  | inexact + **ly** |
+| initially | adv |  | initial + **ly** |
+| invisibly | adv |  | invisib + **ly** |
+| painterly | adj |  | painter + **ly** |
+| selfishly | adv |  | selfish + **ly** |
+| unhappily | adv |  | unhappi + **ly** |
 | singularly | adv |  | singular + **ly** |
 | pleasantly | adv |  | pleasant + **ly** |
 | pleasingly | adv |  | pleasing + **ly** |
@@ -1386,6 +1419,19 @@
 | unsuitably | adv |  | unsuitab + **ly** |
 | solitarily | adv |  | solitari + **ly** |
 | unsociably | adv |  | unsociab + **ly** |
+| faithfully | adv |  | faithful + **ly** |
+| forgivably | adv |  | forgivab + **ly** |
+| humorously | adv |  | humorous + **ly** |
+| impossibly | adv |  | impossib + **ly** |
+| improbably | adv |  | improbab + **ly** |
+| indirectly | adv |  | indirect + **ly** |
+| inevitably | adv |  | inevitab + **ly** |
+| inflexibly | adv |  | inflexib + **ly** |
+| internally | adv |  | internal + **ly** |
+| negatively | adv |  | negative + **ly** |
+| optionally | adv |  | optional + **ly** |
+| seasonably | adv |  | seasonab + **ly** |
+| unreliably | adv |  | unreliab + **ly** |
 | wholesomely | adv |  | wholesome + **ly** |
 | christianly | adv |  | christian + **ly** |
 | unadvisedly | adv |  | un + advised + **ly** |
@@ -1737,6 +1783,17 @@
 | respectably | adv |  | respectab + **ly** |
 | undesirably | adv |  | undesirab + **ly** |
 | unpalatably | adv |  | unpalatab + **ly** |
+| necessarily | adv |  | necessari + **ly** |
+| unalterably | adv |  | unalterab + **ly** |
+| imperfectly | adv |  | imperfect + **ly** |
+| imprecisely | adv |  | imprecise + **ly** |
+| incorrectly | adv |  | incorrect + **ly** |
+| inseparably | adv |  | inseparab + **ly** |
+| insincerely | adv |  | insincere + **ly** |
+| noiselessly | adv |  | noiseless + **ly** |
+| practically | adv |  | practical + **ly** |
+| transiently | adv |  | transient + **ly** |
+| unknowingly | adv |  | unknowing + **ly** |
 | electrically | adv |  | electrical + **ly** |
 | immoderately | adv |  | immoderate + **ly** |
 | thriftlessly | adv |  | thriftless + **ly** |
@@ -2041,6 +2098,14 @@
 | unnoticeably | adv |  | unnoticeab + **ly** |
 | undependably | adv |  | undependab + **ly** |
 | decipherably | adv |  | decipherab + **ly** |
+| artificially | adv |  | artificial + **ly** |
+| figuratively | adv |  | figurative + **ly** |
+| impressively | adv |  | impressive + **ly** |
+| inadequately | adv |  | inadequate + **ly** |
+| inhospitably | adv |  | inhospitab + **ly** |
+| irrelevantly | adv |  | irrelevant + **ly** |
+| subjectively | adv |  | subjective + **ly** |
+| transitively | adv |  | transitive + **ly** |
 | defencelessly | adv |  | defenceless + **ly** |
 | unrighteously | adv |  | unrighteous + **ly** |
 | complainingly | adv |  | complaining + **ly** |
@@ -2250,6 +2315,10 @@
 | inconceivably | adv |  | inconceivab + **ly** |
 | objectionably | adv |  | objectionab + **ly** |
 | dishonourably | adv |  | dishonourab + **ly** |
+| destructively | adv |  | destructive + **ly** |
+| insensitively | adv |  | insensitive + **ly** |
+| traditionally | adv |  | traditional + **ly** |
+| unpredictably | adv |  | unpredictab + **ly** |
 | unpropitiously | adv |  | unpropitious + **ly** |
 | reprehensively | adv |  | reprehensive + **ly** |
 | wholeheartedly | adv |  | wholehearted + **ly** |
@@ -2347,6 +2416,13 @@
 | unproductively | adv |  | unproductive + **ly** |
 | unrestrainedly | adv |  | unrestrained + **ly** |
 | unsuspectingly | adv |  | un + suspecting + **ly** |
+| praiseworthily | adv |  | praiseworthi + **ly** |
+| disconsolately | adv |  | disconsolate + **ly** |
+| disingenuously | adv |  | disingenuous + **ly** |
+| inconveniently | adv |  | inconvenient + **ly** |
+| metaphorically | adv |  | metaphorical + **ly** |
+| professionally | adv |  | professional + **ly** |
+| unscrupulously | adv |  | unscrupulous + **ly** |
 | inefficaciously | adv |  | inefficacious + **ly** |
 | postoperatively | adv |  | post + operative + **ly** |
 | inspirationally | adv |  | inspirational + **ly** |
@@ -2425,6 +2501,8 @@
 | interchangeably | adv |  | interchangeab + **ly** |
 | extraordinarily | adv |  | extraordinari + **ly** |
 | contradictorily | adv |  | contradictori + **ly** |
+| inappropriately | adv |  | inappropriate + **ly** |
+| unceremoniously | adv |  | unceremonious + **ly** |
 | multiplicatively | adv |  | multiplicative + **ly** |
 | noncompetitively | adv |  | noncompetitive + **ly** |
 | meteorologically | adv |  | meteorological + **ly** |

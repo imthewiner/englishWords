@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | baric | adj |  | **bar** + ic |
 | barite | noun |  | **bar** + ite |
 | isobar | noun |  | iso + **bar** |
+| barman | noun |  | **bar** + man |
 | minibar | noun |  | mini + **bar** |
 | microbar | noun |  | micro + **bar** |
 | crossbar | noun |  | cross + **bar** |

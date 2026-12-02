@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（55）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | notability | noun |  | not + **ability** |
 | movability | noun |  | mov + **ability** |
 | ratability | noun |  | rat + **ability** |
+| curability | noun |  | cur + **ability** |
 | bendability | noun |  | bend + **ability** |
 | burnability | noun |  | burn + **ability** |
 | readability | noun |  | read + **ability** |
@@ -55,6 +56,7 @@
 | replaceability | noun |  | re + place + **ability** |
 | respectability | noun |  | re + spect + **ability** |
 | dispensability | noun |  | dispens + **ability** |
+| sustainability | noun |  | sustain + **ability** |
 | exchangeability | noun |  | exchange + **ability** |
 | transferability | noun |  | transfer + **ability** |
 | approachability | noun |  | approach + **ability** |

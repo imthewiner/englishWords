@@ -13,7 +13,7 @@
 3. 古法语 de-
 4. 英语 de-
 
-## 相关单词（174）
+## 相关单词（177）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -134,6 +134,9 @@
 | independence | noun |  | in + **de** + pend + ence |
 | redeployment | noun |  | re + **de** + ployment |
 | dechlorinate | verb |  | **de** + chlorin + ate |
+| decommission | verb |  | **de** + commission |
+| deconsecrate | verb |  | **de** + consecrate |
+| depressurize | verb |  | **de** + pressurize |
 | demyelination | noun |  | **de** + myelin + ation |
 | demythologize | verb |  | **de** + mythologize |
 | decarboxylase | noun |  | **de** + carboxyl + ase |

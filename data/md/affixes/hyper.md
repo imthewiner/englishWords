@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（36）
+## 相关单词（40）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,11 +25,15 @@
 | hyperacidity | noun |  | **hyper** + acid + ity |
 | hyperpyrexia | noun |  | **hyper** + pyrexia |
 | hyperthermia | noun |  | **hyper** + therm + ia |
+| hyperkalemia | noun |  | **hyper** + kalemia |
+| hypervolemia | noun |  | **hyper** + volemia |
 | hyperhidrosis | noun |  | **hyper** + hidrosis |
 | hypersplenism | noun |  | **hyper** + splen + ism |
 | hypercritical | adj |  | **hyper** + critical |
 | hypermotility | noun |  | **hyper** + motility |
 | hypervelocity | adj |  | **hyper** + velocity |
+| hypercalcemia | noun |  | **hyper** + calc + emia |
+| hypernatremia | noun |  | **hyper** + natr + emia |
 | hypersensitive | adj |  | **hyper** + sensitive |
 | hypermenorrhea | noun |  | **hyper** + menorrhea |
 | hyperextension | noun |  | **hyper** + extension |

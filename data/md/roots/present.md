@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | presently | adv |  | **present** + ly |
 | represent | verb |  | re + **present** |
 | presentist | adj |  | **present** + ist |
+| presentism | noun |  | **present** + ism |
 | presentment | noun |  | **present** + ment |
 | presentable | adj |  | **present** + able |
 | presentness | noun |  | **present** + ness |

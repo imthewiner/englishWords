@@ -116,6 +116,7 @@
 - [deciphered](deciphered.md) — 
 - [decisive](decisive.md) — 
 - [deck](deck.md) — 
+- [declare](declare.root.md) — 
 - [declared](declared.md) — 
 - [decomposable](decomposable.md) — 
 - [decomposed](decomposed.md) — 
@@ -123,11 +124,13 @@
 - [deconstruct](deconstruct.md) — 
 - [deconstruction](deconstruction.md) — 
 - [decorate](decorate.md) — 
+- [decorated](decorated.root.md) — 
 - [decorative](decorative.md) — 
 - [decorous](decorous.md) — 
 - [dedicate](dedicate.md) — 
 - [dedicated](dedicated.md) — 
 - [dedication](dedication.md) — 
+- [deduce](deduce.root.md) — 
 - [deduct](deduct.md) — 
 - [deed](deed.md) — 
 - [deep](deep.md) — 
@@ -172,11 +175,13 @@
 - [degradable](degradable.md) — 
 - [degrade](degrade.md) — 
 - [degree](degree.md) — 
+- [dehiscent](dehiscent.root.md) — 
 - [deject](deject.md) — 
 - [dejected](dejected.md) — 
 - [deka](deka.md) — 
 - [delect](delect.md) — 
 - [deliberate](deliberate.md) — 
+- [delible](delible.root.md) — 
 - [delicacy](delicacy.md) — 
 - [delicate](delicate.md) — 
 - [delicious](delicious.md) — 
@@ -258,6 +263,7 @@
 - [dermis](dermis.md) — 
 - [descend](descend.md) — 
 - [descended](descended.md) — 
+- [describe](describe.root.md) — 
 - [descript](descript.md) — 
 - [descriptive](descriptive.md) — 
 - [desert](desert.md) — 
@@ -290,11 +296,13 @@
 - [destinate](destinate.md) — 
 - [destine](destine.md) — 
 - [destroy](destroy.md) — 
+- [destruct](destruct.root.md) — 
 - [destructive](destructive.md) — 
 - [detach](detach.md) — 
 - [detached](detached.md) — 
 - [detain](detain.md) — 
 - [detect](detect.md) — 
+- [detectable](detectable.root.md) — 
 - [detected](detected.md) — 
 - [deter](deter.md) — 
 - [determin](determin.stem.md) — 
@@ -357,6 +365,7 @@
 - [dichotomous](dichotomous.md) — 
 - [dick](dick.md) — 
 - [dicotyledon](dicotyledon.md) — 
+- [dictate](dictate.root.md) — 
 - [dictator](dictator.md) — 
 - [dictatorial](dictatorial.md) — 
 - [diction](diction.md) — 
@@ -392,6 +401,7 @@
 - [dilative](dilative.md) — 
 - [dilator](dilator.md) — 
 - [diligent](diligent.md) — 
+- [dilute](dilute.root.md) — 
 - [diluted](diluted.md) — 
 - [diluvial](diluvial.md) — 
 - [diluvian](diluvian.md) — 
@@ -405,6 +415,7 @@
 - [dinner](dinner.md) — 
 - [diocese](diocese.md) — 
 - [diol](diol.md) — 
+- [dioxide](dioxide.root.md) — 
 - [dip](dip.md) — 
 - [diphenyl](diphenyl.md) — 
 - [diphthong](diphthong.md) — 
@@ -739,6 +750,7 @@
 - [dunk](dunk.md) — 
 - [duoden](duoden.md) — 
 - [duodenal](duodenal.md) — 
+- [duplicate](duplicate.root.md) — 
 - [duplication](duplication.md) — 
 - [dural](dural.md) — 
 - [dusk](dusk.md) — 

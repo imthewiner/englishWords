@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（556）
+## 相关单词（557）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -214,6 +214,7 @@
 | plating | noun |  | plat + **ing** |
 | staging | verb |  | stag + **ing** |
 | cupping | noun |  | cupp + **ing** |
+| tracing | noun |  | trac + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |

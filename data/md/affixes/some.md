@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（50）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | fivesome | noun |  | five + **some** |
 | foursome | noun |  | four + **some** |
 | toilsome | adj |  | toil + **some** |
+| lovesome | adj |  | love + **some** |
 | lightsome | adj |  | light + **some** |
 | microsome | noun |  | micro + **some** |
 | sevensome | noun |  | seven + **some** |
@@ -57,6 +58,7 @@
 | flavoursome | adj |  | flavour + **some** |
 | quarrelsome | adj |  | quarrel + **some** |
 | torturesome | adj |  | torture + **some** |
+| venturesome | adj |  | venture + **some** |
 | gruesomeness | noun |  | grue + **some** + ness |
 | adventuresome |  |  | adventure + **some** |
 | burdensomeness | noun |  | burden + **some** + ness |

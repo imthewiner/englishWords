@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | immunogenicity | noun |  | **immuno** + genic + ity |
 | immunoglobulin | noun |  | **immuno** + globulin |
 | immunochemistry | noun |  | **immuno** + chemistry |
+| immunodeficient | adj |  | **immuno** + deficient |
 | immunosuppressed | adj |  | **immuno** + suppressed |
 | immunodeficiency | noun |  | **immuno** + deficiency |
 | immunosuppressor | noun |  | **immuno** + suppress + or |
@@ -25,6 +26,7 @@
 | immunocompromised | adj |  | **immuno** + compromised |
 | immunosuppressant | adj |  | **immuno** + suppress + ant |
 | immunosuppressive | adj |  | **immuno** + suppressive |
+| immunosuppression | noun |  | **immuno** + suppression |
 | immunofluorescence | noun |  | **immuno** + fluorescence |
 | immunohistochemistry | noun |  | **immuno** + histochemistry |
 | immunoelectrophoresis | noun |  | **immuno** + electro + phoresis |

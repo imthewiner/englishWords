@@ -48,6 +48,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unacceptable](unacceptable.md) — 
 - [unaffect](unaffect.md) — 
 - [unaffected](unaffected.md) — 
+- [unalterable](unalterable.root.md) — 
 - [unambiguous](unambiguous.md) — 
 - [unambitious](unambitious.md) — 
 - [unanimous](unanimous.md) — 
@@ -145,6 +146,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unfit](unfit.md) — 
 - [unforgiving](unforgiving.md) — 
 - [unfriend](unfriend.md) — 
+- [unfriendly](unfriendly.root.md) — 
 - [ungarment](ungarment.md) — 
 - [ungraceful](ungraceful.md) — 
 - [ungracious](ungracious.md) — 
@@ -179,12 +181,14 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unite](unite.md) — 
 - [united](united.md) — 
 - [universal](universal.md) — 
+- [universe](universe.root.md) — 
 - [unjust](unjust.md) — 
 - [unkempt](unkempt.md) — 
 - [unkind](unkind.md) — 
 - [unknowing](unknowing.md) — 
 - [unlawful](unlawful.md) — 
 - [unlike](unlike.md) — 
+- [unlucky](unlucky.root.md) — 
 - [unmanageable](unmanageable.md) — 
 - [unmanful](unmanful.md) — 
 - [unmelodious](unmelodious.md) — 
@@ -205,6 +209,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unpleasing](unpleasing.md) — 
 - [unpointed](unpointed.md) — 
 - [unprecedented](unprecedented.md) — 
+- [unpredictable](unpredictable.root.md) — 
 - [unpretentious](unpretentious.md) — 
 - [unproductive](unproductive.md) — 
 - [unprofitable](unprofitable.md) — 
@@ -292,6 +297,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [urethane](urethane.md) — 
 - [urethr](urethr.md) — 
 - [urethro](urethro.md) — 
+- [urgent](urgent.root.md) — 
 - [urgy](urgy.md) — 
 - [urinary](urinary.md) — 
 - [urine](urine.root.md) — 
@@ -311,6 +317,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [uterine](uterine.md) — 
 - [utile](utile.md) — 
 - [utilisation](utilisation.md) — 
+- [utility](utility.root.md) — 
 - [utilization](utilization.md) — 
 - [utilize](utilize.root.md) — 
 - [utter](utter.md) — 

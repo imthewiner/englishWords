@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | cookie | noun |  | **cook** + ie |
+| cooker | noun |  | **cook** + er |
 | cooking | adj |  | **cook** + ing |
 | cookery | noun |  | **cook** + ery |
 | precook | verb |  | pre + **cook** |

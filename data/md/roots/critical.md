@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | acritical |  |  | a + **critical** |
+| uncritical | adj |  | un + **critical** |
 | criticality | noun |  | **critical** + ity |
 | noncritical | adj |  | non + **critical** |
 | criticalness | noun |  | **critical** + ness |

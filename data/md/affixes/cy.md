@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | idiocy | noun |  | idio + **cy** |
+| normalcy | noun |  | normal + **cy** |
 | captaincy | noun |  | captain + **cy** |
 | generalcy | noun |  | general + **cy** |
 | baronetcy | noun |  | baronet + **cy** |

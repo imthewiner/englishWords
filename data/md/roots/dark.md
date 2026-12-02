@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | darkish | adj |  | **dark** + ish |
 | semidark | noun |  | semi + **dark** |
 | darkling | noun |  | **dark** + ling |
+| darkness | noun |  | **dark** + ness |
 
 ## 证据原文
 

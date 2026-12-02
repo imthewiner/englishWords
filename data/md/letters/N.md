@@ -82,6 +82,8 @@
 - [neat](neat.md) — 
 - [neath](neath.md) — 
 - [nebulous](nebulous.md) — 
+- [necessary](necessary.root.md) — 
+- [necessity](necessity.root.md) — 
 - [neck](neck.md) — 
 - [necked](necked.md) — 
 - [necro](necro.md) — 
@@ -176,6 +178,7 @@
 - [nominal](nominal.md) — 
 - [nominalist](nominalist.md) — 
 - [nominate](nominate.md) — 
+- [nominativ](nominativ.stem.md) — 
 - [nomy](nomy.md) — 
 - [non](non.root.md) — 
 - [nona](nona.md) — 
@@ -208,10 +211,12 @@
 - [notched](notched.md) — 
 - [note](note.md) — 
 - [noted](noted.md) — 
+- [nothing](nothing.root.md) — 
 - [notice](notice.md) — 
 - [noticeable](noticeable.md) — 
 - [noticed](noticed.md) — 
 - [notorious](notorious.md) — 
+- [noun](noun.root.md) — 
 - [nourish](nourish.md) — 
 - [nourished](nourished.md) — 
 - [nourishment](nourishment.md) — 

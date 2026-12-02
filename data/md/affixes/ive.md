@@ -13,7 +13,7 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（179）
+## 相关单词（192）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | denotive | adj |  | denot + **ive** |
 | inducive | adj |  | induc + **ive** |
 | incitive | adj |  | incit + **ive** |
+| accusive |  |  | accus + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
@@ -49,6 +50,8 @@
 | promotive | adj |  | promot + **ive** |
 | reversive | adj |  | revers + **ive** |
 | enhancive | adj |  | enhanc + **ive** |
+| sensitive | noun |  | sens + it + **ive** |
+| educative | adj |  | educat + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -93,6 +96,11 @@
 | suspensive | adj |  | suspens + **ive** |
 | medicative | adj |  | medicat + **ive** |
 | permeative | adj |  | permeat + **ive** |
+| regulative | adj |  | regulat + **ive** |
+| conductive | adj |  | conduct + **ive** |
+| disruptive | adj |  | disrupt + **ive** |
+| impressive | adj |  | impress + **ive** |
+| nominative | adj |  | nominat + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
@@ -132,6 +140,7 @@
 | instigative | adj |  | instigat + **ive** |
 | denigrative | adj |  | denigrat + **ive** |
 | repudiative | adj |  | repudiat + **ive** |
+| circulative | adj |  | circulat + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |
@@ -161,6 +170,8 @@
 | propitiative | adj |  | propitiat + **ive** |
 | articulative | adj |  | articulat + **ive** |
 | emancipative | adj |  | emancipat + **ive** |
+| manipulative | adj |  | manipulat + **ive** |
+| annihilative | adj |  | annihilat + **ive** |
 | extrospective | adj |  | extrospect + **ive** |
 | retrospective | noun |  | retrospect + **ive** |
 | effectiveness | noun |  | ef + fect + **ive** + ness |
@@ -186,6 +197,8 @@
 | contaminative | adj |  | contaminat + **ive** |
 | disseminative | adj |  | disseminat + **ive** |
 | reverberative | adj |  | reverberat + **ive** |
+| agglomerative | adj |  | agglomerat + **ive** |
+| incorporative | adj |  | incorporat + **ive** |
 | aggressiveness | noun |  | ag + gress + **ive** + ness |
 | nonrestrictive | adj |  | non + restrict + **ive** |
 | oppressiveness | noun |  | oppress + **ive** + ness |

@@ -31,6 +31,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 
 - [vacant](vacant.md) — 
 - [vacation](vacation.md) — 
+- [vaccinated](vaccinated.root.md) — 
 - [vacillate](vacillate.root.md) — 
 - [vacuole](vacuole.root.md) — 
 - [vacuous](vacuous.md) — 
@@ -136,6 +137,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [verse](verse.md) — 
 - [versed](versed.md) — 
 - [version](version.md) — 
+- [verso](verso.root.md) — 
 - [vert](vert.md) — 转；转向
 - [vertebral](vertebral.md) — 
 - [vertebrate](vertebrate.md) — 

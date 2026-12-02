@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（505）
+## 相关单词（519）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | tidal | adj |  | tid + **al** |
 | zonal | adj |  | zon + **al** |
 | uveal | adj |  | uve + **al** |
+| ideal | adj |  | ide + **al** |
 | formal | adj. | 正式的 | form + **al** |
 | mental | adj. | 心理的；精神的 | ment + **al** |
 | verbal | noun |  | verb + **al** |
@@ -49,6 +50,7 @@
 | vulval | adj |  | vulv + **al** |
 | bursal | adj |  | burs + **al** |
 | scopal | adj |  | scop + **al** |
+| lineal | adj |  | line + **al** |
 | lingual | adj. | 语言的；舌的 | lingu + **al** |
 | nominal | adj. | 名义上的；名义的 | nomin + **al** |
 | thermal | adj. | 热的；保暖的 | therm + **al** |
@@ -115,6 +117,8 @@
 | remittal | noun |  | remitt + **al** |
 | dyspneal | adj |  | dyspne + **al** |
 | nurtural | adj |  | nurtur + **al** |
+| festival | adj |  | festiv + **al** |
+| supposal | noun |  | suppos + **al** |
 | bilingual | adj. | 双语的 | bi + lingu + **al** |
 | mentality | n. | 心态；思维方式 | ment + **al** + ity |
 | fictional | adj |  | fiction + **al** |
@@ -164,6 +168,7 @@
 | cursorial | adj |  | cursori + **al** |
 | blastemal | adj |  | blastem + **al** |
 | estuarial | adj |  | estuari + **al** |
+| universal | noun |  | univers + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -248,6 +253,10 @@
 | antimonial | adj |  | antimoni + **al** |
 | prototypal | adj |  | prototyp + **al** |
 | endocrinal | adj |  | endocrin + **al** |
+| industrial | noun |  | industri + **al** |
+| orchestral | adj |  | orchestr + **al** |
+| esthetical | adj |  | esthetic + **al** |
+| withdrawal | noun |  | withdraw + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -322,6 +331,10 @@
 | disciplinal | adj |  | disciplin + **al** |
 | transferral | noun |  | transferr + **al** |
 | apicultural | adj |  | apicultur + **al** |
+| aesthetical | adj |  | aesthetic + **al** |
+| idiomatical | adj |  | idiomatic + **al** |
+| intensional | adj |  | intension + **al** |
+| sentimental | adj |  | sentiment + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |
@@ -444,6 +457,7 @@
 | unintentional | adj |  | un + intent + ion + **al** |
 | unsensational | adj |  | un + sensation + **al** |
 | architectural | adj |  | architectur + **al** |
+| horticultural | adj |  | horticultur + **al** |
 | conversational | adj |  | conversation + **al** |
 | distributional | adj |  | distribution + **al** |
 | insurrectional | adj |  | insurrection + **al** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | heterozygote | noun |  | **hetero** + zygote |
 | heterozygous | adj |  | **hetero** + zygous |
 | heteroecious | adj |  | **heter** + oecious |
+| heterocercal | adj |  | **hetero** + cercal |
 | heterosporous | adj |  | **hetero** + sporous |
 | heterometabolic | adj |  | **hetero** + metabolic |
 | heterometabolism | noun |  | **hetero** + metabolism |

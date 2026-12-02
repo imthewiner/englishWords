@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | bounden | adj |  | **bound** + en |
 | boundary | noun |  | **bound** + ary |
 | outbound | noun |  | out + **bound** |
+| boundless | adj |  | **bound** + less |
 | bounderish | adj |  | **bound** + er + ish |
 
 ## 证据原文

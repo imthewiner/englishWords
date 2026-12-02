@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（148）
+## 相关单词（155）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | paganism | noun |  | pagan + **ism** |
 | stoicism | noun |  | stoic + **ism** |
 | virilism | noun |  | viril + **ism** |
+| snobbism | noun |  | snobb + **ism** |
 | mutualism | noun |  | mutual + **ism** |
 | occultism | noun |  | occult + **ism** |
 | racialism | noun |  | racial + **ism** |
@@ -75,6 +76,7 @@
 | vandalism | noun |  | vandal + **ism** |
 | communism | noun |  | commun + **ism** |
 | animatism | noun |  | animat + **ism** |
+| socialism | noun |  | social + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
 | naturalism | noun |  | natural + **ism** |
 | pacificism | noun |  | pacific + **ism** |
@@ -102,6 +104,9 @@
 | parasitism | noun |  | parasit + **ism** |
 | moderatism | noun |  | moderat + **ism** |
 | suffragism | noun |  | suffrag + **ism** |
+| insularism | noun |  | insular + **ism** |
+| militarism | noun |  | militar + **ism** |
+| presentism | noun |  | present + **ism** |
 | synchronism | noun |  | syn + chron + **ism** |
 | agnosticism | noun |  | a + gnostic + **ism** |
 | orientalism | noun |  | oriental + **ism** |
@@ -140,6 +145,8 @@
 | microorganism | noun |  | micro + organ + **ism** |
 | neoliberalism | noun |  | neo + liberal + **ism** |
 | aldosteronism | noun |  | aldosteron + **ism** |
+| trophotropism | noun |  | tropho + trop + **ism** |
+| descriptivism | noun |  | descriptiv + **ism** |
 | fundamentalism | noun |  | fundamental + **ism** |
 | hypoadrenalism | noun |  | hypo + adrenal + **ism** |
 | segregationism | noun |  | segregation + **ism** |

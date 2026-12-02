@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（44）
+## 相关单词（45）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | biogenetic | adj |  | **bio** + gene + tic |
 | biometrics | noun |  | **bio** + metrics |
 | bioscience | noun |  | **bio** + science |
+| biophysics | noun |  | **bio** + physics |
 | biofeedback | noun |  | **bio** + feedback |
 | bioclimatic | adj |  | **bio** + climatic |
 | biocatalyst | noun |  | **bio** + catalyst |

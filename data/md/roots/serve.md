@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | servile | adj |  | **serv** + ile |
 | serving | noun |  | **serv** + ing |
 | subserve | verb |  | sub + **serve** |
+| servitude | noun |  | **serv** + itude |
 
 ## 证据原文
 

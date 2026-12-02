@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | vulgarity | noun |  | **vulgar** + ity |
 | vulgarian | noun |  | **vulgar** + ian |
 | vulgarise | verb |  | **vulgar** + ise |
+| vulgarize | verb |  | **vulgar** + ize |
 | vulgarization | noun |  | **vulgar** + ization |
 
 ## 证据原文

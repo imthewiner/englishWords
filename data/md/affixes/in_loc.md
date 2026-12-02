@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（33）
+## 相关单词（39）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -45,11 +45,17 @@
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |
 | innocuous | adj |  | **in** + nocuous |
 | innervate | verb |  | **in** + nerv + ate |
+| imbalance | noun |  | **im** + balance |
 | immaculate | adj |  | **im** + macul + ate |
 | inscription | n. | 铭文；题写 | **in** + script + ion |
 | incorporate | v. | 纳入；合并 | **in** + corp + or + ate |
+| impermeable | adj |  | **im** + permeable |
 | indoctrinate | verb |  | **in** + doctrin + ate |
+| impartiality | noun |  | **im** + partial + ity |
+| imperfection | noun |  | **im** + perfection |
+| irreplaceable | adj |  | **ir** + replaceable |
 | indeterminably | adv |  | **in** + determin + ably |
+| immobilization | noun |  | **im** + mobilization |
 
 ## 证据原文
 

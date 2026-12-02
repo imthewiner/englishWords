@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | ochlocracy | noun |  | ochlo + **cracy** |
 | technocracy | noun |  | techno + **cracy** |
 | gynecocracy | noun |  | gyneco + **cracy** |
+| meritocracy | noun |  | merit + o + **cracy** |
 | gerontocracy | noun |  | geronto + **cracy** |
 
 ## 证据原文

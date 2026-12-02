@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（23）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | isocyclic | adj |  | **iso** + cyclic |
 | isomerase | noun |  | **iso** + mer + ase |
 | isomerize | verb |  | **iso** + mer + ize |
+| isotropic | adj |  | **iso** + tropic |
 | isoleucine | noun |  | **iso** + leucine |
 | isothermic | adj |  | **iso** + thermic |
 | isometropia | noun |  | **iso** + metr + opia |
@@ -32,6 +33,7 @@
 | isomorphous | adj |  | **iso** + morphous |
 | isobutylene | noun |  | **iso** + butylene |
 | isopropanol | noun |  | **iso** + propanol |
+| isomorphism | noun |  | **iso** + morphism |
 | isobilateral | adj |  | **iso** + bilateral |
 | isoagglutinin | noun |  | **iso** + agglutinin |
 | isomerisation | noun |  | **iso** + mer + isation |

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | redirect | verb |  | re + **direct** |
 | directly | conj |  | **direct** + ly |
+| director | noun |  | **direct** + or |
 | direction | noun |  | **direct** + ion |
 | misdirect | verb |  | mis + **direct** |
 | directory | noun |  | **direct** + ory |

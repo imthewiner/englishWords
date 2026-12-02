@@ -90,6 +90,7 @@
 - [tapped](tapped.md) — 
 - [tapper](tapper.md) — 
 - [tar](tar.md) — 
+- [tardy](tardy.root.md) — 
 - [tarnished](tarnished.md) — 
 - [tarsal](tarsal.md) — 
 - [tart](tart.md) — 
@@ -156,6 +157,7 @@
 - [telephony](telephony.md) — 
 - [telescopic](telescopic.md) — 
 - [telescoping](telescoping.md) — 
+- [television](television.root.md) — 
 - [telio](telio.root.md) — 
 - [tell](tell.md) — 
 - [tellable](tellable.md) — 
@@ -200,9 +202,11 @@
 - [terato](terato.md) — 
 - [tergiversate](tergiversate.root.md) — 
 - [term](term.root.md) — 
+- [termin](termin.stem.md) — 
 - [terminal](terminal.md) — 
 - [terminate](terminate.root.md) — 
 - [terminous](terminous.md) — 
+- [termit](termit.stem.md) — 
 - [terr](terr.md) — 土地；陆地
 - [terrestrial](terrestrial.md) — 
 - [terrible](terrible.md) — 
@@ -307,7 +311,9 @@
 - [thresh](thresh.md) — 
 - [thrift](thrift.md) — 
 - [thriftless](thriftless.md) — 
+- [thrifty](thrifty.root.md) — 
 - [thrill](thrill.md) — 
+- [thrive](thrive.root.md) — 
 - [throat](throat.md) — 
 - [throb](throb.md) — 
 - [thromb](thromb.md) — 
@@ -457,6 +463,7 @@
 - [toxin](toxin.md) — 
 - [toy](toy.md) — 
 - [tra](tra.md) — 
+- [trace](trace.root.md) — 
 - [traceable](traceable.md) — 
 - [tracheitis](tracheitis.md) — 
 - [tracheo](tracheo.md) — 
@@ -496,6 +503,7 @@
 - [transference](transference.md) — 
 - [transform](transform.md) — 
 - [transgress](transgress.md) — 
+- [transient](transient.root.md) — 
 - [transistor](transistor.md) — 
 - [transit](transit.md) — 
 - [transition](transition.md) — 
@@ -506,6 +514,8 @@
 - [translate](translate.md) — 
 - [translation](translation.md) — 
 - [translational](translational.md) — 
+- [transmiss](transmiss.stem.md) — 
+- [transmissi](transmissi.stem.md) — 
 - [transmissible](transmissible.md) — 
 - [transmit](transmit.md) — 
 - [transmitter](transmitter.md) — 
@@ -536,6 +546,7 @@
 - [treasurer](treasurer.md) — 
 - [treasury](treasury.md) — 
 - [treat](treat.md) — 
+- [treated](treated.root.md) — 
 - [tree](tree.md) — 
 - [tremendous](tremendous.md) — 
 - [tremulous](tremulous.md) — 
@@ -614,6 +625,7 @@
 - [trustee](trustee.md) — 
 - [trustful](trustful.md) — 
 - [trusting](trusting.md) — 
+- [trustworthy](trustworthy.root.md) — 
 - [trusty](trusty.md) — 
 - [truth](truth.md) — 
 - [truthful](truthful.md) — 

@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | prioress | noun |  | **prior** + ess |
+| priority | noun |  | **prior** + ity |
 | priorship | noun |  | **prior** + ship |
 
 ## 证据原文

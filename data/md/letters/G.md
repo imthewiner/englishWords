@@ -81,6 +81,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [gathering](gathering.md) — 
 - [gauche](gauche.md) — 
 - [gaud](gaud.md) — 
+- [gaudi](gaudi.stem.md) — 
 - [gaudy](gaudy.root.md) — 
 - [gauge](gauge.md) — 
 - [gaunt](gaunt.md) — 
@@ -136,6 +137,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [geography](geography.md) — 
 - [geological](geological.md) — 
 - [geology](geology.md) — 
+- [geometer](geometer.root.md) — 
 - [geometric](geometric.md) — 
 - [geothermal](geothermal.md) — 
 - [germ](germ.md) — 
@@ -182,6 +184,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [glaring](glaring.md) — 
 - [glass](glass.md) — 
 - [glasses](glasses.md) — 
+- [glazed](glazed.root.md) — 
 - [gleam](gleam.md) — 
 - [glean](glean.md) — 
 - [glee](glee.md) — 
@@ -199,6 +202,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [globulin](globulin.md) — 
 - [gloom](gloom.md) — 
 - [gloomy](gloomy.root.md) — 
+- [glorify](glorify.root.md) — 
 - [glorious](glorious.md) — 
 - [glory](glory.root.md) — 
 - [gloss](gloss.md) — 
@@ -301,6 +305,7 @@ G 是罗马人在 C 上加一笔造出的新字母。此前 C 兼记 /k/ 与 /g/
 - [graphic](graphic.md) — 
 - [graphics](graphics.md) — 
 - [graphy](graphy.md) — 
+- [grasp](grasp.root.md) — 
 - [grass](grass.md) — 
 - [grate](grate.md) — 
 - [grateful](grateful.md) — 

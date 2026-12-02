@@ -77,6 +77,7 @@
 - [haphazard](haphazard.md) — 
 - [haplo](haplo.md) — 
 - [happen](happen.md) — 
+- [happily](happily.root.md) — 
 - [happiness](happiness.md) — 
 - [happy](happy.md) — 
 - [haptic](haptic.md) — 
@@ -170,6 +171,7 @@
 - [heeding](heeding.md) — 
 - [heedless](heedless.md) — 
 - [heel](heel.md) — 
+- [height](height.root.md) — 
 - [heinous](heinous.md) — 
 - [heir](heir.md) — 
 - [helio](helio.md) — 
@@ -237,6 +239,7 @@
 - [hideous](hideous.md) — 
 - [hidrosis](hidrosis.md) — 
 - [hierarchical](hierarchical.md) — 
+- [hierarchy](hierarchy.root.md) — 
 - [hiero](hiero.md) — 
 - [hieroglyph](hieroglyph.md) — 
 - [hieroglyphical](hieroglyphical.md) — 
@@ -292,6 +295,7 @@
 - [hollow](hollow.md) — 
 - [holo](holo.md) — 
 - [holograph](holograph.md) — 
+- [holophyte](holophyte.root.md) — 
 - [holy](holy.md) — 
 - [home](home.md) — 
 - [homeless](homeless.md) — 
@@ -375,6 +379,7 @@
 - [hump](hump.md) — 
 - [hunch](hunch.md) — 
 - [hundred](hundred.md) — 
+- [hungry](hungry.root.md) — 
 - [hunt](hunt.md) — 
 - [hunter](hunter.md) — 
 - [hurried](hurried.md) — 

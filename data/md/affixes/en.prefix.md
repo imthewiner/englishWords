@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（75）
+## 相关单词（76）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | enjoyer | noun |  | **en** + joy + er |
 | ensnare | verb |  | **en** + snare |
 | ensnarl | verb |  | **en** + snarl |
+| encrypt | verb |  | **en** + crypt |
 | ensconce | verb |  | **en** + sconce |
 | envision | verb |  | **en** + vision |
 | entangle | verb |  | **en** + tangle |

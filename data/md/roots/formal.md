@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| formally | adv |  | **formal** + ly |
 | formality | noun |  | **formal** + ity |
 | formalise | verb |  | **formal** + ise |
 | formalize | verb |  | **formal** + ize |

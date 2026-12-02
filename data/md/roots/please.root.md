@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | pleaser | noun |  | **pleas** + er |
 | pleasant | noun |  | **pleas** + ant |
 | pleasing | adj |  | **pleas** + ing |
+| displease | verb |  | dis + **please** |
 
 ## 证据原文
 

@@ -13,7 +13,7 @@
 3. 希腊 θερμός
 4. 英语 -therm
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | thermometer | n. | 温度计 | **therm** + o + meter |
 | ectothermic | adj |  | ecto + **therm** + ic |
 | thermionics | noun |  | **therm** + ion + ics |
+| hypothermia | noun |  | hypo + **therm** + ia |
 | hyperthermia | noun |  | hyper + **therm** + ia |
 | normothermia | noun |  | normo + **therm** + ia |
 | poikilotherm | adj |  | poikilo + **therm** |

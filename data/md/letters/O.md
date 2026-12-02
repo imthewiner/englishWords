@@ -176,6 +176,7 @@
 - [opportune](opportune.md) — 
 - [opportunist](opportunist.md) — 
 - [opposable](opposable.md) — 
+- [oppose](oppose.root.md) — 
 - [opposed](opposed.md) — 
 - [opposite](opposite.md) — 
 - [oppress](oppress.md) — 
@@ -187,6 +188,7 @@
 - [optimal](optimal.md) — 
 - [optimist](optimist.md) — 
 - [optimistic](optimistic.md) — 
+- [optional](optional.root.md) — 
 - [opto](opto.md) — 
 - [opulent](opulent.md) — 
 - [oral](oral.md) — 
@@ -194,6 +196,7 @@
 - [orate](orate.md) — 
 - [orbit](orbit.md) — 
 - [orbital](orbital.md) — 
+- [orchestra](orchestra.root.md) — 
 - [ordain](ordain.md) — 
 - [order](order.md) — 
 - [ordered](ordered.md) — 

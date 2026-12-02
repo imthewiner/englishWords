@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| ideally | adv |  | **ideal** + ly |
 | idealize | verb |  | **ideal** + ize |
 | idealism | noun |  | **ideal** + ism |
 | ideality | noun |  | **ideal** + ity |

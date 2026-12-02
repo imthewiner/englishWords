@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（386）
+## 相关单词（393）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -177,6 +177,7 @@
 | visaged | adj |  | visag + **ed** |
 | noduled | adj |  | nodul + **ed** |
 | volumed | adj |  | volum + **ed** |
+| bigoted | adj |  | bigot + **ed** |
 | mannered | adj |  | manner + **ed** |
 | weaponed | adj |  | weapon + **ed** |
 | wretched | adj |  | wretch + **ed** |
@@ -252,6 +253,8 @@
 | bristled | verb |  | bristl + **ed** |
 | scrubbed | verb |  | scrubb + **ed** |
 | stubbled | adj |  | stubbl + **ed** |
+| educated | verb |  | educat + **ed** |
+| petalled | adj |  | petall + **ed** |
 | garmented | adj |  | garment + **ed** |
 | ungrasped | adj |  | ungrasp + **ed** |
 | benighted | adj |  | benight + **ed** |
@@ -331,6 +334,8 @@
 | sculptured | adj |  | sculptur + **ed** |
 | propertied | adj |  | properti + **ed** |
 | carbuncled | adj |  | carbuncl + **ed** |
+| sacculated | adj |  | saccul + at + **ed** |
+| spectacled | adj |  | spectacl + **ed** |
 | introverted | adj |  | introvert + **ed** |
 | varicolored | adj |  | vari + color + **ed** |
 | foresighted | adj |  | fore + sight + **ed** |
@@ -379,6 +384,7 @@
 | floodlighted | verb |  | floodlight + **ed** |
 | crackbrained | adj |  | crack + brain + **ed** |
 | domesticated | verb |  | domesticat + **ed** |
+| bespectacled | adj |  | be + spectacl + **ed** |
 | disinterested | adj |  | disinterest + **ed** |
 | unprecedented | adj |  | un + precedent + **ed** |
 | compartmented | adj |  | compartment + **ed** |
@@ -392,6 +398,7 @@
 | abstractedness |  |  | abstract + **ed** + ness |
 | interconnected | adj |  | inter + connect + **ed** |
 | industrialised | adj |  | industrialis + **ed** |
+| industrialized | adj |  | industrializ + **ed** |
 | disinterestedly | adv |  | dis + interest + **ed** + ly |
 | foresightedness | noun |  | fore + sight + **ed** + ness |
 | unconnectedness | noun |  | un + connect + **ed** + ness |

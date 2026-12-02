@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（85）
+## 相关单词（86）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -64,6 +64,7 @@
 | undersexed | adj |  | **under** + sexed |
 | understudy | verb |  | **under** + study |
 | undervalue | verb |  | **under** + value |
+| underpants | noun |  | **under** + pants |
 | underbodice | noun |  | **under** + bodice |
 | undercharge | noun |  | **under** + charge |
 | underexpose | verb |  | **under** + expose |

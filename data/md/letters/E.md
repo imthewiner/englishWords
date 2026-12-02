@@ -89,6 +89,7 @@
 - [edited](edited.md) — 
 - [editor](editor.md) — 
 - [editorial](editorial.md) — 
+- [educate](educate.root.md) — 
 - [educated](educated.md) — 
 - [education](education.md) — 
 - [educational](educational.md) — 
@@ -117,6 +118,7 @@
 - [eighteen](eighteen.md) — 
 - [einstein](einstein.md) — 
 - [elaborate](elaborate.md) — 
+- [elaborated](elaborated.root.md) — 
 - [elastic](elastic.md) — 
 - [elasticity](elasticity.md) — 
 - [elder](elder.md) — 
@@ -195,6 +197,7 @@
 - [employ](employ.md) — 
 - [employable](employable.md) — 
 - [employed](employed.md) — 
+- [employment](employment.root.md) — 
 - [empower](empower.md) — 
 - [empty](empty.root.md) — 
 - [emulous](emulous.md) — 
@@ -247,6 +250,7 @@
 - [energetic](energetic.md) — 
 - [energetically](energetically.md) — 
 - [energise](energise.root.md) — 
+- [energy](energy.root.md) — 
 - [enfeeble](enfeeble.md) — 
 - [enfeoff](enfeoff.md) — 
 - [enforce](enforce.md) — 
@@ -376,6 +380,7 @@
 - [erythr](erythr.md) — 
 - [erythritol](erythritol.md) — 
 - [erythro](erythro.md) — 
+- [escalate](escalate.root.md) — 
 - [escapable](escapable.md) — 
 - [escape](escape.md) — 
 - [escarp](escarp.md) — 
@@ -410,6 +415,7 @@
 - [ether](ether.md) — 
 - [ethereal](ethereal.md) — 
 - [ethic](ethic.md) — 
+- [ethical](ethical.root.md) — 
 - [ethics](ethics.md) — 
 - [ethnic](ethnic.md) — 
 - [ethno](ethno.root.md) — 
@@ -522,6 +528,7 @@
 - [expire](expire.root.md) — 
 - [expired](expired.md) — 
 - [explain](explain.md) — 
+- [explainable](explainable.root.md) — 
 - [explained](explained.md) — 
 - [explicable](explicable.md) — 
 - [explicit](explicit.md) — 
@@ -539,6 +546,7 @@
 - [export](export.md) — 
 - [exportable](exportable.md) — 
 - [expose](expose.md) — 
+- [expostul](expostul.stem.md) — 
 - [exposure](exposure.md) — 
 - [expound](expound.md) — 
 - [express](express.md) — 

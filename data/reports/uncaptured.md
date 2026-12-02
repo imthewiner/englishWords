@@ -1,63 +1,63 @@
 # 未收录单词原因分类报告
 
-生成时间：2026-12-02 11:38:45　数据库：`data/db/etymology.db`
+生成时间：2026-12-02 12:21:58　数据库：`data/db/etymology.db`
 
 ## 一句话结论
 
-`master.txt` 共 **68,251** 词，已进入 `words` **20,447** 词（覆盖率 **29.96%**），剩余 **47,804** 词未收录。这 4.8 万词里 **大部分不是词根词缀结构**，硬切就是造假；能靠证据发布的量已到顶，约七成词只适合作为词源探源展示，不进词族。
+`master.txt` 共 **68,251** 词，已进入 `words` **21,126** 词（覆盖率 **30.95%**），剩余 **47,125** 词未收录。这 4.7 万词里 **大部分不是词根词缀结构**，硬切就是造假；能靠证据发布的量已到顶，约七成词只适合作为词源探源展示，不进词族。
 
-**先纠正一个口径**：父任务的进度说明写「68,251 词已全部处理完毕」，实际不成立。有 **14,512** 个词在 `research` 表里没有记录（从未抓过），另有 **192** 个词有记录但原文为空。这部分不是「没通过门」，而是「没探过源」，要补只能重跑抓取。
+**先纠正一个口径**：父任务的进度说明写「68,251 词已全部处理完毕」，实际不成立。有 **12,873** 个词在 `research` 表里没有记录（从未抓过），另有 **192** 个词有记录但原文为空。这部分不是「没通过门」，而是「没探过源」，要补只能重跑抓取。
 
 ## 分类汇总
 
 | 类别 | 含义 | 词数 | 占未收录 |
 | --- | --- | ---: | ---: |
-| `no_etymology` | 无词源原文 | 14,704 | 30.8% |
-| `etymology_junk` | 原文是词源树碎片 | 2,821 | 5.9% |
-| `no_morpheme` | 库内缺词素 | 101 | 0.2% |
-| `structure_fail` | 结构门不过 | 4,166 | 8.7% |
-| `dp_only` | 仅有 DP 切分 | 25,782 | 53.9% |
-| （可发未发） | 证据与结构门全过、只是没写进 `words` | 230 | 0.5% |
-| **合计** |  | **47,804** | **100.0%** |
+| `no_etymology` | 无词源原文 | 13,065 | 27.7% |
+| `etymology_junk` | 原文是词源树碎片 | 2,867 | 6.1% |
+| `no_morpheme` | 库内缺词素 | 197 | 0.4% |
+| `structure_fail` | 结构门不过 | 4,258 | 9.0% |
+| `dp_only` | 仅有 DP 切分 | 26,447 | 56.1% |
+| （可发未发） | 证据与结构门全过、只是没写进 `words` | 291 | 0.6% |
+| **合计** |  | **47,125** | **100.0%** |
 
-合计等于未收录总数 47,804，无遗漏。
+合计等于未收录总数 47,125，无遗漏。
 
 判定顺序固定为：无原文 → 原文不可用（树碎片）→ 缺部件 → 结构门不过 → 仅 DP。每词只归一类，取最先命中的原因。**与 DXK-72 的 cat1–cat4 不可直接相减**：那批按证据路径分桶，本报告先把「树碎片」和「从未抓取」单拎出来，所以 `dp_only` 比当时的 36,967 少。
 
 ## 1. no_etymology：无词源原文
 
-共 **14,704** 词。
+共 **13,065** 词。
 
 | 细分 | 词数 |
 | --- | ---: |
-| `research` 表里没有该词的行 | 14,512 |
+| `research` 表里没有该词的行 | 12,873 |
 | 有 `research` 行但 `etymology_en` 为空 | 192 |
 
 无原文即无依据，按项目铁律不补写、不硬拆。
 
 ## 2. etymology_junk：原文是词源树碎片
 
-共 **2,821** 词。判据：开头 140 字内无句读，却平铺 ≥3 个语言标签（`English … Middle English … Latin … From X + -y.`）。这类是 Wiktionary 词源树被拍平成字符串，不是可读叙述，且摘不出拼接等于单词的构词式。
+共 **2,867** 词。判据：开头 140 字内无句读，却平铺 ≥3 个语言标签（`English … Middle English … Latin … From X + -y.`）。这类是 Wiktionary 词源树被拍平成字符串，不是可读叙述，且摘不出拼接等于单词的构词式。
 
 | 细分 | 词数 |
 | --- | ---: |
-| 碎片中 DP 能全匹配（无构词式证据，仍不可发） | 1,363 |
-| 碎片中 DP 也切不出 | 1,458 |
+| 碎片中 DP 能全匹配（无构词式证据，仍不可发） | 1,394 |
+| 碎片中 DP 也切不出 | 1,473 |
 
 ## 3. no_morpheme：库内缺词素
 
-共 **101** 词。原文给出了可用的模板或构词式，但切分所需部件在 `entries` 里没有建档。这是唯一还能靠「补词素」继续扩量的类别，但边际收益已经很低（G 阶段补 502 个部件只换来 1,339 词）。
+共 **197** 词。原文给出了可用的模板或构词式，但切分所需部件在 `entries` 里没有建档。这是唯一还能靠「补词素」继续扩量的类别，但边际收益已经很低（G 阶段补 502 个部件只换来 1,339 词）。
 
 | 细分 | 词数 |
 | --- | ---: |
 | 模板路径缺部件 | 32 |
-| 构词式路径缺部件 | 69 |
+| 构词式路径缺部件 | 165 |
 
 缺几个部件：
 
 | 缺件数 | 词数 |
 | --- | ---: |
-| 1 | 97 |
+| 1 | 193 |
 | 2 | 4 |
 | 3+ | 0 |
 
@@ -69,31 +69,31 @@
 | `latin` | 2 | `latinate`, `latinize` |
 | `actinozoa` | 1 | `actinozoan` |
 | `afghan` | 1 | `afghani` |
+| `altruistic` | 1 | `altruistically` |
 | `andes` | 1 | `andesite` |
 | `anthozoa` | 1 | `anthozoan` |
+| `aliasing` | 1 | `antialiasing` |
+| `emetic` | 1 | `antiemetic` |
+| `apart` | 1 | `apartment` |
 | `aplacophora` | 1 | `aplacophoran` |
 | `arab` | 1 | `arabesque` |
 | `archosauria` | 1 | `archosaurian` |
 | `argo` | 1 | `argonaut` |
 | `austen` | 1 | `austenite` |
 | `bus` | 1 | `autobus` |
-| `belly` | 1 | `bellyband` |
-| `bilharz` | 1 | `bilharziasis` |
-| `block` | 1 | `blockhead` |
-| `boskop` | 1 | `boskopoid` |
-| `bougainville` | 1 | `bougainvillea` |
-| `boysen` | 1 | `boysenberry` |
-| `brazil` | 1 | `brazilwood` |
-| `buckminster` | 1 | `buckminsterfullerene` |
+| `avail` | 1 | `available` |
+| `backwoods` | 1 | `backwoodsman` |
+| `comber` | 1 | `beachcomber` |
+| `beep` | 1 | `beeper` |
 
 ## 4. structure_fail：结构门不过
 
-共 **4,166** 词。切分能完整解析（部件齐全、拼接全等），但被某道门挡下。
+共 **4,258** 词。切分能完整解析（部件齐全、拼接全等），但被某道门挡下。
 
 | 门项 | 词数 |
 | --- | ---: |
-| 复合型（政策：不进 words） | 3,908 |
-| 无 root | 245 |
+| 复合型（政策：不进 words） | 3,965 |
+| 无 root | 280 |
 | 位置与词素类型冲突（末段是前缀） | 11 |
 | 位置与词素类型冲突（首段是后缀） | 2 |
 
@@ -101,23 +101,23 @@
 
 带细节的门项（top 20）：
 
-- `复合型（政策：不进 words）`：3,908
-- `无 root`：245
+- `复合型（政策：不进 words）`：3,965
+- `无 root`：280
 - `位置与词素类型冲突（末段是前缀）`：11
 - `位置与词素类型冲突（首段是后缀）`：2
 
 ## 5. dp_only：仅有 DP 切分
 
-共 **25,782** 词。没有模板证据，也没有原文构词式，只能靠 DP 匹配猜切分。
+共 **26,447** 词。没有模板证据，也没有原文构词式，只能靠 DP 匹配猜切分。
 
 | 细分 | 词数 | 含义 |
 | --- | ---: | --- |
-| `compound_policy` | 524 | 复合型，按政策不进词族 |
+| `compound_policy` | 536 | 复合型，按政策不进词族 |
 | `dp_no_split` | 0 | DP 也切不出 |
-| `dp_residue` | 19,043 | DP 有未匹配残留段 |
-| `dp_zero_no_root` | 508 | DP 零残留但无 root |
-| `dp_zero_struct_pass` | 505 | DP 零残留、部件全在库、结构门全过（唯一缺口是证据） |
-| `dp_zero_struct_fail` | 5,202 | DP 零残留但被其它结构门挡 |
+| `dp_residue` | 19,506 | DP 有未匹配残留段 |
+| `dp_zero_no_root` | 518 | DP 零残留但无 root |
+| `dp_zero_struct_pass` | 525 | DP 零残留、部件全在库、结构门全过（唯一缺口是证据） |
+| `dp_zero_struct_fail` | 5,362 | DP 零残留但被其它结构门挡 |
 
 `dp_zero_struct_pass` 这批就是 DXK-72 抽样的「零残留池」：40 条跨字母抽检**错切 25%**，所以整批不放开。它不是「差一点就能发」，而是「再往下只能猜」。
 
@@ -134,12 +134,12 @@
 - `structure_fail/复合型（政策：不进 words）`：`aboveground`, `acrylamide`, `addlehead`, `addlepated`, `admass`
 - `structure_fail/无 root`：`acapnotic`, `acetate`, `acetic`, `acromicria`, `adipose`
 - `structure_fail/位置与词素类型冲突（末段是前缀）`：`acetaminophen`, `coeliac`, `elsewhere`, `hereof`, `holdall`
-- `no_morpheme`：`actinozoan`, `afghani`, `andesite`, `anthozoan`, `aplacophoran`
+- `no_morpheme`：`actinozoan`, `afghani`, `altruistically`, `andesite`, `anthozoan`
 - `structure_fail/位置与词素类型冲突（首段是后缀）`：`asshole`, `linseed`
 
 ## 附：可发但未发
 
-模板路径 0 条、构词式路径 230 条在本轮判定中结构门全过但未在 `words` 里。这是发布流程的收尾缺口，不是词源问题。
+模板路径 0 条、构词式路径 291 条在本轮判定中结构门全过但未在 `words` 里。这是发布流程的收尾缺口，不是词源问题。
 
 ## 口径与复跑
 

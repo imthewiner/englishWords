@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（51）
+## 相关单词（56）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | bargee | noun |  | barg + **ee** |
 | puttee | noun |  | putt + **ee** |
 | muggee | noun |  | mugg + **ee** |
+| testee | noun |  | test + **ee** |
 | referee | noun |  | refer + **ee** |
 | vouchee | noun |  | vouch + **ee** |
 | standee | noun |  | stand + **ee** |
@@ -40,6 +41,8 @@
 | devisee | noun |  | devis + **ee** |
 | retiree | noun |  | retir + **ee** |
 | pledgee | noun |  | pledg + **ee** |
+| honoree | noun |  | honor + **ee** |
+| legatee | noun |  | legat + **ee** |
 | importee | noun |  | import + **ee** |
 | enrollee | noun |  | enroll + **ee** |
 | internee | noun |  | intern + **ee** |
@@ -56,11 +59,13 @@
 | patentee | noun |  | patent + **ee** |
 | examinee | noun |  | examin + **ee** |
 | promisee | noun |  | promis + **ee** |
+| educatee | noun |  | educat + **ee** |
 | contestee | noun |  | contest + **ee** |
 | warrantee | noun |  | warrant + **ee** |
 | consignee | noun |  | consign + **ee** |
 | garnishee | noun |  | garnish + **ee** |
 | mortgagee | noun |  | mortgag + **ee** |
+| committee | noun |  | committ + **ee** |
 | transferee | noun |  | trans + fer + **ee** |
 | interviewee | noun |  | interview + **ee** |
 | traineeship | noun |  | train + **ee** + ship |

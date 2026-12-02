@@ -12,7 +12,7 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（119）
+## 相关单词（128）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | notate | verb |  | not + **ate** |
 | lyrate | adj |  | lyr + **ate** |
 | lobate | adj |  | lob + **ate** |
+| ideate | adj |  | ide + **ate** |
 | hydrate | verb |  | hydr + **ate** |
 | educate | v. | 教育 | e + duc + **ate** |
 | dictate | v. | 口述；命令 | dict + **ate** |
@@ -76,6 +77,8 @@
 | cannulate | verb |  | cannul + **ate** |
 | umbellate | adj |  | umbell + **ate** |
 | vacuolate | adj |  | vacuol + **ate** |
+| acidulate |  |  | acid + ul + **ate** |
+| fortunate | adj |  | fortun + **ate** |
 | manipulate | v. | 操纵；操作 | man + ipul + **ate** |
 | anticipate | verb |  | anti + cip + **ate** |
 | detoxicate | verb |  | de + toxic + **ate** |
@@ -93,6 +96,9 @@
 | fluoridate | verb |  | fluorid + **ate** |
 | carpellate | adj |  | carpell + **ate** |
 | calceolate | adj |  | calceol + **ate** |
+| maculation | noun |  | macul + **at** + ion |
+| sacculated | adj |  | saccul + **at** + ed |
+| cancellate | adj |  | cancell + **ate** |
 | monohydrate | noun |  | mono + hydr + **ate** |
 | incorporate | v. | 纳入；合并 | in + corp + or + **ate** |
 | cardinalate | noun |  | cardinal + **ate** |
@@ -112,6 +118,8 @@
 | encapsulate | verb |  | en + capsul + **ate** |
 | instantiate | verb |  | instanti + **ate** |
 | determinate | verb |  | determin + **ate** |
+| orchestrate | verb |  | orchestr + **ate** |
+| communicate | verb |  | communic + **ate** |
 | inspectorate | noun |  | inspector + **ate** |
 | extortionate | adj |  | extortion + **ate** |
 | matriarchate | noun |  | matriarch + **ate** |
@@ -128,6 +136,7 @@
 | compassionate | adj |  | com + passion + **ate** |
 | dispassionate | verb |  | dis + passion + **ate** |
 | proportionate | adj |  | pro + portion + **ate** |
+| concentration | noun |  | con + centr + **at** + ion |
 | contraindicate | verb |  | contra + in + dic + **ate** |
 | extortionately | adv |  | extort + ion + **ate** + ly |
 | compassionately | adv |  | com + passion + **ate** + ly |

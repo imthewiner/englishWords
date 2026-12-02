@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（290）
+## 相关单词（315）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -50,6 +50,9 @@
 | virilize | verb |  | viril + **ize** |
 | virilise | verb |  | viril + **ise** |
 | patinize | verb |  | patin + **ize** |
+| energize | verb |  | energ + **ize** |
+| energise | verb |  | energ + **ise** |
+| colorize | verb |  | color + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -135,6 +138,14 @@
 | advertize |  |  | advert + **ize** |
 | temporize | verb |  | tempor + **ize** |
 | animalize | verb |  | animal + **ize** |
+| apologise | verb |  | apolog + **ise** |
+| apologize | verb |  | apolog + **ize** |
+| communize | verb |  | commun + **ize** |
+| magnetise | verb |  | magnet + **ise** |
+| privatise | verb |  | privat + **ise** |
+| randomise | verb |  | random + **ise** |
+| vulgarize | verb |  | vulgar + **ize** |
+| communise | verb |  | commun + **ise** |
 | burglarize | verb |  | burglar + **ize** |
 | polemicize | verb |  | polemic + **ize** |
 | decolorize | verb |  | de + color + **ize** |
@@ -213,6 +224,18 @@
 | fluoridize | verb |  | fluorid + **ize** |
 | anathemize | verb |  | anathem + **ize** |
 | desalinise | verb |  | de + salin + **ise** |
+| sympathise | verb |  | sympath + **ise** |
+| sympathize | verb |  | sympath + **ize** |
+| prioritise | verb |  | priorit + **ise** |
+| moisturise | verb |  | moistur + **ise** |
+| categorise | verb |  | categor + **ise** |
+| centralise | verb |  | central + **ise** |
+| federalize | verb |  | federal + **ize** |
+| illegalize | verb |  | illegal + **ize** |
+| mineralize | verb |  | mineral + **ize** |
+| moisturize | verb |  | moistur + **ize** |
+| naturalize | verb |  | natural + **ize** |
+| pressurise | verb |  | pressur + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | exteriorize | verb |  | exterior + **ize** |
 | communalize | verb |  | communal + **ize** |
@@ -263,6 +286,7 @@
 | etymologize | verb |  | etymolog + **ize** |
 | etymologise | verb |  | etymolog + **ise** |
 | soliloquise | verb |  | soliloqu + **ise** |
+| criminalise | verb |  | criminal + **ise** |
 | sectionalize | verb |  | sectional + **ize** |
 | diphthongize | verb |  | diphthong + **ize** |
 | porcelainize | verb |  | porcelain + **ize** |
@@ -282,6 +306,7 @@
 | collectivise | verb |  | collectiv + **ise** |
 | phlebotomize | verb |  | phlebotom + **ize** |
 | transitivize | verb |  | transitiv + **ize** |
+| philosophize | verb |  | philosoph + **ize** |
 | occidentalize | verb |  | occidental + **ize** |
 | antisepticize | verb |  | antiseptic + **ize** |
 | immaterialize | verb |  | immaterial + **ize** |

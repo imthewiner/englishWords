@@ -44,6 +44,7 @@
 - [radial](radial.md) — 
 - [radian](radian.md) — 
 - [radiant](radiant.md) — 
+- [radiate](radiate.root.md) — 
 - [radical](radical.md) — 
 - [radio](radio.md) — 
 - [radioactive](radioactive.md) — 
@@ -58,6 +59,7 @@
 - [ragged](ragged.md) — 
 - [rail](rail.md) — 
 - [railroad](railroad.md) — 
+- [railway](railway.root.md) — 
 - [raiment](raiment.md) — 
 - [rain](rain.md) — 
 - [raise](raise.md) — 
@@ -84,6 +86,7 @@
 - [rapture](rapture.md) — 
 - [rapturous](rapturous.md) — 
 - [rare](rare.md) — 
+- [rarefy](rarefy.root.md) — 
 - [rascal](rascal.md) — 
 - [rash](rash.md) — 
 - [rasp](rasp.md) — 
@@ -118,6 +121,7 @@
 - [realism](realism.md) — 
 - [realistic](realistic.md) — 
 - [realizable](realizable.md) — 
+- [realize](realize.root.md) — 
 - [realized](realized.md) — 
 - [reap](reap.md) — 
 - [reappear](reappear.md) — 
@@ -133,6 +137,7 @@
 - [rebuking](rebuking.md) — 
 - [rebutter](rebutter.md) — 
 - [recant](recant.md) — 
+- [receive](receive.root.md) — 
 - [receiver](receiver.md) — 
 - [recent](recent.md) — 
 - [reception](reception.md) — 
@@ -182,6 +187,7 @@
 - [redeemable](redeemable.md) — 
 - [redeemed](redeemed.md) — 
 - [redemption](redemption.md) — 
+- [reduce](reduce.root.md) — 
 - [reduced](reduced.md) — 
 - [reducible](reducible.md) — 
 - [reductase](reductase.md) — 
@@ -189,9 +195,11 @@
 - [reed](reed.md) — 
 - [reef](reef.md) — 
 - [reel](reel.md) — 
+- [refecti](refecti.stem.md) — 
 - [refer](refer.md) — 
 - [reference](reference.md) — 
 - [referent](referent.md) — 
+- [referenti](referenti.stem.md) — 
 - [referential](referential.md) — 
 - [refine](refine.md) — 
 - [refined](refined.md) — 
@@ -232,10 +240,12 @@
 - [regional](regional.md) — 
 - [register](register.root.md) — 
 - [registered](registered.md) — 
+- [regress](regress.root.md) — 
 - [regret](regret.md) — 
 - [regretful](regretful.md) — 
 - [regretting](regretting.md) — 
 - [regular](regular.md) — 
+- [regulate](regulate.root.md) — 
 - [regulated](regulated.md) — 
 - [regulation](regulation.md) — 
 - [regulator](regulator.md) — 
@@ -339,6 +349,7 @@
 - [repute](repute.md) — 
 - [reputed](reputed.md) — 
 - [request](request.md) — 
+- [requested](requested.root.md) — 
 - [require](require.md) — 
 - [requisite](requisite.md) — 
 - [requisition](requisition.md) — 
@@ -347,6 +358,7 @@
 - [research](research.md) — 
 - [resent](resent.md) — 
 - [resentful](resentful.md) — 
+- [reserve](reserve.root.md) — 
 - [reserved](reserved.md) — 
 - [reside](reside.root.md) — 
 - [resident](resident.md) — 
@@ -495,6 +507,7 @@
 - [righteous](righteous.md) — 
 - [rightful](rightful.md) — 
 - [rigid](rigid.md) — 
+- [rigor](rigor.root.md) — 
 - [rigorous](rigorous.md) — 
 - [rigourous](rigourous.md) — 
 - [rim](rim.md) — 

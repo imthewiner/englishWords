@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（103）
+## 相关单词（113）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | debtor | noun |  | debt + **or** |
 | fervor | noun |  | ferv + **or** |
 | tensor | noun |  | tens + **or** |
+| sailor | noun |  | sail + **or** |
+| sensor | noun |  | sens + **or** |
 | elector | noun |  | elect + **or** |
 | visitor | noun |  | visit + **or** |
 | heritor | noun |  | herit + **or** |
@@ -44,6 +46,10 @@
 | mediator | noun |  | mediat + **or** |
 | violator | noun |  | violat + **or** |
 | animator | noun |  | animat + **or** |
+| educator | noun |  | educat + **or** |
+| dictator | noun |  | dictat + **or** |
+| director | noun |  | direct + **or** |
+| radiator | noun |  | radiat + **or** |
 | retractor | noun |  | retract + **or** |
 | oppressor | noun |  | oppress + **or** |
 | projector | noun |  | project + **or** |
@@ -65,6 +71,9 @@
 | estimator | noun |  | estimat + **or** |
 | laminator | noun |  | laminat + **or** |
 | depilator | noun |  | depilat + **or** |
+| escalator | verb |  | escalat + **or** |
+| inspector | noun |  | inspect + **or** |
+| insulator | noun |  | insulat + **or** |
 | compressor | noun |  | compress + **or** |
 | transferor | noun |  | transfer + **or** |
 | instructor | noun |  | instruct + **or** |
@@ -82,6 +91,7 @@
 | vacillator | noun |  | vacillat + **or** |
 | segregator | noun |  | segregat + **or** |
 | syncopator | noun |  | syncopat + **or** |
+| calculator | noun |  | calculat + **or** |
 | vasopressor | adj |  | vaso + press + **or** |
 | constrictor | noun |  | constrict + **or** |
 | constructor | noun |  | con + struct + **or** |

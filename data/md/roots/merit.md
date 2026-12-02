@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | demerit | verb |  | de + **merit** |
 | meritable | adj |  | **merit** + able |
 | meritless | adj |  | **merit** + less |
+| meritocracy | noun |  | **merit** + o + cracy |
 | meritocratic | adj |  | **merit** + o + cratic |
 
 ## 证据原文

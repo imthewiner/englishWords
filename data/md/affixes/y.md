@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（475）
+## 相关单词（487）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -186,6 +186,7 @@
 | washy | adj |  | wash + **y** |
 | weepy | adj |  | weep + **y** |
 | wimpy | adj |  | wimp + **y** |
+| needy | adj |  | need + **y** |
 | brainy | adj |  | brain + **y** |
 | classy | adj |  | class + **y** |
 | crusty | adj |  | crust + **y** |
@@ -337,6 +338,10 @@
 | whiney | adj |  | whine + **y** |
 | wieldy | adj |  | wield + **y** |
 | yeasty | adj |  | yeast + **y** |
+| faulty | adj |  | fault + **y** |
+| fleshy | adj |  | flesh + **y** |
+| floury | adj |  | flour + **y** |
+| freaky | adj |  | freak + **y** |
 | summery | adj |  | summer + **y** |
 | silvery | adj |  | silver + **y** |
 | spidery | adj |  | spider + **y** |
@@ -414,6 +419,10 @@
 | squishy | adj |  | squish + **y** |
 | tricksy | adj |  | tricks + **y** |
 | wealthy | noun |  | weal + th + **y** |
+| modesty | noun |  | modest + **y** |
+| powdery | adj |  | powder + **y** |
+| preachy | adj |  | preach + **y** |
+| thrifty | adj |  | thrift + **y** |
 | thundery | adj |  | thunder + **y** |
 | bladdery | adj |  | bladder + **y** |
 | adactyly |  |  | a + dactyl + **y** |
@@ -454,6 +463,8 @@
 | stealthy | adj |  | steal + th + **y** |
 | touristy | adj |  | tour + ist + **y** |
 | villainy | adj |  | villain + **y** |
+| gluttony | noun |  | glutton + **y** |
+| jealousy | noun |  | jealous + **y** |
 | diathermy | noun |  | dia + therm + **y** |
 | viscounty | noun |  | viscount + **y** |
 | crotchety | adj |  | crotchet + **y** |
@@ -485,6 +496,7 @@
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
 | parthenocarpy | noun |  | partheno + carp + **y** |
+| macrencephaly | noun |  | macr + encephal + **y** |
 | cinematography | noun |  | cinematograph + **y** |
 | neuropsychology | noun |  | neuro + psych + o + log + **y** |
 | glottochronology | noun |  | glotto + chron + o + log + **y** |

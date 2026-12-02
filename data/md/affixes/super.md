@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（41）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | supernatant | noun |  | **super** + natant |
 | superphylum | noun |  | **super** + phylum |
 | supertanker | noun |  | **super** + tanker |
+| superlunary | adj |  | **super** + lunary |
 | supertwister | noun |  | **super** + twister |
 | supernatural | adj |  | **super** + natural |
 | supercharger | noun |  | **super** + charger |

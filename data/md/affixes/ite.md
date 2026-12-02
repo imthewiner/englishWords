@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（48）
+## 相关单词（51）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | bornite | noun |  | born + **ite** |
 | marlite |  |  | marl + **ite** |
 | jadeite | noun |  | jade + **ite** |
+| termite | noun |  | term + **ite** |
 | dendrite | noun |  | dendr + **ite** |
 | wurtzite | noun |  | wurtz + **ite** |
 | ammonite | noun |  | ammon + **ite** |
@@ -50,11 +51,13 @@
 | meteorite | noun |  | meteor + **ite** |
 | quartzite | noun |  | quartz + **ite** |
 | diatomite | noun |  | di + atom + **ite** |
+| sensitive | noun |  | sens + **it** + ive |
 | heulandite | noun |  | heuland + **ite** |
 | garnierite | noun |  | garnier + **ite** |
 | anthracite | noun |  | anthrac + **ite** |
 | peridotite | noun |  | peridot + **ite** |
 | wolframite | noun |  | wolfram + **ite** |
+| chondritic | adj |  | chondr + **it** + ic |
 | hausmannite | noun |  | hausmann + **ite** |
 | suburbanite | noun |  | sub + urban + **ite** |
 | crystallite | noun |  | crystall + **ite** |

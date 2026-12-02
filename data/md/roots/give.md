@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | given | verb |  | **give** + n |
+| giver | noun |  | **giv** + er |
 | giving | verb |  | **giv** + ing |
 | misgive | verb |  | mis + **give** |
 | forgive | verb |  | for + **give** |

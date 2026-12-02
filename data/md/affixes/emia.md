@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,8 @@
 | carotenemia | noun |  | caroten + **emia** |
 | hypocalcemia | noun |  | hypo + calc + **emia** |
 | hyponatremia | noun |  | hypo + natr + **emia** |
+| hypercalcemia | noun |  | hyper + calc + **emia** |
+| hypernatremia | noun |  | hyper + natr + **emia** |
 | hyperlipoidemia | noun |  | hyper + lipoid + **emia** |
 | afibrinogenemia | noun |  | a + fibrinogen + **emia** |
 | hypothrombinemia | noun |  | hypo + thrombin + **emia** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | ductule | noun |  | duct + **ule** |
 | plumule | noun |  | plum + **ule** |
 | chondrule | noun |  | chondr + **ule** |
+| acidulate |  |  | acid + **ul** + ate |
+| acidulous |  |  | acid + **ul** + ous |
 
 ## 证据原文
 

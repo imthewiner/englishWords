@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | heroine | noun |  | hero + **ine** |
 | cocaine | noun |  | coca + **ine** |
 | imagine | verb |  | imag + **ine** |
+| bromine | noun |  | brom + **ine** |
 | sepaline | adj |  | sepal + **ine** |
 | alkaline | adj |  | alkal + **ine** |
 | figurine | noun |  | figur + **ine** |

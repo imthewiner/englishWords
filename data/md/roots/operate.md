@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | operator | noun |  | **operat** + or |
 | cooperate | verb |  | co + **operate** |
 | operative | adj |  | **operat** + ive |
+| operation | noun |  | **operat** + ion |
 
 ## 证据原文
 

@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-02 11:38:45",
+  "generated_at": "2026-12-02 12:21:58",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 20447,
-  "candidates": 47804,
+  "words_published": 21126,
+  "candidates": 47125,
   "categories": {
-    "no_etymology": 14704,
-    "etymology_junk": 2821,
-    "no_morpheme": 101,
-    "structure_fail": 4166,
-    "dp_only": 25782
+    "no_etymology": 13065,
+    "etymology_junk": 2867,
+    "no_morpheme": 197,
+    "structure_fail": 4258,
+    "dp_only": 26447
   },
-  "coverage_pct": 29.96,
+  "coverage_pct": 30.95,
   "sub": {
     "dp_only": {
-      "dp_residue": 19043,
-      "dp_zero_struct_fail": 5202,
-      "compound_policy": 524,
-      "dp_zero_no_root": 508,
-      "dp_zero_struct_pass": 505
+      "dp_residue": 19506,
+      "dp_zero_struct_fail": 5362,
+      "compound_policy": 536,
+      "dp_zero_struct_pass": 525,
+      "dp_zero_no_root": 518
     },
     "no_etymology": {
-      "no_research_row": 14512,
+      "no_research_row": 12873,
       "empty_etymology": 192
     },
     "etymology_junk": {
-      "dp_no_usable_split": 1458,
-      "dp_all_parts": 1363
+      "dp_no_usable_split": 1473,
+      "dp_all_parts": 1394
     },
     "no_morpheme": {
-      "compose": 69,
+      "compose": 165,
       "template": 32
     },
     "no_morpheme_missing": {
-      "1": 97,
+      "1": 193,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3908,
-    "无 root": 245,
+    "复合型（政策：不进 words）": 3965,
+    "无 root": 280,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3908,
-    "无 root": 245,
+    "复合型（政策：不进 words）": 3965,
+    "无 root": 280,
     "位置与词素类型冲突（末段是前缀）": 11,
     "位置与词素类型冲突（首段是后缀）": 2
   },
@@ -85,6 +85,14 @@
       ]
     },
     {
+      "part": "altruistic",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "altruistically"
+      ]
+    },
+    {
       "part": "andes",
       "words": 1,
       "occurrences": 1,
@@ -98,6 +106,30 @@
       "occurrences": 1,
       "examples": [
         "anthozoan"
+      ]
+    },
+    {
+      "part": "aliasing",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "antialiasing"
+      ]
+    },
+    {
+      "part": "emetic",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "antiemetic"
+      ]
+    },
+    {
+      "part": "apart",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "apartment"
       ]
     },
     {
@@ -149,80 +181,53 @@
       ]
     },
     {
-      "part": "belly",
+      "part": "avail",
       "words": 1,
       "occurrences": 1,
       "examples": [
-        "bellyband"
+        "available"
       ]
     },
     {
-      "part": "bilharz",
+      "part": "backwoods",
       "words": 1,
       "occurrences": 1,
       "examples": [
-        "bilharziasis"
+        "backwoodsman"
       ]
     },
     {
-      "part": "block",
+      "part": "comber",
       "words": 1,
       "occurrences": 1,
       "examples": [
-        "blockhead"
+        "beachcomber"
       ]
     },
     {
-      "part": "boskop",
+      "part": "beep",
       "words": 1,
       "occurrences": 1,
       "examples": [
-        "boskopoid"
-      ]
-    },
-    {
-      "part": "bougainville",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "bougainvillea"
-      ]
-    },
-    {
-      "part": "boysen",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "boysenberry"
-      ]
-    },
-    {
-      "part": "brazil",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "brazilwood"
-      ]
-    },
-    {
-      "part": "buckminster",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "buckminsterfullerene"
+        "beeper"
       ]
     }
   ],
   "publishable_not_published": {
     "template": [],
     "compose": [
+      "aftershock",
       "airbrush",
       "airfoil",
       "airsickness",
       "airstrip",
       "aminotransferase",
       "anglerfish",
+      "anticlockwise",
+      "antinode",
       "arrowhead",
+      "asymmetric",
+      "asynchronous",
       "automaker",
       "backbeat",
       "backcross",
@@ -230,15 +235,10 @@
       "backdrop",
       "backhand",
       "backrest",
-      "backroom",
-      "backseat",
-      "backtrack",
-      "ballcock",
-      "baneberry",
-      "barleycorn"
+      "backroom"
     ],
     "template_count": 0,
-    "compose_count": 230
+    "compose_count": 291
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -321,9 +321,9 @@
     "no_morpheme": [
       "actinozoan",
       "afghani",
+      "altruistically",
       "andesite",
-      "anthozoan",
-      "aplacophoran"
+      "anthozoan"
     ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "asshole",
@@ -331,9 +331,9 @@
     ]
   },
   "accounting": {
-    "five_categories": 47574,
-    "publishable_not_published": 230,
+    "five_categories": 46834,
+    "publishable_not_published": 291,
     "unaccounted": 0
   },
-  "elapsed_sec": 7.5
+  "elapsed_sec": 9.5
 }

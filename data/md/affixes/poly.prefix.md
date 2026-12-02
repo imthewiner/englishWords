@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（49）
+## 相关单词（50）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | polytonality | noun |  | **poly** + tonality |
 | polyurethane | noun |  | **poly** + urethane |
 | polysemantic | adj |  | **poly** + semantic |
+| polymorphous | adj |  | **poly** + morphous |
 | polyarteritis | noun |  | **poly** + arteritis |
 | polydactylous | adj |  | **poly** + dactyl + ous |
 | polypropylene | noun |  | **poly** + propylene |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,7 @@
 | trickster | noun |  | trick + **ster** |
 | prankster | noun |  | prank + **ster** |
 | rhymester | noun |  | rhyme + **ster** |
+| youngster | noun |  | young + **ster** |
 | spinsterhood | noun |  | spin + **ster** + hood |
 
 ## 证据原文

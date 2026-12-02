@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | preparatory | adj |  | prepar + **atory** |
 | combinatory | adj |  | combin + **atory** |
 | profanatory | adj |  | profan + **atory** |
+| declaratory | adj |  | declar + **atory** |
+| informatory | adj |  | inform + **atory** |
 
 ## 证据原文
 

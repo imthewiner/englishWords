@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | colorful | adj |  | **color** + ful |
 | tricolor | adj |  | tri + **color** |
 | colorise | verb |  | **color** + ise |
+| colorize | verb |  | **color** + ize |
 | colorless | adj |  | **color** + less |
 | uncolored | adj |  | un + **color** + ed |
 | colorcast | verb |  | **color** + cast |

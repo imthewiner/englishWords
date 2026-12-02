@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（55）
+## 相关单词（56）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -63,6 +63,7 @@
 | gimmickry | noun |  | gimmick + **ry** |
 | pageantry | noun |  | pageant + **ry** |
 | parquetry | noun |  | parquet + **ry** |
+| chemistry | noun |  | chemist + **ry** |
 | pleasantry | noun |  | pleasant + **ry** |
 | housewifery | noun |  | housewife + **ry** |
 | daredevilry | noun |  | daredevil + **ry** |

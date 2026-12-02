@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| spender | noun |  | **spend** + er |
 | misspend | verb |  | mis + **spend** |
 | spending | noun |  | **spend** + ing |
 | spendable | adj |  | **spend** + able |

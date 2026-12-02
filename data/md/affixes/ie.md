@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（33）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -45,6 +45,7 @@
 | stoolie | noun |  | stool + **ie** |
 | toughie | noun |  | tough + **ie** |
 | scrapie | noun |  | scrap + **ie** |
+| sweetie | noun |  | sweet + **ie** |
 | smoothie | noun |  | smooth + **ie** |
 
 ## 证据原文

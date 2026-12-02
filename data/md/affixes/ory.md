@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（35）
+## 相关单词（37）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | suspensory | adj |  | suspens + **ory** |
 | undulatory | adj |  | undulat + **ory** |
 | indicatory | adj |  | indicat + **ory** |
+| inhibitory | adj |  | inhibit + **ory** |
 | prohibitory | adj |  | prohibit + **ory** |
 | valedictory | adj |  | valedict + **ory** |
 | exculpatory | adj |  | exculpat + **ory** |
@@ -41,6 +42,7 @@
 | depreciatory | adj |  | depreciat + **ory** |
 | facilitatory | adj |  | facilitat + **ory** |
 | calumniatory | adj |  | calumniat + **ory** |
+| supplicatory | adj |  | supplicat + **ory** |
 | hallucinatory | adj |  | hallucinat + **ory** |
 | investigatory | adj |  | investigat + **ory** |
 | participatory | adj |  | participat + **ory** |

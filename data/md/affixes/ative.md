@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（28）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | informatively | adv |  | in + form + **ative** + ly |
 | uninformative | adj |  | un + in + form + **ative** |
 | determinative | noun |  | determin + **ative** |
+| communicative | adj |  | communic + **ative** |
 | representative | adj |  | re + present + **ative** |
 
 ## 证据原文

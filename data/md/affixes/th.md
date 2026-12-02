@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（31）
+## 相关单词（32）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | fourth | adj |  | four + **th** |
 | dearth | noun |  | dear + **th** |
 | zeroth | adj |  | zero + **th** |
+| growth | noun |  | grow + **th** |
 | seventh | adj |  | seven + **th** |
 | stealth | noun |  | steal + **th** |
 | sixthly | adv |  | six + **th** + ly |

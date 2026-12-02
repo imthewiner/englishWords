@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（30）
+## 相关单词（31）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | radiophonic | adj |  | **radio** + phonic |
 | radioactive | adj |  | **radio** + active |
 | radiocarbon | noun |  | **radio** + carbon |
+| radiolucent | adj |  | **radio** + lucent |
 | radiobiology | noun |  | **radio** + biology |
 | radioisotope | noun |  | **radio** + iso + tope |
 | radiothorium | noun |  | **radio** + thorium |

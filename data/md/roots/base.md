@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | based | adj |  | **bas** + ed |
 | debase | verb |  | de + **base** |
 | basely | adv |  | **base** + ly |
+| basify | verb |  | **bas** + ify |
 | surbase | noun |  | sur + **base** |
 | gynobase | noun |  | gyno + **base** |
 | baseless | adj |  | **base** + less |

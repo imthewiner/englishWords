@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| normalcy | noun |  | **normal** + cy |
 | normalise | verb |  | **normal** + ise |
 | normalize | verb |  | **normal** + ize |
 | paranormal | adj |  | para + **normal** |

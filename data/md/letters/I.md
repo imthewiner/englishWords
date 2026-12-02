@@ -43,6 +43,7 @@
 - [ictal](ictal.md) — 
 - [ictero](ictero.md) — 
 - [icy](icy.root.md) — 
+- [idea](idea.root.md) — 
 - [ideal](ideal.md) — 
 - [ideation](ideation.md) — 
 - [identical](identical.md) — 
@@ -98,6 +99,7 @@
 - [immense](immense.md) — 
 - [imminent](imminent.md) — 
 - [immobile](immobile.root.md) — 
+- [immobilize](immobilize.root.md) — 
 - [immoderate](immoderate.md) — 
 - [immodest](immodest.md) — 
 - [immoral](immoral.md) — 
@@ -132,6 +134,7 @@
 - [impenitent](impenitent.md) — 
 - [imperative](imperative.md) — 
 - [imperfect](imperfect.md) — 
+- [imperfecti](imperfecti.stem.md) — 
 - [imperial](imperial.md) — 
 - [imperious](imperious.md) — 
 - [imperishable](imperishable.md) — 
@@ -148,11 +151,13 @@
 - [implement](implement.md) — 
 - [implicate](implicate.root.md) — 
 - [implication](implication.md) — 
+- [implicit](implicit.root.md) — 
 - [imploring](imploring.md) — 
 - [impolite](impolite.md) — 
 - [import](import.md) — 
 - [importance](importance.md) — 
 - [important](important.md) — 
+- [importun](importun.stem.md) — 
 - [importunate](importunate.md) — 
 - [importune](importune.root.md) — 
 - [impose](impose.md) — 
@@ -164,6 +169,7 @@
 - [impoverish](impoverish.md) — 
 - [impracticable](impracticable.md) — 
 - [impractical](impractical.md) — 
+- [imprecise](imprecise.root.md) — 
 - [impregnated](impregnated.md) — 
 - [impress](impress.md) — 
 - [impressed](impressed.md) — 
@@ -172,6 +178,7 @@
 - [impressionist](impressionist.md) — 
 - [impressive](impressive.md) — 
 - [imprison](imprison.md) — 
+- [imprisoned](imprisoned.root.md) — 
 - [improbable](improbable.md) — 
 - [improper](improper.md) — 
 - [improve](improve.root.md) — 
@@ -221,7 +228,10 @@
 - [inconsistent](inconsistent.md) — 
 - [inconspicuous](inconspicuous.md) — 
 - [incontrovertible](incontrovertible.md) — 
+- [inconvenient](inconvenient.root.md) — 
+- [incorporate](incorporate.root.md) — 
 - [incorporeal](incorporeal.md) — 
+- [incorrect](incorrect.root.md) — 
 - [incorrupt](incorrupt.md) — 
 - [increase](increase.root.md) — 
 - [increasing](increasing.md) — 
@@ -269,8 +279,10 @@
 - [industrial](industrial.md) — 
 - [industrialise](industrialise.root.md) — 
 - [industrialised](industrialised.md) — 
+- [industrialize](industrialize.root.md) — 
 - [industrialized](industrialized.md) — 
 - [industrious](industrious.md) — 
+- [industry](industry.root.md) — 
 - [inebriated](inebriated.md) — 
 - [ineffective](ineffective.md) — 
 - [ineffectual](ineffectual.md) — 
@@ -299,6 +311,7 @@
 - [infernal](infernal.md) — 
 - [infest](infest.md) — 
 - [infestation](infestation.md) — 
+- [infidel](infidel.root.md) — 
 - [infinite](infinite.md) — 
 - [infirm](infirm.md) — 
 - [inflame](inflame.root.md) — 
@@ -338,6 +351,7 @@
 - [inhospitable](inhospitable.md) — 
 - [inhuman](inhuman.md) — 
 - [inhumane](inhumane.md) — 
+- [inhume](inhume.root.md) — 
 - [iniquitous](iniquitous.md) — 
 - [initial](initial.md) — 
 - [initiate](initiate.md) — 
@@ -372,10 +386,13 @@
 - [insecure](insecure.md) — 
 - [insensate](insensate.md) — 
 - [insensitive](insensitive.md) — 
+- [inseparable](inseparable.root.md) — 
+- [insert](insert.root.md) — 
 - [insidious](insidious.md) — 
 - [insight](insight.md) — 
 - [insightful](insightful.md) — 
 - [insignificant](insignificant.md) — 
+- [insincere](insincere.root.md) — 
 - [insinuating](insinuating.md) — 
 - [insipid](insipid.md) — 
 - [insist](insist.md) — 
@@ -412,6 +429,7 @@
 - [insubstantial](insubstantial.md) — 
 - [insufficient](insufficient.md) — 
 - [insular](insular.md) — 
+- [insulate](insulate.root.md) — 
 - [insulting](insulting.md) — 
 - [insurability](insurability.md) — 
 - [insurable](insurable.md) — 
@@ -431,9 +449,12 @@
 - [intellectual](intellectual.md) — 
 - [intelligence](intelligence.md) — 
 - [intelligent](intelligent.md) — 
+- [intelligibility](intelligibility.root.md) — 
 - [intelligible](intelligible.root.md) — 
 - [intemperate](intemperate.md) — 
+- [intended](intended.root.md) — 
 - [intense](intense.md) — 
+- [intension](intension.root.md) — 
 - [intensive](intensive.md) — 
 - [intent](intent.md) — 
 - [intention](intention.md) — 
@@ -506,6 +527,7 @@
 - [invite](invite.root.md) — 
 - [invited](invited.md) — 
 - [inviting](inviting.md) — 
+- [involuntary](involuntary.root.md) — 
 - [involve](involve.md) — 
 - [involved](involved.md) — 
 - [inward](inward.md) — 
@@ -527,6 +549,7 @@
 - [iron](iron.md) — 
 - [ironed](ironed.md) — 
 - [ironic](ironic.md) — 
+- [irrational](irrational.root.md) — 
 - [irregular](irregular.md) — 
 - [irrelevant](irrelevant.root.md) — 
 - [irreligious](irreligious.md) — 
@@ -535,6 +558,7 @@
 - [irresolute](irresolute.md) — 
 - [irresponsible](irresponsible.md) — 
 - [irreverent](irreverent.md) — 
+- [irreversible](irreversible.root.md) — 
 - [irritable](irritable.root.md) — 
 - [irritant](irritant.md) — 
 - [irritate](irritate.root.md) — 

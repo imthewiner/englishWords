@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,9 +18,12 @@
 | referent | noun |  | re + fer + **ent** |
 | resident | noun |  | resid + **ent** |
 | advertent |  |  | advert + **ent** |
+| provident | adj |  | provid + **ent** |
+| dependent | adj |  | depend + **ent** |
 | persistent | adj |  | persist + **ent** |
 | consistent | noun |  | consist + **ent** |
 | coalescent | adj |  | coalesc + **ent** |
+| propellent | noun |  | propell + **ent** |
 | resplendent | adj |  | resplend + **ent** |
 | fluorescent | adj |  | fluoresc + **ent** |
 | transcendent | adj |  | transcend + **ent** |

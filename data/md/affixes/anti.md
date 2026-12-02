@@ -13,7 +13,7 @@
 3. ἀντι-
 4. 英语 anti-
 
-## 相关单词（80）
+## 相关单词（81）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -81,6 +81,7 @@
 | antipsychotic | adj |  | **anti** + psychotic |
 | antisatellite | adj |  | **anti** + satellite |
 | antispasmodic | adj |  | **anti** + spasmodic |
+| antimicrobial | adj |  | **anti** + microb + ial |
 | antiadrenergic | adj |  | **anti** + adrenergic |
 | antisyphilitic | adj |  | **anti** + syphilitic |
 | antiarrhythmic | adj |  | **anti** + arrhythmic |

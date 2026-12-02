@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（350）
+## 相关单词（395）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -81,6 +81,13 @@
 | gradable | noun |  | grad + **able** |
 | bribable | adj |  | brib + **able** |
 | raisable | adj |  | rais + **able** |
+| bendable | adj |  | bend + **able** |
+| filmable | adj |  | film + **able** |
+| fordable | adj |  | ford + **able** |
+| heatable | adj |  | heat + **able** |
+| knowable | adj |  | know + **able** |
+| shakable | adj |  | shak + **able** |
+| suitable | adj |  | suit + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -134,6 +141,15 @@
 | cleavable | adj |  | cleav + **able** |
 | clubbable | adj |  | clubb + **able** |
 | ignitible | adj |  | ignit + **ible** |
+| opposable | adj |  | oppos + **able** |
+| alienable | adj |  | alien + **able** |
+| cleanable | adj |  | clean + **able** |
+| deducible | adj |  | deduc + **ible** |
+| graspable | adj |  | grasp + **able** |
+| plumbable | adj |  | plumb + **able** |
+| refutable | adj |  | refut + **able** |
+| spoilable | adj |  | spoil + **able** |
+| traceable | adj |  | trace + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -218,6 +234,24 @@
 | commutable | adj |  | commut + **able** |
 | permutable | adj |  | permut + **able** |
 | imaginable | adj |  | imagin + **able** |
+| receivable | adj |  | receiv + **able** |
+| realizable | adj |  | realiz + **able** |
+| declarable | adj |  | declar + **able** |
+| supposable | adj |  | suppos + **able** |
+| answerable | adj |  | answer + **able** |
+| assignable | adj |  | assign + **able** |
+| believable | adj |  | believ + **able** |
+| computable | adj |  | comput + **able** |
+| confutable | adj |  | confut + **able** |
+| digestible | adj |  | digest + **ible** |
+| fathomable | adj |  | fathom + **able** |
+| mistakable | adj |  | mistak + **able** |
+| obtainable | adj |  | obtain + **able** |
+| procurable | adj |  | procur + **able** |
+| profitable | adj |  | profit + **able** |
+| reformable | adj |  | reform + **able** |
+| resistible | adj |  | resist + **ible** |
+| terminable | adj |  | termin + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -279,6 +313,9 @@
 | dissolvable | adj |  | dissolv + **able** |
 | collapsable | adj |  | collaps + **able** |
 | puncturable | adj |  | punctur + **able** |
+| correctable | adj |  | correct + **able** |
+| enforceable | adj |  | enforce + **able** |
+| exhaustible | adj |  | exhaust + **ible** |
 | transferable | adj |  | transfer + **able** |
 | positionable | adj |  | position + **able** |
 | inexpugnable | adj |  | in + expugn + **able** |
@@ -325,6 +362,13 @@
 | manoeuvrable | adj |  | manoeuvr + **able** |
 | cultivatable | adj |  | cultivat + **able** |
 | harmonizable | adj |  | harmoniz + **able** |
+| duplicatable | adj |  | duplicat + **able** |
+| merchantable | adj |  | merchant + **able** |
+| questionable | adj |  | question + **able** |
+| recognisable | adj |  | recognis + **able** |
+| surmountable | adj |  | surmount + **able** |
+| vanquishable | adj |  | vanquish + **able** |
+| communicable | adj |  | communic + **able** |
 | interpretable | adj |  | interpret + **able** |
 | challengeable | adj |  | challenge + **able** |
 | apportionable | adj |  | apportion + **able** |
@@ -347,6 +391,7 @@
 | unforeseeable | adj |  | un + fore + see + **able** |
 | transmittable | adj |  | transmitt + **able** |
 | substitutable | noun |  | substitut + **able** |
+| transmissible | adj |  | transmiss + **ible** |
 | accomplishable |  |  | accomplish + **able** |
 | unquestionable | adj |  | un + question + **able** |
 | understandable | adj |  | understand + **able** |

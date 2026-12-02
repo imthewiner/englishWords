@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | accuser |  |  | **accus** + er |
+| accusive |  |  | **accus** + ive |
 | accusation |  |  | **accus** + ation |
 | accusative |  |  | **accus** + ative |
 | accusatory |  |  | **accus** + atory |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（89）
+## 相关单词（91）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -54,6 +54,8 @@
 | politics | noun |  | politic + **s** |
 | raftsman | noun |  | raft + **s** + man |
 | kinsfolk | noun |  | kin + **s** + folk |
+| aerobics | noun |  | aerobic + **s** |
+| dynamics | noun |  | dynamic + **s** |
 | economics | noun |  | economic + **s** |
 | liturgics | noun |  | liturgic + **s** |
 | sometimes | adv |  | sometime + **s** |

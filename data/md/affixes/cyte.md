@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | thrombocyte | noun |  | thrombo + **cyte** |
 | reticulocyte | noun |  | reticulo + **cyte** |
 | spermatocyte | noun |  | spermato + **cyte** |
+| histiocytosis | noun |  | histio + **cyt** + osis |
 
 ## 证据原文
 

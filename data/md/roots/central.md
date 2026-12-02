@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | centrally | adv |  | **central** + ly |
 | centralize | verb |  | **central** + ize |
 | centrality | noun |  | **central** + ity |
+| centralise | verb |  | **central** + ise |
 | centralization | noun |  | **central** + ization |
 
 ## 证据原文

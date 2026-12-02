@@ -253,7 +253,9 @@
 - [bibl](bibl.md) — 书；纸卷
 - [biblical](biblical.md) — 
 - [biblio](biblio.md) — 
+- [bibliography](bibliography.root.md) — 
 - [bibliomaniac](bibliomaniac.md) — 
+- [bicycle](bicycle.root.md) — 
 - [bid](bid.md) — 
 - [bide](bide.md) — 
 - [biennial](biennial.md) — 
@@ -284,6 +286,7 @@
 - [biographer](biographer.md) — 
 - [biographic](biographic.md) — 
 - [biographical](biographical.md) — 
+- [biography](biography.root.md) — 
 - [biological](biological.md) — 
 - [biologist](biologist.md) — 
 - [biology](biology.md) — 

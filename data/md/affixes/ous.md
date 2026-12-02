@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（133）
+## 相关单词（141）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -49,6 +49,7 @@
 | glorious | adj |  | glori + **ous** |
 | numerous | det |  | numer + **ous** |
 | nauseous | adj |  | nause + **ous** |
+| rigorous | adj |  | rigor + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |
@@ -82,6 +83,9 @@
 | troublous | adj |  | troubl + **ous** |
 | aluminous | adj |  | alumin + **ous** |
 | variolous | adj |  | variol + **ous** |
+| acidulous |  |  | acid + ul + **ous** |
+| glamorous | adj |  | glamor + **ous** |
+| hazardous | adj |  | hazard + **ous** |
 | polysemous | adj |  | poly + sem + **ous** |
 | monotonous | adj. | 单调的 | mono + ton + **ous** |
 | gluttonous | adj |  | glutton + **ous** |
@@ -111,6 +115,9 @@
 | homogenous | adj |  | homo + gen + **ous** |
 | harmonious | adj |  | harmoni + **ous** |
 | membranous | adj |  | membran + **ous** |
+| perfidious | adj |  | perfidi + **ous** |
+| synonymous | adj |  | synonym + **ous** |
+| cancellous | adj |  | cancell + **ous** |
 | polyphonous | adj |  | poly + phon + **ous** |
 | collagenous | adj |  | collagen + **ous** |
 | mountainous | adj |  | mountain + **ous** |
@@ -132,6 +139,7 @@
 | antimonious | adj |  | antimoni + **ous** |
 | ceremonious | adj |  | ceremoni + **ous** |
 | homostylous | adj |  | homo + styl + **ous** |
+| contrarious | adj |  | contrari + **ous** |
 | gamopetalous | adj |  | gamo + petal + **ous** |
 | advantageous |  |  | advantage + **ous** |
 | slaughterous | adj |  | slaughter + **ous** |

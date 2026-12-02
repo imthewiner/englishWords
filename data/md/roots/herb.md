@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | herbage | noun |  | **herb** + age |
 | herbicide | noun |  | **herb** + icide |
 | herbalist | noun |  | **herb** + al + ist |
+| herbaceous | adj |  | **herb** + aceous |
 
 ## 证据原文
 

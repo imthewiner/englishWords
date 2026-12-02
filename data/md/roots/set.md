@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | outset | noun |  | out + **set** |
 | preset | adj |  | pre + **set** |
 | subset | verb |  | sub + **set** |
+| setter | noun |  | **sett** + er |
 | thermoset | noun |  | thermo + **set** |
 
 ## 证据原文

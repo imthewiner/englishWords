@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | nonrational | adj |  | non + **rational** |
 | rationalise | verb |  | **rational** + ise |
 | rationalize | verb |  | **rational** + ize |
+| rationalist | noun |  | **rational** + ist |
 | rationalness | noun |  | **rational** + ness |
 | rationalistic | adj |  | **rational** + istic |
 | rationalisation | noun |  | **rational** + isation |

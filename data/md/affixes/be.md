@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（79）
+## 相关单词（80）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | bewhiskered | adj |  | **be** + whisker + ed |
 | bewitchment | noun |  | **be** + witch + ment |
 | bewitchingly | adv |  | **be** + witch + ing + ly |
+| bespectacled | adj |  | **be** + spectacl + ed |
 
 ## 证据原文
 

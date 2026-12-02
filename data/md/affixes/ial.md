@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（49）
+## 相关单词（53）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | gerundial | adj |  | gerund + **ial** |
 | raptorial | adj |  | raptor + **ial** |
 | financial | adj |  | financ + **ial** |
+| microbial | adj |  | microb + **ial** |
 | proverbial | adj |  | proverb + **ial** |
 | managerial | adj |  | manager + **ial** |
 | curatorial | adj |  | curator + **ial** |
@@ -52,8 +53,11 @@
 | professorial | adj |  | profess + or + **ial** |
 | proverbially | adv |  | proverb + **ial** + ly |
 | tangentially | adv |  | tangent + **ial** + ly |
+| precedential | adj |  | precedent + **ial** |
 | ambassadorial | adj |  | ambassador + **ial** |
 | dictatorially | adv |  | dictator + **ial** + ly |
+| antimicrobial | adj |  | anti + microb + **ial** |
+| consequential | adj |  | consequent + **ial** |
 | conspiratorial | adj |  | conspirator + **ial** |
 | differentially | adv |  | different + **ial** + ly |
 | multifactorial | adj |  | multi + factor + **ial** |

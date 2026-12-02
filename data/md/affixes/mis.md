@@ -13,7 +13,7 @@
 3. 中古英语 mis-
 4. 英语 mis-
 
-## 相关单词（100）
+## 相关单词（101）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | miscarry |  |  | **mis** + carry |
 | misjudge | verb |  | **mis** + judge |
 | mistrial | noun |  | **mis** + trial |
+| mistrust | noun |  | **mis** + trust |
 | misinform | v. | 误报；提供错误信息 | **mis** + in + form |
 | misbehave | verb |  | **mis** + behave |
 | misadvise | verb |  | **mis** + advise |

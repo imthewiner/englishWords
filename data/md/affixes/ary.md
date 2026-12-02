@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（68）
+## 相关单词（69）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -66,6 +66,7 @@
 | recessionary | adj |  | recess + ion + **ary** |
 | reversionary | noun |  | reversion + **ary** |
 | distributary | adj |  | distribut + **ary** |
+| evolutionary | adj |  | evolution + **ary** |
 | revolutionary | adj |  | revolution + **ary** |
 | complementary | adj |  | complement + **ary** |
 | discretionary | adj |  | discretion + **ary** |

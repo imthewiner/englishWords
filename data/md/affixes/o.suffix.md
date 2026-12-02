@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | gammopathy | noun |  | gamm + **o** + pathy |
 | naturopathy | noun |  | natur + **o** + pathy |
 | ozonosphere | noun |  | ozon + **o** + sphere |
+| meritocracy | noun |  | merit + **o** + cracy |
 | inclinometer | noun |  | inclin + **o** + meter |
 | eosinophilic | adj |  | eosin + **o** + philic |
 | urobilinogen | noun |  | urobilin + **o** + gen |

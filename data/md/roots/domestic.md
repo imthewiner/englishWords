@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | domesticize | verb |  | **domestic** + ize |
 | domesticise | verb |  | **domestic** + ise |
 | domesticate | verb |  | **domestic** + ate |
+| domesticity | noun |  | **domestic** + ity |
 | domestically | adv |  | **domestic** + ally |
 
 ## 证据原文

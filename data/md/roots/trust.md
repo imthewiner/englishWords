@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | distrust | noun |  | dis + **trust** |
 | trustful | adj |  | **trust** + ful |
 | trusting | verb |  | **trust** + ing |
+| mistrust | noun |  | mis + **trust** |
 | untrusting | adj |  | un + **trust** + ing |
 | trustworthy | adj |  | **trust** + worthy |
 | distrustfully | adv |  | dis + **trust** + ful + ly |

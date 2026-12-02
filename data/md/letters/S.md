@@ -66,12 +66,14 @@
 - [salmon](salmon.md) — 
 - [salping](salping.md) — 
 - [salt](salt.md) — 
+- [salted](salted.root.md) — 
 - [salubrious](salubrious.md) — 
 - [salvage](salvage.md) — 
 - [salver](salver.md) — 
 - [same](same.md) — 
 - [sanctification](sanctification.md) — 
 - [sanctified](sanctified.md) — 
+- [sanctify](sanctify.root.md) — 
 - [sanctimonious](sanctimonious.md) — 
 - [sanctioned](sanctioned.md) — 
 - [sand](sand.md) — 
@@ -270,6 +272,7 @@
 - [seeable](seeable.md) — 
 - [seech](seech.md) — 
 - [seed](seed.md) — 
+- [seeded](seeded.root.md) — 
 - [seeing](seeing.md) — 
 - [seek](seek.md) — 
 - [seem](seem.md) — 
@@ -348,7 +351,9 @@
 - [serene](serene.md) — 
 - [serf](serf.md) — 
 - [serial](serial.md) — 
+- [serialize](serialize.root.md) — 
 - [sericulture](sericulture.root.md) — 
+- [series](series.root.md) — 
 - [serious](serious.md) — 
 - [sermon](sermon.md) — 
 - [sero](sero.md) — 
@@ -357,6 +362,7 @@
 - [servant](servant.md) — 
 - [serve](serve.md) — 
 - [server](server.md) — 
+- [servi](servi.stem.md) — 
 - [service](service.md) — 
 - [serviceable](serviceable.md) — 
 - [servile](servile.md) — 
@@ -531,6 +537,7 @@
 - [signatory](signatory.md) — 
 - [signature](signature.md) — 
 - [signed](signed.md) — 
+- [significance](significance.root.md) — 
 - [significant](significant.md) — 
 - [silenced](silenced.md) — 
 - [silent](silent.md) — 
@@ -716,6 +723,7 @@
 - [snips](snips.md) — 
 - [snitch](snitch.md) — 
 - [snivel](snivel.md) — 
+- [snob](snob.root.md) — 
 - [snobbish](snobbish.md) — 
 - [snoop](snoop.md) — 
 - [snoot](snoot.md) — 
@@ -734,6 +742,7 @@
 - [sober](sober.md) — 
 - [sociable](sociable.md) — 
 - [social](social.md) — 
+- [socialist](socialist.root.md) — 
 - [socialize](socialize.root.md) — 
 - [socio](socio.md) — 
 - [sociobiological](sociobiological.md) — 
@@ -790,6 +799,7 @@
 - [sop](sop.md) — 
 - [soph](soph.md) — 有智慧的
 - [sophist](sophist.md) — 
+- [sophisticate](sophisticate.root.md) — 
 - [sophisticated](sophisticated.md) — 
 - [sordid](sordid.md) — 
 - [sore](sore.md) — 
@@ -858,10 +868,12 @@
 - [species](species.md) — 
 - [specific](specific.md) — 
 - [specifically](specifically.md) — 
+- [specified](specified.root.md) — 
 - [specious](specious.md) — 
 - [speck](speck.md) — 
 - [speckle](speckle.md) — 
 - [spect](spect.md) — 看；观察
+- [spectacle](spectacle.root.md) — 
 - [spectacular](spectacular.md) — 
 - [spectro](spectro.md) — 
 - [spectrographic](spectrographic.md) — 
@@ -917,6 +929,7 @@
 - [splitting](splitting.md) — 
 - [spoil](spoil.md) — 
 - [spoiled](spoiled.md) — 
+- [spoilt](spoilt.root.md) — 
 - [spoke](spoke.md) — 
 - [spoken](spoken.md) — 
 - [sponge](sponge.md) — 
@@ -1325,16 +1338,19 @@
 - [supplant](supplant.md) — 
 - [supple](supple.md) — 
 - [supplement](supplement.md) — 
+- [supplicate](supplicate.root.md) — 
 - [supply](supply.md) — 
 - [support](support.md) — 
 - [supportable](supportable.md) — 
 - [supported](supported.md) — 
 - [supportive](supportive.md) — 
+- [suppose](suppose.root.md) — 
 - [supposed](supposed.md) — 
 - [supposition](supposition.md) — 
 - [suppress](suppress.md) — 
 - [suppressant](suppressant.md) — 
 - [suppressed](suppressed.md) — 
+- [suppression](suppression.root.md) — 
 - [suppressive](suppressive.md) — 
 - [suppressor](suppressor.md) — 
 - [suppurative](suppurative.md) — 
@@ -1427,6 +1443,7 @@
 - [sympathetical](sympathetical.md) — 
 - [sympathising](sympathising.md) — 
 - [sympathizing](sympathizing.md) — 
+- [sympathy](sympathy.root.md) — 
 - [symptom](symptom.md) — 
 - [symptomatic](symptomatic.md) — 
 - [syn](syn.root.md) — 
@@ -1451,6 +1468,7 @@
 - [synovitis](synovitis.md) — 
 - [syntactic](syntactic.md) — 
 - [synthesis](synthesis.root.md) — 
+- [synthesize](synthesize.root.md) — 
 - [synthetic](synthetic.md) — 
 - [syphilis](syphilis.md) — 
 - [syphilitic](syphilitic.md) — 

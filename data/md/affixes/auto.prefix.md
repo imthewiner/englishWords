@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（34）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | autodidact | noun |  | **auto** + didact |
 | automotive | adj |  | **auto** + motive |
 | autoecious | adj |  | **aut** + oecious |
+| autogenous | adj |  | **auto** + genous |
 | autotrophic | adj |  | **auto** + trophic |
 | autogenesis | noun |  | **auto** + genesis |
 | autogenetic | adj |  | **auto** + genetic |

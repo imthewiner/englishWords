@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | objectification | noun |  | object + **ification** |
 | diversification | noun |  | divers + **ification** |
 | intensification | noun |  | intens + **ification** |
+| desertification | noun |  | desert + **ification** |
 
 ## 证据原文
 

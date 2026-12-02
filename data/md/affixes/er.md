@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（994）
+## 相关单词（1026）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -63,6 +63,11 @@
 | muser | noun |  | mus + **er** |
 | waker | adj |  | wak + **er** |
 | hoper | noun |  | hop + **er** |
+| giver | noun |  | giv + **er** |
+| hater | noun |  | hat + **er** |
+| joker | noun |  | jok + **er** |
+| mower | noun |  | mow + **er** |
+| owner | noun |  | own + **er** |
 | flower | noun |  | flow + **er** |
 | drawer | noun |  | draw + **er** |
 | damper | adj |  | damp + **er** |
@@ -294,6 +299,16 @@
 | shover | noun |  | shov + **er** |
 | quoter | noun |  | quot + **er** |
 | snarer | noun |  | snar + **er** |
+| banger | noun |  | bang + **er** |
+| burner | noun |  | burn + **er** |
+| cooker | noun |  | cook + **er** |
+| cutter | noun |  | cutt + **er** |
+| dealer | noun |  | deal + **er** |
+| driver | noun |  | driv + **er** |
+| farmer | noun |  | farm + **er** |
+| reader | noun |  | read + **er** |
+| setter | noun |  | sett + **er** |
+| winner | noun |  | winn + **er** |
 | monomer | noun |  | mono + m + **er** |
 | trucker | noun |  | truck + **er** |
 | speaker | noun |  | speak + **er** |
@@ -531,6 +546,12 @@
 | debaser | noun |  | debas + **er** |
 | huddler | noun |  | huddl + **er** |
 | muzzler | noun |  | muzzl + **er** |
+| opposer | noun |  | oppos + **er** |
+| blocker | noun |  | block + **er** |
+| drinker | noun |  | drink + **er** |
+| spender | noun |  | spend + **er** |
+| toaster | noun |  | toast + **er** |
+| wrapper | noun |  | wrapp + **er** |
 | deserter | noun |  | desert + **er** |
 | engineer | verb |  | engine + **er** |
 | poisoner | noun |  | poison + **er** |
@@ -699,6 +720,13 @@
 | twinkler | noun |  | twinkl + **er** |
 | utilizer | noun |  | utiliz + **er** |
 | sprigger | noun |  | sprigg + **er** |
+| receiver | noun |  | receiv + **er** |
+| provider | noun |  | provid + **er** |
+| declarer | noun |  | declar + **er** |
+| bicycler | noun |  | bicycl + **er** |
+| provoker | noun |  | provok + **er** |
+| believer | noun |  | believ + **er** |
+| reporter | noun |  | report + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |
@@ -819,6 +847,8 @@
 | hosteller | noun |  | hostell + **er** |
 | vocalizer | noun |  | vocaliz + **er** |
 | marveller | noun |  | marvell + **er** |
+| foreigner | noun |  | foreign + **er** |
+| pensioner | noun |  | pension + **er** |
 | questioner | noun |  | question + **er** |
 | petitioner | noun |  | petition + **er** |
 | subtracter | noun |  | subtract + **er** |
@@ -917,6 +947,7 @@
 | warehouser | noun |  | warehous + **er** |
 | pantomimer | noun |  | pantomim + **er** |
 | sculpturer | noun |  | sculptur + **er** |
+| transducer | noun |  | transduc + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
 | interpreter | noun |  | interpret + **er** |
 | frankfurter | noun |  | frankfurt + **er** |
@@ -976,6 +1007,7 @@
 | bowdlerizer | noun |  | bowdleriz + **er** |
 | specialiser | noun |  | specialis + **er** |
 | bowdleriser | noun |  | bowdleris + **er** |
+| synthesizer | noun |  | synthesiz + **er** |
 | rubbernecker | noun |  | rubberneck + **er** |
 | backgrounder | noun |  | background + **er** |
 | transplanter | noun |  | transplant + **er** |

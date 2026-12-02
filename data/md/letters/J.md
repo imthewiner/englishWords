@@ -60,6 +60,7 @@ J 原本只是 I 的书写变体：词尾或连写时写作长形 j，两者长�
 - [jig](jig.md) — 
 - [jigger](jigger.md) — 
 - [jihad](jihad.md) — 
+- [jingo](jingo.root.md) — 
 - [jitter](jitter.md) — 
 - [job](job.md) — 
 - [jobber](jobber.md) — 

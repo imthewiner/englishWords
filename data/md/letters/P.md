@@ -56,6 +56,7 @@
 - [painstaking](painstaking.md) — 
 - [paint](paint.md) — 
 - [painted](painted.md) — 
+- [painter](painter.root.md) — 
 - [pair](pair.md) — 
 - [palaeo](palaeo.md) — 
 - [palatability](palatability.md) — 
@@ -91,6 +92,7 @@
 - [para](para.root.md) — 
 - [paraboloid](paraboloid.md) — 
 - [parachute](parachute.root.md) — 
+- [paradox](paradox.root.md) — 
 - [paradoxical](paradoxical.md) — 
 - [paragraph](paragraph.md) — 
 - [parallel](parallel.md) — 
@@ -171,6 +173,7 @@
 - [pathogenic](pathogenic.md) — 
 - [pathologic](pathologic.md) — 
 - [pathological](pathological.md) — 
+- [pathology](pathology.root.md) — 
 - [patience](patience.md) — 
 - [patient](patient.md) — 
 - [patina](patina.root.md) — 
@@ -276,6 +279,7 @@
 - [perfectible](perfectible.md) — 
 - [perfection](perfection.md) — 
 - [perfidious](perfidious.md) — 
+- [perfidy](perfidy.root.md) — 
 - [perforate](perforate.md) — 
 - [perform](perform.md) — 
 - [performance](performance.md) — 
@@ -302,6 +306,7 @@
 - [permissibility](permissibility.md) — 
 - [permissible](permissible.md) — 
 - [permissive](permissive.md) — 
+- [permut](permut.stem.md) — 
 - [permutable](permutable.md) — 
 - [permute](permute.root.md) — 
 - [pernicious](pernicious.md) — 
@@ -383,6 +388,7 @@
 - [philism](philism.md) — 
 - [philology](philology.root.md) — 
 - [philosophical](philosophical.md) — 
+- [philosophy](philosophy.root.md) — 
 - [philous](philous.md) — 
 - [phlebitis](phlebitis.md) — 
 - [phlebo](phlebo.md) — 
@@ -476,6 +482,7 @@
 - [piquant](piquant.md) — 
 - [piracy](piracy.md) — 
 - [pirate](pirate.root.md) — 
+- [piratic](piratic.stem.md) — 
 - [piratical](piratical.md) — 
 - [pisc](pisc.root.md) — 
 - [piss](piss.md) — 
@@ -514,6 +521,7 @@
 - [planetary](planetary.md) — 
 - [plank](plank.md) — 
 - [plankton](plankton.md) — 
+- [planned](planned.root.md) — 
 - [plano](plano.root.md) — 
 - [plant](plant.md) — 
 - [planted](planted.md) — 
@@ -706,6 +714,7 @@
 - [praetor](praetor.md) — 
 - [pragmatic](pragmatic.md) — 
 - [praise](praise.md) — 
+- [praiseworthy](praiseworthy.root.md) — 
 - [prandial](prandial.md) — 
 - [prank](prank.md) — 
 - [prankish](prankish.md) — 
@@ -771,6 +780,7 @@
 - [press](press.md) — 
 - [pressure](pressure.md) — 
 - [pressurise](pressurise.md) — 
+- [pressurize](pressurize.root.md) — 
 - [prestigious](prestigious.md) — 
 - [presume](presume.root.md) — 
 - [presumptive](presumptive.md) — 
@@ -805,6 +815,7 @@
 - [print](print.md) — 
 - [printable](printable.md) — 
 - [prior](prior.md) — 
+- [priority](priority.root.md) — 
 - [prism](prism.md) — 
 - [prison](prison.md) — 
 - [private](private.md) — 
@@ -860,6 +871,7 @@
 - [prohibitive](prohibitive.md) — 
 - [project](project.md) — 
 - [projection](projection.md) — 
+- [prokaryote](prokaryote.root.md) — 
 - [proliferation](proliferation.md) — 
 - [prolific](prolific.md) — 
 - [proline](proline.md) — 
@@ -886,6 +898,7 @@
 - [propagate](propagate.root.md) — 
 - [propane](propane.md) — 
 - [propanol](propanol.md) — 
+- [propel](propel.root.md) — 
 - [propene](propene.md) — 
 - [proper](proper.md) — 
 - [property](property.md) — 
@@ -930,6 +943,7 @@
 - [proved](proved.md) — 
 - [proverb](proverb.md) — 
 - [proverbial](proverbial.md) — 
+- [provide](provide.root.md) — 
 - [providence](providence.md) — 
 - [provident](provident.md) — 
 - [providential](providential.md) — 
@@ -937,6 +951,7 @@
 - [provision](provision.md) — 
 - [provisional](provisional.md) — 
 - [provocative](provocative.md) — 
+- [provoke](provoke.root.md) — 
 - [provoked](provoked.md) — 
 - [provoking](provoking.md) — 
 - [prowl](prowl.md) — 
@@ -953,6 +968,7 @@
 - [pseudo](pseudo.md) — 
 - [psych](psych.md) — 呼吸；灵魂
 - [psychiatric](psychiatric.md) — 
+- [psychiatry](psychiatry.root.md) — 
 - [psychic](psychic.md) — 
 - [psycho](psycho.root.md) — 
 - [psychoactive](psychoactive.md) — 
