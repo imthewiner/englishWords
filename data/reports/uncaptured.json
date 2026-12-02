@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-02 17:01:31",
+  "generated_at": "2026-12-02 23:40:41",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 33011,
-  "candidates": 35240,
+  "words_published": 34548,
+  "candidates": 33703,
   "categories": {
     "no_etymology": 6741,
-    "etymology_junk": 2608,
-    "no_morpheme": 126,
-    "structure_fail": 354,
-    "dp_only": 25405
+    "etymology_junk": 2553,
+    "no_morpheme": 98,
+    "structure_fail": 198,
+    "dp_only": 24108
   },
-  "coverage_pct": 48.37,
+  "coverage_pct": 50.62,
   "sub": {
     "dp_only": {
-      "dp_residue": 18355,
-      "dp_zero_struct_fail": 5669,
-      "dp_zero_struct_pass": 551,
-      "dp_zero_no_root": 512,
-      "compound_policy": 318
+      "dp_residue": 17554,
+      "dp_zero_struct_fail": 5452,
+      "dp_zero_no_root": 530,
+      "dp_zero_struct_pass": 433,
+      "compound_policy": 139
     },
     "no_etymology": {
       "empty_etymology": 6741
     },
     "etymology_junk": {
-      "dp_all_parts": 1424,
-      "dp_no_usable_split": 1184
+      "dp_all_parts": 1400,
+      "dp_no_usable_split": 1153
     },
     "no_morpheme": {
-      "compose": 114,
+      "compose": 86,
       "template": 12
     },
     "no_morpheme_missing": {
-      "1": 122,
-      "2": 4
+      "1": 96,
+      "2": 2
     }
   },
   "structure_fail_gates": {
-    "无 root": 256,
-    "复合型（政策：不进 words）": 89,
+    "无 root": 183,
     "位置与词素类型冲突（末段是前缀）": 8,
+    "复合型（政策：不进 words）": 6,
     "位置与词素类型冲突（首段是后缀）": 1
   },
   "structure_fail_gate_detail": {
-    "无 root": 256,
-    "复合型（政策：不进 words）": 89,
+    "无 root": 183,
     "位置与词素类型冲突（末段是前缀）": 8,
+    "复合型（政策：不进 words）": 6,
     "位置与词素类型冲突（首段是后缀）": 1
   },
   "no_morpheme_missing_top": [
@@ -179,35 +179,35 @@
       ]
     },
     {
-      "part": "boysen",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "boysenberry"
-      ]
-    },
-    {
-      "part": "buckminster",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "buckminsterfullerene"
-      ]
-    },
-    {
-      "part": "fuller",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "buckminsterfullerene"
-      ]
-    },
-    {
       "part": "carnot",
       "words": 1,
       "occurrences": 1,
       "examples": [
         "carnotite"
+      ]
+    },
+    {
+      "part": "cartoon",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "cartoonist"
+      ]
+    },
+    {
+      "part": "ceratops",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "ceratopsian"
+      ]
+    },
+    {
+      "part": "promazine",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "chlorpromazine"
       ]
     }
   ],
@@ -218,11 +218,10 @@
       "asynchronous",
       "benedictine",
       "burnt",
-      "catholicize",
-      "stalinize"
+      "proteolytic"
     ],
     "template_count": 0,
-    "compose_count": 6
+    "compose_count": 5
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -230,7 +229,7 @@
       "aa",
       "aah",
       "aalii",
-      "aardvark"
+      "aardwolf"
     ],
     "dp_only/dp_zero_struct_fail_锚定门": [
       "abactinal",
@@ -255,17 +254,17 @@
     ],
     "dp_only/dp_zero_no_root": [
       "abate",
-      "abator",
       "abet",
       "able",
-      "aby"
+      "aby",
+      "acetal"
     ],
     "dp_only/dp_zero_struct_pass": [
       "aberrate",
       "aberration",
+      "ablactate",
       "accessary",
-      "accommodator",
-      "acquit"
+      "accommodator"
     ],
     "etymology_junk": [
       "abhorrer",
@@ -279,14 +278,7 @@
       "aeciospore",
       "airdrop",
       "airship",
-      "alee"
-    ],
-    "structure_fail/无 root": [
-      "acapnotic",
-      "acetate",
-      "acetic",
-      "acromicria",
-      "adipose"
+      "allergen"
     ],
     "structure_fail/位置与词素类型冲突（末段是前缀）": [
       "acetaminophen",
@@ -295,12 +287,12 @@
       "hereof",
       "nowhere"
     ],
-    "structure_fail/复合型（政策：不进 words）": [
-      "acrylamide",
-      "addlepated",
-      "amidship",
-      "anyhow",
-      "anywhere"
+    "structure_fail/无 root": [
+      "acetate",
+      "acetic",
+      "adipose",
+      "aeriferous",
+      "aerobiotic"
     ],
     "no_morpheme": [
       "actinozoan",
@@ -309,14 +301,21 @@
       "anthozoan",
       "antialiasing"
     ],
+    "structure_fail/复合型（政策：不进 words）": [
+      "frontiersman",
+      "landlocked",
+      "schoolmarm",
+      "therefrom",
+      "wannabe"
+    ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "linseed"
     ]
   },
   "accounting": {
-    "five_categories": 35234,
-    "publishable_not_published": 6,
+    "five_categories": 33698,
+    "publishable_not_published": 5,
     "unaccounted": 0
   },
-  "elapsed_sec": 12.7
+  "elapsed_sec": 7.6
 }

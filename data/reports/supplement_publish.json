@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-12-02 23:08:24",
+  "applied": true,
+  "template_added": 1537,
+  "inferred_added": 0,
+  "skip_template": {
+    "single_consonant": 42
+  },
+  "skip_inferred": {}
+}
