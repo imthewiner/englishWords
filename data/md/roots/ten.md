@@ -13,7 +13,7 @@
 3. 拉丁 tenēre
 4. 英语 -tain / -tent
 
-## 相关单词（23）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,16 +30,12 @@
 | intensely | adv |  | in + **tens** + e + ly |
 | pretension | verb |  | pre + **ten** + sion |
 | containment | noun |  | con + **tain** + ment |
-| coextensive | adj |  | co + ex + **tens** + ive |
 | intensively | adv |  | in + **tens** + ive + ly |
 | sustainable | adj |  | sus + **tain** + able |
 | sustainment | noun |  | sus + **tain** + ment |
 | tensionless | adj |  | **tens** + ion + less |
 | hypertension | noun |  | hyper + **ten** + sion |
-| containerize | verb |  | con + **tain** + er + ize |
 | intensiveness | noun |  | in + **tens** + ive + ness |
-| stenograph | noun |  | s + **ten** + o + graph |
-| polybutene | noun |  | poly + bu + **ten** + e |
 
 ## 证据原文
 

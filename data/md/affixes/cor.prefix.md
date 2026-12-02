@@ -14,7 +14,7 @@
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | correctly | adv |  | **cor** + rect + ly |
-| correlate | verb |  | **cor** + re + lat + e |
+| correlate | verb |  | **cor** + relate |
 | correlative | adj |  | **cor** + relative |
 
 ## 证据原文

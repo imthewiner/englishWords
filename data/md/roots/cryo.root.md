@@ -16,8 +16,8 @@
 | cryogen | noun |  | **cryo** + gen |
 | cryonic | adj |  | **cryo** + n + ic |
 | cryolite | noun |  | **cryo** + lite |
-| cryonics | noun |  | **cryo** + n + ics |
 | cryostat | noun |  | **cryo** + stat |
+| cryonics | noun |  | **cryo** + n + ics |
 | cryogenic | adj |  | **cryo** + genic |
 | cryopathy | noun |  | **cryo** + pathy |
 

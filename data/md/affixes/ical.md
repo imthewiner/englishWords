@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（35）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,7 +24,6 @@
 | geological | adj |  | geo + log + **ical** |
 | periodical | noun |  | period + **ical** |
 | rabbinical | adj |  | rabbi + n + **ical** |
-| pantropical | adj |  | pan + tro + p + **ical** |
 | dialectical | adj |  | dialect + **ical** |
 | monarchical | adj |  | monarch + **ical** |
 | brahminical | adj |  | brahmin + **ical** |

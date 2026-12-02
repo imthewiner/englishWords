@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | diamine | noun |  | di + **amine** |
+| monoamine | noun |  | mono + **amine** |
 | chloramine | noun |  | chlor + **amine** |
 
 ## 证据原文

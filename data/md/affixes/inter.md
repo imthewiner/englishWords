@@ -13,7 +13,7 @@
 3. 拉丁 inter
 4. 英语 inter-
 
-## 相关单词（68）
+## 相关单词（67）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@
 | intercostal | adj |  | **inter** + costal |
 | intermingle | verb |  | **inter** + ming + le |
 | internuncio | noun |  | **inter** + nuncio |
-| interrelate | verb |  | **inter** + re + lat + e |
+| interrelate | verb |  | **inter** + relate |
 | interlobular | adj |  | **inter** + lobular |
 | interconnect | verb |  | **inter** + connect |
 | intermixture | noun |  | **inter** + mixture |
@@ -56,7 +56,6 @@
 | intergalactic | adj |  | **inter** + galactic |
 | interpersonal | adj |  | **inter** + person + al |
 | interrogatory | noun |  | **inter** + rogatory |
-| interferometer | noun |  | **inter** + fer + o + meter |
 | intercommunion | noun |  | **inter** + communion |
 | interconnected | adj |  | **inter** + connect + ed |
 | interdependent | adj |  | **inter** + dependent |

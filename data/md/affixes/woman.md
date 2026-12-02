@@ -17,9 +17,9 @@
 | madwoman | noun |  | mad + **woman** |
 | forewoman | noun |  | fore + **woman** |
 | newswoman | noun |  | news + **woman** |
-| kinswoman | noun |  | kin + s + **woman** |
 | oarswoman | noun |  | oar + s + **woman** |
 | charwoman | noun |  | char + **woman** |
+| kinswoman | noun |  | kin + s + **woman** |
 | horsewoman | noun |  | horse + **woman** |
 | chairwoman | noun |  | chair + **woman** |
 | saleswoman | noun |  | sales + **woman** |

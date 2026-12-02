@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,7 +21,6 @@
 | almighty | adj |  | **al** + might + y |
 | alabaster | noun |  | **al** + ab + aster |
 | altimeter | noun |  | **al** + ti + meter |
-| algometer | noun |  | **al** + go + meter |
 | allotment | noun |  | **al** + lot + ment |
 | allurement | noun |  | **al** + lure + ment |
 

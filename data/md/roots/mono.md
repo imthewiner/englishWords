@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（20）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,15 +24,10 @@
 | monocarp | noun |  | **mono** + carp |
 | monogamy | noun |  | **mono** + gamy |
 | monologue | n. | 独白 | **mono** + log + ue |
-| monocracy |  |  | **mono** + crac + y |
-| monomania | noun |  | **mono** + man + ia |
-| monotreme | noun |  | **mono** + tre + me |
-| monoamine | noun |  | **mono** + am + ine |
-| monocline | noun |  | **mono** + cl + ine |
-| monocycle | noun |  | **mono** + cycl + e |
-| monolatry | noun |  | **mono** + lat + ry |
-| monoblast | noun |  | **mono** + bl + ast |
 | monogenic | adj |  | **mono** + genic |
+| monocracy |  |  | **mono** + cracy |
+| monolatry | noun |  | **mono** + latry |
+| monotreme | noun |  | **mono** + treme |
 | monotonous | adj. | 单调的 | **mono** + ton + ous |
 | monogamous | adj |  | **mono** + gamous |
 | monohydrate | noun |  | **mono** + hydr + ate |

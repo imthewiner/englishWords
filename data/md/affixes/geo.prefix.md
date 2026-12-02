@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | geological | adj |  | **geo** + log + ical |
 | geographer | noun |  | **geo** + grapher |
 | geophysics | noun |  | **geo** + physics |
+| geotropism | noun |  | **geo** + tropism |
 | geographics | noun |  | **geo** + graphics |
 | geophysical | adj |  | **geo** + physical |
 | geometrical | adj |  | **geo** + metric + al |

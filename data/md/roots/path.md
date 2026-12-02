@@ -21,8 +21,8 @@
 | bypath | noun |  | by + **path** |
 | empathy | n. | 共情；移情 | em + **path** + y |
 | sympathy | n. | 同情；同感 | sym + **path** + y |
-| pathetic | adj |  | **path** + et + ic |
 | pathless | adj |  | **path** + less |
+| pathetic | adj |  | **path** + etic |
 | pathology | n. | 病理学 | **path** + o + log + y |
 | osteopath | noun |  | osteo + **path** |
 | sociopath | noun |  | socio + **path** |

@@ -178,7 +178,6 @@
 | nitrogenize | verb |  | nitrogen + **ize** |
 | renormalize | verb |  | re + norm + al + **ize** |
 | standardize | verb |  | stand + ard + **ize** |
-| containerize | verb |  | con + tain + er + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | diphthongize | verb |  | diphthong + **ize** |
 | porcelainize | verb |  | porcelain + **ize** |
@@ -188,6 +187,7 @@
 | characterize | verb |  | character + **ize** |
 | editorialize | verb |  | editor + ial + **ize** |
 | reflectorize | verb |  | reflector + **ize** |
+| containerize | verb |  | container + **ize** |
 | occidentalize | verb |  | occidental + **ize** |
 | antisepticize | verb |  | antiseptic + **ize** |
 | immaterialize | verb |  | immaterial + **ize** |

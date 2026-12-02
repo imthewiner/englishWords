@@ -696,6 +696,7 @@
 - [astonish](astonish.md) — 
 - [astonishing](astonishing.md) — 
 - [astringent](astringent.md) — 
+- [astro](astro.root.md) — 
 - [astronaut](astronaut.md) — 
 - [astronomical](astronomical.md) — 
 - [astute](astute.md) — 

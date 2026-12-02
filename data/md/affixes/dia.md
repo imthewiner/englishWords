@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| dialog | verb |  | **dia** + log |
 | diaphone | noun |  | **dia** + phone |
 | diaglyph | noun |  | **dia** + glyph |
 | diathermy | noun |  | **dia** + therm + y |
@@ -20,6 +21,7 @@
 | diamagnet | noun |  | **dia** + magnet |
 | diakinesis | noun |  | **dia** + kinesis |
 | diadromous | adj |  | **dia** + dromous |
+| diachronic | adj |  | **dia** + chron + ic |
 | diamagnetic | adj |  | **dia** + magnetic |
 | diamagnetism | noun |  | **dia** + magnetism |
 

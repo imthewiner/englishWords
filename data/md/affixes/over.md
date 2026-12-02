@@ -151,8 +151,8 @@
 | overdressed | verb |  | **over** + dress + ed |
 | overflowing | noun |  | **over** + flow + ing |
 | overindulge | verb |  | **over** + indulge |
-| overproduce | verb |  | **over** + pro + duc + e |
 | overwrought | verb |  | **over** + wrought |
+| overproduce | verb |  | **over** + produce |
 | overabundant | adj |  | **over** + abundant |
 | overdelicate | adj |  | **over** + delicate |
 | overachiever | noun |  | **over** + achiever |

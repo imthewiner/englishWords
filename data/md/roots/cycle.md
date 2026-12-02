@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | gigacycle | noun |  | giga + **cycle** |
 | hemicycle | noun |  | hemi + **cycle** |
 | kilocycle | noun |  | kilo + **cycle** |
+| megacycle | noun |  | mega + **cycle** |
+| monocycle | noun |  | mono + **cycle** |
 | heterocycle | noun |  | hetero + **cycle** |
 
 ## 证据原文

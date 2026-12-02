@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,8 +21,6 @@
 | introvert | noun |  | in + **tro** + vert |
 | autotroph | noun |  | auto + **tro** + ph |
 | troponymy | noun |  | **tro** + p + onym + y |
-| geotropism | noun |  | geo + **tro** + p + ism |
-| pantropical | adj |  | pan + **tro** + p + ical |
 | spectrograph |  |  | spec + **tro** + graph |
 | retrospectively | adv |  | re + **tro** + spect + ive + ly |
 

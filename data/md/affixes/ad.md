@@ -13,7 +13,7 @@
 3. 拉丁 ad-
 4. 英语 ad-
 
-## 相关单词（37）
+## 相关单词（36）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -50,7 +50,6 @@
 | adactylism |  |  | **a** + dactyl + ism |
 | adequately |  |  | **ad** + equate + ly |
 | adjustable |  |  | **ad** + just + able |
-| arteriogram | noun |  | **ar** + ter + io + gram |
 | adverbially |  |  | **ad** + verb + ial + ly |
 | atopognosia | noun |  | **a** + topo + gnosia |
 | adequateness |  |  | **ad** + equate + ness |

@@ -13,14 +13,13 @@
 3. 希腊 μέγας
 4. 英语 mega-
 
-## 相关单词（5）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | megabyte | n. | 兆字节 | **mega** + byte |
 | megalith | noun |  | **mega** + lith |
 | megapode | noun |  | **mega** + pode |
-| megacycle | noun |  | **mega** + cycl + e |
 | megaphone | n. | 扩音器；喇叭筒 | **mega** + phon + e |
 
 ## 证据原文

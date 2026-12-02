@@ -9,15 +9,13 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | allover | adj |  | **all** + over |
 | allspice | noun |  | **all** + spice |
-| allograph |  |  | **all** + o + graph |
 | allomorph | noun |  | **all** + o + morph |
-| allomorphic | adj |  | **all** + o + morph + ic |
 
 ## 证据原文
 

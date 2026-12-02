@@ -13,7 +13,7 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（100）
+## 相关单词（99）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -63,7 +63,6 @@
 | repressive | adj |  | repress + **ive** |
 | supportive | adj |  | sup + port + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
-| coextensive | adj |  | co + ex + tens + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
 | contrastive | adj |  | contrast + **ive** |

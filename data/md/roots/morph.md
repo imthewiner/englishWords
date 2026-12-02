@@ -27,9 +27,9 @@
 | mesomorph | noun |  | meso + **morph** |
 | morphology | n. | 形态学；词法 | **morph** + o + log + y |
 | dimorphous | adj |  | di + **morph** + ous |
-| allomorphic | adj |  | all + o + **morph** + ic |
 | ectomorphic | adj |  | ecto + **morph** + ic |
 | endomorphic | adj |  | endo + **morph** + ic |
+| allomorphic | adj |  | allo + **morph** + ic |
 | metamorphosis | n. | 变形；蜕变 | meta + **morph** + osis |
 | geomorphology | noun |  | geo + **morph** + o + log + y |
 | anthropomorphise | verb |  | anthropo + **morph** + ise |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（120）
+## 相关单词（121）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -81,6 +81,7 @@
 | ascribe | verb |  | **a** + scribe |
 | aphakia | noun |  | **a** + phakia |
 | astride | adv |  | **a** + stride |
+| ametria | noun |  | **a** + metr + ia |
 | agenesis | noun |  | **a** + genesis |
 | aspheric | adj |  | **a** + spheric |
 | acephaly |  |  | **a** + cephaly |

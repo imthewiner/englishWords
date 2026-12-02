@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（19）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -31,7 +31,6 @@
 | autostrada | noun |  | **auto** + s + tra + da |
 | automobile | n. | 汽车 | **auto** + mobil + e |
 | autoplasty | noun |  | **auto** + plasty |
-| autoregulation | noun |  | **auto** + reg + u + lat + ion |
 | autocrat | n. | 独裁者 | **auto** + crat |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
 | semiautobiographical | adj |  | semi + **auto** + biographical |

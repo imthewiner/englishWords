@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,6 @@
 | mistake | verb |  | mis + **take** |
 | outtake | prep |  | out + **take** |
 | overtake | verb |  | over + **take** |
-| mistaken | verb |  | mis + **take** + n |
 | reuptake | noun |  | re + up + **take** |
 | undertake | verb |  | under + **take** |
 | mistakenly | adv |  | mis + **take** + n + ly |

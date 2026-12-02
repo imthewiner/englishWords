@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（147）
+## 相关单词（149）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -30,6 +30,7 @@
 | penman | noun |  | pen + **man** |
 | pitman | noun |  | pit + **man** |
 | hodman | noun |  | hod + **man** |
+| cowman | noun |  | cow + **man** |
 | freeman | noun |  | free + **man** |
 | dustman | noun |  | dust + **man** |
 | sandman | noun |  | sand + **man** |
@@ -54,7 +55,6 @@
 | woodman | noun |  | wood + **man** |
 | workman | noun |  | work + **man** |
 | yardman | noun |  | yard + **man** |
-| kinsman | noun |  | kin + s + **man** |
 | boatman | noun |  | boat + **man** |
 | bushman | noun |  | bush + **man** |
 | crewman | noun |  | crew + **man** |
@@ -64,6 +64,8 @@
 | wingman | noun |  | wing + **man** |
 | jazzman | noun |  | jazz + **man** |
 | oarsman | noun |  | oar + s + **man** |
+| coalman | noun |  | coal + **man** |
+| kinsman | noun |  | kin + s + **man** |
 | soundman | noun |  | sound + **man** |
 | liegeman | noun |  | liege + **man** |
 | linksman | noun |  | links + **man** |
@@ -72,9 +74,6 @@
 | motorman | noun |  | motor + **man** |
 | trainman | noun |  | train + **man** |
 | woodsman | noun |  | woods + **man** |
-| clansman | noun |  | clan + s + **man** |
-| headsman | noun |  | head + s + **man** |
-| seedsman | noun |  | seed + s + **man** |
 | steelman | noun |  | steel + **man** |
 | brakeman | noun |  | brake + **man** |
 | chairman | noun |  | chair + **man** |
@@ -99,11 +98,13 @@
 | stockman | noun |  | stock + **man** |
 | tallyman | noun |  | tally + **man** |
 | waterman | noun |  | water + **man** |
+| clansman | noun |  | clan + s + **man** |
+| headsman | noun |  | head + s + **man** |
+| seedsman | noun |  | seed + s + **man** |
 | roundsman | noun |  | rounds + **man** |
 | timberman | noun |  | timber + **man** |
 | chargeman | noun |  | charge + **man** |
 | stableman | noun |  | stable + **man** |
-| cracksman | noun |  | crack + s + **man** |
 | plantsman | noun |  | plant + s + **man** |
 | schoolman | noun |  | school + **man** |
 | statesman | noun |  | state + s + **man** |
@@ -130,6 +131,7 @@
 | steersman | noun |  | steer + s + **man** |
 | tribesman | noun |  | tribe + s + **man** |
 | yachtsman | noun |  | yacht + s + **man** |
+| cracksman | noun |  | crack + s + **man** |
 | husbandman | noun |  | husband + **man** |
 | harvestman | noun |  | harvest + **man** |
 | poultryman | noun |  | poultry + **man** |
@@ -154,10 +156,10 @@
 | congressman | noun |  | con + gress + **man** |
 | merchantman | noun |  | merchant + **man** |
 | newspaperman | noun |  | newspaper + **man** |
-| aircraftsman | noun |  | aircraft + s + **man** |
 | artilleryman | noun |  | artillery + **man** |
 | committeeman | noun |  | committee + **man** |
 | warehouseman | noun |  | ware + house + **man** |
+| aircraftsman | noun |  | aircraft + s + **man** |
 | coastguardsman | noun |  | coastguard + s + **man** |
 | plainclothesman | noun |  | plainclothes + **man** |
 

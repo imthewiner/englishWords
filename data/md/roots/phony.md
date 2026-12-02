@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | acrophony |  |  | acro + **phony** |
 | monophony | noun |  | mono + **phony** |
 | homophony | noun |  | homo + **phony** |
+| polyphony | noun |  | poly + **phony** |
 | stereophony | noun |  | stereo + **phony** |
 | quadraphony | noun |  | quadra + **phony** |
 

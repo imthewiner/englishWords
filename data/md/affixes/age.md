@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（57）
+## 相关单词（56）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -58,7 +58,6 @@
 | parsonage | noun |  | parson + **age** |
 | personage | noun |  | person + **age** |
 | pilferage | noun |  | pilfer + **age** |
-| microphage | noun |  | micro + ph + **age** |
 | expressage | noun |  | express + **age** |
 | freightage | noun |  | freight + **age** |
 | baronetage | noun |  | baronet + **age** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（32）
+## 相关单词（33）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | autobiographic | adj |  | **auto** + biographic |
 | autocratically | adv |  | **auto** + crat + ic + ally |
 | autosuggestion | noun |  | **auto** + suggest + ion |
+| autoregulation | noun |  | **auto** + regulation |
 | autofluorescent | adj |  | **auto** + fluorescent |
 | autobiographical | adj |  | **auto** + biographical |
 | autofluorescence | noun |  | **auto** + fluorescence |

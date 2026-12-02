@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（184）
+## 相关单词（181）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,13 +21,11 @@
 | dimer | noun |  | **di** + mer |
 | differ | v. | 不同；相异 | **dif** + fer |
 | divert | v. | 转移；使转向 | **di** + vert |
-| dialog | verb |  | **di** + a + log |
 | digram | noun |  | **di** + gram |
 | disuse | noun |  | **dis** + use |
 | disbud | verb |  | **dis** + bud |
 | disown | verb |  | **dis** + own |
 | digraph | noun |  | **di** + graph |
-| dialect | noun |  | **di** + a + lect |
 | disavow | verb |  | **dis** + avow |
 | diamine | noun |  | **di** + amine |
 | diarchy | noun |  | **di** + archy |
@@ -82,7 +80,6 @@
 | disparity | noun |  | **dis** + parity |
 | disrepair | noun |  | **dis** + repair |
 | disrepute | noun |  | **dis** + repute |
-| diachronic | adj |  | **di** + a + chron + ic |
 | dimorphism | noun |  | **di** + morphism |
 | dispossess | verb |  | **dis** + possess |
 | disembroil | verb |  | **dis** + embroil |

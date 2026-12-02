@@ -75,8 +75,8 @@
 | undercurrent | noun |  | **under** + current |
 | undergarment | noun |  | **under** + garment |
 | underpayment | noun |  | **under** + payment |
-| underproduce | verb |  | **under** + pro + duc + e |
 | understaffed | adj |  | **under** + staffed |
+| underproduce | verb |  | **under** + produce |
 | underachiever | noun |  | **under** + achiever |
 | underestimate | verb |  | **under** + estimate |
 | undercarriage | noun |  | **under** + carriage |

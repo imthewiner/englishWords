@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（696）
+## 相关单词（695）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -204,7 +204,6 @@
 | washer | noun |  | wash + **er** |
 | zinger | noun |  | zing + **er** |
 | monomer | noun |  | mono + m + **er** |
-| polymer | noun |  | poly + m + **er** |
 | trucker | noun |  | truck + **er** |
 | speaker | noun |  | speak + **er** |
 | pointer | noun |  | point + **er** |

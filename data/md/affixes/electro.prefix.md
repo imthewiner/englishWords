@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（32）
+## 相关单词（34）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | electrosleep | noun |  | **electro** + sleep |
 | electroplate | verb |  | **electro** + plate |
 | electroshock | noun |  | **electro** + shock |
+| electrograph | noun |  | **electro** + graph |
+| electrometer | noun |  | **electro** + meter |
 | electromagnet | noun |  | **electro** + magnet |
 | electromotive | adj |  | **electro** + motive |
 | electroneutral | adj |  | **electro** + neutral |

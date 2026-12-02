@@ -13,7 +13,7 @@
 3. 拉丁/法语 -ismus/-isme
 4. 英语 -ism
 
-## 相关单词（131）
+## 相关单词（129）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -66,9 +66,7 @@
 | terrorism | noun |  | terror + **ism** |
 | despotism | noun |  | despot + **ism** |
 | vandalism | noun |  | vandal + **ism** |
-| microseism | noun |  | micro + se + **ism** |
 | polytheism | n. | 多神教；多神论 | poly + the + **ism** |
-| geotropism | noun |  | geo + tro + p + **ism** |
 | naturalism | noun |  | natural + **ism** |
 | pacificism | noun |  | pacific + **ism** |
 | popularism | noun |  | popular + **ism** |

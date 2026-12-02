@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（12）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,7 +28,6 @@
 | television | n. | 电视 | tele + vis + **ion** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
-| autoregulation | noun |  | auto + reg + u + lat + **ion** |
 
 ## 证据原文
 

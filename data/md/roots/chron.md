@@ -22,8 +22,8 @@
 | chronicle | n. | 编年史；纪事 | **chron** + icle |
 | synchrony | noun |  | syn + **chron** + y |
 | diachrony | noun |  | di + a + **chron** + y |
-| diachronic | adj |  | di + a + **chron** + ic |
 | synchronic | adj |  | syn + **chron** + ic |
+| diachronic | adj |  | dia + **chron** + ic |
 | synchronize | v. | 同步；使同时 | syn + **chron** + ize |
 | synchronism | noun |  | syn + **chron** + ism |
 | glottochronology | noun |  | glotto + **chron** + o + log + y |

@@ -23,8 +23,8 @@
 | headlike | adj |  | **head** + like |
 | headless | adj |  | **head** + less |
 | overhead | adj |  | over + **head** |
-| headsman | noun |  | **head** + s + man |
 | hogshead | noun |  | hog + s + **head** |
+| headsman | noun |  | **head** + s + man |
 | sheepshead | noun |  | sheep + s + **head** |
 | subheading | noun |  | sub + **head** + ing |
 

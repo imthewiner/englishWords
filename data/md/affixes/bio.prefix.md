@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（43）
+## 相关单词（44）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,6 +37,7 @@
 | bioclimatic | adj |  | **bio** + climatic |
 | biocatalyst | noun |  | **bio** + catalyst |
 | biochemical | adj |  | **bio** + chemical |
+| biomedicine | noun |  | **bio** + medicine |
 | biophysicist | noun |  | **bio** + physicist |
 | biocatalytic | adj |  | **bio** + catalytic |
 | biochemistry | noun |  | **bio** + chemistry |

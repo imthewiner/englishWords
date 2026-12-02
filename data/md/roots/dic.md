@@ -13,7 +13,7 @@
 3. 拉丁 dīcere
 4. 英语 -dict
 
-## 相关单词（12）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,7 +28,6 @@
 | contraindicate | verb |  | contra + in + **dic** + ate |
 | unpredictability | noun |  | un + pre + **dict** + ability |
 | biomedical | adj |  | bio + me + **dic** + al |
-| biomedicine | noun |  | bio + me + **dic** + ine |
 
 ## 证据原文
 

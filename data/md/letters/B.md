@@ -579,6 +579,7 @@
 - [busy](busy.md) — 
 - [but](but.md) — 
 - [butcher](butcher.md) — 
+- [butene](butene.root.md) — 
 - [butt](butt.md) — 
 - [butter](butter.md) — 
 - [butterfly](butterfly.md) — 

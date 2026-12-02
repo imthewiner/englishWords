@@ -13,7 +13,7 @@
 3. 古法语 re-
 4. 英语 re-
 
-## 相关单词（342）
+## 相关单词（340）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -198,11 +198,9 @@
 | redispose | verb |  | **re** + dispose |
 | refashion | verb |  | **re** + fashion |
 | reprocess | verb |  | **re** + process |
-| correlate | verb |  | cor + **re** + lat + e |
 | reactance | noun |  | **re** + act + ance |
 | recapture | noun |  | **re** + capt + ure |
 | recombine | verb |  | **re** + combine |
-| reconvene | verb |  | **re** + con + ven + e |
 | recoverer | noun |  | **re** + cover + er |
 | reentrant | adj |  | **re** + entrant |
 | reexamine | verb |  | **re** + examine |
@@ -214,7 +212,6 @@
 | renewable | adj |  | **re** + new + able |
 | repayable | adj |  | **re** + pay + able |
 | represent | verb |  | **re** + present |
-| reproduce | verb |  | **re** + pro + duc + e |
 | republish | verb |  | **re** + publish |
 | reshuffle | verb |  | **re** + shuffle |
 | resurface | verb |  | **re** + sur + face |
@@ -222,6 +219,8 @@
 | resurrect | verb |  | **re** + surrect |
 | resuspend | verb |  | **re** + suspend |
 | reversely | adv |  | **re** + vers + e + ly |
+| reconvene | verb |  | **re** + convene |
+| reproduce | verb |  | **re** + produce |
 | retrospect | noun |  | **re** + tro + spect |
 | rearmament | noun |  | **re** + armament |
 | refracture | verb |  | **re** + fracture |
@@ -268,7 +267,6 @@
 | reappraisal | noun |  | **re** + appraisal |
 | reinterpret | verb |  | **re** + interpret |
 | redetermine | verb |  | **re** + determine |
-| interrelate | verb |  | inter + **re** + lat + e |
 | misremember | verb |  | mis + **re** + member |
 | readmission | noun |  | **re** + admission |
 | reassertion | noun |  | **re** + assert + ion |

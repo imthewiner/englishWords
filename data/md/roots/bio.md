@@ -13,7 +13,7 @@
 3. 希腊 βίος
 4. 英语 -bio
 
-## 相关单词（13）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,7 +23,6 @@
 | biometry | noun |  | **bio** + metry |
 | antibiotic | n. | 抗生素 | anti + **bio** + tic |
 | biomedical | adj |  | **bio** + me + dic + al |
-| biomedicine | noun |  | **bio** + me + dic + ine |
 | amphibiotic | adj |  | amphi + **bio** + t + ic |
 | microbiology | n. | 微生物学 | micro + **bio** + log + y |
 | autobiography | n. | 自传 | auto + **bio** + graph + y |

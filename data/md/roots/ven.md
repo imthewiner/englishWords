@@ -13,7 +13,7 @@
 3. 拉丁 venīre
 4. 英语 -vent
 
-## 相关单词（8）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,6 @@
 | prevent | v. | 阻止；预防 | pre + **vent** |
 | convene | v. | 召集；开会 | con + **ven** + e |
 | intervene | v. | 介入；干预 | inter + **ven** + e |
-| reconvene | verb |  | re + con + **ven** + e |
-| venogram | noun |  | **ven** + o + gram |
 
 ## 证据原文
 

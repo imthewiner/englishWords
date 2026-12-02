@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,6 @@
 | abnormality |  |  | ab + **norm** + al + ity |
 | renormalise | verb |  | re + **norm** + al + ise |
 | renormalize | verb |  | re + **norm** + al + ize |
-| normothermia | noun |  | **norm** + o + therm + ia |
 
 ## 证据原文
 

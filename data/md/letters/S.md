@@ -266,6 +266,7 @@
 - [segregate](segregate.md) — 
 - [segregated](segregated.md) — 
 - [segregation](segregation.md) — 
+- [seism](seism.root.md) — 
 - [seismal](seismal.md) — 
 - [seismic](seismic.md) — 
 - [seismo](seismo.md) — 

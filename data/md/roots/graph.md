@@ -22,7 +22,6 @@
 | isogram | noun |  | iso + **gram** |
 | trigram | noun |  | tri + **gram** |
 | lipogram | noun |  | lipo + **gram** |
-| allograph |  |  | all + o + **graph** |
 | autograph | noun |  | auto + **graph** |
 | polygraph | noun |  | poly + **graph** |
 | serigraph | noun |  | ser + i + **graph** |
@@ -37,14 +36,15 @@
 | kymograph | noun |  | kymo + **graph** |
 | pentagram | noun |  | penta + **gram** |
 | cymograph | noun |  | cymo + **graph** |
-| stenograph | noun |  | s + ten + o + **graph** |
-| phonograph | noun |  | phon + o + **graph** |
+| allograph |  |  | allo + **graph** |
 | photograph | verb |  | photo + **graph** |
 | heliograph | noun |  | helio + **graph** |
 | radiograph | noun |  | radio + **graph** |
 | hectograph | noun |  | hecto + **graph** |
 | spirograph | noun |  | spiro + **graph** |
 | holography | noun |  | holo + **graph** + y |
+| phonograph | noun |  | phono + **graph** |
+| stenograph | noun |  | steno + **graph** |
 | orthography | n. | 正字法；拼写法 | orth + o + **graph** + y |
 | thermograph | noun |  | thermo + **graph** |
 | cryptograph | noun |  | crypto + **graph** |
@@ -54,12 +54,12 @@
 | autographic | adj |  | auto + **graph** + ic |
 | telegrapher | noun |  | tele + **graph** + er |
 | telegraphic | adj |  | tele + **graph** + ic |
-| orthographic | adj |  | orth + o + **graph** + ic |
-| electrograph | noun |  | e + lect + ro + **graph** |
 | bibliography | n. | 书目；参考书目 | bibl + io + **graph** + y |
 | magnetograph | noun |  | magneto + **graph** |
 | biogeography | noun |  | bio + geo + **graph** + y |
 | telegraphist | noun |  | tele + **graph** + ist |
+| electrograph | noun |  | electro + **graph** |
+| orthographic | adj |  | ortho + **graph** + ic |
 | choreographer | noun |  | choreo + **graph** + er |
 | telegraphically | adv |  | tele + **graph** + ic + ally |
 | photographically | adv |  | photo + **graph** + ic + ally |

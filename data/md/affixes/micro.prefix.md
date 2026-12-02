@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（42）
+## 相关单词（43）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | microspore | noun |  | **micro** + spore |
 | microfarad | noun |  | **micro** + farad |
 | microflora | noun |  | **micro** + flora |
+| microseism | noun |  | **micro** + seism |
 | microradian | noun |  | **micro** + radian |
 | microfossil | noun |  | **micro** + fossil |
 | microsecond | noun |  | **micro** + second |

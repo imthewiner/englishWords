@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（28）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | allometry | noun |  | allo + **metry** |
 | algometry | noun |  | algo + **metry** |
 | fetometry | noun |  | feto + **metry** |
+| telemetry | noun |  | tele + **metry** |
 | photometry | noun |  | photo + **metry** |
 | spirometry | noun |  | spiro + **metry** |
 | sociometry | noun |  | socio + **metry** |
@@ -32,6 +33,7 @@
 | viscometry | noun |  | visco + **metry** |
 | foetometry | noun |  | foeto + **metry** |
 | hydrometry | noun |  | hydro + **metry** |
+| astrometry | noun |  | astro + **metry** |
 | actinometry |  |  | actino + **metry** |
 | psychometry | noun |  | psycho + **metry** |
 | thermometry | noun |  | thermo + **metry** |

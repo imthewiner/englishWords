@@ -13,7 +13,7 @@
 3. 希腊 φωνή
 4. 英语 -phone / -phon
 
-## 相关单词（13）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,9 +27,6 @@
 | monophonic | adj |  | mono + **phon** + ic |
 | polyphonous | adj |  | poly + **phon** + ous |
 | polyphonically | adv |  | poly + **phon** + ic + ally |
-| polyphone | noun |  | poly + **phon** + e |
-| polyphony | noun |  | poly + **phon** + y |
-| phonograph | noun |  | **phon** + o + graph |
 
 ## 证据原文
 

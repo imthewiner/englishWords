@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| geotropism | noun |  | geo + **tropism** |
 | allotropism | noun |  | allo + **tropism** |
 | neurotropism | noun |  | neuro + **tropism** |
 | heliotropism | noun |  | helio + **tropism** |

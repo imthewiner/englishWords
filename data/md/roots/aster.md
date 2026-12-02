@@ -13,7 +13,7 @@
 3. ἄστρον
 4. 英语 -aster / astro-
 
-## 相关单词（14）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,13 +21,11 @@
 | asteroid | n. | 小行星 | **aster** + oid |
 | asterisk | n. | 星号 | **aster** + isk |
 | asterism | noun |  | **aster** + ism |
-| astrology | noun |  | **astro** + log + y |
 | alabaster | noun |  | al + ab + **aster** |
 | astrogate | verb |  | **astro** + g + ate |
 | astronomy | n. | 天文学 | **astro** + nom + y |
 | astrocyte | noun |  | **astro** + cyte |
 | astronaut | noun |  | **astro** + naut |
-| astrometry | noun |  | **astro** + metr + y |
 | astrolatry | noun |  | **astro** + latry |
 | asterismal | adj |  | **aster** + ism + al |
 | asteroidal | adj |  | **aster** + oid + al |

@@ -19,12 +19,12 @@
 | hypermedia | noun |  | **hyper** + media |
 | hypermarket | noun |  | **hyper** + market |
 | hyperextend | verb |  | **hyper** + extend |
-| hyperthermia | noun |  | **hyper** + therm + ia |
 | hypertension | noun |  | **hyper** + ten + sion |
 | hyperthermal | adj |  | **hyper** + thermal |
 | hypercoaster | noun |  | **hyper** + coaster |
 | hyperacidity | noun |  | **hyper** + acid + ity |
 | hyperpyrexia | noun |  | **hyper** + pyrexia |
+| hyperthermia | noun |  | **hyper** + therm + ia |
 | hyperhidrosis | noun |  | **hyper** + hidrosis |
 | hypersplenism | noun |  | **hyper** + splen + ism |
 | hypercritical | adj |  | **hyper** + critical |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（41）
+## 相关单词（42）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,6 +42,7 @@
 | cosignatory | noun |  | **co** + signatory |
 | coterminous | adj |  | **co** + terminous |
 | covariation | noun |  | **co** + variation |
+| coextensive | adj |  | **co** + extensive |
 | copolymerize | verb |  | **co** + polymerize |
 | cohabitation | noun |  | **co** + habitation |
 | coincidental | adj |  | **co** + incidental |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（17）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | topolatry | noun |  | topo + **latry** |
 | pyrolatry | noun |  | pyro + **latry** |
 | idiolatry | noun |  | idio + **latry** |
+| monolatry | noun |  | mono + **latry** |
 | hagiolatry | noun |  | hagio + **latry** |
 | hierolatry | noun |  | hiero + **latry** |
 | heliolatry | noun |  | helio + **latry** |

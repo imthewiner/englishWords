@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（36）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,11 @@
 | monoploid | adj |  | **mono** + ploid |
 | monophony | noun |  | **mono** + phony |
 | monotypic |  |  | **mono** + typic |
+| monoamine | noun |  | **mono** + amine |
+| monocline | noun |  | **mono** + cline |
+| monoblast | noun |  | **mono** + blast |
+| monocycle | noun |  | **mono** + cycle |
+| monomania | noun |  | **mono** + mania |
 | monophonic | adj |  | **mono** + phon + ic |
 | monochrome | noun |  | **mono** + chrome |
 | monotheist | noun |  | **mono** + theist |

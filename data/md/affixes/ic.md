@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（274）
+## 相关单词（272）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -57,12 +57,11 @@
 | classic | adj |  | class + **ic** |
 | gastric | adj |  | gastr + **ic** |
 | splenic | adj |  | splen + **ic** |
-| cryonic | adj |  | cryo + n + **ic** |
 | demonic | adj |  | demon + **ic** |
 | oceanic | adj |  | ocean + **ic** |
+| cryonic | adj |  | cryo + n + **ic** |
 | epidemic | n. | 流行病 | epi + dem + **ic** |
 | pandemic | adj. | 大流行的；全球流行的 | pan + dem + **ic** |
-| pathetic | adj |  | path + et + **ic** |
 | heraldic | adj |  | herald + **ic** |
 | balsamic | adj |  | balsam + **ic** |
 | myelinic | adj |  | myelin + **ic** |
@@ -112,7 +111,6 @@
 | unlogical | adj |  | un + log + **ic** + al |
 | democratic | adj |  | demo + crat + **ic** |
 | orthopedic | adj. | 骨科的 | orth + o + ped + **ic** |
-| diachronic | adj |  | di + a + chron + **ic** |
 | synchronic | adj |  | syn + chron + **ic** |
 | autocratic | adj |  | auto + crat + **ic** |
 | polyphonic | adj |  | poly + phon + **ic** |
@@ -173,7 +171,7 @@
 | talismanic | adj |  | talisman + **ic** |
 | unrhythmic | adj |  | un + rhythm + **ic** |
 | unsymbolic | adj |  | un + symbol + **ic** |
-| allomorphic | adj |  | all + o + morph + **ic** |
+| diachronic | adj |  | dia + chron + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | catechistic | adj |  | catechist + **ic** |
@@ -210,8 +208,7 @@
 | rhythmicity | noun |  | rhythm + **ic** + ity |
 | sycophantic | adj |  | sycophant + **ic** |
 | telegraphic | adj |  | tele + graph + **ic** |
-| orthographic | adj |  | orth + o + graph + **ic** |
-| polysemantic | adj |  | poly + se + man + t + **ic** |
+| allomorphic | adj |  | allo + morph + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
 | journalistic | adj |  | journalist + **ic** |
 | militaristic | adj |  | militarist + **ic** |
@@ -245,6 +242,7 @@
 | relativistic | adj |  | relativist + **ic** |
 | rhythmically | adv |  | rhythm + **ic** + al + ly |
 | unrhythmical | adj |  | un + rhythm + **ic** + al |
+| orthographic | adj |  | ortho + graph + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |

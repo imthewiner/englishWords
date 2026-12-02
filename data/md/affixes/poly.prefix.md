@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（42）
+## 相关单词（48）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| polymer | noun |  | **poly** + mer |
 | polygene | noun |  | **poly** + gene |
 | polyfoam | noun |  | **poly** + foam |
 | polygraph | noun |  | **poly** + graph |
@@ -20,6 +21,9 @@
 | polyandry | noun |  | **poly** + andry |
 | polytonal | adj |  | **poly** + tonal |
 | polyamide | noun |  | **poly** + amide |
+| polyploid | adj |  | **poly** + ploid |
+| polyphone | noun |  | **poly** + phone |
+| polyphony | noun |  | **poly** + phony |
 | polysemous | adj |  | **poly** + sem + ous |
 | polyphonic | adj |  | **poly** + phon + ic |
 | polyhedral | adj |  | **poly** + hedral |
@@ -30,6 +34,7 @@
 | polynomial | noun |  | **poly** + nomial |
 | polytheist | noun |  | **poly** + theist |
 | polyatomic | adj |  | **poly** + atomic |
+| polybutene | noun |  | **poly** + butene |
 | polyphonous | adj |  | **poly** + phon + ous |
 | polyvalence | noun |  | **poly** + valence |
 | polyvalency | noun |  | **poly** + valency |
@@ -46,6 +51,7 @@
 | polytheistic | adj |  | **poly** + theistic |
 | polytonality | noun |  | **poly** + tonality |
 | polyurethane | noun |  | **poly** + urethane |
+| polysemantic | adj |  | **poly** + semantic |
 | polyarteritis | noun |  | **poly** + arteritis |
 | polydactylous | adj |  | **poly** + dactyl + ous |
 | polypropylene | noun |  | **poly** + propylene |

@@ -9,13 +9,12 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | alter | verb |  | al + **ter** |
 | heteronym | noun |  | he + **ter** + onym |
-| arteriogram | noun |  | ar + **ter** + io + gram |
 
 ## 证据原文
 

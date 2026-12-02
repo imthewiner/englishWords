@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（24）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,8 +20,6 @@
 | cocaine | noun |  | coca + **ine** |
 | sepaline | adj |  | sepal + **ine** |
 | hydrazine | noun |  | hydr + az + **ine** |
-| monoamine | noun |  | mono + am + **ine** |
-| monocline | noun |  | mono + cl + **ine** |
 | saturnine | adj |  | saturn + **ine** |
 | nectarine | noun |  | nectar + **ine** |
 | argentine | adj |  | argent + **ine** |
@@ -31,7 +29,6 @@
 | brigandine | noun |  | brigand + **ine** |
 | cadaverine | noun |  | cadaver + **ine** |
 | serpentine | adj |  | serpent + **ine** |
-| biomedicine | noun |  | bio + me + dic + **ine** |
 | amaranthine | noun |  | amaranth + **ine** |
 | amethystine | adj |  | amethyst + **ine** |
 | labyrinthine | adj |  | labyrinth + **ine** |

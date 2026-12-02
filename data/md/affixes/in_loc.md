@@ -13,7 +13,7 @@
 3. 拉丁 in-
 4. 英语 in-（内）
 
-## 相关单词（25）
+## 相关单词（26）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | inspect | v. | 检查；视察 | **in** + spect |
 | intense | adj |  | **in** + tens + e |
 | inwards | noun |  | **in** + wards |
+| indrawn | adj |  | **in** + drawn |
 | indicate | v. | 指示；表明 | **in** + dic + ate |
 | instruct | v. | 指导；指示 | **in** + struct |
 | misinform | v. | 误报；提供错误信息 | mis + **in** + form |

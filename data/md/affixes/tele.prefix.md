@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | teleport | noun |  | **tele** + port |
 | telegram | noun |  | **tele** + gram |
 | telefilm | noun |  | **tele** + film |
+| telecast | verb |  | **tele** + cast |
 | telegraphy | noun |  | **tele** + graphy |
 | telescopic | adj |  | **tele** + scopic |
 | telegnostic | adj |  | **tele** + gnostic |

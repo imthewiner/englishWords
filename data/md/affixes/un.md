@@ -146,7 +146,6 @@
 | uncouth | adj |  | **un** + couth |
 | uncured | adj |  | **un** + cured |
 | undated | adj |  | **un** + dated |
-| undrawn | adj |  | **un** + draw + n |
 | undried | adj |  | **un** + dried |
 | undying | adj |  | **un** + dying |
 | unearth | verb |  | **un** + earth |
@@ -180,6 +179,7 @@
 | untried | adj |  | **un** + tried |
 | untruth | noun |  | **un** + truth |
 | unwaxed | adj |  | **un** + waxed |
+| undrawn | adj |  | **un** + drawn |
 | unleaded | adj |  | **un** + leaded |
 | unclothe | verb |  | **un** + clothe |
 | unperson | noun |  | **un** + person |

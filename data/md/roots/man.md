@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（47）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,10 +24,8 @@
 | unman | verb |  | un + **man** |
 | manual | adj./n. | 手动的；手册 | **man** + ual |
 | manage | v. | 管理；设法 | **man** + age |
-| cowman | noun |  | co + w + **man** |
 | merman | noun |  | mer + **man** |
 | manful | adj |  | **man** + ful |
-| coalman | noun |  | co + al + **man** |
 | manhood | noun |  | **man** + hood |
 | manikin | noun |  | **man** + ikin |
 | manlike |  |  | **man** + like |
@@ -44,12 +42,9 @@
 | unmanageable | adj |  | un + **man** + age + able |
 | privateersman | noun |  | privateer + s + **man** |
 | mismanagement | noun |  | mis + **man** + age + ment |
-| geomancy | noun |  | geo + **man** + cy |
 | helmsman | noun |  | helm + s + **man** |
 | marksman | noun |  | mark + s + **man** |
 | seamanly | adj |  | sea + **man** + ly |
-| manometer | noun |  | **man** + o + meter |
-| monomania | noun |  | mono + **man** + ia |
 | groomsman | noun |  | groom + s + **man** |
 | swordsman | noun |  | sword + s + **man** |
 | manslayer | noun |  | **man** + slay + er |
@@ -58,7 +53,6 @@
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | showmanship | noun |  | show + **man** + ship |
 | statesmanly | adj |  | state + s + **man** + ly |
-| polysemantic | adj |  | poly + se + **man** + t + ic |
 | chairmanship | noun |  | chair + **man** + ship |
 | salesmanship | noun |  | sales + **man** + ship |
 | draftsmanship | noun |  | draft + s + **man** + ship |

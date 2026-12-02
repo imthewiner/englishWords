@@ -30,7 +30,7 @@
 | ectothermic | adj |  | ecto + **therm** + ic |
 | thermionics | noun |  | **therm** + ion + ics |
 | hyperthermia | noun |  | hyper + **therm** + ia |
-| normothermia | noun |  | norm + o + **therm** + ia |
+| normothermia | noun |  | normo + **therm** + ia |
 | poikilotherm | adj |  | poikilo + **therm** |
 
 ## 证据原文

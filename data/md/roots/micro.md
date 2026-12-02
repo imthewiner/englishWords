@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（14）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,11 +24,10 @@
 | microtome | noun |  | **micro** + tome |
 | microsome | noun |  | **micro** + some |
 | microcyte | noun |  | **micro** + cyte |
-| microseism | noun |  | **micro** + se + ism |
 | microfiche | noun |  | **micro** + fic + he |
-| microphage | noun |  | **micro** + ph + age |
 | micrometry | noun |  | **micro** + metry |
 | microscope | noun |  | **micro** + scope |
+| microphage | noun |  | **micro** + phage |
 | radiomicrometer | noun |  | radio + **micro** + meter |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |

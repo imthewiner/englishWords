@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（474）
+## 相关单词（475）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -484,6 +484,7 @@
 | biogeography | noun |  | bio + geo + graph + **y** |
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
+| parthenocarpy | noun |  | partheno + carp + **y** |
 | cinematography | noun |  | cinematograph + **y** |
 | neuropsychology | noun |  | neuro + psych + o + log + **y** |
 | glottochronology | noun |  | glotto + chron + o + log + **y** |

@@ -13,7 +13,7 @@
 3. 拉丁 dūcere
 4. 英语 -duce / -duct
 
-## 相关单词（19）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,11 +27,8 @@
 | oviduct | noun |  | ovi + **duct** |
 | ductless | adj |  | **duct** + less |
 | deduction | noun |  | de + **duct** + ion |
-| reproduce | verb |  | re + pro + **duc** + e |
 | deductible | noun |  | de + **duct** + ible |
 | inducement | noun |  | in + **duc** + e + ment |
-| overproduce | verb |  | over + pro + **duc** + e |
-| underproduce | verb |  | under + pro + **duc** + e |
 | photoconduction | noun |  | photo + con + **duct** + ion |
 | geoduck | noun |  | geo + **duc** + k |
 | aqueduct | n. | 引水渠；高架渠 | aque + **duct** |

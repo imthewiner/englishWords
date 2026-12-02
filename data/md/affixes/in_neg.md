@@ -13,7 +13,7 @@
 3. 法语/英语 in-
 4. 英语 in-（不）
 
-## 相关单词（277）
+## 相关单词（276）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -38,7 +38,6 @@
 | ingrown | adj |  | **in** + grown |
 | indwell | verb |  | **in** + dwell |
 | inbuilt | adj |  | **in** + built |
-| indrawn | adj |  | **in** + draw + n |
 | inutile | adj |  | **in** + utile |
 | informal | adj. | 非正式的；日常的 | **in** + form + al |
 | inaction | noun |  | **in** + action |

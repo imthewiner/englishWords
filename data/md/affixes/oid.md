@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,7 +27,6 @@
 | ammonoid | noun |  | ammon + **oid** |
 | sinusoid | noun |  | sinus + **oid** |
 | hominoid | noun |  | homin + **oid** |
-| polyploid | adj |  | poly + pl + **oid** |
 | asteroidal | adj |  | aster + **oid** + al |
 | sinusoidal | adj |  | sinus + **oid** + al |
 | sinusoidally | adv |  | sinus + **oid** + al + ly |

@@ -13,7 +13,7 @@
 3. 拉丁 ferre
 4. 古法语 -ferre / 英语 -fer
 
-## 相关单词（28）
+## 相关单词（25）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -42,9 +42,6 @@
 | transferase | noun |  | trans + **fer** + ase |
 | indifference | noun |  | in + dif + **fer** + ence |
 | nontransferable | adj |  | non + trans + **fer** + able |
-| monolatry | noun |  | mono + **lat** + ry |
-| interferometer | noun |  | inter + **fer** + o + meter |
-| autoregulation | noun |  | auto + reg + u + **lat** + ion |
 
 ## 证据原文
 
