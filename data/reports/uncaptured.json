@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-02 16:23:43",
+  "generated_at": "2026-12-02 17:01:31",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 28780,
-  "candidates": 39471,
+  "words_published": 33011,
+  "candidates": 35240,
   "categories": {
     "no_etymology": 6741,
     "etymology_junk": 2608,
-    "no_morpheme": 172,
-    "structure_fail": 4248,
+    "no_morpheme": 126,
+    "structure_fail": 354,
     "dp_only": 25405
   },
-  "coverage_pct": 42.17,
+  "coverage_pct": 48.37,
   "sub": {
     "dp_only": {
-      "dp_residue": 18362,
-      "dp_zero_struct_fail": 5662,
+      "dp_residue": 18355,
+      "dp_zero_struct_fail": 5669,
       "dp_zero_struct_pass": 551,
       "dp_zero_no_root": 512,
       "compound_policy": 318
@@ -24,27 +24,27 @@
       "empty_etymology": 6741
     },
     "etymology_junk": {
-      "dp_all_parts": 1420,
-      "dp_no_usable_split": 1188
+      "dp_all_parts": 1424,
+      "dp_no_usable_split": 1184
     },
     "no_morpheme": {
-      "compose": 147,
-      "template": 25
+      "compose": 114,
+      "template": 12
     },
     "no_morpheme_missing": {
-      "1": 168,
+      "1": 122,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3962,
-    "无 root": 277,
+    "无 root": 256,
+    "复合型（政策：不进 words）": 89,
     "位置与词素类型冲突（末段是前缀）": 8,
     "位置与词素类型冲突（首段是后缀）": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3962,
-    "无 root": 277,
+    "无 root": 256,
+    "复合型（政策：不进 words）": 89,
     "位置与词素类型冲突（末段是前缀）": 8,
     "位置与词素类型冲突（首段是后缀）": 1
   },
@@ -75,14 +75,6 @@
       ]
     },
     {
-      "part": "altruistic",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "altruistically"
-      ]
-    },
-    {
       "part": "andes",
       "words": 1,
       "occurrences": 1,
@@ -104,14 +96,6 @@
       "occurrences": 1,
       "examples": [
         "antialiasing"
-      ]
-    },
-    {
-      "part": "emetic",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "antiemetic"
       ]
     },
     {
@@ -155,51 +139,11 @@
       ]
     },
     {
-      "part": "bus",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "autobus"
-      ]
-    },
-    {
-      "part": "avail",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "available"
-      ]
-    },
-    {
-      "part": "backwoods",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "backwoodsman"
-      ]
-    },
-    {
-      "part": "comber",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "beachcomber"
-      ]
-    },
-    {
       "part": "beep",
       "words": 1,
       "occurrences": 1,
       "examples": [
         "beeper"
-      ]
-    },
-    {
-      "part": "belly",
-      "words": 1,
-      "occurrences": 1,
-      "examples": [
-        "bellyband"
       ]
     },
     {
@@ -209,34 +153,76 @@
       "examples": [
         "bevatron"
       ]
+    },
+    {
+      "part": "bilharz",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "bilharziasis"
+      ]
+    },
+    {
+      "part": "boskop",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "boskopoid"
+      ]
+    },
+    {
+      "part": "bougainville",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "bougainvillea"
+      ]
+    },
+    {
+      "part": "boysen",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "boysenberry"
+      ]
+    },
+    {
+      "part": "buckminster",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "buckminsterfullerene"
+      ]
+    },
+    {
+      "part": "fuller",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "buckminsterfullerene"
+      ]
+    },
+    {
+      "part": "carnot",
+      "words": 1,
+      "occurrences": 1,
+      "examples": [
+        "carnotite"
+      ]
     }
   ],
   "publishable_not_published": {
     "template": [],
     "compose": [
-      "aftershock",
-      "airbrush",
-      "airfoil",
-      "airsickness",
-      "airstrip",
-      "aminotransferase",
-      "anglerfish",
-      "anticlockwise",
-      "antinode",
-      "arrowhead",
-      "asshole",
       "asymmetric",
       "asynchronous",
-      "automaker",
-      "backbeat",
-      "backcross",
-      "backdoor",
-      "backdrop",
-      "backhand",
-      "backrest"
+      "benedictine",
+      "burnt",
+      "catholicize",
+      "stalinize"
     ],
     "template_count": 0,
-    "compose_count": 297
+    "compose_count": 6
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -295,13 +281,6 @@
       "airship",
       "alee"
     ],
-    "structure_fail/复合型（政策：不进 words）": [
-      "aboveground",
-      "acrylamide",
-      "addlehead",
-      "addlepated",
-      "admass"
-    ],
     "structure_fail/无 root": [
       "acapnotic",
       "acetate",
@@ -316,21 +295,28 @@
       "hereof",
       "nowhere"
     ],
+    "structure_fail/复合型（政策：不进 words）": [
+      "acrylamide",
+      "addlepated",
+      "amidship",
+      "anyhow",
+      "anywhere"
+    ],
     "no_morpheme": [
       "actinozoan",
       "afghani",
-      "altruistically",
       "andesite",
-      "anthozoan"
+      "anthozoan",
+      "antialiasing"
     ],
     "structure_fail/位置与词素类型冲突（首段是后缀）": [
       "linseed"
     ]
   },
   "accounting": {
-    "five_categories": 39174,
-    "publishable_not_published": 297,
+    "five_categories": 35234,
+    "publishable_not_published": 6,
     "unaccounted": 0
   },
-  "elapsed_sec": 9.2
+  "elapsed_sec": 12.7
 }
