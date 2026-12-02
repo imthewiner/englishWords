@@ -15,7 +15,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（43）
+## 相关单词（55）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -26,6 +26,7 @@
 | manage | v. | 管理；设法 | **man** + age |
 | merman | noun |  | mer + **man** |
 | manful | adj |  | **man** + ful |
+| he-man |  |  | he- + **man** |
 | manhood | noun |  | **man** + hood |
 | manikin | noun |  | **man** + ikin |
 | manlike |  |  | **man** + like |
@@ -44,24 +45,35 @@
 | unmanageable | adj |  | un + **man** + age + able |
 | privateersman | noun |  | privateer + s + **man** |
 | mismanagement | noun |  | mis + **man** + age + ment |
+| ape-man |  |  | ape- + **man** |
+| yes-man |  |  | yes- + **man** |
 | helmsman | noun |  | helm + s + **man** |
 | marksman | noun |  | mark + s + **man** |
 | seamanly | adj |  | sea + **man** + ly |
+| man-made |  |  | **man-** + made |
 | groomsman | noun |  | groom + s + **man** |
 | swordsman | noun |  | sword + s + **man** |
 | manslayer | noun |  | **man** + slay + er |
+| macho-man |  |  | macho- + **man** |
+| man-child |  |  | **man-** + child |
+| man-eater |  |  | **man-** + eater |
+| man-sized |  |  | **man-** + sized |
 | manuscript | n. | 手稿 | **manu** + script |
 | seamanlike | adj |  | sea + **man** + like |
+| barrow-man |  |  | barrow- + **man** |
 | manufacture | v./n. | 制造；产品 | **manu** + fact + ure |
 | showmanship | noun |  | show + **man** + ship |
 | statesmanly | adj |  | state + s + **man** + ly |
+| man-at-arms |  |  | **man-** + at- + arms |
 | chairmanship | noun |  | chair + **man** + ship |
 | salesmanship | noun |  | sales + **man** + ship |
+| man-portable |  |  | **man-** + portable |
 | draftsmanship | noun |  | draft + s + **man** + ship |
 | statesmanlike | adj |  | state + s + **man** + like |
 | statesmanship | noun |  | state + s + **man** + ship |
 | swordsmanship | noun |  | sword + s + **man** + ship |
 | manageableness | noun |  | **man** + age + able + ness |
+| man-about-town |  |  | **man-** + about- + town |
 
 ## 证据原文
 

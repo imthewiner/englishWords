@@ -13,7 +13,7 @@
 3. 古法语 -ite
 4. 英语 -ity
 
-## 相关单词（335）
+## 相关单词（337）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -78,6 +78,7 @@
 | virility | noun |  | viril + **ity** |
 | pilosity |  |  | pilos + **ity** |
 | polarity |  |  | polar + **ity** |
+| affinity | noun |  | affin + **ity** |
 | paternity | n. | 父权；父系 | pater + n + **ity** |
 | maternity | n. | 母性；产科 | mater + n + **ity** |
 | mentality | n. | 心态；思维方式 | ment + al + **ity** |
@@ -269,6 +270,7 @@
 | personality | noun |  | personal + **ity** |
 | tranquility |  |  | tranquil + **ity** |
 | ulteriority |  |  | ulterior + **ity** |
+| resistivity | noun |  | resistiv + **ity** |
 | chromaticity | noun |  | chromatic + **ity** |
 | municipality | noun |  | municipal + **ity** |
 | whimsicality | noun |  | whimsical + **ity** |

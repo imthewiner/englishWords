@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| posed |  |  | **pos** + ed |
 | purpose | noun |  | pur + **pose** |
 | juxtapose | verb |  | juxta + **pose** |
 | counterpose | verb |  | counter + **pose** |

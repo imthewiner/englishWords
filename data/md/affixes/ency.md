@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | emergency | noun |  | emerg + **ency** |
 | residency | noun |  | resid + **ency** |
 | dependency | noun |  | depend + **ency** |
+| divergency | noun |  | diverg + **ency** |
 | persistency | noun |  | persist + **ency** |
 | consistency | noun |  | consist + **ency** |
 | transcendency | noun |  | transcend + **ency** |

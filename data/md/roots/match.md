@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | mismatch | verb |  | mis + **match** |
 | outmatch | verb |  | out + **match** |
 | matching |  |  | **match** + ing |
+| match-up |  |  | **match-** + up |
 | matchless | adj |  | **match** + less |
 
 ## 证据原文

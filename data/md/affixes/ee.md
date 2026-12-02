@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（56）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -60,6 +60,7 @@
 | examinee | noun |  | examin + **ee** |
 | promisee | noun |  | promis + **ee** |
 | educatee | noun |  | educat + **ee** |
+| licensee | noun |  | licens + **ee** |
 | contestee | noun |  | contest + **ee** |
 | warrantee | noun |  | warrant + **ee** |
 | consignee | noun |  | consign + **ee** |

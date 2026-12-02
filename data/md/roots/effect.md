@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | effects |  |  | **effect** + s |
 | effecter | noun |  | **effect** + er |
+| effected |  |  | **effect** + ed |
 | effective | adj |  | **effect** + ive |
 | aftereffect | noun |  | after + **effect** |
 

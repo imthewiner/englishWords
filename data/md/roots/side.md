@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,11 @@
 | sideward | adj |  | **side** + ward |
 | sidewise | adv |  | **side** + wise |
 | sidewards | adj |  | **side** + wards |
+| side-look |  |  | **side-** + look |
+| side-slip |  |  | **side-** + slip |
+| side-glance |  |  | **side-** + glance |
+| side-wheeler |  |  | **side-** + wheeler |
+| side-whiskers |  |  | **side-** + whiskers |
 
 ## 证据原文
 

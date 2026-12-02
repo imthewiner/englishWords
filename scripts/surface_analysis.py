@@ -69,11 +69,58 @@ def base_variants(prefix: str) -> list[str]:
     return res
 
 
+def is_cvc(base: str) -> bool:
+    """单音节 CVC 结尾（辅-元-辅），-ed/-ing 时必须双写结尾辅音。"""
+    if len(base) < 3:
+        return False
+    return (base[-1] in B.CONSONANTS and base[-2] in B.VOWELS and base[-3] in B.CONSONANTS)
+
+
+def best_split(w, entries, master, etym, pos_of, pre_wl, suf_wl, suffixes):
+    """为一个词选最优「基底 + 后缀」推定切分。
+
+    择优规则：
+      - -ed/-ing：CVC 结尾的基底若未双写，拼写不合法（hop+ing 应为 hopping），先剔除；
+        然后在合法候选里取改写最少、基底最长。
+      - -y：取最长基底（game+y 优于 gam+y；e 脱落由 R12 解释）。
+      - 其它：取改写最少（factor+ise 优于 factory+ise），再取最长基底。
+    """
+    best = None
+    for s in suffixes:
+        if not w.endswith(s) or len(w) <= len(s) + 2:
+            continue
+        prefix = w[: -len(s)]
+        for base in base_variants(prefix):
+            if base == w or len(base) < 3 or base not in master:
+                continue
+            if base not in etym:
+                continue
+            if not any(a in pos_of.get(base, "") for a in SUFFIX_POS[s]):
+                continue
+            seams = B.restore([base, s], w, entries, pre_wl, suf_wl, max_rules=1)
+            if seams is None:
+                continue
+            n_rules = sum(1 for rid, _ in seams if rid not in ("identity", "R9"))
+            # -ed/-ing：CVC 结尾必须双写；未双写的同一基底候选视为拼写不合法
+            if s in ("ed", "ing") and base == prefix and is_cvc(base):
+                continue
+            if s in ("ed", "ing"):
+                key = (-n_rules, len(base))
+            elif s == "y":
+                key = (len(base), -n_rules)
+            else:
+                key = (-n_rules, len(base))
+            if best is None or key > best[0]:
+                best = (key, base, s, seams)
+    return (best[1], best[2], best[3]) if best else None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=DB)
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--repair", action="store_true", help="用新判据校正已发布的 surface_analysis 切分")
     ap.add_argument("--sample", type=int, default=100)
     args = ap.parse_args()
     if not (args.apply or args.dry_run):
@@ -101,33 +148,11 @@ def main() -> int:
         if len(w) < 4 or not w.isalpha():
             rejected["词形过短/非字母"] += 1
             continue
-        best = None
-        for s in suffixes:
-            if not w.endswith(s) or len(w) <= len(s) + 2:
-                continue
-            prefix = w[: -len(s)]
-            for base in base_variants(prefix):
-                if base == w or len(base) < 3 or base not in master:
-                    continue
-                if base not in etym:
-                    continue
-                allowed = SUFFIX_POS[s]
-                if not any(a in pos_of.get(base, "") for a in allowed):
-                    continue
-                seams = B.restore([base, s], w, entries, pre_wl, suf_wl, max_rules=1)
-                if seams is None:
-                    continue
-                # 择优：基底越长越好（gamy = game+y，不是 gam+y），再取更短后缀
-                key = (len(base), -len(s))
-                if best is None or key > best[0]:
-                    best = (key, base, s, seams)
-        if best:
-            _, base, s, seams = best
-        else:
-            base = s = seams = None
-        if not best:
+        split = best_split(w, entries, master, etym, pos_of, pre_wl, suf_wl, suffixes)
+        if not split:
             rejected["无可推定切分"] += 1
             continue
+        base, s, seams = split
         mid_b, typ_b = entries.pick(base, 0, 2)
         if mid_b and typ_b != "root":
             rejected["基底已被登记为词缀/字母"] += 1
@@ -317,6 +342,73 @@ def main() -> int:
             json.dump(doc, f, ensure_ascii=False, indent=2)
         print(json.dumps({"words_after": doc["words_after"], "words_added": added,
                           "entries_created": created}, ensure_ascii=False))
+
+    if args.repair:
+        con.execute("BEGIN IMMEDIATE")
+        ts = time.strftime("%Y-%m-%d %H:%M:%S")
+        rows = list(con.execute(
+            "select w.id, w.word, w.root_id from words w where w.added_by='surface_analysis' order by w.id"))
+        fixed, unchanged = 0, 0
+        for wr in rows:
+            w = str(wr["word"]).lower()
+            split = best_split(w, entries, master, etym, pos_of, pre_wl, suf_wl, suffixes)
+            if not split:
+                continue
+            base, s, seams = split
+            written = [x[1] for x in seams]
+            if "".join(written) != w:
+                continue
+            cur = list(con.execute(
+                "select seq,morpheme_id,surface,kind from word_parts where word_id=? order by seq", (wr["id"],)))
+            cur_base = entries.by_id.get(cur[0]["morpheme_id"], {}).get("form") if cur else None
+            if cur_base == base and [c["surface"] for c in cur] == written:
+                unchanged += 1
+                continue
+            pieces = []
+            for i, p in enumerate([base, s]):
+                mid, typ = entries.pick(p, i, 2)
+                if not mid:
+                    break
+                pieces.append({"form": p, "surface": written[i], "id": mid, "type": typ})
+            if len(pieces) != 2 or not any(x["type"] == "root" for x in pieces):
+                continue
+            root_id = max([x for x in pieces if x["type"] == "root"], key=lambda x: len(x["form"]))["id"]
+            if not args.apply:
+                fixed += 1
+                if fixed <= 30:
+                    print("REPAIR %-20s %s -> %s" % (w, cur_base or "?", base))
+                continue
+            con.execute("delete from word_parts where word_id=?", (wr["id"],))
+            p0 = 0
+            for seq, piece in enumerate(pieces):
+                con.execute(
+                    "insert into word_parts(word_id,seq,morpheme_id,surface,start_pos,end_pos,kind) "
+                    "values(?,?,?,?,?,?,?)",
+                    (wr["id"], seq, piece["id"], piece["surface"], p0, p0 + len(piece["surface"]), piece["type"]),
+                )
+                p0 += len(piece["surface"])
+            con.execute("update words set root_id=?, updated_at=? where id=?", (root_id, ts, wr["id"]))
+            mj = [{"surface": x["surface"], "id": x["id"], "type": x["type"], "from": "surface_analysis"}
+                  for x in pieces]
+            note = "evidence:surface_analysis | base=%s | suffix=-%s | rules=%s" % (
+                base, s, ",".join(x[0] for x in seams))
+            ety = "Surface analysis (inferred): %s = %s + -%s. Base etymology: %s" % (
+                w, base, s, (etym.get(base) or "").replace("\n", " ")[:200])
+            con.execute("update research set etymology_en=?, morphemes_json=?, root_id=?, note=?, updated_at=? "
+                        "where word=?", (ety, json.dumps(mj, ensure_ascii=False), root_id, note, ts, w))
+            con.execute("insert into admin_log(action,target,detail,created_at) values(?,?,?,?)",
+                        ("words.repair_surface_analysis", "words#%s" % wr["id"],
+                         "%s: %s -> %s" % (w, cur_base or "?", base), ts))
+            fixed += 1
+        if args.apply:
+            con.execute("insert into admin_log(action,target,detail,created_at) values(?,?,?,?)",
+                        ("words.repair_surface_analysis", "batch",
+                         "校正 %d 条，未变 %d 条" % (fixed, unchanged), ts))
+            con.commit()
+        else:
+            con.rollback()
+        print(json.dumps({"repaired": fixed, "unchanged": unchanged,
+                          "mode": "apply" if args.apply else "preview"}, ensure_ascii=False))
 
     con.close()
     return 0

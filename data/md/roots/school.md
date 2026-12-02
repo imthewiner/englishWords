@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | schoolwide | adj |  | **school** + wide |
 | interschool | adj |  | inter + **school** |
 | preschooler | noun |  | pre + **school** + er |
+| home-school |  |  | home- + **school** |
 
 ## 证据原文
 

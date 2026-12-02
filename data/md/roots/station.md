@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | stationary | adj |  | **station** + ary |
 | outstation | noun |  | out + **station** |
 | substation | noun |  | sub + **station** |
+| pay-station |  |  | pay- + **station** |
 | geostationary | adj |  | geo + **station** + ary |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（21）
+## 相关单词（22）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | giantess | noun |  | giant + **ess** |
 | prioress | noun |  | prior + **ess** |
 | princess | noun |  | princ + **ess** |
+| mayoress | noun |  | mayor + **ess** |
 | murderess | noun |  | murder + **ess** |
 | patroness | noun |  | patron + **ess** |
 | priestess | noun |  | priest + **ess** |

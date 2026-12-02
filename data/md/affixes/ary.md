@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（69）
+## 相关单词（70）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@
 | mandatary | noun |  | mandat + **ary** |
 | ampullary | adj |  | ampull + **ary** |
 | temporary | adj |  | tempor + **ary** |
+| formulary | noun |  | formul + **ary** |
 | stationary | adj |  | station + **ary** |
 | pensionary | noun |  | pension + **ary** |
 | dictionary | verb |  | diction + **ary** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（109）
+## 相关单词（114）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -58,6 +58,7 @@
 | anecdotical | adj |  | anecdot + **ical** |
 | atheistical | adj |  | atheist + **ical** |
 | paradoxical | adj |  | paradox + **ical** |
+| nonsensical | adj |  | nonsens + **ical** |
 | alphabetical | adj |  | alphabet + **ical** |
 | diplomatical | adj |  | diplomat + **ical** |
 | geologically | adv |  | geo + log + **ical** + ly |
@@ -85,6 +86,7 @@
 | hierarchical | adj |  | hierarch + **ical** |
 | biographical | adj |  | biograph + **ical** |
 | pathological | adj |  | patholog + **ical** |
+| tautological | adj |  | tautolog + **ical** |
 | archangelical | adj |  | archangel + **ical** |
 | alchemistical | adj |  | alchemist + **ical** |
 | astronautical | adj |  | astronaut + **ical** |
@@ -105,6 +107,8 @@
 | numerological | adj |  | numerolog + **ical** |
 | dramaturgical | adj |  | dramaturg + **ical** |
 | philosophical | adj |  | philosoph + **ical** |
+| archeological | adj |  | archeolog + **ical** |
+| cryptological | adj |  | cryptolog + **ical** |
 | ecclesiastical | adj |  | ecclesiast + **ical** |
 | hieroglyphical | adj |  | hieroglyph + **ical** |
 | alphabetically | adv |  | alphabet + **ical** + ly |
@@ -121,6 +125,7 @@
 | epistemological | adj |  | epistemolog + **ical** |
 | epidemiological | adj |  | epidemiolog + **ical** |
 | anthropological | adj |  | anthropolog + **ical** |
+| sociobiological | adj |  | sociobiolog + **ical** |
 | anthropometrical | adj |  | anthropometr + **ical** |
 
 ## 证据原文

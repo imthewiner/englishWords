@@ -13,7 +13,7 @@
 3. 中古英语 -al
 4. 英语 -al
 
-## 相关单词（550）
+## 相关单词（554）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -87,6 +87,7 @@
 | pursual | noun |  | pursu + **al** |
 | ethanal |  |  | ethan + **al** |
 | seismal |  |  | seism + **al** |
+| revisal | noun |  | revis + **al** |
 | vitality | n. | 活力；生命力 | vit + **al** + ity |
 | corporal | adj. | 身体的；肉体的 | corp + or + **al** |
 | paternal | adj. | 父亲的；父系的 | pater + n + **al** |
@@ -188,6 +189,7 @@
 | epicarpal |  |  | epicarp + **al** |
 | perigonal |  |  | perigon + **al** |
 | rhizoidal |  |  | rhizoid + **al** |
+| eristical |  |  | eristic + **al** |
 | biomedical | adj |  | bio + me + dic + **al** |
 | accidental |  |  | accident + **al** |
 | hysterical | adj |  | hysteric + **al** |
@@ -281,6 +283,7 @@
 | categorial |  |  | categori + **al** |
 | geodesical |  |  | geodesic + **al** |
 | germicidal |  |  | germicid + **al** |
+| menopausal | adj |  | menopaus + **al** |
 | patriarchal | adj |  | patriarch + **al** |
 | provisional | adj |  | provision + **al** |
 | migrational | adj |  | migration + **al** |
@@ -361,6 +364,7 @@
 | sentimental | adj |  | sentiment + **al** |
 | criterional |  |  | criterion + **al** |
 | purgatorial |  |  | purgatori + **al** |
+| disapproval | noun |  | disapprov + **al** |
 | professional | noun |  | profession + **al** |
 | experimental | adj |  | experiment + **al** |
 | arithmetical | adj |  | arithmetic + **al** |

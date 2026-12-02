@@ -13,7 +13,7 @@
 3. 拉丁 capere
 4. 英语 -ceive / -cept / -capt
 
-## 相关单词（17）
+## 相关单词（19）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,8 @@
 | unaccepted | adj |  | un + ac + **cept** + ed |
 | acceptation |  |  | ac + **cept** + ation |
 | nonacceptance | noun |  | non + ac + **cept** + ance |
+| large-cap |  |  | large- + **cap** |
+| small-cap |  |  | small- + **cap** |
 
 ## 证据原文
 

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | affix | noun |  | af + **fix** |
+| fixer |  |  | **fix** + er |
+| fixed |  |  | **fix** + ed |
 | fixate | verb |  | **fix** + ate |
 | prefix | noun |  | pre + **fix** |
 | suffix | noun |  | suf + **fix** |

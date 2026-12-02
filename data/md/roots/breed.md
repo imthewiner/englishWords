@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | breeding | adj |  | **breed** + ing |
 | interbreed | verb |  | inter + **breed** |
 | crossbreed | verb |  | cross + **breed** |
+| half-breed |  |  | half- + **breed** |
 
 ## 证据原文
 

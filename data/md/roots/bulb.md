@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | bulblet | noun |  | **bulb** + let |
 | bulblike | adj |  | **bulb** + like |
 | pseudobulb | noun |  | pseudo + **bulb** |
+| bulb-shaped |  |  | **bulb-** + shaped |
 
 ## 证据原文
 

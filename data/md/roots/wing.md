@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,11 @@
 | forewing | noun |  | fore + **wing** |
 | wingless | adj |  | **wing** + less |
 | winglike | adj |  | **wing** + like |
+| wing-nut |  |  | **wing-** + nut |
+| fore-wing |  |  | fore- + **wing** |
+| left-wing |  |  | left- + **wing** |
+| right-wing |  |  | right- + **wing** |
+| wing-shaped |  |  | **wing-** + shaped |
 
 ## 证据原文
 

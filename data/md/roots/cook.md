@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@
 | cookery | noun |  | **cook** + ery |
 | precook | verb |  | pre + **cook** |
 | cookware | noun |  | **cook** + ware |
+| micro-cook |  |  | micro- + **cook** |
+| pressure-cook |  |  | pressure- + **cook** |
 
 ## 证据原文
 

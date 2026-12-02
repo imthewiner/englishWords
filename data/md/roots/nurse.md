@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,10 @@
 | nursed |  |  | **nurs** + ed |
 | nursery | noun |  | **nurs** + ery |
 | nursing |  |  | **nurs** + ing |
+| dry-nurse |  |  | dry- + **nurse** |
+| wet-nurse |  |  | wet- + **nurse** |
+| foster-nurse |  |  | foster- + **nurse** |
+| nurse-midwife |  |  | **nurse-** + midwife |
 
 ## 证据原文
 

@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [zag](zag.root.md) — 
 - [zeal](zeal.md) — 
 - [zealot](zealot.md) — 
 - [zealous](zealous.md) — 
@@ -37,6 +38,7 @@
 - [zero](zero.md) — 
 - [zest](zest.md) — 
 - [zestful](zestful.md) — 
+- [zig](zig.root.md) — 
 - [zing](zing.md) — 
 - [zip](zip.root.md) — 
 - [zodiac](zodiac.md) — 

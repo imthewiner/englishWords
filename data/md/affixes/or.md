@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（113）
+## 相关单词（120）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | actor |  |  | act + **or** |
 | error | noun |  | err + **or** |
+| razor | noun |  | raz + **or** |
 | castor | noun |  | cast + **or** |
 | jailor | noun |  | jail + **or** |
 | debtor | noun |  | debt + **or** |
@@ -74,6 +75,7 @@
 | escalator | verb |  | escalat + **or** |
 | inspector | noun |  | inspect + **or** |
 | insulator | noun |  | insulat + **or** |
+| venerator | noun |  | venerat + **or** |
 | compressor | noun |  | compress + **or** |
 | transferor | noun |  | transfer + **or** |
 | instructor | noun |  | instruct + **or** |
@@ -92,6 +94,7 @@
 | segregator | noun |  | segregat + **or** |
 | syncopator | noun |  | syncopat + **or** |
 | calculator | noun |  | calculat + **or** |
+| aggravator | noun |  | aggravat + **or** |
 | vasopressor | adj |  | vaso + press + **or** |
 | constrictor | noun |  | constrict + **or** |
 | constructor | noun |  | con + struct + **or** |
@@ -107,6 +110,8 @@
 | invigorator | noun |  | invigorat + **or** |
 | depreciator | noun |  | depreciat + **or** |
 | asphyxiator | noun |  | asphyxiat + **or** |
+| perpetrator | noun |  | perpetrat + **or** |
+| invigilator | noun |  | invigilat + **or** |
 | transgressor | noun |  | transgress + **or** |
 | professorial | adj |  | profess + **or** + ial |
 | protectorate | noun |  | protect + **or** + ate |
@@ -118,6 +123,8 @@
 | ratiocinator | noun |  | ratiocinat + **or** |
 | assassinator | noun |  | assassinat + **or** |
 | expectorator | noun |  | expectorat + **or** |
+| exterminator | noun |  | exterminat + **or** |
+| dissimulator | noun |  | dissimulat + **or** |
 | professorship | noun |  | profess + **or** + ship |
 | protectorship | noun |  | protect + **or** + ship |
 | tergiversator | noun |  | tergiversat + **or** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,10 @@
 | unsure | adj |  | un + **sure** |
 | cocksure | adj |  | cock + **sure** |
 | sureness | noun |  | **sure** + ness |
+| sure-fire |  |  | **sure-** + fire |
 | cocksureness | noun |  | cock + **sure** + ness |
+| sure-footed |  |  | **sure-** + footed |
+| sure-handed |  |  | **sure-** + handed |
 
 ## 证据原文
 

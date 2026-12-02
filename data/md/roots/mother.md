@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,9 @@
 | motherless | adj |  | **mother** + less |
 | foremother | noun |  | fore + **mother** |
 | motherlike | adj |  | **mother** + like |
+| mother-naked |  |  | **mother-** + naked |
+| mother-in-law |  |  | **mother-** + in- + law |
+| foster-mother |  |  | foster- + **mother** |
 
 ## 证据原文
 

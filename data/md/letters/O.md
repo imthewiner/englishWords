@@ -88,6 +88,7 @@
 - [occupancy](occupancy.md) — 
 - [occupation](occupation.md) — 
 - [occupied](occupied.md) — 
+- [occupier](occupier.root.md) — 
 - [occupy](occupy.md) — 
 - [occurrence](occurrence.md) — 
 - [ocean](ocean.md) — 
@@ -95,12 +96,14 @@
 - [ochlo](ochlo.md) — 
 - [oct](oct.md) — 
 - [octa](octa.md) — 
+- [octane](octane.root.md) — 
 - [octo](octo.md) — 
 - [ocul](ocul.root.md) — 
 - [ocular](ocular.md) — 
 - [oculo](oculo.md) — 
 - [odd](odd.md) — 
 - [oddment](oddment.root.md) — 
+- [odds](odds.root.md) — 
 - [odious](odious.md) — 
 - [odon](odon.root.md) — 
 - [odont](odont.md) — 
@@ -125,6 +128,8 @@
 - [official](official.md) — 
 - [officiate](officiate.root.md) — 
 - [officious](officious.md) — 
+- [offset](offset.root.md) — 
+- [offside](offside.root.md) — 
 - [oft](oft.md) — 
 - [often](often.md) — 
 - [oftentime](oftentime.md) — 
@@ -144,13 +149,16 @@
 - [olive](olive.md) — 
 - [ominous](ominous.md) — 
 - [omphalo](omphalo.md) — 
+- [on](on.root.md) — 
 - [onan](onan.md) — 
+- [once](once.root.md) — 
 - [oncology](oncology.root.md) — 
 - [one](one.md) — 
 - [oneir](oneir.md) — 
 - [oneiro](oneiro.md) — 
 - [onerous](onerous.md) — 
 - [onion](onion.md) — 
+- [only](only.root.md) — 
 - [onomato](onomato.md) — 
 - [ont](ont.md) — 
 - [onto](onto.md) — 
@@ -158,6 +166,7 @@
 - [onycho](onycho.md) — 
 - [onym](onym.md) — 名字
 - [onymy](onymy.md) — 
+- [ooze](ooze.root.md) — 
 - [opacity](opacity.md) — 
 - [opal](opal.md) — 
 - [opaque](opaque.md) — 
@@ -177,6 +186,7 @@
 - [ophid](ophid.md) — 
 - [ophio](ophio.md) — 
 - [ophthalmo](ophthalmo.md) — 
+- [opinionated](opinionated.root.md) — 
 - [opportune](opportune.md) — 
 - [opportunist](opportunist.md) — 
 - [opposable](opposable.md) — 
@@ -197,7 +207,9 @@
 - [opulent](opulent.md) — 
 - [oral](oral.md) — 
 - [orange](orange.md) — 
+- [orangish](orangish.root.md) — 
 - [orate](orate.md) — 
+- [orb](orb.root.md) — 
 - [orbit](orbit.md) — 
 - [orbital](orbital.md) — 
 - [orchestra](orchestra.root.md) — 
@@ -280,13 +292,17 @@
 - [outspoken](outspoken.md) — 
 - [outstanding](outstanding.md) — 
 - [outward](outward.md) — 
+- [oval](oval.root.md) — 
 - [ovary](ovary.root.md) — 
 - [oven](oven.md) — 
 - [over](over.root.md) — 
 - [overact](overact.root.md) — 
 - [overawe](overawe.root.md) — 
+- [overbear](overbear.root.md) — 
 - [overbearing](overbearing.md) — 
 - [overburden](overburden.root.md) — 
+- [overcast](overcast.root.md) — 
+- [overcoat](overcoat.root.md) — 
 - [overdress](overdress.md) — 
 - [overeat](overeat.root.md) — 
 - [overfeed](overfeed.root.md) — 
@@ -296,6 +312,7 @@
 - [overjoy](overjoy.root.md) — 
 - [overlap](overlap.root.md) — 
 - [overload](overload.root.md) — 
+- [overlook](overlook.root.md) — 
 - [overlord](overlord.md) — 
 - [overmuch](overmuch.md) — 
 - [overnight](overnight.md) — 
@@ -309,6 +326,7 @@
 - [oversensitive](oversensitive.md) — 
 - [overstate](overstate.md) — 
 - [overtake](overtake.root.md) — 
+- [overturn](overturn.root.md) — 
 - [overween](overween.md) — 
 - [overwhelm](overwhelm.md) — 
 - [overwhelming](overwhelming.md) — 
@@ -322,7 +340,10 @@
 - [owned](owned.md) — 
 - [owner](owner.md) — 
 - [ox](ox.md) — 
+- [oxford](oxford.root.md) — 
+- [oxidation](oxidation.root.md) — 
 - [oxide](oxide.md) — 
+- [oxidise](oxidise.root.md) — 
 - [oxidize](oxidize.md) — 
 - [oxido](oxido.root.md) — 
 - [oxy](oxy.root.md) — 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | courteous | adj |  | **court** + eous |
 | forecourt | noun |  | fore + **court** |
 | discourtesy | noun |  | dis + **court** + esy |
+| court-martial |  |  | **court-** + martial |
+| court-ordered |  |  | **court-** + ordered |
 
 ## 证据原文
 

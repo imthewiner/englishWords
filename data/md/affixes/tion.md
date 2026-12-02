@@ -13,7 +13,7 @@
 3. 中古英语 -cioun/-tion
 4. 英语 -tion
 
-## 相关单词（412）
+## 相关单词（489）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | tension | n. | 紧张；张力 | tens + **ion** |
 | version | n. | 版本；说法 | vers + **ion** |
 | mention | v./n. | 提及 | ment + **ion** |
+| cession | noun |  | ces + **sion** |
 | position | n. | 位置；立场 | posit + **ion** |
 | gnathion | noun |  | gnath + **ion** |
 | location | noun |  | locat + **ion** |
@@ -74,6 +75,11 @@
 | fellation |  |  | fellat + **ion** |
 | satiation |  |  | satiat + **ion** |
 | solvation |  |  | solv + **ation** |
+| actuation |  |  | actuat + **ion** |
+| situation | noun |  | situat + **ion** |
+| lactation | noun |  | lactat + **ion** |
+| chelation | noun |  | chelat + **ion** |
+| excretion | noun |  | excret + **ion** |
 | television | n. | 电视 | tele + vis + **ion** |
 | abdication |  |  | abdicat + **ion** |
 | accusation |  |  | accus + **ation** |
@@ -136,6 +142,14 @@
 | floatation |  |  | float + **ation** |
 | permeation |  |  | permeat + **ion** |
 | titivation |  |  | titivat + **ion** |
+| annotation | noun |  | annotat + **ion** |
+| emaciation | noun |  | emaciat + **ion** |
+| allegation | noun |  | alleg + **ation** |
+| ionisation | noun |  | ionis + **ation** |
+| truncation | noun |  | truncat + **ion** |
+| liberation | noun |  | liberat + **ion** |
+| simulation | noun |  | simulat + **ion** |
+| speciation | noun |  | speci + **ation** |
 | inscription | n. | 铭文；题写 | in + script + **ion** |
 | acclimation |  |  | acclimat + **ion** |
 | alleviation |  |  | alleviat + **ion** |
@@ -236,9 +250,26 @@
 | inculcation |  |  | inculcat + **ion** |
 | perennation |  |  | perennat + **ion** |
 | perforation |  |  | perforat + **ion** |
-| personation |  |  | personat + **ion** |
 | protraction |  |  | protract + **ion** |
 | unitisation |  |  | unitis + **ation** |
+| calibration | noun |  | calibrat + **ion** |
+| desecration | noun |  | desecrat + **ion** |
+| dissipation | noun |  | dissipat + **ion** |
+| extenuation | noun |  | extenuat + **ion** |
+| fascination | noun |  | fascinat + **ion** |
+| fluctuation | noun |  | fluctuat + **ion** |
+| inoculation | noun |  | inoculat + **ion** |
+| inspiration | noun |  | inspir + **ation** |
+| attenuation | noun |  | attenuat + **ion** |
+| oscillation | noun |  | oscillat + **ion** |
+| prostration | noun |  | prostrat + **ion** |
+| realisation | noun |  | realis + **ation** |
+| utilisation | noun |  | utilis + **ation** |
+| stylization | noun |  | styliz + **ation** |
+| officiation | noun |  | officiat + **ion** |
+| humiliation | noun |  | humiliat + **ion** |
+| declaration | noun |  | declar + **ation** |
+| personation |  |  | person + **ation** |
 | prescription | n. | 处方；规定 | pre + script + **ion** |
 | acceleration |  |  | accelerat + **ion** |
 | accumulation |  |  | accumulat + **ion** |
@@ -308,6 +339,27 @@
 | urbanisation |  |  | urbanis + **ation** |
 | vitalisation |  |  | vitalis + **ation** |
 | vocalisation |  |  | vocalis + **ation** |
+| abbreviation |  |  | abbreviat + **ion** |
+| congregation | noun |  | congregat + **ion** |
+| localization | noun |  | localiz + **ation** |
+| canonization | noun |  | canoniz + **ation** |
+| condensation | noun |  | condens + **ation** |
+| constipation | noun |  | constipat + **ion** |
+| depopulation | noun |  | depopulat + **ion** |
+| emasculation | noun |  | emasculat + **ion** |
+| felicitation | noun |  | felicitat + **ion** |
+| idealization | noun |  | idealiz + **ation** |
+| intimidation | noun |  | intimidat + **ion** |
+| quantization | noun |  | quantiz + **ation** |
+| urbanization | noun |  | urbaniz + **ation** |
+| memorization | noun |  | memoriz + **ation** |
+| digitisation | noun |  | digitis + **ation** |
+| recuperation | noun |  | recuperat + **ion** |
+| localisation | noun |  | localis + **ation** |
+| parcellation | noun |  | parcell + **ation** |
+| maximization | noun |  | maximiz + **ation** |
+| minimization | noun |  | minimiz + **ation** |
+| motorization | noun |  | motoriz + **ation** |
 | accommodation |  |  | accommodat + **ion** |
 | hallucination | noun |  | hallucinat + **ion** |
 | collaboration | noun |  | collaborat + **ion** |
@@ -379,6 +431,16 @@
 | verbalisation |  |  | verbalis + **ation** |
 | visualisation |  |  | visualis + **ation** |
 | vulgarisation |  |  | vulgaris + **ation** |
+| configuration | noun |  | configur + **ation** |
+| improvisation | noun |  | improvis + **ation** |
+| orchestration | noun |  | orchestrat + **ion** |
+| mechanization | noun |  | mechaniz + **ation** |
+| modernization | noun |  | moderniz + **ation** |
+| refrigeration | noun |  | refrigerat + **ion** |
+| resuscitation | noun |  | resuscitat + **ion** |
+| reciprocation | noun |  | reciprocat + **ion** |
+| pulverization | noun |  | pulveriz + **ation** |
+| pulverisation | noun |  | pulveris + **ation** |
 | administration |  |  | administrat + **ion** |
 | congratulation | noun |  | congratulat + **ion** |
 | tergiversation | noun |  | tergiversat + **ion** |
@@ -405,6 +467,16 @@
 | pasteurization |  |  | pasteuriz + **ation** |
 | scandalisation |  |  | scandalis + **ation** |
 | topicalization |  |  | topicaliz + **ation** |
+| demoralization | noun |  | demoraliz + **ation** |
+| homogenization | noun |  | homogeniz + **ation** |
+| categorization | noun |  | categoriz + **ation** |
+| lyophilization | noun |  | lyophiliz + **ation** |
+| revitalization | noun |  | revitaliz + **ation** |
+| neutralisation | noun |  | neutralis + **ation** |
+| revitalisation | noun |  | revitalis + **ation** |
+| lexicalization | noun |  | lexicaliz + **ation** |
+| lexicalisation | noun |  | lexicalis + **ation** |
+| centralisation | noun |  | centralis + **ation** |
 | synchronisation |  |  | synchronis + **ation** |
 | differentiation | noun |  | differentiat + **ion** |
 | alphabetization | noun |  | alphabetiz + **ation** |
@@ -421,14 +493,19 @@
 | diagonalization |  |  | diagonaliz + **ation** |
 | extemporization |  |  | extemporiz + **ation** |
 | hospitalisation |  |  | hospitalis + **ation** |
+| desensitisation | noun |  | desensitis + **ation** |
+| standardisation | noun |  | standardis + **ation** |
 | anathematisation |  |  | anathematis + **ation** |
 | collectivisation |  |  | collectivis + **ation** |
 | remilitarisation |  |  | remilitaris + **ation** |
 | sectionalisation |  |  | sectionalis + **ation** |
+| discombobulation | noun |  | discombobulat + **ion** |
 | commercialisation |  |  | commercialis + **ation** |
 | individualisation |  |  | individualis + **ation** |
 | professionalization | noun |  | professionaliz + **ation** |
 | internationalisation |  |  | internationalis + **ation** |
+| compartmentalization |  |  | compartmentaliz + **ation** |
+| compartmentalisation | noun |  | compartmentalis + **ation** |
 
 ## 证据原文
 

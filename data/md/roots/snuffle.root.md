@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| snuffly | adj |  | **snuffl** + y |
 | snuffler | noun |  | **snuffl** + er |
 | snuffling |  |  | **snuffl** + ing |
 

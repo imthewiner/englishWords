@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| teens |  |  | **teen** + s |
 | preteen | adj |  | pre + **teen** |
 | sixteenth | noun |  | six + **teen** + th |
 | umpteenth | adj |  | ump + **teen** + th |

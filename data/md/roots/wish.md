@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | wishful | adj |  | **wish** + ful |
 | wishing | noun |  | **wish** + ing |
 | wishfully | adv |  | **wish** + ful + ly |
+| wish-wash |  |  | **wish-** + wash |
 | wishfulness | noun |  | **wish** + ful + ness |
 
 ## 证据原文

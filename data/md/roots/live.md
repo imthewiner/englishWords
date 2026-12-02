@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | relive | verb |  | re + **live** |
 | living | verb |  | **liv** + ing |
 | liveness | noun |  | **live** + ness |
+| live-bearer |  |  | **live-** + bearer |
+| live-bearing |  |  | **live-** + bearing |
+| live-forever |  |  | **live-** + forever |
 
 ## 证据原文
 

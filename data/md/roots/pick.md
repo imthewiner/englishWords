@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | pickle | verb |  | **pick** + le |
 | picker | name |  | **pick** + er |
 | unpick | verb |  | un + **pick** |
+| picking |  |  | **pick** + ing |
+| pick-off |  |  | **pick-** + off |
+| hand-pick |  |  | hand- + **pick** |
 
 ## 证据原文
 

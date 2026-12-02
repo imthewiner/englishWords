@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（27）
+## 相关单词（30）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,6 +32,7 @@
 | triplet | noun |  | tripl + **et** |
 | doublet | noun |  | doubl + **et** |
 | couplet | noun |  | coupl + **et** |
+| snippet | noun |  | snipp + **et** |
 | banneret | noun |  | banner + **et** |
 | cellaret | noun |  | cellar + **et** |
 | toucanet | noun |  | toucan + **et** |
@@ -39,6 +40,8 @@
 | dragonet | noun |  | dragon + **et** |
 | helmeted | adj |  | helm + **et** + ed |
 | swimmeret | noun |  | swimmer + **et** |
+| quadruplet | noun |  | quadrupl + **et** |
+| quintuplet | noun |  | quintupl + **et** |
 | pathetically | adv |  | path + **et** + ic + ally |
 
 ## 证据原文

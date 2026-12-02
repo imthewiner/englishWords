@@ -13,7 +13,7 @@
 3. 古英语 un-
 4. 英语 un-
 
-## 相关单词（1536）
+## 相关单词（1538）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -841,6 +841,7 @@
 | unpeaceful | adj |  | **un** + peaceful |
 | unreactive | adj |  | **un** + reactive |
 | unsanctify | verb |  | **un** + sanctify |
+| unbuttoned | adj |  | **un** + buttoned |
 | unchristian | adj |  | **un** + christian |
 | unadvisedly | adv |  | **un** + advised + ly |
 | unmalicious | adj |  | **un** + malicious |
@@ -1412,6 +1413,7 @@
 | uninteresting | adj |  | **un** + interesting |
 | unprovocative | adj |  | **un** + provocative |
 | untrustworthy | adj |  | **un** + trustworthy |
+| unconsciously | adv |  | **un** + consciously |
 | unsympathising | adj |  | **un** + sympathising |
 | untransferable | adj |  | **un** + transferable |
 | unpalatability | noun |  | **un** + palatability |

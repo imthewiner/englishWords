@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | westerly | adj |  | **west** + er + ly |
 | westbound | adv |  | **west** + bound |
 | westwards | adv |  | **west** + wards |
+| north-west |  |  | north- + **west** |
+| south-west |  |  | south- + **west** |
+| west-central |  |  | **west-** + central |
 
 ## 证据原文
 

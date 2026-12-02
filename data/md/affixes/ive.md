@@ -13,7 +13,7 @@
 3. 古法语 -if
 4. 英语 -ive
 
-## 相关单词（215）
+## 相关单词（226）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@
 | accusive |  |  | accus + **ive** |
 | fixative |  |  | fixat + **ive** |
 | tractive |  |  | tract + **ive** |
+| ablative |  |  | ablat + **ive** |
 | intensive | adj |  | in + tens + **ive** |
 | secretive | adj |  | secret + **ive** |
 | rejective | adj |  | reject + **ive** |
@@ -57,6 +58,8 @@
 | educative | adj |  | educat + **ive** |
 | expiative |  |  | expiat + **ive** |
 | irruptive |  |  | irrupt + **ive** |
+| agitative | adj |  | agitat + **ive** |
+| placative | adj |  | placat + **ive** |
 | aggressive | adj. | 侵略性的；好斗的 | ag + gress + **ive** |
 | preventive | adj |  | prevent + **ive** |
 | corruptive | adj |  | corrupt + **ive** |
@@ -107,6 +110,8 @@
 | impressive | adj |  | impress + **ive** |
 | nominative | adj |  | nominat + **ive** |
 | conceptive |  |  | concept + **ive** |
+| cumulative | adj |  | cumulat + **ive** |
+| ulcerative | adj |  | ulcerat + **ive** |
 | perspective | n. | 视角；透视 | per + spect + **ive** |
 | abstractive |  |  | abstract + **ive** |
 | restrictive | adj |  | restrict + **ive** |
@@ -151,6 +156,10 @@
 | criminative |  |  | criminat + **ive** |
 | inculpative |  |  | inculpat + **ive** |
 | reiterative |  |  | reiterat + **ive** |
+| aggregative | adj |  | aggregat + **ive** |
+| elucidative | adj |  | elucidat + **ive** |
+| suffocative | adj |  | suffocat + **ive** |
+| delineative | adj |  | delineat + **ive** |
 | introvertive | adj |  | introvert + **ive** |
 | complaintive | adj |  | complaint + **ive** |
 | extravertive | adj |  | extravert + **ive** |
@@ -187,6 +196,7 @@
 | interpretive |  |  | interpret + **ive** |
 | recollective |  |  | recollect + **ive** |
 | recuperative |  |  | recuperat + **ive** |
+| remunerative | adj |  | remunerat + **ive** |
 | extrospective | adj |  | extrospect + **ive** |
 | retrospective | noun |  | retrospect + **ive** |
 | effectiveness | noun |  | ef + fect + **ive** + ness |
@@ -219,6 +229,7 @@
 | reciprocative |  |  | reciprocat + **ive** |
 | recriminative |  |  | recriminat + **ive** |
 | retrogressive |  |  | retrogress + **ive** |
+| demonstrative | adj |  | demonstrat + **ive** |
 | aggressiveness | noun |  | ag + gress + **ive** + ness |
 | nonrestrictive | adj |  | non + restrict + **ive** |
 | oppressiveness | noun |  | oppress + **ive** + ness |

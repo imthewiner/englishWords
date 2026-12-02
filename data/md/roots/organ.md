@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | reorganize | verb |  | re + **organ** + ize |
 | microorganism | noun |  | micro + **organ** + ism |
 | organification | noun |  | **organ** + ification |
+| organ-grinder |  |  | **organ-** + grinder |
 
 ## 证据原文
 

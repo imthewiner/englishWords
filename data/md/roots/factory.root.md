@@ -13,7 +13,7 @@
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
-| factorise |  |  | **factor** + ise |
+| factory-made |  |  | **factory-** + made |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | familiarize | verb |  | **familiar** + ize |
 | overfamiliar | adj |  | over + **familiar** |
 | unfamiliarity | noun |  | un + **familiar** + ity |
+| long-familiar |  |  | long- + **familiar** |
 | familiarization | noun |  | **familiar** + ization |
 | familiarisation | noun |  | **familiar** + isation |
 

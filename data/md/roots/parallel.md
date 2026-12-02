@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | nonparallel | adj |  | non + **parallel** |
 | parallelize | verb |  | **parallel** + ize |
 | antiparallel | adj |  | anti + **parallel** |
+| parallel-park |  |  | **parallel-** + park |
 
 ## 证据原文
 

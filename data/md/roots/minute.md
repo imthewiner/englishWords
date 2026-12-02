@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | minutes |  |  | **minute** + s |
 | minutely | adv |  | **minute** + ly |
 | minuteness | noun |  | **minute** + ness |
+| last-minute |  |  | last- + **minute** |
+| ampere-minute |  |  | ampere- + **minute** |
 
 ## 证据原文
 

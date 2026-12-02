@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | tubeless | adj |  | **tube** + less |
 | tubelike | adj |  | **tube** + like |
 | intubate | verb |  | in + **tub** + ate |
+| tube-nosed |  |  | **tube-** + nosed |
+| tube-shaped |  |  | **tube-** + shaped |
 
 ## 证据原文
 

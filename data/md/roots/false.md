@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | falsely | adv |  | **false** + ly |
 | falsify | verb |  | **fals** + ify |
 | falsity | noun |  | **fals** + ity |
+| true-false |  |  | true- + **false** |
 | falsification | noun |  | **fals** + ification |
 
 ## 证据原文

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（171）
+## 相关单词（172）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -137,6 +137,7 @@
 | clubbish | adj |  | clubb + **ish** |
 | snobbish | adj |  | snobb + **ish** |
 | blackish | adj |  | black + **ish** |
+| ticklish | adj |  | tickl + **ish** |
 | silverish | adj |  | silver + **ish** |
 | bitterish | adj |  | bitter + **ish** |
 | vapourish | adj |  | vapour + **ish** |

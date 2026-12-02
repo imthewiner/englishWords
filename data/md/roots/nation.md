@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | internationalize | verb |  | inter + **nation** + al + ize |
 | denationalization | noun |  | de + **nation** + al + ization |
 | internationalization | noun |  | inter + **nation** + al + ization |
+| most-favored-nation |  |  | most- + favored- + **nation** |
 
 ## 证据原文
 

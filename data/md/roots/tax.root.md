@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,9 @@
 | supertax | noun |  | super + **tax** |
 | taxability | noun |  | **tax** + ability |
 | nontaxable | adj |  | non + **tax** + able |
+| tax-free |  |  | **tax-** + free |
+| tax-exempt |  |  | **tax-** + exempt |
+| tax-increase |  |  | **tax-** + increase |
 
 ## 证据原文
 

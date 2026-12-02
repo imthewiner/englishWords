@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | aggravated |  |  | **aggravat** + ed |
+| aggravator | noun |  | **aggravat** + or |
 | aggravating |  |  | **aggravat** + ing |
 
 ## 证据原文

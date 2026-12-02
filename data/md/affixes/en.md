@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（94）
+## 相关单词（96）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -54,6 +54,8 @@
 | whiten | verb |  | whit + **en** |
 | sadden | verb |  | sadd + **en** |
 | fatten | verb |  | fatt + **en** |
+| worsen | verb |  | wors + **en** |
+| carven | adj |  | carv + **en** |
 | harshen | verb |  | harsh + **en** |
 | quicken | verb |  | quick + **en** |
 | steepen | verb |  | steep + **en** |

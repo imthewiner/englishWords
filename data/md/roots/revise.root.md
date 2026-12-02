@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | revised |  |  | **revis** + ed |
+| revisal | noun |  | **revis** + al |
 | revising |  |  | **revis** + ing |
 
 ## 证据原文

@@ -13,7 +13,7 @@
 3. 古法语 -able
 4. 英语 -able
 
-## 相关单词（407）
+## 相关单词（423）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -92,6 +92,7 @@
 | suitable | adj |  | suit + **able** |
 | loveable |  |  | love + **able** |
 | vendable |  |  | vend + **able** |
+| adorable |  |  | ador + **able** |
 | invisible | adj. | 看不见的 | in + vis + **ible** |
 | incapable | adj. | 无能力的 | in + cap + **able** |
 | countable | adj |  | count + **able** |
@@ -156,6 +157,7 @@
 | traceable | adj |  | trace + **able** |
 | raiseable |  |  | raise + **able** |
 | referable |  |  | refer + **able** |
+| removable | adj |  | remov + **able** |
 | impossible | adj. | 不可能的 | im + pos + s + **ible** |
 | actionable |  |  | action + **able** |
 | expectable | adj |  | expect + **able** |
@@ -261,6 +263,13 @@
 | admittible |  |  | admitt + **ible** |
 | expandible |  |  | expand + **ible** |
 | travelable |  |  | travel + **able** |
+| verifiable | noun |  | verifi + **able** |
+| comparable | adj |  | compar + **able** |
+| confusable | adj |  | confus + **able** |
+| recyclable | adj |  | recycl + **able** |
+| dislikable | adj |  | dislik + **able** |
+| surmisable | adj |  | surmis + **able** |
+| depletable | adj |  | deplet + **able** |
 | accountable |  |  | account + **able** |
 | discernable | adj |  | discern + **able** |
 | deliverable | adj |  | deliver + **able** |
@@ -326,6 +335,12 @@
 | enforceable | adj |  | enforce + **able** |
 | exhaustible | adj |  | exhaust + **ible** |
 | liquifiable |  |  | liquifi + **able** |
+| submersible | adj |  | submers + **ible** |
+| certifiable | adj |  | certifi + **able** |
+| rectifiable | adj |  | rectifi + **able** |
+| liquefiable | adj |  | liquefi + **able** |
+| vaporizable | adj |  | vaporiz + **able** |
+| convincible | adj |  | convinc + **ible** |
 | transferable | adj |  | transfer + **able** |
 | positionable | adj |  | position + **able** |
 | inexpugnable | adj |  | in + expugn + **able** |
@@ -414,6 +429,7 @@
 | undiscoverable | adj |  | un + discover + **able** |
 | unrecognizable | adj |  | un + recogniz + **able** |
 | undeterminable | adj |  | un + determin + **able** |
+| diagonalizable | adj |  | diagonaliz + **able** |
 | acknowledgeable |  |  | acknowledge + **able** |
 | interchangeable | adj |  | inter + change + **able** |
 | nontransferable | adj |  | non + trans + fer + **able** |

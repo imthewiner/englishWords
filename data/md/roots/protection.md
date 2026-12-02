@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | protectionist | noun |  | **protection** + ist |
 | overprotection | noun |  | over + **protection** |
 | radioprotection | noun |  | radio + **protection** |
+| self-protection |  |  | self- + **protection** |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | enthrone | verb |  | en + **throne** |
 | dethronement | noun |  | de + **throne** + ment |
 | enthronement | noun |  | en + **throne** + ment |
+| peacock-throne |  |  | peacock- + **throne** |
 
 ## 证据原文
 

@@ -14,7 +14,7 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -28,9 +28,11 @@
 | micrometry | noun |  | **micro** + metry |
 | microscope | noun |  | **micro** + scope |
 | microphage | noun |  | **micro** + phage |
+| micro-cook |  |  | **micro-** + cook |
 | radiomicrometer | noun |  | radio + **micro** + meter |
 | microphone | n. | 麦克风 | **micro** + phon + e |
 | microbiology | n. | 微生物学 | **micro** + bio + log + y |
+| micro-organism |  |  | **micro-** + organism |
 
 ## 证据原文
 

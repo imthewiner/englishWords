@@ -13,7 +13,7 @@
 3. 古法语 -ment
 4. 英语 -ment
 
-## 相关单词（283）
+## 相关单词（285）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -63,6 +63,7 @@
 | worriment | noun |  | worri + **ment** |
 | alinement |  |  | aline + **ment** |
 | judgement |  |  | judge + **ment** |
+| apartment | noun |  | apart + **ment** |
 | management | n. | 管理；管理层 | man + age + **ment** |
 | commitment | n. | 承诺；投入 | com + mit + **ment** |
 | preferment | noun |  | prefer + **ment** |
@@ -212,6 +213,7 @@
 | divulgement |  |  | divulge + **ment** |
 | fulfillment |  |  | fulfill + **ment** |
 | reallotment |  |  | reallot + **ment** |
+| development | noun |  | develop + **ment** |
 | imprisonment | noun |  | imprison + **ment** |
 | displacement | noun |  | displace + **ment** |
 | bewilderment | noun |  | bewilder + **ment** |

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | biogenetic | adj |  | bio + **gene** + tic |
 | homogenous | adj |  | homo + **gen** + ous |
 | phylogenetically | adv |  | phylo + **gene** + tic + ally |
+| gene-splicing |  |  | **gene-** + splicing |
 
 ## 证据原文
 

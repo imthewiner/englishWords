@@ -13,7 +13,7 @@
 3. 拉丁 tenēre
 4. 英语 -tain / -tent
 
-## 相关单词（21）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -37,7 +37,13 @@
 | tensionless | adj |  | **tens** + ion + less |
 | hypertension | noun |  | hyper + **ten** + sion |
 | intensiveness | noun |  | in + **tens** + ive + ness |
+| ten-fold |  |  | **ten-** + fold |
+| ten-spot |  |  | **ten-** + spot |
 | tenpounder | noun |  | **ten** + pound + er |
+| ten-strike |  |  | **ten-** + strike |
+| ten-membered |  |  | **ten-** + membered |
+| ten-thousandth |  |  | **ten-** + thousandth |
+| one-ten-thousandth |  |  | one- + **ten-** + thousandth |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,10 @@
 | antibody | noun |  | anti + **body** |
 | dogsbody | noun |  | dog + s + **body** |
 | bodiless | adj |  | **bodi** + less |
+| body-surf |  |  | **body-** + surf |
+| wide-body |  |  | wide- + **body** |
+| body-build |  |  | **body-** + build |
+| narrow-body |  |  | narrow- + **body** |
 
 ## 证据原文
 

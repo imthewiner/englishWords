@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（22）
+## 相关单词（23）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | auklet | noun |  | auk + **let** |
 | sublet | verb |  | sub + **let** |
 | cutlet | noun |  | cut + **let** |
+| eaglet | noun |  | eag + **let** |
 | bulblet | noun |  | bulb + **let** |
 | treelet | noun |  | tree + **let** |
 | bonelet | noun |  | bone + **let** |

@@ -9,11 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | accentor |  |  | **accent** + or |
+| accented |  |  | **accent** + ed |
+| accenting |  |  | **accent** + ing |
 | accentuate |  |  | **accent** + u + ate |
 
 ## 证据原文

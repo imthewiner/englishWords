@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,7 +20,9 @@
 | bioterrorism | noun |  | bio + **terror** + ism |
 | ecoterrorism | noun |  | eco + **terror** + ism |
 | counterterror | noun |  | counter + **terror** |
+| terror-struck |  |  | **terror-** + struck |
 | counterterrorist | adj |  | counter + **terror** + ist |
+| terror-stricken |  |  | **terror-** + stricken |
 
 ## 证据原文
 

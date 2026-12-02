@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（55）
+## 相关单词（57）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | reliance | noun |  | reli + **ance** |
 | issuance | noun |  | issu + **ance** |
 | riddance | noun |  | ridd + **ance** |
+| alliance |  |  | alli + **ance** |
 | semblance | noun |  | sem + bl + **ance** |
 | utterance | noun |  | utter + **ance** |
 | allowance | verb |  | allow + **ance** |
@@ -34,6 +35,7 @@
 | pursuance | noun |  | pursu + **ance** |
 | insurance | noun |  | insur + **ance** |
 | vengeance | noun |  | venge + **ance** |
+| impedance | noun |  | imped + **ance** |
 | accordance |  |  | accord + **ance** |
 | acceptance |  |  | accept + **ance** |
 | resistance | noun |  | resist + **ance** |

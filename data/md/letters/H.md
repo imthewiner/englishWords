@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [ha'penny](ha'penny.root.md) — 
 - [haberdasher](haberdasher.md) — 
 - [habiliment](habiliment.md) — 
 - [habit](habit.md) — 
@@ -66,11 +67,16 @@
 - [halo](halo.root.md) — 
 - [halogen](halogen.root.md) — 
 - [halting](halting.md) — 
+- [ham](ham.root.md) — 
 - [hammer](hammer.md) — 
 - [hampered](hampered.md) — 
 - [hand](hand.md) — 
 - [handed](handed.md) — 
+- [handedness](handedness.root.md) — 
+- [handkerchief](handkerchief.root.md) — 
 - [handle](handle.md) — 
+- [handled](handled.root.md) — 
+- [hands](hands.root.md) — 
 - [handsome](handsome.md) — 
 - [handy](handy.md) — 
 - [hang](hang.md) — 
@@ -96,6 +102,7 @@
 - [hardware](hardware.md) — 
 - [hardy](hardy.md) — 
 - [hare](hare.md) — 
+- [harlequin](harlequin.root.md) — 
 - [harlot](harlot.md) — 
 - [harm](harm.md) — 
 - [harmed](harmed.md) — 
@@ -103,6 +110,7 @@
 - [harmless](harmless.md) — 
 - [harmonic](harmonic.md) — 
 - [harmonious](harmonious.md) — 
+- [harmonise](harmonise.root.md) — 
 - [harmonization](harmonization.md) — 
 - [harmonize](harmonize.md) — 
 - [harmony](harmony.md) — 
@@ -122,6 +130,7 @@
 - [hatched](hatched.md) — 
 - [hate](hate.md) — 
 - [hateful](hateful.md) — 
+- [hatred](hatred.root.md) — 
 - [haughty](haughty.root.md) — 
 - [haul](haul.md) — 
 - [haunt](haunt.root.md) — 
@@ -129,6 +138,7 @@
 - [have](have.md) — 
 - [haw](haw.md) — 
 - [hawk](hawk.md) — 
+- [hawking](hawking.root.md) — 
 - [hawkish](hawkish.md) — 
 - [hawse](hawse.md) — 
 - [hay](hay.md) — 
@@ -136,11 +146,14 @@
 - [hazardous](hazardous.md) — 
 - [hazel](hazel.md) — 
 - [hazy](hazy.root.md) — 
+- [he](he.root.md) — 
 - [head](head.md) — 
 - [headed](headed.md) — 
+- [header](header.root.md) — 
 - [heading](heading.md) — 
 - [headmaster](headmaster.md) — 
 - [headmistress](headmistress.root.md) — 
+- [headquarter](headquarter.root.md) — 
 - [heal](heal.md) — 
 - [healed](healed.md) — 
 - [health](health.md) — 
@@ -184,6 +197,7 @@
 - [height](height.root.md) — 
 - [heinous](heinous.md) — 
 - [heir](heir.md) — 
+- [held](held.root.md) — 
 - [helio](helio.md) — 
 - [hell](hell.md) — 
 - [hellene](hellene.md) — 
@@ -205,6 +219,7 @@
 - [hemo](hemo.root.md) — 
 - [hemoglobin](hemoglobin.md) — 
 - [hemp](hemp.md) — 
+- [hemstitch](hemstitch.root.md) — 
 - [hen](hen.md) — 
 - [hence](hence.md) — 
 - [henry](henry.md) — 
@@ -247,6 +262,7 @@
 - [hex](hex.md) — 
 - [hexa](hexa.root.md) — 
 - [hexagon](hexagon.md) — 
+- [hi](hi.root.md) — 
 - [hidden](hidden.md) — 
 - [hide](hide.md) — 
 - [hideous](hideous.md) — 
@@ -257,6 +273,9 @@
 - [hieroglyph](hieroglyph.md) — 
 - [hieroglyphical](hieroglyphical.md) — 
 - [high](high.md) — 
+- [highjack](highjack.root.md) — 
+- [highlight](highlight.root.md) — 
+- [highly](highly.root.md) — 
 - [highway](highway.md) — 
 - [hijack](hijack.md) — 
 - [hike](hike.md) — 
@@ -288,6 +307,8 @@
 - [hit](hit.md) — 
 - [hitch](hitch.md) — 
 - [hither](hither.md) — 
+- [hitter](hitter.root.md) — 
+- [hitting](hitting.root.md) — 
 - [hive](hive.md) — 
 - [hoar](hoar.md) — 
 - [hoard](hoard.md) — 
@@ -296,6 +317,7 @@
 - [hob](hob.md) — 
 - [hobby](hobby.md) — 
 - [hobnail](hobnail.md) — 
+- [hock](hock.root.md) — 
 - [hod](hod.md) — 
 - [hodo](hodo.root.md) — 
 - [hoe](hoe.md) — 
@@ -308,6 +330,7 @@
 - [holding](holding.md) — 
 - [hole](hole.md) — 
 - [holiday](holiday.md) — 
+- [holler](holler.root.md) — 
 - [hollow](hollow.md) — 
 - [holo](holo.md) — 
 - [holograph](holograph.md) — 
@@ -318,12 +341,14 @@
 - [homeo](homeo.md) — 
 - [homeostatic](homeostatic.md) — 
 - [homestead](homestead.md) — 
+- [homeward](homeward.root.md) — 
 - [homiletic](homiletic.md) — 
 - [homin](homin.root.md) — 
 - [homo](homo.root.md) — 
 - [homoeopath](homoeopath.root.md) — 
 - [homogeneity](homogeneity.md) — 
 - [homogeneous](homogeneous.md) — 
+- [homogenise](homogenise.root.md) — 
 - [homogenised](homogenised.md) — 
 - [homogenize](homogenize.root.md) — 
 - [homogenized](homogenized.md) — 
@@ -336,12 +361,15 @@
 - [honk](honk.md) — 
 - [honor](honor.md) — 
 - [honorable](honorable.md) — 
+- [honored](honored.root.md) — 
 - [honour](honour.md) — 
 - [honourable](honourable.md) — 
 - [hoodoo](hoodoo.md) — 
 - [hoof](hoof.md) — 
+- [hoofed](hoofed.root.md) — 
 - [hook](hook.md) — 
 - [hoop](hoop.root.md) — 
+- [hoot](hoot.root.md) — 
 - [hop](hop.md) — 
 - [hope](hope.root.md) — 
 - [hoped](hoped.md) — 
@@ -351,13 +379,16 @@
 - [horizontal](horizontal.md) — 
 - [hormone](hormone.md) — 
 - [horn](horn.md) — 
+- [horned](horned.root.md) — 
 - [horology](horology.root.md) — 
 - [horrid](horrid.md) — 
 - [horrify](horrify.root.md) — 
 - [horrifying](horrifying.md) — 
+- [horror](horror.root.md) — 
 - [horse](horse.md) — 
 - [horseback](horseback.md) — 
 - [horseman](horseman.md) — 
+- [horsepower](horsepower.root.md) — 
 - [horseshoe](horseshoe.root.md) — 
 - [horticultural](horticultural.md) — 
 - [horticulture](horticulture.root.md) — 
@@ -373,6 +404,9 @@
 - [hotel](hotel.md) — 
 - [hound](hound.md) — 
 - [hour](hour.md) — 
+- [hourglass](hourglass.root.md) — 
+- [hourly](hourly.root.md) — 
+- [hours](hours.root.md) — 
 - [house](house.md) — 
 - [houseclean](houseclean.md) — 
 - [household](household.md) — 
@@ -382,11 +416,15 @@
 - [hoyden](hoyden.md) — 
 - [huarache](huarache.root.md) — 
 - [hub](hub.md) — 
+- [huckleberry](huckleberry.root.md) — 
 - [huddle](huddle.root.md) — 
 - [huff](huff.md) — 
 - [huffish](huffish.md) — 
 - [huffy](huffy.root.md) — 
 - [huge](huge.md) — 
+- [hugger](hugger.root.md) — 
+- [hugging](hugging.root.md) — 
+- [hula](hula.root.md) — 
 - [hulk](hulk.md) — 
 - [hum](hum.root.md) — 
 - [human](human.md) — 
@@ -398,6 +436,7 @@
 - [humanize](humanize.root.md) — 
 - [humble](humble.md) — 
 - [humid](humid.md) — 
+- [humify](humify.root.md) — 
 - [humiliate](humiliate.root.md) — 
 - [humiliating](humiliating.md) — 
 - [humor](humor.md) — 
@@ -406,17 +445,22 @@
 - [humour](humour.md) — 
 - [humourless](humourless.md) — 
 - [hump](hump.md) — 
+- [humped](humped.root.md) — 
 - [hunch](hunch.md) — 
 - [hundred](hundred.md) — 
+- [hundredth](hundredth.root.md) — 
 - [hungry](hungry.root.md) — 
 - [hunt](hunt.md) — 
 - [hunter](hunter.md) — 
+- [hunting](hunting.root.md) — 
 - [hurdle](hurdle.root.md) — 
 - [hurl](hurl.root.md) — 
 - [hurried](hurried.md) — 
+- [hurry](hurry.root.md) — 
 - [hurt](hurt.md) — 
 - [husband](husband.md) — 
 - [hush](hush.root.md) — 
+- [hushed](hushed.root.md) — 
 - [husk](husk.md) — 
 - [husker](husker.md) — 
 - [husky](husky.root.md) — 
@@ -445,6 +489,7 @@
 - [hygienic](hygienic.md) — 
 - [hygro](hygro.md) — 
 - [hymen](hymen.md) — 
+- [hymeneal](hymeneal.root.md) — 
 - [hymn](hymn.md) — 
 - [hyper](hyper.root.md) — 
 - [hyperbole](hyperbole.root.md) — 
@@ -455,6 +500,7 @@
 - [hypertrophy](hypertrophy.root.md) — 
 - [hyphen](hyphen.md) — 
 - [hypno](hypno.root.md) — 
+- [hypnosis](hypnosis.root.md) — 
 - [hypnotic](hypnotic.md) — 
 - [hypnotise](hypnotise.root.md) — 
 - [hypnotize](hypnotize.root.md) — 

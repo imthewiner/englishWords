@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | piping |  |  | **pip** + ing |
 | pipeful | noun |  | **pipe** + ful |
 | pipette | noun |  | **pip** + ette |
+| pipe-clay |  |  | **pipe-** + clay |
 
 ## 证据原文
 

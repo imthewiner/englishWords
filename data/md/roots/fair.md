@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | fairish | adj |  | **fair** + ish |
 | fairness | noun |  | **fair** + ness |
 | unfairness | noun |  | un + **fair** + ness |
+| fair-minded |  |  | **fair-** + minded |
 
 ## 证据原文
 

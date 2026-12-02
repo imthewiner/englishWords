@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,12 +17,14 @@
 | loaded | verb |  | **load** + ed |
 | reload | verb |  | re + **load** |
 | unload | verb |  | un + **load** |
+| loader |  |  | **load** + er |
 | loading | noun |  | **load** + ing |
 | offload | verb |  | off + **load** |
 | overload | verb |  | over + **load** |
 | unloaded | adj |  | un + **load** + ed |
 | superload | noun |  | super + **load** |
 | freeloader | noun |  | free + **load** + er |
+| load-shedding |  |  | **load-** + shedding |
 
 ## 证据原文
 

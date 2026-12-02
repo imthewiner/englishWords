@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | semipublic | adj |  | semi + **public** |
 | publication | noun |  | **public** + ation |
 | republication | noun |  | re + **public** + ation |
+| public-spirited |  |  | **public-** + spirited |
 
 ## 证据原文
 

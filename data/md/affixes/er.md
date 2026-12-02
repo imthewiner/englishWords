@@ -13,7 +13,7 @@
 3. 古英语 -ere
 4. 英语 -er
 
-## 相关单词（1026）
+## 相关单词（1104）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -68,6 +68,11 @@
 | joker | noun |  | jok + **er** |
 | mower | noun |  | mow + **er** |
 | owner | noun |  | own + **er** |
+| fixer |  |  | fix + **er** |
+| biter |  |  | bit + **er** |
+| outer |  |  | out + **er** |
+| wager |  |  | wag + **er** |
+| raver | noun |  | rav + **er** |
 | flower | noun |  | flow + **er** |
 | drawer | noun |  | draw + **er** |
 | damper | adj |  | damp + **er** |
@@ -309,6 +314,13 @@
 | reader | noun |  | read + **er** |
 | setter | noun |  | sett + **er** |
 | winner | noun |  | winn + **er** |
+| graver |  |  | grav + **er** |
+| loader |  |  | load + **er** |
+| hurler |  |  | hurl + **er** |
+| duffer |  |  | duff + **er** |
+| sooner |  |  | soon + **er** |
+| batter | noun |  | batt + **er** |
+| glazer | noun |  | glaz + **er** |
 | monomer | noun |  | mono + m + **er** |
 | trucker | noun |  | truck + **er** |
 | speaker | noun |  | speak + **er** |
@@ -552,6 +564,25 @@
 | spender | noun |  | spend + **er** |
 | toaster | noun |  | toast + **er** |
 | wrapper | noun |  | wrapp + **er** |
+| fumbler |  |  | fumbl + **er** |
+| oftener |  |  | often + **er** |
+| remover |  |  | remov + **er** |
+| quicker |  |  | quick + **er** |
+| smaller |  |  | small + **er** |
+| tracker |  |  | track + **er** |
+| greater |  |  | great + **er** |
+| avenger | noun |  | aveng + **er** |
+| flipper | noun |  | flipp + **er** |
+| rescuer | noun |  | rescu + **er** |
+| flogger | noun |  | flogg + **er** |
+| wangler | noun |  | wangl + **er** |
+| hurdler | noun |  | hurdl + **er** |
+| haggler | noun |  | haggl + **er** |
+| mumbler | noun |  | mumbl + **er** |
+| niggler | noun |  | niggl + **er** |
+| striver | noun |  | striv + **er** |
+| arouser | noun |  | arous + **er** |
+| broiler | noun |  | broil + **er** |
 | deserter | noun |  | desert + **er** |
 | engineer | verb |  | engine + **er** |
 | poisoner | noun |  | poison + **er** |
@@ -727,6 +758,26 @@
 | provoker | noun |  | provok + **er** |
 | believer | noun |  | believ + **er** |
 | reporter | noun |  | report + **er** |
+| smoother |  |  | smooth + **er** |
+| proposer |  |  | propos + **er** |
+| revolver |  |  | revolv + **er** |
+| absolver |  |  | absolv + **er** |
+| impeller | noun |  | impell + **er** |
+| wrestler | noun |  | wrestl + **er** |
+| reliever | noun |  | reliev + **er** |
+| conjurer | noun |  | conjur + **er** |
+| carouser | noun |  | carous + **er** |
+| grumbler | noun |  | grumbl + **er** |
+| cleanser | noun |  | cleans + **er** |
+| besieger | noun |  | besieg + **er** |
+| trampler | noun |  | trampl + **er** |
+| pillager | noun |  | pillag + **er** |
+| oxidiser | noun |  | oxidis + **er** |
+| truckler | noun |  | truckl + **er** |
+| grappler | noun |  | grappl + **er** |
+| stippler | noun |  | stippl + **er** |
+| idoliser | noun |  | idolis + **er** |
+| islander | noun |  | island + **er** |
 | assembler | noun |  | as + sem + bl + **er** |
 | pretender | noun |  | pre + tend + **er** |
 | container | noun |  | con + tain + **er** |
@@ -849,6 +900,12 @@
 | marveller | noun |  | marvell + **er** |
 | foreigner | noun |  | foreign + **er** |
 | pensioner | noun |  | pension + **er** |
+| coloniser | noun |  | colonis + **er** |
+| digitiser | noun |  | digitis + **er** |
+| memorizer | noun |  | memoriz + **er** |
+| nullifier | noun |  | nullifi + **er** |
+| theorizer | noun |  | theoriz + **er** |
+| vitalizer | noun |  | vitaliz + **er** |
 | questioner | noun |  | question + **er** |
 | petitioner | noun |  | petition + **er** |
 | subtracter | noun |  | subtract + **er** |
@@ -948,6 +1005,21 @@
 | pantomimer | noun |  | pantomim + **er** |
 | sculpturer | noun |  | sculptur + **er** |
 | transducer | noun |  | transduc + **er** |
+| advertizer |  |  | advertiz + **er** |
+| dissembler | noun |  | dissembl + **er** |
+| multiplier | noun |  | multipli + **er** |
+| subscriber | noun |  | subscrib + **er** |
+| tenderizer | noun |  | tenderiz + **er** |
+| backslider | noun |  | backslid + **er** |
+| bootlegger | noun |  | bootlegg + **er** |
+| mesmerizer | noun |  | mesmeriz + **er** |
+| harmoniser | noun |  | harmonis + **er** |
+| vulgariser | noun |  | vulgaris + **er** |
+| steriliser | noun |  | sterilis + **er** |
+| vulcaniser | noun |  | vulcanis + **er** |
+| subsidiser | noun |  | subsidis + **er** |
+| hypnotizer | noun |  | hypnotiz + **er** |
+| publicizer | noun |  | publiciz + **er** |
 | philosopher | n. | 哲学家 | phil + o + soph + **er** |
 | interpreter | noun |  | interpret + **er** |
 | frankfurter | noun |  | frankfurt + **er** |
@@ -1008,6 +1080,10 @@
 | specialiser | noun |  | specialis + **er** |
 | bowdleriser | noun |  | bowdleris + **er** |
 | synthesizer | noun |  | synthesiz + **er** |
+| intensifier | noun |  | intensifi + **er** |
+| transcriber | noun |  | transcrib + **er** |
+| compromiser | noun |  | compromis + **er** |
+| highlighter | noun |  | highlight + **er** |
 | rubbernecker | noun |  | rubberneck + **er** |
 | backgrounder | noun |  | background + **er** |
 | transplanter | noun |  | transplant + **er** |
@@ -1035,11 +1111,13 @@
 | systematizer | noun |  | systematiz + **er** |
 | alphabetiser | noun |  | alphabetis + **er** |
 | standardizer | noun |  | standardiz + **er** |
+| disentangler | noun |  | disentangl + **er** |
 | supermarketer | noun |  | supermarket + **er** |
 | centerfielder | noun |  | centerfield + **er** |
 | choreographer | noun |  | choreo + graph + **er** |
 | counterfeiter | noun |  | counterfeit + **er** |
 | lowerclassman | noun |  | low + **er** + classman |
+| philosophizer | noun |  | philosophiz + **er** |
 | underperformer | noun |  | underperform + **er** |
 | cinematographer | noun |  | cinematograph + **er** |
 | electrocutioner | noun |  | electrocution + **er** |

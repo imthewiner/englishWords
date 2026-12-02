@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | waxing |  |  | **wax** + ing |
 | waxlike | adj |  | **wax** + like |
 | beeswax | noun |  | bee + s + **wax** |
+| wax-chandler |  |  | **wax-** + chandler |
 
 ## 证据原文
 

@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（1314）
+## 相关单词（1690）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | used | verb |  | us + **ed** |
 | eyed | adj |  | ey + **ed** |
+| dyed |  |  | dy + **ed** |
+| awed |  |  | aw + **ed** |
+| feed |  |  | fe + **ed** |
 | mixed | verb |  | mix + **ed** |
 | vexed | adj |  | vex + **ed** |
 | eared | adj |  | ear + **ed** |
@@ -52,6 +55,27 @@
 | tired |  |  | tir + **ed** |
 | treed |  |  | tre + **ed** |
 | waxed |  |  | wax + **ed** |
+| fumed |  |  | fum + **ed** |
+| arced |  |  | arc + **ed** |
+| mated |  |  | mat + **ed** |
+| boned |  |  | bon + **ed** |
+| keyed |  |  | key + **ed** |
+| aired |  |  | air + **ed** |
+| posed |  |  | pos + **ed** |
+| toned |  |  | ton + **ed** |
+| cased |  |  | cas + **ed** |
+| fused |  |  | fus + **ed** |
+| aided |  |  | aid + **ed** |
+| cured |  |  | cur + **ed** |
+| owned |  |  | own + **ed** |
+| ended |  |  | end + **ed** |
+| boxed |  |  | box + **ed** |
+| taped |  |  | tap + **ed** |
+| bowed |  |  | bow + **ed** |
+| hired |  |  | hir + **ed** |
+| fixed |  |  | fix + **ed** |
+| sewed |  |  | sew + **ed** |
+| ivied | adj |  | ivi + **ed** |
 | tusked | adj |  | tusk + **ed** |
 | haired | adj |  | hair + **ed** |
 | flawed | adj |  | flaw + **ed** |
@@ -200,6 +224,79 @@
 | wedded |  |  | wedd + **ed** |
 | wigged |  |  | wigg + **ed** |
 | yelled |  |  | yell + **ed** |
+| burred |  |  | burr + **ed** |
+| slimed |  |  | slim + **ed** |
+| kayoed |  |  | kayo + **ed** |
+| fuzzed |  |  | fuzz + **ed** |
+| jelled |  |  | jell + **ed** |
+| permed |  |  | perm + **ed** |
+| beaded |  |  | bead + **ed** |
+| peeved |  |  | peev + **ed** |
+| meshed |  |  | mesh + **ed** |
+| hedged |  |  | hedg + **ed** |
+| grazed |  |  | graz + **ed** |
+| addled |  |  | addl + **ed** |
+| rouged |  |  | roug + **ed** |
+| felted |  |  | felt + **ed** |
+| dented |  |  | dent + **ed** |
+| fueled |  |  | fuel + **ed** |
+| burled |  |  | burl + **ed** |
+| molded |  |  | mold + **ed** |
+| wedged |  |  | wedg + **ed** |
+| lapsed |  |  | laps + **ed** |
+| shamed |  |  | sham + **ed** |
+| chafed |  |  | chaf + **ed** |
+| sorbed |  |  | sorb + **ed** |
+| goaded |  |  | goad + **ed** |
+| fouled |  |  | foul + **ed** |
+| looted |  |  | loot + **ed** |
+| plowed |  |  | plow + **ed** |
+| ironed |  |  | iron + **ed** |
+| tilled |  |  | till + **ed** |
+| seared |  |  | sear + **ed** |
+| billed |  |  | bill + **ed** |
+| angled |  |  | angl + **ed** |
+| foiled |  |  | foil + **ed** |
+| soured |  |  | sour + **ed** |
+| healed |  |  | heal + **ed** |
+| listed |  |  | list + **ed** |
+| curled |  |  | curl + **ed** |
+| edited |  |  | edit + **ed** |
+| washed |  |  | wash + **ed** |
+| missed |  |  | miss + **ed** |
+| tested |  |  | test + **ed** |
+| braced |  |  | brac + **ed** |
+| voiced |  |  | voic + **ed** |
+| tiered |  |  | tier + **ed** |
+| funded |  |  | fund + **ed** |
+| forced |  |  | forc + **ed** |
+| pocked |  |  | pock + **ed** |
+| opened |  |  | open + **ed** |
+| matted |  |  | matt + **ed** |
+| cashed |  |  | cash + **ed** |
+| adored |  |  | ador + **ed** |
+| corked |  |  | cork + **ed** |
+| boiled |  |  | boil + **ed** |
+| humped |  |  | hump + **ed** |
+| heated |  |  | heat + **ed** |
+| sloped |  |  | slop + **ed** |
+| sensed |  |  | sens + **ed** |
+| vented |  |  | vent + **ed** |
+| sorted |  |  | sort + **ed** |
+| ruined |  |  | ruin + **ed** |
+| parted |  |  | part + **ed** |
+| backed |  |  | back + **ed** |
+| soiled |  |  | soil + **ed** |
+| posted |  |  | post + **ed** |
+| marked |  |  | mark + **ed** |
+| elated |  |  | elat + **ed** |
+| winded |  |  | wind + **ed** |
+| packed |  |  | pack + **ed** |
+| agreed |  |  | agre + **ed** |
+| abused |  |  | abus + **ed** |
+| togged | adj |  | togg + **ed** |
+| deuced | adj |  | deuc + **ed** |
+| allied |  |  | alli + **ed** |
 | relaxed | adj |  | relax + **ed** |
 | planted | verb |  | plant + **ed** |
 | crowned | adj |  | crown + **ed** |
@@ -416,6 +513,89 @@
 | wheeled |  |  | wheel + **ed** |
 | worried |  |  | worri + **ed** |
 | writhed |  |  | writh + **ed** |
+| ladened |  |  | laden + **ed** |
+| slicked |  |  | slick + **ed** |
+| sauteed |  |  | saute + **ed** |
+| iodised |  |  | iodis + **ed** |
+| chinked |  |  | chink + **ed** |
+| raddled |  |  | raddl + **ed** |
+| nighted |  |  | night + **ed** |
+| dowered |  |  | dower + **ed** |
+| proofed |  |  | proof + **ed** |
+| habited |  |  | habit + **ed** |
+| dighted |  |  | dight + **ed** |
+| suckled |  |  | suckl + **ed** |
+| braised |  |  | brais + **ed** |
+| groomed |  |  | groom + **ed** |
+| caulked |  |  | caulk + **ed** |
+| affined |  |  | affin + **ed** |
+| rippled |  |  | rippl + **ed** |
+| nettled |  |  | nettl + **ed** |
+| greased |  |  | greas + **ed** |
+| bronzed |  |  | bronz + **ed** |
+| grooved |  |  | groov + **ed** |
+| blunted |  |  | blunt + **ed** |
+| snarled |  |  | snarl + **ed** |
+| hunched |  |  | hunch + **ed** |
+| affixed |  |  | affix + **ed** |
+| twilled |  |  | twill + **ed** |
+| ruffled |  |  | ruffl + **ed** |
+| drilled |  |  | drill + **ed** |
+| squared |  |  | squar + **ed** |
+| browned |  |  | brown + **ed** |
+| stocked |  |  | stock + **ed** |
+| angered |  |  | anger + **ed** |
+| sighted |  |  | sight + **ed** |
+| disused |  |  | disus + **ed** |
+| tapered |  |  | taper + **ed** |
+| cramped |  |  | cramp + **ed** |
+| sainted |  |  | saint + **ed** |
+| notched |  |  | notch + **ed** |
+| coupled |  |  | coupl + **ed** |
+| divided |  |  | divid + **ed** |
+| vaulted |  |  | vault + **ed** |
+| whacked |  |  | whack + **ed** |
+| blasted |  |  | blast + **ed** |
+| bounded |  |  | bound + **ed** |
+| adapted |  |  | adapt + **ed** |
+| adorned |  |  | adorn + **ed** |
+| accrued |  |  | accru + **ed** |
+| blinded |  |  | blind + **ed** |
+| adopted |  |  | adopt + **ed** |
+| delayed |  |  | delay + **ed** |
+| elected |  |  | elect + **ed** |
+| noticed |  |  | notic + **ed** |
+| iodized |  |  | iodiz + **ed** |
+| muffled |  |  | muffl + **ed** |
+| excused |  |  | excus + **ed** |
+| stooped |  |  | stoop + **ed** |
+| lowered |  |  | lower + **ed** |
+| stained |  |  | stain + **ed** |
+| crushed |  |  | crush + **ed** |
+| kindled |  |  | kindl + **ed** |
+| pierced |  |  | pierc + **ed** |
+| doubled |  |  | doubl + **ed** |
+| crocked |  |  | crock + **ed** |
+| totaled |  |  | total + **ed** |
+| ablated |  |  | ablat + **ed** |
+| trusted |  |  | trust + **ed** |
+| cleared |  |  | clear + **ed** |
+| shouted |  |  | shout + **ed** |
+| crossed |  |  | cross + **ed** |
+| charged |  |  | charg + **ed** |
+| wounded |  |  | wound + **ed** |
+| damaged |  |  | damag + **ed** |
+| chuffed |  |  | chuff + **ed** |
+| crooked |  |  | crook + **ed** |
+| advised |  |  | advis + **ed** |
+| admired |  |  | admir + **ed** |
+| spoiled |  |  | spoil + **ed** |
+| lighted |  |  | light + **ed** |
+| accused |  |  | accus + **ed** |
+| abashed |  |  | abash + **ed** |
+| mangled | adj |  | mangl + **ed** |
+| edified | verb |  | edifi + **ed** |
+| deckled | adj |  | deckl + **ed** |
 | mannered | adj |  | manner + **ed** |
 | weaponed | adj |  | weapon + **ed** |
 | wretched | adj |  | wretch + **ed** |
@@ -672,6 +852,70 @@
 | weighted |  |  | weight + **ed** |
 | withered |  |  | wither + **ed** |
 | worsened |  |  | worsen + **ed** |
+| gimbaled |  |  | gimbal + **ed** |
+| breeched |  |  | breech + **ed** |
+| sceptred |  |  | sceptr + **ed** |
+| articled |  |  | articl + **ed** |
+| recurved |  |  | recurv + **ed** |
+| oxidised |  |  | oxidis + **ed** |
+| parented |  |  | parent + **ed** |
+| stippled |  |  | stippl + **ed** |
+| sublimed |  |  | sublim + **ed** |
+| sintered |  |  | sinter + **ed** |
+| snuggled |  |  | snuggl + **ed** |
+| pinioned |  |  | pinion + **ed** |
+| reflexed |  |  | reflex + **ed** |
+| furrowed |  |  | furrow + **ed** |
+| scripted |  |  | script + **ed** |
+| outraged |  |  | outrag + **ed** |
+| crumpled |  |  | crumpl + **ed** |
+| narrowed |  |  | narrow + **ed** |
+| armoured |  |  | armour + **ed** |
+| heralded |  |  | herald + **ed** |
+| shielded |  |  | shield + **ed** |
+| littered |  |  | litter + **ed** |
+| impacted |  |  | impact + **ed** |
+| marooned |  |  | maroon + **ed** |
+| smoothed |  |  | smooth + **ed** |
+| fattened |  |  | fatten + **ed** |
+| mastered |  |  | master + **ed** |
+| patented |  |  | patent + **ed** |
+| shrieked |  |  | shriek + **ed** |
+| licenced |  |  | licenc + **ed** |
+| diffused |  |  | diffus + **ed** |
+| shadowed |  |  | shadow + **ed** |
+| thwarted |  |  | thwart + **ed** |
+| reformed |  |  | reform + **ed** |
+| reversed |  |  | revers + **ed** |
+| threaded |  |  | thread + **ed** |
+| lamented |  |  | lament + **ed** |
+| infected |  |  | infect + **ed** |
+| disliked |  |  | dislik + **ed** |
+| thronged |  |  | throng + **ed** |
+| adjusted |  |  | adjust + **ed** |
+| fettered |  |  | fetter + **ed** |
+| costumed |  |  | costum + **ed** |
+| spangled |  |  | spangl + **ed** |
+| murdered |  |  | murder + **ed** |
+| actuated |  |  | actuat + **ed** |
+| accented |  |  | accent + **ed** |
+| effected |  |  | effect + **ed** |
+| baptised |  |  | baptis + **ed** |
+| absorbed |  |  | absorb + **ed** |
+| stressed |  |  | stress + **ed** |
+| imported |  |  | import + **ed** |
+| dictated |  |  | dictat + **ed** |
+| deserted |  |  | desert + **ed** |
+| spirited |  |  | spirit + **ed** |
+| centered |  |  | center + **ed** |
+| confused |  |  | confus + **ed** |
+| agonized |  |  | agoniz + **ed** |
+| addicted |  |  | addict + **ed** |
+| acquired |  |  | acquir + **ed** |
+| absolved |  |  | absolv + **ed** |
+| included |  |  | includ + **ed** |
+| accursed |  |  | accurs + **ed** |
+| famished |  |  | famish + **ed** |
 | garmented | adj |  | garment + **ed** |
 | ungrasped | adj |  | ungrasp + **ed** |
 | benighted | adj |  | benight + **ed** |
@@ -910,6 +1154,58 @@
 | vaporized |  |  | vaporiz + **ed** |
 | varnished |  |  | varnish + **ed** |
 | vitrified |  |  | vitrifi + **ed** |
+| syllabled |  |  | syllabl + **ed** |
+| bouldered |  |  | boulder + **ed** |
+| sceptered |  |  | scepter + **ed** |
+| beneficed |  |  | benefic + **ed** |
+| leathered |  |  | leather + **ed** |
+| splotched |  |  | splotch + **ed** |
+| sanitised |  |  | sanitis + **ed** |
+| blockaded |  |  | blockad + **ed** |
+| bobtailed |  |  | bobtail + **ed** |
+| unionised |  |  | unionis + **ed** |
+| enkindled |  |  | enkindl + **ed** |
+| quantized |  |  | quantiz + **ed** |
+| evidenced |  |  | evidenc + **ed** |
+| unionized |  |  | unioniz + **ed** |
+| colonised |  |  | colonis + **ed** |
+| blemished |  |  | blemish + **ed** |
+| harnessed |  |  | harness + **ed** |
+| appareled |  |  | apparel + **ed** |
+| nucleated |  |  | nucleat + **ed** |
+| segmented |  |  | segment + **ed** |
+| exploited |  |  | exploit + **ed** |
+| disgraced |  |  | disgrac + **ed** |
+| anguished |  |  | anguish + **ed** |
+| perfected |  |  | perfect + **ed** |
+| congested |  |  | congest + **ed** |
+| alienated |  |  | alienat + **ed** |
+| forfeited |  |  | forfeit + **ed** |
+| activated |  |  | activat + **ed** |
+| tormented |  |  | torment + **ed** |
+| dominated |  |  | dominat + **ed** |
+| disclosed |  |  | disclos + **ed** |
+| nourished |  |  | nourish + **ed** |
+| retreated |  |  | retreat + **ed** |
+| undressed |  |  | undress + **ed** |
+| conserved |  |  | conserv + **ed** |
+| simulated |  |  | simulat + **ed** |
+| abscessed |  |  | abscess + **ed** |
+| chequered |  |  | chequer + **ed** |
+| preserved |  |  | preserv + **ed** |
+| neglected |  |  | neglect + **ed** |
+| confirmed |  |  | confirm + **ed** |
+| addressed |  |  | address + **ed** |
+| expressed |  |  | express + **ed** |
+| accoutred |  |  | accoutr + **ed** |
+| federated |  |  | federat + **ed** |
+| blanketed |  |  | blanket + **ed** |
+| furnished |  |  | furnish + **ed** |
+| disguised |  |  | disguis + **ed** |
+| contented |  |  | content + **ed** |
+| whispered |  |  | whisper + **ed** |
+| corrected |  |  | correct + **ed** |
+| depressed |  |  | depress + **ed** |
 | vestmented | adj |  | vestment + **ed** |
 | accredited |  |  | accredit + **ed** |
 | gauntleted | adj |  | gauntlet + **ed** |
@@ -1086,6 +1382,48 @@
 | visualised |  |  | visualis + **ed** |
 | visualized |  |  | visualiz + **ed** |
 | vulcanized |  |  | vulcaniz + **ed** |
+| adscripted |  |  | adscript + **ed** |
+| marbleised |  |  | marbleis + **ed** |
+| stovepiped |  |  | stovepip + **ed** |
+| narcotised |  |  | narcotis + **ed** |
+| mercerised |  |  | merceris + **ed** |
+| subsidised |  |  | subsidis + **ed** |
+| modernised |  |  | modernis + **ed** |
+| sulfurized |  |  | sulfuriz + **ed** |
+| sensitised |  |  | sensitis + **ed** |
+| harmonised |  |  | harmonis + **ed** |
+| stalemated |  |  | stalemat + **ed** |
+| splattered |  |  | splatter + **ed** |
+| attenuated |  |  | attenuat + **ed** |
+| alleviated |  |  | alleviat + **ed** |
+| dishonored |  |  | dishonor + **ed** |
+| mechanized |  |  | mechaniz + **ed** |
+| pulverized |  |  | pulveriz + **ed** |
+| telescoped |  |  | telescop + **ed** |
+| deadlocked |  |  | deadlock + **ed** |
+| barricaded |  |  | barricad + **ed** |
+| granulated |  |  | granulat + **ed** |
+| aggregated |  |  | aggregat + **ed** |
+| equipoised |  |  | equipois + **ed** |
+| referenced |  |  | referenc + **ed** |
+| principled |  |  | principl + **ed** |
+| calendered |  |  | calender + **ed** |
+| infatuated |  |  | infatuat + **ed** |
+| prejudiced |  |  | prejudic + **ed** |
+| overturned |  |  | overturn + **ed** |
+| unaffected |  |  | unaffect + **ed** |
+| vulcanised |  |  | vulcanis + **ed** |
+| documented |  |  | document + **ed** |
+| sanctioned |  |  | sanction + **ed** |
+| interlaced |  |  | interlac + **ed** |
+| frustrated |  |  | frustrat + **ed** |
+| subjugated |  |  | subjugat + **ed** |
+| fragmented |  |  | fragment + **ed** |
+| accoutered |  |  | accouter + **ed** |
+| disordered |  |  | disorder + **ed** |
+| discovered |  |  | discover + **ed** |
+| regimented |  |  | regiment + **ed** |
+| shrivelled | adj |  | shrivell + **ed** |
 | introverted | adj |  | introvert + **ed** |
 | varicolored | adj |  | vari + color + **ed** |
 | foresighted | adj |  | fore + sight + **ed** |
@@ -1211,6 +1549,31 @@
 | uncluttered |  |  | unclutter + **ed** |
 | volatilised |  |  | volatilis + **ed** |
 | volatilized |  |  | volatiliz + **ed** |
+| bichromated |  |  | bichromat + **ed** |
+| lyophilised |  |  | lyophilis + **ed** |
+| undercoated |  |  | undercoat + **ed** |
+| lexicalised |  |  | lexicalis + **ed** |
+| crystalized |  |  | crystaliz + **ed** |
+| crystalised |  |  | crystalis + **ed** |
+| homogenised |  |  | homogenis + **ed** |
+| rustproofed |  |  | rustproof + **ed** |
+| flagellated |  |  | flagellat + **ed** |
+| demoralised |  |  | demoralis + **ed** |
+| brainwashed |  |  | brainwash + **ed** |
+| reorganised |  |  | reorganis + **ed** |
+| consummated |  |  | consummat + **ed** |
+| blindfolded |  |  | blindfold + **ed** |
+| undersealed |  |  | underseal + **ed** |
+| disinclined |  |  | disinclin + **ed** |
+| stereotyped |  |  | stereotyp + **ed** |
+| quarantined |  |  | quarantin + **ed** |
+| conditioned |  |  | condition + **ed** |
+| established |  |  | establish + **ed** |
+| interrupted |  |  | interrupt + **ed** |
+| accelerated |  |  | accelerat + **ed** |
+| experienced |  |  | experienc + **ed** |
+| accumulated |  |  | accumulat + **ed** |
+| abbreviated |  |  | abbreviat + **ed** |
 | accomplished |  |  | accomplish + **ed** |
 | habilimented | adj |  | habiliment + **ed** |
 | abstractedly |  |  | abstract + **ed** + ly |
@@ -1273,6 +1636,11 @@
 | synchronised |  |  | synchronis + **ed** |
 | synchronized |  |  | synchroniz + **ed** |
 | vermiculated |  |  | vermiculat + **ed** |
+| featheredged |  |  | featheredg + **ed** |
+| mainstreamed |  |  | mainstream + **ed** |
+| crosshatched |  |  | crosshatch + **ed** |
+| assassinated |  |  | assassinat + **ed** |
+| agglomerated |  |  | agglomerat + **ed** |
 | disinterested | adj |  | disinterest + **ed** |
 | unprecedented | adj |  | un + precedent + **ed** |
 | compartmented | adj |  | compartment + **ed** |
@@ -1295,6 +1663,9 @@
 | reconstructed |  |  | reconstruct + **ed** |
 | redistributed |  |  | redistribut + **ed** |
 | reinvigorated |  |  | reinvigorat + **ed** |
+| counterpoised |  |  | counterpois + **ed** |
+| disadvantaged |  |  | disadvantag + **ed** |
+| authenticated |  |  | authenticat + **ed** |
 | abstractedness |  |  | abstract + **ed** + ness |
 | interconnected | adj |  | inter + connect + **ed** |
 | industrialised | adj |  | industrialis + **ed** |
@@ -1310,6 +1681,9 @@
 | transistorised |  |  | transistoris + **ed** |
 | transistorized |  |  | transistoriz + **ed** |
 | underdeveloped |  |  | underdevelop + **ed** |
+| preconditioned |  |  | precondition + **ed** |
+| particularised |  |  | particularis + **ed** |
+| differentiated |  |  | differentiat + **ed** |
 | disinterestedly | adv |  | dis + interest + **ed** + ly |
 | foresightedness | noun |  | fore + sight + **ed** + ness |
 | unconnectedness | noun |  | un + connect + **ed** + ness |
@@ -1318,6 +1692,7 @@
 | discombobulated |  |  | discombobulat + **ed** |
 | disenfranchised |  |  | disenfranchis + **ed** |
 | misappropriated |  |  | misappropriat + **ed** |
+| counterbalanced |  |  | counterbalanc + **ed** |
 | conventionalised |  |  | conventionalis + **ed** |
 | conventionalized |  |  | conventionaliz + **ed** |
 | dedifferentiated |  |  | dedifferentiat + **ed** |
@@ -1326,6 +1701,7 @@
 | compartmentalized |  |  | compartmentaliz + **ed** |
 | hypophysectomized |  |  | hypophysectomiz + **ed** |
 | institutionalized |  |  | institutionaliz + **ed** |
+| institutionalised |  |  | institutionalis + **ed** |
 | interconnectedness | noun |  | inter + connect + **ed** + ness |
 
 ## 证据原文

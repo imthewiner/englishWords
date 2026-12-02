@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | clocking |  |  | **clock** + ing |
 | clockwork | noun |  | **clock** + work |
 | counterclockwise | adv |  | counter + **clock** + wise |
+| clock-watching |  |  | **clock-** + watching |
 
 ## 证据原文
 

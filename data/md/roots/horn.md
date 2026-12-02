@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | horned | adj |  | **horn** + ed |
 | hornless | adj |  | **horn** + less |
 | hornlike | adj |  | **horn** + like |
+| horn-rimmed |  |  | **horn-** + rimmed |
+| horn-shaped |  |  | **horn-** + shaped |
 
 ## 证据原文
 

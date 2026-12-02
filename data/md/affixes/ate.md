@@ -12,7 +12,7 @@
 2. 中古英语 -at/-ate
 3. 英语 -ate
 
-## 相关单词（128）
+## 相关单词（130）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -47,6 +47,8 @@
 | salinate | verb |  | salin + **ate** |
 | cupulate | adj |  | cupul + **ate** |
 | sanitate | verb |  | sanit + **ate** |
+| insulate | verb |  | insul + **ate** |
+| digitate | adj |  | digit + **ate** |
 | astrogate | verb |  | astro + g + **ate** |
 | corporate | adj. | 公司的；法人的 | corp + or + **ate** |
 | dehydrate | v. | 脱水；使干燥 | de + hydr + **ate** |

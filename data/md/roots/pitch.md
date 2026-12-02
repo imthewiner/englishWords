@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | pitchy | adj |  | **pitch** + y |
 | pitched |  |  | **pitch** + ed |
 | pitching |  |  | **pitch** + ing |
+| pitch-dark |  |  | **pitch-** + dark |
+| pitch-black |  |  | **pitch-** + black |
 
 ## 证据原文
 

@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | thready | adj |  | **thread** + y |
+| threaded |  |  | **thread** + ed |
 | threadlike | adj |  | **thread** + like |
+| thread-fish |  |  | **thread-** + fish |
 
 ## 证据原文
 

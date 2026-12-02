@@ -58,6 +58,7 @@
 - [paint](paint.md) — 
 - [painted](painted.md) — 
 - [painter](painter.root.md) — 
+- [painting](painting.root.md) — 
 - [pair](pair.md) — 
 - [palaeo](palaeo.md) — 
 - [palatability](palatability.md) — 
@@ -75,12 +76,14 @@
 - [pallium](pallium.md) — 
 - [palm](palm.md) — 
 - [palmate](palmate.md) — 
+- [palmately](palmately.root.md) — 
 - [palpitate](palpitate.root.md) — 
 - [palter](palter.root.md) — 
 - [pamp](pamp.md) — 
 - [pamper](pamper.md) — 
 - [pamphlet](pamphlet.md) — 
 - [pan](pan.md) — 全部；所有
+- [pancake](pancake.root.md) — 
 - [pancreat](pancreat.md) — 
 - [pane](pane.md) — 
 - [panegyric](panegyric.md) — 
@@ -93,6 +96,7 @@
 - [pants](pants.md) — 
 - [panty](panty.md) — 
 - [paper](paper.md) — 
+- [paperer](paperer.root.md) — 
 - [papilla](papilla.root.md) — 
 - [par](par.md) — 
 - [para](para.root.md) — 
@@ -142,6 +146,7 @@
 - [participation](participation.md) — 
 - [particle](particle.md) — 
 - [particular](particular.md) — 
+- [particularise](particularise.root.md) — 
 - [particularize](particularize.root.md) — 
 - [particulate](particulate.md) — 
 - [partisan](partisan.md) — 
@@ -158,12 +163,14 @@
 - [pass](pass.md) — 
 - [passable](passable.md) — 
 - [passage](passage.md) — 
+- [passer](passer.root.md) — 
 - [passerine](passerine.md) — 
 - [passion](passion.md) — 
 - [passionate](passionate.md) — 
 - [passive](passive.md) — 
 - [past](past.md) — 
 - [paste](paste.md) — 
+- [pastel](pastel.root.md) — 
 - [pasteurise](pasteurise.root.md) — 
 - [pasteurised](pasteurised.md) — 
 - [pasteurize](pasteurize.root.md) — 
@@ -206,6 +213,7 @@
 - [patronym](patronym.md) — 
 - [pattern](pattern.md) — 
 - [patterned](patterned.md) — 
+- [patty](patty.root.md) — 
 - [paunch](paunch.md) — 
 - [pauper](pauper.md) — 
 - [pave](pave.md) — 
@@ -222,9 +230,14 @@
 - [peaceable](peaceable.md) — 
 - [peaceful](peaceful.md) — 
 - [peach](peach.md) — 
+- [peachy](peachy.root.md) — 
+- [peacock](peacock.root.md) — 
 - [peak](peak.md) — 
+- [peal](peal.root.md) — 
 - [peanut](peanut.root.md) — 
+- [pear](pear.root.md) — 
 - [pearl](pearl.md) — 
+- [pearly](pearly.root.md) — 
 - [peasant](peasant.md) — 
 - [peat](peat.md) — 
 - [peck](peck.md) — 
@@ -242,10 +255,12 @@
 - [peddle](peddle.root.md) — 
 - [pederast](pederast.md) — 
 - [pedi](pedi.md) — 
+- [pee](pee.root.md) — 
 - [peek](peek.md) — 
 - [peel](peel.md) — 
 - [peep](peep.md) — 
 - [peer](peer.md) — 
+- [peeve](peeve.root.md) — 
 - [peevish](peevish.md) — 
 - [peg](peg.md) — 
 - [pejorative](pejorative.md) — 
@@ -320,6 +335,7 @@
 - [perishable](perishable.md) — 
 - [perk](perk.md) — 
 - [perky](perky.root.md) — 
+- [perm](perm.root.md) — 
 - [permanence](permanence.md) — 
 - [permanent](permanent.md) — 
 - [permeable](permeable.md) — 
@@ -374,6 +390,8 @@
 - [pester](pester.md) — 
 - [pet](pet.md) — 
 - [petal](petal.md) — 
+- [petaled](petaled.root.md) — 
+- [petalled](petalled.root.md) — 
 - [petalous](petalous.md) — 
 - [petite](petite.md) — 
 - [petition](petition.md) — 
@@ -398,7 +416,9 @@
 - [pharmacology](pharmacology.md) — 
 - [pharyngeal](pharyngeal.md) — 
 - [pharynx](pharynx.md) — 
+- [phase](phase.root.md) — 
 - [phasia](phasia.md) — 
+- [phasm](phasm.stem.md) — 
 - [pheno](pheno.md) — 
 - [phenol](phenol.md) — 
 - [phenomenal](phenomenal.md) — 
@@ -421,6 +441,8 @@
 - [philosophize](philosophize.root.md) — 
 - [philosophy](philosophy.root.md) — 
 - [philous](philous.md) — 
+- [philter](philter.root.md) — 
+- [philtre](philtre.root.md) — 
 - [phlebitis](phlebitis.md) — 
 - [phlebo](phlebo.md) — 
 - [phlebotomy](phlebotomy.root.md) — 
@@ -437,6 +459,7 @@
 - [phonic](phonic.md) — 
 - [phono](phono.md) — 
 - [phonogram](phonogram.root.md) — 
+- [phonograph](phonograph.root.md) — 
 - [phonology](phonology.root.md) — 
 - [phony](phony.md) — 
 - [phoresis](phoresis.md) — 
@@ -470,9 +493,11 @@
 - [phyto](phyto.root.md) — 
 - [pi](pi.md) — 
 - [piano](piano.root.md) — 
+- [pica](pica.root.md) — 
 - [pick](pick.md) — 
 - [picker](picker.md) — 
 - [pickerel](pickerel.md) — 
+- [picking](picking.root.md) — 
 - [pickle](pickle.root.md) — 
 - [pictograph](pictograph.md) — 
 - [pictorial](pictorial.md) — 
@@ -481,10 +506,12 @@
 - [picturesque](picturesque.md) — 
 - [pie](pie.md) — 
 - [piece](piece.md) — 
+- [pierce](pierce.root.md) — 
 - [pierced](pierced.md) — 
 - [piercing](piercing.md) — 
 - [pietist](pietist.md) — 
 - [piezo](piezo.md) — 
+- [piffle](piffle.root.md) — 
 - [pig](pig.md) — 
 - [pigeon](pigeon.md) — 
 - [piggish](piggish.md) — 
@@ -508,10 +535,14 @@
 - [pin](pin.md) — 
 - [pinch](pinch.root.md) — 
 - [pine](pine.md) — 
+- [pinion](pinion.root.md) — 
 - [pink](pink.md) — 
+- [pinkish](pinkish.root.md) — 
 - [pinnate](pinnate.md) — 
 - [pinnatifid](pinnatifid.md) — 
 - [pins](pins.md) — 
+- [pint](pint.root.md) — 
+- [pinwheel](pinwheel.root.md) — 
 - [pious](pious.md) — 
 - [pip](pip.root.md) — 
 - [pipe](pipe.md) — 
@@ -523,8 +554,10 @@
 - [piratical](piratical.md) — 
 - [pisc](pisc.root.md) — 
 - [piss](piss.md) — 
+- [pistol](pistol.root.md) — 
 - [pit](pit.md) — 
 - [pitch](pitch.md) — 
+- [pitched](pitched.root.md) — 
 - [pitcher](pitcher.md) — 
 - [piteous](piteous.md) — 
 - [pith](pith.md) — 
@@ -572,6 +605,8 @@
 - [plastic](plastic.md) — 
 - [plate](plate.md) — 
 - [platelet](platelet.md) — 
+- [plating](plating.root.md) — 
+- [platinum](platinum.root.md) — 
 - [platitude](platitude.root.md) — 
 - [plaudit](plaudit.root.md) — 
 - [plausibility](plausibility.md) — 
@@ -579,6 +614,7 @@
 - [play](play.md) — 
 - [playable](playable.md) — 
 - [playful](playful.md) — 
+- [playing](playing.root.md) — 
 - [plea](plea.md) — 
 - [plead](plead.md) — 
 - [pleading](pleading.md) — 
@@ -586,6 +622,7 @@
 - [please](please.root.md) — 
 - [pleasing](pleasing.md) — 
 - [pleasure](pleasure.md) — 
+- [pleat](pleat.root.md) — 
 - [pledge](pledge.root.md) — 
 - [pledged](pledged.md) — 
 - [plegia](plegia.md) — 
@@ -597,6 +634,7 @@
 - [pleuro](pleuro.md) — 
 - [plex](plex.md) — 
 - [pliant](pliant.md) — 
+- [plier](plier.root.md) — 
 - [plodding](plodding.md) — 
 - [ploid](ploid.md) — 
 - [plot](plot.md) — 
@@ -609,14 +647,18 @@
 - [plucky](plucky.root.md) — 
 - [plug](plug.md) — 
 - [plum](plum.md) — 
+- [plumaged](plumaged.root.md) — 
 - [plumb](plumb.md) — 
 - [plumbed](plumbed.md) — 
 - [plume](plume.md) — 
+- [plump](plump.root.md) — 
 - [plunder](plunder.md) — 
 - [plunk](plunk.md) — 
 - [plural](plural.md) — 
+- [plus](plus.root.md) — 
 - [plush](plush.md) — 
 - [ply](ply.md) — 
+- [plyer](plyer.root.md) — 
 - [pnea](pnea.md) — 
 - [pneumatic](pneumatic.md) — 
 - [pneumato](pneumato.md) — 
@@ -629,6 +671,7 @@
 - [poetical](poetical.md) — 
 - [poiesis](poiesis.md) — 
 - [poietic](poietic.md) — 
+- [poignance](poignance.root.md) — 
 - [poignant](poignant.md) — 
 - [poikilo](poikilo.md) — 
 - [point](point.md) — 
@@ -641,6 +684,7 @@
 - [poison](poison.md) — 
 - [poisonous](poisonous.md) — 
 - [poke](poke.md) — 
+- [poker](poker.root.md) — 
 - [polar](polar.md) — 
 - [polarise](polarise.md) — 
 - [polarograph](polarograph.md) — 
@@ -662,6 +706,7 @@
 - [pollute](pollute.root.md) — 
 - [polluted](polluted.md) — 
 - [pollution](pollution.md) — 
+- [polo](polo.root.md) — 
 - [poltroon](poltroon.md) — 
 - [poly](poly.md) — 多
 - [polyandry](polyandry.root.md) — 
@@ -676,6 +721,7 @@
 - [polyploid](polyploid.md) — 
 - [polysaccharide](polysaccharide.md) — 
 - [polysyllabic](polysyllabic.md) — 
+- [pom](pom.root.md) — 
 - [pomp](pomp.md) — 
 - [pompous](pompous.md) — 
 - [pond](pond.md) — 
@@ -688,6 +734,7 @@
 - [pop](pop.md) — 
 - [pope](pope.md) — 
 - [popish](popish.md) — 
+- [popping](popping.root.md) — 
 - [popular](popular.md) — 
 - [populate](populate.md) — 
 - [populated](populated.md) — 
@@ -712,6 +759,7 @@
 - [pos](pos.md) — 放置
 - [pose](pose.md) — 
 - [posed](posed.md) — 
+- [poser](poser.root.md) — 
 - [posit](posit.root.md) — 
 - [position](position.md) — 
 - [positive](positive.root.md) — 
@@ -736,15 +784,20 @@
 - [potential](potential.md) — 
 - [potentiate](potentiate.root.md) — 
 - [pothole](pothole.root.md) — 
+- [potion](potion.root.md) — 
 - [potter](potter.md) — 
+- [potty](potty.root.md) — 
 - [pouch](pouch.md) — 
 - [poult](poult.md) — 
 - [poultry](poultry.md) — 
 - [pound](pound.md) — 
+- [poundal](poundal.root.md) — 
+- [pounder](pounder.root.md) — 
 - [pour](pour.md) — 
 - [pouring](pouring.md) — 
 - [pout](pout.md) — 
 - [pouting](pouting.md) — 
+- [poverty](poverty.root.md) — 
 - [powder](powder.md) — 
 - [powdery](powdery.root.md) — 
 - [power](power.md) — 
@@ -785,6 +838,7 @@
 - [precision](precision.md) — 
 - [precocious](precocious.md) — 
 - [preconceive](preconceive.root.md) — 
+- [precondition](precondition.root.md) — 
 - [precook](precook.root.md) — 
 - [predator](predator.md) — 
 - [predestinarian](predestinarian.md) — 
@@ -808,11 +862,14 @@
 - [pregnant](pregnant.md) — 
 - [prehensile](prehensile.md) — 
 - [prejudge](prejudge.root.md) — 
+- [prejudice](prejudice.root.md) — 
 - [prejudiced](prejudiced.md) — 
+- [prelim](prelim.root.md) — 
 - [premature](premature.md) — 
 - [premeditate](premeditate.root.md) — 
 - [premeditated](premeditated.md) — 
 - [premier](premier.md) — 
+- [premise](premise.root.md) — 
 - [preoccupy](preoccupy.root.md) — 
 - [prepare](prepare.root.md) — 
 - [prepared](prepared.md) — 
@@ -834,9 +891,13 @@
 - [presentation](presentation.md) — 
 - [preservation](preservation.md) — 
 - [preserve](preserve.root.md) — 
+- [preserved](preserved.root.md) — 
+- [presidency](presidency.root.md) — 
 - [president](president.md) — 
 - [presidential](presidential.md) — 
 - [press](press.md) — 
+- [pressed](pressed.root.md) — 
+- [pressing](pressing.root.md) — 
 - [pressure](pressure.md) — 
 - [pressurise](pressurise.md) — 
 - [pressurize](pressurize.root.md) — 
@@ -858,6 +919,7 @@
 - [priceless](priceless.md) — 
 - [prick](prick.md) — 
 - [prickle](prickle.md) — 
+- [prickly](prickly.root.md) — 
 - [pride](pride.md) — 
 - [prideful](prideful.md) — 
 - [priest](priest.md) — 
@@ -872,6 +934,7 @@
 - [primp](primp.root.md) — 
 - [prince](prince.md) — 
 - [principal](principal.md) — 
+- [principle](principle.root.md) — 
 - [principled](principled.md) — 
 - [print](print.md) — 
 - [printable](printable.md) — 
@@ -884,6 +947,7 @@
 - [privilege](privilege.root.md) — 
 - [privileged](privileged.md) — 
 - [prize](prize.md) — 
+- [pro](pro.root.md) — 
 - [probabilistic](probabilistic.md) — 
 - [probability](probability.md) — 
 - [probable](probable.md) — 
@@ -893,10 +957,12 @@
 - [proceed](proceed.md) — 
 - [proceeding](proceeding.root.md) — 
 - [process](process.md) — 
+- [processed](processed.root.md) — 
 - [processing](processing.md) — 
 - [procession](procession.md) — 
 - [processor](processor.md) — 
 - [proclaim](proclaim.root.md) — 
+- [proclaimed](proclaimed.root.md) — 
 - [proconsul](proconsul.md) — 
 - [proct](proct.md) — 
 - [procto](procto.md) — 
@@ -960,12 +1026,15 @@
 - [pronounceable](pronounceable.md) — 
 - [proof](proof.md) — 
 - [prop](prop.md) — 
+- [propaedeutic](propaedeutic.root.md) — 
 - [propaganda](propaganda.root.md) — 
 - [propagandist](propagandist.md) — 
 - [propagate](propagate.root.md) — 
 - [propane](propane.md) — 
 - [propanol](propanol.md) — 
 - [propel](propel.root.md) — 
+- [propeller](propeller.root.md) — 
+- [propelling](propelling.root.md) — 
 - [propene](propene.md) — 
 - [proper](proper.md) — 
 - [property](property.md) — 
@@ -977,6 +1046,7 @@
 - [proportional](proportional.md) — 
 - [proportionate](proportionate.md) — 
 - [proposal](proposal.md) — 
+- [propose](propose.root.md) — 
 - [proprietary](proprietary.md) — 
 - [proprietor](proprietor.md) — 
 - [propriety](propriety.md) — 
@@ -988,6 +1058,8 @@
 - [proselyte](proselyte.root.md) — 
 - [prosper](prosper.md) — 
 - [prosperous](prosperous.md) — 
+- [prosthetic](prosthetic.root.md) — 
+- [prostrate](prostrate.root.md) — 
 - [prosy](prosy.root.md) — 
 - [protect](protect.md) — 
 - [protected](protected.md) — 
@@ -1065,16 +1137,23 @@
 - [published](published.md) — 
 - [puck](puck.md) — 
 - [puckish](puckish.md) — 
+- [pudding](pudding.root.md) — 
 - [puer](puer.md) — 
 - [puff](puff.md) — 
 - [puffer](puffer.md) — 
+- [pug](pug.root.md) — 
 - [pugil](pugil.md) — 
 - [pugnacious](pugnacious.md) — 
+- [puke](puke.root.md) — 
 - [pull](pull.md) — 
+- [puller](puller.root.md) — 
+- [pulley](pulley.root.md) — 
+- [pulling](pulling.root.md) — 
 - [pulmonary](pulmonary.md) — 
 - [pulp](pulp.md) — 
 - [pulse](pulse.md) — 
 - [pulverise](pulverise.root.md) — 
+- [pulverize](pulverize.root.md) — 
 - [pumpkin](pumpkin.md) — 
 - [pun](pun.md) — 
 - [punch](punch.md) — 
@@ -1086,7 +1165,10 @@
 - [punish](punish.md) — 
 - [punished](punished.md) — 
 - [punishing](punishing.md) — 
+- [punishment](punishment.root.md) — 
 - [punitive](punitive.md) — 
+- [punk](punk.root.md) — 
+- [punt](punt.root.md) — 
 - [puny](puny.root.md) — 
 - [pupal](pupal.md) — 
 - [puppet](puppet.md) — 
@@ -1101,6 +1183,7 @@
 - [puritanic](puritanic.md) — 
 - [puritanical](puritanical.md) — 
 - [purple](purple.md) — 
+- [purplish](purplish.root.md) — 
 - [purported](purported.md) — 
 - [purpose](purpose.md) — 
 - [purposeful](purposeful.md) — 
@@ -1110,6 +1193,7 @@
 - [purulent](purulent.md) — 
 - [purvey](purvey.md) — 
 - [push](push.md) — 
+- [pusher](pusher.root.md) — 
 - [pusillanimous](pusillanimous.md) — 
 - [puss](puss.root.md) — 
 - [pussy](pussy.md) — 
@@ -1117,6 +1201,7 @@
 - [putrescible](putrescible.md) — 
 - [putrid](putrid.md) — 
 - [putter](putter.md) — 
+- [putting](putting.root.md) — 
 - [putty](putty.md) — 
 - [puzzle](puzzle.md) — 
 - [pyelo](pyelo.root.md) — 

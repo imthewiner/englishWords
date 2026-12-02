@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@
 | downstage | adv |  | down + **stage** |
 | multistage | adj |  | multi + **stage** |
 | stagecraft | noun |  | **stage** + craft |
+| fare-stage |  |  | fare- + **stage** |
+| stage-struck |  |  | **stage-** + struck |
 
 ## 证据原文
 

@@ -34,7 +34,6 @@ abbess,dp_only,dp_residue
 abbey,dp_only,dp_residue
 abbot,dp_only,dp_zero_struct_fail_锚定门
 abbreviate,dp_only,dp_residue
-abbreviation,dp_only,dp_residue
 abbreviator,dp_only,dp_residue
 abcoulomb,dp_only,dp_residue
 abdicable,dp_only,dp_zero_struct_fail_锚定门
@@ -83,7 +82,6 @@ abjurer,etymology_junk,dp_no_usable_split
 ablactate,dp_only,dp_zero_struct_fail_锚定门
 ablate,dp_only,dp_zero_struct_fail_锚定门
 ablation,dp_only,dp_zero_struct_fail_锚定门
-ablative,dp_only,dp_zero_struct_fail_锚定门
 ablaut,dp_only,dp_residue
 ablaze,etymology_junk,dp_no_usable_split
 able,dp_only,dp_zero_no_root
@@ -355,7 +353,6 @@ achromatize,dp_only,dp_residue
 achromatous,dp_only,dp_residue
 achromic,no_etymology,empty_etymology
 achromous,dp_only,dp_residue
-achy,dp_only,dp_residue
 acicula,dp_only,dp_residue
 acicular,dp_only,dp_residue
 aciculate,no_etymology,empty_etymology
@@ -463,7 +460,6 @@ actualization,etymology_junk,dp_all_parts
 actuarial,dp_only,dp_residue
 actuary,dp_only,dp_residue
 actuate,dp_only,dp_residue
-actuation,etymology_junk,dp_no_usable_split
 actuator,etymology_junk,dp_no_usable_split
 acuate,dp_only,dp_zero_no_root
 acuity,dp_only,dp_zero_no_root
@@ -493,7 +489,7 @@ adaption,dp_only,dp_zero_struct_fail_锚定门
 adaptive,etymology_junk,dp_all_parts
 adaptor,etymology_junk,dp_all_parts
 add,dp_only,dp_residue
-addable,dp_only,dp_zero_struct_fail_整词祖先门
+addable,dp_only,dp_zero_struct_fail_锚定门
 addax,dp_only,dp_residue
 addendum,dp_only,dp_residue
 adder,dp_only,dp_zero_struct_fail_锚定门
@@ -587,7 +583,6 @@ adonis,dp_only,dp_residue
 adopter,etymology_junk,dp_all_parts
 adoptive,dp_only,dp_zero_struct_fail_锚定门
 adorability,dp_only,dp_residue
-adorable,dp_only,dp_residue
 adoration,dp_only,dp_residue
 adore,dp_only,dp_residue
 adorer,etymology_junk,dp_no_usable_split
@@ -647,7 +642,6 @@ advert,dp_only,dp_zero_no_root
 advertence,no_etymology,empty_etymology
 advertency,no_etymology,empty_etymology
 advertizement,no_etymology,empty_etymology
-advertizer,etymology_junk,dp_no_usable_split
 advertorial,dp_only,dp_residue
 advice,dp_only,dp_residue
 advisability,etymology_junk,dp_all_parts
@@ -718,7 +712,6 @@ affidavit,dp_only,dp_residue
 affiliated,no_etymology,empty_etymology
 affinal,dp_only,dp_zero_struct_fail_锚定门
 affine,dp_only,dp_zero_struct_fail_锚定门
-affinity,dp_only,dp_zero_struct_fail_锚定门
 affirmation,dp_only,dp_zero_struct_fail_锚定门
 affirmative,dp_only,dp_zero_struct_fail_锚定门
 affirmatory,no_etymology,empty_etymology
@@ -788,10 +781,8 @@ aggrandise,no_etymology,empty_etymology
 aggrandize,dp_only,dp_zero_struct_fail_锚定门
 aggravate,dp_only,dp_residue
 aggravation,dp_only,dp_residue
-aggravator,dp_only,dp_residue
 aggregate,dp_only,dp_residue
 aggregation,dp_only,dp_residue
-aggregative,dp_only,dp_residue
 aggregator,dp_only,dp_residue
 aggress,dp_only,dp_zero_struct_fail_锚定门
 aggressor,dp_only,dp_zero_struct_fail_锚定门
@@ -803,7 +794,6 @@ agio,dp_only,dp_residue
 agiotage,dp_only,dp_residue
 agitate,dp_only,dp_residue
 agitation,dp_only,dp_residue
-agitative,dp_only,dp_residue
 agitator,dp_only,dp_residue
 agitprop,dp_only,dp_residue
 aglet,dp_only,dp_zero_no_root
@@ -1074,7 +1064,6 @@ allantoid,structure_fail,无 root
 allantois,dp_only,dp_residue
 allargando,dp_only,dp_residue
 allay,dp_only,dp_zero_struct_pass
-allegation,dp_only,dp_zero_struct_fail_锚定门
 allege,dp_only,dp_residue
 allegement,dp_only,dp_zero_struct_fail_锚定门
 allegiance,dp_only,dp_residue
@@ -1102,13 +1091,10 @@ alley,dp_only,dp_zero_struct_fail_锚定门
 alleyway,structure_fail,复合型（政策：不进 words）
 allgood,no_etymology,empty_etymology
 alliaceous,dp_only,dp_residue
-alliance,dp_only,dp_residue
 allice,dp_only,dp_zero_struct_fail_锚定门
-allied,no_etymology,empty_etymology
 allies,dp_only,dp_zero_struct_fail_锚定门
 alligator,dp_only,dp_residue
 alligatorfish,structure_fail,复合型（政策：不进 words）
-allis,no_etymology,empty_etymology
 alliterate,dp_only,dp_zero_struct_fail_锚定门
 alliteration,dp_only,dp_zero_struct_fail_锚定门
 allmouth,structure_fail,复合型（政策：不进 words）
@@ -1259,7 +1245,6 @@ ambient,dp_only,dp_zero_no_root
 ambiguity,etymology_junk,dp_no_usable_split
 ambiguous,etymology_junk,dp_no_usable_split
 ambit,dp_only,dp_residue
-ambivalency,no_etymology,empty_etymology
 ambiversive,no_etymology,empty_etymology
 amble,dp_only,dp_residue
 ambler,dp_only,dp_residue
@@ -1646,20 +1631,20 @@ anile,dp_only,dp_zero_no_root
 aniline,dp_only,dp_residue
 anima,dp_only,dp_residue
 animadversion,dp_only,dp_residue
-animadvert,dp_only,dp_residue
-animal,dp_only,dp_residue
+animadvert,dp_only,dp_zero_struct_pass
+animal,dp_only,dp_zero_struct_pass
 animalculum,dp_only,dp_residue
 animalism,etymology_junk,dp_all_parts
 animalization,dp_only,dp_zero_struct_fail_锚定门
-animate,dp_only,dp_residue
+animate,dp_only,dp_zero_struct_pass
 animated,no_etymology,empty_etymology
 animating,no_etymology,empty_etymology
 animatistic,no_etymology,empty_etymology
 animatronics,dp_only,dp_residue
 anime,dp_only,dp_zero_no_root
-animism,dp_only,dp_residue
-animistic,dp_only,dp_residue
-animosity,dp_only,dp_residue
+animism,dp_only,dp_zero_struct_fail_锚定门
+animistic,dp_only,dp_zero_struct_fail_锚定门
+animosity,dp_only,dp_zero_struct_fail_锚定门
 animus,dp_only,dp_residue
 anion,dp_only,dp_zero_no_root
 anionic,etymology_junk,dp_all_parts
@@ -1691,7 +1676,6 @@ annihilate,dp_only,dp_residue
 annihilator,dp_only,dp_residue
 anniversary,dp_only,dp_residue
 annon,no_etymology,empty_etymology
-annotation,dp_only,dp_zero_struct_fail_锚定门
 annotator,dp_only,dp_zero_struct_fail_锚定门
 announce,dp_only,dp_residue
 announcer,etymology_junk,dp_no_usable_split
@@ -1715,7 +1699,6 @@ annunciator,dp_only,dp_residue
 anoa,dp_only,dp_residue
 anodal,dp_only,dp_residue
 anode,dp_only,dp_zero_no_root
-anodic,dp_only,dp_zero_struct_fail_锚定门
 anodize,etymology_junk,dp_no_usable_split
 anodyne,dp_only,dp_zero_struct_fail_锚定门
 anoestrous,no_etymology,empty_etymology
@@ -1767,7 +1750,6 @@ anteater,structure_fail,复合型（政策：不进 words）
 antebellum,dp_only,dp_zero_struct_fail_锚定门
 antecede,no_etymology,empty_etymology
 antecedence,dp_only,dp_residue
-antecedency,no_etymology,empty_etymology
 antecedent,dp_only,dp_residue
 antedate,etymology_junk,dp_all_parts
 antefix,dp_only,dp_zero_struct_fail_锚定门
@@ -1788,7 +1770,7 @@ anther,dp_only,dp_residue
 antheridial,dp_only,dp_residue
 antheridiophore,no_etymology,empty_etymology
 antherozoid,dp_only,dp_residue
-anthesis,dp_only,dp_residue
+anthesis,dp_only,dp_zero_struct_fail_锚定门
 anthophyllite,no_etymology,empty_etymology
 anthozoan,no_morpheme,compose
 anthracitic,dp_only,dp_zero_struct_fail_锚定门
@@ -1859,7 +1841,7 @@ antisepsis,etymology_junk,dp_no_usable_split
 antistrophe,dp_only,dp_residue
 antistrophic,dp_only,dp_residue
 antitank,etymology_junk,dp_all_parts
-antithesis,dp_only,dp_residue
+antithesis,dp_only,dp_zero_struct_fail_锚定门
 antithetic,dp_only,dp_residue
 antithetical,dp_only,dp_zero_struct_fail_锚定门
 antitoxic,dp_only,dp_zero_struct_pass
@@ -1900,7 +1882,6 @@ apanage,dp_only,dp_residue
 apar,no_etymology,empty_etymology
 apart,dp_only,dp_zero_struct_fail_锚定门
 apartheid,dp_only,dp_residue
-apartment,publishable,compose
 apathetic,etymology_junk,dp_no_usable_split
 apathetically,etymology_junk,dp_no_usable_split
 apatite,dp_only,dp_residue
@@ -2001,7 +1982,6 @@ aposiopesis,dp_only,dp_residue
 aposiopetic,no_etymology,empty_etymology
 apostasy,dp_only,dp_residue
 apostate,dp_only,dp_zero_struct_fail_锚定门
-apostatize,etymology_junk,dp_no_usable_split
 apostle,dp_only,dp_residue
 apostolic,dp_only,dp_residue
 apostolical,no_etymology,empty_etymology
@@ -2045,7 +2025,6 @@ apperception,dp_only,dp_residue
 apperceptive,dp_only,dp_zero_struct_fail_锚定门
 appertain,dp_only,dp_residue
 appetence,dp_only,dp_zero_struct_fail_锚定门
-appetency,no_etymology,empty_etymology
 appetent,dp_only,dp_zero_struct_fail_锚定门
 appetiser,no_etymology,empty_etymology
 appetising,no_etymology,empty_etymology
@@ -2069,7 +2048,6 @@ applicator,dp_only,dp_residue
 applicatory,dp_only,dp_residue
 applied,no_etymology,empty_etymology
 applique,dp_only,dp_residue
-apply,etymology_junk,dp_all_parts
 appoggiatura,dp_only,dp_residue
 appoint,dp_only,dp_zero_struct_fail_整词祖先门
 appointee,dp_only,dp_zero_struct_fail_锚定门
@@ -2216,7 +2194,6 @@ archegonial,dp_only,dp_residue
 archegoniate,no_etymology,empty_etymology
 archenteron,dp_only,dp_zero_struct_fail_锚定门
 archeobacteria,no_etymology,empty_etymology
-archeological,dp_only,dp_zero_struct_fail_锚定门
 archeopteryx,dp_only,dp_residue
 archepiscopal,dp_only,dp_residue
 archer,dp_only,dp_zero_struct_fail_锚定门
@@ -2240,7 +2217,6 @@ architeuthis,dp_only,dp_residue
 architrave,dp_only,dp_zero_struct_fail_锚定门
 archival,dp_only,dp_residue
 archive,dp_only,dp_zero_struct_fail_锚定门
-archivist,etymology_junk,dp_no_usable_split
 archosaur,dp_only,dp_residue
 archosaurian,no_morpheme,compose
 archway,dp_only,compound_policy
@@ -2356,7 +2332,6 @@ aromatise,no_etymology,empty_etymology
 aromatize,no_etymology,empty_etymology
 around-the-clock,no_etymology,empty_etymology
 arousal,etymology_junk,dp_no_usable_split
-arouser,dp_only,dp_residue
 arpeggio,dp_only,dp_residue
 arpent,dp_only,dp_zero_struct_fail_锚定门
 arquebus,no_etymology,empty_etymology
@@ -2536,7 +2511,6 @@ assault,dp_only,dp_residue
 assay,dp_only,dp_zero_struct_fail_锚定门
 assegai,dp_only,dp_residue
 assemble,dp_only,dp_zero_struct_fail_锚定门
-assembly,dp_only,dp_residue
 assent,dp_only,dp_zero_struct_fail_锚定门
 assentient,no_etymology,empty_etymology
 assert,dp_only,dp_residue
@@ -2717,7 +2691,6 @@ attendance,dp_only,dp_zero_struct_fail_锚定门
 attention,dp_only,dp_zero_struct_fail_锚定门
 attentive,dp_only,dp_zero_struct_fail_锚定门
 attenuate,dp_only,dp_residue
-attenuation,dp_only,dp_residue
 attenuator,dp_only,dp_residue
 attest,dp_only,dp_zero_struct_fail_锚定门
 attestant,no_etymology,empty_etymology
@@ -2794,7 +2767,6 @@ auscultatory,dp_only,dp_residue
 auspex,no_etymology,empty_etymology
 auspicate,dp_only,dp_residue
 auspice,dp_only,dp_residue
-auspicious,dp_only,dp_residue
 auspiciousness,etymology_junk,dp_all_parts
 austenite,no_morpheme,compose
 austenitic,dp_only,dp_residue
@@ -2860,7 +2832,6 @@ autosomal,dp_only,dp_residue
 autotelic,dp_only,dp_residue
 autotelism,no_etymology,empty_etymology
 autotypic,dp_only,dp_zero_struct_fail_锚定门
-autotypy,no_etymology,empty_etymology
 autumn,dp_only,dp_residue
 auxesis,dp_only,dp_residue
 auxetic,dp_only,dp_residue
@@ -2881,7 +2852,6 @@ avatar,etymology_junk,dp_no_usable_split
 avellan,no_etymology,empty_etymology
 avellane,dp_only,dp_residue
 avenge,dp_only,dp_residue
-avenger,dp_only,dp_residue
 avens,dp_only,dp_residue
 aventail,dp_only,dp_residue
 aventurine,dp_only,dp_residue
@@ -3002,7 +2972,6 @@ baboo,no_etymology,empty_etymology
 baboon,dp_only,dp_residue
 babu,dp_only,dp_residue
 babushka,dp_only,dp_residue
-baby,dp_only,dp_residue
 babyminder,no_etymology,empty_etymology
 babysitter,structure_fail,复合型（政策：不进 words）
 babysitting,dp_only,compound_policy
@@ -3013,7 +2982,7 @@ baccarat,dp_only,dp_residue
 baccate,dp_only,dp_residue
 bacchanal,dp_only,dp_residue
 bacchanalia,dp_only,dp_residue
-bacchanalian,dp_only,dp_residue
+bacchanalian,dp_only,dp_zero_struct_fail_锚定门
 bacchant,dp_only,dp_residue
 bacchante,no_etymology,empty_etymology
 bacchic,dp_only,dp_residue
@@ -3071,7 +3040,6 @@ backside,dp_only,compound_policy
 backslap,structure_fail,复合型（政策：不进 words）
 backslapper,dp_only,dp_zero_struct_fail_锚定门
 backslide,structure_fail,复合型（政策：不进 words）
-backslider,dp_only,dp_residue
 backspace,structure_fail,复合型（政策：不进 words）
 backspacer,dp_only,dp_residue
 backspin,structure_fail,复合型（政策：不进 words）
@@ -3488,10 +3456,8 @@ baton,dp_only,dp_residue
 batrachian,dp_only,dp_residue
 batrachomyomachia,no_etymology,empty_etymology
 bats,dp_only,dp_residue
-batsman,structure_fail,复合型（政策：不进 words）
 battalion,dp_only,dp_residue
 batten,dp_only,dp_zero_struct_fail_锚定门
-batter,dp_only,dp_zero_struct_fail_锚定门
 battercake,structure_fail,复合型（政策：不进 words）
 battery,dp_only,dp_zero_struct_fail_锚定门
 battle,dp_only,dp_zero_struct_pass
@@ -3711,7 +3677,6 @@ bellicose,dp_only,dp_residue
 bellicosity,dp_only,dp_residue
 bellied,no_etymology,empty_etymology
 belligerence,dp_only,dp_residue
-belligerency,no_etymology,empty_etymology
 belligerent,dp_only,dp_residue
 bellman,publishable,compose
 bellow,dp_only,dp_zero_struct_fail_锚定门
@@ -3813,7 +3778,6 @@ berth,dp_only,dp_residue
 beryl,dp_only,dp_residue
 beryllium,dp_only,dp_residue
 beset,dp_only,dp_zero_struct_fail_整词祖先门
-besieger,dp_only,dp_residue
 besom,dp_only,dp_residue
 besotted,etymology_junk,dp_no_usable_split
 bespoke,dp_only,dp_zero_struct_fail_锚定门
@@ -3871,7 +3835,6 @@ bibliographical,no_etymology,empty_etymology
 bibliolatrous,dp_only,dp_residue
 bibliophilic,structure_fail,无 root
 bibliopole,dp_only,dp_zero_struct_fail_锚定门
-bibliopolic,dp_only,dp_residue
 bibliothec,dp_only,dp_residue
 bibliothecal,dp_only,dp_residue
 bibliothecarial,dp_only,dp_residue
@@ -3898,7 +3861,7 @@ bicuspid,dp_only,dp_zero_struct_fail_锚定门
 bicycle-built-for-two,no_etymology,empty_etymology
 bicyclic,dp_only,dp_zero_struct_fail_锚定门
 bid,dp_only,dp_residue
-biddable,dp_only,dp_residue
+biddable,dp_only,dp_zero_struct_fail_整词祖先门
 biddy,dp_only,dp_residue
 bide,dp_only,dp_residue
 bidentate,dp_only,dp_zero_struct_fail_锚定门
@@ -3943,7 +3906,6 @@ bile,dp_only,dp_zero_no_root
 bilestone,structure_fail,复合型（政策：不进 words）
 bilge,dp_only,dp_residue
 bilgewater,structure_fail,复合型（政策：不进 words）
-bilgy,etymology_junk,dp_no_usable_split
 bilharzia,dp_only,dp_residue
 bilharziasis,no_morpheme,compose
 biliary,dp_only,dp_zero_no_root
@@ -4522,7 +4484,6 @@ bongo,dp_only,dp_residue
 bonheur,no_etymology,empty_etymology
 bonhomie,dp_only,dp_residue
 boniface,dp_only,dp_residue
-boniness,etymology_junk,dp_no_usable_split
 bonito,dp_only,dp_residue
 bonk,dp_only,dp_residue
 bonkers,dp_only,dp_residue
@@ -4590,7 +4551,6 @@ bootie,no_etymology,empty_etymology
 bootjack,structure_fail,复合型（政策：不进 words）
 bootlace,structure_fail,复合型（政策：不进 words）
 bootleg,structure_fail,复合型（政策：不进 words）
-bootlegger,dp_only,dp_residue
 bootless,dp_only,dp_zero_struct_fail_整词祖先门
 bootlick,structure_fail,复合型（政策：不进 words）
 bootlicker,structure_fail,复合型（政策：不进 words）
@@ -4600,7 +4560,6 @@ booty,dp_only,dp_zero_struct_fail_锚定门
 booyong,no_etymology,empty_etymology
 booze,dp_only,dp_residue
 boozing,no_etymology,empty_etymology
-boozy,etymology_junk,dp_no_usable_split
 bop,dp_only,dp_residue
 bopeep,no_etymology,empty_etymology
 boracic,dp_only,dp_residue
@@ -4690,7 +4649,6 @@ boulevard,dp_only,dp_residue
 boulle,dp_only,dp_residue
 bounce,dp_only,dp_residue
 bouncer,etymology_junk,dp_no_usable_split
-bouncy,etymology_junk,dp_no_usable_split
 bound,dp_only,dp_residue
 bounteous,dp_only,dp_residue
 bountied,no_etymology,empty_etymology
@@ -4797,7 +4755,6 @@ braise,dp_only,dp_zero_struct_fail_锚定门
 brake,dp_only,dp_zero_struct_fail_锚定门
 braky,dp_only,dp_residue
 bramble,dp_only,dp_residue
-brambly,etymology_junk,dp_no_usable_split
 bran,dp_only,dp_residue
 branch,dp_only,dp_residue
 branchia,dp_only,dp_zero_struct_fail_锚定门
@@ -4970,7 +4927,6 @@ bristle,dp_only,dp_residue
 bristlegrass,structure_fail,复合型（政策：不进 words）
 bristletail,structure_fail,复合型（政策：不进 words）
 bristliness,dp_only,dp_residue
-bristly,dp_only,dp_residue
 brit,dp_only,dp_residue
 britches,dp_only,dp_residue
 britt,no_etymology,empty_etymology
@@ -5007,7 +4963,6 @@ brogan,dp_only,dp_residue
 brogue,dp_only,dp_residue
 broider,no_etymology,empty_etymology
 broil,dp_only,dp_residue
-broiler,publishable,compose
 broiling,dp_only,dp_zero_struct_fail_整词祖先门
 broke,dp_only,dp_residue
 broken,dp_only,dp_residue
@@ -5036,7 +4991,6 @@ broncobuster,structure_fail,复合型（政策：不进 words）
 brontosaur,no_etymology,empty_etymology
 brontosaurus,structure_fail,无 root
 bronze,dp_only,dp_residue
-bronzy,dp_only,dp_residue
 brooch,dp_only,dp_residue
 brood,dp_only,dp_residue
 brooding,no_etymology,empty_etymology
@@ -5099,7 +5053,6 @@ bubble,dp_only,dp_residue
 bubblejet,dp_only,dp_zero_struct_fail_整词祖先门
 bubbler,etymology_junk,dp_no_usable_split
 bubbliness,etymology_junk,dp_no_usable_split
-bubbly,etymology_junk,dp_no_usable_split
 bubo,dp_only,dp_residue
 bubonic,dp_only,dp_residue
 buccal,structure_fail,无 root
@@ -5516,7 +5469,6 @@ caftan,no_etymology,empty_etymology
 cage,dp_only,dp_residue
 cagily,dp_only,dp_residue
 cagoule,dp_only,dp_residue
-cagy,no_etymology,empty_etymology
 cahoot,dp_only,dp_residue
 caiman,dp_only,dp_residue
 caimitillo,no_etymology,empty_etymology
@@ -5589,7 +5541,6 @@ calf,dp_only,dp_residue
 calfskin,structure_fail,复合型（政策：不进 words）
 caliber,dp_only,dp_residue
 calibrate,etymology_junk,dp_no_usable_split
-calibration,etymology_junk,dp_no_usable_split
 calibre,no_etymology,empty_etymology
 caliche,dp_only,dp_residue
 calico,dp_only,dp_residue
@@ -5805,7 +5756,6 @@ canoeist,etymology_junk,dp_no_usable_split
 canola,dp_only,dp_zero_struct_fail_整词祖先门
 canon,dp_only,dp_zero_struct_pass
 canonic,dp_only,dp_zero_struct_fail_锚定门
-canonization,etymology_junk,dp_all_parts
 canonize,dp_only,dp_zero_struct_pass
 canoodle,dp_only,dp_residue
 canopied,dp_only,dp_residue
@@ -6047,7 +5997,6 @@ carotin,no_etymology,empty_etymology
 carousal,dp_only,dp_residue
 carouse,dp_only,dp_residue
 carousel,dp_only,dp_residue
-carouser,dp_only,dp_residue
 carp,dp_only,dp_residue
 carpal,dp_only,dp_residue
 carpel,dp_only,dp_zero_struct_fail_锚定门
@@ -6059,7 +6008,6 @@ carpetbag,structure_fail,复合型（政策：不进 words）
 carpetbagger,dp_only,dp_zero_struct_fail_锚定门
 carpetbagging,no_etymology,empty_etymology
 carport,structure_fail,复合型（政策：不进 words）
-carposporic,dp_only,dp_residue
 carpus,dp_only,dp_residue
 carrack,dp_only,dp_zero_struct_fail_锚定门
 carrageen,dp_only,dp_zero_struct_fail_锚定门
@@ -6109,7 +6057,6 @@ carunculous,no_etymology,empty_etymology
 carve,dp_only,dp_residue
 carvedilol,dp_only,dp_residue
 carvel-built,no_etymology,empty_etymology
-carven,dp_only,dp_zero_struct_fail_锚定门
 carver,dp_only,dp_residue
 caryatid,dp_only,dp_residue
 caryophyllaceous,dp_only,dp_residue
@@ -6255,7 +6202,6 @@ categorem,no_etymology,empty_etymology
 categorematic,dp_only,dp_residue
 categoreme,no_etymology,empty_etymology
 categorically,no_morpheme,compose
-categorization,etymology_junk,dp_no_usable_split
 category,dp_only,dp_zero_struct_pass
 catena,dp_only,dp_residue
 catenary,dp_only,dp_residue
@@ -6296,7 +6242,6 @@ catsup,no_etymology,empty_etymology
 cattail,structure_fail,复合型（政策：不进 words）
 cattalo,dp_only,dp_residue
 cattie,no_etymology,empty_etymology
-cattiness,etymology_junk,dp_all_parts
 cattle,dp_only,dp_residue
 cattleman,structure_fail,复合型（政策：不进 words）
 cattleya,dp_only,dp_residue
@@ -6454,7 +6399,6 @@ centimeter,no_etymology,empty_etymology
 centimo,dp_only,dp_residue
 centipede,structure_fail,无 root
 centner,dp_only,dp_zero_struct_fail_锚定门
-centralisation,dp_only,dp_zero_struct_fail_锚定门
 centralism,etymology_junk,dp_all_parts
 centralist,etymology_junk,dp_all_parts
 centrarchid,no_etymology,empty_etymology
@@ -6516,7 +6460,6 @@ cero,dp_only,dp_residue
 cert,no_etymology,empty_etymology
 certain,dp_only,dp_residue
 certainty,dp_only,dp_zero_struct_fail_锚定门
-certifiable,dp_only,dp_residue
 certificate,dp_only,dp_residue
 certificatory,no_etymology,empty_etymology
 certify,dp_only,dp_residue
@@ -6537,7 +6480,6 @@ cesarian,no_etymology,empty_etymology
 cesium,no_etymology,empty_etymology
 cespitose,dp_only,dp_residue
 cessation,dp_only,dp_residue
-cession,dp_only,dp_residue
 cesspit,dp_only,dp_residue
 cesspool,dp_only,compound_policy
 cestode,dp_only,dp_residue
@@ -6630,7 +6572,6 @@ chancery,dp_only,dp_zero_struct_fail_锚定门
 chancre,dp_only,dp_residue
 chancroid,etymology_junk,dp_no_usable_split
 chancrous,dp_only,dp_residue
-chancy,dp_only,dp_residue
 chandelier,dp_only,dp_residue
 chandelle,dp_only,dp_residue
 chandler,dp_only,dp_residue
@@ -6771,7 +6712,6 @@ cheesecloth,structure_fail,复合型（政策：不进 words）
 cheeseflower,no_etymology,empty_etymology
 cheesemonger,structure_fail,复合型（政策：不进 words）
 cheeseparing,no_etymology,empty_etymology
-cheesy,dp_only,dp_residue
 cheetah,dp_only,dp_residue
 cheewink,no_etymology,empty_etymology
 chef,dp_only,dp_residue
@@ -6780,7 +6720,6 @@ cheilitis,dp_only,dp_residue
 cheilosis,dp_only,dp_zero_struct_fail_锚定门
 chela,dp_only,dp_residue
 chelate,etymology_junk,dp_no_usable_split
-chelation,etymology_junk,dp_no_usable_split
 chelicera,dp_only,dp_residue
 cheliceral,dp_only,dp_residue
 chelicerate,no_etymology,empty_etymology
@@ -7002,7 +6941,6 @@ chokedamp,structure_fail,复合型（政策：不进 words）
 chokehold,dp_only,compound_policy
 chokepoint,structure_fail,复合型（政策：不进 words）
 choker,etymology_junk,dp_no_usable_split
-choky,dp_only,dp_residue
 cholangitis,dp_only,dp_residue
 cholecystectomy,etymology_junk,dp_all_parts
 choler,dp_only,dp_residue
@@ -7018,7 +6956,6 @@ chondrichthian,no_etymology,empty_etymology
 chondriosome,dp_only,dp_residue
 choo-choo,dp_only,dp_residue
 choose,dp_only,dp_residue
-choosy,etymology_junk,dp_no_usable_split
 chop,dp_only,dp_residue
 chopfallen,no_etymology,empty_etymology
 chophouse,structure_fail,复合型（政策：不进 words）
@@ -7341,7 +7278,6 @@ clean,dp_only,dp_residue
 cleaning,no_etymology,empty_etymology
 cleanliness,etymology_junk,dp_no_usable_split
 cleanse,dp_only,dp_residue
-cleanser,dp_only,dp_zero_struct_fail_锚定门
 cleanup,dp_only,dp_residue
 clear,dp_only,dp_residue
 clearheaded,structure_fail,复合型（政策：不进 words）
@@ -7779,7 +7715,6 @@ coil,dp_only,dp_residue
 coin,dp_only,dp_zero_no_root
 coin-operated,no_etymology,empty_etymology
 coincide,dp_only,dp_zero_struct_fail_锚定门
-coincidence,dp_only,dp_residue
 coincident,dp_only,dp_zero_struct_fail_锚定门
 coir,dp_only,dp_residue
 coital,dp_only,dp_residue
@@ -7860,7 +7795,6 @@ colonial,etymology_junk,dp_all_parts
 colonialism,etymology_junk,dp_all_parts
 colonic,dp_only,dp_zero_struct_fail_整词祖先门
 colonisation,no_etymology,empty_etymology
-coloniser,dp_only,dp_residue
 colonist,etymology_junk,dp_all_parts
 colonize,etymology_junk,dp_all_parts
 colonnade,etymology_junk,dp_no_usable_split
@@ -8024,14 +7958,11 @@ companionability,no_etymology,empty_etymology
 companionway,structure_fail,复合型（政策：不进 words）
 company,dp_only,dp_zero_struct_fail_锚定门
 comparability,no_etymology,empty_etymology
-comparable,dp_only,dp_zero_struct_fail_锚定门
 comparative,dp_only,dp_zero_struct_fail_锚定门
 compare,dp_only,dp_zero_struct_fail_锚定门
 comparison,dp_only,dp_residue
 compart,no_etymology,empty_etymology
 compartment,dp_only,dp_zero_struct_fail_锚定门
-compartmentalisation,etymology_junk,dp_all_parts
-compartmentalization,etymology_junk,dp_all_parts
 compass,dp_only,dp_zero_struct_fail_整词祖先门
 compatibility,dp_only,dp_zero_struct_fail_锚定门
 compatible,dp_only,dp_zero_struct_fail_锚定门
@@ -8096,7 +8027,6 @@ compressed,no_etymology,empty_etymology
 compression,dp_only,dp_zero_struct_fail_锚定门
 comprise,dp_only,dp_residue
 compromise,dp_only,dp_zero_struct_fail_整词祖先门
-compromiser,dp_only,dp_residue
 compsognathus,no_etymology,empty_etymology
 comptroller,dp_only,dp_residue
 compulsion,dp_only,dp_zero_struct_fail_锚定门
@@ -8171,14 +8101,12 @@ concupiscence,dp_only,dp_residue
 concupiscent,dp_only,dp_residue
 concur,etymology_junk,dp_no_usable_split
 concurrence,dp_only,dp_residue
-concurrency,no_etymology,empty_etymology
 concurrent,dp_only,dp_zero_struct_fail_锚定门
 concuss,dp_only,dp_zero_struct_fail_锚定门
 condemn,dp_only,dp_residue
 condemnation,dp_only,dp_zero_struct_fail_锚定门
 condemnatory,dp_only,dp_zero_struct_pass
 condensate,dp_only,dp_residue
-condensation,dp_only,dp_residue
 condense,dp_only,dp_zero_struct_fail_锚定门
 condenser,etymology_junk,dp_no_usable_split
 condescend,dp_only,dp_zero_struct_fail_整词祖先门
@@ -8231,7 +8159,6 @@ confide,dp_only,dp_residue
 confidence,dp_only,dp_residue
 confident,dp_only,dp_residue
 confidential,dp_only,dp_zero_struct_fail_锚定门
-configuration,dp_only,dp_residue
 configure,dp_only,dp_zero_struct_fail_锚定门
 confine,dp_only,dp_zero_struct_fail_锚定门
 confirm,dp_only,dp_zero_struct_fail_整词祖先门
@@ -8254,7 +8181,6 @@ conformism,no_etymology,empty_etymology
 confound,dp_only,dp_zero_struct_fail_整词祖先门
 confrere,dp_only,dp_residue
 confront,dp_only,dp_zero_struct_fail_整词祖先门
-confusable,dp_only,dp_residue
 confuse,dp_only,dp_zero_struct_fail_锚定门
 confusing,dp_only,dp_residue
 confusion,dp_only,dp_residue
@@ -8282,7 +8208,6 @@ congo,dp_only,dp_residue
 congou,dp_only,dp_residue
 congregant,no_etymology,empty_etymology
 congregate,dp_only,dp_residue
-congregation,dp_only,dp_residue
 congruence,dp_only,dp_residue
 congruent,dp_only,dp_residue
 congruity,dp_only,dp_residue
@@ -8305,9 +8230,7 @@ conjunctive,dp_only,dp_residue
 conjuncture,dp_only,dp_zero_struct_fail_锚定门
 conjuration,dp_only,dp_residue
 conjure,dp_only,dp_residue
-conjurer,dp_only,dp_residue
 conjuror,no_etymology,empty_etymology
-conjury,no_etymology,empty_etymology
 conk,dp_only,dp_residue
 conker,dp_only,dp_residue
 conn,dp_only,dp_residue
@@ -8395,7 +8318,6 @@ constellation,dp_only,dp_residue
 consternate,no_etymology,empty_etymology
 consternation,dp_only,dp_zero_struct_fail_锚定门
 constipate,dp_only,dp_residue
-constipation,dp_only,dp_residue
 constituency,dp_only,dp_residue
 constituent,dp_only,dp_residue
 constitute,dp_only,dp_residue
@@ -8466,7 +8388,6 @@ contextualism,etymology_junk,dp_all_parts
 contiguity,dp_only,dp_residue
 contiguous,dp_only,dp_residue
 continence,dp_only,dp_zero_struct_fail_锚定门
-continency,no_etymology,empty_etymology
 continent,dp_only,dp_zero_struct_fail_锚定门
 contingence,dp_only,dp_zero_struct_fail_锚定门
 contingency,dp_only,dp_zero_struct_fail_锚定门
@@ -8537,7 +8458,6 @@ convention,dp_only,dp_zero_struct_fail_锚定门
 conventionalism,etymology_junk,dp_all_parts
 conventual,dp_only,dp_zero_struct_fail_锚定门
 converge,dp_only,dp_residue
-convergency,no_etymology,empty_etymology
 convergent,no_etymology,empty_etymology
 conversance,no_etymology,empty_etymology
 converse,dp_only,dp_zero_struct_fail_锚定门
@@ -8554,7 +8474,6 @@ conveyor,dp_only,dp_zero_struct_fail_整词祖先门
 convict,dp_only,dp_residue
 convictfish,no_etymology,empty_etymology
 convince,dp_only,dp_residue
-convincible,dp_only,dp_residue
 convivial,dp_only,dp_zero_struct_fail_锚定门
 convocation,dp_only,dp_zero_struct_fail_锚定门
 convoke,dp_only,dp_residue
@@ -9091,7 +9010,6 @@ creak,dp_only,dp_residue
 creakily,dp_only,dp_residue
 cream,dp_only,dp_residue
 creamcups,structure_fail,复合型（政策：不进 words）
-creaminess,etymology_junk,dp_no_usable_split
 crease,dp_only,dp_residue
 creashak,no_etymology,empty_etymology
 create,dp_only,dp_residue
@@ -9138,7 +9056,6 @@ crenelle,no_etymology,empty_etymology
 crenulate,no_etymology,empty_etymology
 crenulated,no_etymology,empty_etymology
 creole,dp_only,dp_residue
-creolize,etymology_junk,dp_no_usable_split
 creosol,dp_only,dp_residue
 creosote,dp_only,dp_residue
 crepe,dp_only,dp_residue
@@ -9180,7 +9097,6 @@ cringle,no_etymology,empty_etymology
 crinion,no_etymology,empty_etymology
 crinkle,dp_only,dp_residue
 crinkleroot,structure_fail,复合型（政策：不进 words）
-crinkly,etymology_junk,dp_no_usable_split
 crinoid,dp_only,dp_residue
 crinoline,dp_only,dp_residue
 criollo,dp_only,dp_residue
@@ -9336,7 +9252,6 @@ cryptocoryne,no_etymology,empty_etymology
 cryptogam,dp_only,dp_zero_struct_fail_锚定门
 cryptographic,dp_only,dp_zero_struct_fail_锚定门
 cryptographical,no_etymology,empty_etymology
-cryptological,dp_only,dp_zero_struct_fail_锚定门
 cryptomonad,dp_only,dp_zero_struct_fail_锚定门
 cryptorchidy,no_etymology,empty_etymology
 cryptorchism,dp_only,dp_residue
@@ -9371,7 +9286,6 @@ cud,dp_only,dp_residue
 cudbear,dp_only,dp_zero_struct_fail_锚定门
 cuddle,dp_only,dp_residue
 cuddling,no_etymology,empty_etymology
-cuddly,etymology_junk,dp_no_usable_split
 cuddy,dp_only,dp_residue
 cudgel,dp_only,dp_zero_struct_fail_锚定门
 cudweed,structure_fail,复合型（政策：不进 words）
@@ -9419,7 +9333,6 @@ cummerbund,dp_only,dp_residue
 cummings,dp_only,dp_residue
 cumquat,no_etymology,empty_etymology
 cumulate,dp_only,dp_residue
-cumulative,dp_only,dp_residue
 cumuliform,dp_only,dp_residue
 cumulonimbus,dp_only,dp_residue
 cumulous,no_etymology,empty_etymology
@@ -9516,7 +9429,6 @@ curve,dp_only,dp_residue
 curved,no_etymology,empty_etymology
 curvet,dp_only,dp_residue
 curvilineal,no_etymology,empty_etymology
-curvy,dp_only,dp_residue
 cuscus,dp_only,dp_residue
 cush-cush,no_etymology,empty_etymology
 cushat,dp_only,dp_residue
@@ -9731,7 +9643,6 @@ dalmatian,dp_only,dp_residue
 dalo,no_etymology,empty_etymology
 dam,dp_only,dp_residue
 damage,dp_only,dp_zero_struct_fail_整词祖先门
-damaging,dp_only,dp_residue
 damar,dp_only,dp_zero_struct_fail_锚定门
 damascene,dp_only,dp_residue
 damask,dp_only,dp_zero_struct_fail_锚定门
@@ -9919,7 +9830,6 @@ debunk,dp_only,dp_zero_struct_pass
 debutante,dp_only,dp_residue
 dec,dp_only,dp_residue
 decadence,dp_only,dp_residue
-decadency,no_etymology,empty_etymology
 decadent,dp_only,dp_zero_struct_fail_锚定门
 decaf,dp_only,dp_residue
 decaffeinate,etymology_junk,dp_no_usable_split
@@ -9969,11 +9879,9 @@ deck,dp_only,dp_residue
 decker,etymology_junk,dp_all_parts
 deckhand,structure_fail,复合型（政策：不进 words）
 deckle,dp_only,dp_zero_struct_fail_锚定门
-deckled,dp_only,dp_residue
 declaim,dp_only,dp_zero_struct_fail_锚定门
 declamation,dp_only,dp_zero_struct_fail_锚定门
 declamatory,dp_only,dp_zero_struct_fail_锚定门
-declaration,dp_only,dp_zero_struct_fail_锚定门
 declarative,dp_only,dp_zero_struct_fail_锚定门
 declassify,dp_only,dp_zero_struct_fail_锚定门
 declaw,dp_only,dp_zero_struct_fail_锚定门
@@ -10189,7 +10097,6 @@ delimit,dp_only,dp_zero_struct_fail_整词祖先门
 delimitate,dp_only,dp_zero_struct_fail_整词祖先门
 delimitation,dp_only,dp_zero_struct_fail_锚定门
 delineate,dp_only,dp_zero_struct_fail_整词祖先门
-delineative,dp_only,dp_zero_struct_fail_锚定门
 delinquency,dp_only,dp_residue
 delinquent,dp_only,dp_residue
 deliquesce,dp_only,dp_residue
@@ -10263,11 +10170,9 @@ demonstrable,dp_only,dp_residue
 demonstrably,etymology_junk,dp_no_usable_split
 demonstrate,dp_only,dp_residue
 demonstration,dp_only,dp_residue
-demonstrative,dp_only,dp_residue
 demonstrator,etymology_junk,dp_no_usable_split
 demoralisation,no_etymology,empty_etymology
 demoralise,no_etymology,empty_etymology
-demoralization,etymology_junk,dp_all_parts
 demoralize,dp_only,dp_zero_struct_fail_锚定门
 demote,dp_only,dp_residue
 demotic,dp_only,dp_zero_struct_fail_锚定门
@@ -10338,7 +10243,6 @@ depict,dp_only,dp_residue
 depilate,dp_only,dp_residue
 depilation,etymology_junk,dp_no_usable_split
 depilatory,dp_only,dp_residue
-depletable,dp_only,dp_residue
 deplete,dp_only,dp_residue
 depletion,dp_only,dp_residue
 deplorable,dp_only,dp_residue
@@ -10351,7 +10255,6 @@ depolarization,etymology_junk,dp_all_parts
 depolarize,dp_only,dp_zero_struct_fail_锚定门
 depone,etymology_junk,dp_no_usable_split
 deponent,dp_only,dp_residue
-depopulation,dp_only,dp_zero_struct_fail_锚定门
 deport,dp_only,dp_zero_struct_fail_锚定门
 depose,dp_only,dp_zero_struct_fail_锚定门
 deposer,dp_only,dp_zero_struct_fail_锚定门
@@ -10366,7 +10269,6 @@ depravity,no_etymology,empty_etymology
 deprecate,dp_only,dp_residue
 deprecation,dp_only,dp_residue
 deprecative,dp_only,dp_residue
-deprecatory,etymology_junk,dp_no_usable_split
 depreciate,dp_only,dp_residue
 depreciation,dp_only,dp_residue
 depredation,dp_only,dp_residue
@@ -10376,7 +10278,6 @@ deprive,dp_only,dp_residue
 depth,dp_only,dp_residue
 deputation,dp_only,dp_zero_struct_fail_锚定门
 depute,dp_only,dp_residue
-deputize,etymology_junk,dp_all_parts
 deputy,dp_only,dp_zero_struct_pass
 deracinate,dp_only,dp_residue
 derailment,dp_only,dp_zero_struct_fail_锚定门
@@ -10431,9 +10332,7 @@ descriptive,dp_only,dp_zero_struct_fail_锚定门
 descriptor,dp_only,dp_zero_struct_fail_锚定门
 descry,dp_only,dp_residue
 desecrate,dp_only,dp_residue
-desecration,dp_only,dp_residue
 desegrated,no_etymology,empty_etymology
-desensitisation,dp_only,dp_zero_struct_fail_锚定门
 desert,dp_only,dp_residue
 deserve,dp_only,dp_zero_struct_fail_锚定门
 desex,dp_only,dp_zero_no_root
@@ -10534,7 +10433,6 @@ detrimental,dp_only,dp_zero_struct_fail_锚定门
 detrition,no_etymology,empty_etymology
 detritus,dp_only,dp_residue
 deuce,dp_only,dp_residue
-deuced,dp_only,dp_residue
 deuteranopia,dp_only,dp_residue
 deuteranopic,dp_only,dp_residue
 deuterium,dp_only,dp_residue
@@ -10547,7 +10445,6 @@ devastation,dp_only,dp_zero_struct_fail_锚定门
 devein,dp_only,dp_zero_struct_fail_锚定门
 develop,dp_only,dp_residue
 developer,dp_only,dp_zero_struct_fail_锚定门
-development,publishable,compose
 deviance,etymology_junk,dp_no_usable_split
 deviant,dp_only,dp_residue
 deviate,dp_only,dp_residue
@@ -10619,7 +10516,6 @@ diagnosis,dp_only,dp_residue
 diagnostic,dp_only,dp_zero_struct_fail_锚定门
 diagnostician,etymology_junk,dp_all_parts
 diagonal,dp_only,dp_zero_struct_fail_锚定门
-diagonalizable,dp_only,dp_residue
 diagram,dp_only,dp_zero_struct_fail_锚定门
 diagrammatic,etymology_junk,dp_all_parts
 diagrammatical,no_etymology,empty_etymology
@@ -10669,7 +10565,7 @@ diastema,dp_only,dp_residue
 diastole,dp_only,dp_residue
 diastolic,dp_only,dp_residue
 diastrophism,no_etymology,empty_etymology
-diathesis,dp_only,dp_residue
+diathesis,dp_only,dp_zero_struct_pass
 diatonic,dp_only,dp_zero_struct_fail_锚定门
 diatribe,dp_only,dp_zero_struct_fail_锚定门
 diazepam,etymology_junk,dp_all_parts
@@ -10779,11 +10675,7 @@ digit,dp_only,dp_residue
 digital,dp_only,dp_zero_struct_fail_锚定门
 digitalin,dp_only,dp_zero_struct_fail_锚定门
 digitalis,dp_only,dp_residue
-digitate,dp_only,dp_zero_struct_pass
 digitigrade,dp_only,dp_residue
-digitisation,etymology_junk,dp_all_parts
-digitiser,dp_only,dp_residue
-digitize,etymology_junk,dp_all_parts
 digitoxin,dp_only,dp_residue
 dignify,dp_only,dp_residue
 dignitary,dp_only,dp_zero_struct_fail_锚定门
@@ -10843,7 +10735,6 @@ dinar,dp_only,dp_residue
 dine,dp_only,dp_residue
 diner,etymology_junk,dp_all_parts
 dinero,dp_only,dp_residue
-dinette,dp_only,dp_residue
 ding,dp_only,dp_residue
 dingbat,dp_only,dp_zero_struct_fail_锚定门
 dingdong,no_etymology,empty_etymology
@@ -10917,7 +10808,6 @@ disagreeable,dp_only,dp_zero_struct_fail_锚定门
 disambiguator,dp_only,dp_residue
 disappear,dp_only,dp_zero_struct_fail_锚定门
 disappoint,dp_only,dp_zero_struct_fail_锚定门
-disapproval,dp_only,dp_residue
 disarm,dp_only,dp_zero_struct_fail_锚定门
 disarray,dp_only,dp_zero_struct_fail_整词祖先门
 disarrayed,no_etymology,empty_etymology
@@ -10947,7 +10837,6 @@ discolorise,no_etymology,empty_etymology
 discolorize,no_etymology,empty_etymology
 discolourise,no_etymology,empty_etymology
 discombobulate,dp_only,dp_residue
-discombobulation,dp_only,dp_residue
 discomfit,dp_only,dp_zero_struct_pass
 discomfiture,dp_only,dp_zero_struct_fail_锚定门
 discommode,no_etymology,empty_etymology
@@ -10986,7 +10875,6 @@ disdainful,no_morpheme,compose
 diseased,dp_only,dp_residue
 disembark,dp_only,dp_zero_struct_fail_锚定门
 disencumber,dp_only,dp_zero_struct_fail_整词祖先门
-disentangler,dp_only,dp_zero_struct_fail_锚定门
 disfavor,dp_only,dp_zero_struct_fail_锚定门
 disfigure,dp_only,dp_zero_struct_fail_锚定门
 disgorge,dp_only,dp_zero_struct_fail_锚定门
@@ -11025,7 +10913,6 @@ disjunct,dp_only,dp_residue
 disjunction,dp_only,dp_zero_struct_fail_锚定门
 disjunctive,dp_only,dp_residue
 disk,dp_only,dp_residue
-dislikable,dp_only,dp_residue
 dislocation,dp_only,dp_zero_struct_fail_锚定门
 dislodgment,no_etymology,empty_etymology
 dislogistic,no_etymology,empty_etymology
@@ -11038,7 +10925,6 @@ dismiss,dp_only,dp_zero_struct_fail_锚定门
 disobedience,dp_only,dp_residue
 disobedient,dp_only,dp_zero_struct_pass
 disobey,dp_only,dp_residue
-disoblige,publishable,compose
 disorderliness,etymology_junk,dp_no_usable_split
 disorganise,dp_only,dp_zero_struct_fail_锚定门
 disorient,dp_only,dp_zero_struct_fail_锚定门
@@ -11080,7 +10966,6 @@ disrupt,dp_only,dp_residue
 diss,dp_only,dp_zero_no_root
 dissect,dp_only,dp_zero_struct_fail_锚定门
 dissemble,dp_only,dp_zero_struct_fail_锚定门
-dissembler,dp_only,dp_residue
 disseminate,dp_only,dp_zero_struct_fail_锚定门
 dissemination,dp_only,dp_residue
 dissension,dp_only,dp_zero_struct_fail_锚定门
@@ -11098,9 +10983,7 @@ dissimilate,dp_only,dp_residue
 dissimilation,dp_only,dp_residue
 dissimulate,dp_only,dp_zero_struct_fail_锚定门
 dissimulation,dp_only,dp_residue
-dissimulator,dp_only,dp_residue
 dissipate,dp_only,dp_residue
-dissipation,dp_only,dp_residue
 dissociable,dp_only,dp_zero_struct_fail_锚定门
 dissociate,dp_only,dp_residue
 dissociation,dp_only,dp_residue
@@ -11179,7 +11062,6 @@ dive,dp_only,dp_residue
 diver,etymology_junk,dp_no_usable_split
 diverge,dp_only,dp_residue
 divergence,dp_only,dp_residue
-divergency,dp_only,dp_residue
 divergent,dp_only,dp_residue
 diverse,dp_only,dp_zero_struct_fail_锚定门
 diversion,dp_only,dp_zero_struct_fail_锚定门
@@ -11281,7 +11163,6 @@ dogtooth,structure_fail,复合型（政策：不进 words）
 dogtrot,structure_fail,复合型（政策：不进 words）
 dogwatch,structure_fail,复合型（政策：不进 words）
 dogwood,dp_only,compound_policy
-dogy,no_etymology,empty_etymology
 doh,dp_only,dp_residue
 doily,dp_only,dp_residue
 doings,no_etymology,empty_etymology
@@ -11383,10 +11264,9 @@ dopa,dp_only,dp_residue
 dopamine,dp_only,dp_zero_struct_pass
 dope,dp_only,dp_residue
 doped,no_etymology,empty_etymology
-dopey,etymology_junk,dp_no_usable_split
+dopey,etymology_junk,dp_all_parts
 doppelganger,dp_only,dp_residue
 doppelzentner,no_etymology,empty_etymology
-dopy,no_etymology,empty_etymology
 dorbeetle,structure_fail,复合型（政策：不进 words）
 doric,dp_only,dp_zero_struct_fail_锚定门
 dork,dp_only,dp_residue
@@ -11487,7 +11367,6 @@ doyley,no_etymology,empty_etymology
 doyly,no_etymology,empty_etymology
 doze,dp_only,dp_residue
 dozen,dp_only,dp_residue
-dozy,etymology_junk,dp_no_usable_split
 drab,dp_only,dp_residue
 draba,no_etymology,empty_etymology
 dracaena,dp_only,dp_residue
@@ -11577,7 +11456,6 @@ driveller,dp_only,dp_residue
 driveshaft,structure_fail,复合型（政策：不进 words）
 driveway,publishable,compose
 drizzle,dp_only,dp_residue
-drizzly,etymology_junk,dp_no_usable_split
 drogue,dp_only,dp_residue
 droll,dp_only,dp_residue
 dromaeosaur,dp_only,dp_residue
@@ -11630,7 +11508,6 @@ drummer,etymology_junk,dp_all_parts
 drumstick,structure_fail,复合型（政策：不进 words）
 drunk,dp_only,dp_residue
 drunk-and-disorderly,no_etymology,empty_etymology
-drunkard,publishable,compose
 drunken,dp_only,dp_zero_struct_fail_整词祖先门
 drunkenness,dp_only,dp_zero_struct_fail_锚定门
 drupe,dp_only,dp_residue
@@ -11759,7 +11636,6 @@ durmast,dp_only,dp_residue
 durra,dp_only,dp_residue
 durum,dp_only,dp_residue
 dusk,dp_only,dp_residue
-duskiness,etymology_junk,dp_no_usable_split
 dust,dp_only,dp_residue
 dustbin,structure_fail,复合型（政策：不进 words）
 dustcart,structure_fail,复合型（政策：不进 words）
@@ -11841,7 +11717,6 @@ e-mail,no_etymology,empty_etymology
 each,dp_only,dp_residue
 eager,dp_only,dp_residue
 eagle,dp_only,dp_residue
-eaglet,etymology_junk,dp_no_usable_split
 eagre,dp_only,dp_residue
 ear,dp_only,dp_residue
 earache,structure_fail,复合型（政策：不进 words）
@@ -11887,7 +11762,6 @@ easter,dp_only,dp_zero_struct_fail_整词祖先门
 eastern,dp_only,dp_zero_struct_pass
 eastmost,dp_only,dp_zero_struct_fail_锚定门
 eastside,structure_fail,复合型（政策：不进 words）
-easy,dp_only,dp_residue
 easygoing,structure_fail,复合型（政策：不进 words）
 eat,dp_only,dp_residue
 eatery,etymology_junk,dp_all_parts
@@ -11898,7 +11772,6 @@ ebb,dp_only,dp_residue
 ebbtide,no_etymology,empty_etymology
 eblis,no_etymology,empty_etymology
 ebon,dp_only,dp_residue
-ebonite,dp_only,dp_residue
 ebonize,dp_only,dp_residue
 ebony,dp_only,dp_residue
 ebracteate,dp_only,dp_residue
@@ -11978,13 +11851,11 @@ edentulous,dp_only,dp_residue
 edge,dp_only,dp_residue
 edger,etymology_junk,dp_no_usable_split
 edginess,etymology_junk,dp_no_usable_split
-edgy,dp_only,dp_residue
 edibility,dp_only,dp_residue
 edible,dp_only,dp_residue
 edict,dp_only,dp_residue
 edification,dp_only,dp_residue
 edifice,dp_only,dp_residue
-edified,dp_only,dp_residue
 edify,dp_only,dp_residue
 edit,dp_only,dp_residue
 edition,dp_only,dp_zero_struct_fail_锚定门
@@ -12114,7 +11985,7 @@ elastosis,dp_only,dp_residue
 elate,dp_only,dp_residue
 elater,dp_only,dp_residue
 elaterid,no_etymology,empty_etymology
-elation,dp_only,dp_residue
+elation,dp_only,dp_zero_struct_fail_锚定门
 elbow,dp_only,compound_policy
 eld,dp_only,dp_residue
 elder,dp_only,dp_residue
@@ -12199,7 +12070,6 @@ elsewhere,structure_fail,位置与词素类型冲突（末段是前缀）
 elsholtzia,no_etymology,empty_etymology
 eluate,dp_only,dp_residue
 elucidate,dp_only,dp_residue
-elucidative,dp_only,dp_residue
 elude,dp_only,dp_residue
 elusion,dp_only,dp_residue
 elusive,dp_only,dp_residue
@@ -12212,7 +12082,6 @@ elysian,dp_only,dp_residue
 elytron,etymology_junk,dp_no_usable_split
 em,dp_only,dp_residue
 emaciate,dp_only,dp_residue
-emaciation,etymology_junk,dp_no_usable_split
 email,dp_only,dp_zero_struct_fail_锚定门
 emanate,dp_only,dp_residue
 emanation,dp_only,dp_zero_struct_fail_锚定门
@@ -12220,7 +12089,6 @@ emancipate,dp_only,dp_residue
 emancipation,dp_only,dp_residue
 emarginate,dp_only,dp_residue
 emasculate,dp_only,dp_residue
-emasculation,etymology_junk,dp_no_usable_split
 embalm,dp_only,dp_zero_struct_fail_整词祖先门
 embank,dp_only,dp_zero_struct_fail_整词祖先门
 embargo,dp_only,dp_residue
@@ -12354,7 +12222,6 @@ enchiridion,dp_only,dp_residue
 enchondroma,dp_only,dp_zero_struct_fail_锚定门
 encipher,dp_only,dp_zero_struct_fail_整词祖先门
 enclave,dp_only,dp_residue
-enclosure,dp_only,dp_zero_struct_fail_锚定门
 encode,dp_only,dp_zero_struct_fail_锚定门
 encolure,dp_only,dp_zero_struct_fail_锚定门
 encomiastic,dp_only,dp_residue
@@ -12445,7 +12312,6 @@ engine,dp_only,dp_residue
 engorge,dp_only,dp_zero_struct_fail_锚定门
 engram,dp_only,dp_zero_struct_fail_锚定门
 engraver,dp_only,dp_residue
-engraving,dp_only,dp_residue
 enhance,dp_only,dp_residue
 enhancer,etymology_junk,dp_no_usable_split
 enigma,dp_only,dp_residue
@@ -12673,7 +12539,6 @@ epitheliod,no_etymology,empty_etymology
 epithelioma,dp_only,dp_residue
 epithet,dp_only,dp_residue
 epitome,dp_only,dp_zero_no_root
-epitomize,etymology_junk,dp_all_parts
 epizoan,no_etymology,empty_etymology
 epoch,dp_only,dp_residue
 epochal,dp_only,dp_zero_struct_fail_整词祖先门
@@ -13051,7 +12916,7 @@ examen,dp_only,dp_zero_struct_pass
 examine,dp_only,dp_zero_struct_fail_锚定门
 examiner,etymology_junk,dp_all_parts
 example,dp_only,dp_zero_struct_fail_锚定门
-exanimate,dp_only,dp_zero_struct_fail_锚定门
+exanimate,dp_only,dp_zero_struct_pass
 exanthem,dp_only,dp_residue
 exanthema,no_etymology,empty_etymology
 exarch,dp_only,dp_zero_struct_fail_锚定门
@@ -13097,8 +12962,6 @@ excrescence,dp_only,dp_residue
 excrescent,dp_only,dp_zero_struct_fail_锚定门
 excreta,dp_only,dp_residue
 excrete,dp_only,dp_residue
-excretion,dp_only,dp_residue
-excretory,etymology_junk,dp_no_usable_split
 excruciate,dp_only,dp_residue
 excruciating,dp_only,dp_residue
 excruciation,dp_only,dp_residue
@@ -13150,7 +13013,6 @@ exigent,dp_only,dp_residue
 exiguity,dp_only,dp_residue
 exiguous,dp_only,dp_residue
 exile,dp_only,dp_zero_no_root
-exilic,dp_only,dp_residue
 exist,dp_only,dp_zero_no_root
 existence,etymology_junk,dp_all_parts
 existential,dp_only,dp_zero_struct_fail_锚定门
@@ -13204,7 +13066,6 @@ expected,etymology_junk,dp_all_parts
 expectorant,dp_only,dp_residue
 expectorate,dp_only,dp_zero_struct_fail_锚定门
 expedience,dp_only,dp_residue
-expediency,no_etymology,empty_etymology
 expedient,dp_only,dp_residue
 expedition,dp_only,dp_zero_struct_fail_锚定门
 expeditious,dp_only,dp_zero_struct_fail_锚定门
@@ -13227,7 +13088,6 @@ expiation,dp_only,dp_residue
 expiatory,dp_only,dp_residue
 expiratory,no_etymology,empty_etymology
 expire,dp_only,dp_residue
-expiry,dp_only,dp_residue
 explain,dp_only,dp_zero_struct_fail_锚定门
 explanandum,dp_only,dp_residue
 explanans,dp_only,dp_residue
@@ -13281,7 +13141,6 @@ extemporarily,dp_only,dp_residue
 extemporary,no_etymology,empty_etymology
 extempore,dp_only,dp_residue
 extemporisation,etymology_junk,dp_all_parts
-extemporize,etymology_junk,dp_all_parts
 extensible,dp_only,dp_zero_struct_fail_锚定门
 extensile,no_etymology,empty_etymology
 extension,dp_only,dp_zero_struct_fail_锚定门
@@ -13290,12 +13149,10 @@ extensive,dp_only,dp_zero_struct_fail_锚定门
 extensor,no_etymology,empty_etymology
 extent,dp_only,dp_zero_struct_fail_锚定门
 extenuate,dp_only,dp_residue
-extenuation,dp_only,dp_residue
 exterior,dp_only,dp_residue
 exterminable,dp_only,dp_zero_struct_fail_锚定门
 exterminate,dp_only,dp_zero_struct_pass
 extermination,dp_only,dp_zero_struct_fail_锚定门
-exterminator,dp_only,dp_zero_struct_fail_锚定门
 extern,dp_only,dp_residue
 external,dp_only,dp_residue
 externalisation,no_etymology,empty_etymology
@@ -13455,7 +13312,6 @@ fagoting,no_etymology,empty_etymology
 faience,dp_only,dp_residue
 fail,dp_only,dp_residue
 faille,dp_only,dp_zero_struct_fail_锚定门
-failure,publishable,compose
 fain,dp_only,dp_residue
 faineance,dp_only,dp_residue
 faineant,dp_only,dp_residue
@@ -13586,7 +13442,6 @@ fasciculation,no_etymology,empty_etymology
 fascicule,dp_only,dp_residue
 fasciculus,dp_only,dp_residue
 fascinate,dp_only,dp_residue
-fascination,dp_only,dp_residue
 fascioliasis,dp_only,dp_residue
 fasciolopsiasis,dp_only,dp_residue
 fasciolosis,no_etymology,empty_etymology
@@ -13706,7 +13561,6 @@ feist,dp_only,dp_residue
 felafel,no_etymology,empty_etymology
 feldspar,dp_only,dp_residue
 felicitate,dp_only,dp_residue
-felicitation,dp_only,dp_residue
 felicitous,dp_only,dp_residue
 felicity,dp_only,dp_residue
 felid,dp_only,dp_residue
@@ -14121,7 +13975,6 @@ flair,dp_only,dp_residue
 flak,dp_only,dp_residue
 flake,dp_only,dp_residue
 flakiness,etymology_junk,dp_no_usable_split
-flaky,etymology_junk,dp_no_usable_split
 flambe,no_etymology,empty_etymology
 flambeau,etymology_junk,dp_no_usable_split
 flamboyance,dp_only,dp_residue
@@ -14177,7 +14030,6 @@ flatlet,etymology_junk,dp_all_parts
 flatter,dp_only,dp_residue
 flattop,structure_fail,复合型（政策：不进 words）
 flatulence,dp_only,dp_residue
-flatulency,no_etymology,empty_etymology
 flatulent,dp_only,dp_residue
 flatus,dp_only,dp_residue
 flatus-relieving,no_etymology,empty_etymology
@@ -14215,7 +14067,6 @@ fledgeling,no_etymology,empty_etymology
 fledgling,dp_only,dp_residue
 flee,dp_only,dp_residue
 fleece,dp_only,dp_residue
-fleecy,etymology_junk,dp_no_usable_split
 fleer,etymology_junk,dp_no_usable_split
 fleet,dp_only,dp_residue
 flense,dp_only,dp_residue
@@ -14250,7 +14101,6 @@ flintstone,structure_fail,复合型（政策：不进 words）
 flip,dp_only,dp_residue
 flippancy,dp_only,dp_zero_struct_fail_锚定门
 flippant,dp_only,dp_zero_struct_fail_整词祖先门
-flipper,dp_only,dp_residue
 flirt,dp_only,dp_residue
 flirtatious,dp_only,dp_residue
 flit,dp_only,dp_residue
@@ -14267,7 +14117,6 @@ flocculent,dp_only,dp_residue
 flock,dp_only,dp_residue
 floe,dp_only,dp_residue
 flog,dp_only,dp_residue
-flogger,dp_only,dp_residue
 flood,dp_only,dp_residue
 flooded,no_etymology,empty_etymology
 floodgate,structure_fail,复合型（政策：不进 words）
@@ -14315,7 +14164,6 @@ floxuridine,no_etymology,empty_etymology
 flu,dp_only,dp_residue
 flub,dp_only,dp_residue
 fluctuate,dp_only,dp_residue
-fluctuation,dp_only,dp_residue
 flue,dp_only,dp_residue
 fluegelhorn,no_etymology,empty_etymology
 fluency,dp_only,dp_residue
@@ -14328,7 +14176,6 @@ fluidity,dp_only,dp_zero_struct_fail_锚定门
 fluidounce,no_etymology,empty_etymology
 fluidram,dp_only,dp_zero_struct_fail_整词祖先门
 fluke,dp_only,dp_residue
-fluky,no_etymology,empty_etymology
 flume,dp_only,dp_residue
 flummery,dp_only,dp_residue
 flummox,dp_only,dp_residue
@@ -14353,7 +14200,6 @@ flush,dp_only,dp_residue
 flushed,no_etymology,empty_etymology
 fluster,dp_only,dp_residue
 flute,dp_only,dp_residue
-flutist,dp_only,dp_residue
 flutter,dp_only,dp_residue
 fluvastatin,dp_only,dp_residue
 fluvial,dp_only,dp_residue
@@ -14557,8 +14403,7 @@ formidability,dp_only,dp_zero_struct_pass
 formidable,dp_only,dp_zero_struct_fail_锚定门
 formidably,dp_only,dp_zero_struct_pass
 formol,no_etymology,empty_etymology
-formulaic,dp_only,dp_residue
-formulary,dp_only,dp_zero_struct_fail_锚定门
+formulaic,dp_only,dp_zero_struct_fail_整词祖先门
 formulate,etymology_junk,dp_no_usable_split
 fornicate,dp_only,dp_residue
 fornication,dp_only,dp_residue
@@ -14769,7 +14614,6 @@ frijolito,no_etymology,empty_etymology
 frill,dp_only,dp_residue
 fringe,dp_only,dp_residue
 fringepod,structure_fail,复合型（政策：不进 words）
-fringy,dp_only,dp_residue
 frippery,dp_only,dp_residue
 frisk,dp_only,dp_residue
 frisson,dp_only,dp_residue
@@ -15221,7 +15065,6 @@ gaur,dp_only,dp_residue
 gauss,dp_only,dp_residue
 gaussmeter,no_etymology,empty_etymology
 gauze,dp_only,dp_residue
-gauzy,etymology_junk,dp_no_usable_split
 gavage,dp_only,dp_residue
 gavel,dp_only,dp_residue
 gavial,dp_only,dp_residue
@@ -15342,7 +15185,6 @@ genuine,dp_only,dp_residue
 genus,dp_only,dp_residue
 geocentric,dp_only,dp_zero_struct_fail_锚定门
 geode,dp_only,dp_residue
-geodesic,dp_only,dp_residue
 geodesy,dp_only,dp_residue
 geodetic,no_etymology,empty_etymology
 geomancer,dp_only,dp_zero_struct_fail_锚定门
@@ -15522,7 +15364,6 @@ glandular,dp_only,dp_residue
 glans,dp_only,dp_residue
 glare,dp_only,dp_residue
 glareole,no_etymology,empty_etymology
-glary,dp_only,dp_residue
 glasnost,dp_only,dp_residue
 glass,dp_only,dp_residue
 glassblower,structure_fail,复合型（政策：不进 words）
@@ -15537,7 +15378,6 @@ glauconite,dp_only,dp_residue
 glaucous,dp_only,dp_residue
 glaze,dp_only,dp_residue
 glazed,etymology_junk,dp_no_usable_split
-glazer,dp_only,dp_residue
 glazier,dp_only,dp_residue
 gleam,dp_only,dp_residue
 glean,dp_only,dp_residue
@@ -15794,7 +15634,6 @@ goosefish,structure_fail,复合型（政策：不进 words）
 gooseflesh,no_etymology,empty_etymology
 goosefoot,dp_only,dp_zero_struct_fail_整词祖先门
 gooseneck,structure_fail,复合型（政策：不进 words）
-goosy,dp_only,dp_residue
 gopher,dp_only,dp_residue
 gopherwood,no_etymology,empty_etymology
 goral,dp_only,dp_residue
@@ -15922,8 +15761,6 @@ graphology,structure_fail,无 root
 grapnel,dp_only,dp_residue
 grappa,dp_only,dp_residue
 grapple,dp_only,dp_residue
-grappler,dp_only,dp_residue
-grapy,dp_only,dp_residue
 grasp,dp_only,dp_residue
 grass,dp_only,dp_residue
 grassfinch,no_etymology,empty_etymology
@@ -15965,11 +15802,9 @@ graybeard,no_etymology,empty_etymology
 grayhen,no_etymology,empty_etymology
 graylag,no_etymology,empty_etymology
 graze,dp_only,dp_residue
-grazier,dp_only,dp_residue
 grease,dp_only,dp_residue
 greasepaint,structure_fail,复合型（政策：不进 words）
 greasewood,structure_fail,复合型（政策：不进 words）
-greasy,dp_only,dp_residue
 great,dp_only,dp_residue
 greatcoat,dp_only,dp_zero_struct_fail_整词祖先门
 greathearted,structure_fail,复合型（政策：不进 words）
@@ -16043,7 +15878,6 @@ grimace,dp_only,dp_zero_struct_fail_锚定门
 grime,dp_only,dp_residue
 griminess,etymology_junk,dp_no_usable_split
 grimoire,dp_only,dp_residue
-grimy,etymology_junk,dp_all_parts
 grin,dp_only,dp_residue
 grind,dp_only,dp_residue
 grindle,no_etymology,empty_etymology
@@ -16070,7 +15904,6 @@ gritstone,structure_fail,复合型（政策：不进 words）
 gritty,etymology_junk,dp_all_parts
 grivet,dp_only,dp_residue
 grizzle,dp_only,dp_residue
-grizzly,etymology_junk,dp_no_usable_split
 groak,dp_only,dp_residue
 groan,dp_only,dp_residue
 groat,dp_only,dp_residue
@@ -16087,7 +15920,6 @@ gromwell,dp_only,dp_residue
 groom,dp_only,dp_residue
 groom-to-be,dp_only,compound_policy
 groove,dp_only,dp_residue
-groovy,etymology_junk,dp_no_usable_split
 grope,dp_only,dp_residue
 grosbeak,dp_only,dp_residue
 groschen,dp_only,dp_residue
@@ -16145,7 +15977,6 @@ gruelling,dp_only,dp_residue
 gruff,dp_only,dp_residue
 grugru,no_etymology,empty_etymology
 grumble,dp_only,dp_residue
-grumbler,dp_only,dp_residue
 grume,dp_only,dp_residue
 grummet,no_etymology,empty_etymology
 grumose,no_etymology,empty_etymology
@@ -16419,7 +16250,6 @@ haggard,dp_only,dp_residue
 haggardly,dp_only,dp_residue
 haggis,dp_only,dp_residue
 haggle,dp_only,dp_residue
-haggler,dp_only,dp_residue
 hagiographer,dp_only,dp_zero_struct_fail_锚定门
 hagiography,etymology_junk,dp_all_parts
 hagiologist,dp_only,dp_zero_struct_fail_锚定门
@@ -16674,7 +16504,6 @@ harmfulness,etymology_junk,dp_all_parts
 harmonica,dp_only,dp_residue
 harmonical,no_etymology,empty_etymology
 harmonise,no_etymology,empty_etymology
-harmoniser,etymology_junk,dp_no_usable_split
 harmony,dp_only,dp_residue
 harness,dp_only,dp_residue
 harp,dp_only,dp_residue
@@ -16712,7 +16541,6 @@ hassle,dp_only,dp_residue
 hassock,dp_only,dp_residue
 hastate,dp_only,dp_residue
 haste,dp_only,dp_residue
-hasty,dp_only,dp_residue
 hat,dp_only,dp_residue
 hatband,structure_fail,复合型（政策：不进 words）
 hatbox,structure_fail,复合型（政策：不进 words）
@@ -16993,7 +16821,6 @@ hematocytopenia,dp_only,dp_zero_struct_fail_锚定门
 hematocyturia,no_etymology,empty_etymology
 hematohiston,no_etymology,empty_etymology
 hematoidin,no_etymology,empty_etymology
-hematologist,etymology_junk,dp_all_parts
 hematoma,dp_only,dp_zero_struct_fail_锚定门
 hematopoietic,no_etymology,empty_etymology
 heme,dp_only,dp_residue
@@ -17214,7 +17041,6 @@ highjacker,no_etymology,empty_etymology
 highland,structure_fail,复合型（政策：不进 words）
 highlife,structure_fail,复合型（政策：不进 words）
 highlight,structure_fail,复合型（政策：不进 words）
-highlighter,publishable,compose
 highroad,no_etymology,empty_etymology
 highschool,no_etymology,empty_etymology
 hightail,structure_fail,复合型（政策：不进 words）
@@ -17430,7 +17256,6 @@ homogenate,no_etymology,empty_etymology
 homogeneity,no_etymology,empty_etymology
 homogeneous,dp_only,dp_zero_struct_fail_锚定门
 homogenisation,no_etymology,empty_etymology
-homogenization,etymology_junk,dp_no_usable_split
 homogenize,etymology_junk,dp_no_usable_split
 homoiotherm,no_etymology,empty_etymology
 homoiothermic,no_etymology,empty_etymology
@@ -17738,7 +17563,6 @@ humification,dp_only,dp_zero_struct_fail_锚定门
 humified,no_etymology,empty_etymology
 humify,no_etymology,empty_etymology
 humiliate,dp_only,dp_residue
-humiliation,dp_only,dp_residue
 humility,dp_only,dp_residue
 humin,no_etymology,empty_etymology
 hummer,dp_only,dp_zero_struct_fail_锚定门
@@ -17786,7 +17610,6 @@ hunky-dory,no_etymology,empty_etymology
 hunt,dp_only,dp_residue
 huntress,dp_only,dp_residue
 hurdle,dp_only,dp_residue
-hurdler,dp_only,dp_residue
 hurdy-gurdy,dp_only,dp_residue
 hurl,dp_only,dp_residue
 hurrah,dp_only,dp_residue
@@ -17911,7 +17734,6 @@ hyperbilirubinemia,dp_only,dp_residue
 hyperbola,dp_only,dp_residue
 hyperbole,dp_only,dp_residue
 hyperbolic,dp_only,dp_residue
-hyperbolize,etymology_junk,dp_no_usable_split
 hyperboloid,etymology_junk,dp_all_parts
 hypercalcinuria,no_etymology,empty_etymology
 hypercalciuria,no_etymology,empty_etymology
@@ -17969,7 +17791,6 @@ hypnotiser,no_etymology,empty_etymology
 hypnotism,etymology_junk,dp_all_parts
 hypnotist,etymology_junk,dp_all_parts
 hypnotize,dp_only,dp_zero_struct_fail_锚定门
-hypnotizer,dp_only,dp_residue
 hypo,dp_only,dp_residue
 hypoactive,etymology_junk,dp_all_parts
 hypoadrenocorticism,dp_only,dp_residue
@@ -17993,7 +17814,6 @@ hypogonadism,dp_only,dp_residue
 hypokalemia,publishable,compose
 hypophyseal,etymology_junk,dp_no_usable_split
 hypophysectomised,no_etymology,empty_etymology
-hypophysectomize,dp_only,dp_residue
 hypophysectomy,dp_only,dp_residue
 hypophysial,etymology_junk,dp_no_usable_split
 hyposmia,etymology_junk,dp_all_parts
@@ -18007,7 +17827,7 @@ hypotenuse,dp_only,dp_zero_struct_fail_锚定门
 hypothalamic,no_etymology,empty_etymology
 hypothalamus,dp_only,dp_zero_struct_fail_锚定门
 hypothecate,dp_only,dp_residue
-hypothesis,dp_only,dp_residue
+hypothesis,dp_only,dp_zero_struct_pass
 hypothesise,etymology_junk,dp_no_usable_split
 hypothesize,etymology_junk,dp_no_usable_split
 hypothetic,no_etymology,empty_etymology
@@ -18067,13 +17887,11 @@ icterus,dp_only,dp_residue
 ictic,dp_only,dp_residue
 ictodosaur,no_etymology,empty_etymology
 ictus,dp_only,dp_residue
-icy,dp_only,dp_residue
 id,dp_only,dp_residue
 idea,dp_only,dp_residue
 idealisation,no_etymology,empty_etymology
 idealised,no_etymology,empty_etymology
 idealist,etymology_junk,dp_all_parts
-idealization,etymology_junk,dp_all_parts
 idealogue,dp_only,dp_zero_struct_fail_锚定门
 ideation,etymology_junk,dp_all_parts
 idempotent,dp_only,compound_policy
@@ -18097,7 +17915,6 @@ idolatress,dp_only,dp_residue
 idolatrous,dp_only,dp_residue
 idolatry,dp_only,dp_residue
 idolise,etymology_junk,dp_no_usable_split
-idoliser,dp_only,dp_residue
 idolize,etymology_junk,dp_no_usable_split
 idyl,no_etymology,empty_etymology
 idyll,dp_only,dp_residue
@@ -18208,7 +18025,6 @@ immigrant,dp_only,dp_residue
 immigrate,dp_only,dp_zero_struct_fail_锚定门
 immigration,etymology_junk,dp_all_parts
 imminence,dp_only,dp_residue
-imminency,no_etymology,empty_etymology
 imminent,dp_only,dp_residue
 immiscible,dp_only,dp_zero_struct_fail_整词祖先门
 immix,dp_only,dp_zero_struct_pass
@@ -18250,11 +18066,9 @@ impeachability,dp_only,dp_zero_struct_fail_锚定门
 impeccability,etymology_junk,dp_no_usable_split
 impeccable,dp_only,dp_residue
 impeccant,no_etymology,empty_etymology
-impedance,dp_only,dp_zero_struct_fail_锚定门
 impediment,dp_only,dp_residue
 impedimenta,dp_only,dp_residue
 impellent,no_etymology,empty_etymology
-impeller,dp_only,dp_residue
 impend,dp_only,dp_zero_struct_fail_锚定门
 impendence,no_etymology,empty_etymology
 impendency,no_etymology,empty_etymology
@@ -18273,7 +18087,6 @@ imperious,dp_only,dp_zero_struct_fail_锚定门
 imperishability,no_etymology,empty_etymology
 imperishingness,no_etymology,empty_etymology
 imperium,dp_only,dp_zero_struct_fail_锚定门
-impermanency,no_etymology,empty_etymology
 impermanent,dp_only,dp_zero_struct_pass
 impermeability,dp_only,dp_residue
 impermissibly,dp_only,dp_residue
@@ -18316,7 +18129,6 @@ imposter,dp_only,dp_zero_struct_fail_锚定门
 impostor,dp_only,dp_zero_struct_fail_锚定门
 imposture,dp_only,dp_zero_struct_fail_锚定门
 impotence,dp_only,dp_zero_struct_pass
-impotency,no_etymology,empty_etymology
 impotent,dp_only,dp_zero_struct_fail_锚定门
 impoverish,dp_only,dp_zero_struct_fail_锚定门
 impoverished,dp_only,dp_zero_struct_fail_锚定门
@@ -18341,7 +18153,6 @@ improper,dp_only,dp_zero_struct_fail_锚定门
 improve,dp_only,dp_zero_struct_fail_锚定门
 improver,etymology_junk,dp_no_usable_split
 improvident,dp_only,dp_zero_struct_pass
-improvisation,dp_only,dp_residue
 improvise,dp_only,dp_residue
 improvize,no_etymology,empty_etymology
 imprudent,dp_only,dp_residue
@@ -18372,7 +18183,6 @@ inactive,etymology_junk,dp_all_parts
 inadequate,dp_only,dp_zero_struct_fail_锚定门
 inadmissibility,no_morpheme,compose
 inadvertence,dp_only,dp_zero_struct_fail_锚定门
-inadvertency,no_etymology,empty_etymology
 inadvertent,dp_only,dp_zero_struct_fail_锚定门
 inadvertently,dp_only,dp_zero_struct_fail_整词祖先门
 inadvisably,dp_only,dp_residue
@@ -18436,7 +18246,6 @@ incinerate,dp_only,dp_zero_struct_fail_锚定门
 incineration,etymology_junk,dp_all_parts
 incinerator,dp_only,dp_zero_struct_fail_锚定门
 incipience,dp_only,dp_residue
-incipiency,no_etymology,empty_etymology
 incipient,dp_only,dp_residue
 incise,dp_only,dp_residue
 incision,dp_only,dp_residue
@@ -18467,7 +18276,6 @@ incommutability,dp_only,dp_residue
 incomparably,dp_only,dp_zero_struct_fail_锚定门
 incompatibility,dp_only,dp_zero_struct_fail_锚定门
 incompatible,dp_only,dp_zero_struct_pass
-incompetency,no_etymology,empty_etymology
 incompetent,dp_only,dp_zero_struct_fail_锚定门
 incompletely,no_morpheme,compose
 incompleteness,etymology_junk,dp_all_parts
@@ -18485,7 +18293,7 @@ inconsistency,dp_only,dp_zero_struct_fail_整词祖先门
 inconsistent,dp_only,dp_zero_struct_fail_锚定门
 inconspicuously,dp_only,dp_zero_struct_pass
 inconstant,dp_only,dp_zero_struct_fail_锚定门
-incontinence,dp_only,dp_residue
+incontinence,dp_only,dp_zero_struct_fail_整词祖先门
 incontinency,dp_only,dp_residue
 incontinent,dp_only,dp_zero_struct_fail_整词祖先门
 incontrovertibility,no_etymology,empty_etymology
@@ -18509,7 +18317,6 @@ incubus,dp_only,dp_residue
 inculcate,dp_only,dp_residue
 inculpate,dp_only,dp_residue
 inculpation,dp_only,dp_residue
-inculpatory,etymology_junk,dp_no_usable_split
 incumbency,dp_only,dp_residue
 incumbent,dp_only,dp_residue
 incumbrance,dp_only,dp_residue
@@ -18536,7 +18343,6 @@ indefatigable,dp_only,dp_residue
 indefeasible,no_morpheme,compose
 indefensible,dp_only,dp_zero_struct_fail_锚定门
 indefinite,dp_only,dp_zero_struct_fail_锚定门
-indefinity,dp_only,dp_residue
 indehiscent,publishable,compose
 indelible,publishable,compose
 indelibly,dp_only,dp_residue
@@ -18758,7 +18564,6 @@ ingraft,no_etymology,empty_etymology
 ingrain,dp_only,dp_zero_struct_fail_整词祖先门
 ingrate,dp_only,dp_zero_struct_fail_锚定门
 ingratiate,dp_only,dp_residue
-ingratiatory,dp_only,dp_residue
 ingredient,dp_only,dp_residue
 ingress,dp_only,dp_zero_struct_fail_锚定门
 ingroup,etymology_junk,dp_all_parts
@@ -18771,7 +18576,6 @@ inhale,dp_only,dp_zero_struct_fail_锚定门
 inhaler,etymology_junk,dp_no_usable_split
 inhere,dp_only,dp_zero_struct_fail_锚定门
 inherence,dp_only,dp_residue
-inherency,no_etymology,empty_etymology
 inherent,dp_only,dp_residue
 inherit,dp_only,dp_zero_struct_fail_锚定门
 inheritress,dp_only,dp_residue
@@ -18801,7 +18605,6 @@ injustice,dp_only,dp_zero_struct_fail_整词祖先门
 ink,dp_only,dp_residue
 inkberry,structure_fail,复合型（政策：不进 words）
 inkblot,structure_fail,复合型（政策：不进 words）
-inkiness,etymology_junk,dp_all_parts
 inkle,dp_only,dp_zero_struct_pass
 inkling,dp_only,dp_zero_struct_pass
 inkpad,no_etymology,empty_etymology
@@ -18831,7 +18634,6 @@ innumerable,etymology_junk,dp_all_parts
 innumerous,dp_only,dp_zero_struct_fail_锚定门
 inoculant,no_etymology,empty_etymology
 inoculate,dp_only,dp_residue
-inoculation,dp_only,dp_residue
 inoculator,dp_only,dp_residue
 inoculum,dp_only,dp_residue
 inoperable,dp_only,dp_zero_struct_fail_锚定门
@@ -18866,7 +18668,7 @@ insensibility,dp_only,dp_residue
 insensible,dp_only,dp_zero_struct_fail_锚定门
 insensibly,dp_only,dp_zero_struct_fail_锚定门
 insensitivity,dp_only,dp_zero_struct_fail_锚定门
-insentience,no_morpheme,compose
+insentience,publishable,compose
 inshore,no_etymology,empty_etymology
 insider,dp_only,dp_residue
 insidious,dp_only,dp_residue
@@ -18877,7 +18679,6 @@ insinuate,dp_only,dp_residue
 insinuation,dp_only,dp_residue
 insipid,dp_only,dp_residue
 insist,dp_only,dp_residue
-insistency,no_etymology,empty_etymology
 insistent,dp_only,dp_zero_struct_fail_锚定门
 insobriety,dp_only,dp_residue
 insolate,dp_only,dp_zero_struct_fail_锚定门
@@ -18893,11 +18694,10 @@ insomniac,dp_only,dp_residue
 insouciance,dp_only,dp_residue
 insouciant,dp_only,dp_residue
 inspan,structure_fail,复合型（政策：不进 words）
-inspiration,dp_only,dp_residue
 inspiratory,no_etymology,empty_etymology
 inspire,dp_only,dp_residue
-inspired,dp_only,dp_residue
-inspirer,dp_only,dp_residue
+inspired,dp_only,dp_zero_struct_fail_锚定门
+inspirer,dp_only,dp_zero_struct_fail_锚定门
 inspissate,dp_only,dp_residue
 inst,no_etymology,empty_etymology
 instal,no_etymology,empty_etymology
@@ -18928,9 +18728,8 @@ insubstantial,dp_only,dp_zero_struct_fail_锚定门
 insufflate,dp_only,dp_residue
 insufflation,etymology_junk,dp_no_usable_split
 insulant,no_etymology,empty_etymology
-insular,dp_only,dp_residue
-insulate,dp_only,dp_residue
-insulin,dp_only,dp_residue
+insular,dp_only,dp_zero_struct_fail_锚定门
+insulin,dp_only,dp_zero_struct_fail_锚定门
 insult,dp_only,dp_residue
 insuperable,dp_only,dp_zero_struct_fail_整词祖先门
 insuperably,dp_only,dp_zero_struct_fail_锚定门
@@ -18961,7 +18760,6 @@ intelligible,etymology_junk,dp_no_usable_split
 intemperance,dp_only,dp_zero_struct_fail_锚定门
 intend,dp_only,dp_zero_struct_fail_锚定门
 intended,etymology_junk,dp_all_parts
-intensifier,dp_only,dp_residue
 intension,dp_only,dp_zero_struct_fail_锚定门
 intent,dp_only,dp_zero_struct_fail_锚定门
 inter,dp_only,dp_residue
@@ -19074,7 +18872,6 @@ intimacy,dp_only,dp_residue
 intimal,dp_only,dp_residue
 intimate,dp_only,dp_residue
 intimidate,dp_only,dp_zero_struct_fail_整词祖先门
-intimidation,dp_only,dp_zero_struct_fail_锚定门
 intolerably,etymology_junk,dp_no_usable_split
 intolerance,dp_only,dp_residue
 intonate,dp_only,dp_residue
@@ -19088,7 +18885,6 @@ intragroup,dp_only,dp_zero_struct_fail_锚定门
 intramural,dp_only,dp_zero_struct_fail_锚定门
 intramuscular,dp_only,dp_zero_struct_fail_锚定门
 intransigence,dp_only,dp_residue
-intransigency,no_etymology,empty_etymology
 intransigent,dp_only,dp_residue
 intransitivity,no_etymology,empty_etymology
 intraspecific,dp_only,dp_zero_struct_fail_锚定门
@@ -19128,7 +18924,6 @@ intuitionism,etymology_junk,dp_all_parts
 intuitive,dp_only,dp_zero_struct_fail_锚定门
 intumesce,dp_only,dp_residue
 intumescence,dp_only,dp_zero_struct_fail_锚定门
-intumescency,no_etymology,empty_etymology
 intumescent,dp_only,dp_residue
 intussuscept,no_etymology,empty_etymology
 intussusception,dp_only,dp_residue
@@ -19167,7 +18962,6 @@ inveterate,dp_only,dp_residue
 invidia,dp_only,dp_zero_struct_fail_锚定门
 invidious,dp_only,dp_zero_struct_fail_锚定门
 invigilate,dp_only,dp_residue
-invigilator,dp_only,dp_residue
 invincibility,dp_only,dp_residue
 invincible,dp_only,dp_residue
 invincibly,dp_only,dp_residue
@@ -19196,7 +18990,6 @@ iodotyrosine,no_etymology,empty_etymology
 ion,dp_only,dp_residue
 ionate,no_etymology,empty_etymology
 ionic,dp_only,dp_residue
-ionisation,dp_only,dp_residue
 ionise,dp_only,dp_residue
 ionize,dp_only,dp_residue
 iontophoresis,no_etymology,empty_etymology
@@ -19262,7 +19055,6 @@ irresponsible,dp_only,dp_zero_struct_fail_整词祖先门
 irresponsibly,dp_only,dp_residue
 irretrievably,dp_only,dp_residue
 irreverent,dp_only,dp_zero_struct_fail_锚定门
-irreversibly,no_morpheme,compose
 irrevocable,dp_only,dp_residue
 irrevocably,etymology_junk,dp_no_usable_split
 irridenta,no_etymology,empty_etymology
@@ -19284,7 +19076,6 @@ ischemic,dp_only,dp_residue
 ischium,dp_only,dp_residue
 isinglass,dp_only,dp_residue
 island,dp_only,dp_zero_no_root
-islander,publishable,compose
 islay,dp_only,dp_zero_struct_fail_锚定门
 isle,dp_only,dp_zero_no_root
 islet,dp_only,dp_zero_no_root
@@ -19343,7 +19134,6 @@ itsy-bitsy,dp_only,dp_residue
 itty-bitty,no_etymology,empty_etymology
 iv,no_etymology,empty_etymology
 iva,no_etymology,empty_etymology
-ivied,dp_only,dp_residue
 ivory,dp_only,dp_residue
 ivorybill,structure_fail,复合型（政策：不进 words）
 ivy,dp_only,dp_residue
@@ -19429,7 +19219,6 @@ jampack,no_etymology,empty_etymology
 jampan,dp_only,dp_zero_struct_fail_锚定门
 jampot,structure_fail,复合型（政策：不进 words）
 jangle,dp_only,dp_residue
-jangly,dp_only,dp_residue
 janissary,dp_only,dp_residue
 janitor,dp_only,dp_residue
 japan,dp_only,dp_residue
@@ -19532,7 +19321,6 @@ jimmy,dp_only,dp_residue
 jimsonweed,no_morpheme,compose
 jingle,dp_only,dp_residue
 jingling,no_etymology,empty_etymology
-jingly,etymology_junk,dp_no_usable_split
 jingo,dp_only,dp_residue
 jingoism,etymology_junk,dp_all_parts
 jingoist,etymology_junk,dp_all_parts
@@ -20192,7 +19980,6 @@ lacrimatory,dp_only,dp_zero_struct_fail_锚定门
 lacrosse,dp_only,dp_residue
 lactase,dp_only,dp_residue
 lactate,dp_only,dp_residue
-lactation,dp_only,dp_zero_struct_fail_锚定门
 lacteal,dp_only,dp_residue
 lactic,dp_only,dp_zero_struct_fail_整词祖先门
 lactifuge,dp_only,dp_residue
@@ -20201,7 +19988,6 @@ lactose,dp_only,dp_residue
 lactosuria,dp_only,dp_residue
 lacuna,dp_only,dp_residue
 lacustrine,dp_only,dp_residue
-lacy,etymology_junk,dp_all_parts
 lad,dp_only,dp_residue
 ladanum,no_etymology,empty_etymology
 ladder,dp_only,dp_residue
@@ -20369,7 +20155,6 @@ lap,dp_only,dp_residue
 lap-straked,no_etymology,empty_etymology
 lapboard,structure_fail,复合型（政策：不进 words）
 lapdog,no_etymology,empty_etymology
-lapidarian,dp_only,dp_residue
 lapidary,dp_only,dp_residue
 lapidate,dp_only,dp_residue
 lapidation,etymology_junk,dp_no_usable_split
@@ -20792,8 +20577,6 @@ levy,dp_only,dp_zero_struct_fail_锚定门
 lewd,dp_only,dp_residue
 lexeme,dp_only,dp_residue
 lexical,dp_only,dp_residue
-lexicalisation,dp_only,dp_zero_struct_fail_锚定门
-lexicalization,dp_only,dp_zero_struct_fail_锚定门
 lexicographic,etymology_junk,dp_all_parts
 lexicon,dp_only,dp_residue
 lexicostatistic,no_etymology,empty_etymology
@@ -20811,7 +20594,6 @@ libel,dp_only,dp_residue
 libelous,dp_only,dp_zero_struct_fail_整词祖先门
 liberal,dp_only,dp_residue
 liberate,dp_only,dp_residue
-liberation,dp_only,dp_residue
 liberator,dp_only,dp_residue
 libertarian,dp_only,dp_residue
 libertarianism,etymology_junk,dp_all_parts
@@ -20828,7 +20610,6 @@ librettist,etymology_junk,dp_no_usable_split
 libretto,dp_only,dp_residue
 licence,no_etymology,empty_etymology
 license,dp_only,dp_residue
-licensee,dp_only,dp_residue
 licenser,no_etymology,empty_etymology
 licentiate,dp_only,dp_residue
 licentious,dp_only,dp_residue
@@ -21032,7 +20813,6 @@ lipped,dp_only,dp_zero_struct_fail_锚定门
 lipread,structure_fail,复合型（政策：不进 words）
 lipstick,publishable,compose
 liquefaction,dp_only,dp_residue
-liquefiable,dp_only,dp_residue
 liquefy,dp_only,dp_residue
 liquescent,dp_only,dp_residue
 liqueur,dp_only,dp_residue
@@ -21162,15 +20942,12 @@ lobscouse,dp_only,dp_residue
 lobscuse,no_etymology,empty_etymology
 lobster,dp_only,dp_residue
 lobsterback,structure_fail,复合型（政策：不进 words）
-lobular,dp_only,dp_residue
 lobule,etymology_junk,dp_no_usable_split
 lobworm,no_etymology,empty_etymology
 local,dp_only,dp_residue
 locale,dp_only,dp_residue
-localisation,dp_only,dp_zero_struct_fail_锚定门
 localise,etymology_junk,dp_all_parts
 localism,dp_only,dp_zero_struct_fail_整词祖先门
-localization,dp_only,dp_zero_struct_fail_锚定门
 locate,dp_only,dp_residue
 loch,dp_only,dp_residue
 lochia,dp_only,dp_residue
@@ -21368,7 +21145,6 @@ loupe,dp_only,dp_residue
 lour,dp_only,dp_residue
 louse,dp_only,dp_residue
 lousiness,etymology_junk,dp_no_usable_split
-lousy,dp_only,dp_residue
 lout,dp_only,dp_residue
 louvar,dp_only,dp_residue
 louver,dp_only,dp_residue
@@ -21588,7 +21364,6 @@ lynx,dp_only,dp_residue
 lyonnaise,dp_only,dp_residue
 lyophilisation,dp_only,dp_residue
 lyophilise,no_etymology,empty_etymology
-lyophilization,dp_only,dp_residue
 lyophilize,dp_only,dp_residue
 lypressin,dp_only,dp_residue
 lyre,dp_only,dp_residue
@@ -21832,7 +21607,6 @@ maleficent,dp_only,dp_zero_struct_fail_整词祖先门
 malemute,no_etymology,empty_etymology
 maleo,dp_only,dp_residue
 malevolence,dp_only,dp_residue
-malevolency,no_etymology,empty_etymology
 malevolent,dp_only,dp_residue
 malevolently,no_morpheme,compose
 malfeasance,dp_only,dp_zero_struct_fail_锚定门
@@ -21929,7 +21703,6 @@ mange,dp_only,dp_residue
 mangel-wurzel,no_etymology,empty_etymology
 manger,dp_only,dp_residue
 mangle,dp_only,dp_residue
-mangled,dp_only,dp_residue
 mangler,etymology_junk,dp_no_usable_split
 manglietia,no_etymology,empty_etymology
 mango,dp_only,dp_residue
@@ -21938,7 +21711,6 @@ mangold-wurzel,no_etymology,empty_etymology
 mangonel,dp_only,dp_residue
 mangosteen,dp_only,dp_residue
 mangrove,dp_only,dp_residue
-mangy,etymology_junk,dp_no_usable_split
 manhandle,dp_only,dp_zero_struct_fail_锚定门
 manhattan,dp_only,dp_zero_struct_fail_锚定门
 manhole,structure_fail,复合型（政策：不进 words）
@@ -22279,8 +22051,6 @@ maxim,dp_only,dp_residue
 maximal,dp_only,dp_zero_struct_fail_锚定门
 maximation,no_etymology,empty_etymology
 maximisation,no_etymology,empty_etymology
-maximization,etymology_junk,dp_all_parts
-maximize,dp_only,dp_zero_struct_fail_锚定门
 maximum,dp_only,dp_zero_struct_fail_锚定门
 maxwell,dp_only,dp_residue
 may,dp_only,dp_residue
@@ -22299,7 +22069,6 @@ mayonnaise,dp_only,dp_residue
 mayor,dp_only,dp_zero_struct_fail_锚定门
 mayoral,dp_only,dp_zero_struct_fail_锚定门
 mayoralty,dp_only,dp_zero_struct_fail_锚定门
-mayoress,publishable,compose
 maypole,structure_fail,复合型（政策：不进 words）
 maypop,dp_only,dp_zero_struct_fail_锚定门
 mayweed,structure_fail,复合型（政策：不进 words）
@@ -22308,7 +22077,6 @@ mazed,no_etymology,empty_etymology
 mazer,dp_only,dp_residue
 mazopathy,no_etymology,empty_etymology
 mazurka,dp_only,dp_residue
-mazy,etymology_junk,dp_no_usable_split
 mazzard,dp_only,dp_residue
 mcg,no_etymology,empty_etymology
 mead,dp_only,dp_residue
@@ -22352,7 +22120,6 @@ mechanised,no_etymology,empty_etymology
 mechanism,dp_only,dp_residue
 mechanist,dp_only,dp_residue
 mechanistic,dp_only,dp_residue
-mechanization,etymology_junk,dp_no_usable_split
 mechanize,no_etymology,empty_etymology
 meclizine,no_etymology,empty_etymology
 meclofenamate,no_etymology,empty_etymology
@@ -22486,8 +22253,6 @@ memorandum,dp_only,dp_residue
 memorialization,etymology_junk,dp_all_parts
 memorisation,no_etymology,empty_etymology
 memoriser,no_etymology,empty_etymology
-memorization,etymology_junk,dp_no_usable_split
-memorizer,dp_only,dp_residue
 memory,dp_only,dp_residue
 memsahib,dp_only,compound_policy
 men,dp_only,dp_residue
@@ -22515,7 +22280,6 @@ meningoencephalitis,dp_only,dp_zero_struct_fail_锚定门
 meninx,dp_only,dp_residue
 meniscectomy,etymology_junk,dp_no_usable_split
 meniscus,dp_only,dp_residue
-menopausal,etymology_junk,dp_no_usable_split
 menorah,dp_only,dp_residue
 menorrhagia,dp_only,dp_zero_struct_fail_锚定门
 mensal,dp_only,dp_residue
@@ -22606,7 +22370,6 @@ mesmerised,no_etymology,empty_etymology
 mesmerist,no_etymology,empty_etymology
 mesmerize,dp_only,dp_zero_struct_fail_锚定门
 mesmerized,dp_only,dp_residue
-mesmerizer,dp_only,dp_residue
 mesohippus,no_etymology,empty_etymology
 meson,etymology_junk,dp_all_parts
 mesophyron,no_etymology,empty_etymology
@@ -22659,7 +22422,7 @@ metastasise,no_etymology,empty_etymology
 metastasize,dp_only,dp_residue
 metatarsus,dp_only,dp_residue
 metatherian,dp_only,dp_residue
-metathesis,dp_only,dp_residue
+metathesis,dp_only,dp_zero_struct_pass
 metazoan,dp_only,dp_zero_no_root
 mete,dp_only,dp_residue
 metempsychosis,dp_only,dp_residue
@@ -22802,7 +22565,6 @@ midst,dp_only,dp_residue
 midterm,etymology_junk,dp_all_parts
 midwatch,no_etymology,empty_etymology
 midwife,dp_only,dp_zero_struct_fail_整词祖先门
-midwifery,dp_only,dp_zero_struct_fail_锚定门
 mien,dp_only,dp_residue
 mierkat,no_etymology,empty_etymology
 mifepristone,dp_only,dp_residue
@@ -22933,7 +22695,6 @@ minim,dp_only,dp_residue
 minimal,dp_only,dp_zero_struct_fail_锚定门
 minimalism,dp_only,dp_zero_struct_fail_整词祖先门
 minimisation,no_etymology,empty_etymology
-minimization,etymology_junk,dp_all_parts
 minimize,dp_only,dp_zero_struct_fail_锚定门
 minimum,dp_only,dp_zero_struct_fail_锚定门
 minimus,dp_only,dp_residue
@@ -22979,9 +22740,7 @@ miro,dp_only,dp_residue
 mirror,dp_only,dp_residue
 mirrored,etymology_junk,dp_all_parts
 mirth,dp_only,dp_residue
-miry,dp_only,dp_residue
 misanthrope,dp_only,dp_zero_no_root
-misanthropic,dp_only,dp_residue
 misanthropical,no_etymology,empty_etymology
 misanthropy,dp_only,dp_residue
 misbeliever,dp_only,dp_zero_struct_fail_锚定门
@@ -23117,7 +22876,6 @@ modern,etymology_junk,dp_all_parts
 moderne,dp_only,dp_residue
 modernisation,dp_only,dp_zero_struct_fail_锚定门
 modernism,etymology_junk,dp_all_parts
-modernization,dp_only,dp_zero_struct_fail_锚定门
 modest,dp_only,dp_zero_struct_fail_锚定门
 modicum,dp_only,dp_residue
 modifiable,etymology_junk,dp_no_usable_split
@@ -23264,7 +23022,6 @@ monograph,dp_only,dp_zero_struct_pass
 monogynous,dp_only,dp_residue
 monoicous,no_etymology,empty_etymology
 monolingual,dp_only,dp_zero_struct_fail_锚定门
-monologuize,dp_only,dp_residue
 monomaniac,no_etymology,empty_etymology
 mononucleosis,dp_only,dp_residue
 monopolisation,no_etymology,empty_etymology
@@ -23382,7 +23139,6 @@ mortgage,dp_only,dp_residue
 mortgagor,dp_only,dp_residue
 mortice,no_etymology,empty_etymology
 mortician,dp_only,dp_residue
-mortification,dp_only,dp_residue
 mortify,dp_only,dp_residue
 mortise,dp_only,dp_residue
 mortmain,dp_only,dp_residue
@@ -23444,7 +23200,6 @@ motoring,no_etymology,empty_etymology
 motorisation,dp_only,dp_zero_struct_fail_锚定门
 motorised,no_etymology,empty_etymology
 motorist,etymology_junk,dp_all_parts
-motorization,etymology_junk,dp_all_parts
 motorize,etymology_junk,dp_all_parts
 motormouth,structure_fail,复合型（政策：不进 words）
 motortruck,structure_fail,复合型（政策：不进 words）
@@ -23473,7 +23228,6 @@ moussaka,dp_only,dp_residue
 mousse,dp_only,dp_residue
 moustache,dp_only,dp_residue
 moustachio,no_etymology,empty_etymology
-mousy,etymology_junk,dp_no_usable_split
 mouth,dp_only,dp_residue
 mouthbreeder,structure_fail,复合型（政策：不进 words）
 mouthpart,structure_fail,复合型（政策：不进 words）
@@ -23598,8 +23352,6 @@ multiplication,dp_only,dp_residue
 multiplicative,dp_only,dp_residue
 multiplicity,dp_only,dp_residue
 multiplied,no_etymology,empty_etymology
-multiplier,etymology_junk,dp_all_parts
-multiply,etymology_junk,dp_all_parts
 multistorey,no_etymology,empty_etymology
 multitude,dp_only,dp_residue
 multitudinous,dp_only,dp_residue
@@ -23607,12 +23359,10 @@ multiversity,dp_only,dp_zero_struct_fail_锚定门
 mum,dp_only,dp_residue
 mumble,dp_only,dp_residue
 mumble-the-peg,no_etymology,empty_etymology
-mumbler,dp_only,dp_residue
 mumblety-peg,no_etymology,empty_etymology
 mummer,dp_only,dp_residue
 mummichog,dp_only,dp_residue
 mummification,dp_only,dp_residue
-mummify,dp_only,dp_residue
 mummy,dp_only,dp_residue
 mumps,dp_only,dp_residue
 mumpsimus,dp_only,dp_residue
@@ -23669,7 +23419,6 @@ musk,dp_only,dp_residue
 muskat,no_etymology,empty_etymology
 muskellunge,dp_only,dp_residue
 musket,dp_only,dp_zero_struct_fail_锚定门
-muskiness,etymology_junk,dp_no_usable_split
 muskmelon,structure_fail,复合型（政策：不进 words）
 muskrat,dp_only,dp_zero_struct_fail_整词祖先门
 muskwood,structure_fail,复合型（政策：不进 words）
@@ -24115,7 +23864,6 @@ nerveroot,no_etymology,empty_etymology
 nervily,dp_only,dp_residue
 nervure,dp_only,dp_residue
 nervus,no_etymology,empty_etymology
-nervy,etymology_junk,dp_no_usable_split
 nescience,dp_only,dp_residue
 nescient,dp_only,dp_residue
 ness,dp_only,dp_residue
@@ -24171,7 +23919,6 @@ neuter,dp_only,dp_residue
 neutered,no_etymology,empty_etymology
 neutering,no_etymology,empty_etymology
 neutral,dp_only,dp_residue
-neutralisation,dp_only,dp_zero_struct_fail_锚定门
 neutralism,etymology_junk,dp_all_parts
 neutrino,dp_only,dp_residue
 neutron,dp_only,dp_residue
@@ -24251,7 +23998,6 @@ niggard,dp_only,dp_residue
 niggardliness,etymology_junk,dp_no_usable_split
 nigger,dp_only,dp_residue
 niggle,dp_only,dp_residue
-niggler,dp_only,dp_residue
 nigh,dp_only,dp_residue
 night,dp_only,dp_residue
 nightbird,no_etymology,empty_etymology
@@ -24386,7 +24132,6 @@ noisemaker,structure_fail,复合型（政策：不进 words）
 noisily,dp_only,dp_residue
 noisiness,etymology_junk,dp_no_usable_split
 noisome,dp_only,dp_residue
-noisy,etymology_junk,dp_no_usable_split
 noli-me-tangere,no_etymology,empty_etymology
 noma,dp_only,dp_residue
 nomad,dp_only,dp_zero_no_root
@@ -24465,7 +24210,6 @@ nonreader,dp_only,dp_zero_struct_fail_整词祖先门
 nonreciprocal,etymology_junk,dp_all_parts
 nonremittal,no_etymology,empty_etymology
 nonresiny,no_etymology,empty_etymology
-nonsensical,etymology_junk,dp_no_usable_split
 nonsexual,no_etymology,empty_etymology
 nonsmoker,no_etymology,empty_etymology
 nonsocial,etymology_junk,dp_all_parts
@@ -24528,7 +24272,6 @@ nostalgic,dp_only,dp_residue
 nostoc,dp_only,dp_residue
 nostril,dp_only,dp_residue
 nostrum,dp_only,dp_residue
-nosy,dp_only,dp_residue
 nosy-parker,no_etymology,empty_etymology
 not,dp_only,dp_residue
 not-for-profit,dp_only,compound_policy
@@ -24615,7 +24358,6 @@ nuisance,dp_only,dp_residue
 nuke,dp_only,dp_residue
 null,dp_only,dp_residue
 nullah,dp_only,dp_residue
-nullifier,dp_only,dp_residue
 nullify,etymology_junk,dp_all_parts
 nullipara,dp_only,dp_residue
 numb,dp_only,dp_residue
@@ -24893,7 +24635,6 @@ officeholder,structure_fail,复合型（政策：不进 words）
 official,etymology_junk,dp_all_parts
 officiant,dp_only,dp_residue
 officiate,dp_only,dp_residue
-officiation,dp_only,dp_residue
 officious,dp_only,dp_zero_struct_fail_锚定门
 offprint,structure_fail,复合型（政策：不进 words）
 offspring,publishable,compose
@@ -25055,7 +24796,6 @@ oophorectomy,structure_fail,无 root
 oophoritis,structure_fail,无 root
 ootid,no_etymology,empty_etymology
 ooze,dp_only,dp_residue
-oozy,etymology_junk,dp_no_usable_split
 opacification,no_etymology,empty_etymology
 opacify,dp_only,dp_residue
 opacity,dp_only,dp_residue
@@ -25166,7 +24906,6 @@ orbiter,dp_only,dp_zero_struct_fail_整词祖先门
 orca,dp_only,dp_residue
 orchard,dp_only,compound_policy
 orchestra,dp_only,dp_residue
-orchestration,dp_only,dp_zero_struct_fail_锚定门
 orchestrator,dp_only,dp_residue
 orchid,dp_only,dp_residue
 orchidalgia,no_etymology,empty_etymology
@@ -25280,7 +25019,6 @@ os,dp_only,dp_residue
 oscheocele,no_etymology,empty_etymology
 oscheocoele,no_etymology,empty_etymology
 oscillate,dp_only,dp_residue
-oscillation,dp_only,dp_residue
 oscillator,dp_only,dp_residue
 oscilloscope,etymology_junk,dp_all_parts
 oscine,dp_only,dp_residue
@@ -25502,7 +25240,6 @@ oxidant,etymology_junk,dp_no_usable_split
 oxidate,etymology_junk,dp_no_usable_split
 oxidative,dp_only,dp_residue
 oxidisation,no_etymology,empty_etymology
-oxidiser,dp_only,dp_residue
 oxidize,etymology_junk,dp_no_usable_split
 oxidizer,etymology_junk,dp_no_usable_split
 oxime,dp_only,dp_residue
@@ -25925,7 +25662,6 @@ paratroops,no_etymology,empty_etymology
 parazoan,dp_only,dp_zero_no_root
 parboil,dp_only,dp_zero_struct_fail_整词祖先门
 parcel,dp_only,dp_residue
-parcellation,dp_only,dp_zero_struct_fail_锚定门
 parch,dp_only,dp_residue
 parched,no_etymology,empty_etymology
 parchesi,no_etymology,empty_etymology
@@ -26605,7 +26341,6 @@ peroxidase,etymology_junk,dp_no_usable_split
 peroxide,etymology_junk,dp_all_parts
 perpendicular,dp_only,dp_residue
 perpetrate,dp_only,dp_zero_struct_fail_锚定门
-perpetrator,dp_only,dp_zero_struct_fail_锚定门
 perpetual,dp_only,dp_zero_struct_pass
 perpetuate,dp_only,dp_residue
 perpetuity,dp_only,dp_residue
@@ -26776,7 +26511,7 @@ pharyngitis,no_etymology,empty_etymology
 pharynx,dp_only,dp_residue
 phase,dp_only,dp_residue
 phasianid,dp_only,dp_residue
-phasmid,dp_only,dp_residue
+phasmid,dp_only,dp_zero_struct_fail_锚定门
 pheasant,dp_only,dp_residue
 pheasant's-eye,no_etymology,empty_etymology
 phellem,no_etymology,empty_etymology
@@ -26831,7 +26566,6 @@ philologue,structure_fail,无 root
 philology,dp_only,dp_zero_struct_fail_锚定门
 philomath,dp_only,dp_zero_struct_fail_锚定门
 philosophiser,no_etymology,empty_etymology
-philosophizer,dp_only,dp_residue
 philter,dp_only,dp_residue
 philtre,no_etymology,empty_etymology
 phimosis,dp_only,dp_residue
@@ -27060,7 +26794,6 @@ pilgrim,dp_only,dp_residue
 piling,no_etymology,empty_etymology
 pill,dp_only,dp_residue
 pillage,dp_only,dp_zero_struct_fail_锚定门
-pillager,dp_only,dp_residue
 pillar,dp_only,dp_zero_struct_fail_锚定门
 pillbox,structure_fail,复合型（政策：不进 words）
 pillion,dp_only,dp_zero_struct_fail_锚定门
@@ -27083,7 +26816,6 @@ pimozide,no_etymology,empty_etymology
 pimp,dp_only,dp_residue
 pimpernel,dp_only,dp_residue
 pimple,dp_only,dp_residue
-pimply,etymology_junk,dp_no_usable_split
 pin,dp_only,dp_residue
 pinafore,structure_fail,位置与词素类型冲突（末段是前缀）
 pinata,no_etymology,empty_etymology
@@ -27250,7 +26982,6 @@ placable,dp_only,dp_residue
 placard,dp_only,dp_residue
 placate,dp_only,dp_residue
 placation,dp_only,dp_residue
-placative,dp_only,dp_residue
 placatory,no_etymology,empty_etymology
 place,dp_only,dp_residue
 placebo,dp_only,dp_residue
@@ -27269,7 +27000,6 @@ plagiarize,dp_only,dp_residue
 plagioclastic,no_etymology,empty_etymology
 plague,dp_only,dp_residue
 plaguily,dp_only,dp_residue
-plaguy,no_etymology,empty_etymology
 plaice,dp_only,dp_residue
 plaid,dp_only,dp_residue
 plain,dp_only,dp_residue
@@ -27499,7 +27229,6 @@ plummet,dp_only,dp_residue
 plummy,dp_only,dp_residue
 plump,dp_only,dp_residue
 plumpness,dp_only,dp_zero_struct_fail_锚定门
-plumy,dp_only,dp_zero_struct_fail_锚定门
 plunder,dp_only,dp_residue
 plunge,dp_only,dp_residue
 plunger,etymology_junk,dp_no_usable_split
@@ -27569,7 +27298,6 @@ pogrom,dp_only,dp_residue
 pogy,dp_only,dp_residue
 poi,dp_only,dp_residue
 poignance,dp_only,dp_residue
-poignancy,no_etymology,empty_etymology
 poignant,dp_only,dp_residue
 poikilothermous,no_etymology,empty_etymology
 poilu,dp_only,dp_residue
@@ -27956,7 +27684,6 @@ pousse-cafe,no_etymology,empty_etymology
 pout,dp_only,dp_residue
 poverty,dp_only,dp_residue
 powder,dp_only,dp_residue
-powderiness,etymology_junk,dp_no_usable_split
 powderpuff,dp_only,dp_zero_struct_fail_整词祖先门
 power,dp_only,dp_residue
 powerboat,structure_fail,复合型（政策：不进 words）
@@ -28112,7 +27839,6 @@ preindication,no_etymology,empty_etymology
 prejudge,dp_only,dp_zero_struct_fail_锚定门
 prejudice,dp_only,dp_residue
 prejudicial,dp_only,dp_zero_struct_fail_锚定门
-prejudicious,dp_only,dp_zero_struct_fail_锚定门
 prelacy,no_etymology,empty_etymology
 prelapsarian,dp_only,dp_residue
 prelate,dp_only,dp_zero_struct_fail_锚定门
@@ -28167,7 +27893,6 @@ presidio,dp_only,dp_zero_struct_fail_锚定门
 presidium,dp_only,dp_zero_struct_fail_锚定门
 presocratic,no_morpheme,compose
 press,dp_only,dp_zero_struct_fail_锚定门
-pressingly,no_morpheme,compose
 pressman,structure_fail,复合型（政策：不进 words）
 pressmark,structure_fail,复合型（政策：不进 words）
 pressor,no_etymology,empty_etymology
@@ -28217,10 +27942,7 @@ priapism,dp_only,dp_residue
 price,dp_only,dp_residue
 prick,dp_only,dp_residue
 prickleback,structure_fail,复合型（政策：不进 words）
-prickliness,etymology_junk,dp_no_usable_split
-prickly,etymology_junk,dp_all_parts
 prickteaser,structure_fail,复合型（政策：不进 words）
-pricy,etymology_junk,dp_no_usable_split
 pride,dp_only,dp_residue
 prie-dieu,dp_only,dp_residue
 priest,dp_only,dp_residue
@@ -28524,7 +28246,6 @@ prose,dp_only,dp_residue
 prosecute,dp_only,dp_residue
 proselyte,dp_only,dp_residue
 proselytism,etymology_junk,dp_no_usable_split
-proselytize,etymology_junk,dp_no_usable_split
 prosimian,dp_only,dp_residue
 prosodic,dp_only,dp_zero_struct_fail_锚定门
 prosodion,dp_only,dp_zero_struct_fail_锚定门
@@ -28553,7 +28274,6 @@ prosthodontist,no_etymology,empty_etymology
 prostitute,dp_only,dp_residue
 prostitution,dp_only,dp_residue
 prostrate,dp_only,dp_residue
-prostration,dp_only,dp_zero_struct_fail_锚定门
 prostyle,dp_only,dp_zero_struct_fail_锚定门
 prosy,etymology_junk,dp_all_parts
 protactinium,dp_only,dp_residue
@@ -28736,7 +28456,6 @@ pubic,dp_only,dp_zero_struct_fail_锚定门
 pubis,dp_only,dp_residue
 public,dp_only,dp_residue
 publiciser,no_etymology,empty_etymology
-publicizer,dp_only,dp_residue
 publicly,etymology_junk,dp_all_parts
 publish,dp_only,dp_residue
 publisher,etymology_junk,dp_all_parts
@@ -28803,9 +28522,7 @@ pulpit,dp_only,dp_residue
 pulpwood,structure_fail,复合型（政策：不进 words）
 pulque,dp_only,dp_residue
 pulsation,dp_only,dp_zero_struct_fail_锚定门
-pulverisation,dp_only,dp_residue
 pulverise,dp_only,dp_residue
-pulverization,dp_only,dp_residue
 pulverize,no_etymology,empty_etymology
 puma,dp_only,dp_residue
 pumice,dp_only,dp_residue
@@ -28842,7 +28559,6 @@ punk,dp_only,dp_residue
 punkah,dp_only,dp_residue
 punkey,no_etymology,empty_etymology
 punkie,dp_only,dp_residue
-punky,publishable,compose
 punnet,dp_only,dp_zero_struct_fail_整词祖先门
 punt,dp_only,dp_residue
 punter,etymology_junk,dp_all_parts
@@ -29050,7 +28766,6 @@ quadrivium,dp_only,dp_residue
 quadroon,dp_only,dp_residue
 quadrumvirate,dp_only,dp_residue
 quadruple,dp_only,dp_zero_no_root
-quadruplet,dp_only,dp_residue
 quadruplicate,dp_only,dp_residue
 quaestor,dp_only,dp_residue
 quaff,dp_only,dp_residue
@@ -29085,7 +28800,6 @@ quantise,no_etymology,empty_etymology
 quantitative,dp_only,dp_residue
 quantitatively,dp_only,dp_residue
 quantity,dp_only,dp_residue
-quantization,etymology_junk,dp_no_usable_split
 quantize,no_etymology,empty_etymology
 quantong,no_etymology,empty_etymology
 quantum,dp_only,dp_residue
@@ -29196,7 +28910,6 @@ quintette,no_etymology,empty_etymology
 quintillion,dp_only,dp_zero_struct_pass
 quintipara,no_etymology,empty_etymology
 quintuple,dp_only,dp_residue
-quintuplet,dp_only,dp_residue
 quip,dp_only,dp_residue
 quipu,dp_only,dp_residue
 quira,no_etymology,empty_etymology
@@ -29400,7 +29113,6 @@ rangefinder,structure_fail,复合型（政策：不进 words）
 rangeland,structure_fail,复合型（政策：不进 words）
 ranger,dp_only,dp_residue
 rangpur,dp_only,dp_residue
-rangy,dp_only,dp_residue
 rani,dp_only,dp_residue
 ranid,dp_only,dp_residue
 ranitidine,dp_only,dp_residue
@@ -29500,12 +29212,10 @@ ravage,dp_only,dp_residue
 rave,dp_only,dp_residue
 ravehook,no_etymology,empty_etymology
 ravel,dp_only,dp_residue
-ravelling,dp_only,dp_zero_struct_fail_整词祖先门
 raven,dp_only,dp_residue
 ravenala,dp_only,dp_residue
 ravening,dp_only,dp_residue
 ravenous,dp_only,dp_residue
-raver,dp_only,dp_residue
 ravigote,dp_only,dp_residue
 ravigotte,no_etymology,empty_etymology
 ravine,dp_only,dp_residue
@@ -29519,7 +29229,6 @@ rayon,dp_only,dp_zero_struct_fail_整词祖先门
 razbliuto,no_etymology,empty_etymology
 raze,dp_only,dp_residue
 razmataz,no_etymology,empty_etymology
-razor,dp_only,dp_residue
 razorback,structure_fail,复合型（政策：不进 words）
 razorbill,structure_fail,复合型（政策：不进 words）
 razorblade,no_etymology,empty_etymology
@@ -29550,7 +29259,6 @@ reagin,no_etymology,empty_etymology
 real,etymology_junk,dp_all_parts
 realgar,dp_only,dp_residue
 realine,no_etymology,empty_etymology
-realisation,dp_only,dp_zero_struct_fail_锚定门
 realism,etymology_junk,dp_all_parts
 realist,etymology_junk,dp_all_parts
 realistic,etymology_junk,dp_all_parts
@@ -29617,7 +29325,6 @@ recipe,dp_only,dp_residue
 recipient,dp_only,dp_residue
 reciprocal,dp_only,dp_residue
 reciprocate,dp_only,dp_residue
-reciprocation,etymology_junk,dp_no_usable_split
 reciprocatory,no_etymology,empty_etymology
 reciprocity,dp_only,dp_residue
 recirculation,etymology_junk,dp_no_usable_split
@@ -29672,7 +29379,6 @@ recruiting-sergeant,no_etymology,empty_etymology
 rectal,dp_only,dp_zero_struct_fail_锚定门
 rectangle,dp_only,dp_zero_struct_fail_整词祖先门
 rectangular,dp_only,dp_zero_struct_fail_锚定门
-rectifiable,dp_only,dp_residue
 rectification,dp_only,dp_zero_struct_fail_锚定门
 rectifier,etymology_junk,dp_no_usable_split
 rectify,dp_only,dp_zero_struct_fail_锚定门
@@ -29688,10 +29394,8 @@ rectus,dp_only,dp_residue
 recumb,dp_only,dp_residue
 recumbent,dp_only,dp_residue
 recuperate,dp_only,dp_residue
-recuperation,dp_only,dp_residue
 recur,dp_only,dp_residue
 recurrence,dp_only,dp_residue
-recurrent,dp_only,dp_zero_struct_fail_锚定门
 recursion,dp_only,dp_zero_struct_fail_锚定门
 recursive,dp_only,dp_zero_struct_fail_锚定门
 recurvate,no_etymology,empty_etymology
@@ -29701,7 +29405,6 @@ recusancy,dp_only,dp_residue
 recusant,dp_only,dp_residue
 recusation,dp_only,dp_residue
 recuse,dp_only,dp_residue
-recyclable,dp_only,dp_zero_struct_fail_锚定门
 red,dp_only,dp_residue
 red-fruited,no_etymology,empty_etymology
 redact,dp_only,dp_zero_struct_fail_锚定门
@@ -29800,13 +29503,11 @@ refract,dp_only,dp_residue
 refractile,no_etymology,empty_etymology
 refraction,etymology_junk,dp_all_parts
 refractometer,etymology_junk,dp_no_usable_split
-refractoriness,etymology_junk,dp_no_usable_split
 refractory,dp_only,dp_zero_struct_pass
 refrain,dp_only,dp_residue
 refreshment,dp_only,dp_zero_struct_fail_整词祖先门
 refrigerant,dp_only,dp_residue
 refrigerate,dp_only,dp_residue
-refrigeration,dp_only,dp_residue
 refrigerator,dp_only,dp_residue
 refuge,dp_only,dp_zero_no_root
 refugee,dp_only,dp_residue
@@ -29892,7 +29593,6 @@ relic,dp_only,dp_residue
 relict,dp_only,dp_residue
 relief,dp_only,dp_residue
 relieve,dp_only,dp_residue
-reliever,dp_only,dp_residue
 relievo,dp_only,dp_residue
 religion,dp_only,dp_residue
 religionism,etymology_junk,dp_all_parts
@@ -29934,12 +29634,10 @@ remorse,dp_only,dp_residue
 remorseful,etymology_junk,dp_all_parts
 remote,dp_only,dp_residue
 remotion,dp_only,dp_zero_struct_fail_锚定门
-removable,etymology_junk,dp_all_parts
 removal,etymology_junk,dp_no_usable_split
 remuda,dp_only,dp_residue
 remunerate,dp_only,dp_residue
 remuneration,dp_only,dp_residue
-remunerative,dp_only,dp_residue
 remunerator,no_etymology,empty_etymology
 renal,dp_only,dp_residue
 renascence,dp_only,dp_residue
@@ -29989,7 +29687,6 @@ repeatable,etymology_junk,dp_all_parts
 repeater,etymology_junk,dp_all_parts
 repechage,dp_only,dp_residue
 repellant,no_etymology,empty_etymology
-repellent,dp_only,dp_residue
 repent,dp_only,dp_zero_struct_fail_锚定门
 repercuss,dp_only,dp_zero_struct_fail_锚定门
 repercussion,dp_only,dp_zero_struct_fail_锚定门
@@ -30054,7 +29751,6 @@ rescind,dp_only,dp_residue
 rescission,dp_only,dp_residue
 rescript,dp_only,dp_zero_struct_fail_锚定门
 rescue,dp_only,dp_residue
-rescuer,dp_only,dp_residue
 reseal,etymology_junk,dp_all_parts
 reseau,no_etymology,empty_etymology
 resect,dp_only,dp_zero_struct_fail_锚定门
@@ -30082,7 +29778,6 @@ resin,dp_only,dp_zero_struct_fail_锚定门
 resist,dp_only,dp_residue
 resister,etymology_junk,dp_all_parts
 resistive,etymology_junk,dp_all_parts
-resistivity,etymology_junk,dp_no_usable_split
 resistor,etymology_junk,dp_all_parts
 resolute,dp_only,dp_residue
 resoluteness,etymology_junk,dp_all_parts
@@ -30137,7 +29832,6 @@ resupine,dp_only,dp_zero_struct_fail_整词祖先门
 resurge,etymology_junk,dp_all_parts
 resurgence,etymology_junk,dp_no_usable_split
 resuscitate,dp_only,dp_residue
-resuscitation,dp_only,dp_residue
 resuscitator,dp_only,dp_residue
 ret,dp_only,dp_residue
 retail,dp_only,dp_zero_struct_fail_锚定门
@@ -30213,25 +29907,20 @@ reverberate,dp_only,dp_residue
 revere,dp_only,dp_residue
 reverence,dp_only,dp_residue
 reverend,dp_only,dp_residue
-reverent,dp_only,dp_residue
 reverential,dp_only,dp_zero_struct_fail_锚定门
 reverie,dp_only,dp_residue
 revers,dp_only,dp_zero_struct_fail_锚定门
 reversibility,dp_only,dp_zero_struct_fail_锚定门
 reversion,dp_only,dp_zero_struct_fail_锚定门
 revert,dp_only,dp_zero_no_root
-revery,no_etymology,empty_etymology
 revet,etymology_junk,dp_no_usable_split
 revetement,no_etymology,empty_etymology
 revetment,dp_only,dp_residue
 reviewer,etymology_junk,dp_all_parts
 revile,dp_only,dp_zero_struct_fail_整词祖先门
-revisal,dp_only,dp_zero_struct_fail_锚定门
 revise,dp_only,dp_zero_struct_fail_锚定门
 reviser,etymology_junk,dp_all_parts
 revisionism,etymology_junk,dp_all_parts
-revitalisation,etymology_junk,dp_all_parts
-revitalization,etymology_junk,dp_all_parts
 revival,dp_only,dp_zero_struct_fail_锚定门
 revivalism,etymology_junk,dp_all_parts
 revivification,dp_only,dp_zero_struct_fail_锚定门
@@ -30254,7 +29943,6 @@ rhabdovirus,no_etymology,empty_etymology
 rhagades,no_etymology,empty_etymology
 rhaphe,no_etymology,empty_etymology
 rhapsodic,dp_only,dp_residue
-rhapsodize,etymology_junk,dp_no_usable_split
 rhapsody,dp_only,dp_residue
 rhea,dp_only,dp_residue
 rhenium,dp_only,dp_residue
@@ -30404,7 +30092,6 @@ rimed,dp_only,dp_zero_struct_fail_锚定门
 riming,dp_only,dp_zero_struct_fail_锚定门
 rimose,dp_only,dp_zero_struct_fail_锚定门
 rimu,dp_only,dp_residue
-rimy,etymology_junk,dp_all_parts
 rind,dp_only,dp_residue
 rinderpest,dp_only,dp_residue
 ring,dp_only,dp_residue
@@ -30602,13 +30289,11 @@ roseola,dp_only,dp_zero_struct_fail_整词祖先门
 rosewood,structure_fail,复合型（政策：不进 words）
 rosilla,no_etymology,empty_etymology
 rosin,dp_only,dp_residue
-rosiness,etymology_junk,dp_all_parts
 rosinweed,structure_fail,复合型（政策：不进 words）
 rosita,no_etymology,empty_etymology
 roster,dp_only,dp_residue
 rostrate,dp_only,dp_residue
 rostrum,dp_only,dp_residue
-rosy,dp_only,dp_residue
 rosy-cheeked,no_etymology,empty_etymology
 rot,dp_only,dp_residue
 rota,dp_only,dp_residue
@@ -30797,7 +30482,6 @@ rust,dp_only,dp_residue
 rusted,no_etymology,empty_etymology
 rustic,dp_only,dp_zero_struct_fail_锚定门
 rustication,etymology_junk,dp_all_parts
-rustiness,etymology_junk,dp_no_usable_split
 rustle,dp_only,dp_zero_struct_fail_锚定门
 rusty,dp_only,dp_zero_struct_fail_锚定门
 rut,dp_only,dp_residue
@@ -31213,7 +30897,6 @@ sauceboat,structure_fail,复合型（政策：不进 words）
 saucepan,structure_fail,复合型（政策：不进 words）
 saucepot,structure_fail,复合型（政策：不进 words）
 saucer,dp_only,dp_residue
-saucy,dp_only,dp_residue
 sauerbraten,dp_only,dp_residue
 sauerkraut,dp_only,dp_residue
 sauna,dp_only,dp_residue
@@ -31234,7 +30917,6 @@ save,dp_only,dp_residue
 saveloy,dp_only,dp_residue
 saver,etymology_junk,dp_no_usable_split
 savin,dp_only,dp_residue
-saving,etymology_junk,dp_no_usable_split
 savior,dp_only,dp_residue
 saviour,no_etymology,empty_etymology
 savoir-faire,dp_only,dp_residue
@@ -31292,7 +30974,6 @@ scale,dp_only,dp_residue
 scalene,dp_only,dp_residue
 scalenus,no_etymology,empty_etymology
 scaler,dp_only,dp_residue
-scaliness,etymology_junk,dp_no_usable_split
 scaling,dp_only,dp_residue
 scallion,dp_only,dp_residue
 scallop,dp_only,dp_residue
@@ -31301,7 +30982,6 @@ scallopini,no_etymology,empty_etymology
 scallywag,dp_only,dp_residue
 scalp,dp_only,dp_residue
 scalpel,dp_only,dp_zero_struct_fail_锚定门
-scaly,dp_only,dp_residue
 scam,dp_only,dp_residue
 scammer,etymology_junk,dp_no_usable_split
 scammony,dp_only,dp_residue
@@ -31350,7 +31030,6 @@ scarlet,dp_only,dp_residue
 scarp,dp_only,dp_residue
 scarper,dp_only,dp_residue
 scarred,no_etymology,empty_etymology
-scary,etymology_junk,dp_no_usable_split
 scat,dp_only,dp_residue
 scathe,dp_only,dp_residue
 scatological,dp_only,dp_zero_struct_fail_锚定门
@@ -31547,7 +31226,6 @@ scoutmaster,structure_fail,复合型（政策：不进 words）
 scow,dp_only,dp_residue
 scowl,dp_only,dp_residue
 scrabble,dp_only,dp_residue
-scrabbly,dp_only,dp_residue
 scrag,dp_only,dp_residue
 scraggly,dp_only,dp_residue
 scraggy,no_etymology,empty_etymology
@@ -31759,7 +31437,6 @@ sedate,dp_only,dp_residue
 sedation,no_etymology,empty_etymology
 sedentary,dp_only,dp_residue
 sedge,dp_only,dp_residue
-sedgy,etymology_junk,dp_no_usable_split
 sediment,etymology_junk,dp_no_usable_split
 sedition,dp_only,dp_residue
 seditious,dp_only,dp_residue
@@ -31932,7 +31609,6 @@ sentence,dp_only,dp_zero_struct_pass
 sentential,dp_only,dp_zero_struct_fail_锚定门
 sententious,dp_only,dp_zero_struct_fail_锚定门
 sentience,dp_only,dp_residue
-sentiency,no_etymology,empty_etymology
 sentient,dp_only,dp_residue
 sentiment,etymology_junk,dp_no_usable_split
 sentimentalism,etymology_junk,dp_all_parts
@@ -32124,7 +31800,6 @@ shadowbox,structure_fail,复合型（政策：不进 words）
 shadowboxing,structure_fail,复合型（政策：不进 words）
 shadowgraph,etymology_junk,dp_all_parts
 shadowiness,etymology_junk,dp_no_usable_split
-shady,dp_only,dp_zero_struct_fail_锚定门
 shaft,dp_only,dp_residue
 shag,dp_only,dp_residue
 shagbark,structure_fail,复合型（政策：不进 words）
@@ -32141,7 +31816,6 @@ shakeout,structure_fail,复合型（政策：不进 words）
 shaker,etymology_junk,dp_no_usable_split
 shakeup,dp_only,dp_residue
 shako,dp_only,dp_residue
-shaky,etymology_junk,dp_no_usable_split
 shale,dp_only,dp_residue
 shall-flower,no_etymology,empty_etymology
 shallon,dp_only,dp_residue
@@ -32253,7 +31927,6 @@ shelterbelt,structure_fail,复合型（政策：不进 words）
 sheltered,no_etymology,empty_etymology
 shelve,dp_only,dp_residue
 shelver,dp_only,dp_residue
-shelvy,no_etymology,empty_etymology
 shemozzle,dp_only,dp_residue
 shenanigan,dp_only,dp_residue
 shepherd,dp_only,dp_residue
@@ -32291,14 +31964,12 @@ shindy,dp_only,dp_residue
 shine,dp_only,dp_residue
 shingle,dp_only,dp_residue
 shingler,dp_only,dp_residue
-shingly,etymology_junk,dp_no_usable_split
 shininess,etymology_junk,dp_no_usable_split
 shinleaf,no_etymology,empty_etymology
 shinney,dp_only,dp_residue
 shinny,dp_only,dp_residue
 shinpad,no_etymology,empty_etymology
 shinplaster,dp_only,compound_policy
-shiny,etymology_junk,dp_all_parts
 ship,dp_only,dp_residue
 shipboard,structure_fail,复合型（政策：不进 words）
 shipbuilder,structure_fail,复合型（政策：不进 words）
@@ -32464,7 +32135,6 @@ shrink,dp_only,dp_residue
 shrinkwrap,structure_fail,复合型（政策：不进 words）
 shrive,dp_only,dp_residue
 shrivel,dp_only,dp_residue
-shrivelled,dp_only,dp_residue
 shroud,dp_only,dp_residue
 shrub,dp_only,dp_residue
 shrubby,etymology_junk,dp_no_usable_split
@@ -32677,7 +32347,6 @@ simplification,dp_only,dp_residue
 simplism,etymology_junk,dp_no_usable_split
 simulacrum,dp_only,dp_residue
 simulate,dp_only,dp_residue
-simulation,dp_only,dp_residue
 simulator,dp_only,dp_residue
 simulcast,dp_only,dp_residue
 simultaneity,dp_only,dp_residue
@@ -32745,14 +32414,13 @@ siss,dp_only,dp_zero_struct_fail_锚定门
 sissified,no_etymology,empty_etymology
 sissoo,dp_only,dp_residue
 sissu,no_etymology,empty_etymology
-sissy,dp_only,dp_residue
+sissy,dp_only,dp_zero_struct_fail_锚定门
 sister,dp_only,dp_residue
 sit,dp_only,dp_residue
 sitar,dp_only,dp_zero_struct_pass
 sitcom,dp_only,dp_zero_struct_fail_锚定门
 site,dp_only,dp_residue
 situate,dp_only,dp_residue
-situation,dp_only,dp_residue
 six,dp_only,dp_residue
 six-sided,no_etymology,empty_etymology
 sixpack,no_etymology,empty_etymology
@@ -32802,7 +32470,6 @@ skilletfish,no_etymology,empty_etymology
 skim,dp_only,dp_residue
 skimcoat,no_etymology,empty_etymology
 skimmer,dp_only,dp_zero_struct_fail_锚定门
-skimming,dp_only,dp_zero_struct_fail_整词祖先门
 skimp,dp_only,dp_residue
 skimpily,dp_only,dp_residue
 skin,dp_only,dp_residue
@@ -32812,7 +32479,6 @@ skinhead,structure_fail,复合型（政策：不进 words）
 skink,dp_only,dp_residue
 skinned,etymology_junk,dp_no_usable_split
 skinner,dp_only,dp_zero_struct_fail_锚定门
-skinniness,etymology_junk,dp_no_usable_split
 skinny,dp_only,dp_residue
 skint,dp_only,dp_residue
 skintight,structure_fail,复合型（政策：不进 words）
@@ -32888,7 +32554,6 @@ slather,dp_only,dp_residue
 slating,no_etymology,empty_etymology
 slattern,dp_only,dp_residue
 slatternliness,etymology_junk,dp_no_usable_split
-slaty,etymology_junk,dp_no_usable_split
 slaughter,dp_only,dp_zero_struct_fail_锚定门
 slaughterhouse,structure_fail,复合型（政策：不进 words）
 slave,dp_only,dp_residue
@@ -32939,7 +32604,6 @@ slim,dp_only,dp_residue
 slim-waisted,no_etymology,empty_etymology
 slime,dp_only,dp_residue
 sliminess,etymology_junk,dp_no_usable_split
-slimy,dp_only,dp_zero_struct_fail_锚定门
 sling,dp_only,dp_residue
 slingback,structure_fail,复合型（政策：不进 words）
 slingshot,structure_fail,复合型（政策：不进 words）
@@ -33066,7 +32730,6 @@ smokehouse,structure_fail,复合型（政策：不进 words）
 smoker,dp_only,dp_residue
 smokescreen,structure_fail,复合型（政策：不进 words）
 smokestack,structure_fail,复合型（政策：不进 words）
-smoky,dp_only,dp_residue
 smolder,dp_only,dp_residue
 smooch,dp_only,dp_residue
 smooth,dp_only,dp_residue
@@ -33105,7 +32768,6 @@ snakehead,structure_fail,复合型（政策：不进 words）
 snakeroot,structure_fail,复合型（政策：不进 words）
 snakeweed,structure_fail,复合型（政策：不进 words）
 snakewood,structure_fail,复合型（政策：不进 words）
-snaky,etymology_junk,dp_no_usable_split
 snap,dp_only,dp_residue
 snapdragon,structure_fail,复合型（政策：不进 words）
 snapline,structure_fail,复合型（政策：不进 words）
@@ -33123,21 +32785,18 @@ sneer,dp_only,dp_residue
 sneeze,dp_only,dp_residue
 sneezeweed,structure_fail,复合型（政策：不进 words）
 sneezewort,structure_fail,复合型（政策：不进 words）
-sneezy,dp_only,dp_residue
 snick,dp_only,dp_residue
 snicker,etymology_junk,dp_no_usable_split
 snickersnee,dp_only,dp_residue
 snide,dp_only,dp_residue
 sniff,dp_only,dp_residue
 sniffer,etymology_junk,dp_all_parts
-sniffly,etymology_junk,dp_all_parts
 snifter,dp_only,dp_residue
 snigger,dp_only,dp_residue
 snip,dp_only,dp_residue
 snipe,dp_only,dp_residue
 snipefish,structure_fail,复合型（政策：不进 words）
 sniper,etymology_junk,dp_all_parts
-snippet,dp_only,dp_zero_struct_pass
 snit,dp_only,dp_residue
 snitch,dp_only,dp_residue
 snivel,dp_only,dp_residue
@@ -33189,7 +32848,6 @@ snub,dp_only,dp_residue
 snuff,dp_only,dp_residue
 snuffbox,structure_fail,复合型（政策：不进 words）
 snuffer,dp_only,dp_zero_struct_fail_锚定门
-snuffly,etymology_junk,dp_all_parts
 snug,dp_only,dp_residue
 snuggle,dp_only,dp_residue
 so,dp_only,dp_residue
@@ -33225,7 +32883,6 @@ social,dp_only,dp_residue
 socialiser,no_etymology,empty_etymology
 societal,etymology_junk,dp_no_usable_split
 society,dp_only,dp_residue
-sociobiological,dp_only,dp_zero_struct_fail_锚定门
 socioeconomic,no_etymology,empty_etymology
 sociolinguist,dp_only,dp_zero_struct_fail_锚定门
 sociolinguistic,etymology_junk,dp_all_parts
@@ -33363,7 +33020,6 @@ somnambulation,dp_only,dp_zero_struct_fail_锚定门
 somnambulism,dp_only,dp_residue
 somnambulist,structure_fail,无 root
 somnific,structure_fail,无 root
-somniloquist,etymology_junk,dp_no_usable_split
 somniloquy,dp_only,dp_residue
 somnolence,dp_only,dp_residue
 somnolent,dp_only,dp_residue
@@ -33396,7 +33052,6 @@ sooth,dp_only,dp_residue
 soothe,dp_only,dp_residue
 soothsayer,dp_only,dp_residue
 soothsaying,dp_only,dp_residue
-sootiness,etymology_junk,dp_no_usable_split
 sop,dp_only,dp_residue
 soph,dp_only,dp_residue
 sophist,dp_only,dp_zero_struct_fail_锚定门
@@ -33520,7 +33175,6 @@ spacewalker,structure_fail,复合型（政策：不进 words）
 spacial,dp_only,dp_residue
 spaciotemporal,no_etymology,empty_etymology
 spackle,dp_only,dp_residue
-spacy,etymology_junk,dp_no_usable_split
 spade,dp_only,dp_residue
 spadefish,structure_fail,复合型（政策：不进 words）
 spadefoot,structure_fail,复合型（政策：不进 words）
@@ -33536,7 +33190,6 @@ spandex,dp_only,dp_residue
 spandrel,dp_only,dp_residue
 spandril,no_etymology,empty_etymology
 spang,dp_only,dp_residue
-spangly,etymology_junk,dp_all_parts
 spaniel,dp_only,dp_residue
 spanker,etymology_junk,dp_all_parts
 spanner,dp_only,dp_zero_struct_fail_整词祖先门
@@ -33549,7 +33202,6 @@ spark,dp_only,dp_residue
 sparker,dp_only,dp_zero_struct_fail_整词祖先门
 sparkleberry,structure_fail,复合型（政策：不进 words）
 sparkler,etymology_junk,dp_no_usable_split
-sparkly,etymology_junk,dp_all_parts
 sparling,dp_only,dp_zero_struct_fail_整词祖先门
 sparrow,dp_only,dp_zero_struct_fail_锚定门
 sparse,dp_only,dp_residue
@@ -33589,7 +33241,6 @@ specialization,dp_only,dp_zero_struct_fail_锚定门
 specialize,dp_only,dp_zero_struct_fail_锚定门
 specialty,dp_only,dp_zero_struct_fail_锚定门
 speciate,no_etymology,empty_etymology
-speciation,dp_only,dp_residue
 specie,dp_only,dp_zero_struct_fail_锚定门
 specifiable,etymology_junk,dp_no_usable_split
 specific,dp_only,dp_zero_struct_fail_锚定门
@@ -33597,8 +33248,6 @@ specificity,dp_only,dp_zero_struct_fail_锚定门
 specified,etymology_junk,dp_no_usable_split
 specifier,etymology_junk,dp_no_usable_split
 specify,dp_only,dp_zero_struct_fail_锚定门
-specimen,dp_only,dp_residue
-specious,dp_only,dp_zero_struct_fail_锚定门
 speciously,dp_only,dp_zero_struct_pass
 speck,dp_only,dp_residue
 speckle,dp_only,dp_zero_struct_fail_锚定门
@@ -33719,18 +33368,15 @@ spindle-shanked,dp_only,compound_policy
 spindleberry,no_etymology,empty_etymology
 spindlelegs,structure_fail,复合型（政策：不进 words）
 spindleshanks,structure_fail,复合型（政策：不进 words）
-spindly,etymology_junk,dp_no_usable_split
 spindrift,dp_only,compound_policy
 spine,dp_only,dp_residue
 spinel,dp_only,dp_zero_struct_fail_锚定门
 spinet,dp_only,dp_zero_struct_fail_锚定门
-spininess,dp_only,dp_residue
 spinnaker,no_etymology,empty_etymology
 spinnbar,no_etymology,empty_etymology
 spinnbarkeit,dp_only,dp_residue
 spinney,dp_only,dp_residue
 spinose,dp_only,dp_zero_struct_fail_锚定门
-spiny,etymology_junk,dp_all_parts
 spiny-finned,no_etymology,empty_etymology
 spiracle,dp_only,dp_residue
 spiraea,no_etymology,empty_etymology
@@ -34046,7 +33692,6 @@ stance,dp_only,dp_residue
 stanch,dp_only,dp_residue
 stanchion,dp_only,dp_zero_struct_fail_锚定门
 stand,dp_only,dp_residue
-standardisation,etymology_junk,dp_all_parts
 standardiser,no_etymology,empty_etymology
 standby,dp_only,dp_residue
 standdown,dp_only,dp_residue
@@ -34201,7 +33846,6 @@ sterculia,dp_only,dp_residue
 stereo,dp_only,dp_residue
 stereoscopy,etymology_junk,dp_all_parts
 sterile,dp_only,dp_residue
-steriliser,dp_only,dp_residue
 sterling,dp_only,dp_residue
 stern,dp_only,dp_residue
 sternal,dp_only,dp_zero_struct_fail_锚定门
@@ -34280,7 +33924,6 @@ stipe,dp_only,dp_residue
 stipend,dp_only,dp_residue
 stipendiary,dp_only,dp_residue
 stipple,dp_only,dp_residue
-stippler,dp_only,dp_residue
 stipulate,dp_only,dp_residue
 stipulation,etymology_junk,dp_no_usable_split
 stipulatory,no_etymology,empty_etymology
@@ -34353,7 +33996,6 @@ stonewall,structure_fail,复合型（政策：不进 words）
 stonewash,structure_fail,复合型（政策：不进 words）
 stonewort,structure_fail,复合型（政策：不进 words）
 stoning,no_etymology,empty_etymology
-stony,dp_only,dp_residue
 stonyhearted,structure_fail,复合型（政策：不进 words）
 stooge,dp_only,dp_residue
 stool,dp_only,dp_residue
@@ -34404,7 +34046,6 @@ straddle,dp_only,dp_residue
 strafe,dp_only,dp_residue
 strafer,dp_only,dp_residue
 straggle,dp_only,dp_residue
-straggly,dp_only,dp_residue
 straight,dp_only,dp_residue
 straight-from-the-shoulder,no_etymology,empty_etymology
 straight-grained,no_etymology,empty_etymology
@@ -34515,9 +34156,7 @@ striper,dp_only,dp_zero_struct_fail_锚定门
 stripper,etymology_junk,dp_no_usable_split
 striptease,structure_fail,复合型（政策：不进 words）
 stripteaser,no_etymology,empty_etymology
-stripy,etymology_junk,dp_all_parts
 strive,dp_only,dp_residue
-striver,dp_only,dp_residue
 strobe,dp_only,dp_residue
 strobile,dp_only,dp_residue
 strobilus,dp_only,dp_residue
@@ -34556,7 +34195,6 @@ strychnine,dp_only,dp_residue
 stub,dp_only,dp_residue
 stubbiness,dp_only,dp_residue
 stubble,dp_only,dp_residue
-stubbly,etymology_junk,dp_no_usable_split
 stubborn,dp_only,dp_residue
 stubby,etymology_junk,dp_no_usable_split
 stucco,dp_only,dp_residue
@@ -34603,7 +34241,6 @@ styler,dp_only,dp_residue
 stylisation,dp_only,dp_residue
 stylise,dp_only,dp_residue
 stylite,dp_only,dp_zero_struct_fail_锚定门
-stylization,dp_only,dp_residue
 stylostixis,no_etymology,empty_etymology
 stylus,dp_only,dp_residue
 stymie,dp_only,dp_residue
@@ -34658,7 +34295,6 @@ subluxation,publishable,compose
 submergence,no_etymology,empty_etymology
 submergible,dp_only,dp_residue
 submerse,dp_only,dp_residue
-submersible,dp_only,dp_zero_struct_fail_锚定门
 submersion,dp_only,dp_zero_struct_fail_锚定门
 submission,etymology_junk,dp_all_parts
 submissive,no_etymology,empty_etymology
@@ -34670,17 +34306,13 @@ suborn,dp_only,dp_zero_struct_fail_锚定门
 suborner,etymology_junk,dp_all_parts
 subpoena,dp_only,dp_residue
 subrogate,dp_only,dp_residue
-subscriber,dp_only,dp_zero_struct_fail_锚定门
 subsequent,dp_only,dp_residue
 subservience,dp_only,dp_zero_struct_fail_锚定门
 subservient,dp_only,dp_zero_struct_fail_锚定门
 subside,dp_only,dp_zero_struct_fail_锚定门
-subsidence,dp_only,dp_residue
 subsidiarity,dp_only,dp_residue
 subsidiary,dp_only,dp_residue
 subsidisation,no_etymology,empty_etymology
-subsidiser,dp_only,dp_residue
-subsidize,etymology_junk,dp_no_usable_split
 subsidy,dp_only,dp_residue
 subsist,dp_only,dp_residue
 substance,dp_only,dp_residue
@@ -34730,7 +34362,6 @@ succourer,no_etymology,empty_etymology
 succuba,dp_only,dp_residue
 succubus,dp_only,dp_residue
 succulence,dp_only,dp_residue
-succulency,no_etymology,empty_etymology
 succulent,dp_only,dp_residue
 succumb,dp_only,dp_residue
 succus,dp_only,dp_residue
@@ -34764,7 +34395,6 @@ sufficiency,no_etymology,empty_etymology
 sufficient,dp_only,dp_residue
 suffocate,dp_only,dp_residue
 suffocation,dp_only,dp_residue
-suffocative,dp_only,dp_residue
 suffragan,dp_only,dp_residue
 suffrage,dp_only,dp_residue
 suffrutescent,dp_only,dp_residue
@@ -35025,7 +34655,6 @@ surgical,dp_only,dp_residue
 surging,no_etymology,empty_etymology
 suricate,dp_only,dp_residue
 surly,dp_only,dp_zero_no_root
-surmisable,dp_only,dp_zero_struct_fail_锚定门
 surmise,dp_only,dp_residue
 surmullet,dp_only,dp_zero_struct_fail_锚定门
 surplice,dp_only,dp_residue
@@ -35243,7 +34872,6 @@ sympatry,dp_only,dp_zero_struct_fail_锚定门
 symphilid,no_etymology,empty_etymology
 symphonic,dp_only,dp_zero_struct_fail_锚定门
 symphonious,dp_only,dp_zero_struct_fail_锚定门
-symphonist,etymology_junk,dp_all_parts
 symphysion,no_etymology,empty_etymology
 symphysis,dp_only,dp_zero_struct_fail_锚定门
 symploce,dp_only,dp_residue
@@ -35312,7 +34940,7 @@ syntagm,no_etymology,empty_etymology
 syntagma,dp_only,dp_residue
 syntagmatic,dp_only,dp_zero_struct_fail_锚定门
 syntax,dp_only,dp_zero_no_root
-synthesis,dp_only,dp_residue
+synthesis,dp_only,dp_zero_struct_fail_锚定门
 synthesise,no_etymology,empty_etymology
 synthesiser,dp_only,dp_zero_struct_fail_锚定门
 synthesist,dp_only,dp_residue
@@ -35604,7 +35232,6 @@ tassel,dp_only,dp_residue
 tasset,dp_only,dp_residue
 taste,dp_only,dp_residue
 tastebud,structure_fail,复合型（政策：不进 words）
-tasty,dp_only,dp_residue
 tat,dp_only,dp_residue
 tater,dp_only,dp_zero_struct_fail_锚定门
 tatou,dp_only,dp_residue
@@ -35626,12 +35253,10 @@ taurine,dp_only,dp_residue
 tauromachy,dp_only,dp_residue
 taut,dp_only,dp_residue
 tautog,dp_only,dp_zero_struct_fail_锚定门
-tautological,dp_only,dp_residue
 tautology,dp_only,dp_zero_struct_fail_锚定门
 tavern,dp_only,dp_residue
 taw,dp_only,dp_residue
 tawdry,dp_only,dp_residue
-tawniness,etymology_junk,dp_no_usable_split
 tawny,dp_only,dp_residue
 tawse,dp_only,dp_residue
 tax,dp_only,dp_residue
@@ -35747,9 +35372,7 @@ teleologist,dp_only,dp_zero_struct_fail_锚定门
 teleology,etymology_junk,dp_all_parts
 teleost,dp_only,dp_residue
 teleostan,no_etymology,empty_etymology
-telepathic,dp_only,dp_zero_struct_fail_锚定门
 telepathist,dp_only,dp_zero_struct_fail_锚定门
-telephony,dp_only,dp_zero_struct_fail_锚定门
 telephoto,etymology_junk,dp_all_parts
 telephotography,etymology_junk,dp_all_parts
 teleprinter,dp_only,dp_zero_struct_fail_整词祖先门
@@ -35815,7 +35438,6 @@ tenderfoot,structure_fail,复合型（政策：不进 words）
 tendergreen,no_etymology,empty_etymology
 tenderhearted,structure_fail,复合型（政策：不进 words）
 tenderiser,no_etymology,empty_etymology
-tenderizer,etymology_junk,dp_no_usable_split
 tenderloin,structure_fail,复合型（政策：不进 words）
 tendinitis,dp_only,dp_residue
 tendinous,dp_only,dp_residue
@@ -35906,7 +35528,6 @@ terrene,dp_only,dp_zero_struct_pass
 terreplein,dp_only,dp_residue
 terrible,dp_only,dp_zero_struct_fail_锚定门
 terrier,dp_only,dp_zero_struct_fail_锚定门
-terrific,dp_only,dp_zero_struct_fail_锚定门
 terrify,dp_only,dp_zero_struct_fail_锚定门
 terrine,dp_only,dp_zero_struct_fail_锚定门
 territorial,dp_only,dp_residue
@@ -36044,7 +35665,6 @@ theoretical,dp_only,dp_residue
 theoretician,dp_only,dp_residue
 theoriser,no_etymology,empty_etymology
 theorist,dp_only,dp_residue
-theorizer,dp_only,dp_residue
 theory,dp_only,dp_zero_no_root
 theosophism,dp_only,dp_zero_struct_fail_锚定门
 therapeutic,dp_only,dp_residue
@@ -36301,7 +35921,6 @@ ticket,dp_only,dp_zero_struct_fail_锚定门
 ticket-of-leave,no_etymology,empty_etymology
 ticking,dp_only,dp_zero_struct_fail_整词祖先门
 tickler,etymology_junk,dp_no_usable_split
-ticklish,etymology_junk,dp_no_usable_split
 tickseed,structure_fail,复合型（政策：不进 words）
 ticktack,no_etymology,empty_etymology
 ticktacktoe,no_etymology,empty_etymology
@@ -36395,7 +36014,6 @@ ting,dp_only,dp_residue
 tinge,dp_only,dp_residue
 tininess,etymology_junk,dp_no_usable_split
 tinker,dp_only,dp_zero_struct_fail_锚定门
-tinkly,etymology_junk,dp_all_parts
 tinned,no_etymology,empty_etymology
 tinner,dp_only,dp_zero_struct_fail_锚定门
 tinning,no_etymology,empty_etymology
@@ -36509,7 +36127,6 @@ tog,dp_only,dp_residue
 toga,dp_only,dp_residue
 together,dp_only,dp_zero_struct_fail_锚定门
 togetherness,dp_only,dp_zero_struct_fail_锚定门
-togged,dp_only,dp_residue
 toggle,dp_only,dp_residue
 toil,dp_only,dp_residue
 toilet,dp_only,dp_zero_struct_fail_锚定门
@@ -36741,7 +36358,6 @@ towheaded,structure_fail,复合型（政策：不进 words）
 towhee,dp_only,dp_residue
 towline,structure_fail,复合型（政策：不进 words）
 town,dp_only,dp_residue
-townspeople,publishable,compose
 towpath,structure_fail,复合型（政策：不进 words）
 towrope,structure_fail,复合型（政策：不进 words）
 toxaemia,dp_only,dp_zero_struct_fail_锚定门
@@ -36830,7 +36446,6 @@ tramontana,dp_only,dp_zero_struct_fail_锚定门
 tramontane,dp_only,dp_zero_struct_fail_锚定门
 tramp,dp_only,dp_residue
 tramper,etymology_junk,dp_all_parts
-trampler,dp_only,dp_residue
 trampoline,dp_only,dp_residue
 tramway,publishable,compose
 trance,dp_only,dp_residue
@@ -36854,7 +36469,6 @@ transcend,dp_only,dp_residue
 transcendental,dp_only,dp_zero_struct_pass
 transcendentalism,etymology_junk,dp_all_parts
 transcribe,dp_only,dp_zero_struct_fail_锚定门
-transcriber,dp_only,dp_zero_struct_fail_锚定门
 transcript,dp_only,dp_zero_struct_fail_锚定门
 transcription,dp_only,dp_zero_struct_fail_锚定门
 transdermic,no_etymology,empty_etymology
@@ -36874,7 +36488,6 @@ transgender,dp_only,dp_zero_struct_pass
 transgress,dp_only,dp_zero_struct_fail_锚定门
 transgression,dp_only,dp_zero_struct_fail_锚定门
 transience,dp_only,dp_residue
-transiency,no_etymology,empty_etymology
 transient,dp_only,dp_residue
 transistor,dp_only,dp_zero_struct_fail_锚定门
 transit,dp_only,dp_zero_struct_fail_锚定门
@@ -37201,9 +36814,7 @@ truancy,dp_only,dp_residue
 truant,dp_only,dp_residue
 truce,dp_only,dp_residue
 truck,dp_only,dp_residue
-truckler,dp_only,dp_residue
 truculence,dp_only,dp_residue
-truculency,no_etymology,empty_etymology
 truculent,dp_only,dp_residue
 trudge,dp_only,dp_residue
 trudger,dp_only,dp_residue
@@ -37219,7 +36830,6 @@ trumpet,dp_only,dp_zero_struct_fail_整词祖先门
 trumpetfish,structure_fail,复合型（政策：不进 words）
 trumpetwood,structure_fail,复合型（政策：不进 words）
 truncate,dp_only,dp_residue
-truncation,dp_only,dp_residue
 truncheon,dp_only,dp_residue
 trundle,dp_only,dp_residue
 trunk,dp_only,dp_residue
@@ -37344,7 +36954,6 @@ turbine,dp_only,dp_residue
 turbojet,dp_only,dp_zero_struct_fail_锚定门
 turbot,dp_only,dp_residue
 turbulence,dp_only,dp_residue
-turbulency,no_etymology,empty_etymology
 turbulent,dp_only,dp_residue
 turd,dp_only,dp_residue
 tureen,dp_only,dp_residue
@@ -37442,7 +37051,6 @@ twinflower,structure_fail,复合型（政策：不进 words）
 twinge,dp_only,dp_residue
 twinjet,structure_fail,复合型（政策：不进 words）
 twinkle,dp_only,dp_residue
-twinkly,etymology_junk,dp_no_usable_split
 twinned,no_etymology,empty_etymology
 twirl,dp_only,dp_residue
 twirler,etymology_junk,dp_no_usable_split
@@ -37533,7 +37141,6 @@ ulama,dp_only,dp_residue
 ulatrophia,no_etymology,empty_etymology
 ulcer,dp_only,dp_residue
 ulcerate,etymology_junk,dp_all_parts
-ulcerative,etymology_junk,dp_all_parts
 ulema,dp_only,dp_residue
 ulemorrhagia,no_etymology,empty_etymology
 ulitis,dp_only,dp_residue
@@ -37589,8 +37196,8 @@ unalike,dp_only,dp_zero_struct_fail_锚定门
 unalterability,dp_only,dp_zero_struct_fail_锚定门
 unambiguity,dp_only,dp_residue
 unambiguous,etymology_junk,dp_all_parts
-unanimity,dp_only,dp_residue
-unanimous,dp_only,dp_residue
+unanimity,dp_only,dp_zero_struct_fail_锚定门
+unanimous,dp_only,dp_zero_struct_fail_锚定门
 unarguably,etymology_junk,dp_no_usable_split
 unartistic,etymology_junk,dp_all_parts
 unary,dp_only,dp_zero_no_root
@@ -37613,7 +37220,6 @@ unbox,dp_only,dp_zero_struct_fail_整词祖先门
 unbrainwashed,no_etymology,empty_etymology
 unbroken,dp_only,dp_zero_struct_fail_锚定门
 unburied,no_etymology,empty_etymology
-unbuttoned,publishable,compose
 uncalled-for,dp_only,dp_residue
 uncannily,dp_only,dp_zero_struct_fail_锚定门
 uncared-for,dp_only,dp_residue
@@ -37636,7 +37242,6 @@ uncommercial,etymology_junk,dp_all_parts
 uncommercialised,no_etymology,empty_etymology
 uncomparably,dp_only,dp_zero_struct_fail_锚定门
 uncomplicated,dp_only,dp_zero_struct_fail_锚定门
-unconsciously,publishable,compose
 uncontaminating,no_etymology,empty_etymology
 uncontrollably,dp_only,dp_residue
 uncooked,dp_only,dp_zero_struct_fail_锚定门
@@ -37977,7 +37582,6 @@ uraturia,dp_only,dp_residue
 urban,dp_only,dp_residue
 urbane,dp_only,dp_residue
 urbanise,dp_only,dp_zero_struct_fail_整词祖先门
-urbanization,dp_only,dp_zero_struct_fail_整词祖先门
 urbanize,dp_only,dp_zero_struct_fail_整词祖先门
 urceolate,dp_only,dp_residue
 urceole,dp_only,dp_residue
@@ -38035,7 +37639,6 @@ utensil,dp_only,dp_residue
 uterine,structure_fail,无 root
 uterus,dp_only,dp_residue
 utile,dp_only,dp_residue
-utilisation,dp_only,dp_residue
 utilise,dp_only,dp_residue
 utiliser,etymology_junk,dp_no_usable_split
 utilitarian,dp_only,dp_residue
@@ -38103,7 +37706,6 @@ valdecoxib,no_etymology,empty_etymology
 vale,dp_only,dp_residue
 valedictorian,dp_only,dp_residue
 valence,dp_only,dp_residue
-valency,dp_only,dp_residue
 valent,dp_only,dp_residue
 valentine,dp_only,dp_zero_struct_pass
 valerian,dp_only,dp_residue
@@ -38113,7 +37715,6 @@ valetudinarianism,etymology_junk,dp_no_usable_split
 valetudinary,dp_only,dp_residue
 valgus,dp_only,dp_residue
 valiance,dp_only,dp_residue
-valiancy,no_etymology,empty_etymology
 valiant,dp_only,dp_residue
 valid,dp_only,dp_residue
 validate,dp_only,dp_zero_struct_fail_锚定门
@@ -38167,7 +37768,6 @@ vapor,dp_only,dp_residue
 vaporise,etymology_junk,dp_all_parts
 vaporiser,dp_only,dp_residue
 vaporish,no_etymology,empty_etymology
-vaporizable,dp_only,dp_residue
 vaporize,etymology_junk,dp_all_parts
 vaporizer,etymology_junk,dp_no_usable_split
 vaporous,dp_only,dp_zero_struct_fail_整词祖先门
@@ -38208,7 +37808,6 @@ vas,dp_only,dp_residue
 vascular,dp_only,dp_residue
 vasculitis,dp_only,dp_residue
 vase,dp_only,dp_residue
-vasectomize,etymology_junk,dp_no_usable_split
 vasectomy,dp_only,dp_zero_struct_pass
 vasoconstriction,dp_only,dp_zero_struct_fail_锚定门
 vasodilation,etymology_junk,dp_no_usable_split
@@ -38284,7 +37883,6 @@ venerability,dp_only,dp_residue
 venerable,dp_only,dp_residue
 venerate,dp_only,dp_residue
 veneration,dp_only,dp_residue
-venerator,dp_only,dp_residue
 venereal,dp_only,dp_residue
 venesect,no_etymology,empty_etymology
 venesection,no_etymology,empty_etymology
@@ -38341,7 +37939,6 @@ verdure,dp_only,dp_residue
 verge,dp_only,dp_residue
 verger,etymology_junk,dp_no_usable_split
 veridical,dp_only,dp_residue
-verifiable,dp_only,dp_residue
 verification,dp_only,dp_residue
 verificatory,dp_only,dp_residue
 verifier,etymology_junk,dp_no_usable_split
@@ -38452,7 +38049,6 @@ viatical,no_etymology,empty_etymology
 viatication,no_etymology,empty_etymology
 viaticus,no_etymology,empty_etymology
 vibe,dp_only,dp_residue
-vibist,dp_only,dp_residue
 vibraharp,no_etymology,empty_etymology
 vibrancy,dp_only,dp_residue
 vibrant,dp_only,dp_residue
@@ -38586,7 +38182,6 @@ virtuous,dp_only,dp_residue
 virucidal,no_etymology,empty_etymology
 virucide,no_etymology,empty_etymology
 virulence,dp_only,dp_residue
-virulency,no_etymology,empty_etymology
 virulent,dp_only,dp_residue
 virus,dp_only,dp_residue
 vis-a-vis,no_etymology,empty_etymology
@@ -38619,7 +38214,6 @@ vitalise,etymology_junk,dp_all_parts
 vitaliser,no_etymology,empty_etymology
 vitalism,etymology_junk,dp_all_parts
 vitalize,etymology_junk,dp_all_parts
-vitalizer,dp_only,dp_residue
 vitals,no_etymology,empty_etymology
 vitamin,dp_only,dp_residue
 vitellus,dp_only,dp_residue
@@ -38737,12 +38331,10 @@ voyeuristical,no_etymology,empty_etymology
 vroom,dp_only,dp_residue
 vulcanisation,no_etymology,empty_etymology
 vulcanise,no_etymology,empty_etymology
-vulcaniser,dp_only,dp_residue
 vulcanite,no_etymology,empty_etymology
 vulcanize,no_morpheme,compose
 vulcanology,dp_only,dp_residue
 vulgar,dp_only,dp_residue
-vulgariser,dp_only,dp_residue
 vulgarism,etymology_junk,dp_all_parts
 vulgarizer,dp_only,dp_residue
 vulnerability,dp_only,dp_residue
@@ -38760,7 +38352,6 @@ wackily,dp_only,dp_residue
 wacko,etymology_junk,dp_no_usable_split
 wacky,dp_only,dp_residue
 wad,dp_only,dp_residue
-wadding,dp_only,dp_zero_struct_fail_锚定门
 waddle,dp_only,dp_residue
 waddler,dp_only,dp_residue
 wade,dp_only,dp_residue
@@ -38843,7 +38434,6 @@ wanderlust,structure_fail,复合型（政策：不进 words）
 wandflower,no_etymology,empty_etymology
 wane,dp_only,dp_residue
 wangle,dp_only,dp_residue
-wangler,dp_only,dp_residue
 wank,dp_only,dp_residue
 wanker,etymology_junk,dp_no_usable_split
 wannabe,structure_fail,复合型（政策：不进 words）
@@ -38943,7 +38533,6 @@ waterfall,structure_fail,复合型（政策：不进 words）
 waterfinder,structure_fail,复合型（政策：不进 words）
 waterfowl,structure_fail,复合型（政策：不进 words）
 waterfront,structure_fail,复合型（政策：不进 words）
-wateriness,dp_only,dp_residue
 waterleaf,structure_fail,复合型（政策：不进 words）
 waterline,structure_fail,复合型（政策：不进 words）
 waterlogged,etymology_junk,dp_no_usable_split
@@ -38977,7 +38566,6 @@ wavelength,structure_fail,复合型（政策：不进 words）
 waver,dp_only,dp_residue
 waviness,etymology_junk,dp_no_usable_split
 waving,no_etymology,empty_etymology
-wavy,dp_only,dp_residue
 wavy-grained,no_etymology,empty_etymology
 waw,dp_only,dp_residue
 wawl,no_etymology,empty_etymology
@@ -39039,7 +38627,6 @@ webworm,structure_fail,复合型（政策：不进 words）
 wed,dp_only,dp_residue
 wedel,no_etymology,empty_etymology
 wedge,dp_only,dp_residue
-wedgie,dp_only,dp_residue
 wee,dp_only,dp_residue
 weed,dp_only,dp_residue
 weedkiller,structure_fail,复合型（政策：不进 words）
@@ -39146,7 +38733,6 @@ wheelhouse,structure_fail,复合型（政策：不进 words）
 wheelwork,structure_fail,复合型（政策：不进 words）
 wheelwright,structure_fail,复合型（政策：不进 words）
 wheeze,dp_only,dp_residue
-wheezy,etymology_junk,dp_no_usable_split
 whelk,dp_only,dp_residue
 whelm,dp_only,dp_residue
 whelp,dp_only,dp_residue
@@ -39172,7 +38758,6 @@ whinchat,structure_fail,复合型（政策：不进 words）
 whine,dp_only,dp_residue
 whinny,dp_only,dp_residue
 whinstone,structure_fail,复合型（政策：不进 words）
-whiny,etymology_junk,dp_all_parts
 whip,dp_only,dp_residue
 whipcord,structure_fail,复合型（政策：不进 words）
 whiplash,structure_fail,复合型（政策：不进 words）
@@ -39282,7 +38867,6 @@ wigeon,dp_only,dp_residue
 wiggle,dp_only,dp_residue
 wiggler,etymology_junk,dp_no_usable_split
 wiggliness,dp_only,dp_residue
-wiggly,dp_only,dp_residue
 wight,dp_only,dp_residue
 wigmaker,structure_fail,复合型（政策：不进 words）
 wigwag,dp_only,compound_policy
@@ -39371,7 +38955,6 @@ winterberry,structure_fail,复合型（政策：不进 words）
 wintergreen,structure_fail,复合型（政策：不进 words）
 wintertime,structure_fail,复合型（政策：不进 words）
 wintry,dp_only,dp_zero_struct_fail_锚定门
-winy,dp_only,dp_zero_struct_fail_锚定门
 wipe,dp_only,dp_residue
 wipeout,dp_only,dp_residue
 wiper,etymology_junk,dp_no_usable_split
@@ -39382,8 +38965,6 @@ wiretap,structure_fail,复合型（政策：不进 words）
 wiretapper,structure_fail,复合型（政策：不进 words）
 wirework,structure_fail,复合型（政策：不进 words）
 wireworm,structure_fail,复合型（政策：不进 words）
-wiriness,etymology_junk,dp_no_usable_split
-wiry,etymology_junk,dp_no_usable_split
 wisdom,dp_only,dp_residue
 wise,dp_only,dp_residue
 wiseacre,dp_only,dp_zero_struct_fail_整词祖先门
@@ -39426,7 +39007,6 @@ woad,dp_only,dp_residue
 woadwaxen,no_etymology,empty_etymology
 wobble,dp_only,dp_residue
 wobbler,etymology_junk,dp_no_usable_split
-wobbly,etymology_junk,dp_no_usable_split
 woe,dp_only,dp_residue
 wog,dp_only,dp_residue
 wok,dp_only,dp_residue
@@ -39544,7 +39124,6 @@ worn,dp_only,dp_residue
 worry,dp_only,dp_residue
 worrywart,structure_fail,复合型（政策：不进 words）
 worse,dp_only,dp_residue
-worsen,dp_only,dp_residue
 worsening,dp_only,dp_zero_struct_fail_锚定门
 worship,dp_only,dp_residue
 worshiper,no_etymology,empty_etymology
@@ -39580,18 +39159,15 @@ wreckfish,structure_fail,复合型（政策：不进 words）
 wren,dp_only,dp_residue
 wrench,dp_only,dp_residue
 wrest,dp_only,dp_residue
-wrestler,dp_only,dp_residue
 wrestling,dp_only,dp_zero_struct_fail_锚定门
 wretch,dp_only,dp_residue
 wrick,dp_only,dp_residue
 wriggle,dp_only,dp_residue
 wriggler,etymology_junk,dp_no_usable_split
-wriggly,etymology_junk,dp_no_usable_split
 wright,dp_only,dp_residue
 wring,dp_only,dp_residue
 wrinkle,dp_only,dp_residue
 wrinkled,no_etymology,empty_etymology
-wrinkly,etymology_junk,dp_no_usable_split
 wrist,dp_only,dp_residue
 wristband,publishable,compose
 wristwatch,structure_fail,复合型（政策：不进 words）
@@ -39599,7 +39175,6 @@ writ,dp_only,dp_residue
 write,dp_only,dp_residue
 writhe,dp_only,dp_residue
 writhen,no_etymology,empty_etymology
-writhing,dp_only,dp_residue
 written,dp_only,dp_residue
 wrong,dp_only,dp_residue
 wrongheaded,structure_fail,复合型（政策：不进 words）

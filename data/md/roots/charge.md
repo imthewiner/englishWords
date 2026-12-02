@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | charger | noun |  | **charg** + er |
+| charged |  |  | **charg** + ed |
 | chargeman | noun |  | **charge** + man |
 | discharge | verb |  | dis + **charge** |
 | chargeable | adj |  | **charge** + able |

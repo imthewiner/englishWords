@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,10 @@
 | generality | noun |  | **general** + ity |
 | outgeneral | verb |  | out + **general** |
 | generalship | noun |  | **general** + ship |
+| major-general |  |  | major- + **general** |
+| vicar-general |  |  | vicar- + **general** |
 | generalization | noun |  | **general** + ization |
+| general-purpose |  |  | **general-** + purpose |
 
 ## 证据原文
 

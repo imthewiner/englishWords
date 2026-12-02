@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | talks |  |  | **talk** + s |
 | talker | noun |  | **talk** + er |
 | talking | verb |  | **talk** + ing |
+| sweet-talk |  |  | sweet- + **talk** |
 
 ## 证据原文
 

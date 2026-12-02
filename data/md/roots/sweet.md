@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,11 @@
 | sweetish | adj |  | **sweet** + ish |
 | semisweet | adj |  | semi + **sweet** |
 | sweetness | noun |  | **sweet** + ness |
+| sweet-talk |  |  | **sweet-** + talk |
+| sweet-faced |  |  | **sweet-** + faced |
+| sweet-scented |  |  | **sweet-** + scented |
+| sweet-breathed |  |  | **sweet-** + breathed |
+| sweet-smelling |  |  | **sweet-** + smelling |
 
 ## 证据原文
 

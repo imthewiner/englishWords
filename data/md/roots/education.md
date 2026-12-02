@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | educationist | noun |  | **education** + ist |
 | educationally | adv |  | **education** + al + ly |
 | educationalist | noun |  | **education** + al + ist |
+| self-education |  |  | self- + **education** |
 
 ## 证据原文
 

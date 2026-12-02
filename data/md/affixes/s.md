@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（345）
+## 相关单词（470）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -34,6 +34,20 @@
 | wads |  |  | wad + **s** |
 | ways |  |  | way + **s** |
 | wits |  |  | wit + **s** |
+| mons |  |  | mon + **s** |
+| yips |  |  | yip + **s** |
+| mods |  |  | mod + **s** |
+| lats |  |  | lat + **s** |
+| bars |  |  | bar + **s** |
+| arms |  |  | arm + **s** |
+| odds |  |  | odd + **s** |
+| digs |  |  | dig + **s** |
+| sens |  |  | sen + **s** |
+| gens |  |  | gen + **s** |
+| yaws |  |  | yaw + **s** |
+| mews |  |  | mew + **s** |
+| airs |  |  | air + **s** |
+| baas |  |  | baa + **s** |
 | needs | adv |  | need + **s** |
 | eaves | noun |  | eave + **s** |
 | finis | noun |  | fini + **s** |
@@ -98,6 +112,26 @@
 | woods |  |  | wood + **s** |
 | words |  |  | word + **s** |
 | years |  |  | year + **s** |
+| tabis |  |  | tabi + **s** |
+| taxis |  |  | taxi + **s** |
+| flats |  |  | flat + **s** |
+| grits |  |  | grit + **s** |
+| quits |  |  | quit + **s** |
+| punks |  |  | punk + **s** |
+| jacks |  |  | jack + **s** |
+| weeds |  |  | weed + **s** |
+| roads |  |  | road + **s** |
+| folks |  |  | folk + **s** |
+| steps |  |  | step + **s** |
+| props |  |  | prop + **s** |
+| chips |  |  | chip + **s** |
+| teens |  |  | teen + **s** |
+| craps |  |  | crap + **s** |
+| maths |  |  | math + **s** |
+| specs |  |  | spec + **s** |
+| corps |  |  | corp + **s** |
+| links |  |  | link + **s** |
+| allis |  |  | alli + **s** |
 | always | noun |  | alway + **s** |
 | afters | noun |  | after + **s** |
 | greens | noun |  | green + **s** |
@@ -149,6 +183,25 @@
 | vapors |  |  | vapor + **s** |
 | viands |  |  | viand + **s** |
 | waders |  |  | wader + **s** |
+| plyers |  |  | plyer + **s** |
+| sevens |  |  | seven + **s** |
+| majors |  |  | major + **s** |
+| minors |  |  | minor + **s** |
+| slacks |  |  | slack + **s** |
+| basics |  |  | basic + **s** |
+| sweats |  |  | sweat + **s** |
+| briefs |  |  | brief + **s** |
+| boards |  |  | board + **s** |
+| assets |  |  | asset + **s** |
+| ethics |  |  | ethic + **s** |
+| scrubs |  |  | scrub + **s** |
+| cosmos |  |  | cosmo + **s** |
+| papers |  |  | paper + **s** |
+| annals |  |  | annal + **s** |
+| amends |  |  | amend + **s** |
+| optics |  |  | optic + **s** |
+| hearts |  |  | heart + **s** |
+| pliers |  |  | plier + **s** |
 | besides | prep |  | beside + **s** |
 | betimes | adv |  | betime + **s** |
 | oarsman | noun |  | oar + **s** + man |
@@ -196,6 +249,29 @@
 | tropics |  |  | tropic + **s** |
 | velours |  |  | velour + **s** |
 | viewers |  |  | viewer + **s** |
+| prelims |  |  | prelim + **s** |
+| silents |  |  | silent + **s** |
+| vapours |  |  | vapour + **s** |
+| tenpins |  |  | tenpin + **s** |
+| metrics |  |  | metric + **s** |
+| fixings |  |  | fixing + **s** |
+| coevals |  |  | coeval + **s** |
+| boxcars |  |  | boxcar + **s** |
+| straits |  |  | strait + **s** |
+| honours |  |  | honour + **s** |
+| bellows |  |  | bellow + **s** |
+| summons |  |  | summon + **s** |
+| colours |  |  | colour + **s** |
+| manners |  |  | manner + **s** |
+| takings |  |  | taking + **s** |
+| vespers |  |  | vesper + **s** |
+| grounds |  |  | ground + **s** |
+| innings |  |  | inning + **s** |
+| customs |  |  | custom + **s** |
+| drawers |  |  | drawer + **s** |
+| physics |  |  | physic + **s** |
+| bitters |  |  | bitter + **s** |
+| batsman | noun |  | bat + **s** + man |
 | rounders | noun |  | round + er + **s** |
 | crackers | noun |  | cracker + **s** |
 | unawares | adv |  | unaware + **s** |
@@ -260,6 +336,24 @@
 | victuals |  |  | victual + **s** |
 | whiskers |  |  | whisker + **s** |
 | workings |  |  | working + **s** |
+| pickings |  |  | picking + **s** |
+| diggings |  |  | digging + **s** |
+| snuffers |  |  | snuffer + **s** |
+| bloomers |  |  | bloomer + **s** |
+| classics |  |  | classic + **s** |
+| cleaners |  |  | cleaner + **s** |
+| cleavers |  |  | cleaver + **s** |
+| aquatics |  |  | aquatic + **s** |
+| ceramics |  |  | ceramic + **s** |
+| feelings |  |  | feeling + **s** |
+| quarters |  |  | quarter + **s** |
+| channels |  |  | channel + **s** |
+| graphics |  |  | graphic + **s** |
+| contents |  |  | content + **s** |
+| winnings |  |  | winning + **s** |
+| cobblers |  |  | cobbler + **s** |
+| sideways |  |  | sideway + **s** |
+| scissors |  |  | scissor + **s** |
 | economics | noun |  | economic + **s** |
 | liturgics | noun |  | liturgic + **s** |
 | sometimes | adv |  | sometime + **s** |
@@ -299,6 +393,19 @@
 | sprinkles |  |  | sprinkle + **s** |
 | strangles |  |  | strangle + **s** |
 | washables |  |  | washable + **s** |
+| settlings |  |  | settling + **s** |
+| drippings |  |  | dripping + **s** |
+| harmonics |  |  | harmonic + **s** |
+| hymeneals |  |  | hymeneal + **s** |
+| hysterics |  |  | hysteric + **s** |
+| logistics |  |  | logistic + **s** |
+| trappings |  |  | trapping + **s** |
+| leftovers |  |  | leftover + **s** |
+| trimmings |  |  | trimming + **s** |
+| athletics |  |  | athletic + **s** |
+| mnemonics |  |  | mnemonic + **s** |
+| billiards |  |  | billiard + **s** |
+| mechanics |  |  | mechanic + **s** |
 | jackanapes | noun |  | jackanape + **s** |
 | ballistics | noun |  | ballistic + **s** |
 | hereabouts | adv |  | hereabout + **s** |
@@ -322,6 +429,15 @@
 | spectacles |  |  | spectacle + **s** |
 | spillikins |  |  | spillikin + **s** |
 | subtropics |  |  | subtropic + **s** |
+| metalworks |  |  | metalwork + **s** |
+| quadratics |  |  | quadratic + **s** |
+| goldfields |  |  | goldfield + **s** |
+| cracklings |  |  | crackling + **s** |
+| jackstraws |  |  | jackstraw + **s** |
+| isometrics |  |  | isometric + **s** |
+| geriatrics |  |  | geriatric + **s** |
+| dialectics |  |  | dialectic + **s** |
+| statistics |  |  | statistic + **s** |
 | whereabouts | adv |  | whereabout + **s** |
 | thereabouts | adv |  | thereabout + **s** |
 | acupressure |  |  | acu + pres + **s** + ure |
@@ -337,6 +453,10 @@
 | proceedings |  |  | proceeding + **s** |
 | silversides |  |  | silverside + **s** |
 | sweetbreads |  |  | sweetbread + **s** |
+| prosthetics |  |  | prosthetic + **s** |
+| credentials |  |  | credential + **s** |
+| diagnostics |  |  | diagnostic + **s** |
+| townspeople | noun |  | town + **s** + people |
 | orthodontics | noun |  | orthodontic + **s** |
 | hermeneutics | noun |  | hermeneutic + **s** |
 | hairsbreadth | noun |  | hair + **s** + breadth |
@@ -346,6 +466,7 @@
 | instructions |  |  | instruction + **s** |
 | summercaters |  |  | summercater + **s** |
 | transactions |  |  | transaction + **s** |
+| headquarters |  |  | headquarter + **s** |
 | pharmaceutics | noun |  | pharmaceutic + **s** |
 | draftsmanship | noun |  | draft + **s** + man + ship |
 | statesmanlike | adj |  | state + **s** + man + like |
@@ -353,11 +474,15 @@
 | swordsmanship | noun |  | sword + **s** + man + ship |
 | circumstances |  |  | circumstance + **s** |
 | stockholdings |  |  | stockholding + **s** |
+| propaedeutics |  |  | propaedeutic + **s** |
+| alphanumerics |  |  | alphanumeric + **s** |
+| aeromechanics |  |  | aeromechanic + **s** |
 | frontierswoman | noun |  | frontier + **s** + woman |
 | microeconomics | noun |  | micro + economic + **s** |
 | coastguardsman | noun |  | coastguard + **s** + man |
 | communications |  |  | communication + **s** |
 | congratulations |  |  | congratulation + **s** |
+| microelectronics |  |  | microelectronic + **s** |
 
 ## 证据原文
 

@@ -30,6 +30,7 @@
 
 ## 以该字母开头的词根
 
+- [dab](dab.root.md) — 
 - [dabble](dabble.root.md) — 
 - [dacoit](dacoit.md) — 
 - [dactyl](dactyl.md) — 
@@ -54,6 +55,7 @@
 - [dampen](dampen.md) — 
 - [damsel](damsel.md) — 
 - [dance](dance.md) — 
+- [dancing](dancing.root.md) — 
 - [dandify](dandify.root.md) — 
 - [dandy](dandy.md) — 
 - [danger](danger.md) — 
@@ -61,6 +63,8 @@
 - [dangle](dangle.md) — 
 - [dank](dank.md) — 
 - [dapper](dapper.md) — 
+- [dapple](dapple.root.md) — 
+- [dappled](dappled.root.md) — 
 - [dare](dare.md) — 
 - [daredevil](daredevil.md) — 
 - [daring](daring.md) — 
@@ -72,6 +76,7 @@
 - [dash](dash.md) — 
 - [dashing](dashing.md) — 
 - [dastard](dastard.md) — 
+- [data](data.root.md) — 
 - [datable](datable.md) — 
 - [date](date.md) — 
 - [dated](dated.md) — 
@@ -84,6 +89,7 @@
 - [daw](daw.md) — 
 - [dawdle](dawdle.root.md) — 
 - [day](day.md) — 
+- [daydream](daydream.root.md) — 
 - [daze](daze.md) — 
 - [dazed](dazed.md) — 
 - [dazzle](dazzle.md) — 
@@ -91,6 +97,7 @@
 - [deacon](deacon.md) — 
 - [dead](dead.md) — 
 - [deaden](deaden.root.md) — 
+- [deadlock](deadlock.root.md) — 
 - [deaf](deaf.md) — 
 - [deafen](deafen.root.md) — 
 - [deal](deal.md) — 
@@ -98,6 +105,7 @@
 - [dealing](dealing.root.md) — 
 - [dean](dean.md) — 
 - [dear](dear.md) — 
+- [dearly](dearly.root.md) — 
 - [death](death.md) — 
 - [debar](debar.md) — 
 - [debark](debark.root.md) — 
@@ -112,17 +120,20 @@
 - [debunk](debunk.root.md) — 
 - [dec](dec.root.md) — 
 - [deca](deca.root.md) — 
+- [decadence](decadence.root.md) — 
 - [decamp](decamp.md) — 
 - [decant](decant.md) — 
 - [decapitate](decapitate.root.md) — 
 - [decay](decay.md) — 
 - [decease](decease.md) — 
+- [deceit](deceit.root.md) — 
 - [deceitful](deceitful.md) — 
 - [deceive](deceive.md) — 
 - [deceiving](deceiving.md) — 
 - [decent](decent.md) — 
 - [decentralise](decentralise.root.md) — 
 - [decentralize](decentralize.root.md) — 
+- [deception](deception.root.md) — 
 - [deceptive](deceptive.md) — 
 - [deci](deci.root.md) — 
 - [decide](decide.root.md) — 
@@ -133,6 +144,10 @@
 - [deciphered](deciphered.md) — 
 - [decisive](decisive.md) — 
 - [deck](deck.md) — 
+- [decker](decker.root.md) — 
+- [deckle](deckle.root.md) — 
+- [declar](declar.stem.md) — 
+- [declarati](declarati.stem.md) — 
 - [declare](declare.root.md) — 
 - [declared](declared.md) — 
 - [declassify](declassify.root.md) — 
@@ -211,7 +226,9 @@
 - [deject](deject.md) — 
 - [dejected](dejected.md) — 
 - [deka](deka.md) — 
+- [delay](delay.root.md) — 
 - [delect](delect.md) — 
+- [delegate](delegate.root.md) — 
 - [deliberate](deliberate.md) — 
 - [delible](delible.root.md) — 
 - [delicacy](delicacy.md) — 
@@ -252,6 +269,7 @@
 - [demonstration](demonstration.md) — 
 - [demonstrative](demonstrative.md) — 
 - [demonstrator](demonstrator.md) — 
+- [demoralise](demoralise.root.md) — 
 - [demoralize](demoralize.root.md) — 
 - [demote](demote.root.md) — 
 - [demure](demure.md) — 
@@ -260,6 +278,7 @@
 - [denature](denature.root.md) — 
 - [dendr](dendr.md) — 
 - [dendrocyte](dendrocyte.md) — 
+- [denial](denial.root.md) — 
 - [denigrate](denigrate.root.md) — 
 - [denomination](denomination.md) — 
 - [denominational](denominational.md) — 
@@ -288,13 +307,17 @@
 - [depolarise](depolarise.root.md) — 
 - [depopulate](depopulate.root.md) — 
 - [deport](deport.md) — 
+- [deposit](deposit.root.md) — 
 - [deposition](deposition.md) — 
 - [deprave](deprave.root.md) — 
 - [deprecate](deprecate.root.md) — 
+- [deprecating](deprecating.root.md) — 
 - [deprecative](deprecative.md) — 
 - [depreciate](depreciate.root.md) — 
+- [depreciation](depreciation.root.md) — 
 - [depress](depress.md) — 
 - [depressing](depressing.md) — 
+- [depressive](depressive.root.md) — 
 - [deprive](deprive.root.md) — 
 - [deputy](deputy.root.md) — 
 - [deracinate](deracinate.root.md) — 
@@ -357,6 +380,7 @@
 - [destine](destine.md) — 
 - [destroy](destroy.md) — 
 - [destruct](destruct.root.md) — 
+- [destruction](destruction.root.md) — 
 - [destructive](destructive.md) — 
 - [desynchronize](desynchronize.root.md) — 
 - [detach](detach.md) — 
@@ -379,11 +403,13 @@
 - [detonate](detonate.root.md) — 
 - [detract](detract.md) — 
 - [detrimental](detrimental.md) — 
+- [deuce](deuce.root.md) — 
 - [deuced](deuced.md) — 
 - [devalue](devalue.root.md) — 
 - [devastate](devastate.root.md) — 
 - [develop](develop.root.md) — 
 - [developed](developed.md) — 
+- [developing](developing.root.md) — 
 - [development](development.md) — 
 - [developmental](developmental.md) — 
 - [deviating](deviating.md) — 
@@ -400,6 +426,7 @@
 - [devour](devour.md) — 
 - [devout](devout.md) — 
 - [dew](dew.md) — 
+- [dewy](dewy.root.md) — 
 - [dexterous](dexterous.md) — 
 - [dextral](dextral.md) — 
 - [dextrous](dextrous.md) — 
@@ -413,6 +440,7 @@
 - [diagnosable](diagnosable.md) — 
 - [diagnose](diagnose.root.md) — 
 - [diagnosed](diagnosed.md) — 
+- [diagnostic](diagnostic.root.md) — 
 - [diagonal](diagonal.md) — 
 - [diagonalize](diagonalize.root.md) — 
 - [diagrammatical](diagrammatical.md) — 
@@ -433,6 +461,9 @@
 - [dichotomous](dichotomous.md) — 
 - [dichotomy](dichotomy.root.md) — 
 - [dick](dick.md) — 
+- [dickey](dickey.root.md) — 
+- [dickie](dickie.root.md) — 
+- [dicky](dicky.root.md) — 
 - [dicotyledon](dicotyledon.md) — 
 - [dictate](dictate.root.md) — 
 - [dictator](dictator.md) — 
@@ -442,8 +473,11 @@
 - [didact](didact.md) — 
 - [didactic](didactic.md) — 
 - [diddle](diddle.root.md) — 
+- [diddly](diddly.root.md) — 
 - [dideoxy](dideoxy.md) — 
 - [die](die.md) — 
+- [diesel](diesel.root.md) — 
+- [diet](diet.root.md) — 
 - [differ](differ.md) — 
 - [difference](difference.md) — 
 - [different](different.md) — 
@@ -462,12 +496,14 @@
 - [digestion](digestion.md) — 
 - [digg](digg.md) — 
 - [digger](digger.md) — 
+- [digging](digging.root.md) — 
 - [dight](dight.md) — 
 - [digit](digit.root.md) — 
 - [digital](digital.md) — 
 - [digitalis](digitalis.root.md) — 
 - [digitalise](digitalise.root.md) — 
 - [digitate](digitate.md) — 
+- [digitise](digitise.root.md) — 
 - [digitize](digitize.root.md) — 
 - [dignified](dignified.md) — 
 - [dignify](dignify.root.md) — 
@@ -483,12 +519,15 @@
 - [dim](dim.md) — 
 - [dimension](dimension.md) — 
 - [dimensional](dimensional.md) — 
+- [dimensionality](dimensionality.root.md) — 
 - [diminish](diminish.root.md) — 
 - [diminished](diminished.md) — 
 - [diminutive](diminutive.md) — 
 - [dimmed](dimmed.md) — 
 - [dine](dine.root.md) — 
+- [ding](ding.root.md) — 
 - [dingy](dingy.root.md) — 
+- [dining](dining.root.md) — 
 - [dinner](dinner.md) — 
 - [diocese](diocese.md) — 
 - [diol](diol.md) — 
@@ -500,6 +539,7 @@
 - [diploid](diploid.md) — 
 - [diplomat](diplomat.md) — 
 - [diplomatic](diplomatic.md) — 
+- [dipper](dipper.root.md) — 
 - [dipso](dipso.md) — 
 - [dire](dire.md) — 
 - [direct](direct.md) — 
@@ -542,6 +582,7 @@
 - [discipline](discipline.md) — 
 - [disciplined](disciplined.md) — 
 - [disclaim](disclaim.md) — 
+- [disclose](disclose.root.md) — 
 - [disclosed](disclosed.md) — 
 - [disco](disco.md) — 
 - [discoid](discoid.md) — 
@@ -573,6 +614,7 @@
 - [discretion](discretion.md) — 
 - [discriminate](discriminate.md) — 
 - [discriminating](discriminating.md) — 
+- [discrimination](discrimination.root.md) — 
 - [discursive](discursive.md) — 
 - [discuss](discuss.md) — 
 - [disdainful](disdainful.md) — 
@@ -587,6 +629,7 @@
 - [disgorge](disgorge.md) — 
 - [disgrace](disgrace.md) — 
 - [disgraceful](disgraceful.md) — 
+- [disguise](disguise.root.md) — 
 - [disguised](disguised.md) — 
 - [disgust](disgust.md) — 
 - [disgusted](disgusted.md) — 
@@ -595,9 +638,11 @@
 - [dishearten](dishearten.md) — 
 - [dishevel](dishevel.root.md) — 
 - [dishonest](dishonest.md) — 
+- [dishonor](dishonor.root.md) — 
 - [dishonorable](dishonorable.md) — 
 - [dishonourable](dishonourable.md) — 
 - [disillusion](disillusion.md) — 
+- [disincline](disincline.root.md) — 
 - [disinfect](disinfect.md) — 
 - [disingenuous](disingenuous.md) — 
 - [disinherit](disinherit.md) — 
@@ -610,6 +655,7 @@
 - [disjointed](disjointed.md) — 
 - [disjunction](disjunction.md) — 
 - [disk](disk.md) — 
+- [dislike](dislike.root.md) — 
 - [dislocate](dislocate.root.md) — 
 - [dislodge](dislodge.md) — 
 - [disloyal](disloyal.md) — 
@@ -651,6 +697,7 @@
 - [disqualify](disqualify.root.md) — 
 - [disquiet](disquiet.md) — 
 - [disquieting](disquieting.md) — 
+- [disregard](disregard.root.md) — 
 - [disreputable](disreputable.md) — 
 - [disrespectful](disrespectful.md) — 
 - [disrupt](disrupt.md) — 
@@ -695,10 +742,14 @@
 - [disturbed](disturbed.md) — 
 - [disturbing](disturbing.md) — 
 - [disunite](disunite.root.md) — 
+- [disuse](disuse.root.md) — 
+- [ditch](ditch.root.md) — 
 - [dither](dither.root.md) — 
 - [dithyramb](dithyramb.md) — 
 - [diuretic](diuretic.md) — 
 - [dive](dive.md) — 
+- [diver](diver.root.md) — 
+- [diverge](diverge.root.md) — 
 - [diverse](diverse.md) — 
 - [diversified](diversified.md) — 
 - [diversify](diversify.root.md) — 
@@ -730,6 +781,7 @@
 - [doe](doe.md) — 
 - [doer](doer.md) — 
 - [dog](dog.md) — 
+- [doge](doge.root.md) — 
 - [dogfight](dogfight.md) — 
 - [dogged](dogged.md) — 
 - [dogmatic](dogmatic.md) — 
@@ -755,10 +807,12 @@
 - [domino](domino.root.md) — 
 - [domitable](domitable.md) — 
 - [done](done.md) — 
+- [dong](dong.root.md) — 
 - [doodle](doodle.md) — 
 - [doom](doom.suffix.md) — 
 - [door](door.md) — 
 - [dopa](dopa.md) — 
+- [dope](dope.root.md) — 
 - [dor](dor.md) — 
 - [dorm](dorm.md) — 
 - [dorsal](dorsal.md) — 
@@ -773,15 +827,19 @@
 - [doubtful](doubtful.md) — 
 - [doubtless](doubtless.md) — 
 - [dough](dough.md) — 
+- [doughnut](doughnut.root.md) — 
 - [dour](dour.md) — 
 - [douse](douse.root.md) — 
 - [dove](dove.md) — 
 - [dovish](dovish.md) — 
 - [dowdy](dowdy.root.md) — 
+- [dowel](dowel.root.md) — 
 - [dower](dower.md) — 
 - [down](down.md) — 
 - [downhearted](downhearted.md) — 
 - [downright](downright.md) — 
+- [downsize](downsize.root.md) — 
+- [downward](downward.root.md) — 
 - [dowse](dowse.root.md) — 
 - [doze](doze.root.md) — 
 - [dozen](dozen.root.md) — 
@@ -806,6 +864,7 @@
 - [draught](draught.md) — 
 - [draughts](draughts.md) — 
 - [draw](draw.md) — 
+- [drawer](drawer.root.md) — 
 - [drawers](drawers.md) — 
 - [drawl](drawl.md) — 
 - [drawn](drawn.md) — 
@@ -820,7 +879,10 @@
 - [drear](drear.md) — 
 - [dreary](dreary.root.md) — 
 - [drench](drench.md) — 
+- [drenched](drenched.root.md) — 
 - [dress](dress.md) — 
+- [dressed](dressed.root.md) — 
+- [dresser](dresser.root.md) — 
 - [dressing](dressing.md) — 
 - [dried](dried.md) — 
 - [drift](drift.md) — 
@@ -829,8 +891,10 @@
 - [drinkable](drinkable.md) — 
 - [drinker](drinker.md) — 
 - [drip](drip.md) — 
+- [dripping](dripping.root.md) — 
 - [drippy](drippy.root.md) — 
 - [drive](drive.md) — 
+- [driven](driven.root.md) — 
 - [driver](driver.md) — 
 - [drizzle](drizzle.root.md) — 
 - [droll](droll.md) — 
@@ -845,9 +909,11 @@
 - [drowsy](drowsy.root.md) — 
 - [drug](drug.md) — 
 - [drum](drum.md) — 
+- [drunk](drunk.root.md) — 
 - [drunken](drunken.md) — 
 - [drupe](drupe.md) — 
 - [dry](dry.md) — 
+- [dryer](dryer.root.md) — 
 - [du](du.md) — 
 - [dual](dual.md) — 
 - [dub](dub.root.md) — 
@@ -857,10 +923,12 @@
 - [duchess](duchess.md) — 
 - [duck](duck.md) — 
 - [duckpin](duckpin.root.md) — 
+- [duckweed](duckweed.root.md) — 
 - [ductile](ductile.md) — 
 - [dud](dud.root.md) — 
 - [due](due.md) — 
 - [duel](duel.md) — 
+- [duff](duff.root.md) — 
 - [duke](duke.md) — 
 - [dull](dull.md) — 
 - [duly](duly.md) — 
@@ -868,6 +936,7 @@
 - [dumbfound](dumbfound.root.md) — 
 - [dump](dump.md) — 
 - [dumpling](dumpling.root.md) — 
+- [dun](dun.root.md) — 
 - [dunce](dunce.root.md) — 
 - [dunder](dunder.md) — 
 - [dung](dung.md) — 
@@ -876,8 +945,10 @@
 - [duodenal](duodenal.md) — 
 - [duplicate](duplicate.root.md) — 
 - [duplication](duplication.md) — 
+- [durable](durable.root.md) — 
 - [dural](dural.md) — 
 - [dusk](dusk.md) — 
+- [dusky](dusky.root.md) — 
 - [dust](dust.md) — 
 - [dustpan](dustpan.md) — 
 - [dutiful](dutiful.md) — 

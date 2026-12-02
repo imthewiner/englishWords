@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | masses |  |  | **mass** + es |
 | biomass | noun |  | bio + **mass** |
+| mass-produce |  |  | **mass-** + produce |
+| mass-spectrometric |  |  | **mass-** + spectrometric |
 
 ## 证据原文
 

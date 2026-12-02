@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | intrust | verb |  | in + **trust** |
 | trustee | noun |  | **trust** + ee |
 | truster | noun |  | **trust** + er |
+| trusted |  |  | **trust** + ed |
 | distrust | noun |  | dis + **trust** |
 | trustful | adj |  | **trust** + ful |
 | trusting | verb |  | **trust** + ing |

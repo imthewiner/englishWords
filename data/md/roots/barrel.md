@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | barreled |  |  | **barrel** + ed |
 | barrelful | noun |  | **barrel** + ful |
 | barrelled |  |  | **barrell** + ed |
+| barrel-shaped |  |  | **barrel-** + shaped |
+| cracker-barrel |  |  | cracker- + **barrel** |
 
 ## 证据原文
 

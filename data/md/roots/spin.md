@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | downspin | noun |  | down + **spin** |
 | spinster | noun |  | **spin** + ster |
 | spinning |  |  | **spinn** + ing |
+| spin-dry |  |  | **spin-** + dry |
+| spin-off |  |  | **spin-** + off |
 | spinnable | adj |  | **spinn** + able |
 | spinsterhood | noun |  | **spin** + ster + hood |
 | spinnability | noun |  | **spinn** + ability |

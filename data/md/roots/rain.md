@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | raining |  |  | **rain** + ing |
 | rainless | adj |  | **rain** + less |
 | rainproof | adj |  | **rain** + proof |
+| rain-wash |  |  | **rain-** + wash |
 
 ## 证据原文
 

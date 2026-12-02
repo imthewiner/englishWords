@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,9 @@
 | sistership | noun |  | **sister** + ship |
 | stepsister | noun |  | step + **sister** |
 | sisterlike | adj |  | **sister** + like |
+| half-sister |  |  | half- + **sister** |
+| sister-in-law |  |  | **sister-** + in- + law |
+| foster-sister |  |  | foster- + **sister** |
 
 ## 证据原文
 

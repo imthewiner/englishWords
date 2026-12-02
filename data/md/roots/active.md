@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | radioactive | adj |  | radio + **active** |
 | retroactive | adj |  | retro + **active** |
 | psychoactive | adj |  | psycho + **active** |
+| surface-active |  |  | surface- + **active** |
 
 ## 证据原文
 

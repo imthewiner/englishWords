@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | training |  |  | **train** + ing |
 | untrained | adj |  | un + **train** + ed |
 | traineeship | noun |  | **train** + ee + ship |
+| house-train |  |  | house- + **train** |
+| toilet-train |  |  | toilet- + **train** |
 
 ## 证据原文
 

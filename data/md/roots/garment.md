@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | garmentless | adj |  | **garment** + less |
 | overgarment | noun |  | over + **garment** |
 | undergarment | noun |  | under + **garment** |
+| garment-worker |  |  | **garment-** + worker |
 
 ## 证据原文
 

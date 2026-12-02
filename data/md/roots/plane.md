@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（11）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | planeness | noun |  | **plane** + ness |
 | aeroplane | verb |  | aero + **plane** |
 | planation | noun |  | **plan** + ation |
+| ski-plane |  |  | ski- + **plane** |
+| twin-propeller-plane |  |  | twin- + propeller- + **plane** |
 
 ## 证据原文
 

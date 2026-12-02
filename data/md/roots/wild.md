@@ -9,13 +9,15 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | wildly | adv |  | **wild** + ly |
 | wilding | verb |  | **wild** + ing |
 | wildness | noun |  | **wild** + ness |
+| wild-eyed |  |  | **wild-** + eyed |
+| semi-wild |  |  | semi- + **wild** |
 
 ## 证据原文
 

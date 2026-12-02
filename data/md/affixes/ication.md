@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | application | noun |  | appl + **ication** |
 | modification | noun |  | modif + **ication** |
 | glorification | noun |  | glorif + **ication** |
+| mortification | noun |  | mortif + **ication** |
 
 ## 证据原文
 

@@ -14,14 +14,18 @@
 
 > 说明：该词素的更早来源在学界仍有争议。
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | panic | adj |  | **pan** + ic |
+| pan-fry |  |  | **pan-** + fry |
 | panorama | n. | 全景；全貌 | **pan** + o + rama |
 | pantheon | n. | 万神殿；众神 | **pan** + the + on |
+| ash-pan |  |  | ash- + **pan** |
 | pandemic | adj. | 大流行的；全球流行的 | **pan** + dem + ic |
+| pan-broil |  |  | **pan-** + broil |
+| patty-pan |  |  | patty- + **pan** |
 
 ## 证据原文
 

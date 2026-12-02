@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | direction | noun |  | **direct** + ion |
 | misdirect | verb |  | mis + **direct** |
 | directory | noun |  | **direct** + ory |
+| directing |  |  | **direct** + ing |
 | directness | noun |  | **direct** + ness |
 | directional | noun |  | **direct** + ion + al |
 | misdirection | noun |  | mis + **direct** + ion |

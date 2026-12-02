@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（40）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | spherometer | noun |  | sphero + **meter** |
 | psychrometer | noun |  | psychro + **meter** |
 | interferometer | noun |  | interfer + o + **meter** |
+| kilogram-meter |  |  | kilogram- + **meter** |
 
 ## 证据原文
 

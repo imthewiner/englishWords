@@ -36,6 +36,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vacillate](vacillate.root.md) — 
 - [vacuole](vacuole.root.md) — 
 - [vacuous](vacuous.md) — 
+- [vacuum](vacuum.root.md) — 
 - [vagina](vagina.root.md) — 
 - [vaginitis](vaginitis.md) — 
 - [vague](vague.md) — 
@@ -44,6 +45,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [valence](valence.md) — 
 - [valency](valency.md) — 
 - [valent](valent.md) — 
+- [valiance](valiance.root.md) — 
 - [valiant](valiant.md) — 
 - [valid](valid.md) — 
 - [validate](validate.root.md) — 
@@ -62,6 +64,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vamp](vamp.md) — 
 - [van](van.md) — 
 - [vandal](vandal.md) — 
+- [vanilla](vanilla.root.md) — 
 - [vanish](vanish.md) — 
 - [vanishing](vanishing.md) — 
 - [vanquish](vanquish.md) — 
@@ -93,9 +96,11 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [varying](varying.md) — 
 - [vas](vas.md) — 
 - [vascular](vascular.md) — 
+- [vase](vase.root.md) — 
 - [vasectomy](vasectomy.root.md) — 
 - [vaso](vaso.root.md) — 
 - [vast](vast.md) — 
+- [vault](vault.root.md) — 
 - [vaunt](vaunt.md) — 
 - [vaunting](vaunting.md) — 
 - [veer](veer.root.md) — 
@@ -104,14 +109,17 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vehement](vehement.md) — 
 - [veil](veil.md) — 
 - [vein](vein.md) — 
+- [veined](veined.root.md) — 
 - [velocity](velocity.md) — 
 - [velour](velour.root.md) — 
 - [velvet](velvet.md) — 
+- [velvety](velvety.root.md) — 
 - [ven](ven.md) — 来
 - [venal](venal.md) — 
 - [vend](vend.md) — 
 - [vendible](vendible.md) — 
 - [vendor](vendor.md) — 
+- [veneer](veneer.root.md) — 
 - [venene](venene.md) — 
 - [venerable](venerable.md) — 
 - [venerate](venerate.root.md) — 
@@ -129,6 +137,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [ventral](ventral.md) — 
 - [ventricular](ventricular.md) — 
 - [venture](venture.root.md) — 
+- [venturer](venturer.root.md) — 
 - [venturesome](venturesome.md) — 
 - [verb](verb.md) — 
 - [verbal](verbal.md) — 
@@ -153,6 +162,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vertical](vertical.md) — 
 - [vesical](vesical.md) — 
 - [vesicle](vesicle.md) — 
+- [vesper](vesper.root.md) — 
 - [vest](vest.md) — 
 - [vestigate](vestigate.md) — 
 - [vestment](vestment.md) — 
@@ -168,6 +178,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vibrion](vibrion.md) — 
 - [vicar](vicar.md) — 
 - [vicarious](vicarious.md) — 
+- [vice](vice.root.md) — 
 - [viceroy](viceroy.md) — 
 - [vicious](vicious.md) — 
 - [victim](victim.md) — 
@@ -199,6 +210,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [violence](violence.md) — 
 - [violent](violent.md) — 
 - [violently](violently.md) — 
+- [violet](violet.root.md) — 
 - [violin](violin.md) — 
 - [viral](viral.md) — 
 - [virgin](virgin.md) — 
@@ -208,9 +220,11 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [virology](virology.root.md) — 
 - [virtual](virtual.md) — 
 - [virtuous](virtuous.md) — 
+- [virulence](virulence.root.md) — 
 - [virulent](virulent.md) — 
 - [virus](virus.md) — 
 - [visage](visage.md) — 
+- [viscera](viscera.root.md) — 
 - [visceral](visceral.md) — 
 - [viscid](viscid.md) — 
 - [visco](visco.md) — 
@@ -265,6 +279,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [volitional](volitional.md) — 
 - [volt](volt.md) — 
 - [volta](volta.md) — 
+- [voltage](voltage.root.md) — 
 - [voltaic](voltaic.md) — 
 - [voluble](voluble.root.md) — 
 - [volume](volume.root.md) — 
@@ -283,6 +298,7 @@ V 来自拉丁 V/U 尚未分化的时代。中世纪晚期，书写中逐渐用�
 - [vowel](vowel.md) — 
 - [voyeur](voyeur.md) — 
 - [voyeuristic](voyeuristic.md) — 
+- [vulcanise](vulcanise.root.md) — 
 - [vulcanize](vulcanize.root.md) — 
 - [vulcanized](vulcanized.md) — 
 - [vulgar](vulgar.md) — 

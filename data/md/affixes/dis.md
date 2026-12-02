@@ -13,7 +13,7 @@
 3. 古法语 des-
 4. 英语 dis-
 
-## 相关单词（194）
+## 相关单词（195）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -85,6 +85,7 @@
 | disbelief | noun |  | **dis** + belief |
 | disfavour | noun |  | **dis** + favour |
 | displease | verb |  | **dis** + please |
+| disoblige | verb |  | **dis** + oblige |
 | dimorphism | noun |  | **di** + morphism |
 | dispossess | verb |  | **dis** + possess |
 | disembroil | verb |  | **dis** + embroil |

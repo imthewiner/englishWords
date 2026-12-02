@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,10 @@
 | bedless | adj |  | **bed** + less |
 | bedside | noun |  | **bed** + side |
 | bedding | noun |  | **bedd** + ing |
+| bed-hop |  |  | **bed-** + hop |
+| plank-bed |  |  | plank- + **bed** |
+| bed-ground |  |  | **bed-** + ground |
+| bed-wetting |  |  | **bed-** + wetting |
 
 ## 证据原文
 

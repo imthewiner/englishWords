@@ -13,7 +13,7 @@
 3. 晚期拉丁 -izāre
 4. 英语 -ize
 
-## 相关单词（443）
+## 相关单词（457）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -80,6 +80,10 @@
 | nasalise |  |  | nasal + **ise** |
 | sanitise |  |  | sanit + **ise** |
 | solarise |  |  | solar + **ise** |
+| creolize | verb |  | creol + **ize** |
+| deputize | verb |  | deput + **ize** |
+| digitize | verb |  | digit + **ize** |
+| maximize | verb |  | maxim + **ize** |
 | advertise | v. | 做广告 | ad + vert + **ise** |
 | patronize | verb |  | patron + **ize** |
 | visualize | verb |  | visual + **ize** |
@@ -184,7 +188,6 @@
 | empathise |  |  | empath + **ise** |
 | empathize |  |  | empath + **ize** |
 | epitomise |  |  | epitom + **ise** |
-| factorise |  |  | factor + **ise** |
 | fossilise |  |  | fossil + **ise** |
 | ghettoise |  |  | ghetto + **ise** |
 | hygienise |  |  | hygien + **ise** |
@@ -193,7 +196,6 @@
 | labialise |  |  | labial + **ise** |
 | marbleise |  |  | marble + **ise** |
 | mercerise |  |  | mercer + **ise** |
-| modernise |  |  | modern + **ise** |
 | mythicise |  |  | mythic + **ise** |
 | pauperise |  |  | pauper + **ise** |
 | powderise |  |  | powder + **ise** |
@@ -205,6 +207,10 @@
 | subsidise |  |  | subsid + **ise** |
 | summerise |  |  | summer + **ise** |
 | symbolise |  |  | symbol + **ise** |
+| epitomize | verb |  | epitom + **ize** |
+| subsidize | verb |  | subsid + **ize** |
+| factorise |  |  | factor + **ise** |
+| modernise |  |  | modern + **ise** |
 | burglarize | verb |  | burglar + **ize** |
 | polemicize | verb |  | polemic + **ize** |
 | decolorize | verb |  | de + color + **ize** |
@@ -299,7 +305,6 @@
 | apostatise |  |  | apostat + **ise** |
 | autotomise |  |  | autotom + **ise** |
 | bestialise |  |  | bestial + **ise** |
-| burglarise |  |  | burglar + **ise** |
 | capitalise |  |  | capital + **ise** |
 | caramelise |  |  | caramel + **ise** |
 | crystalise |  |  | crystal + **ise** |
@@ -320,6 +325,9 @@
 | symphonize |  |  | symphon + **ize** |
 | tabularise |  |  | tabular + **ise** |
 | theologise |  |  | theolog + **ise** |
+| apostatize | verb |  | apostat + **ize** |
+| rhapsodize | verb |  | rhapsod + **ize** |
+| burglarise |  |  | burglar + **ise** |
 | synchronize | v. | 同步；使同时 | syn + chron + **ize** |
 | exteriorize | verb |  | exterior + **ize** |
 | communalize | verb |  | communal + **ize** |
@@ -391,6 +399,11 @@
 | proselytise |  |  | proselyt + **ise** |
 | telepathise |  |  | telepath + **ise** |
 | vasectomise |  |  | vasectom + **ise** |
+| proselytize | verb |  | proselyt + **ize** |
+| extemporize | verb |  | extempor + **ize** |
+| hyperbolize | verb |  | hyperbol + **ize** |
+| vasectomize | verb |  | vasectom + **ize** |
+| monologuize | verb |  | monologu + **ize** |
 | sectionalize | verb |  | sectional + **ize** |
 | diphthongize | verb |  | diphthong + **ize** |
 | porcelainize | verb |  | porcelain + **ize** |
@@ -459,6 +472,7 @@
 | hypophysectomise |  |  | hypophysectom + **ise** |
 | institutionalise |  |  | institutional + **ise** |
 | unsubstantialise |  |  | unsubstantial + **ise** |
+| hypophysectomize | verb |  | hypophysectom + **ize** |
 | constitutionalize | verb |  | constitution + al + **ize** |
 
 ## 证据原文

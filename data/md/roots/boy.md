@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | boyhood | noun |  | **boy** + hood |
 | boyishly | adv |  | **boy** + ish + ly |
 | boyishness | noun |  | **boy** + ish + ness |
+| barrow-boy |  |  | barrow- + **boy** |
 
 ## 证据原文
 

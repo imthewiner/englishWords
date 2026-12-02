@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | disgusted |  |  | **disgust** + ed |
 | disgustful | adj |  | **disgust** + ful |
 | disgusting | adj |  | **disgust** + ing |
+| self-disgust |  |  | self- + **disgust** |
 
 ## 证据原文
 

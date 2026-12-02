@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | holometabolic | adj |  | holo + **metabolic** |
 | metabolically | adv |  | **metabolic** + ally |
 | heterometabolic | adj |  | hetero + **metabolic** |
+| destructive-metabolic |  |  | destructive- + **metabolic** |
+| constructive-metabolic |  |  | constructive- + **metabolic** |
 
 ## 证据原文
 

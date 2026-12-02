@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | circularise | verb |  | **circular** + ise |
 | circularity | noun |  | **circular** + ity |
 | semicircular | adj |  | semi + **circular** |
+| circular-knit |  |  | **circular-** + knit |
 | circularization | noun |  | **circular** + ization |
 
 ## 证据原文

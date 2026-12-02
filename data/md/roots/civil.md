@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | incivility | noun |  | in + **civil** + ity |
 | civilisation | noun |  | **civil** + isation |
 | civilization | name |  | **civil** + ization |
+| civil-libertarian |  |  | **civil-** + libertarian |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（37）
+## 相关单词（41）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | mandatory | noun |  | mandat + **ory** |
 | statutory | adj |  | statut + **ory** |
 | vibratory | adj |  | vibrat + **ory** |
+| excretory | adj |  | excret + **ory** |
 | consistory | noun |  | consist + **ory** |
 | initiatory | adj |  | initiat + **ory** |
 | mitigatory | adj |  | mitigat + **ory** |
@@ -35,6 +36,8 @@
 | ventilatory | adj |  | ventilat + **ory** |
 | vindicatory | adj |  | vindicat + **ory** |
 | denigratory | adj |  | denigrat + **ory** |
+| deprecatory | adj |  | deprecat + **ory** |
+| inculpatory | adj |  | inculpat + **ory** |
 | subdirectory | noun |  | sub + direct + **ory** |
 | anticipatory | adj |  | anticipat + **ory** |
 | assimilatory | adj |  | assimilat + **ory** |
@@ -43,6 +46,7 @@
 | facilitatory | adj |  | facilitat + **ory** |
 | calumniatory | adj |  | calumniat + **ory** |
 | supplicatory | adj |  | supplicat + **ory** |
+| ingratiatory | adj |  | ingratiat + **ory** |
 | hallucinatory | adj |  | hallucinat + **ory** |
 | investigatory | adj |  | investigat + **ory** |
 | participatory | adj |  | participat + **ory** |

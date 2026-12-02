@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | sugared | adj |  | **sugar** + ed |
 | sugarless | adj |  | **sugar** + less |
 | unsugared | adj |  | un + **sugar** + ed |
+| sugar-bush |  |  | **sugar-** + bush |
+| barley-sugar |  |  | barley- + **sugar** |
+| sugar-coated |  |  | **sugar-** + coated |
 
 ## 证据原文
 

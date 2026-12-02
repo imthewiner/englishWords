@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,16 @@
 | enfold | verb |  | en + **fold** |
 | folding | adj |  | **fold** + ing |
 | foldable | adj |  | **fold** + able |
+| six-fold |  |  | six- + **fold** |
+| ten-fold |  |  | ten- + **fold** |
+| two-fold |  |  | two- + **fold** |
+| five-fold |  |  | five- + **fold** |
+| four-fold |  |  | four- + **fold** |
+| nine-fold |  |  | nine- + **fold** |
+| eight-fold |  |  | eight- + **fold** |
+| seven-fold |  |  | seven- + **fold** |
+| three-fold |  |  | three- + **fold** |
+| thousand-fold |  |  | thousand- + **fold** |
 
 ## 证据原文
 

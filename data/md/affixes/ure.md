@@ -13,7 +13,7 @@
 3. 中古英语 -ure
 4. 英语 -ure
 
-## 相关单词（25）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@
 | erasure | noun |  | eras + **ure** |
 | seizure | noun |  | seiz + **ure** |
 | stature | noun |  | stat + **ure** |
+| failure | noun |  | fail + **ure** |
 | pressure | noun |  | pres + s + **ure** |
 | creature | noun |  | creat + **ure** |
 | exposure | noun |  | expos + **ure** |
@@ -33,6 +34,7 @@
 | adventure |  |  | advent + **ure** |
 | recapture | noun |  | re + capt + **ure** |
 | composure | noun |  | compos + **ure** |
+| enclosure | noun |  | enclos + **ure** |
 | prefecture | noun |  | prefect + **ure** |
 | manufacture | v./n. | 制造；产品 | manu + fact + **ure** |
 | acupressure |  |  | acu + pres + s + **ure** |

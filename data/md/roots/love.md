@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,14 @@
 | lovelorn | adj |  | **love** + lorn |
 | lovesome | adj |  | **love** + some |
 | loveable |  |  | **love** + able |
+| love-song |  |  | **love-** + song |
+| self-love |  |  | self- + **love** |
+| love-token |  |  | **love-** + token |
+| love-potion |  |  | **love-** + potion |
+| love-philter |  |  | **love-** + philter |
+| love-philtre |  |  | **love-** + philtre |
+| love-in-winter |  |  | **love-** + in- + winter |
+| love-in-idleness |  |  | **love-** + in- + idleness |
 
 ## 证据原文
 

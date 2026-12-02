@@ -13,7 +13,7 @@
 3. 中古英语 -ous
 4. 英语 -ous
 
-## 相关单词（166）
+## 相关单词（167）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -56,6 +56,7 @@
 | nauseous | adj |  | nause + **ous** |
 | rigorous | adj |  | rigor + **ous** |
 | arborous |  |  | arbor + **ous** |
+| specious | adj |  | speci + **ous** |
 | amorphous | adj. | 无定形的；无组织的 | a + morph + **ous** |
 | anonymous | adj. | 匿名的 | an + onym + **ous** |
 | fibrinous | adj |  | fibrin + **ous** |

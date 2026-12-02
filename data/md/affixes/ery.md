@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（45）
+## 相关单词（46）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -47,6 +47,7 @@
 | machinery | noun |  | machin + **ery** |
 | jewellery | noun |  | jewell + **ery** |
 | shrubbery | noun |  | shrubb + **ery** |
+| midwifery | noun |  | midwif + **ery** |
 | debauchery | noun |  | debauch + **ery** |
 | festoonery | noun |  | festoon + **ery** |
 | bewitchery | noun |  | bewitch + **ery** |

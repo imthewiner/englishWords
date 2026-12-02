@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,9 +19,11 @@
 | turned |  |  | **turn** + ed |
 | turnery | noun |  | **turn** + ery |
 | turning |  |  | **turn** + ing |
+| turn-on |  |  | **turn-** + on |
 | overturn | noun |  | over + **turn** |
 | downturn | noun |  | down + **turn** |
 | turnbuckle | noun |  | **turn** + buck + le |
+| ampere-turn |  |  | ampere- + **turn** |
 
 ## 证据原文
 

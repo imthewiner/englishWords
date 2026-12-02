@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（12）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,11 +18,13 @@
 | drafter | noun |  | **draft** + er |
 | redraft | verb |  | re + **draft** |
 | updraft | noun |  | up + **draft** |
+| drafting |  |  | **draft** + ing |
 | downdraft | noun |  | down + **draft** |
 | overdraft | noun |  | over + **draft** |
 | draftsman | noun |  | **draft** + s + man |
 | draftsperson | noun |  | **draft** + s + person |
 | draftsmanship | noun |  | **draft** + s + man + ship |
+| shallow-draft |  |  | shallow- + **draft** |
 
 ## 证据原文
 

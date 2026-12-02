@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | riser | noun |  | **ris** + er |
 | uprise | verb |  | up + **rise** |
 | rising | verb |  | **ris** + ing |
+| low-rise |  |  | low- + **rise** |
+| high-rise |  |  | high- + **rise** |
 
 ## 证据原文
 

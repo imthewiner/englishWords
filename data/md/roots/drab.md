@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | drably | adv |  | **drab** + ly |
 | drabness | noun |  | **drab** + ness |
+| olive-drab |  |  | olive- + **drab** |
 
 ## 证据原文
 

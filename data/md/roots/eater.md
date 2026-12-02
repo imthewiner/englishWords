@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| man-eater |  |  | man- + **eater** |
+| fire-eater |  |  | fire- + **eater** |
+| lotus-eater |  |  | lotus- + **eater** |
 
 ## 证据原文
 

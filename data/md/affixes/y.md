@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（540）
+## 相关单词（675）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| icy | adj |  | ic + **y** |
 | foxy | noun |  | fox + **y** |
 | airy | adj |  | air + **y** |
 | ashy | adj |  | ash + **y** |
@@ -25,9 +26,27 @@
 | navy | noun |  | nav + **y** |
 | bogy |  |  | bog + **y** |
 | fogy |  |  | fog + **y** |
-| gamy |  |  | gam + **y** |
 | pixy |  |  | pix + **y** |
 | tody |  |  | tod + **y** |
+| achy |  |  | ach + **y** |
+| baby | adj |  | bab + **y** |
+| easy | adv |  | eas + **y** |
+| winy | adj |  | win + **y** |
+| mazy | adj |  | maz + **y** |
+| wavy | adj |  | wav + **y** |
+| edgy | adj |  | edg + **y** |
+| wiry | adj |  | wir + **y** |
+| rosy | adj |  | ros + **y** |
+| lacy | adj |  | lac + **y** |
+| nosy | adj |  | nos + **y** |
+| miry | adj |  | mir + **y** |
+| rimy | adj |  | rim + **y** |
+| oozy | adj |  | ooz + **y** |
+| dozy | adj |  | doz + **y** |
+| cagy |  |  | cag + **y** |
+| dogy |  |  | dog + **y** |
+| dopy |  |  | dop + **y** |
+| gamy |  |  | gam + **y** |
 | salty | adj |  | salt + **y** |
 | fishy | adj |  | fish + **y** |
 | heady | adj |  | head + **y** |
@@ -200,6 +219,45 @@
 | ropey |  |  | rope + **y** |
 | wally |  |  | wall + **y** |
 | winey |  |  | wine + **y** |
+| toady |  |  | toad + **y** |
+| spiny |  |  | spin + **y** |
+| slimy | adj |  | slim + **y** |
+| shiny | adj |  | shin + **y** |
+| hasty | adj |  | hast + **y** |
+| apply | adj |  | appl + **y** |
+| flaky | adj |  | flak + **y** |
+| noisy | adj |  | nois + **y** |
+| scaly | noun |  | scal + **y** |
+| shaky | adj |  | shak + **y** |
+| shady | adj |  | shad + **y** |
+| tasty | adj |  | tast + **y** |
+| scary | adj |  | scar + **y** |
+| spacy | adj |  | spac + **y** |
+| mousy | adj |  | mous + **y** |
+| gauzy | adj |  | gauz + **y** |
+| lousy | adj |  | lous + **y** |
+| stony | adj |  | ston + **y** |
+| saucy | adj |  | sauc + **y** |
+| mangy | adj |  | mang + **y** |
+| plumy | adj |  | plum + **y** |
+| rangy | adj |  | rang + **y** |
+| whiny | adj |  | whin + **y** |
+| slaty | adj |  | slat + **y** |
+| grimy | adj |  | grim + **y** |
+| sedgy | adj |  | sedg + **y** |
+| snaky | adj |  | snak + **y** |
+| curvy | adj |  | curv + **y** |
+| boozy | adj |  | booz + **y** |
+| nervy | adj |  | nerv + **y** |
+| bilgy | adj |  | bilg + **y** |
+| pricy | adj |  | pric + **y** |
+| goosy | adj |  | goos + **y** |
+| choky | adj |  | chok + **y** |
+| grapy | adj |  | grap + **y** |
+| glary | adj |  | glar + **y** |
+| punky | adj |  | punk + **y** |
+| smoky | adj |  | smok + **y** |
+| fluky |  |  | fluk + **y** |
 | brainy | adj |  | brain + **y** |
 | classy | adj |  | class + **y** |
 | crusty | adj |  | crust + **y** |
@@ -372,6 +430,29 @@
 | spacey |  |  | space + **y** |
 | stagey |  |  | stage + **y** |
 | whacky |  |  | whack + **y** |
+| cheesy | adj |  | chees + **y** |
+| bubbly | adj |  | bubbl + **y** |
+| cuddly | adj |  | cuddl + **y** |
+| wobbly | adj |  | wobbl + **y** |
+| choosy | adj |  | choos + **y** |
+| greasy | adj |  | greas + **y** |
+| groovy | adj |  | groov + **y** |
+| expiry | noun |  | expir + **y** |
+| wiggly | adj |  | wiggl + **y** |
+| bouncy | adj |  | bounc + **y** |
+| jingly | adj |  | jingl + **y** |
+| wheezy | adj |  | wheez + **y** |
+| fleecy | adj |  | fleec + **y** |
+| sneezy | adj |  | sneez + **y** |
+| chancy | adj |  | chanc + **y** |
+| pimply | adj |  | pimpl + **y** |
+| stripy | adj |  | strip + **y** |
+| tinkly | adj |  | tinkl + **y** |
+| bronzy | adj |  | bronz + **y** |
+| fringy | adj |  | fring + **y** |
+| plaguy |  |  | plagu + **y** |
+| revery |  |  | rever + **y** |
+| shelvy |  |  | shelv + **y** |
 | summery | adj |  | summer + **y** |
 | silvery | adj |  | silver + **y** |
 | spidery | adj |  | spider + **y** |
@@ -458,6 +539,25 @@
 | nectary |  |  | nectar + **y** |
 | savoury |  |  | savour + **y** |
 | wintery |  |  | winter + **y** |
+| flowery |  |  | flower + **y** |
+| bristly | adj |  | bristl + **y** |
+| valency | noun |  | valenc + **y** |
+| prickly | adj |  | prickl + **y** |
+| grizzly | adj |  | grizzl + **y** |
+| sparkly | adj |  | sparkl + **y** |
+| shingly | adj |  | shingl + **y** |
+| spindly | adj |  | spindl + **y** |
+| wriggly | adj |  | wriggl + **y** |
+| wrinkly | adj |  | wrinkl + **y** |
+| twinkly | adj |  | twinkl + **y** |
+| stubbly | adj |  | stubbl + **y** |
+| snuffly | adj |  | snuffl + **y** |
+| crinkly | adj |  | crinkl + **y** |
+| brambly | adj |  | brambl + **y** |
+| drizzly | adj |  | drizzl + **y** |
+| spangly | adj |  | spangl + **y** |
+| sniffly | adj |  | sniffl + **y** |
+| conjury |  |  | conjur + **y** |
 | thundery | adj |  | thunder + **y** |
 | bladdery | adj |  | bladder + **y** |
 | adactyly |  |  | a + dactyl + **y** |
@@ -501,6 +601,11 @@
 | gluttony | noun |  | glutton + **y** |
 | jealousy | noun |  | jealous + **y** |
 | cryogeny |  |  | cryogen + **y** |
+| straggly | adj |  | straggl + **y** |
+| scrabbly | adj |  | scrabbl + **y** |
+| assembly | noun |  | assembl + **y** |
+| autotypy |  |  | autotyp + **y** |
+| valiancy |  |  | valianc + **y** |
 | diathermy | noun |  | dia + therm + **y** |
 | viscounty | noun |  | viscount + **y** |
 | crotchety | adj |  | crotchet + **y** |
@@ -521,6 +626,15 @@
 | mediatory |  |  | mediator + **y** |
 | secretory |  |  | secretor + **y** |
 | seigneury |  |  | seigneur + **y** |
+| telephony | noun |  | telephon + **y** |
+| appetency |  |  | appetenc + **y** |
+| decadency |  |  | decadenc + **y** |
+| imminency |  |  | imminenc + **y** |
+| impotency |  |  | impotenc + **y** |
+| inherency |  |  | inherenc + **y** |
+| poignancy |  |  | poignanc + **y** |
+| sentiency |  |  | sentienc + **y** |
+| virulency |  |  | virulenc + **y** |
 | stationery | noun |  | stationer + **y** |
 | polyploidy | noun |  | polyploid + **y** |
 | sandpapery | adj |  | sandpaper + **y** |
@@ -534,6 +648,16 @@
 | mesomorphy |  |  | mesomorph + **y** |
 | regulatory |  |  | regulator + **y** |
 | serigraphy |  |  | serigraph + **y** |
+| indefinity | noun |  | indefinit + **y** |
+| continency |  |  | continenc + **y** |
+| expediency |  |  | expedienc + **y** |
+| flatulency |  |  | flatulenc + **y** |
+| incipiency |  |  | incipienc + **y** |
+| insistency |  |  | insistenc + **y** |
+| succulency |  |  | succulenc + **y** |
+| transiency |  |  | transienc + **y** |
+| truculency |  |  | truculenc + **y** |
+| turbulency |  |  | turbulenc + **y** |
 | absolvitory |  |  | absolvitor + **y** |
 | autochthony | noun |  | autochthon + **y** |
 | competitory |  |  | competitor + **y** |
@@ -541,15 +665,26 @@
 | inquisitory |  |  | inquisitor + **y** |
 | ironmongery |  |  | ironmonger + **y** |
 | oscillatory |  |  | oscillator + **y** |
+| ambivalency |  |  | ambivalenc + **y** |
+| antecedency |  |  | antecedenc + **y** |
+| concurrency |  |  | concurrenc + **y** |
+| convergency |  |  | convergenc + **y** |
+| malevolency |  |  | malevolenc + **y** |
 | haberdashery | noun |  | haberdasher + **y** |
 | greengrocery | noun |  | greengrocer + **y** |
 | biogeography | noun |  | bio + geo + graph + **y** |
 | annunciatory |  |  | annunciator + **y** |
+| belligerency |  |  | belligerenc + **y** |
+| impermanency |  |  | impermanenc + **y** |
+| inadvertency |  |  | inadvertenc + **y** |
+| incompetency |  |  | incompetenc + **y** |
+| intumescency |  |  | intumescenc + **y** |
 | confectionery | noun |  | confectioner + **y** |
 | geomorphology | noun |  | geo + morph + o + log + **y** |
 | parthenocarpy | noun |  | partheno + carp + **y** |
 | macrencephaly | noun |  | macr + encephal + **y** |
 | interlocutory |  |  | interlocutor + **y** |
+| intransigency |  |  | intransigenc + **y** |
 | cinematography | noun |  | cinematograph + **y** |
 | neuropsychology | noun |  | neuro + psych + o + log + **y** |
 | glottochronology | noun |  | glotto + chron + o + log + **y** |

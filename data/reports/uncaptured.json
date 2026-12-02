@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-02 16:01:12",
+  "generated_at": "2026-12-02 16:23:43",
   "db": "data/db/etymology.db",
   "master_total": 68251,
-  "words_published": 28355,
-  "candidates": 39896,
+  "words_published": 28780,
+  "candidates": 39471,
   "categories": {
-    "no_etymology": 6781,
-    "etymology_junk": 2731,
-    "no_morpheme": 175,
-    "structure_fail": 4249,
-    "dp_only": 25651
+    "no_etymology": 6741,
+    "etymology_junk": 2608,
+    "no_morpheme": 172,
+    "structure_fail": 4248,
+    "dp_only": 25405
   },
-  "coverage_pct": 41.55,
+  "coverage_pct": 42.17,
   "sub": {
     "dp_only": {
-      "dp_residue": 18574,
-      "dp_zero_struct_fail": 5701,
-      "dp_zero_struct_pass": 546,
+      "dp_residue": 18362,
+      "dp_zero_struct_fail": 5662,
+      "dp_zero_struct_pass": 551,
       "dp_zero_no_root": 512,
       "compound_policy": 318
     },
     "no_etymology": {
-      "empty_etymology": 6781
+      "empty_etymology": 6741
     },
     "etymology_junk": {
-      "dp_all_parts": 1458,
-      "dp_no_usable_split": 1273
+      "dp_all_parts": 1420,
+      "dp_no_usable_split": 1188
     },
     "no_morpheme": {
-      "compose": 150,
+      "compose": 147,
       "template": 25
     },
     "no_morpheme_missing": {
-      "1": 171,
+      "1": 168,
       "2": 4
     }
   },
   "structure_fail_gates": {
-    "复合型（政策：不进 words）": 3963,
+    "复合型（政策：不进 words）": 3962,
     "无 root": 277,
     "位置与词素类型冲突（末段是前缀）": 8,
     "位置与词素类型冲突（首段是后缀）": 1
   },
   "structure_fail_gate_detail": {
-    "复合型（政策：不进 words）": 3963,
+    "复合型（政策：不进 words）": 3962,
     "无 root": 277,
     "位置与词素类型冲突（末段是前缀）": 8,
     "位置与词素类型冲突（首段是后缀）": 1
@@ -223,7 +223,6 @@
       "anglerfish",
       "anticlockwise",
       "antinode",
-      "apartment",
       "arrowhead",
       "asshole",
       "asymmetric",
@@ -233,10 +232,11 @@
       "backcross",
       "backdoor",
       "backdrop",
-      "backhand"
+      "backhand",
+      "backrest"
     ],
     "template_count": 0,
-    "compose_count": 309
+    "compose_count": 297
   },
   "examples": {
     "dp_only/dp_residue": [
@@ -328,9 +328,9 @@
     ]
   },
   "accounting": {
-    "five_categories": 39587,
-    "publishable_not_published": 309,
+    "five_categories": 39174,
+    "publishable_not_published": 297,
     "unaccounted": 0
   },
-  "elapsed_sec": 8.8
+  "elapsed_sec": 9.2
 }

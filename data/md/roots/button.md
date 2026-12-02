@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,9 @@
 | unbutton | verb |  | un + **button** |
 | buttoned |  |  | **button** + ed |
 | buttonlike | adj |  | **button** + like |
+| button-down |  |  | **button-** + down |
+| button-quail |  |  | **button-** + quail |
+| button-shaped |  |  | **button-** + shaped |
 
 ## 证据原文
 

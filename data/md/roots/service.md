@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | disservice | noun |  | dis + **service** |
 | serviceman | noun |  | **service** + man |
 | serviceable | adj |  | **service** + able |
+| self-service |  |  | self- + **service** |
 | serviceability | noun |  | **service** + ability |
 
 ## 证据原文

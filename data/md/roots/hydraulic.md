@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | hydraulicly |  |  | **hydraulic** + ly |
 | hydraulically | adv |  | **hydraulic** + ally |
+| diesel-hydraulic |  |  | diesel- + **hydraulic** |
 
 ## 证据原文
 

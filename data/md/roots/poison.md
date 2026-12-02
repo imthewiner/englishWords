@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | poisoning | noun |  | **poison** + ing |
 | poisonous | adj |  | **poison** + ous |
 | poisonously | adv |  | **poison** + ous + ly |
+| poison-berry |  |  | **poison-** + berry |
 | counterpoison | noun |  | counter + **poison** |
 
 ## 证据原文

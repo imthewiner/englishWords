@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | amain | verb |  | a + **main** |
 | mainly | adv |  | **main** + ly |
+| main-topmast |  |  | **main-** + topmast |
+| main-topsail |  |  | **main-** + topsail |
 
 ## 证据原文
 

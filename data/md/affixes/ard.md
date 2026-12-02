@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | dullard | noun |  | dull + **ard** |
 | standard | intj |  | stand + **ard** |
 | sluggard | noun |  | slugg + **ard** |
+| drunkard | noun |  | drunk + **ard** |
 | standardise | verb |  | stand + **ard** + ise |
 | standardize | verb |  | stand + **ard** + ize |
 | substandard | adj |  | sub + stand + **ard** |

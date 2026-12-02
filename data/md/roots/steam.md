@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | steamer | noun |  | **steam** + er |
 | steamed |  |  | **steam** + ed |
 | steaming | noun |  | **steam** + ing |
+| steam-heat |  |  | **steam-** + heat |
+| steam-powered |  |  | **steam-** + powered |
 
 ## 证据原文
 

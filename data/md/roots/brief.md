@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| briefs |  |  | **brief** + s |
 | briefly | adv |  | **brief** + ly |
 | briefing | verb |  | **brief** + ing |
 | briefless | adj |  | **brief** + less |

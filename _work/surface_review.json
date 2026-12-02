@@ -1,20 +1,31 @@
 {
-  "checked": 100,
-  "errors": 2,
-  "error_rate": 0.02,
-  "examples": [
+  "checked": 40,
+  "errors": 1,
+  "error_rate": 0.025,
+  "batches": [
     {
-      "word": "factorise",
-      "got": "factory + -ise（R4）",
-      "why": "应为 factor + -ise；factory 是更长同形词，被「基底越长越好」误选"
+      "date": "2026-12-02",
+      "stage": "首批（R1–R10，最长基底）",
+      "checked": 100,
+      "errors": 2,
+      "examples": ["factorise→factory+ise", "gamy→gam+y"]
     },
     {
-      "word": "gamy",
-      "got": "gam + -y",
-      "why": "应为 game + -y；e 脱落加 -y 尚未登记为规则，只能取到 gam"
+      "date": "2026-12-02",
+      "stage": "R12（e+-y）与 CVC 双写约束后新增",
+      "checked": 40,
+      "errors": 1,
+      "examples": ["allis→ally+s"]
     }
   ],
-  "summary": "100 条跨字母段语义复核：2 条错切（2%），低于 5% 闸门；错型是「更长同形词作基底」与「e 脱落 + -y 无规则」。",
+  "examples": [
+    {
+      "word": "allis",
+      "got": "ally + -s（R2 y→i）",
+      "why": "allis 不是 ally 的复数（应为 allies），属同形词误挂"
+    }
+  ],
+  "summary": "累计复核 140 条、错 3 条（2.1%）：首批 100 条错 2 条（factorise、gamy），R12/CVC 后新增 40 条错 1 条（allis）。均低于 5% 闸门。",
   "reviewed_by": "opencode沉淀者",
   "reviewed_at": "2026-12-02"
 }

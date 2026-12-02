@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | enclosed |  |  | **enclos** + ed |
 | enclosing |  |  | **enclos** + ing |
+| enclosure | noun |  | **enclos** + ure |
 
 ## 证据原文
 

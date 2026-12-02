@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | creative | noun |  | **creat** + ive |
 | miscreate |  |  | mis + **create** |
 | procreate | verb |  | pro + **create** |
+| re-create |  |  | re- + **create** |
 
 ## 证据原文
 

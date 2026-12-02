@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,7 +18,11 @@
 | semisolid | adj |  | semi + **solid** |
 | solidness | noun |  | **solid** + ness |
 | consolidate | verb |  | con + **solid** + ate |
+| solid-state |  |  | **solid-** + state |
 | solidification | noun |  | **solid** + ification |
+| solid-hoofed |  |  | **solid-** + hoofed |
+| solid-colored |  |  | **solid-** + colored |
+| solid-coloured |  |  | **solid-** + coloured |
 
 ## 证据原文
 

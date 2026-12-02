@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,16 @@
 | semisoft | adj |  | semi + **soft** |
 | softness | noun |  | **soft** + ness |
 | software | noun |  | **soft** + ware |
+| soft-shoe |  |  | **soft-** + shoe |
+| soft-soap |  |  | **soft-** + soap |
+| soft-cover |  |  | **soft-** + cover |
+| soft-nosed |  |  | **soft-** + nosed |
+| soft-pedal |  |  | **soft-** + pedal |
+| soft-boiled |  |  | **soft-** + boiled |
+| soft-footed |  |  | **soft-** + footed |
+| soft-haired |  |  | **soft-** + haired |
+| soft-solder |  |  | **soft-** + solder |
+| soft-spoken |  |  | **soft-** + spoken |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,8 @@
 | effrontery | noun |  | ef + **front** + er + y |
 | frontwards | adj |  | **front** + wards |
 | prefrontal | noun |  | pre + **front** + al |
+| front-stall |  |  | **front-** + stall |
+| front-runner |  |  | **front-** + runner |
 
 ## 证据原文
 

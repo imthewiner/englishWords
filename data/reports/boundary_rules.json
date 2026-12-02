@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 12:41:36",
+  "generated_at": "2026-12-02 16:16:14",
   "method": "逐接缝命名规则；每条接缝只允许一条已登记规则；一词最多两处规则接缝；还原拼接必须逐字符等于词形。不接受任意 Levenshtein 编辑距离。",
   "acceptance": "K4 每规则抽 40 条跨字母段，机器判错切率 > 5% 停用。",
   "spelling_variants_note": "R11 地域/历史拼写（colour/color、-ise/-ize、-re/-er、clipping）单列 spelling_variants，不进词族。",
@@ -12,10 +12,10 @@
       "forward": "abate + able → abat + able = abatable",
       "inverse": "词形在接缝处少一个 e → 补回 e 即得左部件",
       "risk": "只对元音起首后缀成立；abridgment/judgment 这类辅音起首的 e 脱落属拼写变体（R11），不放行。",
-      "hits_words": 2436,
-      "hits_published": 1548,
-      "hits_draft": 888,
-      "sampled": 14,
+      "hits_words": 3465,
+      "hits_published": 2593,
+      "hits_draft": 872,
+      "sampled": 42,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -131,10 +131,10 @@
       "forward": "mangy + ly → mangi + ly = mangily",
       "inverse": "接缝处 i ← y，且 y 前是辅音",
       "risk": "buy + er 这类元音后的 y 不变；以 i 起首的后缀（-ing）不改 y。",
-      "hits_words": 755,
-      "hits_published": 451,
+      "hits_words": 822,
+      "hits_published": 518,
       "hits_draft": 304,
-      "sampled": 4,
+      "sampled": 32,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -371,10 +371,10 @@
       "forward": "academy + ic → academ + ic = academic",
       "inverse": "接缝处 y 消失，右部件以 i 起首",
       "risk": "与 R2 互斥：右部件以 i 起首时走 R4，否则走 R2。",
-      "hits_words": 368,
-      "hits_published": 235,
+      "hits_words": 473,
+      "hits_published": 340,
       "hits_draft": 133,
-      "sampled": 0,
+      "sampled": 18,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -492,7 +492,7 @@
       "hits_words": 227,
       "hits_published": 135,
       "hits_draft": 92,
-      "sampled": 1,
+      "sampled": 4,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -608,10 +608,10 @@
       "forward": "spot + y → spott + y = spotty；compel + ing → compell + ing = compelling",
       "inverse": "接缝处同辅音双写",
       "risk": "不判重音，visit + ing 不会被误配（visitting ≠ visiting），但解释力弱于有重音标注的规则。",
-      "hits_words": 298,
-      "hits_published": 212,
+      "hits_words": 386,
+      "hits_published": 300,
       "hits_draft": 86,
-      "sampled": 12,
+      "sampled": 25,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -841,7 +841,7 @@
       "hits_words": 1,
       "hits_published": 0,
       "hits_draft": 1,
-      "sampled": 0,
+      "sampled": 1,
       "sample_errors": [],
       "error_rate": 0.0,
       "disabled": false,
@@ -860,6 +860,121 @@
         "decide + sion → decision"
       ],
       "examples_note": "实测命中不足 10 条，按现有命中全列；标准用例见 canonical_examples。"
+    },
+    {
+      "id": "R12",
+      "code": "e_drop_y",
+      "name": "词尾 e 脱落（后接 -y）",
+      "trigger": "左部件以 e 结尾，右部件是 y",
+      "forward": "game + y → gam + y = gamy；haze + y → haz + y = hazy",
+      "inverse": "词形以 -y 结尾，补一个 e 即得左部件",
+      "risk": "只对单字母 y 后缀生效；-ey（clayey）不走此规则。",
+      "hits_words": 127,
+      "hits_published": 0,
+      "hits_draft": 127,
+      "sampled": 50,
+      "sample_errors": [],
+      "error_rate": 0.0,
+      "disabled": false,
+      "examples": [
+        {
+          "word": "aberrancy",
+          "parts": [
+            "aberrance",
+            "y"
+          ],
+          "evidence": "Middle English -ie Middle English -y English -y English aberrancy From aberrance + -y."
+        },
+        {
+          "word": "spiny",
+          "parts": [
+            "spine",
+            "y"
+          ],
+          "evidence": "English spine Proto-Indo-European *-kos Proto-Germanic *-gaz Proto-West Germanic *-g Old English -iġ Middle English -y English -y English spiny From spine + -y."
+        },
+        {
+          "word": "achy",
+          "parts": [
+            "ache",
+            "y"
+          ],
+          "evidence": "From ache + -y."
+        },
+        {
+          "word": "adjacency",
+          "parts": [
+            "adjacence",
+            "y"
+          ],
+          "evidence": "From adjacence + -y."
+        },
+        {
+          "word": "baby",
+          "parts": [
+            "babe",
+            "y"
+          ],
+          "evidence": "From Middle English baby, babie (“baby”), a diminutive form of babe (“babe, baby”), equivalent to babe + -y/-ie (“endearing and diminutive suffix”)."
+        },
+        {
+          "word": "slimy",
+          "parts": [
+            "slime",
+            "y"
+          ],
+          "evidence": "Equivalent to slime + -y."
+        },
+        {
+          "word": "cheesy",
+          "parts": [
+            "cheese",
+            "y"
+          ],
+          "evidence": "From Middle English chesy, equivalent to cheese + -y."
+        },
+        {
+          "word": "shiny",
+          "parts": [
+            "shine",
+            "y"
+          ],
+          "evidence": "English shine Proto-Indo-European *-kos Proto-Germanic *-gaz Proto-West Germanic *-g Old English -iġ Middle English -y English -y English shiny From shine + -y (adjectival suffix)."
+        },
+        {
+          "word": "hasty",
+          "parts": [
+            "haste",
+            "y"
+          ],
+          "evidence": "Likely a new formation in Middle English equivalent to haste + -y, found as in other Germanic languages (Old Frisian hâstich, Middle Dutch haestich (> Dutch haastig (“hasty”)), Middle Low German hasti"
+        },
+        {
+          "word": "bubbly",
+          "parts": [
+            "bubble",
+            "y"
+          ],
+          "evidence": "English bubble Proto-Indo-European *-kos Proto-Germanic *-gaz Proto-West Germanic *-g Old English -iġ Middle English -y English -y English bubbly From bubble + -y."
+        },
+        {
+          "word": "apply",
+          "parts": [
+            "apple",
+            "y"
+          ],
+          "evidence": "Proto-Indo-European *h₂ébōl Proto-Germanic *aplaz Proto-West Germanic *applu Old English æppel Middle English appel English apple Proto-Indo-European *-kos Proto-Germanic *-gaz Proto-West Germanic *-g"
+        },
+        {
+          "word": "easy",
+          "parts": [
+            "ease",
+            "y"
+          ],
+          "evidence": "From Middle English esy, eesy, partly from Middle English ese (“ease”) + -y, equivalent to ease + -y, and partly from Anglo-Norman eisé from Old French aisié (“eased, at ease, at leisure”), past parti"
+        }
+      ],
+      "canonical_examples": []
     }
   ],
   "disabled_rules": [],
@@ -1070,9 +1185,9 @@
     "note": "只登记拼写对应关系，不据此建立词族切分。"
   },
   "totals": {
-    "words_with_etymology": 64953,
-    "words_with_equal_compose": 22173,
-    "words_with_rule_seam": 4505,
-    "words_no_chain": 38275
+    "words_with_etymology": 68136,
+    "words_with_equal_compose": 23435,
+    "words_with_rule_seam": 5921,
+    "words_no_chain": 38780
   }
 }

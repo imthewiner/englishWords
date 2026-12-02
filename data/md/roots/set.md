@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（10）
+## 相关单词（18）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,6 +23,14 @@
 | subset | verb |  | sub + **set** |
 | setter | noun |  | **sett** + er |
 | thermoset | noun |  | thermo + **set** |
+| low-set |  |  | low- + **set** |
+| deep-set |  |  | deep- + **set** |
+| mind-set |  |  | mind- + **set** |
+| set-back |  |  | **set-** + back |
+| well-set |  |  | well- + **set** |
+| set-apart |  |  | **set-** + apart |
+| sharp-set |  |  | sharp- + **set** |
+| render-set |  |  | render- + **set** |
 
 ## 证据原文
 

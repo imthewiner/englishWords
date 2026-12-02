@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,13 @@
 | fingerless | adj |  | **finger** + less |
 | fingerlike | adj |  | **finger** + like |
 | fingerling | noun |  | **finger** + ling |
+| finger-roll |  |  | **finger-** + roll |
+| finger-root |  |  | **finger-** + root |
+| five-finger |  |  | five- + **finger** |
+| finger-paint |  |  | **finger-** + paint |
+| finger-spell |  |  | **finger-** + spell |
+| finger-flower |  |  | **finger-** + flower |
+| finger-painting |  |  | **finger-** + painting |
 
 ## 证据原文
 

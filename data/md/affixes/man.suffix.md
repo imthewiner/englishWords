@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（154）
+## 相关单词（155）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -67,6 +67,7 @@
 | oarsman | noun |  | oar + s + **man** |
 | coalman | noun |  | coal + **man** |
 | kinsman | noun |  | kin + s + **man** |
+| batsman | noun |  | bat + s + **man** |
 | soundman | noun |  | sound + **man** |
 | liegeman | noun |  | liege + **man** |
 | linksman | noun |  | links + **man** |

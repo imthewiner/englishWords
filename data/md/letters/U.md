@@ -113,12 +113,14 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [undemocratic](undemocratic.md) — 
 - [undependable](undependable.md) — 
 - [under](under.md) — 
+- [undercoat](undercoat.root.md) — 
 - [underdevelop](underdevelop.root.md) — 
 - [underdress](underdress.md) — 
 - [underhanded](underhanded.md) — 
 - [underlay](underlay.md) — 
 - [underperform](underperform.md) — 
 - [underrate](underrate.root.md) — 
+- [underseal](underseal.root.md) — 
 - [undersell](undersell.md) — 
 - [understand](understand.md) — 
 - [understanding](understanding.md) — 
@@ -131,6 +133,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [undo](undo.md) — 
 - [undoubted](undoubted.md) — 
 - [undramatic](undramatic.md) — 
+- [undress](undress.root.md) — 
 - [undulate](undulate.root.md) — 
 - [undutiful](undutiful.md) — 
 - [uneasy](uneasy.root.md) — 
@@ -186,7 +189,9 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [uninterrupted](uninterrupted.md) — 
 - [uninvited](uninvited.md) — 
 - [union](union.md) — 
+- [unionise](unionise.root.md) — 
 - [unionised](unionised.md) — 
+- [unionize](unionize.root.md) — 
 - [unionized](unionized.md) — 
 - [unique](unique.md) — 
 - [unit](unit.md) — 
@@ -300,6 +305,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [unworthy](unworthy.root.md) — 
 - [unwrap](unwrap.root.md) — 
 - [unyielding](unyielding.md) — 
+- [up](up.root.md) — 
 - [upbraid](upbraid.md) — 
 - [upbring](upbring.md) — 
 - [upend](upend.root.md) — 
@@ -315,6 +321,7 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [uproar](uproar.md) — 
 - [uproarious](uproarious.md) — 
 - [uproot](uproot.md) — 
+- [upside](upside.root.md) — 
 - [uptake](uptake.md) — 
 - [uracil](uracil.md) — 
 - [uranic](uranic.md) — 
@@ -333,9 +340,11 @@ U 与 V 同源，都来自腓尼基 waw → 希腊 upsilon → 拉丁 V。拉丁
 - [urgy](urgy.md) — 
 - [urinary](urinary.md) — 
 - [urine](urine.root.md) — 
+- [urn](urn.root.md) — 
 - [uro](uro.root.md) — 
 - [urobilin](urobilin.md) — 
 - [usable](usable.md) — 
+- [usage](usage.root.md) — 
 - [use](use.md) — 
 - [useable](useable.md) — 
 - [used](used.md) — 

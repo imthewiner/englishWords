@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | formalness | noun |  | **formal** + ness |
 | formalwear | noun |  | **formal** + wear |
 | semiformal | adj |  | semi + **formal** |
+| semi-formal |  |  | semi- + **formal** |
 | formalization | noun |  | **formal** + ization |
 
 ## 证据原文

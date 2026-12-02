@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | imbalanced | adj |  | im + **balanced** |
 | unbalanced | adj |  | un + **balanced** |
+| well-balanced |  |  | well- + **balanced** |
 
 ## 证据原文
 

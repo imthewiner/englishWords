@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,9 @@
 | ringlet | noun |  | **ring** + let |
 | ringlike | adj |  | **ring** + like |
 | ringside | adj |  | **ring** + side |
+| closed-ring |  |  | closed- + **ring** |
+| ring-binder |  |  | **ring-** + binder |
+| ring-shaped |  |  | **ring-** + shaped |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,8 +17,10 @@
 | modernist | adj |  | **modern** + ist |
 | modernity | noun |  | **modern** + ity |
 | nonmodern | noun |  | non + **modern** |
+| modernise |  |  | **modern** + ise |
 | modernness | noun |  | **modern** + ness |
 | postmodern | adj |  | post + **modern** |
+| modern-day |  |  | **modern-** + day |
 | ultramodern | adj |  | ultra + **modern** |
 | modernistic | adj |  | **modern** + istic |
 | postmodernist | adj |  | post + **modern** + ist |

@@ -34,9 +34,11 @@
 - [kalemia](kalemia.root.md) — 
 - [kalm](kalm.md) — 
 - [kaolin](kaolin.md) — 
+- [kappa](kappa.root.md) — 
 - [karyo](karyo.md) — 
 - [karyocyte](karyocyte.md) — 
 - [karyon](karyon.root.md) — 
+- [kayo](kayo.root.md) — 
 - [keel](keel.md) — 
 - [keen](keen.md) — 
 - [keep](keep.md) — 
@@ -63,14 +65,19 @@
 - [kibbutz](kibbutz.md) — 
 - [kibitz](kibitz.md) — 
 - [kick](kick.md) — 
+- [kicker](kicker.root.md) — 
+- [kicking](kicking.root.md) — 
 - [kid](kid.md) — 
 - [kidnap](kidnap.root.md) — 
+- [kidney](kidney.root.md) — 
 - [kieser](kieser.md) — 
 - [kill](kill.md) — 
 - [killer](killer.md) — 
 - [killing](killing.md) — 
 - [kiln](kiln.md) — 
 - [kilo](kilo.md) — 
+- [kilogram](kilogram.root.md) — 
+- [kilovolt](kilovolt.root.md) — 
 - [kin](kin.root.md) — 
 - [kinaesthetic](kinaesthetic.md) — 
 - [kinase](kinase.md) — 
@@ -79,6 +86,7 @@
 - [kindle](kindle.md) — 
 - [kindled](kindled.md) — 
 - [kindly](kindly.md) — 
+- [kindness](kindness.root.md) — 
 - [kine](kine.md) — 运动
 - [kinesis](kinesis.md) — 
 - [kinesthetic](kinesthetic.md) — 
@@ -89,10 +97,14 @@
 - [kinin](kinin.md) — 
 - [kink](kink.md) — 
 - [kiss](kiss.md) — 
+- [kisser](kisser.root.md) — 
 - [kit](kit.md) — 
 - [kitchen](kitchen.md) — 
+- [kite](kite.root.md) — 
 - [kitsch](kitsch.md) — 
 - [kitten](kitten.md) — 
+- [kitty](kitty.root.md) — 
+- [kiwi](kiwi.root.md) — 
 - [knavish](knavish.md) — 
 - [knee](knee.md) — 
 - [kneel](kneel.md) — 

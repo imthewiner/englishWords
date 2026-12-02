@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | mislay | verb |  | mis + **lay** |
 | outlay | noun |  | out + **lay** |
 | laying |  |  | **lay** + ing |
+| lay-by |  |  | **lay-** + by |
+| lay-up |  |  | **lay-** + up |
 | overlay | verb |  | over + **lay** |
 | delayer | verb |  | de + **lay** + er |
 | underlay | verb |  | under + **lay** |

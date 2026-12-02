@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | palmist | noun |  | **palm** + ist |
 | palmlike | adj |  | **palm** + like |
 | palmistry | noun |  | **palm** + ist + ry |
+| palm-shaped |  |  | **palm-** + shaped |
 
 ## 证据原文
 

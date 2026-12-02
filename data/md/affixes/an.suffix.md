@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（13）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | theologian | noun |  | theologi + **an** |
 | contrarian | noun |  | contrari + **an** |
 | seminarian | noun |  | seminari + **an** |
+| lapidarian | adj |  | lapidari + **an** |
 | carrageenan | noun |  | carrageen + **an** |
 
 ## 证据原文

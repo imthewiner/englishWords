@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（14）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | presentness | noun |  | **present** + ness |
 | omnipresent | adj |  | omni + **present** |
 | presentation | noun |  | **present** + ation |
+| ever-present |  |  | ever- + **present** |
 | representable | adj |  | re + **present** + able |
 | presentational | adj |  | **present** + ation + al |
 | representation | noun |  | re + **present** + ation |

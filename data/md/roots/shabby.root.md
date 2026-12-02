@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | shabbily | adv |  | **shabbi** + ly |
 | shabbiness | noun |  | **shabbi** + ness |
+| shabby-genteel |  |  | **shabby-** + genteel |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | postwar | adj |  | post + **war** |
 | warring | noun |  | **warr** + ing |
 | cyberwar | noun |  | cyber + **war** |
+| war-torn |  |  | **war-** + torn |
+| war-worn |  |  | **war-** + worn |
 
 ## 证据原文
 

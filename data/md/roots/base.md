@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（12）
+## 相关单词（14）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -23,8 +23,10 @@
 | baseless | adj |  | **base** + less |
 | basement | noun |  | **base** + ment |
 | baseness | noun |  | **base** + ness |
+| off-base |  |  | off- + **base** |
 | abasement |  |  | a + **base** + ment |
 | debasement | noun |  | de + **base** + ment |
+| free-base |  |  | free- + **base** |
 
 ## 证据原文
 

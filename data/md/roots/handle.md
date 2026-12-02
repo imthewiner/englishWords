@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | handling | noun |  | **handl** + ing |
 | mishandle | verb |  | mis + **handle** |
 | handleless | adj |  | **handle** + less |
+| handle-bars |  |  | **handle-** + bars |
+| knife-handle |  |  | knife- + **handle** |
 
 ## 证据原文
 

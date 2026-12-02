@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | blocker | noun |  | **block** + er |
 | blockade | noun |  | **block** + ade |
 | blockish | adj |  | **block** + ish |
+| blocking |  |  | **block** + ing |
+| pulley-block |  |  | pulley- + **block** |
 
 ## 证据原文
 

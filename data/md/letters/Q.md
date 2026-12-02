@@ -30,16 +30,21 @@
 
 ## 以该字母开头的词根
 
+- [quack](quack.root.md) — 
 - [quad](quad.md) — 
 - [quad](quad.root.md) — 
 - [quadra](quadra.md) — 
 - [quadrant](quadrant.md) — 
 - [quadrate](quadrate.md) — 
+- [quadratic](quadratic.root.md) — 
 - [quadri](quadri.md) — 
 - [quadrillion](quadrillion.md) — 
+- [quadrillionth](quadrillionth.root.md) — 
 - [quadruped](quadruped.md) — 
+- [quadruple](quadruple.root.md) — 
 - [quaff](quaff.md) — 
 - [quag](quag.md) — 
+- [quail](quail.root.md) — 
 - [quaint](quaint.md) — 
 - [quake](quake.md) — 
 - [qualification](qualification.md) — 
@@ -47,6 +52,8 @@
 - [qualify](qualify.md) — 
 - [quality](quality.root.md) — 
 - [quantify](quantify.root.md) — 
+- [quantize](quantize.root.md) — 
+- [quarantine](quarantine.root.md) — 
 - [quark](quark.md) — 
 - [quarrel](quarrel.md) — 
 - [quarrelsome](quarrelsome.md) — 
@@ -68,6 +75,7 @@
 - [querulous](querulous.md) — 
 - [question](question.md) — 
 - [questioned](questioned.md) — 
+- [questioner](questioner.root.md) — 
 - [questioning](questioning.md) — 
 - [quick](quick.md) — 
 - [quicken](quicken.md) — 
@@ -78,8 +86,11 @@
 - [quinque](quinque.md) — 
 - [quint](quint.md) — 
 - [quintillion](quintillion.md) — 
+- [quintillionth](quintillionth.root.md) — 
+- [quintuple](quintuple.root.md) — 
 - [quirk](quirk.md) — 
 - [quisling](quisling.md) — 
+- [quit](quit.root.md) — 
 - [quixotic](quixotic.md) — 
 - [quiz](quiz.md) — 
 - [quizzical](quizzical.md) — 

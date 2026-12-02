@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（13）
+## 相关单词（15）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,8 @@
 | downcast | adj |  | down + **cast** |
 | castling | noun |  | **cast** + ling |
 | telecast | verb |  | tele + **cast** |
+| die-cast |  |  | die- + **cast** |
+| cast-iron |  |  | **cast-** + iron |
 | forecaster | noun |  | fore + **cast** + er |
 | newscaster | noun |  | news + **cast** + er |
 

@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | discoverer | noun |  | **discover** + er |
 | rediscover | verb |  | re + **discover** |
+| discovered |  |  | **discover** + ed |
 | discoverable | adj |  | **discover** + able |
 | undiscoverable | adj |  | un + **discover** + able |
 

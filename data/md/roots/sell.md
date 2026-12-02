@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | seller | noun |  | **sell** + er |
 | resell | verb |  | re + **sell** |
 | outsell | verb |  | out + **sell** |
+| selling |  |  | **sell** + ing |
 | sellable | adj |  | **sell** + able |
 | undersell | verb |  | under + **sell** |
 

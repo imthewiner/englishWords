@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | upbeat | noun |  | up + **beat** |
 | offbeat | noun |  | off + **beat** |
 | beating | noun |  | **beat** + ing |
+| beat-up |  |  | **beat-** + up |
 | unbeaten | adj |  | un + **beat** + en |
 
 ## 证据原文

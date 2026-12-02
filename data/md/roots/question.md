@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | unquestioning | adj |  | un + **question** + ing |
 | unquestionable | adj |  | un + **question** + able |
 | unquestionably | adv |  | un + **question** + ably |
+| cross-question |  |  | cross- + **question** |
 | unquestioningly | adv |  | un + **question** + ing + ly |
 | unquestionableness | noun |  | un + **question** + able + ness |
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（34）
+## 相关单词（35）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -36,6 +36,7 @@
 | lassie | noun |  | lass + **ie** |
 | baddie | noun |  | badd + **ie** |
 | falsie | noun |  | fals + **ie** |
+| wedgie | noun |  | wedg + **ie** |
 | sharpie | noun |  | sharp + **ie** |
 | brassie | noun |  | brass + **ie** |
 | nightie | phrase |  | night + **ie** |

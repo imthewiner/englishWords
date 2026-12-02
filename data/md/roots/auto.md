@@ -12,7 +12,7 @@
 2. 希腊 αὐτός
 3. 英语 auto-
 
-## 相关单词（18）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -32,7 +32,10 @@
 | automobile | n. | 汽车 | **auto** + mobil + e |
 | autoplasty | noun |  | **auto** + plasty |
 | autocrat | n. | 独裁者 | **auto** + crat |
+| auto-changer |  |  | **auto-** + changer |
 | autobiography | n. | 自传 | **auto** + bio + graph + y |
+| auto-mechanic |  |  | **auto-** + mechanic |
+| auto-suggestion |  |  | **auto-** + suggestion |
 | semiautobiographical | adj |  | semi + **auto** + biographical |
 
 ## 证据原文

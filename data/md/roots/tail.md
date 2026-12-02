@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,11 @@
 | tailgate | name |  | **tail** + gate |
 | taillike | adj |  | **tail** + like |
 | tailless | adj |  | **tail** + less |
+| fee-tail |  |  | fee- + **tail** |
+| pen-tail |  |  | pen- + **tail** |
+| high-tail |  |  | high- + **tail** |
+| tail-flower |  |  | **tail-** + flower |
+| tail-shaped |  |  | **tail-** + shaped |
 
 ## 证据原文
 

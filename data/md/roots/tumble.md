@@ -9,10 +9,13 @@
 ## 演变链
 
 
-## 相关单词（0）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| tumbling |  |  | **tumbl** + ing |
+| tumble-down |  |  | **tumble-** + down |
+| tumble-dryer |  |  | **tumble-** + dryer |
 
 ## 证据原文
 

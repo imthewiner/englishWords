@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（17）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,17 @@
 | fireman | noun |  | **fire** + man |
 | fireproof | adj |  | **fire** + proof |
 | crossfire | noun |  | cross + **fire** |
+| fire-bush |  |  | **fire-** + bush |
 | counterfire | noun |  | counter + **fire** |
+| sure-fire |  |  | sure- + **fire** |
+| cease-fire |  |  | cease- + **fire** |
+| fire-eater |  |  | **fire-** + eater |
+| fire-wheel |  |  | **fire-** + wheel |
+| fire-raising |  |  | **fire-** + raising |
+| fire-worship |  |  | **fire-** + worship |
+| fire-resistant |  |  | **fire-** + resistant |
+| fire-resistive |  |  | **fire-** + resistive |
+| fire-retardant |  |  | **fire-** + retardant |
 
 ## 证据原文
 

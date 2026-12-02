@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（18）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,9 +17,12 @@
 | existent | noun |  | exist + **ent** |
 | referent | noun |  | re + fer + **ent** |
 | resident | noun |  | resid + **ent** |
+| reverent | adj |  | rever + **ent** |
 | advertent |  |  | advert + **ent** |
 | provident | adj |  | provid + **ent** |
 | dependent | adj |  | depend + **ent** |
+| repellent | adj |  | repell + **ent** |
+| recurrent | adj |  | recurr + **ent** |
 | persistent | adj |  | persist + **ent** |
 | consistent | noun |  | consist + **ent** |
 | coalescent | adj |  | coalesc + **ent** |

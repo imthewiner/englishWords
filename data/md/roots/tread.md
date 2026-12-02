@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | treadle | noun |  | **tread** + le |
 | retread | verb |  | re + **tread** |
+| tread-wheel |  |  | **tread-** + wheel |
+| tread-softly |  |  | **tread-** + softly |
 
 ## 证据原文
 

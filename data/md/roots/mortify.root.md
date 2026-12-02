@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | mortified |  |  | **mortifi** + ed |
 | mortifying |  |  | **mortify** + ing |
+| mortification | noun |  | **mortif** + ication |
 
 ## 证据原文
 

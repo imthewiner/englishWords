@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | dirtily | adv |  | **dirti** + ly |
+| dirtying |  |  | **dirty** + ing |
 | dirtiness | noun |  | **dirti** + ness |
+| dirty-faced |  |  | **dirty-** + faced |
+| dirty-minded |  |  | **dirty-** + minded |
 
 ## 证据原文
 

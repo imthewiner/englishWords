@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,10 @@
 | knitted |  |  | **knitt** + ed |
 | knitwear | noun |  | **knit** + wear |
 | knitting | verb |  | **knitt** + ing |
+| well-knit |  |  | well- + **knit** |
+| close-knit |  |  | close- + **knit** |
+| tight-knit |  |  | tight- + **knit** |
+| circular-knit |  |  | circular- + **knit** |
 
 ## 证据原文
 

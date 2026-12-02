@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（51）
+## 相关单词（52）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -24,6 +24,7 @@
 | marlite |  |  | marl + **ite** |
 | jadeite | noun |  | jade + **ite** |
 | termite | noun |  | term + **ite** |
+| ebonite | noun |  | ebon + **ite** |
 | dendrite | noun |  | dendr + **ite** |
 | wurtzite | noun |  | wurtz + **ite** |
 | ammonite | noun |  | ammon + **ite** |

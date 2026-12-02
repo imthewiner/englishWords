@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | lifted | verb |  | **lift** + ed |
 | liftman | noun |  | **lift** + man |
 | uplifting | adj |  | up + **lift** + ing |
+| face-lift |  |  | face- + **lift** |
+| weight-lift |  |  | weight- + **lift** |
 
 ## 证据原文
 

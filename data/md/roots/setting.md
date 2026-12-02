@@ -9,11 +9,12 @@
 ## 演变链
 
 
-## 相关单词（1）
+## 相关单词（2）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | thermosetting | adj |  | thermo + **setting** |
+| trend-setting |  |  | trend- + **setting** |
 
 ## 证据原文
 

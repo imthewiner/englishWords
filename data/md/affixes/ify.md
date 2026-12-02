@@ -13,7 +13,7 @@
 3. 古法语 -ifier
 4. 英语 -ify
 
-## 相关单词（23）
+## 相关单词（24）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | pinkify | verb |  | pink + **ify** |
 | mollify | verb |  | moll + **ify** |
 | falsify | verb |  | fals + **ify** |
+| mummify | verb |  | mumm + **ify** |
 | detoxify | verb |  | de + tox + **ify** |
 | etherify | verb |  | ether + **ify** |
 | solidify | verb |  | solid + **ify** |

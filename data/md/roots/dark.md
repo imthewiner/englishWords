@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,18 @@
 | semidark | noun |  | semi + **dark** |
 | darkling | noun |  | **dark** + ling |
 | darkness | noun |  | **dark** + ness |
+| dark-blue |  |  | **dark-** + blue |
+| dark-gray |  |  | **dark-** + gray |
+| dark-grey |  |  | **dark-** + grey |
+| dark-brown |  |  | **dark-** + brown |
+| dark-green |  |  | **dark-** + green |
+| pitch-dark |  |  | pitch- + **dark** |
+| dark-coated |  |  | **dark-** + coated |
+| dark-haired |  |  | **dark-** + haired |
+| dark-colored |  |  | **dark-** + colored |
+| dark-skinned |  |  | **dark-** + skinned |
+| dark-spotted |  |  | **dark-** + spotted |
+| dark-coloured |  |  | **dark-** + coloured |
 
 ## 证据原文
 

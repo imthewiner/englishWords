@@ -134,6 +134,11 @@ def _r10_tion_sion(L: str, R: str, ctx: dict):
         return L[:-2] + "s"
 
 
+def _r12_e_drop_y(L: str, R: str, ctx: dict):
+    if L.endswith("e") and R == "y":
+        return L[:-1]
+
+
 RULES = [
     {
         "id": "R1", "code": "e_drop", "name": "词尾 e 脱落",
@@ -214,6 +219,14 @@ RULES = [
         "inverse": "词形以 -sion 结尾，左部件以 -de 结尾",
         "affix_side": "right", "fn": _r10_tion_sion,
         "risk": "与 R1 互斥（R1 会得到 concludsion）；只对 -sion 生效。",
+    },
+    {
+        "id": "R12", "code": "e_drop_y", "name": "词尾 e 脱落（后接 -y）",
+        "trigger": "左部件以 e 结尾，右部件是 y",
+        "forward": "game + y → gam + y = gamy；haze + y → haz + y = hazy",
+        "inverse": "词形以 -y 结尾，补一个 e 即得左部件",
+        "affix_side": "right", "fn": _r12_e_drop_y,
+        "risk": "只对单字母 y 后缀生效；-ey（clayey）不走此规则。",
     },
 ]
 

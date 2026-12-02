@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| sum-up |  |  | **sum-** + up |
 | summate | verb |  | **summ** + ate |
 | summation | noun |  | **summ** + ation |
 | summative | adj |  | **summ** + ative |

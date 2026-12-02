@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（3）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | galled | adj |  | **gall** + ed |
 | galling | adj |  | **gall** + ing |
+| gall-berry |  |  | **gall-** + berry |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@
 | monotype | noun |  | mono + **type** |
 | stereotype | noun |  | stereo + **type** |
 | typification | noun |  | **typ** + ification |
+| touch-type |  |  | touch- + **type** |
 
 ## 证据原文
 

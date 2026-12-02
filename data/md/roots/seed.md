@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | seedless | adj |  | **seed** + less |
 | seedling | noun |  | **seed** + ling |
 | seedsman | noun |  | **seed** + s + man |
+| one-seed |  |  | one- + **seed** |
+| drop-seed |  |  | drop- + **seed** |
 
 ## 证据原文
 

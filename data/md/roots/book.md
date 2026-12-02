@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | booking |  |  | **book** + ing |
 | bookable | adj |  | **book** + able |
 | bookishness | noun |  | **book** + ish + ness |
+| leaf-book |  |  | leaf- + **book** |
 
 ## 证据原文
 

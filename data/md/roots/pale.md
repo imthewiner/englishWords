@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（7）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,8 @@
 | paling | noun |  | **pal** + ing |
 | palish | adj |  | **pal** + ish |
 | paleness | noun |  | **pale** + ness |
+| pale-faced |  |  | **pale-** + faced |
+| pale-colored |  |  | **pale-** + colored |
 
 ## 证据原文
 

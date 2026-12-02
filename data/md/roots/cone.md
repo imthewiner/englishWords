@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | conoid | adj |  | **con** + oid |
 | conelike | adj |  | **cone** + like |
 | phragmocone | noun |  | phragmo + **cone** |
+| cone-shaped |  |  | **cone-** + shaped |
+| cone-bearing |  |  | **cone-** + bearing |
 
 ## 证据原文
 

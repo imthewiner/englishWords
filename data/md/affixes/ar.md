@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（15）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | planar | adj |  | plan + **ar** |
 | pulsar | noun |  | puls + **ar** |
 | cupular | adj |  | cupul + **ar** |
+| lobular | adj |  | lobul + **ar** |
 | columnar | adj |  | column + **ar** |
 | consular | adj |  | consul + **ar** |
 | familiar | noun |  | famili + **ar** |

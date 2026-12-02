@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（5）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | corruptly | adv |  | **corrupt** + ly |
 | corruptive | adj |  | **corrupt** + ive |
 | corruption | noun |  | **corrupt** + ion |
+| corrupting |  |  | **corrupt** + ing |
 | corruptness | noun |  | **corrupt** + ness |
 
 ## 证据原文

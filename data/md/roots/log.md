@@ -13,12 +13,13 @@
 3. 希腊 λόγος
 4. 英语 -logy
 
-## 相关单词（26）
+## 相关单词（27）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | logic | n. | 逻辑；逻辑学 | **log** + ic |
 | dialog | verb |  | dia + **log** |
+| log-in |  |  | **log-** + in |
 | biology | n. | 生物学 | bio + **log** + y |
 | geology | n. | 地质学 | geo + **log** + y |
 | apology | n. | 道歉 | apo + **log** + y |

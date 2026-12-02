@@ -9,13 +9,14 @@
 ## 演变链
 
 
-## 相关单词（20）
+## 相关单词（21）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | octette | noun |  | oct + **ette** |
 | pipette | noun |  | pip + **ette** |
 | rosette | noun |  | ros + **ette** |
+| dinette | noun |  | din + **ette** |
 | roomette | noun |  | room + **ette** |
 | anisette | noun |  | anis + **ette** |
 | diskette | noun |  | disk + **ette** |

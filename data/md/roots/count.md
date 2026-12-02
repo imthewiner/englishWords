@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | miscount | verb |  | mis + **count** |
 | discount | verb |  | dis + **count** |
 | counting |  |  | **count** + ing |
+| no-count |  |  | no- + **count** |
 | countable | adj |  | **count** + able |
 | countless | det |  | **count** + less |
 | discounter | noun |  | dis + **count** + er |

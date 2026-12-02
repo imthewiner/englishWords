@@ -9,12 +9,14 @@
 ## 演变链
 
 
-## 相关单词（1398）
+## 相关单词（1828）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | going | verb |  | go + **ing** |
 | aging | verb |  | ag + **ing** |
+| using |  |  | us + **ing** |
+| lying |  |  | ly + **ing** |
 | airing | noun |  | air + **ing** |
 | sewing | noun |  | sew + **ing** |
 | offing | noun |  | off + **ing** |
@@ -86,6 +88,36 @@
 | waxing |  |  | wax + **ing** |
 | wooing |  |  | woo + **ing** |
 | zoning |  |  | zon + **ing** |
+| luging |  |  | lug + **ing** |
+| luting |  |  | lut + **ing** |
+| haying |  |  | hay + **ing** |
+| idling |  |  | idl + **ing** |
+| easing |  |  | eas + **ing** |
+| lacing |  |  | lac + **ing** |
+| puking |  |  | puk + **ing** |
+| roping |  |  | rop + **ing** |
+| caning |  |  | can + **ing** |
+| erring |  |  | err + **ing** |
+| ebbing |  |  | ebb + **ing** |
+| peeing |  |  | pee + **ing** |
+| dyeing |  |  | dye + **ing** |
+| joking |  |  | jok + **ing** |
+| hiking |  |  | hik + **ing** |
+| frying |  |  | fry + **ing** |
+| homing |  |  | hom + **ing** |
+| pacing |  |  | pac + **ing** |
+| arming |  |  | arm + **ing** |
+| oozing |  |  | ooz + **ing** |
+| taping |  |  | tap + **ing** |
+| musing |  |  | mus + **ing** |
+| ageing |  |  | age + **ing** |
+| gaming |  |  | gam + **ing** |
+| bowing |  |  | bow + **ing** |
+| waning |  |  | wan + **ing** |
+| boxing |  |  | box + **ing** |
+| aching |  |  | ach + **ing** |
+| hiding |  |  | hid + **ing** |
+| saving | noun |  | sav + **ing** |
 | drawing | verb |  | draw + **ing** |
 | meaning | noun |  | mean + **ing** |
 | hanging | noun |  | hang + **ing** |
@@ -355,7 +387,6 @@
 | suiting |  |  | suit + **ing** |
 | tailing |  |  | tail + **ing** |
 | teeming |  |  | teem + **ing** |
-| tending |  |  | tend + **ing** |
 | uniting |  |  | unit + **ing** |
 | varying |  |  | vary + **ing** |
 | veering |  |  | veer + **ing** |
@@ -369,6 +400,107 @@
 | wigging |  |  | wigg + **ing** |
 | winking |  |  | wink + **ing** |
 | yawning |  |  | yawn + **ing** |
+| editing |  |  | edit + **ing** |
+| sassing |  |  | sass + **ing** |
+| daubing |  |  | daub + **ing** |
+| souring |  |  | sour + **ing** |
+| blueing |  |  | blue + **ing** |
+| golfing |  |  | golf + **ing** |
+| stewing |  |  | stew + **ing** |
+| causing |  |  | caus + **ing** |
+| meshing |  |  | mesh + **ing** |
+| raiding |  |  | raid + **ing** |
+| pulsing |  |  | puls + **ing** |
+| salving |  |  | salv + **ing** |
+| sousing |  |  | sous + **ing** |
+| hedging |  |  | hedg + **ing** |
+| fording |  |  | ford + **ing** |
+| razzing |  |  | razz + **ing** |
+| venting |  |  | vent + **ing** |
+| combing |  |  | comb + **ing** |
+| costing |  |  | cost + **ing** |
+| lapsing |  |  | laps + **ing** |
+| cloning |  |  | clon + **ing** |
+| rusting |  |  | rust + **ing** |
+| dieting |  |  | diet + **ing** |
+| shoring |  |  | shor + **ing** |
+| freeing |  |  | free + **ing** |
+| tinting |  |  | tint + **ing** |
+| beading |  |  | bead + **ing** |
+| pissing |  |  | piss + **ing** |
+| punting |  |  | punt + **ing** |
+| tenting |  |  | tent + **ing** |
+| rioting |  |  | riot + **ing** |
+| pealing |  |  | peal + **ing** |
+| foiling |  |  | foil + **ing** |
+| voiding |  |  | void + **ing** |
+| soiling |  |  | soil + **ing** |
+| burping |  |  | burp + **ing** |
+| hauling |  |  | haul + **ing** |
+| necking |  |  | neck + **ing** |
+| ruining |  |  | ruin + **ing** |
+| hurting |  |  | hurt + **ing** |
+| forging |  |  | forg + **ing** |
+| chafing |  |  | chaf + **ing** |
+| reeking |  |  | reek + **ing** |
+| puffing |  |  | puff + **ing** |
+| grazing |  |  | graz + **ing** |
+| rearing |  |  | rear + **ing** |
+| spacing |  |  | spac + **ing** |
+| slowing |  |  | slow + **ing** |
+| framing |  |  | fram + **ing** |
+| foaming |  |  | foam + **ing** |
+| imaging |  |  | imag + **ing** |
+| issuing |  |  | issu + **ing** |
+| angling |  |  | angl + **ing** |
+| toiling |  |  | toil + **ing** |
+| hoofing |  |  | hoof + **ing** |
+| rhyming |  |  | rhym + **ing** |
+| sorting |  |  | sort + **ing** |
+| hissing |  |  | hiss + **ing** |
+| pending |  |  | pend + **ing** |
+| dumping |  |  | dump + **ing** |
+| docking |  |  | dock + **ing** |
+| salting |  |  | salt + **ing** |
+| skating |  |  | skat + **ing** |
+| tearing |  |  | tear + **ing** |
+| picking |  |  | pick + **ing** |
+| camping |  |  | camp + **ing** |
+| undoing |  |  | undo + **ing** |
+| adoring |  |  | ador + **ing** |
+| fawning |  |  | fawn + **ing** |
+| craving |  |  | crav + **ing** |
+| sucking |  |  | suck + **ing** |
+| panting |  |  | pant + **ing** |
+| baiting |  |  | bait + **ing** |
+| packing |  |  | pack + **ing** |
+| leering |  |  | leer + **ing** |
+| posting |  |  | post + **ing** |
+| mocking |  |  | mock + **ing** |
+| selling |  |  | sell + **ing** |
+| lacking |  |  | lack + **ing** |
+| balding |  |  | bald + **ing** |
+| corking |  |  | cork + **ing** |
+| bonding |  |  | bond + **ing** |
+| weeping |  |  | weep + **ing** |
+| tacking |  |  | tack + **ing** |
+| ranking |  |  | rank + **ing** |
+| ranging |  |  | rang + **ing** |
+| failing |  |  | fail + **ing** |
+| funding |  |  | fund + **ing** |
+| trading |  |  | trad + **ing** |
+| fizzing |  |  | fizz + **ing** |
+| curving |  |  | curv + **ing** |
+| bowling |  |  | bowl + **ing** |
+| blazing |  |  | blaz + **ing** |
+| growing |  |  | grow + **ing** |
+| husking |  |  | husk + **ing** |
+| housing |  |  | hous + **ing** |
+| copying |  |  | copy + **ing** |
+| ironing |  |  | iron + **ing** |
+| abiding |  |  | abid + **ing** |
+| wadding | noun |  | wadd + **ing** |
+| tending |  |  | tend + **ing** |
 | spelling | verb |  | spell + **ing** |
 | thinking | verb |  | think + **ing** |
 | dressing | noun |  | dress + **ing** |
@@ -674,6 +806,122 @@
 | whirring |  |  | whirr + **ing** |
 | widening |  |  | widen + **ing** |
 | yodeling |  |  | yodel + **ing** |
+| doweling |  |  | dowel + **ing** |
+| vaporing |  |  | vapor + **ing** |
+| sauteing |  |  | saute + **ing** |
+| clerking |  |  | clerk + **ing** |
+| strewing |  |  | strew + **ing** |
+| sculling |  |  | scull + **ing** |
+| beetling |  |  | beetl + **ing** |
+| alerting |  |  | alert + **ing** |
+| adducing |  |  | adduc + **ing** |
+| leaching |  |  | leach + **ing** |
+| clunking |  |  | clunk + **ing** |
+| beagling |  |  | beagl + **ing** |
+| scoffing |  |  | scoff + **ing** |
+| stunting |  |  | stunt + **ing** |
+| dirtying |  |  | dirty + **ing** |
+| marbling |  |  | marbl + **ing** |
+| scowling |  |  | scowl + **ing** |
+| cobbling |  |  | cobbl + **ing** |
+| stumping |  |  | stump + **ing** |
+| suturing |  |  | sutur + **ing** |
+| niggling |  |  | niggl + **ing** |
+| tripling |  |  | tripl + **ing** |
+| papering |  |  | paper + **ing** |
+| grooving |  |  | groov + **ing** |
+| coaching |  |  | coach + **ing** |
+| graining |  |  | grain + **ing** |
+| savoring |  |  | savor + **ing** |
+| croaking |  |  | croak + **ing** |
+| piffling |  |  | piffl + **ing** |
+| clinking |  |  | clink + **ing** |
+| pleating |  |  | pleat + **ing** |
+| clanging |  |  | clang + **ing** |
+| toasting |  |  | toast + **ing** |
+| swilling |  |  | swill + **ing** |
+| spoiling |  |  | spoil + **ing** |
+| clashing |  |  | clash + **ing** |
+| braising |  |  | brais + **ing** |
+| bundling |  |  | bundl + **ing** |
+| draining |  |  | drain + **ing** |
+| rippling |  |  | rippl + **ing** |
+| skulking |  |  | skulk + **ing** |
+| trumping |  |  | trump + **ing** |
+| chomping |  |  | chomp + **ing** |
+| clumping |  |  | clump + **ing** |
+| plumping |  |  | plump + **ing** |
+| moulting |  |  | moult + **ing** |
+| faulting |  |  | fault + **ing** |
+| trolling |  |  | troll + **ing** |
+| shelling |  |  | shell + **ing** |
+| frisking |  |  | frisk + **ing** |
+| wrecking |  |  | wreck + **ing** |
+| leveling |  |  | level + **ing** |
+| frothing |  |  | froth + **ing** |
+| whacking |  |  | whack + **ing** |
+| awarding |  |  | award + **ing** |
+| drafting |  |  | draft + **ing** |
+| screwing |  |  | screw + **ing** |
+| elbowing |  |  | elbow + **ing** |
+| humoring |  |  | humor + **ing** |
+| greening |  |  | green + **ing** |
+| foraging |  |  | forag + **ing** |
+| laboring |  |  | labor + **ing** |
+| creaking |  |  | creak + **ing** |
+| smacking |  |  | smack + **ing** |
+| wobbling |  |  | wobbl + **ing** |
+| doubling |  |  | doubl + **ing** |
+| flirting |  |  | flirt + **ing** |
+| feasting |  |  | feast + **ing** |
+| pounding |  |  | pound + **ing** |
+| tapering |  |  | taper + **ing** |
+| scheming |  |  | schem + **ing** |
+| pricking |  |  | prick + **ing** |
+| humbling |  |  | humbl + **ing** |
+| bubbling |  |  | bubbl + **ing** |
+| blocking |  |  | block + **ing** |
+| caulking |  |  | caulk + **ing** |
+| phrasing |  |  | phras + **ing** |
+| emptying |  |  | empty + **ing** |
+| smelling |  |  | smell + **ing** |
+| clouding |  |  | cloud + **ing** |
+| tumbling |  |  | tumbl + **ing** |
+| towering |  |  | tower + **ing** |
+| flooding |  |  | flood + **ing** |
+| ordering |  |  | order + **ing** |
+| spanking |  |  | spank + **ing** |
+| glinting |  |  | glint + **ing** |
+| swathing |  |  | swath + **ing** |
+| moulding |  |  | mould + **ing** |
+| dreaming |  |  | dream + **ing** |
+| crawling |  |  | crawl + **ing** |
+| accusing |  |  | accus + **ing** |
+| tickling |  |  | tickl + **ing** |
+| knocking |  |  | knock + **ing** |
+| yachting |  |  | yacht + **ing** |
+| entering |  |  | enter + **ing** |
+| fielding |  |  | field + **ing** |
+| bringing |  |  | bring + **ing** |
+| hurrying |  |  | hurry + **ing** |
+| marching |  |  | march + **ing** |
+| twisting |  |  | twist + **ing** |
+| brushing |  |  | brush + **ing** |
+| clucking |  |  | cluck + **ing** |
+| piercing |  |  | pierc + **ing** |
+| sampling |  |  | sampl + **ing** |
+| snorting |  |  | snort + **ing** |
+| starting |  |  | start + **ing** |
+| lowering |  |  | lower + **ing** |
+| stalling |  |  | stall + **ing** |
+| bruising |  |  | bruis + **ing** |
+| shilling |  |  | shill + **ing** |
+| grooming |  |  | groom + **ing** |
+| settling |  |  | settl + **ing** |
+| sleeping |  |  | sleep + **ing** |
+| damaging | adj |  | damag + **ing** |
+| writhing | adj |  | writh + **ing** |
+| skimming | verb |  | skimm + **ing** |
 | shadowing | noun |  | shadow + **ing** |
 | gathering | noun |  | gather + **ing** |
 | belonging | noun |  | belong + **ing** |
@@ -931,6 +1179,91 @@
 | whitening |  |  | whiten + **ing** |
 | winnowing |  |  | winnow + **ing** |
 | wriggling |  |  | wriggl + **ing** |
+| misdating |  |  | misdat + **ing** |
+| junketing |  |  | junket + **ing** |
+| farrowing |  |  | farrow + **ing** |
+| veneering |  |  | veneer + **ing** |
+| trouncing |  |  | trounc + **ing** |
+| shingling |  |  | shingl + **ing** |
+| prickling |  |  | prickl + **ing** |
+| commuting |  |  | commut + **ing** |
+| adducting |  |  | adduct + **ing** |
+| relishing |  |  | relish + **ing** |
+| surfacing |  |  | surfac + **ing** |
+| cantering |  |  | canter + **ing** |
+| lecturing |  |  | lectur + **ing** |
+| hollering |  |  | holler + **ing** |
+| bellowing |  |  | bellow + **ing** |
+| shrilling |  |  | shrill + **ing** |
+| spiraling |  |  | spiral + **ing** |
+| diverging |  |  | diverg + **ing** |
+| fostering |  |  | foster + **ing** |
+| smooching |  |  | smooch + **ing** |
+| crippling |  |  | crippl + **ing** |
+| censoring |  |  | censor + **ing** |
+| signaling |  |  | signal + **ing** |
+| narrowing |  |  | narrow + **ing** |
+| thwarting |  |  | thwart + **ing** |
+| clamoring |  |  | clamor + **ing** |
+| rationing |  |  | ration + **ing** |
+| sloughing |  |  | slough + **ing** |
+| squealing |  |  | squeal + **ing** |
+| squirting |  |  | squirt + **ing** |
+| sprouting |  |  | sprout + **ing** |
+| retailing |  |  | retail + **ing** |
+| importing |  |  | import + **ing** |
+| centering |  |  | center + **ing** |
+| jittering |  |  | jitter + **ing** |
+| confiding |  |  | confid + **ing** |
+| prompting |  |  | prompt + **ing** |
+| polishing |  |  | polish + **ing** |
+| splashing |  |  | splash + **ing** |
+| shambling |  |  | shambl + **ing** |
+| simmering |  |  | simmer + **ing** |
+| orienting |  |  | orient + **ing** |
+| grumbling |  |  | grumbl + **ing** |
+| inclining |  |  | inclin + **ing** |
+| squeaking |  |  | squeak + **ing** |
+| battering |  |  | batter + **ing** |
+| investing |  |  | invest + **ing** |
+| straining |  |  | strain + **ing** |
+| jabbering |  |  | jabber + **ing** |
+| wrenching |  |  | wrench + **ing** |
+| switching |  |  | switch + **ing** |
+| screaming |  |  | scream + **ing** |
+| wrangling |  |  | wrangl + **ing** |
+| directing |  |  | direct + **ing** |
+| murmuring |  |  | murmur + **ing** |
+| launching |  |  | launch + **ing** |
+| lamenting |  |  | lament + **ing** |
+| muttering |  |  | mutter + **ing** |
+| snuggling |  |  | snuggl + **ing** |
+| lettering |  |  | letter + **ing** |
+| quavering |  |  | quaver + **ing** |
+| shuffling |  |  | shuffl + **ing** |
+| finishing |  |  | finish + **ing** |
+| reverting |  |  | revert + **ing** |
+| capsizing |  |  | capsiz + **ing** |
+| accenting |  |  | accent + **ing** |
+| abducting |  |  | abduct + **ing** |
+| twitching |  |  | twitch + **ing** |
+| combining |  |  | combin + **ing** |
+| tempering |  |  | temper + **ing** |
+| shivering |  |  | shiver + **ing** |
+| preaching |  |  | preach + **ing** |
+| exporting |  |  | export + **ing** |
+| slighting |  |  | slight + **ing** |
+| flowering |  |  | flower + **ing** |
+| leavening |  |  | leaven + **ing** |
+| bicycling |  |  | bicycl + **ing** |
+| searching |  |  | search + **ing** |
+| abounding |  |  | abound + **ing** |
+| agonizing |  |  | agoniz + **ing** |
+| advancing |  |  | advanc + **ing** |
+| acquiring |  |  | acquir + **ing** |
+| absorbing |  |  | absorb + **ing** |
+| engraving | noun |  | engrav + **ing** |
+| ravelling | noun |  | ravell + **ing** |
 | accounting |  |  | account + **ing** |
 | flattering | adj |  | flatter + **ing** |
 | thundering | noun |  | thunder + **ing** |
@@ -1126,6 +1459,47 @@
 | venerating |  |  | venerat + **ing** |
 | vitalizing |  |  | vitaliz + **ing** |
 | vocalizing |  |  | vocaliz + **ing** |
+| maximising |  |  | maximis + **ing** |
+| babbitting |  |  | babbitt + **ing** |
+| blockading |  |  | blockad + **ing** |
+| muckraking |  |  | muckrak + **ing** |
+| leveraging |  |  | leverag + **ing** |
+| reprinting |  |  | reprint + **ing** |
+| moderating |  |  | moderat + **ing** |
+| delegating |  |  | delegat + **ing** |
+| activating |  |  | activat + **ing** |
+| relegating |  |  | relegat + **ing** |
+| dominating |  |  | dominat + **ing** |
+| recounting |  |  | recount + **ing** |
+| downsizing |  |  | downsiz + **ing** |
+| swaggering |  |  | swagger + **ing** |
+| plastering |  |  | plaster + **ing** |
+| clamouring |  |  | clamour + **ing** |
+| qualifying |  |  | qualify + **ing** |
+| enervating |  |  | enervat + **ing** |
+| feathering |  |  | feather + **ing** |
+| blistering |  |  | blister + **ing** |
+| screeching |  |  | screech + **ing** |
+| clangoring |  |  | clangor + **ing** |
+| smothering |  |  | smother + **ing** |
+| installing |  |  | install + **ing** |
+| forwarding |  |  | forward + **ing** |
+| foundering |  |  | founder + **ing** |
+| sputtering |  |  | sputter + **ing** |
+| corrupting |  |  | corrupt + **ing** |
+| staggering |  |  | stagger + **ing** |
+| chattering |  |  | chatter + **ing** |
+| furnishing |  |  | furnish + **ing** |
+| purchasing |  |  | purchas + **ing** |
+| exercising |  |  | exercis + **ing** |
+| confirming |  |  | confirm + **ing** |
+| refereeing |  |  | referee + **ing** |
+| whispering |  |  | whisper + **ing** |
+| glimmering |  |  | glimmer + **ing** |
+| glittering |  |  | glitter + **ing** |
+| carjacking |  |  | carjack + **ing** |
+| nourishing |  |  | nourish + **ing** |
+| shortening |  |  | shorten + **ing** |
 | questioning | noun |  | question + **ing** |
 | overweening | adj |  | overween + **ing** |
 | unaffecting | adj |  | unaffect + **ing** |
@@ -1260,6 +1634,36 @@
 | vaccinating |  |  | vaccinat + **ing** |
 | vacillating |  |  | vacillat + **ing** |
 | withholding |  |  | withhold + **ing** |
+| marbleising |  |  | marbleis + **ing** |
+| birdnesting |  |  | birdnest + **ing** |
+| sailplaning |  |  | sailplan + **ing** |
+| stovepiping |  |  | stovepip + **ing** |
+| narcotising |  |  | narcotis + **ing** |
+| overcoating |  |  | overcoat + **ing** |
+| highjacking |  |  | highjack + **ing** |
+| sensitising |  |  | sensitis + **ing** |
+| splattering |  |  | splatter + **ing** |
+| quadrupling |  |  | quadrupl + **ing** |
+| splintering |  |  | splinter + **ing** |
+| buttressing |  |  | buttress + **ing** |
+| symbolising |  |  | symbolis + **ing** |
+| quintupling |  |  | quintupl + **ing** |
+| overcasting |  |  | overcast + **ing** |
+| extenuating |  |  | extenuat + **ing** |
+| daydreaming |  |  | daydream + **ing** |
+| compounding |  |  | compound + **ing** |
+| positioning |  |  | position + **ing** |
+| vacationing |  |  | vacation + **ing** |
+| railroading |  |  | railroad + **ing** |
+| overlooking |  |  | overlook + **ing** |
+| admonishing |  |  | admonish + **ing** |
+| sanctioning |  |  | sanction + **ing** |
+| interlacing |  |  | interlac + **ing** |
+| compressing |  |  | compress + **ing** |
+| alternating |  |  | alternat + **ing** |
+| typewriting |  |  | typewrit + **ing** |
+| advertizing |  |  | advertiz + **ing** |
+| overbearing |  |  | overbear + **ing** |
 | forestalling | noun |  | forestall + **ing** |
 | bewitchingly | adv |  | be + witch + **ing** + ly |
 | despairingly | adv |  | despair + **ing** + ly |
@@ -1327,6 +1731,24 @@
 | substituting |  |  | substitut + **ing** |
 | surfboarding |  |  | surfboard + **ing** |
 | transmitting |  |  | transmitt + **ing** |
+| microphoning |  |  | microphon + **ing** |
+| sloganeering |  |  | sloganeer + **ing** |
+| inventorying |  |  | inventory + **ing** |
+| hemstitching |  |  | hemstitch + **ing** |
+| goldbricking |  |  | goldbrick + **ing** |
+| demoralising |  |  | demoralis + **ing** |
+| regenerating |  |  | regenerat + **ing** |
+| spoonfeeding |  |  | spoonfeed + **ing** |
+| disregarding |  |  | disregard + **ing** |
+| adulterating |  |  | adulterat + **ing** |
+| compromising |  |  | compromis + **ing** |
+| partitioning |  |  | partition + **ing** |
+| dimensioning |  |  | dimension + **ing** |
+| warmongering |  |  | warmonger + **ing** |
+| stonewalling |  |  | stonewall + **ing** |
+| discouraging |  |  | discourag + **ing** |
+| highlighting |  |  | highlight + **ing** |
+| accompanying |  |  | accompany + **ing** |
 | foreshadowing | noun |  | foreshadow + **ing** |
 | disconcerting | adj |  | disconcert + **ing** |
 | understanding | adj |  | understand + **ing** |
@@ -1386,6 +1808,11 @@
 | synchronising |  |  | synchronis + **ing** |
 | synchronizing |  |  | synchroniz + **ing** |
 | transplanting |  |  | transplant + **ing** |
+| backgrounding |  |  | background + **ing** |
+| whipstitching |  |  | whipstitch + **ing** |
+| somersaulting |  |  | somersault + **ing** |
+| foregrounding |  |  | foreground + **ing** |
+| waterproofing |  |  | waterproof + **ing** |
 | disgustingness | noun |  | dis + gust + **ing** + ness |
 | embarrassingly | adv |  | embarrass + **ing** + ly |
 | entertainingly | adv |  | entertain + **ing** + ly |
@@ -1401,6 +1828,9 @@
 | preponderating |  |  | preponderat + **ing** |
 | reconnoitering |  |  | reconnoiter + **ing** |
 | substantiating |  |  | substantiat + **ing** |
+| tranquillising |  |  | tranquillis + **ing** |
+| malfunctioning |  |  | malfunction + **ing** |
+| fingerprinting |  |  | fingerprint + **ing** |
 | correspondingly | adv |  | correspond + **ing** + ly |
 | disconcertingly | adv |  | disconcert + **ing** + ly |
 | interestingness | noun |  | interest + **ing** + ness |

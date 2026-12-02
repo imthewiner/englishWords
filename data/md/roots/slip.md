@@ -9,12 +9,16 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | nonslip | adj |  | non + **slip** |
 | slipper | noun |  | **slipp** + er |
+| slip-on |  |  | **slip-** + on |
+| slip-up |  |  | **slip-** + up |
+| half-slip |  |  | half- + **slip** |
+| side-slip |  |  | side- + **slip** |
 
 ## 证据原文
 

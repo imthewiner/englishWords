@@ -13,7 +13,7 @@
 3. 古法语 -ique
 4. 英语 -ic
 
-## 相关单词（428）
+## 相关单词（436）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -48,6 +48,8 @@
 | scalic | adj |  | scal + **ic** |
 | enatic |  |  | enat + **ic** |
 | entric |  |  | entr + **ic** |
+| anodic | adj |  | anod + **ic** |
+| exilic | adj |  | exil + **ic** |
 | aquatic | adj. | 水生的；水中的 | aqu + at + **ic** |
 | graphic | adj. | 图形的；生动的 | graph + **ic** |
 | psychic | adj. | 通灵的；心灵的 | psych + **ic** |
@@ -120,6 +122,8 @@
 | extropic |  |  | extrop + **ic** |
 | sabbatic |  |  | sabbat + **ic** |
 | tyrannic |  |  | tyrann + **ic** |
+| terrific | adj |  | terrif + **ic** |
+| geodesic | noun |  | geodes + **ic** |
 | hydraulic | adj. | 液压的；水力的 | hydr + aul + **ic** |
 | automatic | adj. | 自动的 | auto + mat + **ic** |
 | dialectic | noun |  | dialect + **ic** |
@@ -264,6 +268,7 @@
 | phonologic |  |  | phonolog + **ic** |
 | tautologic |  |  | tautolog + **ic** |
 | thermionic |  |  | thermion + **ic** |
+| telepathic | adj |  | telepath + **ic** |
 | demographic | adj. | 人口统计的 | demo + graph + **ic** |
 | archangelic | adj |  | archangel + **ic** |
 | catechistic | adj |  | catechist + **ic** |
@@ -334,6 +339,8 @@
 | phonogramic |  |  | phonogram + **ic** |
 | topographic |  |  | topograph + **ic** |
 | xerographic |  |  | xerograph + **ic** |
+| bibliopolic | adj |  | bibliopol + **ic** |
+| carposporic | adj |  | carpospor + **ic** |
 | philharmonic | adj. | 爱乐的；交响乐团的 | phil + harmon + **ic** |
 | journalistic | adj |  | journalist + **ic** |
 | militaristic | adj |  | militarist + **ic** |
@@ -385,6 +392,7 @@
 | dermatologic |  |  | dermatolog + **ic** |
 | hyaloplasmic |  |  | hyaloplasm + **ic** |
 | stereoscopic |  |  | stereoscop + **ic** |
+| misanthropic | adj |  | misanthrop + **ic** |
 | polarographic | adj |  | polarograph + **ic** |
 | pointillistic | adj |  | pointillist + **ic** |
 | megaloblastic | adj |  | megaloblast + **ic** |

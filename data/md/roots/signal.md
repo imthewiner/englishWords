@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@
 | signalize | verb |  | **signal** + ize |
 | signalman | noun |  | **signal** + man |
 | signaller | noun |  | **signall** + er |
+| signaling |  |  | **signal** + ing |
 | signalisation | noun |  | **signal** + isation |
 | signalization | noun |  | **signal** + ization |
 

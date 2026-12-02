@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（4）
+## 相关单词（6）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -17,6 +17,8 @@
 | careless | adj |  | **care** + less |
 | aftercare | noun |  | after + **care** |
 | carelessly | adv |  | **care** + less + ly |
+| care-laden |  |  | **care-** + laden |
+| devil-may-care |  |  | devil- + may- + **care** |
 
 ## 证据原文
 

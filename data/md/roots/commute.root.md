@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（3）
+## 相关单词（4）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| commuting |  |  | **commut** + ing |
 | commutable | adj |  | **commut** + able |
 | commutation | noun |  | **commut** + ation |
 | commutability | noun |  | **commut** + ability |

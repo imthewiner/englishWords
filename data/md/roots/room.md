@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（11）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -21,6 +21,9 @@
 | anteroom | noun |  | ante + **room** |
 | roomette | noun |  | **room** + ette |
 | roommate | noun |  | **room** + mate |
+| dining-room |  |  | dining- + **room** |
+| living-room |  |  | living- + **room** |
+| locker-room |  |  | locker- + **room** |
 
 ## 证据原文
 

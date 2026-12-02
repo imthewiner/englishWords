@@ -9,10 +9,11 @@
 ## 演变链
 
 
-## 相关单词（8）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
+| bars |  |  | **bar** + s |
 | unbar | verb |  | un + **bar** |
 | baric | adj |  | **bar** + ic |
 | barite | noun |  | **bar** + ite |
@@ -21,6 +22,7 @@
 | minibar | noun |  | mini + **bar** |
 | microbar | noun |  | micro + **bar** |
 | crossbar | noun |  | cross + **bar** |
+| bar-shaped |  |  | **bar-** + shaped |
 
 ## 证据原文
 

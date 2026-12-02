@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（16）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,7 +19,16 @@
 | largish | adj |  | **larg** + ish |
 | overlarge | adj |  | over + **large** |
 | largeness | noun |  | **large** + ness |
+| large-cap |  |  | **large-** + cap |
 | enlargement | noun |  | en + **large** + ment |
+| large-scale |  |  | **large-** + scale |
+| large-headed |  |  | **large-** + headed |
+| large-leafed |  |  | **large-** + leafed |
+| large-leaved |  |  | **large-** + leaved |
+| large-minded |  |  | **large-** + minded |
+| medium-large |  |  | medium- + **large** |
+| large-capitalisation |  |  | **large-** + capitalisation |
+| large-capitalization |  |  | **large-** + capitalization |
 
 ## 证据原文
 

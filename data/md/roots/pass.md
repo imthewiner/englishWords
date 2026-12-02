@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@
 | underpass | noun |  | under + **pass** |
 | impassable | adj |  | im + **pass** + able |
 | unpassable | adj |  | un + **pass** + able |
+| pass-through |  |  | **pass-** + through |
 
 ## 证据原文
 

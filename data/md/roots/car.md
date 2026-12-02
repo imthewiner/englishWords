@@ -9,12 +9,15 @@
 ## 演变链
 
 
-## 相关单词（2）
+## 相关单词（5）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | carful | noun |  | **car** + ful |
+| used-car |  |  | used- + **car** |
+| car-ferry |  |  | **car-** + ferry |
 | carpetweed | noun |  | **car** + pet + weed |
+| car-mechanic |  |  | **car-** + mechanic |
 
 ## 证据原文
 

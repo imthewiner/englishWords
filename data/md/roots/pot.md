@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（6）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -19,6 +19,8 @@
 | potted | verb |  | **pott** + ed |
 | pottery | noun |  | **pott** + ery |
 | pottage | noun |  | **pott** + age |
+| dash-pot |  |  | dash- + **pot** |
+| pot-trained |  |  | **pot-** + trained |
 
 ## 证据原文
 

@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（2531）
+## 相关单词（2535）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -177,6 +177,7 @@
 | sanely | adv |  | sane + **ly** |
 | slowly | adv |  | slow + **ly** |
 | pussly |  |  | puss + **ly** |
+| jangly | adj |  | jang + **ly** |
 | nightly | adj |  | night + **ly** |
 | eagerly | adv |  | eager + **ly** |
 | faintly | adv |  | faint + **ly** |
@@ -704,6 +705,7 @@
 | unfairly | adv |  | unfair + **ly** |
 | urgently | adv |  | urgent + **ly** |
 | variably | adv |  | variab + **ly** |
+| multiply | adv |  | multip + **ly** |
 | cordially | adv |  | cordial + **ly** |
 | purposely | adv |  | purpose + **ly** |
 | presently | adv |  | present + **ly** |
@@ -1436,6 +1438,7 @@
 | optionally | adv |  | optional + **ly** |
 | seasonably | adv |  | seasonab + **ly** |
 | unreliably | adv |  | unreliab + **ly** |
+| pressingly | adv |  | pressing + **ly** |
 | wholesomely | adv |  | wholesome + **ly** |
 | christianly | adv |  | christian + **ly** |
 | unadvisedly | adv |  | un + advised + **ly** |
@@ -2113,6 +2116,7 @@
 | subjectively | adv |  | subjective + **ly** |
 | transitively | adv |  | transitive + **ly** |
 | nonlexically |  |  | nonlexical + **ly** |
+| irreversibly | adv |  | irreversib + **ly** |
 | defencelessly | adv |  | defenceless + **ly** |
 | unrighteously | adv |  | unrighteous + **ly** |
 | complainingly | adv |  | complaining + **ly** |

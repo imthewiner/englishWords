@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（9）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -18,8 +18,10 @@
 | rested |  |  | **rest** + ed |
 | restful | adj |  | **rest** + ful |
 | restless | adj |  | **rest** + less |
+| rest-cure |  |  | **rest-** + cure |
 | restlessly | adv |  | **rest** + less + ly |
 | restlessness | noun |  | **rest** + less + ness |
+| rest-harrow |  |  | **rest-** + harrow |
 
 ## 证据原文
 

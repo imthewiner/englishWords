@@ -9,7 +9,7 @@
 ## 演变链
 
 
-## 相关单词（7）
+## 相关单词（8）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | unhelpful | adj |  | un + **help** + ful |
 | helpfulness | noun |  | **help** + ful + ness |
 | unhelpfully | adv |  | un + **help** + ful + ly |
+| self-help |  |  | self- + **help** |
 
 ## 证据原文
 

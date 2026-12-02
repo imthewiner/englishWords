@@ -60,6 +60,7 @@
 - [idiomatic](idiomatic.md) — 
 - [idiotic](idiotic.md) — 
 - [idle](idle.md) — 
+- [idleness](idleness.root.md) — 
 - [idolatrous](idolatrous.md) — 
 - [idolise](idolise.root.md) — 
 - [idolize](idolize.root.md) — 
@@ -101,6 +102,7 @@
 - [immature](immature.md) — 
 - [immediate](immediate.md) — 
 - [immense](immense.md) — 
+- [imminence](imminence.root.md) — 
 - [imminent](imminent.md) — 
 - [immobile](immobile.root.md) — 
 - [immobilize](immobilize.root.md) — 
@@ -121,6 +123,7 @@
 - [immure](immure.md) — 
 - [immutable](immutable.md) — 
 - [imp](imp.md) — 
+- [impact](impact.root.md) — 
 - [impair](impair.md) — 
 - [impaired](impaired.md) — 
 - [impale](impale.md) — 
@@ -146,6 +149,7 @@
 - [imperial](imperial.md) — 
 - [imperious](imperious.md) — 
 - [imperishable](imperishable.md) — 
+- [impermanence](impermanence.root.md) — 
 - [impermeable](impermeable.md) — 
 - [impersonal](impersonal.md) — 
 - [impertinent](impertinent.md) — 
@@ -171,9 +175,11 @@
 - [importunate](importunate.md) — 
 - [importune](importune.root.md) — 
 - [impose](impose.md) — 
+- [imposed](imposed.root.md) — 
 - [imposing](imposing.md) — 
 - [imposition](imposition.md) — 
 - [impossible](impossible.md) — 
+- [impotence](impotence.root.md) — 
 - [impotent](impotent.md) — 
 - [impound](impound.md) — 
 - [impoverish](impoverish.md) — 
@@ -194,15 +200,19 @@
 - [improper](improper.md) — 
 - [improve](improve.root.md) — 
 - [improved](improved.md) — 
+- [improvement](improvement.root.md) — 
 - [improvident](improvident.md) — 
 - [improvise](improvise.root.md) — 
 - [imprudent](imprudent.md) — 
 - [impudent](impudent.md) — 
 - [impugn](impugn.md) — 
+- [impulse](impulse.root.md) — 
 - [impulsive](impulsive.md) — 
 - [impure](impure.md) — 
+- [in](in.root.md) — 
 - [inactive](inactive.md) — 
 - [inadequate](inadequate.md) — 
+- [inadvertence](inadvertence.root.md) — 
 - [inane](inane.md) — 
 - [inanimate](inanimate.md) — 
 - [inapposite](inapposite.md) — 
@@ -215,6 +225,7 @@
 - [inauspicious](inauspicious.md) — 
 - [incapable](incapable.md) — 
 - [incapacitate](incapacitate.root.md) — 
+- [incapacity](incapacity.root.md) — 
 - [incarnate](incarnate.md) — 
 - [incase](incase.md) — 
 - [incautious](incautious.md) — 
@@ -223,16 +234,20 @@
 - [inch](inch.md) — 
 - [incident](incident.md) — 
 - [incidental](incidental.md) — 
+- [incipience](incipience.root.md) — 
 - [incise](incise.root.md) — 
 - [incisive](incisive.md) — 
 - [incite](incite.md) — 
 - [inclement](inclement.md) — 
 - [inclination](inclination.md) — 
 - [incline](incline.md) — 
+- [include](include.root.md) — 
+- [inclusive](inclusive.root.md) — 
 - [incoherent](incoherent.md) — 
 - [incommodious](incommodious.md) — 
 - [incompatibility](incompatibility.md) — 
 - [incompatible](incompatible.root.md) — 
+- [incompetence](incompetence.root.md) — 
 - [incompetent](incompetent.md) — 
 - [inconceivable](inconceivable.root.md) — 
 - [inconclusive](inconclusive.md) — 
@@ -254,6 +269,7 @@
 - [increment](increment.md) — 
 - [incriminate](incriminate.root.md) — 
 - [incriminating](incriminating.root.md) — 
+- [incrimination](incrimination.root.md) — 
 - [inculcate](inculcate.root.md) — 
 - [inculpable](inculpable.md) — 
 - [inculpate](inculpate.root.md) — 
@@ -293,10 +309,14 @@
 - [indorse](indorse.md) — 
 - [indri](indri.root.md) — 
 - [induce](induce.md) — 
+- [induced](induced.root.md) — 
 - [induct](induct.md) — 
+- [inductance](inductance.root.md) — 
+- [induction](induction.root.md) — 
 - [indulge](indulge.md) — 
 - [indulgence](indulgence.md) — 
 - [indulgent](indulgent.md) — 
+- [indulgently](indulgently.root.md) — 
 - [industrial](industrial.md) — 
 - [industrialise](industrialise.root.md) — 
 - [industrialised](industrialised.md) — 
@@ -324,6 +344,7 @@
 - [infant](infant.md) — 
 - [infantry](infantry.md) — 
 - [infarct](infarct.md) — 
+- [infatuate](infatuate.root.md) — 
 - [infect](infect.md) — 
 - [infected](infected.md) — 
 - [infection](infection.md) — 
@@ -365,6 +386,7 @@
 - [inhabited](inhabited.md) — 
 - [inhale](inhale.root.md) — 
 - [inharmonious](inharmonious.md) — 
+- [inherence](inherence.root.md) — 
 - [inherent](inherent.md) — 
 - [inherit](inherit.md) — 
 - [inheritable](inheritable.md) — 
@@ -387,9 +409,11 @@
 - [injured](injured.md) — 
 - [injurious](injurious.md) — 
 - [ink](ink.md) — 
+- [inky](inky.root.md) — 
 - [inn](inn.md) — 
 - [innate](innate.md) — 
 - [inner](inner.md) — 
+- [inning](inning.root.md) — 
 - [innocent](innocent.md) — 
 - [innovate](innovate.root.md) — 
 - [innovation](innovation.md) — 
@@ -428,10 +452,13 @@
 - [insinuating](insinuating.md) — 
 - [insipid](insipid.md) — 
 - [insist](insist.md) — 
+- [insistence](insistence.root.md) — 
 - [insistent](insistent.md) — 
 - [insolent](insolent.md) — 
+- [insoluble](insoluble.root.md) — 
 - [inspect](inspect.md) — 
 - [inspector](inspector.md) — 
+- [inspir](inspir.stem.md) — 
 - [inspiration](inspiration.md) — 
 - [inspirational](inspirational.md) — 
 - [inspire](inspire.root.md) — 
@@ -452,6 +479,7 @@
 - [instinctive](instinctive.md) — 
 - [institution](institution.md) — 
 - [institutional](institutional.md) — 
+- [institutionalise](institutionalise.root.md) — 
 - [institutionalised](institutionalised.md) — 
 - [institutionalize](institutionalize.root.md) — 
 - [institutionalized](institutionalized.md) — 
@@ -464,6 +492,7 @@
 - [instrumental](instrumental.md) — 
 - [insubstantial](insubstantial.md) — 
 - [insufficient](insufficient.md) — 
+- [insul](insul.stem.md) — 
 - [insular](insular.md) — 
 - [insulate](insulate.root.md) — 
 - [insult](insult.root.md) — 
@@ -477,6 +506,7 @@
 - [insurgent](insurgent.md) — 
 - [insurrection](insurrection.md) — 
 - [intact](intact.md) — 
+- [intake](intake.root.md) — 
 - [intangible](intangible.md) — 
 - [integral](integral.md) — 
 - [integrate](integrate.md) — 
@@ -493,6 +523,7 @@
 - [intense](intense.md) — 
 - [intensify](intensify.root.md) — 
 - [intension](intension.root.md) — 
+- [intensity](intensity.root.md) — 
 - [intensive](intensive.md) — 
 - [intent](intent.md) — 
 - [intention](intention.md) — 
@@ -508,7 +539,9 @@
 - [interesting](interesting.md) — 
 - [interfer](interfer.root.md) — 
 - [interfere](interfere.root.md) — 
+- [interferon](interferon.root.md) — 
 - [interior](interior.md) — 
+- [interlace](interlace.root.md) — 
 - [interlink](interlink.root.md) — 
 - [interlock](interlock.root.md) — 
 - [interlocutor](interlocutor.root.md) — 
@@ -529,6 +562,7 @@
 - [intersect](intersect.md) — 
 - [intersecting](intersecting.md) — 
 - [intersperse](intersperse.root.md) — 
+- [interval](interval.root.md) — 
 - [intervene](intervene.root.md) — 
 - [intervention](intervention.md) — 
 - [interview](interview.md) — 
@@ -543,6 +577,7 @@
 - [intractable](intractable.md) — 
 - [intradermal](intradermal.md) — 
 - [intramuscular](intramuscular.md) — 
+- [intransigence](intransigence.root.md) — 
 - [intransitive](intransitive.md) — 
 - [intravenous](intravenous.md) — 
 - [intrepid](intrepid.md) — 
@@ -559,6 +594,7 @@
 - [intuit](intuit.md) — 
 - [intuition](intuition.md) — 
 - [intuitive](intuitive.md) — 
+- [intumescence](intumescence.root.md) — 
 - [inundate](inundate.root.md) — 
 - [inure](inure.root.md) — 
 - [invade](invade.root.md) — 
@@ -569,8 +605,10 @@
 - [invasive](invasive.md) — 
 - [invent](invent.md) — 
 - [inventive](inventive.md) — 
+- [inventory](inventory.root.md) — 
 - [inverse](inverse.md) — 
 - [invert](invert.md) — 
+- [invertible](invertible.root.md) — 
 - [invest](invest.md) — 
 - [investigate](investigate.root.md) — 
 - [invidious](invidious.md) — 
@@ -584,12 +622,16 @@
 - [involuntary](involuntary.root.md) — 
 - [involve](involve.md) — 
 - [involved](involved.md) — 
+- [involvement](involvement.root.md) — 
 - [inward](inward.md) — 
 - [iodic](iodic.md) — 
 - [iodinate](iodinate.root.md) — 
 - [iodine](iodine.root.md) — 
+- [iodise](iodise.root.md) — 
+- [iodize](iodize.root.md) — 
 - [iodo](iodo.md) — 
 - [iodothyronine](iodothyronine.md) — 
+- [iodotyrosine](iodotyrosine.root.md) — 
 - [ionic](ionic.md) — 
 - [ionise](ionise.root.md) — 
 - [ionised](ionised.md) — 
@@ -622,6 +664,7 @@
 - [irritate](irritate.root.md) — 
 - [irritating](irritating.md) — 
 - [irrupt](irrupt.root.md) — 
+- [island](island.root.md) — 
 - [iso](iso.root.md) — 
 - [isogon](isogon.md) — 
 - [isolate](isolate.md) — 
@@ -638,3 +681,4 @@
 - [item](item.md) — 
 - [iteration](iteration.md) — 
 - [ivory](ivory.md) — 
+- [ivy](ivy.root.md) — 

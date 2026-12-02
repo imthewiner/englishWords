@@ -9,12 +9,13 @@
 ## 演变链
 
 
-## 相关单词（9）
+## 相关单词（10）
 
 | 单词 | 词性 | 释义 | 拆解 |
 | --- | --- | --- | --- |
 | spirits |  |  | **spirit** + s |
 | inspirit | verb |  | in + **spirit** |
+| spirited |  |  | **spirit** + ed |
 | spiritize | verb |  | **spirit** + ize |
 | spiritous | adj |  | **spirit** + ous |
 | spiritual | adj |  | **spirit** + ual |
