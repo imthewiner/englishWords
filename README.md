@@ -50,6 +50,10 @@ englishWords/
 │  └─ requirements.txt
 ├─ frontend/
 │  ├─ index.html          # 前台
+│  ├─ book/
+│  │  ├─ index.html       # 词霸天下语料页（浏览 / 背诵 / 默写）
+│  │  ├─ book.css
+│  │  └─ book.js
 │  ├─ admin/
 │  │  ├─ index.html       # 后台（独立页面，同一套视觉）
 │  │  └─ assets/          # admin.css / admin.js
@@ -60,6 +64,7 @@ englishWords/
 ├─ data/
 │  ├─ seed/               # 人工撰写的种子（字母/词根/词缀/单词）
 │  ├─ db/etymology.db     # SQLite
+│  ├─ book/ciba/          # 词霸天下语料：md/ 原文、json/ 结构化、manifest.json
 │  └─ md/                 # Markdown：索引、字母、词根、词缀、信息源总表、探源草稿
 ├─ scripts/
 │  ├─ wiki.py             # Wiktionary 抓取 / 章节解析 / 缓存 / 限速
@@ -82,6 +87,7 @@ englishWords/
 │  ├─ validate_parts.py         # word_parts 与 entries 的角色一致性校验
 │  ├─ diff_word_parts.py        # 两版库逐行比 word_parts / words
 │  ├─ clean_evidence.py   # 清理 Wiktionary 导航碎片
+│  ├─ ciba_book.py        # 词霸天下 PDF → MD/JSON → books/book_sections/book_words
 │  └─ check_db.py         # 统计核查
 ├─ skills/etymology-research/SKILL.md
 ├─ docs/AI-词源扩充标准.md
@@ -133,6 +139,7 @@ englishWords/
 | 库外单词 | 自动显示网络探源结果：英文原文、来源链接、切分、可信度；标注「非官方 · 待校订」 |
 | 未探源单词 | 提供「开始探源」按钮，后台抓取后轮询显示，不生成无依据内容 |
 | 搜索 | 顶栏实时检索词素与单词，回车跳第一条 |
+| 词霸天下 `/book/` | 六册 PDF 语料：按书 → 词根节 → 词条浏览，词根在单词中的位置高亮，可整节默写 |
 
 前台为 hash 路由：`#/letter/B`、`#/root/fer`、`#/affix/trans`、`#/word/transfer`。
 
@@ -226,6 +233,10 @@ Skill 已安装为 `etymology-research`（项目内副本：`skills/etymology-re
 | GET | `/api/lookup/{word}` | 库内单词或网络探源草稿；都没有返回 `research: null` |
 | POST | `/api/research/word` | 为库外单词启动一次后台探源，返回 `job_id` |
 | GET | `/api/search?q=` | 词素 + 单词联合搜索 |
+| GET | `/api/books` | 词霸天下六册书目 |
+| GET | `/api/book/{slug}` | 书目详情 + 词根节清单 |
+| GET | `/api/book/{slug}/section/{no}` | 单节：词源、引申、词条（含词根位置） |
+| GET | `/api/book-search?q=` | 仅在词霸天下语料内搜单词与释义 |
 | GET | `/api/health` | 健康检查 |
 
 ### 后台接口（`/api/admin/*`）
@@ -256,6 +267,24 @@ research_jobs(id INTEGER PK, kind, query, total, done, failed, status, message,
               created_at, finished_at)
 admin_log(id, action, target, detail, created_at)
 ```
+
+### 词霸天下语料表（`books / book_sections / book_words`）
+
+不改动上面四张核心表，只追加三张独立表存书内原文事实，再用 `word_id`、`root_entry_id` 挂回主库：
+
+```
+books(id PK, slug UNIQUE, series, title, pdf_file, pdf_sha256, md_file,
+      pages, section_count, word_count, imported_at)
+book_sections(id PK, book_id, no, title, root_entry_id, forms_json, meaning_zh,
+      page, etymology_zh, extension_zh, word_count, UNIQUE(book_id, no))
+book_words(id PK, book_id, section_id, ord, word, ipa, gloss_zh, pos_json,
+      freq_rank, freq_raw, tags_json, notes_json, page, raw_line,
+      word_id, match_type, root_surface, root_start, root_end)
+```
+
+- `root_entry_id` / `word_id`：书内词根与词条挂到主库 `entries` / `words` 的 id；
+- `match_type`：`literal`（词根字面出现在单词里，位置记在 `root_start/root_end`）或 `assimilated`（音变/派生化，不编造位置）；
+- 同一词根在多册重复出现时按来源各存一节，`entries` 只有一条。聚合同根用 `GROUP BY root_entry_id`。
 
 - `tier`：`official / academic / community / web`
 - `status`：`published / draft / rejected`
@@ -435,3 +464,62 @@ python scripts/verify_export.py       # 全量导出 + 索引/草稿/信息源�
 - 单词覆盖率 42.2%（28,780 / 68,251）：剩余词约六成不是词根词缀结构，只能作探源展示，不进词族；
 - 网络探源依赖 Wiktionary 页面质量，机器切分只表示匹配程度，需后台审核后进入词族；
 - 未配置 AI 时中文摘要为空，这是刻意的「不编造」默认。
+
+---
+
+## 十三、词霸天下 PDF 语料
+
+宋老师《词霸天下》六册 PDF（第 1 期 1–13 根、第 2 期 14–142 根、终极版第 2 季第 1–3 讲重复 17–75 根但词条更多）已转成可入库数据并入本库。
+
+### 数据位置
+
+| 路径 | 内容 |
+|---|---|
+| `data/book/ciba/md/ciba-1..6.md` | PDF 正文逐行还原（去页眉页码，跨行词条已合并） |
+| `data/book/ciba/json/ciba-1..6.json` | 结构化：cover / sections / words（含 ipa、gloss、pos、词频、标签、页码） |
+| `data/book/ciba/manifest.json` | 六册的 PDF 路径、sha256、页数、节数、词数 |
+| `data/book/ciba/import-report.json` | 最近一次导入的统计 |
+
+`md` 与 PDF 正文做过字符级比对（去空白后全等），6/6 MATCH：
+
+```powershell
+python scripts/ciba_book.py verify
+```
+
+### 脚本用法
+
+```powershell
+python scripts/ciba_book.py extract   # PDF -> MD / JSON / manifest（默认读 E: 盘源目录，可 --pdf-dir 覆盖）
+python scripts/ciba_book.py verify    # MD 与 PDF 正文逐字符比对
+python scripts/ciba_book.py import    # 建 book_* 表并导入（自动先备份 DB 到 _work/backup/）
+python scripts/ciba_book.py report    # 打印导入后的库内统计
+```
+
+`extract` 的 PDF 读取会先复制到 `_work/pdf_cache/` 并按「大小相同 + 页数 > 0」校验，失败重拷，避免网络盘/存档盘读不全时 MuPDF 只解析出第一页。
+
+### 入库口径
+
+- **只补空字段**：既有 `entries` / `words` 条目只填 `meaning_zh`、`origin_zh`、`display`、`gloss_zh`、`pos`、`root_id` 等空值，不覆盖已有值，也不改既有 `entries.type`；
+- **词根 id 复用**：优先复用库里已有、`type='root'`、义项有共同汉字的变体（`-vis- = -vid-` 落到 `vid`，`-circ- = -cycl-` 落到 `cycl`），避免同根两 id；否则新建；变体名已被词缀占用时（`helic`、`di`、`sur`、`scape`）用 `<form>.root`，不改词缀类型；
+- 同号不同主形式是两个词根（41 `-cept-` 拿 / 77 `-capit-` 头），分别挂；
+- `word_parts` 只给「新词」或「尚无拆分」的词补一条根部件，已有拆分一字不动；
+- 书内 4–6 与 2/3 覆盖相同词根，按来源各存 `book_words`，规范词表按 `word` 去重。
+
+### 当前规模
+
+| book | 页 | 节 | 词条 |
+|---|---|---|---|
+| ciba-1 第1期 入门 | 77 | 13 | 1,598 |
+| ciba-2 第2期 进阶 | 297 | 92 | 6,058 |
+| ciba-3 第2期 进阶（续） | 113 | 37 | 2,255 |
+| ciba-4 终极版 第2季 第1讲 | 105 | 27 | 2,174 |
+| ciba-5 终极版 第2季 第2讲 | 48 | 21 | 956 |
+| ciba-6 终极版 第2季 第3讲 | 46 | 11 | 933 |
+
+合计 686 页、201 节、编号 1–142 各对应一个词根 id，无重号；13,974 条词条（9,828 个唯一词）。终极版重讲的 58 个词根与第 2 期同号同 id；`-cap-`、`-van-` 在书里各被两个不同词根借用（41 拿 / 77 头，25 空 / 90 前），按号分别建档。本次导入新增 62 个词根条目、6,073 个新词、6,073 条 `word_parts`，补空词根字段 60 条、补空单词字段 3,618 条；词根字面定位 13,602 条（97.3%），其余 372 条标 `assimilated` 且不写位置。
+
+已知瑕疵（源自 PDF 本身，未擅改）：4 条无中文释义（`transformed`、`trophy-class`、`oxygen-carrying`、`point-of-use`）、57 条同节重复、927 条无词频、原书 `to flod` 等笔误保留原样。
+
+### 前台入口
+
+`/book/`：按「书 → 词根节 → 词条」浏览，词根在单词中的落点高亮，同节可一键进入默写（看释义写词、回车检查、不会看答案计错）。

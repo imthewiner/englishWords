@@ -326,6 +326,106 @@ def trigger_research(body: dict = Body(...)):
     return {"status": "running", "word": w, "job_id": job_id}
 
 
+@app.get("/api/books")
+def books():
+    """词霸天下语料：书目列表。"""
+    con = db()
+    rows = con.execute(
+        "SELECT id, slug, series, title, pages, section_count, word_count, imported_at"
+        " FROM books ORDER BY id"
+    ).fetchall()
+    con.close()
+    return [dict(r) for r in rows]
+
+
+@app.get("/api/book/{slug}")
+def book(slug: str):
+    """书目详情 + 词根节清单。"""
+    con = db()
+    row = con.execute(
+        "SELECT id, slug, series, title, pdf_file, pages, section_count, word_count, imported_at"
+        " FROM books WHERE slug=?", (slug,)
+    ).fetchone()
+    if not row:
+        con.close()
+        raise HTTPException(404, "book not found")
+    d = dict(row)
+    secs = con.execute(
+        "SELECT no, title, root_entry_id, forms_json, meaning_zh, page, word_count"
+        " FROM book_sections WHERE book_id=? ORDER BY no", (d["id"],)
+    ).fetchall()
+    out = []
+    for s in secs:
+        item = dict(s)
+        item["forms"] = json.loads(item.pop("forms_json") or "[]")
+        out.append(item)
+    d["sections"] = out
+    con.close()
+    return d
+
+
+@app.get("/api/book/{slug}/section/{no}")
+def book_section(slug: str, no: int):
+    """单节：词根词源、引申与全部词条（默写/背诵用）。"""
+    con = db()
+    bk = con.execute("SELECT id, slug, title FROM books WHERE slug=?", (slug,)).fetchone()
+    if not bk:
+        con.close()
+        raise HTTPException(404, "book not found")
+    sec = con.execute(
+        "SELECT id, no, title, root_entry_id, forms_json, meaning_zh, page, etymology_zh, extension_zh, word_count"
+        " FROM book_sections WHERE book_id=? AND no=?", (bk["id"], no)
+    ).fetchone()
+    if not sec:
+        con.close()
+        raise HTTPException(404, "section not found")
+    d = dict(sec)
+    d["forms"] = json.loads(d.pop("forms_json") or "[]")
+    d["book"] = {"slug": bk["slug"], "title": bk["title"]}
+    d["root"] = None
+    if d["root_entry_id"]:
+        r = con.execute(
+            "SELECT id, type, form, display, meaning_zh, origin_zh, language, family_count"
+            " FROM entries WHERE id=?", (d["root_entry_id"],)
+        ).fetchone()
+        if r:
+            d["root"] = dict(r)
+    words_ = con.execute(
+        "SELECT ord, word, ipa, gloss_zh, pos_json, freq_rank, tags_json, notes_json, page,"
+        "       word_id, match_type, root_surface, root_start, root_end"
+        " FROM book_words WHERE section_id=? ORDER BY ord", (d["id"],)
+    ).fetchall()
+    out = []
+    for w in words_:
+        item = dict(w)
+        item["pos"] = json.loads(item.pop("pos_json") or "[]")
+        item["tags"] = json.loads(item.pop("tags_json") or "[]")
+        item["notes"] = json.loads(item.pop("notes_json") or "[]")
+        out.append(item)
+    d["words"] = out
+    con.close()
+    return d
+
+
+@app.get("/api/book-search")
+def book_search(q: str = Query(..., min_length=1), limit: int = 80):
+    """在词霸天下语料内搜单词与释义。"""
+    con = db()
+    like = f"%{q}%"
+    rows = con.execute(
+        "SELECT bw.word, bw.ipa, bw.gloss_zh, bw.freq_rank, b.slug, bs.no, bs.title AS section_title"
+        " FROM book_words bw"
+        " JOIN book_sections bs ON bs.id = bw.section_id"
+        " JOIN books b ON b.id = bw.book_id"
+        " WHERE bw.word LIKE ? OR bw.gloss_zh LIKE ?"
+        " GROUP BY bw.word, bs.id"
+        " ORDER BY length(bw.word), bw.word LIMIT ?",
+        (like, like, min(limit, 300)),
+    ).fetchall()
+    con.close()
+    return [dict(r) for r in rows]
+
+
 @app.get("/api/health")
 def health():
     return {"ok": True, "db": os.path.exists(DB_PATH)}

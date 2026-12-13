@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "ciba-1",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\1.pdf",
+  "pdf_sha256": "c25fda50a90df3edf096f7c985ac0a66da2248474302f2061f8e25b4c8fea363",
+  "series": "宋老师词霸天下系列",
+  "title": "母语级词汇速记 第1期 入门：8 小时 【学生版】",
+  "pages": 77,
+  "sections": 13,
+  "words": 1598,
+  "md": "data\\book\\ciba\\md\\ciba-1.md",
+  "json": "data\\book\\ciba\\json\\ciba-1.json"
+ },
+ {
+  "slug": "ciba-2",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\2.pdf",
+  "pdf_sha256": "f63c516371fa2d734c677ee5ebd8c0045c7b8cf2e33618490486d7bbc14245b1",
+  "series": "宋老师词霸天下系列",
+  "title": "母语级词汇速记 第2期 进阶：12 小时",
+  "pages": 297,
+  "sections": 92,
+  "words": 6058,
+  "md": "data\\book\\ciba\\md\\ciba-2.md",
+  "json": "data\\book\\ciba\\json\\ciba-2.json"
+ },
+ {
+  "slug": "ciba-3",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\3.pdf",
+  "pdf_sha256": "c3d75be59dae86a444bc32354f59e7c0b44dd098f410156b223411446ada6152",
+  "series": "宋老师词霸天下系列",
+  "title": "母语级词汇速记 第2期 进阶：16 小时",
+  "pages": 113,
+  "sections": 37,
+  "words": 2255,
+  "md": "data\\book\\ciba\\md\\ciba-3.md",
+  "json": "data\\book\\ciba\\json\\ciba-3.json"
+ },
+ {
+  "slug": "ciba-4",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\4.pdf",
+  "pdf_sha256": "56abf53a0ec6b96a3ef966cdad39ca27be7ace73de4349500e2f1f6b2a94a76e",
+  "series": "宋老师终极词汇速记系列",
+  "title": "终极词汇速记60000 大全集 第2季 （第1讲）",
+  "pages": 105,
+  "sections": 27,
+  "words": 2174,
+  "md": "data\\book\\ciba\\md\\ciba-4.md",
+  "json": "data\\book\\ciba\\json\\ciba-4.json"
+ },
+ {
+  "slug": "ciba-5",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\5.pdf",
+  "pdf_sha256": "19b11d3fc65d4693056106e2bc6d2a2f3353a2872b00065569bde5cc2b96f26e",
+  "series": "宋老师终极词汇速记系列",
+  "title": "终极词汇速记60000 大全集 第2季 （第2讲）",
+  "pages": 48,
+  "sections": 21,
+  "words": 956,
+  "md": "data\\book\\ciba\\md\\ciba-5.md",
+  "json": "data\\book\\ciba\\json\\ciba-5.json"
+ },
+ {
+  "slug": "ciba-6",
+  "pdf": "E:\\002 存档文件\\002 叠加存档\\004 文档资料\\001学习资料\\002知识学习\\003英语\\001词霸天下\\词霸天下 文档\\6.pdf",
+  "pdf_sha256": "8681a307c4271a97f7980e5a3059820a22a8501dfea05de524625fa04653c5eb",
+  "series": "宋老师终极词汇速记系列",
+  "title": "终极词汇速记60000 大全集 第2季 （第3讲）",
+  "pages": 46,
+  "sections": 11,
+  "words": 933,
+  "md": "data\\book\\ciba\\md\\ciba-6.md",
+  "json": "data\\book\\ciba\\json\\ciba-6.json"
+ }
+]

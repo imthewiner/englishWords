@@ -1,0 +1,225 @@
+/* ============================================================
+   词霸天下 · 语料浏览与默写
+   复用 assets/css/style.css 的设计令牌，只补布局与词条样式
+   ============================================================ */
+
+.book-body { overflow-x: hidden; }
+
+#q {
+  flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
+  color: var(--text); padding: 10px 0 10px 8px; font-size: 13px; font-family: var(--sans);
+}
+#q::placeholder { color: var(--faint); }
+
+.book-wrap {
+  position: relative; z-index: 2;
+  display: grid;
+  grid-template-columns: 208px 268px minmax(0, 1fr);
+  gap: 0;
+  min-height: calc(100vh - 72px);
+  max-width: 1560px;
+  margin: 0 auto;
+}
+
+.book-side, .book-mid {
+  border-right: 1px solid var(--line);
+  padding: 22px 16px 60px;
+  position: sticky;
+  top: 69px;
+  align-self: start;
+  max-height: calc(100vh - 69px);
+  overflow-y: auto;
+}
+.book-side::-webkit-scrollbar, .book-mid::-webkit-scrollbar,
+.book-main::-webkit-scrollbar { width: 6px; }
+.book-side::-webkit-scrollbar-thumb, .book-mid::-webkit-scrollbar-thumb,
+.book-main::-webkit-scrollbar-thumb { background: var(--line-strong); }
+
+.side-head, .mid-head { padding: 0 6px 14px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.side-head h2, .mid-head h2 {
+  font-family: var(--serif); font-size: 15px; font-weight: 600;
+  letter-spacing: .2em; margin: 0 0 6px; color: var(--text);
+}
+.side-stat { margin: 0; font-size: 11px; line-height: 1.6; color: var(--faint); letter-spacing: .04em; }
+
+/* ---------- 书目 ---------- */
+.book-list { display: flex; flex-direction: column; gap: 8px; }
+.book-list::-webkit-scrollbar { height: 4px; }
+.book-list::-webkit-scrollbar-track { background: transparent; }
+.book-list::-webkit-scrollbar-thumb { background: var(--line); border-radius: 2px; }
+.book-list { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.book-card {
+  text-align: left; cursor: pointer; border: 1px solid transparent;
+  background: transparent; color: var(--muted); padding: 10px 12px;
+  border-radius: var(--radius); transition: background .2s, border-color .2s, color .2s;
+  font-family: var(--sans);
+}
+.book-card:hover { background: var(--panel); color: var(--text); }
+.book-card.on { background: var(--panel-2); border-color: var(--line-strong); color: var(--text); }
+.book-card b {
+  display: block; font-family: var(--serif); font-size: 14px; font-weight: 500;
+  letter-spacing: .04em; line-height: 1.4;
+}
+.book-card span { display: block; font-size: 10.5px; color: var(--faint); letter-spacing: .08em; margin-top: 4px; }
+
+/* ---------- 词根节 ---------- */
+.sec-list { display: flex; flex-direction: column; gap: 2px; }
+.sec-list::-webkit-scrollbar { width: 4px; }
+.sec-list::-webkit-scrollbar-track { background: transparent; }
+.sec-list::-webkit-scrollbar-thumb { background: var(--line); border-radius: 2px; }
+.sec-list { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.sec-item {
+  display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 8px; align-items: baseline;
+  cursor: pointer; border: 1px solid transparent; background: transparent;
+  color: var(--muted); padding: 8px 8px; border-radius: var(--radius);
+  text-align: left; font-family: var(--sans); transition: background .2s, color .2s;
+  min-width: 0;
+}
+.sec-item > span { min-width: 0; }
+.sec-item:hover { background: var(--panel); color: var(--text); }
+.sec-item.on { background: var(--panel-2); border-color: var(--line); color: var(--text); }
+.sec-item i {
+  font-style: normal; font-family: var(--serif); font-size: 11px; color: var(--gold);
+  letter-spacing: .06em;
+}
+.sec-item b {
+  font-family: var(--serif); font-size: 14px; font-weight: 500; color: var(--text);
+  letter-spacing: .02em; overflow-wrap: anywhere;
+}
+.sec-item u { text-decoration: none; font-size: 11px; color: var(--faint); }
+.sec-item small { display: block; font-size: 10.5px; color: var(--faint); margin-top: 2px; }
+
+/* ---------- 主区 ---------- */
+.book-main { padding: 26px clamp(18px, 3vw, 40px) 90px; min-width: 0; }
+.empty-hint { display: grid; place-items: center; gap: 10px; padding: 90px 0; color: var(--faint); }
+.empty-hint .boot-mark { font-family: var(--serif); font-size: 40px; color: var(--line-strong); }
+.empty-hint p { font-size: 12.5px; letter-spacing: .1em; }
+
+.sec-hero { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 18px; }
+.sec-kicker { font-size: 10px; letter-spacing: .3em; color: var(--gold); text-transform: uppercase; }
+.sec-hero h1 {
+  font-family: var(--serif); font-size: clamp(22px, 2.6vw, 32px); font-weight: 500;
+  margin: 8px 0 6px; letter-spacing: .02em; line-height: 1.25; overflow-wrap: anywhere;
+}
+.sec-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 11px; color: var(--faint); letter-spacing: .06em; }
+.sec-meta a { color: var(--gold-2); border-bottom: 1px solid var(--line); cursor: pointer; }
+
+.ety-block { margin: 16px 0; }
+.ety-block h3 {
+  font-size: 10px; letter-spacing: .28em; color: var(--gold); margin: 0 0 6px;
+  text-transform: uppercase; font-weight: 600;
+}
+.ety-block p {
+  margin: 0; font-family: var(--serif); font-size: 15.5px; line-height: 1.85;
+  color: var(--text); letter-spacing: .01em;
+}
+
+/* ---------- 工具栏 ---------- */
+.tools {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  padding: 12px 0 14px; border-bottom: 1px solid var(--line); margin-bottom: 8px;
+}
+.tools .grow { flex: 1; }
+.seg { display: flex; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.seg button {
+  border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  padding: 7px 13px; font-size: 11.5px; letter-spacing: .1em; font-family: var(--sans);
+}
+.seg button.on { background: var(--panel-2); color: var(--text); }
+.tools .chip {
+  font-size: 11px; letter-spacing: .08em; color: var(--faint);
+  border: 1px solid var(--line); padding: 6px 10px; border-radius: var(--radius);
+}
+.tools .chip b { color: var(--gold-2); font-weight: 600; }
+
+/* ---------- 词条表 ---------- */
+.word-list { display: flex; flex-direction: column; }
+.wrow {
+  display: grid; grid-template-columns: minmax(120px, 1.1fr) 132px minmax(0, 2fr) 64px;
+  gap: 12px; align-items: baseline;
+  padding: 9px 6px; border-bottom: 1px dashed rgba(200, 167, 92, 0.12);
+  transition: background .18s;
+}
+.wrow:hover { background: var(--panel); }
+.wrow .w {
+  font-family: var(--serif); font-size: 17px; letter-spacing: .01em; color: var(--text);
+  overflow-wrap: anywhere;
+}
+.wrow .w mark {
+  background: transparent; color: var(--root); border-bottom: 2px solid var(--root);
+  padding-bottom: 0; font-weight: 600;
+}
+.wrow .ipa { font-family: var(--mono); font-size: 11.5px; color: var(--faint); overflow-wrap: anywhere; }
+.wrow .g { font-size: 13px; color: var(--muted); line-height: 1.6; }
+.wrow .g em { font-style: normal; color: var(--suffix); font-family: var(--mono); font-size: 11px; margin-right: 6px; }
+.wrow .f { font-family: var(--mono); font-size: 10.5px; color: var(--faint); text-align: right; }
+.wrow.assim .w::after {
+  content: "≈"; color: var(--faint); font-size: 11px; margin-left: 6px; vertical-align: super;
+}
+
+/* ---------- 默写 ---------- */
+.drill { padding: 26px 0 10px; }
+.drill-card {
+  border: 1px solid var(--line-strong); background: var(--panel);
+  padding: clamp(20px, 3vw, 34px); border-radius: var(--radius);
+  max-width: 620px;
+}
+.drill-hint { font-size: 10px; letter-spacing: .3em; color: var(--gold); text-transform: uppercase; }
+.drill-gloss {
+  font-family: var(--serif); font-size: clamp(18px, 2.2vw, 24px); line-height: 1.6;
+  margin: 12px 0 6px; color: var(--text);
+}
+.drill-sub { font-size: 11.5px; color: var(--faint); letter-spacing: .06em; }
+.drill-input {
+  width: 100%; margin-top: 18px; padding: 11px 13px; font-size: 16px;
+  font-family: var(--serif); letter-spacing: .04em;
+  background: var(--bg-2); color: var(--text);
+  border: 1px solid var(--line); border-radius: var(--radius); outline: 0;
+}
+.drill-input:focus { border-color: var(--line-strong); }
+.drill-input.ok { border-color: var(--suffix); color: var(--suffix); }
+.drill-input.bad { border-color: var(--danger); color: var(--danger); }
+.drill-row { display: flex; gap: 10px; margin-top: 12px; align-items: center; flex-wrap: wrap; }
+.btn {
+  border: 1px solid var(--line); background: transparent; color: var(--text);
+  padding: 8px 16px; font-size: 11.5px; letter-spacing: .12em; cursor: pointer;
+  font-family: var(--sans); border-radius: var(--radius); transition: background .2s, border-color .2s;
+}
+.btn:hover { background: var(--panel-2); border-color: var(--line-strong); }
+.btn.primary { background: var(--gold); border-color: var(--gold); color: #14110b; }
+.btn.primary:hover { background: var(--gold-2); border-color: var(--gold-2); }
+.drill-answer { margin-top: 12px; font-family: var(--serif); font-size: 20px; color: var(--root); }
+.drill-stat { font-size: 11.5px; color: var(--faint); letter-spacing: .08em; }
+
+/* ---------- 搜索结果 ---------- */
+.hit-group { margin-top: 22px; }
+.hit-group h3 { font-size: 10px; letter-spacing: .28em; color: var(--gold); margin: 0 0 8px; }
+.hit {
+  display: grid; grid-template-columns: 150px 1fr auto; gap: 12px; align-items: baseline;
+  padding: 8px 6px; border-bottom: 1px dashed rgba(200, 167, 92, 0.12); cursor: pointer;
+}
+.hit:hover { background: var(--panel); }
+.hit b { font-family: var(--serif); font-size: 15px; font-weight: 500; color: var(--text); }
+.hit span { font-size: 12.5px; color: var(--muted); }
+.hit u { text-decoration: none; font-size: 10.5px; color: var(--faint); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1180px) {
+  .book-wrap { grid-template-columns: 176px 236px minmax(0, 1fr); }
+  .wrow { grid-template-columns: minmax(100px, 1fr) 1fr; }
+  .wrow .ipa, .wrow .f { display: none; }
+}
+@media (max-width: 900px) {
+  .book-wrap { grid-template-columns: 1fr; min-height: 0; }
+  .book-side, .book-mid {
+    position: static; max-height: none; border-right: 0;
+    border-bottom: 1px solid var(--line); padding-bottom: 18px;
+  }
+  .book-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding-bottom: 4px; }
+  .book-card { flex: none; }
+  .sec-list { max-height: 300px; overflow-y: auto; }
+  .book-main { padding: 20px 16px 70px; }
+  .wrow { grid-template-columns: 1fr; gap: 2px; }
+  .wrow .g { font-size: 12.5px; }
+  .wrow .ipa { display: block; }
+}
