@@ -73,13 +73,15 @@ async function selectBook(slug) {
   $("#midTitle").textContent = "词根节";
   $("#midSub").textContent = `${book.title} · ${book.section_count} 节`;
   $("#secList").innerHTML = book.sections
-    .map(
-      (s) => `<button class="sec-item" data-no="${s.no}">
+    .map((s) => {
+      const meaning = (s.meaning_zh || "").trim();
+      const dup = meaning && s.title.includes(meaning);
+      return `<button class="sec-item" data-no="${s.no}">
         <i>${s.no}</i>
-        <span><b>${esc(s.title)}</b><small>${esc(s.meaning_zh || "")}</small></span>
+        <span><b>${esc(s.title)}</b>${dup ? "" : `<small>${esc(meaning)}</small>`}</span>
         <u>${s.word_count}</u>
-      </button>`
-    )
+      </button>`;
+    })
     .join("");
   $("#mainPanel").innerHTML = `<div class="empty-hint"><span class="boot-mark">Æ</span><p>选择词根节，查看词源与词条。</p></div>`;
 }
