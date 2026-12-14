@@ -380,6 +380,10 @@ button { font: inherit; color: inherit; }
 .entry-meta { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px 26px; font-size: 11.5px; letter-spacing: .1em; color: var(--muted); }
 .entry-meta b { color: var(--gold-2); font-weight: 500; }
 
+/* ---------- 关系图谱入口 ---------- */
+.entry-graph-cta, .word-graph-cta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+.entry-graph-cta .btn, .word-graph-cta .btn { padding: 9px 16px; font-size: 11.5px; }
+
 /* ---------- timeline ---------- */
 .timeline { display: flex; gap: 0; overflow-x: auto; padding: 26px 4px 12px; scrollbar-width: thin; }
 .tl-item { position: relative; flex: 1 0 150px; padding: 18px 18px 16px; border-top: 1px solid var(--line); }

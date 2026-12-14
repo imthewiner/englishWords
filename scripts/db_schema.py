@@ -19,6 +19,9 @@ import sqlite3
 TIERS = ("official", "academic", "community", "web")
 STATUSES = ("published", "draft", "rejected")
 
+# 人工关系（图谱里手工新增/编辑的连线）；构词关系不在此表，直接来自 word_parts。
+GRAPH_RELS = ("cognate", "derived", "variant", "contrast", "related", "custom")
+
 
 def _columns(con: sqlite3.Connection, table: str) -> set[str]:
     return {row[1] for row in con.execute(f"PRAGMA table_info({table})").fetchall()}
@@ -27,6 +30,35 @@ def _columns(con: sqlite3.Connection, table: str) -> set[str]:
 def _add(con: sqlite3.Connection, table: str, column: str, ddl: str) -> None:
     if column not in _columns(con, table):
         con.execute(f"ALTER TABLE {table} ADD COLUMN {column} {ddl}")
+
+
+def ensure_graph_schema(con: sqlite3.Connection) -> None:
+    """关系图谱所需的结构（幂等）。启动时也会调用，故只做轻量 DDL。"""
+    con.execute(
+        """
+        CREATE TABLE IF NOT EXISTS graph_edges (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          src_kind TEXT NOT NULL,          -- entry | word
+          src_id   TEXT NOT NULL,
+          dst_kind TEXT NOT NULL,
+          dst_id   TEXT NOT NULL,
+          rel      TEXT NOT NULL,          -- cognate / derived / variant / contrast / related / custom
+          label    TEXT,                   -- 自定义连线说明，留空则用 rel 的中文名
+          note     TEXT,
+          weight   REAL DEFAULT 1,
+          directed INTEGER DEFAULT 0,
+          created_by TEXT DEFAULT 'admin',
+          created_at TEXT,
+          updated_at TEXT,
+          UNIQUE(src_kind, src_id, dst_kind, dst_id, rel)
+        )
+        """
+    )
+    con.execute("CREATE INDEX IF NOT EXISTS idx_graph_src ON graph_edges(src_kind, src_id)")
+    con.execute("CREATE INDEX IF NOT EXISTS idx_graph_dst ON graph_edges(dst_kind, dst_id)")
+    con.execute("CREATE INDEX IF NOT EXISTS idx_words_word ON words(word)")
+    con.execute("CREATE INDEX IF NOT EXISTS idx_entries_form ON entries(form)")
+    con.commit()
 
 
 def ensure_schema(con: sqlite3.Connection) -> None:
@@ -121,4 +153,5 @@ def ensure_schema(con: sqlite3.Connection) -> None:
     con.execute("CREATE INDEX IF NOT EXISTS idx_evidence_status ON evidence(status)")
     con.execute("CREATE INDEX IF NOT EXISTS idx_research_status ON research(status)")
     con.execute("CREATE INDEX IF NOT EXISTS idx_words_status ON words(status)")
+    ensure_graph_schema(con)
     con.commit()

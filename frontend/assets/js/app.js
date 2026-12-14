@@ -304,6 +304,7 @@
               </div>
               <div class="hero-actions">
                 <a class="btn" href="#/letter/A">从字母 A 开始</a>
+                <a class="btn ghost" href="#/graph/entry/fer">打开关系图谱</a>
                 <button class="btn ghost" id="randomBtn">随机漫游一条词源</button>
                 <a class="btn ghost" href="#/roots">浏览全部词根</a>
               </div>
@@ -445,6 +446,9 @@
               </div>
               <div class="entry-origin">${paragraphs(e.origin_zh)}</div>
               <div class="entry-meta">${metaRows.join("")}${variantChips}</div>
+              <div class="entry-graph-cta">
+                <a class="btn ghost" href="#/graph/entry/${encodeURIComponent(e.id)}">在关系图谱中查看 →</a>
+              </div>
               ${e.uncertain ? `<p style="margin-top:20px;font-size:12.5px;color:var(--danger);line-height:1.8">该词根的更早来源在学界尚无定论，此处只记录主流假说，并保留原文供读者自行核对。</p>` : ""}
             </div>
           </section>
@@ -588,6 +592,9 @@
           <div class="word-sub">
             <span>${esc(w.gloss)}</span>
             ${w.root ? `<span>核心词根 <b>${esc(w.root)}</b></span>` : ""}
+          </div>
+          <div class="word-graph-cta">
+            <a class="btn ghost" href="#/graph/word/${encodeURIComponent(w.word)}">在关系图谱中查看 →</a>
           </div>
         </section>
 
@@ -952,9 +959,29 @@
     }
   }
 
+  /* ---------------- 关系图谱页面 ---------------- */
+
+  function renderGraph(rest) {
+    setNav("graph");
+    setTitle("关系图谱");
+    const kind = rest[0] === "word" ? "word" : "entry";
+    const id = rest.slice(1).join("/") || "fer";
+    if (!window.EtymoGraph) {
+      fail(new Error("关系图谱脚本未加载"));
+      return;
+    }
+    view.innerHTML = `<div class="view-enter" id="graphRoot"></div>`;
+    try {
+      window.EtymoGraph.mount($("#graphRoot"), { kind, id });
+    } catch (err) {
+      fail(err);
+    }
+  }
+
   /* ---------------- router ---------------- */
 
   function route() {
+    if (window.EtymoGraph) window.EtymoGraph.unmount();
     const raw = location.hash.replace(/^#\/?/, "");
     const parts = raw.split("/").filter(Boolean).map((s) => {
       try { return decodeURIComponent(s); } catch { return s; }
@@ -966,6 +993,7 @@
     const [head, ...rest] = parts;
     if (head === "roots") return renderRoots();
     if (head === "affixes") return renderAffixes();
+    if (head === "graph") return renderGraph(rest);
     if (head === "about") return renderAbout();
     if (head === "letter") return renderEntryPage(rest[0]);
     if (head === "root") return renderEntryPage(rest[0]);

@@ -22,6 +22,7 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_PATH = os.path.join(BASE, "data", "db", "etymology.db")
 sys.path.insert(0, os.path.join(BASE, "scripts"))
 import research as research_service  # noqa: E402
+from db_schema import ensure_graph_schema  # noqa: E402
 
 app = FastAPI(title="Etymology KB API", version="1.0", docs_url="/api/docs", openapi_url="/api/openapi.json")
 app.add_middleware(
@@ -36,6 +37,16 @@ def db() -> sqlite3.Connection:
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
     return con
+
+
+@app.on_event("startup")
+def _startup_schema() -> None:
+    """关系图谱的人工关系表与索引（幂等）。"""
+    con = sqlite3.connect(DB_PATH)
+    try:
+        ensure_graph_schema(con)
+    finally:
+        con.close()
 
 
 def row_to_entry(row: sqlite3.Row, with_family: bool = False) -> dict[str, Any]:
@@ -432,8 +443,10 @@ def health():
 
 
 from backend.admin_api import router as admin_router
+from backend.graph_api import router as graph_router
 
 app.include_router(admin_router)
+app.include_router(graph_router)
 
 # 前端为纯静态文件，可由同一进程顺带托管（也可独立部署到任意静态服务器）。
 FRONTEND = os.path.join(BASE, "frontend")

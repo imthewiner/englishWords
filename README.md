@@ -3,8 +3,9 @@
 一个可交互的英语词源知识库：**从 26 个字母，到词根，再到单词**。
 每条词源都附有抓取留存的外文原文、来源站点与可核对链接；中文叙述只转述这些原文，不自行编造。
 
-- 规模：26 个字母 · 14,562 个词根 · 766 个前缀 · 521 个后缀 · 28,780 个单词 · 68,251 条探源记录（57,778 条有词源文本：55,188 原文 + 2,590 推定）· 210 条原文依据
-- 覆盖：WordNet 3.0 词表 68,251 词中 **28,780 词可分解入词族（42.2%）**，其余作词源探源展示（未收录原因见 [data/reports/uncaptured.md](data/reports/uncaptured.md)）
+- 规模：26 个字母 · 14,680 个词根 · 1,401 个前缀 · 604 个后缀 · 40,621 个单词 · 68,251 条探源记录（57,778 条有词源文本：55,188 原文 + 2,590 推定）· 210 条原文依据
+- 覆盖：WordNet 3.0 词表 68,251 词中 **40,621 词已切分入词族（54.9%）**，其余作词源探源展示（未收录原因见 [data/reports/uncaptured.md](data/reports/uncaptured.md)）
+- 关系图谱：词素 ↔ 单词的力导向关系图，可悬停看字源、点击看关联，并直接增删改节点与关系（`#/graph/`）
 - 数据：SQLite 数据库 + Markdown 文档（同一份数据的两套交付）
 - 前端：原生 HTML/CSS/JS，无构建步骤，桌面与手机自适应
 - 后端：FastAPI，前台只读、后台可写，前后端通过 JSON API 完全分离
@@ -45,7 +46,8 @@ $env:ADMIN_TOKEN = "your-token"
 englishWords/
 ├─ backend/
 │  ├─ app.py              # 公开 API + 静态托管 + 探源入口
-│  ├─ admin_api.py        # 后台 API：信息源/条目/探源/任务/日志
+│  ├─ graph_api.py        # 关系图谱：子图 / 节点档案 / 搜索 + 进程内缓存
+│  ├─ admin_api.py        # 后台 API：信息源/条目/探源/任务/日志 + 图谱增删改
 │  ├─ store.py            # DB 连接、来源链接与序列化工具
 │  └─ requirements.txt
 ├─ frontend/
@@ -59,7 +61,9 @@ englishWords/
 │  │  └─ assets/          # admin.css / admin.js
 │  └─ assets/
 │     ├─ css/style.css    # 前台样式
+│     ├─ css/graph.css    # 关系图谱样式
 │     ├─ js/api.js        # 前台 API 客户端
+│     ├─ js/graph.js      # 关系图谱：Canvas 力导向 + 检视器 + 增删改
 │     └─ js/app.js        # 前台 hash 路由
 ├─ data/
 │  ├─ seed/               # 人工撰写的种子（字母/词根/词缀/单词）
@@ -88,6 +92,8 @@ englishWords/
 │  ├─ diff_word_parts.py        # 两版库逐行比 word_parts / words
 │  ├─ clean_evidence.py   # 清理 Wiktionary 导航碎片
 │  ├─ ciba_book.py        # 词霸天下 PDF → MD/JSON → books/book_sections/book_words
+│  ├─ test_graph_api.py   # 关系图谱只读冒烟测试（不写库）
+│  ├─ repair_family_counts.py  # 重算 family_count（默认 dry-run，--apply 写回）
 │  └─ check_db.py         # 统计核查
 ├─ skills/etymology-research/SKILL.md
 ├─ docs/AI-词源扩充标准.md
@@ -132,16 +138,70 @@ englishWords/
 | 入口 | 内容 |
 |---|---|
 | 首页字母墙 | 26 个字母，进入字母档案：起源、含义、演变链、原文、相关词根与单词 |
-| 词根馆 | 67 个词根，拉丁/希腊筛选、按词根或释义搜索 |
-| 词缀廊 | 20 前缀 + 16 后缀，进入同缀词族 |
+| 词根馆 | 14,680 个词根，拉丁/希腊筛选、按词根或释义搜索 |
+| 词缀廊 | 1,401 前缀 + 604 后缀，进入同缀词族 |
 | 词根/词缀详情 | 中文起源 + 演变链 + 原文依据（带来源性质徽章与链接）+ 同族词（当前词素金色高亮）+ 共现词素 |
 | 单词详情 | 前缀 / 词根 / 后缀 / 连接成分分成分支，每段可点回词素页；同族词中共享词素高亮 |
+| 关系图谱 `/graph/` | 词素 ↔ 单词的力导向关系图：悬停看字源卡，单击看关联，双击展开，并可增删改节点与关系 |
 | 库外单词 | 自动显示网络探源结果：英文原文、来源链接、切分、可信度；标注「非官方 · 待校订」 |
 | 未探源单词 | 提供「开始探源」按钮，后台抓取后轮询显示，不生成无依据内容 |
 | 搜索 | 顶栏实时检索词素与单词，回车跳第一条 |
 | 词霸天下 `/book/` | 六册 PDF 语料：按书 → 词根节 → 词条浏览，词根在单词中的位置高亮，可整节默写 |
 
-前台为 hash 路由：`#/letter/B`、`#/root/fer`、`#/affix/trans`、`#/word/transfer`。
+前台为 hash 路由：`#/letter/B`、`#/root/fer`、`#/affix/trans`、`#/word/transfer`、`#/graph/entry/fer`。
+
+### 关系图谱（`#/graph/`）
+
+入口有三处：顶栏「关系图谱」、每个词素页与单词页的「在关系图谱中查看」、直接访问 `#/graph/entry/fer` 或 `#/graph/word/transfer`。不带参数时以词根 `fer` 开场。
+
+**交互**
+
+| 动作 | 效果 |
+|---|---|
+| 悬停节点 | 浮出字源卡：类型、释义（中/英）、语言、词源形式、词族规模、演变链、词源正文摘录；单词节点显示构词切分与各段含义 |
+| 单击节点 | 右侧检视器展开完整档案：字源正文、演变链、原文依据、相关单词、共现词素、人工关系；画布同步淡化无关节点，只留一阶邻居 |
+| 双击节点 | 把它的一阶关系并进画布（逐层扩展），已存在的节点不重复铺开 |
+| 拖动 / 滚轮 | 拖动节点钉住位置，拖动空白平移，滚轮以光标为中心缩放；手机支持双指缩放 |
+| 搜索框 | 按词素或单词检索，回车设为焦点（同名时单词优先于同名词素） |
+| 词数上限 | 26 / 48 / 80，控制以词素为中心时铺开的单词数量，兼顾可读性与性能 |
+
+**关系从哪来、能不能改**
+
+| 连线 | 数据来源 | 可否直接编辑 |
+|---|---|---|
+| 构词 `part`（单词用了哪些词素） | `word_parts` 切分记录 | 只读；在单词的「编辑释义 / 切分」里调整 |
+| 变体 `variant` | `entries.extra_json.variants` | 编辑词素的「变体」字段 |
+| 共现 `partner`（常一起构词） | 同词共现统计（`family_count ≤ 800` 才计算） | 只读 |
+| 同族 `sibling`（共享词素的单词） | 切分交集 | 只读 |
+| 人工关系（同源 / 派生 / 变体 / 对照 / 相关 / 自定义） | 新表 `graph_edges` | 可增、可改标签与备注、可删 |
+
+**增删改查**
+
+- 新增词素：画布右上「＋ 词素」，写 form、释义、语言、词源形式、变体与词源正文；ID 默认取 form。
+- 新增单词：「＋ 单词」，给出词性与释义，切分片段可逐段绑定库内词素；保存前必须满足「片段拼接 === 单词」。
+- 编辑：词素改释义 / 词源正文 / 变体等；单词改词性、释义、核心词根与切分（切分即构词关系的增删方式）。
+- 删除：单词连同切分一起删；词素被引用时会二次确认，`force=1` 连带删除使用它的单词并重算相关词族计数。
+- 全部写操作落 `data/db/etymology.db`，并写入 `admin_log`（`entry.create/update/delete`、`word.*`、`graph.edge.*`）。
+- 若启动时设置了 `ADMIN_TOKEN`，图谱会弹窗要求填令牌，令牌只存本机 `localStorage`。
+
+**接口**
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| GET | `/api/graph/subgraph?kind=entry|word|auto&id=…` | 以某节点为中心的一阶子图；`word_limit` / `partner_limit` / `sibling_limit` 控制铺开量 |
+| GET | `/api/graph/node/{kind}/{id}` | 节点完整档案（全文词源、原文依据、词霸天下节次、人工关系） |
+| GET | `/api/graph/search?q=…` | 图谱搜索：词素前缀 + 释义/词源形式补全，单词前缀 |
+| GET | `/api/graph/stats` | 各类型数量、人工关系数、关系类型表 |
+| POST / PATCH / DELETE | `/api/admin/entries…` | 词素增改删（DELETE 支持 `force=1`） |
+| POST / PATCH / PUT / DELETE | `/api/admin/words…` | 单词增改删；`PUT /words/{id}/parts` 重写切分 |
+| POST / PATCH / DELETE | `/api/admin/graph/edges…` | 人工关系的增改删 |
+
+**性能与边界**
+
+- 单次子图硬上限 320 个节点；以词素为中心时，每个单词最多再带 3 个实义部件，避免 df=1 的噪声切分铺满画布。
+- 只读接口带进程内 180 秒缓存，任何写操作自增版本号并清空缓存。
+- 本机实测：子图首屏 60–600 ms（受磁盘页缓存影响），命中缓存 5–10 ms，30 KB 左右载荷。
+- 目前 16,711 个词素中只有 251 条有词源正文（129 条有演变链）。没有正文的节点不生成内容，明确显示「该词素只收录了构词信息」，人工补写也只在编辑后才显示。
 
 ---
 
@@ -242,7 +302,9 @@ Skill 已安装为 `etymology-research`（项目内副本：`skills/etymology-re
 ### 后台接口（`/api/admin/*`）
 
 - `GET /overview`
-- `GET/PATCH /entries`、`/entries/{id}`
+- `GET/POST /entries`、`GET/PATCH/DELETE /entries/{id}`（DELETE 支持 `force=1` 连带删除引用它的单词）
+- `GET/POST /words`、`PATCH/DELETE /words/{id}`、`PUT /words/{id}/parts`（重写切分）
+- `GET/POST /graph/edges`、`PATCH/DELETE /graph/edges/{id}`
 - `GET/POST /sources`、`PATCH/DELETE /sources/{id}`
 - `GET /research`、`GET/PATCH /research/{id}`、`POST /research/{id}/publish|retry`
 - `POST /expand`、`GET /jobs`、`GET /jobs/{id}`
@@ -266,7 +328,12 @@ research(id, word UNIQUE, pos, gloss_zh, etymology_en, etymology_zh, summary_zh,
 research_jobs(id INTEGER PK, kind, query, total, done, failed, status, message,
               created_at, finished_at)
 admin_log(id, action, target, detail, created_at)
+graph_edges(id, src_kind, src_id, dst_kind, dst_id, rel, label, note, weight,
+            directed, created_by, created_at, updated_at,
+            UNIQUE(src_kind, src_id, dst_kind, dst_id, rel))
 ```
+
+`graph_edges` 只存人工关系；构词关系仍以 `word_parts` 为唯一来源，避免同一事实存两份。表与索引由 `scripts/db_schema.py::ensure_graph_schema` 幂等创建，服务启动时自动执行，不需要单独迁移。
 
 ### 词霸天下语料表（`books / book_sections / book_words`）
 
