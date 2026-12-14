@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-14T23:22:39+0800",
+  "source": "ECDICT stardict.csv (MIT)",
+  "source_url": "https://raw.githubusercontent.com/skywind3000/ECDICT/master/ecdict.csv",
+  "targets": 29207,
+  "reclean": true,
+  "matched": 29207,
+  "matched_direct": 29207,
+  "matched_lemma": 0,
+  "unmatched": 0,
+  "unmatched_words": [],
+  "samples": [
+    {
+      "word": "allograph",
+      "matched": "allograph",
+      "mode": "direct",
+      "gloss": "书写变体、代书、代理签名；他人代书、代理签名"
+    },
+    {
+      "word": "teleport",
+      "matched": "teleport",
+      "mode": "direct",
+      "gloss": "(心灵学用语)心灵运输(物体、人)"
+    },
+    {
+      "word": "miss",
+      "matched": "miss",
+      "mode": "direct",
+      "gloss": "失误、避免、失败、小姐；未得到、未达到、未听到、未觉察、逃脱、遗漏、错过、思念；失败、击不中"
+    },
+    {
+      "word": "monopoly",
+      "matched": "monopoly",
+      "mode": "direct",
+      "gloss": "垄断、专卖权、独占事业；垄断、专利品、垄断(权)独占"
+    },
+    {
+      "word": "micro",
+      "matched": "micro",
+      "mode": "direct",
+      "gloss": "表示\"小\"、\"微\"、\"微量\"、\"百分之一\""
+    },
+    {
+      "word": "auto",
+      "matched": "auto",
+      "mode": "direct",
+      "gloss": "汽车；表示\"自己\"、\"本身\"、表示\"自己的\"、表示\"自动的\""
+    },
+    {
+      "word": "microgram",
+      "matched": "microgram",
+      "mode": "direct",
+      "gloss": "微观图；微克、显微照片"
+    },
+    {
+      "word": "digraph",
+      "matched": "digraph",
+      "mode": "direct",
+      "gloss": "二合字母、连字；有向图"
+    },
+    {
+      "word": "biotic",
+      "matched": "biotic",
+      "mode": "direct",
+      "gloss": "生命的、生物的；生命的、生物的、生物区[系]的"
+    },
+    {
+      "word": "alter",
+      "matched": "alter",
+      "mode": "direct",
+      "gloss": "改变"
+    },
+    {
+      "word": "telex",
+      "matched": "telex",
+      "mode": "direct",
+      "gloss": "用户直通电报、电传打字机；电传、用户电报"
+    },
+    {
+      "word": "stenograph",
+      "matched": "stenograph",
+      "mode": "direct",
+      "gloss": "速记文字、速记机；速记"
+    },
+    {
+      "word": "monism",
+      "matched": "monism",
+      "mode": "direct",
+      "gloss": "一元论"
+    },
+    {
+      "word": "phonograph",
+      "matched": "phonograph",
+      "mode": "direct",
+      "gloss": "留声机、电唱机；用留声机灌音、用留声机放音"
+    },
+    {
+      "word": "autograph",
+      "matched": "autograph",
+      "mode": "direct",
+      "gloss": "亲笔、亲笔签名、手稿；亲笔签名于、亲笔写"
+    },
+    {
+      "word": "monomer",
+      "matched": "monomer",
+      "mode": "direct",
+      "gloss": "单体"
+    },
+    {
+      "word": "polymer",
+      "matched": "polymer",
+      "mode": "direct",
+      "gloss": "聚合物、聚合体；多聚体; 高分子; 大分子; 聚合物"
+    },
+    {
+      "word": "democratic",
+      "matched": "democratic",
+      "mode": "direct",
+      "gloss": "民主的；民主的、民主政体的、平民的"
+    },
+    {
+      "word": "hydrate",
+      "matched": "hydrate",
+      "mode": "direct",
+      "gloss": "水合物、水化合物、氢氧化物；使成水化合物"
+    },
+    {
+      "word": "sermon",
+      "matched": "sermon",
+      "mode": "direct",
+      "gloss": "说教、启示、布道"
+    }
+  ],
+  "applied": true
+}

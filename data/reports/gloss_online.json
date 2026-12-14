@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-14T22:46:46+0800",
+  "source": "有道词典 jsonapi",
+  "checked": 85,
+  "matched": 47,
+  "hit_ec": 35,
+  "hit_web": 12,
+  "failed": [
+    "serflike",
+    "cosmolatry",
+    "acroanaesthesia",
+    "semidark",
+    "echolike",
+    "zoomastigote",
+    "thaumatolatry",
+    "niggardness",
+    "mettlesomeness",
+    "coconspire",
+    "demasculinise",
+    "babelike",
+    "idiolatry",
+    "matrikin",
+    "colourise",
+    "lordolatry",
+    "subocean",
+    "antitauon",
+    "gibibit",
+    "kibibit",
+    "mebibit",
+    "protomammal",
+    "yobibyte",
+    "pantomimer",
+    "bonyness",
+    "czaristic",
+    "caliche-topped",
+    "he-huckleberry",
+    "wiry-stemmed",
+    "velvetweed",
+    "stoneroot",
+    "freetail",
+    "billystick",
+    "waggonwright",
+    "chafeweed",
+    "upstager",
+    "subvocalizer",
+    "acapnotic"
+  ],
+  "samples": [
+    {
+      "word": "amebous",
+      "mode": "youdao-web",
+      "gloss": "阿米巴性的"
+    },
+    {
+      "word": "petallike",
+      "mode": "youdao-ec",
+      "gloss": "花瓣状的"
+    },
+    {
+      "word": "sevensome",
+      "mode": "youdao-ec",
+      "gloss": "七人一组"
+    },
+    {
+      "word": "avower",
+      "mode": "youdao-ec",
+      "gloss": "承认者，公开宣称者"
+    },
+    {
+      "word": "aquaphobic",
+      "mode": "youdao-ec",
+      "gloss": "憎水的"
+    },
+    {
+      "word": "boylike",
+      "mode": "youdao-ec",
+      "gloss": "男孩似的"
+    },
+    {
+      "word": "barrowful",
+      "mode": "youdao-ec",
+      "gloss": "一推车的量"
+    },
+    {
+      "word": "harpooneer",
+      "mode": "youdao-ec",
+      "gloss": "捕鲸者，鱼叉手"
+    },
+    {
+      "word": "unchristlike",
+      "mode": "youdao-ec",
+      "gloss": "不像基督的，不符合基督教教义的"
+    },
+    {
+      "word": "supertwister",
+      "mode": "youdao-web",
+      "gloss": "PBS追风者；追风者"
+    },
+    {
+      "word": "gibelike",
+      "mode": "youdao-web",
+      "gloss": "嘲弄的"
+    },
+    {
+      "word": "teetotaling",
+      "mode": "youdao-ec",
+      "gloss": "完全的，绝对的；绝对戒酒的，滴酒不沾的；绝对戒酒"
+    },
+    {
+      "word": "inelaborate",
+      "mode": "youdao-ec",
+      "gloss": "简单的，不复杂的"
+    },
+    {
+      "word": "sedgelike",
+      "mode": "youdao-ec",
+      "gloss": "类似莎草的"
+    },
+    {
+      "word": "ahorseback",
+      "mode": "youdao-ec",
+      "gloss": "骑在马背上"
+    },
+    {
+      "word": "exabit",
+      "mode": "youdao-ec",
+      "gloss": "艾克萨比特"
+    },
+    {
+      "word": "exbibyte",
+      "mode": "youdao-ec",
+      "gloss": "艾宾字节"
+    },
+    {
+      "word": "gibibyte",
+      "mode": "youdao-ec",
+      "gloss": "吉比字节"
+    },
+    {
+      "word": "gutturally",
+      "mode": "youdao-ec",
+      "gloss": "喉音地"
+    },
+    {
+      "word": "preteenager",
+      "mode": "youdao-ec",
+      "gloss": "青春期前的儿童"
+    },
+    {
+      "word": "schmalzy",
+      "mode": "youdao-web",
+      "gloss": "极其感伤的"
+    },
+    {
+      "word": "sesquipedality",
+      "mode": "youdao-ec",
+      "gloss": "词长过度，指使用过长或过于复杂的词汇，通常用于批评某人的表达方式过于繁琐"
+    },
+    {
+      "word": "tebibit",
+      "mode": "youdao-ec",
+      "gloss": "太比特"
+    },
+    {
+      "word": "tebibyte",
+      "mode": "youdao-ec",
+      "gloss": "太比字节"
+    },
+    {
+      "word": "unironed",
+      "mode": "youdao-ec",
+      "gloss": "不受束缚的；未熨平的"
+    }
+  ],
+  "applied": true
+}

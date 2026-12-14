@@ -1,0 +1,480 @@
+{
+  "generated_at": "2026-12-14T23:24:09+0800",
+  "targets": 94,
+  "filled": 94,
+  "unresolved": [],
+  "basis": "en.wiktionary REST definitions + 构词部件义",
+  "items": [
+    {
+      "word": "flavorer",
+      "gloss": "味、调味香料、滋味、香味、气味、风味、情味、情趣、风韵；给...调味、给...增添风趣、加香料、加味于（同 flavour）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "literalise",
+      "gloss": "拘泥于字句；照字面意义解释（同 literalize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "rollickingly",
+      "gloss": "欢闹地；无忧无虑地",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "sacrificeable",
+      "gloss": "可牺牲的；可献祭的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "trepidly",
+      "gloss": "惊恐地；胆怯地",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "scarecrowish",
+      "gloss": "像稻草人的；衣衫褴褛的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "stooper",
+      "gloss": "弯腰驼背者；屈从者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "bellicoseness",
+      "gloss": "好战；好斗",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "baulker",
+      "gloss": "障碍；错误 vt. 阻止；推诿；错过 vi. 犹豫；突然止步不前（同 balk）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "mutableness",
+      "gloss": "易变性；无常",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "archaicism",
+      "gloss": "古语；仿古（archaism 的异体）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "limnologically",
+      "gloss": "湖沼学上；从湖沼学角度",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "frolicsomeness",
+      "gloss": "嬉戏；爱闹",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "stoutheartedness",
+      "gloss": "刚毅；勇敢",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "maltreater",
+      "gloss": "虐待者；滥用者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "domineeringness",
+      "gloss": "专横；盛气凌人",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "symmetricalness",
+      "gloss": "对称性",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "teemingness",
+      "gloss": "丰富；多产",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "irresponsibleness",
+      "gloss": "不负责任",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "conventionalisation",
+      "gloss": "惯例化；约定化（英式拼写）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "sociobiologically",
+      "gloss": "从社会生物学角度",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "imminentness",
+      "gloss": "迫近；即将来临",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "kinaesthetically",
+      "gloss": "动觉上；凭肌肉运动感觉",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "amoristic",
+      "gloss": "恋爱的；爱情的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "impermeableness",
+      "gloss": "不可渗透性",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "cannibalic",
+      "gloss": "食人的；野蛮残忍的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "heavenwardly",
+      "gloss": "朝向天空；朝向上帝",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "distressfulness",
+      "gloss": "令人痛苦；悲惨",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "brutalisation",
+      "gloss": "残暴化；使残忍（英式拼写）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "constitutionalise",
+      "gloss": "使具有宪法、使宪法化（同 constitutionalize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "drawler",
+      "gloss": "拖长腔说话的人",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "greenishness",
+      "gloss": "微绿；带绿",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "irregardless",
+      "gloss": "不管、不注意、不顾（同 regardless）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "songfulness",
+      "gloss": "宜于歌唱；旋律优美",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "unfrozen",
+      "gloss": "解冻的；未冻结的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "uppishness",
+      "gloss": "傲慢；自命不凡",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "voyeuristically",
+      "gloss": "以窥淫方式；偷窥地",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "whiffer",
+      "gloss": "挥棒落空的击球手；吸入器",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "fluoridise",
+      "gloss": "用氟化物处理；涂氟; 氟化、加氟（同 fluoridize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "bowdleriser",
+      "gloss": "删改者（删去不雅内容，英式拼写）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "anathematisation",
+      "gloss": "诅咒；革出教门（英式拼写）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "bistroic",
+      "gloss": "小酒馆的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "eternalise",
+      "gloss": "使永恒、使不朽（同 eternalize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "fragmentise",
+      "gloss": "(使)裂成碎片、(使)分裂（同 fragmentize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "romanticistic",
+      "gloss": "浪漫主义的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "shamanise",
+      "gloss": "萨满教化、信奉萨满教（同 shamanize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "summerise",
+      "gloss": "为…配备防暑设备、作…的防暑准备; 使防暑（同 summerize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "volatilisable",
+      "gloss": "可挥发的、可发散的（同 volatilizable）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "cross-fertilise",
+      "gloss": "异花受精（同 cross-fertilize）",
+      "mode": "derived:alias"
+    },
+    {
+      "word": "tansy-smelling",
+      "gloss": "有艾菊气味的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "niggler",
+      "gloss": "吹毛求疵者；闲混者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "curableness",
+      "gloss": "可治愈性",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "madderwort",
+      "gloss": "染色茜草（Rubia tinctorum）；茜草科植物",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "pineweed",
+      "gloss": "松叶金丝桃（Hypericum gentianoides）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "syllogizer",
+      "gloss": "用三段论推论者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "hospitableness",
+      "gloss": "好客；殷勤",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "scourger",
+      "gloss": "鞭打者；惩罚者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "gourmandizer",
+      "gloss": "贪食者；美食家",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "systemizer",
+      "gloss": "系统化者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "anaphasic",
+      "gloss": "细胞分裂后期的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "inadvisably",
+      "gloss": "不明智地；失策地",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "cenobitical",
+      "gloss": "修道院的；住院修士的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "biotypic",
+      "gloss": "生物型的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "faddily",
+      "gloss": "挑剔地；追新求异",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "racketiness",
+      "gloss": "喧闹；嘈杂",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "biotitic",
+      "gloss": "黑云母的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "weepiness",
+      "gloss": "爱哭；伤感",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "stalinize",
+      "gloss": "使斯大林化",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "runtiness",
+      "gloss": "矮小；发育不良",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "sarcosomal",
+      "gloss": "肌粒的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "peruked",
+      "gloss": "戴假发的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "cavitied",
+      "gloss": "有凹洞的；多孔的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "chromatographical",
+      "gloss": "色谱法的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "eupnoeic",
+      "gloss": "呼吸正常的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "mussiness",
+      "gloss": "凌乱；混乱",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "coenobitical",
+      "gloss": "修道院的（同 cenobitical）",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "albitic",
+      "gloss": "钠长石的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "allegoriser",
+      "gloss": "讽喻者；寓言作者",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "backspacer",
+      "gloss": "退格键",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "batholitic",
+      "gloss": "岩基的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "blastomeric",
+      "gloss": "裂球的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "hygrophytic",
+      "gloss": "喜湿的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "centrosomic",
+      "gloss": "中心体的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "coenobitic",
+      "gloss": "修道院的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "autotypic",
+      "gloss": "摹真本的；碳印法的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "poetizer",
+      "gloss": "作诗者；蹩脚诗人",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "squattiness",
+      "gloss": "矮胖",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "belemnitic",
+      "gloss": "箭石的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "bistred",
+      "gloss": "染成赭褐色的",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "nubbiness",
+      "gloss": "结节；粗糙",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "shelver",
+      "gloss": "上架者；书架管理员",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "moonily",
+      "gloss": "梦幻般地；恍惚地",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "gimpiness",
+      "gloss": "跛；瘸",
+      "mode": "derived:manual"
+    },
+    {
+      "word": "blastospheric",
+      "gloss": "囊胚的",
+      "mode": "derived:manual"
+    }
+  ],
+  "applied": true
+}

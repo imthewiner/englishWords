@@ -1,0 +1,233 @@
+{
+  "generated_at": "2026-12-14T23:23:50+0800",
+  "source": "有道词典 jsonapi",
+  "mode": "weak",
+  "checked": 1232,
+  "matched": 1138,
+  "hit_ec": 1122,
+  "hit_web": 16,
+  "failed": [
+    "flavorer",
+    "literalise",
+    "rollickingly",
+    "sacrificeable",
+    "trepidly",
+    "scarecrowish",
+    "stooper",
+    "bellicoseness",
+    "baulker",
+    "mutableness",
+    "archaicism",
+    "limnologically",
+    "frolicsomeness",
+    "stoutheartedness",
+    "maltreater",
+    "domineeringness",
+    "symmetricalness",
+    "teemingness",
+    "irresponsibleness",
+    "conventionalisation",
+    "sociobiologically",
+    "imminentness",
+    "kinaesthetically",
+    "amoristic",
+    "impermeableness",
+    "cannibalic",
+    "heavenwardly",
+    "distressfulness",
+    "brutalisation",
+    "constitutionalise",
+    "drawler",
+    "greenishness",
+    "irregardless",
+    "songfulness",
+    "unfrozen",
+    "uppishness",
+    "voyeuristically",
+    "whiffer",
+    "fluoridise",
+    "bowdleriser",
+    "anathematisation",
+    "bistroic",
+    "eternalise",
+    "fragmentise",
+    "romanticistic",
+    "shamanise",
+    "summerise",
+    "volatilisable",
+    "cross-fertilise",
+    "tansy-smelling",
+    "niggler",
+    "curableness",
+    "madderwort",
+    "pineweed",
+    "syllogizer",
+    "hospitableness",
+    "scourger",
+    "gourmandizer",
+    "systemizer",
+    "anaphasic",
+    "inadvisably",
+    "cenobitical",
+    "biotypic",
+    "faddily",
+    "racketiness",
+    "biotitic",
+    "weepiness",
+    "stalinize",
+    "runtiness",
+    "sarcosomal",
+    "peruked",
+    "cavitied",
+    "chromatographical",
+    "eupnoeic",
+    "mussiness",
+    "coenobitical",
+    "albitic",
+    "allegoriser",
+    "backspacer",
+    "batholitic",
+    "blastomeric",
+    "hygrophytic",
+    "centrosomic",
+    "coenobitic",
+    "autotypic",
+    "poetizer",
+    "squattiness",
+    "belemnitic",
+    "bistred",
+    "nubbiness",
+    "shelver",
+    "moonily",
+    "gimpiness",
+    "blastospheric"
+  ],
+  "samples": [
+    {
+      "word": "ecumenicism",
+      "mode": "youdao-ec",
+      "gloss": "泛基督教主义，普世教会主义"
+    },
+    {
+      "word": "doubtfulness",
+      "mode": "youdao-ec",
+      "gloss": "怀疑，不确定"
+    },
+    {
+      "word": "canonise",
+      "mode": "youdao-ec",
+      "gloss": "（英）封为圣徒（等于 canonize）"
+    },
+    {
+      "word": "polymerise",
+      "mode": "youdao-ec",
+      "gloss": "聚合；使聚合（等于 polymerize）"
+    },
+    {
+      "word": "radiophonic",
+      "mode": "youdao-ec",
+      "gloss": "电子音乐的"
+    },
+    {
+      "word": "lustfulness",
+      "mode": "youdao-ec",
+      "gloss": "好色，淫荡"
+    },
+    {
+      "word": "bedless",
+      "mode": "youdao-ec",
+      "gloss": "无床的"
+    },
+    {
+      "word": "philatelically",
+      "mode": "youdao-ec",
+      "gloss": "从集邮角度"
+    },
+    {
+      "word": "grasslike",
+      "mode": "youdao-ec",
+      "gloss": "像草一样的；草地般的"
+    },
+    {
+      "word": "utterness",
+      "mode": "youdao-ec",
+      "gloss": "完全，彻底"
+    },
+    {
+      "word": "shrewishly",
+      "mode": "youdao-ec",
+      "gloss": "泼妇般地"
+    },
+    {
+      "word": "animateness",
+      "mode": "youdao-ec",
+      "gloss": "有生气，活泼"
+    },
+    {
+      "word": "armlike",
+      "mode": "youdao-ec",
+      "gloss": "手臂般的"
+    },
+    {
+      "word": "hooflike",
+      "mode": "youdao-ec",
+      "gloss": "像蹄子的"
+    },
+    {
+      "word": "veinlike",
+      "mode": "youdao-ec",
+      "gloss": "类似静脉的"
+    },
+    {
+      "word": "starchlike",
+      "mode": "youdao-ec",
+      "gloss": "淀粉般的"
+    },
+    {
+      "word": "necklike",
+      "mode": "youdao-ec",
+      "gloss": "像脖子的"
+    },
+    {
+      "word": "mouthlike",
+      "mode": "youdao-ec",
+      "gloss": "像嘴巴的"
+    },
+    {
+      "word": "linelike",
+      "mode": "youdao-ec",
+      "gloss": "直线的；线状的"
+    },
+    {
+      "word": "leglike",
+      "mode": "youdao-ec",
+      "gloss": "像腿一样的"
+    },
+    {
+      "word": "leatherlike",
+      "mode": "youdao-ec",
+      "gloss": "类似皮革的"
+    },
+    {
+      "word": "reedlike",
+      "mode": "youdao-ec",
+      "gloss": "芦苇似的"
+    },
+    {
+      "word": "sandlike",
+      "mode": "youdao-ec",
+      "gloss": "像沙子的，具有沙子特性的"
+    },
+    {
+      "word": "downlike",
+      "mode": "youdao-ec",
+      "gloss": "绒羽般的"
+    },
+    {
+      "word": "resinlike",
+      "mode": "youdao-ec",
+      "gloss": "树脂般的"
+    }
+  ],
+  "applied": true
+}

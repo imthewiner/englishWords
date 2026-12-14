@@ -393,6 +393,39 @@ python scripts/export_md.py
 python scripts/check_db.py
 ```
 
+### 单词释义回填（`words.gloss_zh`）
+
+2026-12-14 核查：`words` 40,621 条里 30,650 条 `gloss_zh` 为空（75.5%）。原因不在漏抓，而在发布链：释义只由 `seed`（284 条）和 `ciba`（词霸天下 PDF，6,070 条）两条线写入，之后的 `auto_approve`、`compound_*`、`form_of_publish`、`surface_analysis`、`supplement_etymology_template` 六条线按模板/切分/词源发布时全程不查词典，发布门只校验切分与证据、从不要求 gloss，于是越扩越空。
+
+回填分三步，全部幂等、先 dry-run 再 `--apply`，来源记 `admin_log(action='gloss_backfill', detail=…)`：
+
+```powershell
+python scripts/backfill_gloss.py --download     # 下载 ECDICT（66MB → data/sources/ecdict.csv，已 gitignore）
+python scripts/backfill_gloss.py                # 报告命中数；--apply 写回；--reclean --apply 只重洗本脚本写过的 ecdict 行
+python scripts/fetch_gloss_online.py            # 有道 jsonapi 补 ECDICT 未命中；--weak --apply 改「X 的变形 / = xxx」这类弱释义
+python scripts/derive_gloss.py                  # 剩余尾巴：别名解析 / 构词拼义 / CURATED 人工核定；--tidy --apply 去残留标注
+```
+
+| 来源 | 覆盖 | 说明 |
+| --- | --- | --- |
+| ECDICT（stardict CSV，MIT） | 30,565 | 770,611 条，中文 `translation` 直查；无屈折回查命中 |
+| 有道词典 jsonapi | 2,155 | 47 条 ECDICT 未收录 + 2,108 条弱释义改写（`data/sources/youdao_gloss_cache.jsonl` 缓存，重跑不重复请求） |
+| `derive_gloss.py` CURATED | 204 | ECDICT 与有道都无条目：英式拼写、WordNet 连字符复合词、罕见派生词；英文义据 en.wiktionary REST / WordNet，逐条核定 |
+| `derive_gloss.py` 别名/构词 | 193 | 「= target」取目标词实义并标（同 target）；透明派生词按部件义拼 |
+| `--tidy` 清洗 | 126 | 去残留 `<主美>` 标注与词性前缀 |
+
+按「最终一道处理」统计这 30,652 条：ECDICT 29,207、有道 1,185、CURATED 122、别名解析 12、tidy 126。
+
+清洗规则集中在 `backfill_gloss.clean_translation`：去 `[医]`/`<主美>` 领域标注、去 `n./vt./vi.`（含 `vi.,vt.` 连写）词性前缀、义项去重、`词条：整句解释` 只留词条义、`,` 转 `、`、截断 60 字。`is_weak()` 统一判定「无中文 / 只是 X 的变体 / 只是 = target 别名」为不可用，三个脚本共用。
+
+结果：40,621 条全部有中文释义，`gloss_zh` 为空 0 条、弱释义 0 条。核查：
+
+```powershell
+python -c "import sqlite3; c=sqlite3.connect('data/db/etymology.db'); print(c.execute(\"select count(*) from words where gloss_zh is null or trim(gloss_zh)=''\").fetchone())"
+```
+
+遗留：`entries.meaning_zh`（词根/词缀义项）16,460 条为空，属词源侧缺口，与单词释义不是一条链；`seed / ciba` 原有 9,971 条释义里带 `n. …` 词性前缀与长解释，未动。
+
 ### 词缀证据与误定型纠正
 
 `entries` 的词缀类型原先来自「首部件 → prefix、末部件 → suffix」的位置推断，不是证据。改用 Wiktionary（`_work/kaikki-en.jsonl`）的 POS 标注当依据：
