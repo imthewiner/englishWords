@@ -15,6 +15,7 @@ from typing import Any
 
 from fastapi import Body, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 
 from backend.store import evidence_url, research_payload, tier_label
 
@@ -440,6 +441,14 @@ def book_search(q: str = Query(..., min_length=1), limit: int = 80):
 @app.get("/api/health")
 def health():
     return {"ok": True, "db": os.path.exists(DB_PATH)}
+
+
+@app.get("/graph")
+@app.get("/graph/{rest:path}")
+def graph_deeplink(rest: str = "") -> RedirectResponse:
+    """路径式深链（/graph、/graph/word/transfer）转到 hash 路由，免吃 404。"""
+    suffix = f"/{rest}" if rest else ""
+    return RedirectResponse(f"/#/graph{suffix}", status_code=302)
 
 
 from backend.admin_api import router as admin_router

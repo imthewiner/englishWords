@@ -25,6 +25,11 @@
   ];
   const REL_ZH = Object.fromEntries(REL_OPTIONS);
 
+  /* ---------------- 全屏 ---------------- */
+  const FS_CLASS = "is-fullscreen";
+  const ICON_FS_EXPAND = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9V4h5"/><path d="M20 15v5h-5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/></svg>`;
+  const ICON_FS_EXIT = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 4v5H4"/><path d="M15 20v-5h5"/><path d="M15 4v5h5"/><path d="M9 20v-5H4"/></svg>`;
+
   const esc = (s) =>
     String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
@@ -56,6 +61,7 @@
   const S = {
     mounted: false,
     rootEl: null,
+    stage: null,
     canvas: null,
     ctx: null,
     dpr: 1,
@@ -165,7 +171,7 @@
           <button type="button" class="btn ghost" data-close>取消</button>
           <button type="button" class="btn" id="gmTokenOk">保存并继续</button>
         </div></div>`;
-      document.body.appendChild(wrap);
+      modalHost().appendChild(wrap);
       const done = (val) => {
         wrap.remove();
         resolve(val);
@@ -247,8 +253,9 @@
             <div class="graph-zoom">
               <button type="button" id="graphZoomIn" title="放大">＋</button>
               <button type="button" id="graphZoomOut" title="缩小">－</button>
+              <button type="button" id="graphFull" title="全屏查看图谱与属性面板（Esc 退出）" aria-pressed="false" aria-label="全屏查看">${ICON_FS_EXPAND}</button>
             </div>
-            <div class="graph-hint">拖动空白处平移 · 滚轮缩放 · 单击节点看详情 · 双击展开</div>
+            <div class="graph-hint">拖动空白处平移 · 滚轮缩放 · 单击节点看详情 · 双击展开 · 右上角可全屏</div>
             <div class="graph-legend">
               <span><i style="background:var(--root)"></i>词根</span>
               <span><i style="background:var(--prefix)"></i>前缀</span>
@@ -266,6 +273,7 @@
     S.canvas = container.querySelector("#graphCanvas");
     S.ctx = S.canvas.getContext("2d");
     S.tipEl = container.querySelector("#graphTip");
+    S.stage = container.querySelector(".graph-stage");
     sizeCanvas();
     bindToolbar(container);
     bindPointer();
@@ -286,6 +294,15 @@
 
   function unmount() {
     S.mounted = false;
+    if (document.fullscreenElement) { try { document.exitFullscreen(); } catch {} }
+    document.documentElement.classList.remove("graph-fs-lock");
+    if (document.body) document.body.classList.remove("graph-fs-lock");
+    if (S.stage) {
+      try { if (S.stage.matches(":popover-open")) S.stage.hidePopover(); } catch {}
+      S.stage.removeAttribute("popover");
+      S.stage.classList.remove(FS_CLASS);
+    }
+    if (S.rootEl) S.rootEl.querySelectorAll(`.${FS_CLASS}`).forEach((el) => el.classList.remove(FS_CLASS));
     if (S.raf) cancelAnimationFrame(S.raf);
     S.raf = 0;
     if (S.ac) { try { S.ac.abort(); } catch {} S.ac = null; }
@@ -300,6 +317,7 @@
     S.canvas = null;
     S.ctx = null;
     S.tipEl = null;
+    S.stage = null;
     S.rootEl = null;
   }
 
@@ -307,8 +325,15 @@
     if (!S.canvas) return;
     const rect = S.canvas.parentElement.getBoundingClientRect();
     S.dpr = Math.min(window.devicePixelRatio || 1, 2);
-    S.W = Math.max(120, rect.width);
-    S.H = Math.max(120, rect.height);
+    const w = Math.max(120, rect.width);
+    const h = Math.max(120, rect.height);
+    // 画布尺寸变化（窗宽变化、进出全屏）时，让画面中心的那个世界坐标保持不动
+    if (S.W && S.H) {
+      S.view.x += (w - S.W) / 2;
+      S.view.y += (h - S.H) / 2;
+    }
+    S.W = w;
+    S.H = h;
     S.canvas.width = Math.round(S.W * S.dpr);
     S.canvas.height = Math.round(S.H * S.dpr);
   }
@@ -929,6 +954,11 @@
 
     window.addEventListener("keydown", (ev) => {
       if (ev.key === "Escape" && S.modalEl) { closeModal(); return; }
+      if (ev.key === "Escape" && fullscreenOn()) {
+        // 原生全屏由浏览器自己退出；CSS 兜底全屏需要手动退出
+        if (!document.fullscreenElement) leaveFullscreen();
+        return;
+      }
       const tag = (ev.target && ev.target.tagName) || "";
       if (/INPUT|TEXTAREA|SELECT|BUTTON|A/.test(tag)) return;
       if (ev.key === "Escape") { S.selected = null; S.selectedEdge = null; S.hood = null; renderPanel(); redraw(); }
@@ -969,6 +999,17 @@
     });
     click("#graphZoomIn", () => zoomBy(1.28));
     click("#graphZoomOut", () => zoomBy(1 / 1.28));
+    click("#graphFull", () => toggleFullscreen());
+    document.addEventListener("fullscreenchange", () => {
+      if (!S.mounted) return;
+      syncFullscreenUI();
+      settleFullscreenLayout(fullscreenOn());
+    }, { signal });
+    document.addEventListener("webkitfullscreenchange", () => {
+      if (!S.mounted) return;
+      syncFullscreenUI();
+      settleFullscreenLayout(fullscreenOn());
+    }, { signal });
     click("#graphHelp", () => openHelpModal());
     click("#graphNewEntry", () => openEntryForm(null));
     click("#graphNewWord", () => openWordForm(null));
@@ -991,6 +1032,117 @@
     S.view.x = cx - p.x * S.view.k;
     S.view.y = cy - p.y * S.view.k;
     redraw();
+  }
+
+  /* ---------------- 全屏（画布 + 属性面板） ---------------- */
+
+  function stageEl() {
+    if (S.stage && S.stage.isConnected) return S.stage;
+    return S.rootEl ? S.rootEl.querySelector(".graph-stage") : null;
+  }
+
+  // 全屏时（顶部图层）弹窗要挂在舞台内部，否则会被全屏元素盖住
+  function modalHost() {
+    return fullscreenOn() && S.stage ? S.stage : document.body;
+  }
+
+  function fullscreenOn() {
+    const el = stageEl();
+    if (!el) return false;
+    return document.fullscreenElement === el || el.classList.contains(FS_CLASS);
+  }
+
+  function syncFullscreenUI() {
+    const el = stageEl();
+    if (!el) return;
+    const on = fullscreenOn();
+    const btn = el.querySelector("#graphFull");
+    if (btn) {
+      btn.classList.toggle("on", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.title = on ? "退出全屏（Esc）" : "全屏查看图谱与属性面板（Esc 退出）";
+      btn.innerHTML = on ? ICON_FS_EXIT : ICON_FS_EXPAND;
+    }
+    // 兜底全屏（无 Fullscreen API）时锁滚动、隐藏页头页脚，避免被盖住
+    const fallback = el.classList.contains(FS_CLASS);
+    document.documentElement.classList.toggle("graph-fs-lock", fallback);
+    if (document.body) document.body.classList.toggle("graph-fs-lock", fallback);
+    sizeCanvas();
+    redraw();
+  }
+
+  function settleFullscreenLayout(refit) {
+    requestAnimationFrame(() => {
+      if (!S.mounted) return;
+      sizeCanvas();
+      if (refit) fitView(false);
+      else redraw();
+    });
+  }
+
+  function toggleFullscreen() {
+    const el = stageEl();
+    if (!el) return;
+    if (fullscreenOn()) { leaveFullscreen(); return; }
+    enterFullscreen(el);
+  }
+
+  function enterFullscreen(el) {
+    const req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+    if (!req) { cssFullscreen(el); return; }
+    let ret;
+    try {
+      ret = el.requestFullscreen ? el.requestFullscreen({ navigationUI: "hide" }) : req.call(el);
+    } catch (err) {
+      ret = null;
+    }
+    if (ret && typeof ret.then === "function") {
+      ret.then(() => {
+        if (!S.mounted) return;
+        syncFullscreenUI();
+        settleFullscreenLayout(true);
+      }).catch(() => cssFullscreen(el));
+      return;
+    }
+    syncFullscreenUI();
+    settleFullscreenLayout(true);
+  }
+
+  function cssFullscreen(el) {
+    el.classList.add(FS_CLASS);
+    // 没有 Fullscreen API 时用顶层的 manual popover 垫底：祖先若带 transform
+    // 会把 position:fixed 的包含块锁在自己身上，顶部图层才能铺满视口。
+    if (typeof el.showPopover === "function") {
+      try {
+        if (!el.hasAttribute("popover")) el.setAttribute("popover", "manual");
+        el.showPopover();
+      } catch (err) {}
+    }
+    syncFullscreenUI();
+    settleFullscreenLayout(true);
+  }
+
+  function cssExitFullscreen(el) {
+    el.classList.remove(FS_CLASS);
+    try {
+      if (el.matches(":popover-open")) el.hidePopover();
+    } catch (err) {}
+    el.removeAttribute("popover");
+  }
+
+  function leaveFullscreen() {
+    const el = stageEl();
+    if (document.fullscreenElement) {
+      try {
+        const ret = document.exitFullscreen();
+        if (ret && typeof ret.then === "function") ret.catch(() => {});
+      } catch (err) {}
+      settleFullscreenLayout(false);
+      return;
+    }
+    if (el) cssExitFullscreen(el);
+    syncFullscreenUI();
+    settleFullscreenLayout(false);
   }
 
   function bindPanel(container) {
@@ -1165,6 +1317,7 @@
           : `<button type="button" data-act="edit-entry" data-key="${esc(n.key)}">编辑节点</button>`}
         <button type="button" data-act="add-rel" data-key="${esc(n.key)}">＋ 关系</button>
         <button type="button" class="danger" data-act="del-node" data-key="${esc(n.key)}">删除</button>
+        <a href="#/graph/${n.kind}/${encodeURIComponent(n.id)}" title="这个节点的独立图谱网址，可收藏或分享">图谱页 ↗</a>
         <a href="${realPageHash(n)}">打开原页 ↗</a>
       </div>`;
 
@@ -1348,7 +1501,7 @@
     const wrap = document.createElement("div");
     wrap.className = "graph-modal";
     wrap.innerHTML = `<div class="gm-card" role="dialog" aria-modal="true">${inner}</div>`;
-    document.body.appendChild(wrap);
+    modalHost().appendChild(wrap);
     S.modalEl = wrap;
     wrap.addEventListener("click", (ev) => { if (ev.target === wrap) closeModal(); });
     wrap.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closeModal(); });

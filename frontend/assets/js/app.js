@@ -447,7 +447,11 @@
               <div class="entry-origin">${paragraphs(e.origin_zh)}</div>
               <div class="entry-meta">${metaRows.join("")}${variantChips}</div>
               <div class="entry-graph-cta">
-                <a class="btn ghost" href="#/graph/entry/${encodeURIComponent(e.id)}">在关系图谱中查看 →</a>
+                <a class="btn graph-btn" href="#/graph/entry/${encodeURIComponent(e.id)}">
+                  <span class="gb-icon" aria-hidden="true">◎</span>
+                  <span class="gb-text">在关系图谱中查看<em>看它与关联词素、${e.family_count ? `${e.family_count} 个单词` : "相关单词"}怎么连起来</em></span>
+                  <span class="gb-arrow" aria-hidden="true">→</span>
+                </a>
               </div>
               ${e.uncertain ? `<p style="margin-top:20px;font-size:12.5px;color:var(--danger);line-height:1.8">该词根的更早来源在学界尚无定论，此处只记录主流假说，并保留原文供读者自行核对。</p>` : ""}
             </div>
@@ -594,7 +598,11 @@
             ${w.root ? `<span>核心词根 <b>${esc(w.root)}</b></span>` : ""}
           </div>
           <div class="word-graph-cta">
-            <a class="btn ghost" href="#/graph/word/${encodeURIComponent(w.word)}">在关系图谱中查看 →</a>
+            <a class="btn graph-btn" href="#/graph/word/${encodeURIComponent(w.word)}">
+              <span class="gb-icon" aria-hidden="true">◎</span>
+              <span class="gb-text">在关系图谱中查看<em>看这个词与同族、词素、共现词怎么连起来</em></span>
+              <span class="gb-arrow" aria-hidden="true">→</span>
+            </a>
           </div>
         </section>
 
@@ -605,7 +613,7 @@
         </section>
 
         <section class="section">
-          ${sectionHead("Family", "同族词 · 共享词素", `${family.length} 词`, `<span class="count" style="color:var(--gold)">共享部分已强化</span>`)}
+          ${sectionHead("Family", "同族词 · 共享词素", `${family.length} 词`, `<span class="count" style="color:var(--gold)">共享部分已强化</span><a class="head-link" href="#/graph/word/${encodeURIComponent(w.word)}">在图谱中展开 →</a>`)}
           ${family.length ? wordGrid(family, sharedIds) : `<div class="empty">暂无同族词</div>`}
         </section>
 

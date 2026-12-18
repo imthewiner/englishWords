@@ -570,3 +570,74 @@ html[data-theme="day"] .graph-modal { background: rgba(60, 52, 38, .38); }
   .gm-grid { grid-template-columns: 1fr; }
   .gm-part-row { grid-template-columns: 1fr 1fr 34px; }
 }
+
+/* ---------- 全屏（画布 + 属性面板） ---------- */
+.graph-zoom button#graphFull { display: grid; place-items: center; padding: 0; }
+.graph-zoom button#graphFull svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.graph-zoom button#graphFull.on { color: var(--gold-2); background: var(--panel); }
+
+.graph-stage:fullscreen,
+.graph-stage.is-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 14px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 372px;
+  grid-template-rows: minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+  /* popover 兜底全屏时抵消 UA 的边框、底色与滚动条 */
+  border: 0;
+  overflow: hidden;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 42% 18%, rgba(200, 167, 92, .07), transparent 62%),
+    var(--bg);
+}
+.graph-stage::backdrop { background: var(--bg); }
+
+.graph-stage:fullscreen .graph-canvas-wrap,
+.graph-stage.is-fullscreen .graph-canvas-wrap {
+  height: auto;
+  min-height: 0;
+}
+.graph-stage:fullscreen .graph-panel,
+.graph-stage.is-fullscreen .graph-panel {
+  height: auto;
+  max-height: none;
+}
+
+/* 兜底全屏：锁滚动、藏起页头页脚，免得被更高层级盖住 */
+html.graph-fs-lock,
+html.graph-fs-lock body { overflow: hidden; }
+html.graph-fs-lock .topbar,
+html.graph-fs-lock .foot { display: none; }
+/* 页面切换动画留在祖先上的 transform 会把 position:fixed 锁进包含块 */
+html.graph-fs-lock .view-enter,
+html.graph-fs-lock .view { animation: none !important; transform: none !important; }
+
+@media (max-width: 860px) {
+  .graph-stage:fullscreen,
+  .graph-stage.is-fullscreen {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(0, 1fr) minmax(0, 44%);
+    gap: 10px;
+    padding: 10px;
+  }
+  .graph-stage:fullscreen .graph-canvas-wrap,
+  .graph-stage.is-fullscreen .graph-canvas-wrap { height: auto; min-height: 0; }
+  .graph-stage:fullscreen .graph-panel,
+  .graph-stage.is-fullscreen .graph-panel { height: auto; max-height: none; }
+}
