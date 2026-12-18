@@ -1,0 +1,862 @@
+[
+  {
+    "root": "act",
+    "file": "act_2027_0.1.xlsx",
+    "words": 148,
+    "supplemented": []
+  },
+  {
+    "root": "advance",
+    "file": "advance_2027_0.1.xlsx",
+    "words": 19,
+    "supplemented": []
+  },
+  {
+    "root": "albumino",
+    "file": "albumino_2027_0.1.xlsx",
+    "words": 5,
+    "supplemented": []
+  },
+  {
+    "root": "alesc",
+    "file": "alesc_2027_0.1.xlsx",
+    "words": 12,
+    "supplemented": []
+  },
+  {
+    "root": "anxi",
+    "file": "anxi_2027_0.1.xlsx",
+    "words": 8,
+    "supplemented": []
+  },
+  {
+    "root": "arch",
+    "file": "arch_2027_0.1.xlsx",
+    "words": 59,
+    "supplemented": []
+  },
+  {
+    "root": "art",
+    "file": "art_2027_0.1.xlsx",
+    "words": 57,
+    "supplemented": []
+  },
+  {
+    "root": "aud",
+    "file": "aud_2027_0.1.xlsx",
+    "words": 29,
+    "supplemented": []
+  },
+  {
+    "root": "ball",
+    "file": "ball_2027_0.1.xlsx",
+    "words": 105,
+    "supplemented": []
+  },
+  {
+    "root": "bar",
+    "file": "bar_2027_0.1.xlsx",
+    "words": 96,
+    "supplemented": []
+  },
+  {
+    "root": "bronchio",
+    "file": "bronchio_2027_0.1.xlsx",
+    "words": 6,
+    "supplemented": []
+  },
+  {
+    "root": "cancer",
+    "file": "cancer_2027_0.1.xlsx",
+    "words": 12,
+    "supplemented": []
+  },
+  {
+    "root": "cap",
+    "file": "cap_2027_0.1.xlsx",
+    "words": 191,
+    "supplemented": []
+  },
+  {
+    "root": "ced",
+    "file": "ced_2027_0.1.xlsx",
+    "words": 120,
+    "supplemented": []
+  },
+  {
+    "root": "cent",
+    "file": "cent_2027_0.1.xlsx",
+    "words": 59,
+    "supplemented": []
+  },
+  {
+    "root": "centr",
+    "file": "centr_2027_0.1.xlsx",
+    "words": 103,
+    "supplemented": []
+  },
+  {
+    "root": "chief",
+    "file": "chief_2027_0.1.xlsx",
+    "words": 99,
+    "supplemented": []
+  },
+  {
+    "root": "cite",
+    "file": "cite_2027_0.1.xlsx",
+    "words": 29,
+    "supplemented": []
+  },
+  {
+    "root": "class",
+    "file": "class_2027_0.1.xlsx",
+    "words": 64,
+    "supplemented": [
+      "trophy-class"
+    ]
+  },
+  {
+    "root": "clos",
+    "file": "clos_2027_0.1.xlsx",
+    "words": 88,
+    "supplemented": []
+  },
+  {
+    "root": "cognis",
+    "file": "cognis_2027_0.1.xlsx",
+    "words": 68,
+    "supplemented": []
+  },
+  {
+    "root": "cord",
+    "file": "cord_2027_0.1.xlsx",
+    "words": 80,
+    "supplemented": []
+  },
+  {
+    "root": "cover",
+    "file": "cover_2027_0.1.xlsx",
+    "words": 61,
+    "supplemented": []
+  },
+  {
+    "root": "cre",
+    "file": "cre_2027_0.1.xlsx",
+    "words": 68,
+    "supplemented": []
+  },
+  {
+    "root": "crim",
+    "file": "crim_2027_0.1.xlsx",
+    "words": 44,
+    "supplemented": []
+  },
+  {
+    "root": "cycl",
+    "file": "cycl_2027_0.1.xlsx",
+    "words": 93,
+    "supplemented": []
+  },
+  {
+    "root": "di",
+    "file": "di_2027_0.1.xlsx",
+    "words": 21,
+    "supplemented": []
+  },
+  {
+    "root": "diaot",
+    "file": "diaot_2027_0.1.xlsx",
+    "words": 96,
+    "supplemented": []
+  },
+  {
+    "root": "dic",
+    "file": "dic_2027_0.1.xlsx",
+    "words": 57,
+    "supplemented": []
+  },
+  {
+    "root": "discip",
+    "file": "discip_2027_0.1.xlsx",
+    "words": 16,
+    "supplemented": []
+  },
+  {
+    "root": "doc",
+    "file": "doc_2027_0.1.xlsx",
+    "words": 31,
+    "supplemented": []
+  },
+  {
+    "root": "domo",
+    "file": "domo_2027_0.1.xlsx",
+    "words": 53,
+    "supplemented": []
+  },
+  {
+    "root": "draw",
+    "file": "draw_2027_0.1.xlsx",
+    "words": 23,
+    "supplemented": []
+  },
+  {
+    "root": "duc",
+    "file": "duc_2027_0.1.xlsx",
+    "words": 171,
+    "supplemented": []
+  },
+  {
+    "root": "electr",
+    "file": "electr_2027_0.1.xlsx",
+    "words": 67,
+    "supplemented": []
+  },
+  {
+    "root": "erg",
+    "file": "erg_2027_0.1.xlsx",
+    "words": 90,
+    "supplemented": []
+  },
+  {
+    "root": "fac",
+    "file": "fac_2027_0.1.xlsx",
+    "words": 354,
+    "supplemented": []
+  },
+  {
+    "root": "fan",
+    "file": "fan_2027_0.1.xlsx",
+    "words": 35,
+    "supplemented": []
+  },
+  {
+    "root": "fasc",
+    "file": "fasc_2027_0.1.xlsx",
+    "words": 19,
+    "supplemented": []
+  },
+  {
+    "root": "fend",
+    "file": "fend_2027_0.1.xlsx",
+    "words": 39,
+    "supplemented": []
+  },
+  {
+    "root": "fess",
+    "file": "fess_2027_0.1.xlsx",
+    "words": 30,
+    "supplemented": []
+  },
+  {
+    "root": "fin",
+    "file": "fin_2027_0.1.xlsx",
+    "words": 88,
+    "supplemented": []
+  },
+  {
+    "root": "flagr",
+    "file": "flagr_2027_0.1.xlsx",
+    "words": 24,
+    "supplemented": []
+  },
+  {
+    "root": "flu",
+    "file": "flu_2027_0.1.xlsx",
+    "words": 53,
+    "supplemented": []
+  },
+  {
+    "root": "form",
+    "file": "form_2027_0.1.xlsx",
+    "words": 176,
+    "supplemented": [
+      "transformed"
+    ]
+  },
+  {
+    "root": "fortun",
+    "file": "fortun_2027_0.1.xlsx",
+    "words": 10,
+    "supplemented": []
+  },
+  {
+    "root": "frequent",
+    "file": "frequent_2027_0.1.xlsx",
+    "words": 14,
+    "supplemented": []
+  },
+  {
+    "root": "gn",
+    "file": "gn_2027_0.1.xlsx",
+    "words": 279,
+    "supplemented": [
+      "oxygen-carrying"
+    ]
+  },
+  {
+    "root": "gorg",
+    "file": "gorg_2027_0.1.xlsx",
+    "words": 7,
+    "supplemented": []
+  },
+  {
+    "root": "grat",
+    "file": "grat_2027_0.1.xlsx",
+    "words": 54,
+    "supplemented": []
+  },
+  {
+    "root": "gymno",
+    "file": "gymno_2027_0.1.xlsx",
+    "words": 5,
+    "supplemented": []
+  },
+  {
+    "root": "habit",
+    "file": "habit_2027_0.1.xlsx",
+    "words": 50,
+    "supplemented": []
+  },
+  {
+    "root": "haust",
+    "file": "haust_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "helic",
+    "file": "helic_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "horr",
+    "file": "horr_2027_0.1.xlsx",
+    "words": 16,
+    "supplemented": []
+  },
+  {
+    "root": "imag",
+    "file": "imag_2027_0.1.xlsx",
+    "words": 33,
+    "supplemented": []
+  },
+  {
+    "root": "ject",
+    "file": "ject_2027_0.1.xlsx",
+    "words": 92,
+    "supplemented": []
+  },
+  {
+    "root": "journ",
+    "file": "journ_2027_0.1.xlsx",
+    "words": 16,
+    "supplemented": []
+  },
+  {
+    "root": "jur",
+    "file": "jur_2027_0.1.xlsx",
+    "words": 119,
+    "supplemented": []
+  },
+  {
+    "root": "lat",
+    "file": "lat_2027_0.1.xlsx",
+    "words": 86,
+    "supplemented": []
+  },
+  {
+    "root": "lax",
+    "file": "lax_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "leg",
+    "file": "leg_2027_0.1.xlsx",
+    "words": 203,
+    "supplemented": []
+  },
+  {
+    "root": "light",
+    "file": "light_2027_0.1.xlsx",
+    "words": 103,
+    "supplemented": []
+  },
+  {
+    "root": "liqu",
+    "file": "liqu_2027_0.1.xlsx",
+    "words": 26,
+    "supplemented": []
+  },
+  {
+    "root": "liter",
+    "file": "liter_2027_0.1.xlsx",
+    "words": 29,
+    "supplemented": []
+  },
+  {
+    "root": "loc",
+    "file": "loc_2027_0.1.xlsx",
+    "words": 44,
+    "supplemented": []
+  },
+  {
+    "root": "log",
+    "file": "log_2027_0.1.xlsx",
+    "words": 96,
+    "supplemented": []
+  },
+  {
+    "root": "man",
+    "file": "man_2027_0.1.xlsx",
+    "words": 78,
+    "supplemented": []
+  },
+  {
+    "root": "medi",
+    "file": "medi_2027_0.1.xlsx",
+    "words": 58,
+    "supplemented": []
+  },
+  {
+    "root": "milit",
+    "file": "milit_2027_0.1.xlsx",
+    "words": 32,
+    "supplemented": []
+  },
+  {
+    "root": "mit",
+    "file": "mit_2027_0.1.xlsx",
+    "words": 112,
+    "supplemented": []
+  },
+  {
+    "root": "mix",
+    "file": "mix_2027_0.1.xlsx",
+    "words": 36,
+    "supplemented": []
+  },
+  {
+    "root": "mob",
+    "file": "mob_2027_0.1.xlsx",
+    "words": 132,
+    "supplemented": []
+  },
+  {
+    "root": "mus",
+    "file": "mus_2027_0.1.xlsx",
+    "words": 35,
+    "supplemented": []
+  },
+  {
+    "root": "nect",
+    "file": "nect_2027_0.1.xlsx",
+    "words": 32,
+    "supplemented": []
+  },
+  {
+    "root": "neur",
+    "file": "neur_2027_0.1.xlsx",
+    "words": 71,
+    "supplemented": []
+  },
+  {
+    "root": "noc",
+    "file": "noc_2027_0.1.xlsx",
+    "words": 14,
+    "supplemented": []
+  },
+  {
+    "root": "norm",
+    "file": "norm_2027_0.1.xlsx",
+    "words": 34,
+    "supplemented": []
+  },
+  {
+    "root": "obsolesc",
+    "file": "obsolesc_2027_0.1.xlsx",
+    "words": 5,
+    "supplemented": []
+  },
+  {
+    "root": "od",
+    "file": "od_2027_0.1.xlsx",
+    "words": 21,
+    "supplemented": []
+  },
+  {
+    "root": "opt",
+    "file": "opt_2027_0.1.xlsx",
+    "words": 48,
+    "supplemented": []
+  },
+  {
+    "root": "orches",
+    "file": "orches_2027_0.1.xlsx",
+    "words": 7,
+    "supplemented": []
+  },
+  {
+    "root": "order",
+    "file": "order_2027_0.1.xlsx",
+    "words": 56,
+    "supplemented": []
+  },
+  {
+    "root": "paint",
+    "file": "paint_2027_0.1.xlsx",
+    "words": 44,
+    "supplemented": []
+  },
+  {
+    "root": "pand",
+    "file": "pand_2027_0.1.xlsx",
+    "words": 15,
+    "supplemented": []
+  },
+  {
+    "root": "par",
+    "file": "par_2027_0.1.xlsx",
+    "words": 39,
+    "supplemented": []
+  },
+  {
+    "root": "part",
+    "file": "part_2027_0.1.xlsx",
+    "words": 103,
+    "supplemented": []
+  },
+  {
+    "root": "patho",
+    "file": "patho_2027_0.1.xlsx",
+    "words": 94,
+    "supplemented": []
+  },
+  {
+    "root": "pend",
+    "file": "pend_2027_0.1.xlsx",
+    "words": 126,
+    "supplemented": []
+  },
+  {
+    "root": "pert",
+    "file": "pert_2027_0.1.xlsx",
+    "words": 26,
+    "supplemented": []
+  },
+  {
+    "root": "phon",
+    "file": "phon_2027_0.1.xlsx",
+    "words": 92,
+    "supplemented": []
+  },
+  {
+    "root": "plet",
+    "file": "plet_2027_0.1.xlsx",
+    "words": 49,
+    "supplemented": []
+  },
+  {
+    "root": "ply",
+    "file": "ply_2027_0.1.xlsx",
+    "words": 140,
+    "supplemented": []
+  },
+  {
+    "root": "pneumon",
+    "file": "pneumon_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "potent",
+    "file": "potent_2027_0.1.xlsx",
+    "words": 80,
+    "supplemented": []
+  },
+  {
+    "root": "pound",
+    "file": "pound_2027_0.1.xlsx",
+    "words": 206,
+    "supplemented": []
+  },
+  {
+    "root": "preci",
+    "file": "preci_2027_0.1.xlsx",
+    "words": 63,
+    "supplemented": []
+  },
+  {
+    "root": "prehend",
+    "file": "prehend_2027_0.1.xlsx",
+    "words": 30,
+    "supplemented": []
+  },
+  {
+    "root": "press",
+    "file": "press_2027_0.1.xlsx",
+    "words": 114,
+    "supplemented": []
+  },
+  {
+    "root": "prim",
+    "file": "prim_2027_0.1.xlsx",
+    "words": 60,
+    "supplemented": []
+  },
+  {
+    "root": "proach",
+    "file": "proach_2027_0.1.xlsx",
+    "words": 15,
+    "supplemented": []
+  },
+  {
+    "root": "pun",
+    "file": "pun_2027_0.1.xlsx",
+    "words": 35,
+    "supplemented": []
+  },
+  {
+    "root": "quest",
+    "file": "quest_2027_0.1.xlsx",
+    "words": 66,
+    "supplemented": []
+  },
+  {
+    "root": "radio",
+    "file": "radio_2027_0.1.xlsx",
+    "words": 26,
+    "supplemented": []
+  },
+  {
+    "root": "rar",
+    "file": "rar_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "rat",
+    "file": "rat_2027_0.1.xlsx",
+    "words": 50,
+    "supplemented": []
+  },
+  {
+    "root": "real",
+    "file": "real_2027_0.1.xlsx",
+    "words": 38,
+    "supplemented": []
+  },
+  {
+    "root": "rect",
+    "file": "rect_2027_0.1.xlsx",
+    "words": 94,
+    "supplemented": []
+  },
+  {
+    "root": "scape",
+    "file": "scape_2027_0.1.xlsx",
+    "words": 13,
+    "supplemented": []
+  },
+  {
+    "root": "scen",
+    "file": "scen_2027_0.1.xlsx",
+    "words": 13,
+    "supplemented": []
+  },
+  {
+    "root": "sci",
+    "file": "sci_2027_0.1.xlsx",
+    "words": 69,
+    "supplemented": []
+  },
+  {
+    "root": "script",
+    "file": "script_2027_0.1.xlsx",
+    "words": 73,
+    "supplemented": []
+  },
+  {
+    "root": "sem",
+    "file": "sem_2027_0.1.xlsx",
+    "words": 104,
+    "supplemented": []
+  },
+  {
+    "root": "serf",
+    "file": "serf_2027_0.1.xlsx",
+    "words": 123,
+    "supplemented": []
+  },
+  {
+    "root": "seri",
+    "file": "seri_2027_0.1.xlsx",
+    "words": 9,
+    "supplemented": []
+  },
+  {
+    "root": "sert",
+    "file": "sert_2027_0.1.xlsx",
+    "words": 26,
+    "supplemented": []
+  },
+  {
+    "root": "sign",
+    "file": "sign_2027_0.1.xlsx",
+    "words": 68,
+    "supplemented": []
+  },
+  {
+    "root": "sit",
+    "file": "sit_2027_0.1.xlsx",
+    "words": 137,
+    "supplemented": []
+  },
+  {
+    "root": "sol",
+    "file": "sol_2027_0.1.xlsx",
+    "words": 42,
+    "supplemented": []
+  },
+  {
+    "root": "solv",
+    "file": "solv_2027_0.1.xlsx",
+    "words": 51,
+    "supplemented": []
+  },
+  {
+    "root": "spect",
+    "file": "spect_2027_0.1.xlsx",
+    "words": 192,
+    "supplemented": []
+  },
+  {
+    "root": "stem",
+    "file": "stem_2027_0.1.xlsx",
+    "words": 724,
+    "supplemented": []
+  },
+  {
+    "root": "strain",
+    "file": "strain_2027_0.1.xlsx",
+    "words": 85,
+    "supplemented": []
+  },
+  {
+    "root": "struct",
+    "file": "struct_2027_0.1.xlsx",
+    "words": 75,
+    "supplemented": []
+  },
+  {
+    "root": "sum",
+    "file": "sum_2027_0.1.xlsx",
+    "words": 57,
+    "supplemented": []
+  },
+  {
+    "root": "sur",
+    "file": "sur_2027_0.1.xlsx",
+    "words": 36,
+    "supplemented": []
+  },
+  {
+    "root": "tact",
+    "file": "tact_2027_0.1.xlsx",
+    "words": 68,
+    "supplemented": []
+  },
+  {
+    "root": "techno",
+    "file": "techno_2027_0.1.xlsx",
+    "words": 37,
+    "supplemented": []
+  },
+  {
+    "root": "temper",
+    "file": "temper_2027_0.1.xlsx",
+    "words": 21,
+    "supplemented": []
+  },
+  {
+    "root": "ten",
+    "file": "ten_2027_0.1.xlsx",
+    "words": 123,
+    "supplemented": []
+  },
+  {
+    "root": "ton",
+    "file": "ton_2027_0.1.xlsx",
+    "words": 71,
+    "supplemented": []
+  },
+  {
+    "root": "tour",
+    "file": "tour_2027_0.1.xlsx",
+    "words": 25,
+    "supplemented": []
+  },
+  {
+    "root": "tra",
+    "file": "tra_2027_0.1.xlsx",
+    "words": 185,
+    "supplemented": []
+  },
+  {
+    "root": "urb",
+    "file": "urb_2027_0.1.xlsx",
+    "words": 26,
+    "supplemented": []
+  },
+  {
+    "root": "us",
+    "file": "us_2027_0.1.xlsx",
+    "words": 78,
+    "supplemented": [
+      "point-of-use"
+    ]
+  },
+  {
+    "root": "van",
+    "file": "van_2027_0.1.xlsx",
+    "words": 38,
+    "supplemented": []
+  },
+  {
+    "root": "ven",
+    "file": "ven_2027_0.1.xlsx",
+    "words": 109,
+    "supplemented": []
+  },
+  {
+    "root": "verb",
+    "file": "verb_2027_0.1.xlsx",
+    "words": 19,
+    "supplemented": []
+  },
+  {
+    "root": "vi",
+    "file": "vi_2027_0.1.xlsx",
+    "words": 63,
+    "supplemented": []
+  },
+  {
+    "root": "vid",
+    "file": "vid_2027_0.1.xlsx",
+    "words": 147,
+    "supplemented": []
+  },
+  {
+    "root": "vinc",
+    "file": "vinc_2027_0.1.xlsx",
+    "words": 39,
+    "supplemented": []
+  },
+  {
+    "root": "viv",
+    "file": "viv_2027_0.1.xlsx",
+    "words": 53,
+    "supplemented": []
+  }
+]
